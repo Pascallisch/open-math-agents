@@ -1,0 +1,1 @@
+Constructed prime pairs retained by both integral bounds and the production CRT progression: 485

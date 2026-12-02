@@ -1,6 +1,6 @@
 # Support-first check at excess ten
 
-Let n=5ᵃm be odd with a≥2, m squarefree and gcd(m,15)=1. The computation excludes σ(n)=2n+10 for every m with at most thirteen prime factors. Both n and a are unrestricted in size. Such an n would be weird: its proper divisors sum to n+10, and the two distinct odd partitions of 10 are 1+9 and 3+7. With 3 absent, a representation of n would have a complement summing to 10, which is impossible.
+Let n=5ᵃm be odd with a≥2, m squarefree and gcd(m,15)=1. The two exact computations exclude σ(n)=2n+10 for every m with at most fourteen prime factors. The direct support search covers widths through thirteen, and the width-fourteen CRT proof is in [SHIFTED-CRT.md](SHIFTED-CRT.md). Both n and a are unrestricted in size. Such an n would be weird: its proper divisors sum to n+10, and the two distinct odd partitions of 10 are 1+9 and 3+7. With 3 absent, a representation of n would have a complement summing to 10, which is impossible.
 
 Put X=5ᵃ and write s=σ(m). The exact equation is
 

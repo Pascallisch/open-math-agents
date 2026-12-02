@@ -1,0 +1,3 @@
+reduced exceptional K 72072286406717579754893418115752513190786987583
+proved prime factors 15971 17471 32074449947 8053027999116769712432746129
+positive divisors checked 16 ordered integral prime-coordinate candidates []

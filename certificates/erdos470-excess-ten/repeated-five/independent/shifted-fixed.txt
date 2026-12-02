@@ -1,0 +1,11 @@
+finished exponent 2 cumulative terminal counts {'CRT progressions': 32}
+finished exponent 3 cumulative terminal counts {'CRT progressions': 68903, 'individual L': 125, 'certified exceptional intervals': 1}
+finished exponent 4 cumulative terminal counts {'CRT progressions': 68903, 'individual L': 125, 'certified exceptional intervals': 1}
+finished exponent 5 cumulative terminal counts {'CRT progressions': 68903, 'individual L': 125, 'certified exceptional intervals': 1}
+finished exponent 6 cumulative terminal counts {'CRT progressions': 109135, 'individual L': 211, 'certified exceptional intervals': 1}
+finished exponent 7 cumulative terminal counts {'CRT progressions': 147715, 'individual L': 214, 'certified exceptional intervals': 1}
+finished exponent 8 cumulative terminal counts {'CRT progressions': 147811, 'individual L': 214, 'certified exceptional intervals': 1}
+finished exponent 9 cumulative terminal counts {'CRT progressions': 147811, 'individual L': 214, 'certified exceptional intervals': 1}
+finished exponent 10 cumulative terminal counts {'CRT progressions': 189114, 'individual L': 214, 'certified exceptional intervals': 1}
+finished exponent 11 cumulative terminal counts {'CRT progressions': 189114, 'individual L': 214, 'certified exceptional intervals': 1}
+width 14 free {} fixed {2: 189114, 3: 6156, 4: 934, 5: 277, 6: 129, 7: 70, 8: 49, 9: 41, 10: 30, 11: 28, 12: 17, 13: 13, 14: 10} terminal {'CRT progressions': 189114, 'individual L': 214, 'certified exceptional intervals': 1} ordered integer completions []

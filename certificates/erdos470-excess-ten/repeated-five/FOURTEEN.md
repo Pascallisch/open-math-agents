@@ -16,6 +16,8 @@ For fixed product T, the product of successors of the remaining primes is at mos
 
 For the final pair, this calculation projects onto pq and uses the discriminant of the resulting quadratic. If the raw product interval and the remaining p interval are both large, put g=gcd(S,D), A=S/g, B=D/g, e=10/g. The exact identity (Bp−A)(Bq−A)=A(A+B)−Be allows a finite divisor enumeration. The single use of this fallback required a prime factorization. The program proves primality of every factor using FLINT and multiplies the factors back to the integer before enumerating divisors. The complete search visited 1,459,646 states and found zero integral completions. [Program](product_tail.py) · [Transcript](product-fourteen.txt)
 
+A third calculation independently excludes all fourteen-prime supports. It bounds the exponent by 11 via a congruence on a shifted cofactor. Its standalone check tested all powers allowed by the prefix bounds, and a separate fixed-power replay covered exponents 2 through 11. [Independent congruence proof, controls and Lean checks](independent/SHIFTED-CRT.md)
+
 ## Reproduction
 
 Use Python with assertions enabled. The product verifier and the shared controls use python-flint 0.9.0. The controls plant 124 exact equations, check the sum and factored forms recover the supplied primes, and verify the pair recovered by the product method directly in the original equation.

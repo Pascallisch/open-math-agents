@@ -1,0 +1,1 @@
+width 14 X upper bound 98728602 permitted exponent at most 11 realizing prefix (7, 11, 17, 19, 23, 31, 47, 53, 71, 103, 313, 8521) counts {'free prefixes': 53600, 'saturated proper prefixes': 10272, 'last-pair windows': 41307, 'projected intervals': 484651}

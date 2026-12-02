@@ -1,0 +1,4 @@
+width 11 free {'prefixes': 19, 'last-pair windows': 4} fixed {2: 86} terminal {'CRT progressions': 35} ordered integer completions []
+width 12 free {'prefixes': 85, 'saturated proper prefixes': 1, 'last-pair windows': 42} fixed {2: 1081} terminal {'CRT progressions': 430} ordered integer completions []
+width 13 free {'prefixes': 1003, 'saturated proper prefixes': 59, 'last-pair windows': 751} fixed {2: 23151, 3: 2} terminal {'CRT progressions': 9375} ordered integer completions []
+width 14 free {'prefixes': 53600, 'saturated proper prefixes': 10272, 'last-pair windows': 41307} fixed {2: 1655102, 3: 273, 4: 2} terminal {'CRT progressions': 675848, 'individual L': 214, 'certified exceptional intervals': 1} ordered integer completions []
