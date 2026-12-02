@@ -1,0 +1,2 @@
+count nodes 1115 leaves 558
+size nodes 1473 leaves 737

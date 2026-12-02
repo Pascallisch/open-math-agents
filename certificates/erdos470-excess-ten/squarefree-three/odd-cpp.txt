@@ -1,0 +1,2 @@
+pair-exclusion nodes 23657 leaves 11829
+At least 137 cofactor primes; n > 10^411.

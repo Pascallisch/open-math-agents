@@ -1,6 +1,6 @@
 # A squarefree odd weird multiple of 3 at excess ten exceeds 10⁵⁷²
 
-If n is odd, squarefree, divisible by 3 and weird, and σ(n)=2n+10, then **n has at least 183 distinct prime divisors and n>10⁵⁷²**. The argument permits arbitrarily large primes.
+If n is odd, squarefree, divisible by 3 and weird, and σ(n)=2n+10, then **n has at least 183 distinct prime divisors and n>10⁵⁷²**. The argument permits arbitrarily large primes. Allowing arbitrary odd exponents still forces at least 138 distinct prime factors and n>10⁴¹¹. [Odd-exponent extension](ODD-EXPONENTS.md)
 
 ## The restriction on the cofactor
 

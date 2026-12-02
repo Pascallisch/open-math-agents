@@ -1,9 +1,9 @@
 """Exact interval and factor-count exclusions for odd squarefree weird 3m at excess 10."""
 from math import gcd, isqrt
+import sys
 
 PRIMES = [q for q in range(13, 20_000, 6)
           if all(q % d for d in range(2, isqrt(q) + 1))]
-SIZE_LIMIT = 10**572
 ALL = (1 << len(PRIMES)) - 1
 NEIGHBORS = [0] * len(PRIMES)
 for j, q in enumerate(PRIMES):
@@ -13,34 +13,38 @@ for j, q in enumerate(PRIMES):
             NEIGHBORS[j] |= 1 << i
 
 
-def relax(allowed, check_size):
+def relax(allowed, check_size, odd_powers):
     """Return the smallest-prime prefix needing a split, or 0 if the region closes."""
     rest = allowed
-    m, sigma, count = 1, 1, 0
+    numerator = denominator = radical = 1
+    count = 0
+    size_limit = 10**411 if odd_powers else 10**572
+    count_limit = 136 if odd_powers else 180
     while rest:
         bit = rest & -rest
         rest ^= bit
         p = PRIMES[bit.bit_length()-1]
-        m *= p
-        sigma *= p + 1
+        radical *= p
+        numerator *= p if odd_powers else p+1
+        denominator *= p-1 if odd_powers else p
         count += 1
         if check_size:
-            if 3*m >= SIZE_LIMIT:
+            if 3*radical >= size_limit:
                 return 0
-            if count % 2 == 0 and 2*sigma > 3*m:
+            if (odd_powers or count % 2 == 0) and 2*numerator > 3*denominator:
                 return allowed ^ rest
-        elif count == 180:
-            return 0 if 2*sigma <= 3*m else allowed ^ rest
+        elif count == count_limit:
+            return 0 if 2*numerator <= 3*denominator else allowed ^ rest
     raise ArithmeticError("prime table exhausted before a certified bound")
 
 
-def audit(check_size):
+def audit(check_size, odd_powers):
     pending = [ALL]
     nodes = leaves = 0
     while pending:
         allowed = pending.pop()
         nodes += 1
-        prefix = relax(allowed, check_size)
+        prefix = relax(allowed, check_size, odd_powers)
         if not prefix:
             leaves += 1
             continue
@@ -74,6 +78,10 @@ def relaxed_control():
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
-    audit(False)
-    audit(True)
-    relaxed_control()
+    odd_powers = sys.argv[1:] == ["--odd-powers"]
+    if sys.argv[1:] and not odd_powers:
+        raise SystemExit("Optional argument: --odd-powers")
+    audit(False, odd_powers)
+    audit(True, odd_powers)
+    if not odd_powers:
+        relaxed_control()

@@ -50,7 +50,7 @@ Two searches have now excluded **all nine-prime cofactors**. After forcing the f
 
 ## Two witness families at excess ten
 
-An odd solution of σ(n)=2n+10 is weird precisely when neither 9 nor 21 divides n. For a squarefree solution divisible by 3 that is weird, the cofactor n/3 consists of an even number of primes, all 1 modulo 6 and at least 13. No two can satisfy p∣q+1. Two independent calculations prove **at least 183 distinct prime factors and n>10⁵⁷²** in this family. [Abundancy bounds and independent replays](../erdos470-excess-ten/squarefree-three/README.md)
+An odd solution of σ(n)=2n+10 is weird precisely when neither 9 nor 21 divides n. For a squarefree solution divisible by 3 that is weird, the cofactor n/3 consists of an even number of primes, all 1 modulo 6 and at least 13. No two can satisfy p∣q+1. Two independent calculations prove **at least 183 distinct prime factors and n>10⁵⁷²** in this family. Allowing arbitrary odd exponents on all primes still forces at least 138 distinct primes and n>10⁴¹¹. [Abundancy bounds and independent replays](../erdos470-excess-ten/squarefree-three/README.md) · [Odd-exponent proof](../erdos470-excess-ten/squarefree-three/ODD-EXPONENTS.md)
 
 For n=5ᵃm with a≥2 and m squarefree and coprime to 15, a solution of the same excess-ten equation would automatically be weird. Two programs exclude every such m with at most thirteen distinct prime factors, allowing any a or n. [Repeated-five certificate](../erdos470-excess-ten/repeated-five/README.md)
 
