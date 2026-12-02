@@ -1,0 +1,3 @@
+'Erdos470Tail.quadratic_endpoint_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470Tail.divisor_threshold_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470Tail.small_divisor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
