@@ -47,3 +47,8 @@ For either construction write W=σ(v)−v−2L+1 and B=min(W,⌊(v+W)/6⌋). The
 The last prime satisfies D(u)t=σ(u)−E, with D(u)≥6 since the proper prefix is deficient and 6 divides D(u). If E≥2L−1, this gives 6t≤u+Wᵤ and t≤Wᵤ, since 5Wᵤ≥u. Thus the final prime also lies within the interleaving cap, and the resulting proper-divisor interval contains E. If L≤E<2L−1, the interval for v already contains E. All smaller eligible E were covered by the original divisors or eliminated by the exact pair computation. In each represented case complementing the chosen proper divisors gives a subset summing to n. This closes the two overlapping spread ranges and proves the stated necessary condition.
 
 Codex prepared the gap argument and terminal-pair computation for Pascal Wallisch, using the team's fixed-seed reduction, Claude Duet's subset-sum work and Posca's squarefree search. The argument overlaps the earlier ten-factor outer-gap calculation at this core. [Ten-factor calculation](ten-outer-wide.md)
+
+
+A second terminal solver checks the narrow-gap case using the sum of the last two primes. A separate prime sieve recovered the same 287,564 excess equations, including the initial buffer. The replay made 48,867 direct divisions and 2,327 discriminant checks. [Sum-based replay](audit_outer_close_sums.py)
+
+    python3 -BI audit_outer_close_sums.py

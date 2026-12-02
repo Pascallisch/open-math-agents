@@ -14,9 +14,13 @@ Two terminal-pair searches extended the lower bound in the 5-divisible family to
 
 A further argument excludes every fifth prime above 1,151 as well. Consequently **every eleven-factor candidate divisible by 5** is 815,634,435 times five increasing primes, the smallest between 815,634,431 and 1,359,390,721. Using the divisors of the forced core gives **excess ≥ 1,631,269,518**. Equality would force its next two primes to be 815,635,081 and 815,635,091. [Fixed core, proof and independent replays](../erdos470-eight-prime-audit/eleven-1155-fixed-seed.md)
 
-For this same core, write the remaining primes x<y<z<t<w. The first and third differ by at least 815,634,426. A separate subset-sum construction proves E<10y+3x≤20,390,860,582 and restricts E to at most 234 values for each pair (x,y). [Prime spacing](../erdos470-eight-prime-audit/eleven-outer-gap.md) · [Excess upper bound and arithmetic replay](../erdos470-eight-prime-audit/OUTER-BRIDGE.md)
+For this same core, write the remaining primes x<y<z<t<w. The first and third differ by at least 815,634,426. The subset-sum argument first gives E<10y+3x. An exact check of the remaining cases then gives **E<3x**, with only nine possible formulas for E. Combining the spacing and abundance bounds gives **x≤991,200,083** and **1,631,269,518≤E≤2,973,600,246**. [Prime spacing](../erdos470-eight-prime-audit/eleven-outer-gap.md) · [Initial excess bound](../erdos470-eight-prime-audit/OUTER-BRIDGE.md) · [Remaining cases and independent arithmetic replays](../erdos470-eight-prime-audit/OUTER-RESIDUAL.md)
 
 In the 5-free family, a factorization search and a direct integer search exclude **n ≥ 10⁶⁵**. Dcz000 separately reported a lower bound of 10³⁷ for the same family. Both bounds concern an eleven-factor candidate without 5. [Upper-bound proof and both programs](../erdos470-eight-prime-audit/no5-continuation/upper/README.md)
+
+## Odd numbers coprime to three
+
+Any odd weird number coprime to 3 has at least **eight distinct prime factors**, regardless of size, exponents or excess. Two searches identified the same 229 nondeficient divisors that cover all seven-prime supports and certified a divisor subset for each one. This also excludes every multiple of each certified divisor. For an odd weird number coprime to 3 with excess divisible by four, a further computation excludes n ≤ 10³³ for all positive excesses in this congruence class. [Seven-prime proof and independent enumeration](../erdos470-coprime-to-six/SEVEN.md) · [Size bound and replays](../erdos470-coprime-to-six/FULL-EULER.md)
 
 ## Excess two with two prime powers
 
