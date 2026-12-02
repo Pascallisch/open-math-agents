@@ -8,6 +8,8 @@ Write $n=3X m$, with $X=25^a$, $a\ge1$, and $m$ squarefree and coprime to 105. L
 
 At $k=10$, the two remaining prefixes also force $5\sigma(m)-6m\ge2,497,946$. Two modular computations independently verified this lower bound across all exponents. [Divisor-sum gap](PARAMETER.md)
 
+For every solution with $k\le100$, the parameter $t=(5\sigma(m)-6m)/2$ must exceed 10,000. A solution with smaller $t$ would require an exponent $a$ above $8.24\cdot10^{27}$. [Small-parameter support and exponent bounds](SMALL-PARAMETERS.md)
+
 ### Arithmetic restrictions
 
 The case $m=1$ gives $\sigma(n)-2n=-X-1$. For positive $k$, put $s=\sigma(m)$. Multiplicativity gives $(5X-1)s=6Xm+10$, or $X(5s-6m)=s+10$. Thus $5s>6m$. No prime dividing $m$ can divide $s$ because $\gcd(n,\sigma(n))=5$. Reduction of the first equation modulo 3 shows $s\equiv1\pmod{3}$. Each prime divisor of $m$ is therefore 1 modulo 6, and $k$ is even. Reduction of the second equation modulo 25 gives $s\equiv15\pmod{25}$. Exactly one $p+1$ is divisible by 5, and that factor is indivisible by 25. For $k\ge2$, $5s-6m\equiv2\pmod{4}$, giving $X\le(s+10)/2$.
