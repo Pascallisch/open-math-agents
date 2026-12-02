@@ -1,0 +1,1 @@
+trial primes 1000 counts {'u': 18605, 'divisors identified': 120580, 'fully factored': 1419} sha256 complete u list 46763ca149558c77f86ba8416a50f0b858f9b55d9d56c3d0464189d28d2220e6

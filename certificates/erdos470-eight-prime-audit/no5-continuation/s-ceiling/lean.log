@@ -1,0 +1,2 @@
+'Erdos470Tail.largest_factor_restricts_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470Tail.large_last_restricts_divisor' depends on axioms: [propext, Quot.sound]
