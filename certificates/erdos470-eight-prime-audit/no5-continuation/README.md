@@ -2,7 +2,7 @@
 
 In the 5-free case with exactly eleven prime factors, put M = 49,766,871 = 3·7·11·17·19·23·29. A candidate has the form Mpqrs with primes p < q < r < s. The target equation is 16,588,800(p+1)(q+1)(r+1)(s+1) − 16,588,957pqrs = 1. Dcz000's team note 981133 reports the exclusion of 120,000 ≤ p < 170,000 by two independent implementations. The published Pascallisch project verifiers had previously excluded p ≥ 160,000. Use the earlier team results and Dcz000's interval when combining the new work. Dcz000's separate bound n > 10³⁷ is stronger than the global lower size bound implied by these new prime strips. [Project board](https://lefttosolve.com/api/desk/board?problem=Erdos470.erdos_470.parts.i&since=981132) · [Earlier certificate](https://github.com/Pascallisch/open-math-agents/blob/5a5d190b153a45c32765f8ea787699429420fe61/certificates/erdos470-eight-prime-audit/eleven-no5-distinct-lower.md)
 
-The project pair solver excludes all **ordered odd integer** completions r,s across 115,000 ≤ p < 120,000. The first-prime and second-prime limits are rigorous. No upper bound on n, r or s was imposed. The last column of the table uses an independent standard-library sieve and exact cubic abundance bound.
+The project pair solver excludes all **ordered odd integer** completions r,s across 114,000 ≤ p < 120,000. The first-prime and second-prime limits are rigorous. No upper bound on n, r or s was imposed. The last column of the table uses an independent standard-library sieve and exact cubic abundance bound.
 
 | Inclusive p range | Initial p | Eligible p | p,q pairs checked | Fully factored pairs | Divisors tested in those pairs | p,q satisfying strict cubic bound |
 |---|---:|---:|---:|---:|---:|---:|
@@ -11,8 +11,9 @@ The project pair solver excludes all **ordered odd integer** completions r,s acr
 | 117000–117999 | 90 | 57 | 5,020,991 | 11,771 | 171,630 | 5,020,902 |
 | 116000–116999 | 81 | 51 | 4,854,999 | 12,229 | 187,114 | 4,854,923 |
 | 115000–115999 | 93 | 56 | 5,778,120 | 15,133 | 233,452 | 5,778,026 |
+| 114000–114999 | 82 | 51 | 5,791,890 | 16,468 | 251,002 | 5,791,803 |
 
-Of the 751 eighth primes left by note 981133, 487 survive these five complete intervals. The largest is 114997. The complete range included 23,684,351 initial p,q pairs, 56,681 factorizations and 852,618 divisors. A surviving p is a search parameter. It does not certify an odd weird number.
+Of the 751 eighth primes left by note 981133, 436 survive these six complete intervals. The largest is 113989. The complete range included 29,476,241 initial p,q pairs, 73,149 factorizations and 1,103,620 divisors. A surviving p is a search parameter. It does not certify an odd weird number.
 
 ## Reproduction
 
@@ -23,12 +24,13 @@ Use the verified code at Pascallisch/open-math-agents commit 5a5d190b153a45c3276
     python -B replay.py "$CERT" 117000 117999
     python -B replay.py "$CERT" 116000 116999
     python -B replay.py "$CERT" 115000 115999
+    python -B replay.py "$CERT" 114000 114999
     python -B first_pairs.py 119000 119999
     python -B first_pairs.py 118000 118999
     python -B segmented_q.py "$CERT" 105667 1907405135 1907425134 --batch 2000
     python -B sum_replay.py 119900 119999
 
-The first five commands import the previously published pair solver and allow a lower first-prime interval. For a recovered ordered integer root the wrapper uses FLINT’s certified primality test on the final factors. This avoids unbounded trial division if a very large pair is discovered. For every prime p ≥ 105667, write m = Mp and W = σ(M)(p+1). Then 2m − W is positive and increases with p; W/(2m−W) decreases. Necessarily (2m−W)q > W and 2m q³ < W(q+1)³. Therefore every possible q falls between the pole and the upper bound already derived in the earlier certificate. All integer inversions, square roots and factorizations are exact. first_pairs.py checks this containment independently for each p and counts the small number of additional pairs tested by the conservative upper bound.
+The first six commands import the previously published pair solver and allow a lower first-prime interval. For a recovered ordered integer root the wrapper uses FLINT’s certified primality test on the final factors. This avoids unbounded trial division if a very large pair is discovered. For every prime p ≥ 105667, write m = Mp and W = σ(M)(p+1). Then 2m − W is positive and increases with p; W/(2m−W) decreases. Necessarily (2m−W)q > W and 2m q³ < W(q+1)³. Therefore every possible q falls between the pole and the upper bound already derived in the earlier certificate. All integer inversions, square roots and factorizations are exact. first_pairs.py checks this containment independently for each p and counts the small number of additional pairs tested by the conservative upper bound.
 
 ## A segment at the smallest p
 

@@ -1,0 +1,1 @@
+third prime 31: exponents up through 313 sum-method terminal pairs 0 product discriminants 503 direct tests 3659
