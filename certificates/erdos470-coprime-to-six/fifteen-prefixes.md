@@ -4,7 +4,7 @@ An odd weird number coprime to 3 with exactly 15 prime factors counted with mult
 
     5, 7, 11, 13, 13, 17, 19, 23, 29, 47, 211.
 
-Subsequent calculations exclude every repeated prime in the last four positions. The remaining primes are distinct, the smallest lies between 1,008,563 and 2,800,000 with the upper endpoint excluded, and n must exceed 4.11 × 10⁴⁰. [Four distinct primes](fifteen-distinct-tail.md) · [Range and size bounds](distinct-split.md)
+Subsequent calculations exclude every repeated prime in the last four positions. The remaining primes are distinct, the smallest lies between 1,008,563 and 2,300,000 with the upper endpoint excluded, and n must exceed 5.0026 × 10⁴⁰. [Four distinct primes](fifteen-distinct-tail.md) · [Range and size bounds](distinct-next.md)
 
 ## Multiples of 49
 

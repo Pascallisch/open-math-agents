@@ -1,5 +1,7 @@
 # Every odd weird number has at least ten prime factors counted with multiplicity
 
+A subsequent computation excludes ten factors as well, raising the unrestricted minimum to eleven. [Ten-factor proof and reproduction commands](TEN.md)
+
 The verifier excludes every odd weird number with Ω(n) ≤ 9, allowing repeated primes and imposing no size cutoff. It uses the following two published results of Fang. An odd weird number must satisfy n ≥ 10²¹. If its excess E = σ(n) − 2n is below 10¹⁴, it must also satisfy n ≥ 10²⁸. All subsequent computations use exact integers. Run the check from this directory with Python 3.9 or newer and assertions enabled. [Fang, Theorems 1.1 and 1.2](https://arxiv.org/abs/2207.12906)
 
     python3 -B -I check_nine.py

@@ -1,6 +1,6 @@
 # Every odd weird number with ten prime factors must be squarefree
 
-If an odd weird number has a repeated prime factor, it has at least eleven prime factors counted with multiplicity. Here an integer is weird if its proper divisors sum to more than the integer but no subset of them sums to the integer. This check excludes the repeated-prime case at Ω(n)=10 with no size cutoff. The existence of an odd weird number, including a squarefree ten-factor example, remains open.
+If an odd weird number has a repeated prime factor, it has at least eleven prime factors counted with multiplicity. Here an integer is weird if its proper divisors sum to more than the integer but no subset of them sums to the integer. This check excludes the repeated-prime case at Ω(n)=10 with no size cutoff. A subsequent calculation also excludes the squarefree ten-factor case. Whether an odd weird number with more factors exists remains open. [Full ten-factor result](TEN.md)
 
 Run the verifier from this directory with Python 3.9 or newer and assertions enabled.
 
