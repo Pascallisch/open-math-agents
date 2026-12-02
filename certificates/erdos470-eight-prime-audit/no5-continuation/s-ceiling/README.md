@@ -1,6 +1,6 @@
 # Upper bound for the last added factor
 
-Let A = 16,588,800 and B = 16,588,957. Every solution of A(p+1)(q+1)(r+1)(s+1) − Bpqrs = 1 with primes p < q and odd integers q < r < s satisfies **s < 10³¹**. A separate pair of Python calculations using distinct prime bounds and terminal algorithms certifies s < 10³³. Here s is the largest prime factor of a possible 5-free eleven-factor odd weird number n = 49,766,871·pqrs. Each verification ranges over the original first-prime interval and does not require any previously completed search strip or upper bound on n. [Project reduction and credits](../README.md)
+Let A = 16,588,800 and B = 16,588,957. Every solution of A(p+1)(q+1)(r+1)(s+1) − Bpqrs = 1 with primes p < q and odd integers q < r < s satisfies **s < 10²⁹**. A separate pair of Python calculations using distinct prime bounds and terminal algorithms certifies s < 10³³. Here s is the largest prime factor of a possible 5-free eleven-factor odd weird number n = 49,766,871·pqrs. Each verification ranges over the original first-prime interval and does not require any previously completed search strip or upper bound on n. [Project reduction and credits](../README.md)
 
 ## Limiting the first two factors
 
@@ -34,18 +34,20 @@ gives a much smaller integer to factor. Enumerating its positive divisors recove
 
 ## Counts and reproduction
 
-At S=10³¹ and W=1,000,000, the standard-library checker tested 197,423 admissible prime pairs in the initial q bins, including 64 pairs with 1,377 terminal divisions. There were five first primes with a remaining positive x bound. Exactly 238 auxiliary integers required factorization. The checker verified 1,545 recursive Lucas prime-proof nodes and tested all 2,464 divisors. It found zero ordered odd completions. The independent native enumeration tested 186,830 admissible prime pairs and agreed on all 64 terminal pairs and 1,377 divisions. [Certificate](hybrid-31.json) · [Generation](hybrid-build-31.log) · [Standard-library verification](hybrid-full-31.log) · [Native enumeration](hybrid-direct-31.log)
+At S=10²⁹ and W=10,000,000, the standard-library checker examined 3,682,088 admissible prime pairs, including 665 terminal pairs requiring 138,285 direct divisions. Across the eight remaining first-prime intervals, it certified 2,427 auxiliary factorizations with 12,820 recursive Lucas prime-proof nodes and tested 25,810 divisors. The native program separately tested 3,970,223 admissible pairs and agreed on all 665 terminal pairs and 138,285 exact divisions. Both found zero ordered odd completions. [Certificate](hybrid-29.json) · [Generation](hybrid-build-29.log) · [Standard-library verification](hybrid-full-29.log) · [Native enumeration](hybrid-direct-29.log)
 
-At S=10³² the native checker examined 1,260,399,545 integers q in 554 first-prime windows, including 35,888,879 admissible prime pairs. Exactly 23 pairs required terminal division. Their 139 possible x produced zero ordered odd completions. [Native transcript](native-32.log)
+At the earlier S=10³¹ and W=1,000,000, the standard-library checker tested 197,423 admissible prime pairs in the initial q bins, including 64 pairs with 1,377 terminal divisions. There were five first primes with a remaining positive x bound. Exactly 238 auxiliary integers required factorization. The checker verified 1,545 recursive Lucas prime-proof nodes and tested all 2,464 divisors. It found zero ordered odd completions. The independent native enumeration tested 186,830 admissible prime pairs and agreed on all 64 terminal pairs and 1,377 divisions. [Certificate](hybrid-31.json) · [Generation](hybrid-build-31.log) · [Standard-library verification](hybrid-full-31.log) · [Native enumeration](hybrid-direct-31.log)
+
+At S=10³² the native checker examined 1,260,399,545 integers q in 554 first-prime windows, including 35,888,879 admissible prime pairs. Exactly 23 pairs required terminal division. Their 139 possible x produced zero ordered odd completions. An independent factor run at the same threshold examined 8,333,661 admissible pairs and certified all 392 divisors of the same 23 final integers. [Native transcript](native-32.log) · [Factor transcript](factors-32.log)
 
 At S=10³³, the Python direct checker examined 126,039,957 integers q and 3,621,627 admissible prime pairs. Three terminal pairs required 11 divisions. The independent factor method examined 19,349,036 integers q and 556,285 prime pairs. Three complete factorizations produced 176 positive divisors. Both methods found zero ordered odd completions. [Direct transcript](direct-33.log) · [Factor transcript](factors-33.log)
 
 Run in this directory with a C++20 compiler on 64-bit Linux using GMP, or Python 3.10 or newer. The Python direct method uses the standard library. The factor method also requires python-flint 0.9.0. The Lean command checks the arithmetic lemmas.
 
-    python -B hybrid_small.py check hybrid-31.json --full
+    python -B hybrid_small.py check hybrid-29.json --full
     g++ -O3 -std=c++20 hybrid.cpp -lgmpxx -lgmp -o /tmp/erdos470-hybrid-s
-    /tmp/erdos470-hybrid-s 31 1000000
-    python -B hybrid_small.py generate 31 1000000 /tmp/erdos470-hybrid-31.json
+    /tmp/erdos470-hybrid-s 29 10000000
+    python -B hybrid_small.py generate 29 10000000 /tmp/erdos470-hybrid-29.json
     lean -DwarningAsError=true LastFactorHybrid.lean
     g++ -O3 -std=c++20 check_s_native.cpp -lgmpxx -lgmp -o /tmp/erdos470-check-s
     /tmp/erdos470-check-s 32
