@@ -1,6 +1,6 @@
 # Eleven total prime factors require at least ten distinct primes
 
-Every odd weird number n with Ω(n)=11 has ω(n)≥10. Thus any repetition would have to consist of exactly one squared prime and nine other distinct primes. The earlier verifier excludes up to eight distinct primes. The calculation here covers exactly nine, allowing all positions of a cube or of two squares. [Earlier distinct-prime bound](eleven-distinct-count.md)
+Every odd weird number n with Ω(n)=11 has ω(n)≥10. Thus any repetition would have to consist of exactly one squared prime and nine other distinct primes. The earlier verifier excludes up to eight distinct primes. The calculation here covers exactly nine, allowing all positions of a cube or of two squares. A subsequent calculation rules out the single square as well. [Squarefreeness](eleven-squarefree.md) [Earlier distinct-prime bound](eleven-distinct-count.md)
 
 Run `python3 -B -I check_eleven_nine_distinct.py` from this directory with Python 3.9 or later. The verifier tests all 36 combinations of a seed and an ordered list of remaining exponents. It completes 529,709 terminal interval checks and 94,087 small-excess equation checks. It also certifies 46,847 final prime powers using scaled divisor lists and 1,651 using the full profile.
 

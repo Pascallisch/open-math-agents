@@ -10,7 +10,7 @@ Conversely, **any** u satisfying these conditions produces such an odd weird num
 
 Subsequent checks force u to be a product of four distinct primes and narrow the range of its least prime. [Full reduction](ELEVEN.md)
 
-As an additional exact filter, u≡4332107 modulo 16588800, obtained from 157u≡−1 modulo 16588800. The interval above concerns only the least prime of u. Its other prime factors may be much larger.
+As an additional exact filter, u≡4332107 modulo 16588800, obtained from 157u≡−1 modulo 16588800. Once the four tail primes are known to be distinct, a stronger necessary condition is **u≡1,530,501,707 modulo 1,592,524,800**. Indeed the equation gives u≡11 modulo 12, since 16,588,957≡1 modulo 12. At least one tail prime is 3 modulo 4, so the product of the four even successors is divisible by 32. At least one tail prime is 2 modulo 3, so the same product is divisible by 3. Consequently 96 divides σ(u), and 1,592,524,800=96·16,588,800 divides 16,588,957u+1. Inverting its coefficient gives the displayed residue. This filters possible tail products before the individual primes are known. The interval above concerns only the least prime of u. Its other prime factors may be much larger.
 
 Run the verifier from this directory with Python 3.9 or later and assertions enabled.
 

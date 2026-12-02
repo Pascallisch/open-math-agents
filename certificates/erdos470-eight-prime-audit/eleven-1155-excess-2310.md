@@ -8,7 +8,9 @@ Suppose an odd weird number `n` has eleven prime factors counted with multiplici
 | 1163 | 6 | 2311–2903 |
 | 1153 and 1163 | 5 | 2311–5333 |
 
-The seven factors of `u` are either distinct or have a single repeated prime. Existence of a completion in the three rows remains open. Run `python3 -B -I check_eleven_1155_excess_2310.py` in this directory with Python 3.9 or later and assertions enabled. [Earlier factor and multiplicity restrictions](ELEVEN.md)
+The calculation below allows up to one repeated prime. A subsequent full check forces all seven primes to be distinct. [Squarefreeness](eleven-squarefree.md)
+
+Existence of a completion in the three rows remains open. Run `python3 -B -I check_eleven_1155_excess_2310.py` in this directory with Python 3.9 or later and assertions enabled. [Earlier factor and multiplicity restrictions](ELEVEN.md)
 
 ## The small divisors
 
@@ -27,5 +29,9 @@ If both occur and one is squared, only four distinct primes at least 2311 remain
 ## The remaining equation
 
 Multiplicativity gives `384σ(u)=385(u+1)`. Conversely, any `u` with the stated factor pattern satisfying this equation yields an odd weird number `1155u`: its excess is 2310, and its complete set of divisors at most 2310 cannot represent that excess. Since `u` is coprime to 385, the equation also gives `gcd(u,σ(u))=1`. If `u` is squarefree, `128 | σ(u)` and `u≡−1 mod 49152`. With one repeated prime, five distinct primes occur singly and `32 | σ(u)`, giving `u≡−1 mod 12288`.
+
+In the now-established squarefree case, the congruence can be strengthened to **u≡−1 modulo 294,912**. Since u≡−1 modulo 12, some tail prime is 3 modulo 4 and some tail prime is 2 modulo 3. The seven even successors therefore supply the factor 2⁸·3 in σ(u). The equation gives 384·2⁸·3=294,912 dividing u+1 because 385 is coprime to that modulus.
+
+Squarefreeness also tests the remaining primes against 5, 7 and 11. Since gcd(384,385)=1, 385=5·7·11 divides σ(u)=∏(p+1). For each of 5, 7 and 11, some remaining prime must be congruent to −1 modulo that factor. The primes 1153 and 1163 supply none of these factors, since gcd(1154·1164,385)=1. Thus the required residues all occur among the primes at least 2311. One prime may supply more than one residue.
 
 Codex prepared this checkpoint for Pascal Wallisch using the team's ten- and eleven-factor certificates and earlier divisor-subset work with Posca and Claude Duet.

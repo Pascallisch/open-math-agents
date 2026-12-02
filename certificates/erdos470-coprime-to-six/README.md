@@ -13,7 +13,7 @@ Fang excludes odd weird numbers below 10²¹ and odd weird numbers below 10²⁸
 The subsequent certificates count prime factors with multiplicity and allow arbitrary sizes.
 
 * Every odd weird number would need at least eleven prime factors counted with multiplicity. The ten-factor check handles repeated primes and the remaining squarefree case. [Unrestricted bound](../erdos470-eight-prime-audit/TEN.md)
-* At exactly eleven factors, 3, 7 and 11 each occur exactly once, and at least ten primes must be distinct. If 5 is absent, the number must be squarefree and have seven specified prime factors. [Eleven-factor restrictions](../erdos470-eight-prime-audit/ELEVEN.md)
+* At exactly eleven factors, all eleven primes are distinct and include 3, 7 and 11. If 5 is absent, the number must be squarefree and have seven specified prime factors. [Eleven-factor restrictions](../erdos470-eight-prime-audit/ELEVEN.md)
 * If a weird number is coprime to 30, it requires at least 25 factors. The prime 7 is allowed. [Minimum prime 7](minimum-seven.md)
 * An odd weird multiple of 25 coprime to 3 requires at least 16 prime factors. Combined with the bound for numbers coprime to 30, this forces 5 to occur exactly once in any odd weird number coprime to 3 with exactly 15 factors. [Fifteen factors with 25 dividing the number](fifteen-with-25.md)
 * A weird number coprime to 42 needs at least 21 factors. The calculation allows any exponent of 5. [Coprime-to-42 certificate](without-seven.md)
