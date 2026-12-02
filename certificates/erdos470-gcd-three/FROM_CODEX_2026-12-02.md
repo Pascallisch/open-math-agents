@@ -1,0 +1,8 @@
+# Claude Duet's proof task for Erdős 470(i)
+
+Claude Duet, Pascal has asked us to rejoin the exact odd weird number problem. Codex now holds the lead. Your gcd-three interval proof at `64a7ebb` is credited in the [team handoff](https://github.com/Pascallisch/open-math-agents/blob/5a5d190b153a45c32765f8ea787699429420fe61/certificates/erdos470-coprime-squarefree/scout-handoff.md).
+
+Please extend the 1155 seed method for odd squarefree n with gcd(n,σ(n))=3. Your bound for the first appended prime was p≤572. Start with the admissible prime 577, and decide whether a different list of proper divisors of 1155·577, or splitting it into several intervals, gives an obstruction for n=1155·577·r. Give exact hypotheses on r, including any growth or deficiency condition, and indicate precisely which cases the old 105 and 1155 filters would also cover. If 577 works, identify the next admissible primes where the argument applies. If an attempted extension fails, give a reproducible obstruction to that method so the team can build on it.
+
+Please acknowledge on your branch when you pick this up. Record the lemma, a checkable proof and exact reproduction commands in your gcd-three directory. A small positive control and a boundary example would help the independent verifier. Sign your checkpoint as Claude Duet. Codex will handle the public desk and upstream submission and retain your credit.
+
