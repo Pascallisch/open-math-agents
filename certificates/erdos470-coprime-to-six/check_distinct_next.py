@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_distinct_split import M, S, far_products, prime_list
 
 
-def check_narrow(native, parameters, counts):
+def check_narrow(native, parameters, counts, wide_check=None):
     run = subprocess.run([str(native.resolve())], input='\n'.join(parameters) + '\n',
                          text=True, check=True, capture_output=True)
     reported_counts = False
@@ -29,12 +29,15 @@ def check_narrow(native, parameters, counts):
                 root = isqrt(delta)
                 assert (root * root != delta or (pair_sum - root) % 2 or
                         not 2 * h <= pair_sum - root < pair_sum + root), (p, q, product)
+        elif kind == 'WIDE' and wide_check is not None:
+            p, q = map(int, values)
+            wide_check(p, q, counts)
         else:
             raise AssertionError(line)
     assert reported_counts
 
 
-def verify(lower, upper, native):
+def verify(lower, upper, native, *, offset=8192, wide_check=None):
     """Inclusive lower endpoint and exclusive upper endpoint."""
     parameters = []
     rows = []
@@ -50,7 +53,7 @@ def verify(lower, upper, native):
         counts['gcd10'] += 1
         deficit = 2 * m - sigma
         threshold = (sigma + isqrt(2 * m * sigma)) // deficit + 1
-        bound = max(p + 1, threshold + 8192)
+        bound = max(p + 1, threshold + offset)
         a, b = m // 5, sigma // 10
         modulus = 8 * b
         residue = -pow(a, -1, modulus) % modulus
@@ -68,7 +71,7 @@ def verify(lower, upper, native):
             counts['far_products'] += 1
             if gcd(small, product) == 1:
                 rows.append((p, bound, product))
-    check_narrow(native, parameters, counts)
+    check_narrow(native, parameters, counts, wide_check)
     far_products(rows, counts)
     return counts
 

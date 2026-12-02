@@ -13,10 +13,11 @@ Fang excludes odd weird numbers below 10²¹ and odd weird numbers below 10²⁸
 The subsequent certificates count prime factors with multiplicity and allow arbitrary sizes.
 
 * Every odd weird number would need at least eleven prime factors counted with multiplicity. The ten-factor check handles repeated primes and the remaining squarefree case. [Unrestricted bound](../erdos470-eight-prime-audit/TEN.md)
+* At exactly eleven factors, 3 must occur once or twice. If 5 is absent, the number must be squarefree and have seven specified prime factors. If 7 is absent, a search retains 22 possible five-block prefixes. [Eleven-factor restrictions](../erdos470-eight-prime-audit/ELEVEN.md)
 * If a weird number is coprime to 30, it requires at least 25 factors. The prime 7 is allowed. [Minimum prime 7](minimum-seven.md)
 * An odd weird multiple of 25 coprime to 3 requires at least 16 prime factors. Combined with the bound for numbers coprime to 30, this forces 5 to occur exactly once in any odd weird number coprime to 3 with exactly 15 factors. [Fifteen factors with 25 dividing the number](fifteen-with-25.md)
 * A weird number coprime to 42 needs at least 21 factors. The calculation allows any exponent of 5. [Coprime-to-42 certificate](without-seven.md)
-* An odd weird number coprime to 3 with exactly 15 factors must have excess 10 and exceed 5.0026 × 10⁴⁰. Its first eleven factors are fixed. The other four primes must be distinct, and their smallest is at least 1,008,563 and below 2,300,000. [Fifteen-factor reduction](fifteen-prefixes.md) · [Four distinct primes](fifteen-distinct-tail.md) · [Prime range and size](distinct-next.md)
+* An odd weird number coprime to 3 with exactly 15 factors must have excess 10 and exceed 6.22654 × 10⁴⁰. Its first eleven factors are fixed. The other four primes must be distinct, and their smallest is at least 1,008,563 and below 2,015,000. [Fifteen-factor reduction](fifteen-prefixes.md) · [Four distinct primes](fifteen-distinct-tail.md) · [Prime range and size](distinct-bridge.md)
 
 ## Covering the prime factors
 

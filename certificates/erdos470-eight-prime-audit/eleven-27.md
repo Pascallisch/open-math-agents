@@ -1,0 +1,9 @@
+# An odd weird multiple of 27 requires at least twelve prime factors
+
+An odd weird number with exactly eleven prime factors, counted with multiplicity, must be divisible by 3 exactly once or twice. The earlier 3-free lower bound forces a factor of 3. The calculation here excludes every eleven-factor multiple of 27, at every size. [Unrestricted lower bound](TEN.md) · [Lower bound when 3 is absent](../erdos470-coprime-to-six/README.md)
+
+Every proper divisor of an eleven-factor odd weird number would be deficient. An abundant or perfect proper divisor would have at most ten prime factors and would admit a representation by distinct proper divisors. Scaling that representation would represent the candidate itself. This permits the two earlier exhaustive traversals to start directly at a power of 3. They use the previously checked abundancy bounds, divisor-subset intervals, and Fang's size and excess exclusions. [Prime-factor traversals and interval proofs](NINE.md) · [Two-block bound](ten-required.md#the-second-prime-power-block)
+
+Run `python3 -B -I check_eleven_27.py` from this directory using Python 3.9 or newer. The first traversal fixes the entire initial power from 3³ through 3¹⁰ and allows every remaining prime power in increasing prime order. The pure power 3¹¹ is deficient. The other traversal starts at 27 with eight slots remaining. It can repeat 3 or introduce larger primes one factor at a time. Both reject any unresolved terminal range.
+
+The block traversal used 1,829 terminal divisor intervals and 33 small-excess checks. The individual-factor replay used 1,833 terminal intervals and 28 small-excess checks. The two traversals use different groupings of possible final factors. Both exhaust the specified family. Codex prepared this extension for Pascal Wallisch, building on Posca's squarefree investigations and Claude Duet's divisor-subset work.

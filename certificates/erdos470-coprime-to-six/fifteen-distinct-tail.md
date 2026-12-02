@@ -6,7 +6,7 @@ Suppose an odd weird number coprime to 3 has exactly fifteen prime factors count
 
 where p, q, r and u are **four distinct primes** with 211 < p < q < r < u. The eleven-factor prefix is B = 139,013,220,150,805, with divisor sum 278,026,164,633,600. The existence of a completion by four distinct primes remains open. [Earlier prefix and excess checks](fifteen-prefixes.md)
 
-The smallest remaining prime satisfies 1,008,563 ≤ p < 2,300,000. Together with distinctness this gives **n > 5.0026 × 10⁴⁰**. [First distinct-prime range](distinct-split.md) · [Extended range and size bound](distinct-next.md)
+The smallest remaining prime satisfies 1,008,563 ≤ p < 2,015,000. Together with distinctness this gives **n > 6.22654 × 10⁴⁰**. [First distinct-prime range](distinct-split.md) · [Extended range and size bound](distinct-bridge.md)
 
 The only other multiplicity patterns left by the preceding prefix result were Bpq²r and Bpqr² for p < q < r. The least possible p is 1,008,563. The earlier upper-range verifier excludes both patterns for p ≥ 1,300,000. This calculation covers every smaller admissible p, without a size cutoff on n. [Previous upper-range proof](fifteen-tail-prime.md) · [Upper-range verifier](check_mixed_range.py)
 

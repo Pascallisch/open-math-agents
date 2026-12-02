@@ -2,7 +2,7 @@
 
 For an odd weird number coprime to 3 with fifteen factors, let p be the twelfth prime factor in sorted order. If the four remaining factors are distinct, 1,008,563 ≤ p < 3,100,000. If one repeats, 1,008,563 ≤ p < 1,300,000. These restrictions build on the [eleven fixed factors and the excess-10 reduction](fifteen-prefixes.md).
 
-The later checks [exclude both repeated-prime patterns](fifteen-distinct-tail.md) and [lower the distinct-prime cutoff to 2,300,000](distinct-next.md).
+The later checks [exclude both repeated-prime patterns](fifteen-distinct-tail.md) and [lower the distinct-prime cutoff to 2,015,000](distinct-bridge.md).
 
 ## Four distinct primes
 
