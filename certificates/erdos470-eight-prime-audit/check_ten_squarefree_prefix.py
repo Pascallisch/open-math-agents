@@ -24,13 +24,13 @@ def below_fang_size(m, sigma, last, remaining):
     return denominator > 0 and m * sigma * j * k < 10**28 * denominator
 
 
-def limits(blocks, m, sigma, remaining, stats):
+def limits(blocks, m, sigma, remaining, stats, eligible=eligible_excess):
     result = profile(blocks)
     if result is None:
         return None
     margin, gap, hits = result
     common = gcd(sigma, 2 * m)
-    if any(eligible_excess(e) and not (hits >> e) & 1 for e in range(common, margin, common)):
+    if any(eligible(e) and not (hits >> e) & 1 for e in range(common, margin, common)):
         if margin > 10**14 or not below_fang_size(m, sigma, blocks[-1][0], remaining):
             return None
         stats['profiles using Fang for holes'] += 1
@@ -39,7 +39,7 @@ def limits(blocks, m, sigma, remaining, stats):
     return margin, gap, width, cap
 
 
-def terminal_pair(blocks, m, sigma, lower, stats):
+def terminal_pair(blocks, m, sigma, lower, stats, eligible=eligible_excess):
     """Certify every distinct final prime pair in a deficient-prefix range."""
     deficit = 2 * m - sigma
     low = max(lower, sigma // deficit) + 1
@@ -69,15 +69,15 @@ def terminal_pair(blocks, m, sigma, lower, stats):
         return
     common = gcd(sigma, 2 * m)
     for e in range(common, margin, common):
-        if eligible_excess(e) and not (hits >> e) & 1:
+        if eligible(e) and not (hits >> e) & 1:
             for p, q in integer_pairs(sigma, deficit, low, high, e):
                 assert q > q_max or fang(m * p * q, e), (blocks, p, q, e)
             stats['terminal excess equations'] += 1
 
 
-def visit(blocks, m, sigma, remaining, retained, stats):
+def visit(blocks, m, sigma, remaining, retained, stats, *, eligible=eligible_excess, retain_ten_factor_prefix=True):
     assert remaining >= 2 and sigma < 2 * m
-    if blocks == RETAINED:
+    if retain_ten_factor_prefix and blocks == RETAINED:
         assert (m, sigma, remaining) == (815634435, 1631268864, 4)
         retained.append(blocks)
         return
@@ -91,7 +91,7 @@ def visit(blocks, m, sigma, remaining, retained, stats):
     common = gcd(sigma, 2 * m)
     lower = last
     cap = 0
-    result = limits(blocks, m, sigma, remaining, stats)
+    result = limits(blocks, m, sigma, remaining, stats, eligible)
     if result is not None:
         margin, gap, width, cap = result
         if (2 * remaining * m * gap <= common * width
@@ -104,7 +104,7 @@ def visit(blocks, m, sigma, remaining, retained, stats):
     if not possible(lower + 1):
         return
     if remaining == 2:
-        terminal_pair(blocks, m, sigma, lower, stats)
+        terminal_pair(blocks, m, sigma, lower, stats, eligible)
         return
 
     deficit = 2 * m - sigma
@@ -125,7 +125,8 @@ def visit(blocks, m, sigma, remaining, retained, stats):
     else:
         primes = primes_between(lower, upper)
     for p in primes:
-        visit(blocks + ((p, 1),), m * p, sigma * (p + 1), remaining - 1, retained, stats)
+        visit(blocks + ((p, 1),), m * p, sigma * (p + 1), remaining - 1, retained, stats,
+              eligible=eligible, retain_ten_factor_prefix=retain_ten_factor_prefix)
 
 
 def first_prime_after_retained(stats):

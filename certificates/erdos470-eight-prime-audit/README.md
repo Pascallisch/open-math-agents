@@ -4,7 +4,7 @@ These computations show that an odd weird number must have Ω(n) ≥ 9, where Ω
 
 Subsequent checks raise the unrestricted lower bound to **eleven prime factors counted with multiplicity**. Two traversals exclude repeated primes at ten factors. A prefix search and two divisor-sum arguments exclude the remaining squarefree case. [Full ten-factor result](TEN.md) · [Nine-factor certificate and two replay scripts](NINE.md)
 
-At exactly eleven factors, the case omitting 5 reduces to one equation in four distinct primes. [Eleven-factor results](ELEVEN.md)
+At exactly eleven factors, 3, 7 and 11 each occur exactly once, and at least ten primes must be distinct. When 5 is absent, one equation in four distinct primes characterizes all possible examples. [Eleven-factor results](ELEVEN.md)
 
 ## Repeated factors
 

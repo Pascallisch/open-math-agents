@@ -9,7 +9,7 @@ Suppose `n` is odd, weird, not divisible by 7 and has exactly eleven prime facto
 | `3·5²·13·17` | `19²`, `23`, `37`, `41`, `43` |
 | `3²·5²·11²·67` | `1087`, `1093`, `1117`, `1123`, `1153`, `1171`, `1213`, `1231` |
 
-In particular `15 | n`, `27 ∤ n` and `125 ∤ n`. If `9 | n`, the last row is required. The table contains retained branches. Existence of a weird completion of any row remains open in this calculation.
+In particular `15 | n`, `27 ∤ n` and `125 ∤ n`. If `9 | n`, the last row is required. This verifier retains the 22 branches in the table. A subsequent certificate excludes every one of them, proving that an eleven-factor odd weird number must be divisible by 7. [Exclusion of all 22 prefixes](eleven-seven.md)
 
 Run `python3 check_eleven_no7.py` from this directory with Python 3.9 or newer and assertions enabled. It enumerates the exponents of 3 and 5, then the ordered prime powers whose primes are at least 11. Every proper divisor has at most ten prime factors. If one were nondeficient, the unrestricted lower bound would make it semiperfect, and scaling its divisor representation would make `n` semiperfect. Thus each proper divisor is deficient. [Unrestricted lower bound](TEN.md) If 3 also is missing, the [bound for integers coprime to 42](../erdos470-coprime-to-six/without-seven.md) excludes the case directly. Every retained branch is explicitly named. The final assertion requires the search to reach exactly the named set, and failed arithmetic checks stop the program.
 

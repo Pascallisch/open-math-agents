@@ -1,7 +1,7 @@
 """Exclude repetitions among the six prime factors after 1155, by ordered multiplicity."""
 
 from collections import Counter
-from functools import lru_cache
+from functools import lru_cache, partial
 from math import gcd, isqrt, prod
 from pathlib import Path
 import sys
@@ -32,9 +32,8 @@ def possible(m, sigma, exponents, p):
     return sigma * numerator > 2 * m * denominator
 
 
-def prime_ranges(blocks, m, sigma, count, low, high):
+def remaining_ranges(m, sigma, count, low, high, limits):
     """Remove the interleaving interval for this count of distinct remaining primes."""
-    limits = profile_limits(blocks, m, sigma)
     if limits is None or limits[3] <= 0:
         return [(low, high)]
     cap = limits[3]
@@ -54,15 +53,15 @@ def prime_ranges(blocks, m, sigma, count, low, high):
     return [(v, w) for v, w in ((low, first - 1), (last + 1, high)) if v <= w]
 
 
-def final_power(blocks, m, sigma, exponent, stats):
+def final_power(blocks, m, sigma, exponent, stats, eligible, terminal, divisor_profile=profile):
     deficit = 2 * m - sigma
     last = blocks[-1][0]
     if exponent == 1:
         q = nextprime(last)
         high = (sigma - 1) // deficit
         if q <= high:
-            terminal_check(blocks, m, sigma, None, None, high, m * high,
-                           sigma - deficit * q, stats, eligible_excess)
+            terminal(blocks, m, sigma, None, None, high, m * high,
+                     sigma - deficit * q, stats)
         return
 
     # mp must be deficient, and sigma(p^a)/p^a < p/(p-1).
@@ -72,22 +71,22 @@ def final_power(blocks, m, sigma, exponent, stats):
     n = m * p**exponent
     total_sigma = sigma * sum(p**i for i in range(exponent + 1))
     excess = total_sigma - 2 * n
-    if not eligible_excess(excess) or fang(n, excess):
+    if not eligible(excess) or fang(n, excess):
         return
-    result = profile(blocks)
+    result = divisor_profile(blocks)
     if result is not None:
         margin, gap, _ = result
         total = sigma - m
         if p * gap <= total - 2 * margin + 1 and margin <= excess <= (p + 1) * total - margin:
             stats["scaled final powers"] += 1
             return
-    margin, _, hits = profile(blocks + ((p, exponent),))
+    margin, _, hits = divisor_profile(blocks + ((p, exponent),))
     assert margin < n and excess <= total_sigma - n - margin
     assert excess >= margin or (hits >> excess) & 1
     stats["full final powers"] += 1
 
 
-def final_pair(blocks, m, sigma, low, high, stats):
+def final_pair(blocks, m, sigma, low, high, stats, terminal):
     deficit = 2 * m - sigma
     if high - low < 3000:
         low = nextprime(low - 1)
@@ -97,16 +96,21 @@ def final_pair(blocks, m, sigma, low, high, stats):
     if nextprime(low) > q_max:
         return
     n_max = max(m * sigma * x * (x + 1) // (deficit * x - sigma) for x in (low, high))
-    terminal_check(blocks, m, sigma, low, high, q_max, n_max,
-                   sigma * (high + 1), stats, eligible_excess)
+    terminal(blocks, m, sigma, low, high, q_max, n_max, sigma * (high + 1), stats)
 
 
-def visit(blocks, m, sigma, exponents, stats):
+def ten_factor_profile(blocks, m, sigma, remaining):
+    return profile_limits(blocks, m, sigma)
+
+
+def visit(blocks, m, sigma, exponents, stats, *, profile_for=ten_factor_profile, divisor_profile=profile,
+          eligible=eligible_excess, terminal=partial(terminal_check, eligible_excess=eligible_excess)):
+    """Enumerate complete prime powers with the given exponents in increasing prime order."""
     deficit = 2 * m - sigma
     assert deficit > 0
     count = len(exponents)
     if count == 1:
-        final_power(blocks, m, sigma, exponents[0], stats)
+        final_power(blocks, m, sigma, exponents[0], stats, eligible, terminal, divisor_profile)
         return
 
     low = max(blocks[-1][0] + 1, sigma // deficit + 1)
@@ -116,9 +120,10 @@ def visit(blocks, m, sigma, exponents, stats):
     if low > high or not possible(m, sigma, exponents, low):
         return
 
-    for first, last in prime_ranges(blocks, m, sigma, count, low, high):
+    limits = profile_for(blocks, m, sigma, sum(exponents))
+    for first, last in remaining_ranges(m, sigma, count, low, high, limits):
         if exponents == (1, 1):
-            final_pair(blocks, m, sigma, first, last, stats)
+            final_pair(blocks, m, sigma, first, last, stats, terminal)
             continue
         a = exponents[0]
         p = nextprime(first - 1)
@@ -126,7 +131,8 @@ def visit(blocks, m, sigma, exponents, stats):
             n = m * p**a
             new_sigma = sigma * sum(p**i for i in range(a + 1))
             if new_sigma < 2 * n:
-                visit(blocks + ((p, a),), n, new_sigma, exponents[1:], stats)
+                visit(blocks + ((p, a),), n, new_sigma, exponents[1:], stats,
+                      profile_for=profile_for, divisor_profile=divisor_profile, eligible=eligible, terminal=terminal)
             p = nextprime(p)
 
 

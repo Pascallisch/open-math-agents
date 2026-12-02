@@ -84,7 +84,7 @@ def check_pair(p, q, m, w, residue, modulus, counts):
                 check_roots(p, q, r, s)
 
 
-def verify(lower, upper):
+def verify(lower, upper, pair_solver=check_pair):
     counts = Counter()
     primes = prime_list(upper)
     # q_bound decreases with p. All permitted second primes occur in this list.
@@ -108,7 +108,7 @@ def verify(lower, upper):
         for i in range(len(choices) - 1, -1, -1):
             q = choices[i]
             counts["prime pairs"] += 1
-            check_pair(p, q, m, total*(q + 1), inverse*partial[i] % modulus, modulus, counts)
+            pair_solver(p, q, m, total*(q + 1), inverse*partial[i] % modulus, modulus, counts)
             inverse = inverse*q % modulus
     return counts
 

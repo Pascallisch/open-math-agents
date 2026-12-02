@@ -30,13 +30,13 @@ def eligible_excess(value):
     return value > 0 and value % 2 == 0
 
 
-def profile_limits(blocks, m, sigma, remaining, first):
-    result = profile(blocks)
+def profile_limits(blocks, m, sigma, remaining, first, accept_excess=eligible_excess, divisor_profile=profile):
+    result = divisor_profile(blocks)
     if result is None:
         return None
     margin, gap, hits = result
     common = gcd(2 * m, sigma)
-    if any(eligible_excess(e) and not (hits >> e) & 1 for e in range(common, margin, common)):
+    if any(accept_excess(e) and not (hits >> e) & 1 for e in range(common, margin, common)):
         k = first**(remaining - 1)
         j = (first + 1)**(remaining - 1)
         h = 2 * m * k - sigma * j
@@ -79,10 +79,11 @@ def exceptions(m, sigma, cap, remaining, lower, high, stats):
     return {p for p in candidates if nextprime(p - 1) == p}
 
 
-def terminal(blocks, m, sigma, low, high, q_max, n_max, e_max, stats):
+def terminal(blocks, m, sigma, low, high, q_max, n_max, e_max, stats, accept_excess=eligible_excess,
+             divisor_profile=profile):
     if fang(n_max, e_max):
         return
-    margin, gap, hits = profile(blocks)
+    margin, gap, hits = divisor_profile(blocks)
     width = sigma - m
     q_min = blocks[-1][0] + 1
     if low is not None:
@@ -98,7 +99,7 @@ def terminal(blocks, m, sigma, low, high, q_max, n_max, e_max, stats):
     common = gcd(sigma, 2 * m)
     deficit = 2 * m - sigma
     for excess in range(common, margin, common):
-        if not eligible_excess(excess) or (hits >> excess) & 1:
+        if not accept_excess(excess) or (hits >> excess) & 1:
             continue
         stats["terminal excess equations"] += 1
         if low is None:
@@ -109,8 +110,8 @@ def terminal(blocks, m, sigma, low, high, q_max, n_max, e_max, stats):
                 assert q > q_max or fang(m * p * q, excess)
 
 
-def visit(blocks, m, sigma, remaining, stats, reached):
-    if blocks in RETAINED:
+def visit(blocks, m, sigma, remaining, stats, reached, retained=RETAINED, accept_excess=eligible_excess):
+    if blocks in retained:
         reached.add(blocks)
         return
     deficit = 2 * m - sigma
@@ -127,7 +128,7 @@ def visit(blocks, m, sigma, remaining, stats, reached):
     if sigma * numerator <= 2 * m * denominator:
         return
     cap = 0
-    result = profile_limits(blocks, m, sigma, remaining, first)
+    result = profile_limits(blocks, m, sigma, remaining, first, accept_excess)
     if result is not None:
         margin, gap, width, cap = result
         if (2 * remaining * m * gap <= common * width
@@ -144,13 +145,13 @@ def visit(blocks, m, sigma, remaining, stats, reached):
         q_max = (sigma - 1) // deficit
         if q_max > lower:
             terminal(blocks, m, sigma, None, None, q_max, m * q_max,
-                     sigma - deficit * (lower + 1), stats)
+                     sigma - deficit * (lower + 1), stats, accept_excess)
         return
 
     if remaining == 2:
         p = sigma // deficit + 1
         excess = sigma * (p + 1) - deficit * p*p
-        if p > lower and eligible_excess(excess) and not fang(m * p*p, excess):
+        if p > lower and accept_excess(excess) and not fang(m * p*p, excess):
             margin, gap, hits = profile(blocks)
             assert gap * p <= sigma - m - 2 * margin + 1
             assert excess <= (p + 1) * (sigma - m) - margin
@@ -168,7 +169,7 @@ def visit(blocks, m, sigma, remaining, stats, reached):
         if high - low < 50 and nextprime(low) > q_max:
             return
         n_max = max(m * sigma * x * (x + 1) // (deficit * x - sigma) for x in (low, high))
-        terminal(blocks, m, sigma, low, high, q_max, n_max, sigma * (high + 1), stats)
+        terminal(blocks, m, sigma, low, high, q_max, n_max, sigma * (high + 1), stats, accept_excess)
         return
 
     lower = max(lower, sigma // deficit)
@@ -199,13 +200,14 @@ def visit(blocks, m, sigma, remaining, stats, reached):
             if total >= 2 * enlarged:
                 if exponent == remaining and total > 2 * enlarged:
                     excess = total - 2 * enlarged
-                    if eligible_excess(excess) and not fang(enlarged, excess):
+                    if accept_excess(excess) and not fang(enlarged, excess):
                         margin, _, hits = profile(blocks + ((prime, exponent),))
                         assert excess <= total - enlarged - margin
                         assert excess >= margin or (hits >> excess) & 1
                 break
             if exponent < remaining:
-                visit(blocks + ((prime, exponent),), enlarged, total, remaining - exponent, stats, reached)
+                visit(blocks + ((prime, exponent),), enlarged, total, remaining - exponent,
+                      stats, reached, retained, accept_excess)
 
 
 def verify():

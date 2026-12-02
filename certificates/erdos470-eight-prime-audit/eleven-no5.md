@@ -8,7 +8,7 @@ A 5-free odd weird number with eleven prime factors counted with multiplicity mu
 
 Conversely, **any** u satisfying these conditions produces such an odd weird number. The prime lower bound makes u odd and coprime to 5 and the displayed core. Multiplicativity and the equation give σ(n)−2n=6. An odd n not divisible by 5 has no possible divisors at most 6 besides 1 and 3. Their sum is at most 4, so no subset of proper divisors attains 6. Thus their complementary subsets cannot attain n. The equation remains open. The verifier proves a reduction to this equation, without deciding whether it has a solution.
 
-Subsequent checks force u to be a product of four distinct primes and tighten its least prime to at most 219,983. [Full reduction](ELEVEN.md)
+Subsequent checks force u to be a product of four distinct primes and narrow the range of its least prime. [Full reduction](ELEVEN.md)
 
 As an additional exact filter, u≡4332107 modulo 16588800, obtained from 157u≡−1 modulo 16588800. The interval above concerns only the least prime of u. Its other prime factors may be much larger.
 
