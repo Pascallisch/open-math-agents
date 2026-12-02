@@ -1,0 +1,3 @@
+all 2215 eligible p; matched coprime (p,q) pairs 9143219
+products ('factorizations', 14868) ('divisors', 261078) ('direct_r', 47184879) ('sum_discriminants', 0) ('product_discriminants', 25978028)
+sums ('factorizations', 18783) ('divisors', 334228) ('direct_r', 42856933) ('sum_discriminants', 42810225) ('product_discriminants', 0)

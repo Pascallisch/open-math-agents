@@ -1,5 +1,7 @@
 # The eight-prime excess-six family has at most 50 possible fifth primes
 
+**Subsequent result.** Two independent searches have now excluded all 2,215 possible first tail primes in this family, including the final 50. The computations below are intermediate bounds. [Completed exclusion](COMPLETE.md)
+
 Assume n is odd, σ(n)=2n+6, and n=3ᵃm with a≥2 and m squarefree, coprime to 15, and having exactly eight prime factors. The exponent and prefix certificate forces n=65,058,147·pqrs with 23,371≤p<q<r<s primes, each 1 modulo 6. Every solution of the resulting equation is an odd weird number. The paired searches here leave 50 possibilities for p, with p≤24,697. Every remaining candidate lies between 3.3445×10³⁰ and 10⁵³. The full list is in the archived coverage report. [50 remaining primes](coverage.txt) · [Exponent and prefix proof](../EIGHT.md)
 
 Put A=21,685,120 and B=21,686,049. The four primes must satisfy A(p+1)(q+1)(r+1)(s+1)=Bpqrs+1. The original prefix tests select 2,215 possible p. Earlier paired computations eliminate the 1,500 choices at least 45,000. Their transcripts for these intervals are collected in earlier-bands.txt. The current independent programs eliminate all 665 choices from 24,700 through 44,999. They agree on the count of eligible pairs (p,q) at every p and cover 3,669,176 such pairs.

@@ -1,5 +1,7 @@
 # Excess six with a repeated 3 and eight squarefree cofactor primes
 
+**Subsequent result.** Two independent searches have now excluded all 2,215 possible first tail primes in this family, including the final 50. The computations below are intermediate bounds. [Completed exclusion](four-prime-replay/COMPLETE.md)
+
 Let n=3ᵃm be odd, a≥2, gcd(m,15)=1, and let m have exactly eight distinct prime factors, all to the first power. If σ(n)=2n+6, the following hold.
 
 * **a=6.** The four smallest primes of m are **7, 11, 19 and 61**.

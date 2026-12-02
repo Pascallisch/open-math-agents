@@ -38,13 +38,7 @@ A broader computation excludes n ≤ 10⁴² for all odd n coprime to both 3 and
 
 ## Repeated powers of 3 at excess six
 
-Suppose n = 3ᵃm, where a ≥ 2, m is odd and squarefree, and m is coprime to 15. If σ(n) = 2n + 6, then m must have at least eight distinct prime factors. If there are exactly eight, the first three primes of m must be 7, 11 and 19. Two exact searches allowed arbitrarily large a and n. This branch supplies sufficient conditions for a witness because the proper divisors cannot represent 6. [Proof, searches and transcripts](../erdos470-excess-six/powers/README.md)
-
-In the minimal case of exactly eight squarefree cofactor primes, the exponent is **a=6**, and the initial primes of m are **7, 11, 19 and 61**. Thus n=65,058,147·pqrs for four increasing primes. An exact solution of 21,685,120(p+1)(q+1)(r+1)(s+1) − 21,686,049pqrs = 1 would be an odd weird number. Two searches have reduced the original 2,215 choices to **50 primes** for p, between 23,371 and 24,697 inclusive. Every candidate is between 3.3445 × 10³⁰ and 10⁵³. [List of 50 and paired replays](../erdos470-excess-six/powers/four-prime-replay/README.md) [Four-prime equation, exclusions and replay](../erdos470-excess-six/powers/EIGHT.md)
-
-## Excess eight
-
-An odd solution of σ(n)=2n+8 is weird exactly when 7∤n and 15∤n. Two unrestricted-exponent searches prove that any such number needs **at least eight distinct primes**. A separate exhaustive multiplicity search gives **at least 27 prime factors counted with repetitions**. The unique odd exponent a also satisfies a≡1 modulo 8, and every prime factor of (a+1)/2 is 1 modulo 4. [Arithmetic proof and exact enumerations](../erdos470-excess-eight/README.md)
+Suppose n = 3ᵃm with a ≥ 2, m squarefree and coprime to 15, and σ(n) = 2n + 6. Then **m has at least nine distinct prime factors**. Every positive solution in this family would be odd and weird. For exactly eight cofactor primes, the exponent and first four primes were forced, leaving 2,215 possible first tail primes. Two complete programs agreed at every one of those primes and tested 9,143,219 eligible pairs (p,q). They found zero ways to finish the required factorization. The final two primes were allowed every size consistent with the equation. [Earlier exclusions](../erdos470-excess-six/powers/README.md) · [Forced prefix](../erdos470-excess-six/powers/EIGHT.md) · [Complete proof, ledgers and controls](../erdos470-excess-six/powers/four-prime-replay/COMPLETE.md)
 
 For a squarefree cofactor with exactly nine primes, the first is 7 and the second must be 19 or 23. Four rational inequalities and two incompatibilities between primes prove this without a size or exponent cutoff. [Elementary nine-prime prefix proof](../erdos470-excess-six/powers/NINE.md)
 
