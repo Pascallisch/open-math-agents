@@ -1,0 +1,12 @@
+rational_bound omitting [7] width at most 14 prefixes 30 surplus supports 0
+rational_bound width 15 prefixes 16 compatible limiting-surplus support (11, 13, 17, 19, 23, 31, 41, 47, 53, 71, 73, 83, 97, 107, 127)
+sliding_window omitting [7] width at most 14 prefixes 11 surplus supports 0
+sliding_window width 15 prefixes 16 compatible limiting-surplus support (11, 13, 17, 19, 23, 31, 41, 47, 53, 71, 73, 83, 97, 107, 127)
+rational_bound omitting [11] width at most 19 prefixes 213 surplus supports 0
+rational_bound width 20 prefixes 21 compatible limiting-surplus support (7, 17, 19, 23, 31, 43, 47, 53, 71, 73, 103, 107, 127, 131, 157, 163, 173, 191, 193, 197)
+sliding_window omitting [11] width at most 19 prefixes 17 surplus supports 0
+sliding_window width 20 prefixes 21 compatible limiting-surplus support (7, 17, 19, 23, 31, 43, 47, 53, 71, 73, 103, 107, 127, 131, 157, 163, 173, 191, 193, 197)
+rational_bound omitting [17] width at most 14 prefixes 33 surplus supports 0
+rational_bound width 15 prefixes 16 compatible limiting-surplus support (7, 11, 19, 23, 31, 47, 53, 67, 71, 73, 101, 103, 107, 127, 157)
+sliding_window omitting [17] width at most 14 prefixes 12 surplus supports 0
+sliding_window width 15 prefixes 16 compatible limiting-surplus support (7, 11, 19, 23, 31, 47, 53, 67, 71, 73, 101, 103, 107, 127, 157)

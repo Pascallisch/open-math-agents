@@ -30,6 +30,26 @@ Set A=(5X−1)s, B=8Xm, D=B−A>0. The next prime must exceed A/D whenever anoth
 
 If p₀ is the smallest permissible odd next coordinate, then q≤floor((A(p₀+1)−40)/(Dp₀−A)). Indeed q(p) decreases for p>A/D because AB−40D>0. Consequently T=p+q+1 lies in [2p₀+3, 2qmax+1] and satisfies AT≡40 (mod D). For each T the product (AT−40)/D and the discriminant (T−1)²−4pq recover both primes or exclude them. The implementation chooses between this progression and scanning the next prime, both exact. Every observed potential solution is printed and causes the negative certificate to fail.
 
+## Required small primes and the modulus nine
+
+Let k be the number of primes of m. Every solution with k≤19 has 11|m. Through k≤14 it also has 7|m and 17|m. Since each p|m must be coprime to σ(5ᵃ)=(5ᵃ⁺¹−1)/4, and 5 has multiplicative order 5, 6 and 16 modulo 11, 7 and 17, respectively, this gives the following restrictions.
+
+| Cofactor width | Excluded values of a |
+|---|---|
+| k≤19 | a≡4 (mod 5) |
+| k≤14 | Also a≡5 (mod 6) and a≡15 (mod 16) |
+
+To prove the forced-prime statements, omit one chosen prime from the support search and test the necessary condition 5σ(m)>8m. At a prefix v with divisor sum s, discard a new prime p if p|s, if gcd(v,p+1)>1, or if 25|s(p+1). Each failure persists in every extension, contradicting gcd(m,σ(m))=1 or v₅(σ(m))=1. The first enumeration uses the bound p<8vr/(8v−5s) from the previous section when r primes remain, and the largest possible continuation ratio from the smallest remaining allowed primes. The second enumeration walks the ordered pool of primes compatible with v and bounds each continuation by the product of the first r available ratios (p+1)/p. This window may optimistically include future conflicts. Shifting the window to higher primes decreases every ratio. Appending any admissible prime increases the ratio, so an upper bound with r remaining also applies to any smaller support. Both algorithms immediately retain an already-surplus prefix, regardless of further restrictions. The two computations for k≤19 with 11 omitted terminate at 213 and 17 visited prefixes. Each asserted threshold has an explicitly checked compatible surplus support one step later. Those supports test the numerical gate; only the exact divisor-sum equation would supply an example.
+
+There is also a modulus-nine restriction with no bound on k or a. Write r for the number of primes of m congruent to 2 mod 3. We have n≡1 (mod 3), so r and a have the same parity. If a is odd, both σ(5ᵃ) and σ(m) are multiples of 3 because r≥1. If a is even and r=0, both factors are units modulo 3, contradicting 3|σ(n)=2(n+5). Thus even a implies r≥2, again giving 9|σ(n). Consequently n≡4 (mod 9) in all cases. For k≥3 the earlier valuation bound v₂(σ(m))≥k+1 also gives n≡−5 (mod 9·2ᵏ).
+
+Run `python3 -IB required_primes.py` for both omission proofs and the three positive limiting-abundancy controls. The transcript is `required-primes.txt`. `RepeatedFive.lean` proves the reduced divisor-sum equation, shifted-cofactor divisibility, final-prime factor identity and final-pair sum identity in the Lean standard library. The arithmetic file compiled with Lean 4.33.1 with warnings treated as errors and passed the separate kernel executable. `formal-results.txt` gives the exact version and axioms.
+
+```sh
+lean -DwarningAsError=true -o RepeatedFive.olean RepeatedFive.lean
+LEAN_PATH=. leanchecker RepeatedFive
+```
+
 ## Results and controls
 
 At ten prime factors just one admissible support has 5s>8m, namely (7,11,17,19,23,31,47,53,71,73). Here m=228,948,453,198,619 and s=366,550,796,206,080. The division for X has quotient 314 and remainder 315,187,591,448. At eleven factors the search visits 119 prefixes and 58 completed supports with 5s>8m. The only saturated proper prefix is the ten-prime tuple and allows X=25 or 125. At thirteen factors it visits 769,724 prefixes, including 740,897 completed supports with 5s>8m; the largest derived prime bound is 428,131,783. The long final ranges use the factor identity. No solution is found.

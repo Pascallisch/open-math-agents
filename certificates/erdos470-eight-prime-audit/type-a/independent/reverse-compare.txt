@@ -1,0 +1,5 @@
+LC_ALL=C sort of both complete two-column decimal (R,gcd) text files
+Original positive gcd records: 15583
+Independent reverse positive gcd records: 15583
+Byte-by-byte comparison with cmp: exit 0
+SHA-256 of both sorted files: 41cca1b4015e6bac97106b31a4d251149998f1979e1686090dbcfd61d45ab449
