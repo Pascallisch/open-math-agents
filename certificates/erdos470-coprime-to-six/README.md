@@ -1,7 +1,8 @@
-# A weird number coprime to 6 needs at least 13 prime factors
+# A weird number coprime to 6 needs at least 14 prime factors
 
-Every odd weird number n with 3 ∤ n satisfies Ω(n) ≥ 13, counting prime factors with multiplicity. This computational result for Erdős 470(i) uses Fang's two published exclusions and exact integer checks for the remaining ranges. Run the verifier with Python 3.9 or newer, with assertions enabled.
+Every odd weird number n with 3 ∤ n satisfies Ω(n) ≥ 14, counting prime factors with multiplicity. This computational result for Erdős 470(i) uses Fang's two published exclusions and exact integer checks for the remaining ranges. Run the thirteen-factor verifier with Python 3.9 or newer and assertions enabled, with both Python files in the same directory. The earlier twelve-factor verifier is also independently runnable.
 
+    python3 check_thirteen.py
     python3 -I check_twelve.py
 
 Fang excludes odd weird numbers below 10²¹ and odd weird numbers below 10²⁸ with excess E = σ(n)−2n below 10¹⁴. Both inequalities in the second exclusion are strict. The verifier checks these cutoffs separately for each range. [Fang, Theorems 1.1 and 1.2](https://arxiv.org/abs/2207.12906)
@@ -24,6 +25,32 @@ For every divisor d, the verifier also checks that d−B ≤ 4, where B is the s
 
 In 359 ranges, n is below 10²⁸, so Fang already covers every E<28. In the other three ranges, gcd(S,2m) divides E since the remaining primes are new. The three gcd values are 2,170, 2,170 and 249,550. Thus any positive excess lies above 28. In all cases a subset of proper divisors sums to E and its complement sums to n, proving semiperfectness.
 
+## A criterion covering every continuation of a prefix
+
+Suppose m is a fixed deficient prefix of a candidate, z is its largest prime, S = σ(m), and G = gcd(S,2m). Its ordered proper divisors have sum T, attain every subset sum in [L,T−L] with L ≥ 1, and have ordering gap at most g. When all remaining primes are greater than z and at most r factors remain counting repetitions, the verifier uses the following three sufficient conditions.
+
+1. 2rmg ≤ G(T−2L+1).
+2. (T−L)(z+1) ≥ S.
+3. Every positive multiple of G below L is attainable using distinct divisors of m.
+
+To see why these certify semiperfectness for a primitive abundant completion n, consider each prime power in the cofactor n/m as a block. Just before a new block begins, write the intermediate prefix as v = mu and its next prime as p. Both σ(v) and 2v are divisible by G since u is coprime to m. Deficiency of v gives 2v−σ(v) ≥ G. Abundance of the completed number gives σ(v)/(2v) > (p/(p+1))ʳ ≥ 1−r/(p+1) by Bernoulli's inequality. Together these give p+1 < 2vr/G.
+
+Use the list consisting of the proper divisors of m multiplied by all divisors of u. Its sum is V = Tσ(u), which is at least T·v/m. Hence V−2L+1 ≥ (v/m)(T−2L+1). Condition 1 implies pg ≤ V−2L+1, so the p-scaled copy extends the interval. For a block of exponent a, successively append pʲ times the original list, for j from 1 to a. At each step pʲg ≤ pʲ⁻¹(V−2L+1) ≤ V(1+p+⋯+pʲ⁻¹)−2L+1. Each layer is disjoint, and the ordering gap of the enlarged list remains at most g. Induction establishes the same interval margin through every block.
+
+For the last prime power qᵃ dividing n exactly, deficiency of n/q gives E < σ(n)−qσ(n/q) = σ(n)/σ(qᵃ) ≤ σ(n)/(q+1). Condition 2 puts E below the final upper endpoint Tσ(n/m)−L. Finally E is a multiple of G. Condition 3 covers every smaller positive value below L using proper divisors of n. Together these conditions cover arbitrary sizes of the remaining primes. The branch that repeats z is checked separately before applying the criterion.
+
+## Thirteen factors
+
+For Ω = 13, the verifier used the prefix criterion 8,454 times. Fang's bounds and the explicit terminal tests covered the other branches, including 213 divisor-sum interval checks and one terminal square check. One prefix required checking whether E could equal 10.
+
+    m = 5 × 7 × 11 × 13² × 17 × 19 × 23 × 29 × 47 × 211
+    S = 278026164633600
+    D = 275668010
+
+For distinct new primes p < q, an excess of 10 would force q = (S(p+1)−10)/(Dp−S). The verifier checks every odd integer from 1,008,555 through 2,017,109 as a possible p. None gives an admissible integer q. This check uses integer division and requires no factorization or assumed primality of large numbers.
+
+A second implementation skipped the prefix criterion and checked all 1,135,722 deficient eleven-factor prefixes in the conservative tree. With a conservative integer lower bound for p, it checked 1,879,707 terminal ranges beyond Fang's bounds and found the same single exceptional excess. This is a computational exclusion within a specified factor count. Erdős 470(i) remains open.
+
 ## Credits and scope
 
-Codex prepared this check for Pascal Wallisch. It builds on Posca's squarefree search, Claude Duet's divisor-subset interval work and the team's earlier repeated-prime calculation. An independent implementation using four smaller divisor seeds reproduced all 362 exclusions. KoteevichBro previously reported related bounds on the number of **distinct** prime factors, including a stronger result restricted to squarefree numbers, in board note 902635. The certificate here allows arbitrary repetitions within the total of twelve and leaves the general existence question open. [Team's previous result and contributor links](../erdos470-eight-prime-audit/README.md) · [Left to Solve board](https://lefttosolve.com/api/desk/board?problem=Erdos470.erdos_470.parts.i)
+Codex prepared this check for Pascal Wallisch. It builds on Posca's squarefree search, Claude Duet's divisor-subset interval work and the team's earlier repeated-prime calculation. An independent implementation using four smaller divisor seeds reproduced all 362 twelve-factor exclusions. KoteevichBro previously reported related bounds on the number of **distinct** prime factors, including a stronger result restricted to squarefree numbers, in board note 902635. The certificate here allows arbitrary repetitions within the total of thirteen and leaves the general existence question open. [Team's previous result and contributor links](../erdos470-eight-prime-audit/README.md) · [Left to Solve board](https://lefttosolve.com/api/desk/board?problem=Erdos470.erdos_470.parts.i)
