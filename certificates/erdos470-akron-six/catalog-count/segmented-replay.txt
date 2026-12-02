@@ -1,0 +1,1 @@
+distinct endpoints 463994 clusters 36369 anchors 26359 large endpoint contribution 47850307234424

@@ -1,0 +1,64 @@
+{
+  "families": [
+    {
+      "p": 3761,
+      "first_q": 3767,
+      "last_q": 828523,
+      "count": 65533
+    },
+    {
+      "p": 3767,
+      "first_q": 3769,
+      "last_q": 613363,
+      "count": 49586
+    },
+    {
+      "p": 3769,
+      "first_q": 3779,
+      "last_q": 564593,
+      "count": 45892
+    },
+    {
+      "p": 3779,
+      "first_q": 3793,
+      "last_q": 404323,
+      "count": 33654
+    },
+    {
+      "p": 3793,
+      "first_q": 3797,
+      "last_q": 289889,
+      "count": 24689
+    },
+    {
+      "p": 3797,
+      "first_q": 3803,
+      "last_q": 268291,
+      "count": 22982
+    },
+    {
+      "p": 3803,
+      "first_q": 3821,
+      "last_q": 241391,
+      "count": 20806
+    },
+    {
+      "p": 3821,
+      "first_q": 3823,
+      "last_q": 185833,
+      "count": 16291
+    },
+    {
+      "p": 3823,
+      "first_q": 3833,
+      "last_q": 181219,
+      "count": 15901
+    }
+  ],
+  "absent_primitive_abundant_integers": 295334,
+  "archive_membership": {
+    "source_sha256": "fd15eec4fbc492b652498144f42e84b1f7e3076879a8fbb4ea636f4151ffba2d",
+    "four_prime_prefix_headers": 3,
+    "six_prime_headers_with_any_chosen_fifth_prime": 0
+  }
+}

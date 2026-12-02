@@ -1,0 +1,58 @@
+{
+  "lines": 419611540,
+  "certificate_nodes": 72917959,
+  "totals": {
+    "3": {
+      "headers": 3,
+      "interval headers": 0,
+      "exponent rows": 8,
+      "pooled groups": 8,
+      "certified rows": 8,
+      "explicit subsets": 0,
+      "rejected groups": 0,
+      "expanded through five": 8,
+      "ordered through five": 8,
+      "clipped rows": 0,
+      "empty rows": 0
+    },
+    "4": {
+      "headers": 112,
+      "interval headers": 21,
+      "exponent rows": 420,
+      "pooled groups": 305,
+      "certified rows": 420,
+      "explicit subsets": 0,
+      "rejected groups": 0,
+      "expanded through five": 576,
+      "ordered through five": 576,
+      "clipped rows": 0,
+      "empty rows": 0
+    },
+    "5": {
+      "headers": 16275,
+      "interval headers": 6589,
+      "exponent rows": 72020,
+      "pooled groups": 31620,
+      "certified rows": 72020,
+      "explicit subsets": 0,
+      "rejected groups": 0,
+      "expanded through five": 3913172,
+      "ordered through five": 3913172,
+      "clipped rows": 0,
+      "empty rows": 0
+    },
+    "6": {
+      "headers": 52778354,
+      "interval headers": 32179868,
+      "exponent rows": 228968379,
+      "pooled groups": 72886026,
+      "certified rows": 228968379,
+      "explicit subsets": 0,
+      "rejected groups": 0,
+      "expanded through five": 0,
+      "ordered through five": 0,
+      "clipped rows": 85,
+      "empty rows": 0
+    }
+  }
+}

@@ -1,0 +1,9 @@
+distinct terms 463994 remaining 463994
+k 3 encoded row and prime pairs 8
+k 4 encoded row and prime pairs 576
+k 5 encoded row and prime pairs 3913172
+k 6 encoded row and prime pairs 59687996401168
+k 3 distinct factorizations after merging matching exponent rows 8
+k 4 distinct factorizations after merging matching exponent rows 576
+k 5 distinct factorizations after merging matching exponent rows 3913172
+k 6 distinct factorizations after merging matching exponent rows 59687996121779

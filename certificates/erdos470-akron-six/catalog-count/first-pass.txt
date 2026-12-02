@@ -1,0 +1,9 @@
+k 3 rows 8 low contribution 8 fixed headers 3
+k 4 rows 420 low contribution 576 fixed headers 91
+k 5 rows 72020 low contribution 3913172 fixed headers 9686
+k 6 rows 228968379 low contribution 11837689166744 fixed headers 20598486
+k 13 rows 8 low contribution 8 unique union of same exponent vectors
+k 14 rows 420 low contribution 576 unique union of same exponent vectors
+k 15 rows 72020 low contribution 3913172 unique union of same exponent vectors
+k 16 rows 228968379 low contribution 11837688887355 unique union of same exponent vectors
+maximum endpoint 118319248023089 nonprime explicit headers 0 large terms before cancellation 927988 unordered prefix runs 0 overlapping headers 359 repeated exponent rows 0 nonprime or unsorted basis 0
