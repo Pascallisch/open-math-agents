@@ -1,0 +1,24 @@
+Python 3.12.14
+SymPy 1.14.0
+
+$ python verify_prime_extensions.py --method reachable
+method: reachable
+seeds: 217
+distinct cores with a nonempty integer interval: 22848
+odd factor/core pairs in domain: 4319279344143458968129119996133054797627
+subset-sum intervals before projecting to final factors: 191657
+uncovered odd factor/core pairs (including composites): 0
+largest product endpoint (before primality): 15096571397688663233035627928553566569777620974668233888151482499482530556554307282375
+seed and prefix primes at that endpoint: 541125 347 4441 941429 21189621923 18291644732441947019
+ordered domain SHA-256: 42f680a137dff96f8611b2213ec5b48a731b5f172b5074b7d7ac15bf9fbd4ac7
+
+$ python verify_prime_extensions.py --method forbidden
+method: forbidden
+seeds: 217
+distinct cores with a nonempty integer interval: 22848
+odd factor/core pairs in domain: 4319279344143458968129119996133054797627
+subset-sum intervals before projecting to final factors: 191657
+uncovered odd factor/core pairs (including composites): 0
+largest product endpoint (before primality): 15096571397688663233035627928553566569777620974668233888151482499482530556554307282375
+seed and prefix primes at that endpoint: 541125 347 4441 941429 21189621923 18291644732441947019
+ordered domain SHA-256: 42f680a137dff96f8611b2213ec5b48a731b5f172b5074b7d7ac15bf9fbd4ac7
