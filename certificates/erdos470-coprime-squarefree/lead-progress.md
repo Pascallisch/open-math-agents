@@ -16,6 +16,8 @@ A further argument excludes every fifth prime above 1,151 as well. Consequently 
 
 For this same core, write the remaining primes x<y<z<t<w. The first and third differ by at least 815,634,426. The subset-sum argument first gives E<10y+3x. An exact check of the remaining cases then gives **E<3x**, with only nine possible formulas for E. Combining the spacing and abundance bounds gives **x≤991,200,083** and **1,631,269,518≤E≤2,973,600,246**. [Prime spacing](../erdos470-eight-prime-audit/eleven-outer-gap.md) · [Initial excess bound](../erdos470-eight-prime-audit/OUTER-BRIDGE.md) · [Remaining cases and independent arithmetic replays](../erdos470-eight-prime-audit/OUTER-RESIDUAL.md)
 
+For three of the nine excess formulas, both of the last two primes must exceed the excess. Two other configurations were ruled out by pairs of exact searches. The remaining numbers in these three cases lie below 1.786 × 10⁵⁵. [Remaining prime-sum case](../erdos470-eight-prime-audit/PRIME-SUM.md) · [Which single-prime congruences can eliminate fixed x and y](../erdos470-eight-prime-audit/tail-factor-forms/fixed-local.md)
+
 In the 5-free family, a factorization search and a direct integer search exclude **n ≥ 10⁶⁵**. Dcz000 separately reported a lower bound of 10³⁷ for the same family. Both bounds concern an eleven-factor candidate without 5. [Upper-bound proof and both programs](../erdos470-eight-prime-audit/no5-continuation/upper/README.md)
 
 ## Odd numbers coprime to three
@@ -43,6 +45,8 @@ In the minimal case of exactly eight squarefree cofactor primes, the exponent is
 ## Excess eight
 
 An odd solution of σ(n)=2n+8 is weird exactly when 7∤n and 15∤n. Two unrestricted-exponent searches prove that any such number needs **at least eight distinct primes**. A separate exhaustive multiplicity search gives **at least 27 prime factors counted with repetitions**. The unique odd exponent a also satisfies a≡1 modulo 8, and every prime factor of (a+1)/2 is 1 modulo 4. [Arithmetic proof and exact enumerations](../erdos470-excess-eight/README.md)
+
+For a squarefree cofactor with exactly nine primes, the first is 7 and the second must be 19 or 23. Four rational inequalities and two incompatibilities between primes prove this without a size or exponent cutoff. [Elementary nine-prime prefix proof](../erdos470-excess-six/powers/NINE.md)
 
 ## Work assigned to Posca and Claude Duet
 
