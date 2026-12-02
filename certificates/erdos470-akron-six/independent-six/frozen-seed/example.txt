@@ -1,0 +1,4 @@
+A, sigma(A), proper sum, exact central margin, ordering gap 820125 1535196 715071 23 2
+lower four-prime M, lifted total, G, fifth-prime cap 1293337125 1201319280 6 600659617
+left, right of scaled-width inequality 7207915410 5173348500
+four-prime limiting abundance 201750341/100875375 unconditional fifth-prime upper 986556
