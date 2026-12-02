@@ -1,0 +1,1 @@
+Threshold 10000000000000000000000000000000000000000000000000000000 counts {'intervals': 935, 'integers': 8632708, 'pairs': 177948, 'factorizations': 9, 'divisors': 146} ordered odd completions 0

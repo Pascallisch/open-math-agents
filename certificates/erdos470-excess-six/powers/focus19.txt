@@ -1,0 +1,103 @@
+X upper bound 1776814058361362500185511782808578238709772 a at most 88
+excluded a 2
+excluded a 3
+excluded a 4
+excluded a 5
+excluded a 7
+excluded a 8
+excluded a 9
+excluded a 10
+excluded a 11
+excluded a 12
+excluded a 13
+excluded a 14
+excluded a 15
+excluded a 16
+excluded a 17
+excluded a 18
+excluded a 19
+excluded a 20
+excluded a 21
+excluded a 22
+excluded a 23
+excluded a 24
+excluded a 25
+excluded a 26
+excluded a 27
+excluded a 28
+excluded a 29
+excluded a 30
+excluded a 31
+excluded a 32
+excluded a 33
+excluded a 34
+excluded a 35
+excluded a 36
+excluded a 37
+excluded a 38
+excluded a 39
+excluded a 40
+excluded a 41
+excluded a 42
+excluded a 43
+excluded a 44
+excluded a 45
+excluded a 46
+excluded a 47
+excluded a 48
+excluded a 49
+excluded a 50
+excluded a 51
+excluded a 52
+excluded a 53
+excluded a 54
+excluded a 55
+excluded a 56
+excluded a 57
+excluded a 58
+excluded a 59
+excluded a 60
+excluded a 61
+excluded a 62
+excluded a 63
+excluded a 64
+excluded a 65
+excluded a 66
+excluded a 67
+excluded a 68
+excluded a 69
+excluded a 70
+excluded a 71
+excluded a 72
+excluded a 73
+excluded a 74
+excluded a 75
+excluded a 76
+excluded a 77
+excluded a 78
+excluded a 79
+excluded a 80
+excluded a 81
+excluded a 82
+excluded a 83
+excluded a 84
+excluded a 85
+excluded a 86
+excluded a 87
+excluded a 88
+excluded fourth prime 67
+excluded fourth prime 73
+excluded fourth prime 79
+excluded fourth prime 103
+excluded fourth prime 127
+excluded fourth prime 157
+excluded fourth prime 163
+excluded fourth prime 193
+excluded fourth prime 199
+excluded fourth prime 211
+excluded fourth prime 229
+excluded fourth prime 271
+excluded fourth prime 277
+excluded fourth prime 283
+must have a=6 and cofactor prefix 7,11,19,61; 2215 possible next primes between 23371 93319
+sum-method integral endpoints 0 alternate direct, sum and product checks 615117 0 408545

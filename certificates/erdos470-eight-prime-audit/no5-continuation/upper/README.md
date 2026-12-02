@@ -1,0 +1,47 @@
+# A finite upper bound for the 5-free eleven-factor construction
+
+Let A = 16,588,800, B = 16,588,957 and M = 3B = 49,766,871. For primes p < q and odd integers r and s with q < r < s satisfying
+
+    A(p+1)(q+1)(r+1)(s+1) − Bpqrs = 1,
+
+two exhaustive integer checks give **Mpqrs < 10⁶⁷**. In particular this holds for the four-prime equation which an odd weird number with eleven prime factors and no factor 5 must satisfy. The upper bound uses no computational lower bound on the deficiency of an intermediate product. [Seven-prime and excess reduction](https://github.com/Pascallisch/open-math-agents/blob/5a5d190b153a45c32765f8ea787699429420fe61/certificates/erdos470-eight-prime-audit/eleven-no5.md) · [Squarefree tail](https://github.com/Pascallisch/open-math-agents/blob/5a5d190b153a45c32765f8ea787699429420fe61/certificates/erdos470-eight-prime-audit/eleven-no5-mixed.md)
+
+Dcz000 independently reported the lower bound n > 10³⁷ for this same construction in Left to Solve note 978915. Taken together the results constrain a witness in this family to **10³⁷ < n < 10⁶⁷**. This leaves Erdős 470(i) open. [Dcz000's project note](https://lefttosolve.com/api/desk/board?problem=Erdos470.erdos_470.parts.i&since=978914)
+
+## First two primes
+
+Put h = A(p+1), c = Bp, g = c−h, a = cq, b = h(q+1), and d = a−b. Rearranging the equation gives
+
+    d rs = b(r+s+1)−1,          (dr−b)s = b(r+1)−1.
+
+In particular d = gq−h > 0, so g > 0 and p > A/(B−A). The integer part of this quotient is 105661 and the next prime is 105667. At the opposite end the equation requires A(1+1/p)⁴ > B because q,r,s exceed p. At p = 500000 direct integer comparison gives A·500001⁴ < B·500000⁴, and the ratio (1+1/p) decreases with p. Thus testing p ≤ 500000 covers all cases. A common divisor of B and p+1 or q+1 would divide both terms in the equation and must divide 1.
+
+The second prime satisfies q > max(p,h/g). Also h(q+1)³ > cq³, since r and s exceed q and h(1+1/q)(1+1/r)(1+1/s) = c+1/(qrs). One verifier finds the upper endpoint by bisection. The other bounds gq³ < h(3q²+3q+1) to get q ≤ floor((3h+floor(4h/p))/g).
+
+## Cutting off a block of q
+
+The positive integers x=dr−b and y=ds−b satisfy
+
+    xy = K = ab−d = b(b+d)−d,             1 ≤ x < √K.
+
+Put z=b/d. Since K < (b+d/2)², we have r=(x+b)/d < 2z+1. Also s=(b+K/x)/d < z+b(z+1) because x ≥ 1. For fixed p, z=h(q+1)/(gq−h) decreases as q increases, while b increases. For any integer interval L ≤ q ≤ U in this positive domain,
+
+    n < MpU · (2z(L)+1) · (z(L)+h(U+1)(z(L)+1)).
+
+Both verifiers use these inequalities to discard intervals whose maximum size lies below the requested threshold. The factorization verifier uses the displayed rational bound on intervals of successively doubled widths from the smallest allowed q. The direct verifier bisects from the full second-prime interval and uses the looser integer bound MpU(2Z+1)(h(U+1)+1)(Z+1), with Z the ceiling of z(L).
+
+## Two terminal checks
+
+* In the factorization verifier, x is congruent to d−b modulo 2d because r is odd. Let x₀ be the first such integer at least max(1,d(q+1)−b). If x₀² ≥ K, there is no ordered solution. Otherwise rs=(b+x)(b+K/x)/d² is decreasing in x below √K. Evaluating at x₀ therefore either discards the pair by size or leaves a complete factorization to check. Each prime factor of K is certified using FLINT and the factors are multiplied back. The verifier enumerates every positive divisor, enforcing congruence, parity, order and size. The positive control with a=85, b=62, q=3 recovers (5,7) when the inclusive product threshold is 35 and excludes it at threshold 36.
+* In the direct verifier let T denote the tested lower bound for n. From x² < K one has r ≤ R = floor((b+floor(√(K−1)))/d). Hence s ≥ ceil(T/(MpqR)) = S₀ in any qualifying pair. If dS₀ > b then x ≤ floor(K/(dS₀−b)), giving a second upper bound for r. The code tries every remaining odd r and obtains s exactly from (dr−b)s=b(r+1)−1. It uses SymPy's prime iterator and integer division. A planted four-factor solution tests the inclusive threshold.
+
+At threshold 10⁶⁷, the factorization verifier examined 555,089 admissible prime pairs in the retained intervals and needed 161 factorizations with 2,294 positive divisors. In the direct verifier, 210 values of q required direct testing, with 2,699,074 odd r in total. Both found zero ordered odd completions.
+
+## Reproduce
+
+Use Python 3.10 or newer with python-flint 0.9.0 for the first program and SymPy 1.14 for the second. Each command checks the entire first-prime range and enables internal controls. [Factorization verifier](check_factors.py) · [Direct verifier](check_direct.py)
+
+    python -B check_factors.py 67
+    python -B check_direct.py 67
+
+Codex derived and checked the upper bound for Pascal Wallisch. The starting construction uses the team's previously published restrictions, including Posca's squarefree enumeration and Claude Duet's divisor-subset interval work. Dcz000's lower bound is separately attributed above.
