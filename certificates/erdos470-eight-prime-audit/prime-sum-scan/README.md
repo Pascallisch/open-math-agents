@@ -26,6 +26,7 @@ To check each remaining lift R=R₀+jN, use the factors y+1 and z+1 of σ(n). Se
 For long progressions of j the first congruence is solved as a linear congruence; shorter ones are checked by modular addition. For every R passing both tests the wrapper finally computes w+t=(D R+E)/σ(Mxyz)−1 with D=2Mxyz−σ(Mxyz), checks exact divisibility, takes the discriminant, enforces ordering and verifies primality. Each complete receipt records its inclusive x range and source digest. A C++ result is saved only after this last verification.
 
     python3 -IB verify_bounds.py
+    python3 -IB verify_first_rejection.py
     g++ -std=c++17 -O3 b_fixed_modulus.cpp -lgmpxx -lgmp -o /tmp/outer-b
     /tmp/outer-b 840000000 840000999
     python3 -IB maintain_b_central.py /tmp/outer-b-checkpoints --low 840000000 --high 840024999
@@ -46,6 +47,10 @@ The table below describes a frozen set of locally completed 25,000-wide receipts
 | 861,825,000 to 864,322,822 |
 
 The snapshot comprises 112 receipts and 6,265,139,031 prime triples. Of 1,670,842,499 projected rows, 3,745 products passed the first successor congruence and 0 passed the second. The open central interval at this snapshot was [840,300,000, 861,824,999]. Each reported interval can be replayed with the same two C++ sources. [Frozen receipt summary](local-snapshot.json) · [Overlap verification](overlap.txt)
+
+## A rejected product in the next interval
+
+The interval 840,300,000≤x≤840,324,999 produced one product passing both successor congruences. It has (x,y,z)=(840,322,051,861,596,027,1,701,918,079), E=2,517,552,510 and R=6,569,041,610,689,900,261. The final identity would require the sum of the two remaining primes to be 9,898,710,773,774,333,393,157,373 / 2,036,619,246,818,592 in lowest terms. This excludes the product by integrality. Its squared required sum is also strictly less than 4R, contrary to the arithmetic-geometric mean inequality. This check was completed after the frozen central snapshot above. [Standalone arithmetic replay](verify_first_rejection.py)
 
 ## Central-range checkpoints
 
