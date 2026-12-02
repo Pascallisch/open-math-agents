@@ -1,0 +1,2 @@
+k=5 prefixes_with_3_primes=1 even=0
+this run: sumG=25 maxG=7 cores=5 ucand=0 primeq=0 rescued=0 weird=0 flagged=0 bitset=8 apext=0 fallback=0 verified=0 maxH=2305

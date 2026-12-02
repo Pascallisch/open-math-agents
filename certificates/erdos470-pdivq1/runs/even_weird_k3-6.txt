@@ -1,0 +1,4 @@
+WEIRD primes=2,5,7 S_core=18 D_core=2 E=4
+WEIRD primes=2,5,11,53 S_core=216 D_core=4 E=4
+WEIRD primes=2,5,13,31 S_core=252 D_core=8 E=4
+WEIRD primes=2,5,11,59,647 S_core=12960 D_core=20 E=20

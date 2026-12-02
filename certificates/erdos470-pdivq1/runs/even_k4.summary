@@ -1,0 +1,2 @@
+k=4 prefixes_with_2_primes=2 even=1
+this run: sumG=106 maxG=26 cores=6 ucand=7 primeq=5 rescued=3 weird=2 flagged=0 bitset=4 apext=6 fallback=0 verified=6 maxH=181

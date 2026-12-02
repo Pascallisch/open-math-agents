@@ -1,0 +1,3 @@
+--only: 1930 prefixes selected
+k=8 prefixes_with_6_primes=43763 even=0
+this run: sumG=729891 maxG=13 cores=82239 ucand=5468 primeq=1491 rescued=1491 weird=0 flagged=0 bitset=7720 apext=84169 fallback=1930 verified=0 maxH=4168961740801

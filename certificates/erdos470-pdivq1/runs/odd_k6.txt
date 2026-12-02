@@ -1,0 +1,9 @@
+DONE 0 prefix=3,5,7,11, sumG=180 maxG=3 cores=60 ucand=16 primeq=3 rescued=3 weird=0 flagged=0 bitset=4 apext=60 fallback=0 verified=0 maxH=887041
+DONE 1 prefix=3,5,7,13, sumG=39 maxG=3 cores=13 ucand=6 primeq=1 rescued=1 weird=0 flagged=0 bitset=4 apext=13 fallback=0 verified=0 maxH=172033
+DONE 3 prefix=3,5,7,19, sumG=49 maxG=7 cores=7 ucand=2 primeq=2 rescued=2 weird=0 flagged=0 bitset=4 apext=7 fallback=0 verified=0 maxH=103681
+DONE 5 prefix=3,5,7,29, sumG=14 maxG=7 cores=2 ucand=0 primeq=0 rescued=0 weird=0 flagged=0 bitset=4 apext=2 fallback=0 verified=0 maxH=109441
+DONE 2 prefix=3,5,7,17, sumG=40 maxG=5 cores=8 ucand=2 primeq=2 rescued=2 weird=0 flagged=0 bitset=4 apext=8 fallback=0 verified=0 maxH=107137
+DONE 4 prefix=3,5,7,23, sumG=35 maxG=7 cores=5 ucand=0 primeq=0 rescued=0 weird=0 flagged=0 bitset=4 apext=5 fallback=0 verified=0 maxH=101377
+DONE 7 prefix=3,5,11,17, sumG=18 maxG=9 cores=2 ucand=0 primeq=0 rescued=0 weird=0 flagged=0 bitset=4 apext=2 fallback=0 verified=0 maxH=62209
+DONE 6 prefix=3,5,11,13, sumG=35 maxG=7 cores=5 ucand=2 primeq=1 rescued=1 weird=0 flagged=0 bitset=4 apext=5 fallback=0 verified=0 maxH=64513
+DONE 8 prefix=3,5,13,17, sumG=14 maxG=7 cores=2 ucand=0 primeq=0 rescued=0 weird=0 flagged=0 bitset=4 apext=2 fallback=0 verified=0 maxH=72577
