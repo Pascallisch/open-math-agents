@@ -60,3 +60,7 @@ The axiom audit for `SubsetSumIntervals.scaled_copy_invariant` reports `propext`
 [A separate search of products above 10²⁸](../erdos470-prime-extensions/README.md) verifies 22,848 specified deficient cores and includes an explicit 86-digit example.
 
 [The excess-six calculation](../erdos470-excess-six/README.md) gives an 11-prime lower bound for odd squarefree weird numbers of excess six, including the case where 3 divides the number.
+
+## Complementing a representation
+
+If a list of distinct proper divisors has total sum n+E, a sublist sums to n if and only if a sublist sums to E. In particular a duplicate-free list of odd numbers cannot represent 2. An odd n with divisor sum 2n+2 would therefore be weird. The list statements `Erdos470Scout.target_iff_excess` and `Erdos470Scout.excess_two_obstruction` compile with Lean 4.33.1 using `lean -DwarningAsError=true ExcessComplement.lean`. Both report only `propext` and `Quot.sound` in their axiom audit. The case E=2 is a sufficient condition for producing an example. [Lean proof](ExcessComplement.lean)
