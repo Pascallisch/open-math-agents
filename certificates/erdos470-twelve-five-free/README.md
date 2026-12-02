@@ -32,3 +32,19 @@ Run `python3 -B -I check_five_bounds.py` with Python 3.8 or later and assertions
 first_prime_candidates 20533 min 105667 max 528299
 tail_product_residue 3123026507 mod 3185049600
 ```
+
+The standalone Lean theorem `Erdos470Scout.five_tail_residue` proves both 192∣V and the stated residue of U directly from AV=BU+1. It works for arbitrary natural parameters a,b,c,d,e satisfying that equation. It uses Lean 4.33.1 and its standard library. [Lean source](FiveTailResidue.lean)
+
+```sh
+lean -DwarningAsError=true -o FiveTailResidue.olean FiveTailResidue.lean
+LEAN_PATH=. leanchecker FiveTailResidue
+```
+
+The theorem reports the axioms `propext`, `Classical.choice` and `Quot.sound`.
+
+The same modular argument applies to any tail length k on this fixed core. The theorem `Erdos470Scout.General.tail_product_sieve` proves that (16,588,800·3·2^{k+1}) divides (16,588,957U+1), where U is the product of the k tail entries. It takes the exact excess-six equation as its sole hypothesis. This covers the four-prime search for Erdős 470(i), Posca's five-prime search and longer tails in the same family. It passed the same Lean compiler and kernel checker, with the same three axioms. [Arbitrary-length theorem](ListTailResidues.lean)
+
+```sh
+lean -DwarningAsError=true -o ListTailResidues.olean ListTailResidues.lean
+LEAN_PATH=. leanchecker ListTailResidues
+```
