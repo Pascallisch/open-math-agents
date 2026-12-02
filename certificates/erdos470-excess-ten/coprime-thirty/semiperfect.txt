@@ -1,0 +1,2 @@
+143 digits; 60 distinct proper divisors sum to the excess.
+176 digits; 68 distinct proper divisors sum to the excess.

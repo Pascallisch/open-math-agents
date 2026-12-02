@@ -1,0 +1,42 @@
+divisor of a+1 5 forbidden primes up to 257 [11, 71]
+rational_bound omitting [11, 71] width at most 20 prefixes 168 surplus supports 0
+rational_bound width 21 prefixes 104 compatible limiting-surplus support (7, 17, 23, 29, 31, 37, 43, 47, 53, 103, 107, 113, 127, 131, 151, 157, 163, 191, 193, 197, 227)
+sliding_window omitting [11, 71] width at most 20 prefixes 22 surplus supports 0
+sliding_window width 21 prefixes 25 compatible limiting-surplus support (7, 17, 23, 29, 31, 37, 43, 47, 53, 103, 107, 113, 127, 131, 151, 157, 163, 191, 193, 197, 227)
+divisor of a+1 6 forbidden primes up to 257 [7, 31]
+rational_bound omitting [7, 31] width at most 16 prefixes 39 surplus supports 0
+rational_bound width 17 prefixes 18 compatible limiting-surplus support (11, 13, 17, 19, 23, 41, 47, 53, 61, 71, 73, 83, 97, 107, 127, 157, 167)
+sliding_window omitting [7, 31] width at most 16 prefixes 8 surplus supports 0
+sliding_window width 17 prefixes 18 compatible limiting-surplus support (11, 13, 17, 19, 23, 41, 47, 53, 61, 71, 73, 83, 97, 107, 127, 157, 167)
+divisor of a+1 12 forbidden primes up to 257 [7, 13, 31]
+rational_bound omitting [7, 13, 31] width at most 32 prefixes 1401 surplus supports 0
+rational_bound width 33 prefixes 814 compatible limiting-surplus support (11, 17, 23, 29, 37, 41, 47, 53, 61, 71, 83, 97, 103, 107, 113, 127, 151, 157, 167, 181, 191, 223, 227, 233, 251, 257, 277, 293, 311, 337, 353, 383, 397)
+sliding_window omitting [7, 13, 31] width at most 32 prefixes 31 surplus supports 0
+sliding_window width 33 prefixes 44 compatible limiting-surplus support (11, 17, 23, 29, 37, 41, 47, 53, 61, 71, 83, 97, 103, 107, 113, 127, 151, 157, 167, 181, 191, 223, 227, 233, 251, 257, 277, 293, 311, 337, 353, 383, 397)
+divisor of a+1 15 forbidden primes up to 257 [11, 31, 71, 181]
+rational_bound omitting [11, 31, 71, 181] width at most 24 prefixes 262 surplus supports 0
+rational_bound width 25 prefixes 150 compatible limiting-surplus support (7, 17, 23, 29, 37, 43, 47, 53, 61, 103, 107, 113, 127, 131, 151, 157, 163, 191, 193, 197, 227, 233, 241, 263, 277)
+sliding_window omitting [11, 31, 71, 181] width at most 24 prefixes 22 surplus supports 0
+sliding_window width 25 prefixes 28 compatible limiting-surplus support (7, 17, 23, 29, 37, 43, 47, 53, 61, 103, 107, 113, 127, 131, 151, 157, 163, 191, 193, 197, 227, 233, 241, 263, 277)
+divisor of a+1 30 forbidden primes up to 257 [7, 11, 31, 61, 71, 181]
+rational_bound omitting [7, 11, 31, 61, 71, 181] width at most 41 prefixes 5168 surplus supports 0
+rational_bound width 42 prefixes 1704 compatible limiting-surplus support (13, 17, 23, 29, 37, 41, 43, 47, 53, 83, 97, 107, 113, 127, 131, 151, 157, 167, 191, 197, 223, 227, 241, 251, 263, 277, 283, 293, 307, 353, 383, 397, 401, 421, 431, 433, 457, 461, 487, 503, 541, 547)
+sliding_window omitting [7, 11, 31, 61, 71, 181] width at most 41 prefixes 58 surplus supports 0
+sliding_window width 42 prefixes 52 compatible limiting-surplus support (13, 17, 23, 29, 37, 41, 43, 47, 53, 83, 97, 107, 113, 127, 131, 151, 157, 167, 191, 197, 223, 227, 241, 251, 263, 277, 283, 293, 307, 353, 383, 397, 401, 421, 431, 433, 457, 461, 487, 503, 541, 547)
+divisor of a+1 36 forbidden primes up to 257 [7, 13, 19, 31, 37]
+rational_bound omitting [7, 13, 19, 31, 37] width at most 38 prefixes 3709 surplus supports 0
+rational_bound width 39 prefixes 40 compatible limiting-surplus support (11, 17, 23, 29, 41, 47, 53, 61, 71, 73, 83, 97, 103, 107, 113, 127, 151, 157, 167, 181, 191, 223, 227, 233, 251, 257, 277, 293, 311, 337, 353, 383, 397, 401, 421, 431, 433, 443, 457)
+sliding_window omitting [7, 13, 19, 31, 37] width at most 38 prefixes 39 surplus supports 0
+sliding_window width 39 prefixes 40 compatible limiting-surplus support (11, 17, 23, 29, 41, 47, 53, 61, 71, 73, 83, 97, 103, 107, 113, 127, 151, 157, 167, 181, 191, 223, 227, 233, 251, 257, 277, 293, 311, 337, 353, 383, 397, 401, 421, 431, 433, 443, 457)
+divisor of a+1 60 forbidden primes up to 257 [7, 11, 13, 31, 41, 61, 71, 181]
+sliding_window width at most 112 prefixes 699 surplus supports 0
+breadth_first width at most 112 prefixes 171 surplus supports 0
+width 113 compatible limiting-surplus support (17, 23, 29, 37, 43, 47, 53, 83, 97, 103, 107, 113, 127, 131, 151, 157, 163, 167, 191, 197, 223, 227, 233, 241, 251, 263, 277, 283, 293, 307, 311, 337, 353, 383, 397, 401, 421, 431, 433, 457, 461, 467, 487, 491, 503, 541, 547, 557, 571, 587, 593, 607, 631, 647, 653, 661, 683, 691, 701, 727, 733, 743, 757, 797, 821, 853, 857, 863, 877, 881, 911, 937, 947, 967, 971, 983, 991, 997, 1013, 1021, 1061, 1063, 1091, 1097, 1123, 1151, 1153, 1187, 1193, 1201, 1231, 1237, 1277, 1297, 1301, 1307, 1367, 1373, 1423, 1433, 1447, 1451, 1481, 1487, 1511, 1543, 1567, 1583, 1601, 1607, 1613, 1621, 1637)
+divisor of a+1 120 forbidden primes up to 257 [7, 11, 13, 31, 41, 61, 71, 181, 241]
+sliding_window width at most 118 prefixes 961 surplus supports 0
+breadth_first width at most 118 prefixes 208 surplus supports 0
+width 119 compatible limiting-surplus support (17, 23, 29, 37, 43, 47, 53, 83, 97, 103, 107, 113, 127, 131, 151, 157, 163, 167, 191, 197, 223, 227, 233, 251, 263, 277, 283, 293, 307, 311, 337, 353, 383, 397, 401, 421, 431, 433, 457, 461, 467, 487, 491, 503, 541, 547, 557, 571, 587, 593, 607, 631, 647, 653, 661, 683, 691, 701, 727, 733, 743, 757, 797, 821, 853, 857, 863, 877, 881, 911, 937, 947, 967, 971, 983, 991, 997, 1013, 1021, 1061, 1063, 1091, 1097, 1123, 1151, 1153, 1187, 1193, 1201, 1231, 1237, 1277, 1297, 1301, 1307, 1367, 1373, 1423, 1433, 1447, 1451, 1481, 1487, 1511, 1543, 1567, 1583, 1601, 1607, 1613, 1621, 1637, 1657, 1663, 1667, 1693, 1721, 1741, 1787)
+divisor of a+1 180 forbidden primes up to 257 [7, 11, 13, 19, 31, 37, 41, 61, 71, 181]
+sliding_window width at most 132 prefixes 1542 surplus supports 0
+breadth_first width at most 132 prefixes 238 surplus supports 0
+width 133 compatible limiting-surplus support (17, 23, 29, 43, 47, 53, 73, 83, 97, 103, 107, 113, 127, 131, 151, 157, 163, 167, 191, 197, 223, 227, 233, 241, 251, 263, 277, 283, 293, 307, 311, 337, 353, 383, 397, 401, 421, 431, 433, 443, 457, 461, 467, 487, 491, 503, 541, 547, 557, 571, 587, 593, 607, 631, 647, 653, 661, 683, 691, 701, 727, 733, 743, 757, 797, 821, 853, 857, 863, 877, 881, 887, 911, 937, 947, 967, 971, 983, 991, 997, 1013, 1061, 1063, 1091, 1097, 1123, 1151, 1153, 1187, 1193, 1201, 1231, 1237, 1277, 1297, 1301, 1307, 1367, 1373, 1423, 1433, 1447, 1451, 1481, 1487, 1511, 1543, 1553, 1567, 1583, 1601, 1607, 1613, 1621, 1627, 1637, 1657, 1663, 1667, 1693, 1721, 1741, 1787, 1823, 1831, 1847, 1861, 1871, 1877, 1901, 1951, 1987, 1997)

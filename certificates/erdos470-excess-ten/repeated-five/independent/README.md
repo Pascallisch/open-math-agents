@@ -50,6 +50,26 @@ lean -DwarningAsError=true -o RepeatedFive.olean RepeatedFive.lean
 LEAN_PATH=. leanchecker RepeatedFive
 ```
 
+## Infinite classes of exponents
+
+If d divides a+1 and an odd prime p≥7 divides 5ᵈ−1, then p divides σ(5ᵃ). Since gcd(n,σ(n))=5, such a p cannot divide m. The table uses all such forbidden primes up to 257. In each row two finite searches found no compatible cofactor with fewer than the stated number of primes and limiting abundance 5σ(m)>8m. Thus an exact excess-ten solution in that exponent class must meet the listed lower bound.
+
+| d dividing a+1 | Necessary minimum k |
+|---:|---:|
+| 5 | 21 |
+| 6 | 17 |
+| 12 | 33 |
+| 15 | 25 |
+| 30 | 42 |
+| 36 | 39 |
+| 60 | 113 |
+| 120 | 119 |
+| 180 | 133 |
+
+For d≤36 the two methods are the finite next-prime bound and the ordered sliding-window bound above. For the three wider rows a separate breadth-first proof checks the sliding-window result. At each prefix its candidate next prime has the explicit bound p<8vr/(8v−5s). It bounds every possible suffix by taking the smallest eligible primes, skipping any choice whose successor would create a second factor of five. This greedy upper bound is exact for the relaxed suffix condition: from the available primes it retains in order all primes with 5∤p+1 and at most the earliest prime with 5|p+1. Each retained choice maximizes its individual ratio subject to that restriction. All higher choices yield a weakly smaller ratio. Shrinking the ordered pool as the first candidate advances cannot increase this upper bound. Pairwise conflicts among the future primes can only lower the achievable ratio further. In comparison the sliding-window method checks the five-adic condition on each prefix extension but allows future primes to conflict at five within its optimistic window.
+
+The transcript contains independently checked compatible prime supports at each stated lower bound. Each exhibits limiting abundance for that relaxed search, which tests the threshold and supplies a positive control. For d=180, for example, 7,11,13,19,31,37,41,61,71 and 181 are forbidden, and even 132 cofactor primes cannot reach the required ratio while respecting the prefix restrictions. Run `python3 -IB exponent_progressions.py` with `required_primes.py` in the same directory. The complete output is `exponent-progressions.txt`.
+
 ## Results and controls
 
 At ten prime factors just one admissible support has 5s>8m, namely (7,11,17,19,23,31,47,53,71,73). Here m=228,948,453,198,619 and s=366,550,796,206,080. The division for X has quotient 314 and remainder 315,187,591,448. At eleven factors the search visits 119 prefixes and 58 completed supports with 5s>8m. The only saturated proper prefix is the ten-prime tuple and allows X=25 or 125. At thirteen factors it visits 769,724 prefixes, including 740,897 completed supports with 5s>8m; the largest derived prime bound is 428,131,783. The long final ranges use the factor identity. No solution is found.

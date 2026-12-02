@@ -1,0 +1,1 @@
+'Erdos470Tail.large_third_forces_q' depends on axioms: [propext, Classical.choice, Quot.sound]

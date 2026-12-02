@@ -1,6 +1,6 @@
 # Excess ten with a repeated five and a squarefree cofactor
 
-Let n=5ᵃm be odd, with a≥2, m squarefree and gcd(m,15)=1. If σ(n)=2n+10, then **m has at least fourteen distinct prime factors**. The exponent a and the final primes have no size cutoff. Every solution in this family would be an odd weird number. The proper divisors sum to n+10, and the only partitions of 10 into distinct odd positive integers are 1+9 and 3+7. Neither is available when 3 is absent.
+Let n=5ᵃm be odd, with a≥2, m squarefree and gcd(m,15)=1. If σ(n)=2n+10, then **m has at least fifteen distinct prime factors**. Two further calculations exclude fourteen cofactor primes. [Fourteen-prime proof and both replays](FOURTEEN.md) The exponent a and the final primes have no size cutoff. Every solution in this family would be an odd weird number. The proper divisors sum to n+10, and the only partitions of 10 into distinct odd positive integers are 1+9 and 3+7. Neither is available when 3 is absent.
 
 Put X=5ᵃ. Multiplicativity gives X(5σ(m)−8m)=σ(m)+40, so σ(m)/m>8/5. Also gcd(n,σ(n))=5. The cofactor is therefore coprime to σ(m), and 25∤σ(m). A proper prefix v=Xh with at least one cofactor prime still to be appended is deficient. Indeed σ(v)≥31, and adjoining a fresh prime q to a nondeficient v gives excess q(σ(v)−2v)+σ(v)>10. Any later cofactor extension increases that positive excess. For m=1 the power of 5 is deficient.
 
