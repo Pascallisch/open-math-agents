@@ -1,0 +1,665 @@
+complete p 24733 q interval 415192 1245641 {'q': 30533, 'coprime': 21236, 'factorizations': 14, 'divisors': 230, 'direct': 55252, 'products': 33720}
+complete p 24763 q interval 406917 1220814 {'q': 30018, 'coprime': 20876, 'factorizations': 21, 'divisors': 246, 'direct': 45558, 'products': 28361}
+complete p 24781 q interval 402117 1206415 {'q': 29686, 'coprime': 20654, 'factorizations': 15, 'divisors': 178, 'direct': 50312, 'products': 32279}
+complete p 24799 q interval 397437 1192372 {'q': 29380, 'coprime': 20437, 'factorizations': 15, 'divisors': 202, 'direct': 46875, 'products': 28976}
+complete p 24841 q interval 386952 1160916 {'q': 28617, 'coprime': 19889, 'factorizations': 11, 'divisors': 124, 'direct': 40950, 'products': 24778}
+complete p 24847 q interval 385502 1156566 {'q': 28532, 'coprime': 19826, 'factorizations': 14, 'divisors': 98, 'direct': 43676, 'products': 26356}
+complete p 24907 q interval 371613 1114898 {'q': 27578, 'coprime': 19180, 'factorizations': 14, 'divisors': 290, 'direct': 42471, 'products': 24998}
+complete p 24943 q interval 363780 1091396 {'q': 27014, 'coprime': 18775, 'factorizations': 11, 'divisors': 330, 'direct': 41722, 'products': 25023}
+complete p 24967 q interval 358751 1076308 {'q': 26666, 'coprime': 18523, 'factorizations': 9, 'divisors': 148, 'direct': 37395, 'products': 23720}
+complete p 24979 q interval 356291 1068929 {'q': 26490, 'coprime': 18391, 'factorizations': 9, 'divisors': 240, 'direct': 37961, 'products': 22565}
+complete p 25033 q interval 345656 1037022 {'q': 25792, 'coprime': 17915, 'factorizations': 14, 'divisors': 224, 'direct': 37304, 'products': 22148}
+complete p 25111 q interval 331441 994374 {'q': 24787, 'coprime': 17224, 'factorizations': 13, 'divisors': 296, 'direct': 29426, 'products': 18473}
+complete p 25147 q interval 325295 975934 {'q': 24367, 'coprime': 16925, 'factorizations': 11, 'divisors': 132, 'direct': 33923, 'products': 20433}
+complete p 25153 q interval 324294 972932 {'q': 24301, 'coprime': 16881, 'factorizations': 14, 'divisors': 266, 'direct': 36975, 'products': 20534}
+complete p 25183 q interval 319389 958215 {'q': 23950, 'coprime': 16639, 'factorizations': 11, 'divisors': 204, 'direct': 32498, 'products': 20066}
+complete p 25219 q interval 313710 941176 {'q': 23563, 'coprime': 16369, 'factorizations': 11, 'divisors': 124, 'direct': 30664, 'products': 18319}
+complete p 25237 q interval 310951 932900 {'q': 23385, 'coprime': 16256, 'factorizations': 7, 'divisors': 122, 'direct': 34794, 'products': 21646}
+complete p 25243 q interval 310043 930176 {'q': 23329, 'coprime': 16218, 'factorizations': 9, 'divisors': 90, 'direct': 32361, 'products': 19121}
+complete p 25261 q interval 307353 922106 {'q': 23136, 'coprime': 16079, 'factorizations': 10, 'divisors': 144, 'direct': 28657, 'products': 16940}
+complete p 25303 q interval 301269 903852 {'q': 22706, 'coprime': 15800, 'factorizations': 9, 'divisors': 136, 'direct': 31070, 'products': 18691}
+complete p 25309 q interval 300421 901308 {'q': 22659, 'coprime': 15763, 'factorizations': 11, 'divisors': 130, 'direct': 32210, 'products': 20019}
+complete p 25357 q interval 293819 881502 {'q': 22206, 'coprime': 15452, 'factorizations': 10, 'divisors': 102, 'direct': 30790, 'products': 19178}
+complete p 25411 q interval 286758 860318 {'q': 21694, 'coprime': 15103, 'factorizations': 8, 'divisors': 80, 'direct': 30042, 'products': 18548}
+complete p 25447 q interval 282252 846800 {'q': 21369, 'coprime': 14872, 'factorizations': 9, 'divisors': 94, 'direct': 26259, 'products': 16499}
+complete p 25471 q interval 279333 838041 {'q': 21174, 'coprime': 14748, 'factorizations': 7, 'divisors': 108, 'direct': 23852, 'products': 14286}
+complete p 25537 q interval 271634 814944 {'q': 20608, 'coprime': 14344, 'factorizations': 11, 'divisors': 112, 'direct': 23490, 'products': 15811}
+complete p 25561 q interval 268949 806886 {'q': 20413, 'coprime': 14207, 'factorizations': 9, 'divisors': 74, 'direct': 26040, 'products': 14739}
+complete p 25579 q interval 266972 800955 {'q': 20287, 'coprime': 14117, 'factorizations': 8, 'divisors': 240, 'direct': 26590, 'products': 15663}
+complete p 25603 q interval 264385 793195 {'q': 20098, 'coprime': 13979, 'factorizations': 8, 'divisors': 172, 'direct': 26307, 'products': 15103}
+complete p 25609 q interval 263747 791281 {'q': 20056, 'coprime': 13955, 'factorizations': 9, 'divisors': 138, 'direct': 25902, 'products': 15747}
+complete p 25621 q interval 262481 787482 {'q': 19968, 'coprime': 13885, 'factorizations': 9, 'divisors': 196, 'direct': 23383, 'products': 14179}
+complete p 25639 q interval 260607 781859 {'q': 19831, 'coprime': 13785, 'factorizations': 7, 'divisors': 56, 'direct': 19183, 'products': 11383}
+complete p 25657 q interval 258762 776323 {'q': 19697, 'coprime': 13703, 'factorizations': 9, 'divisors': 248, 'direct': 23571, 'products': 12918}
+complete p 25693 q interval 255156 765506 {'q': 19450, 'coprime': 13545, 'factorizations': 8, 'divisors': 192, 'direct': 22416, 'products': 13760}
+complete p 25747 q interval 249950 749888 {'q': 19081, 'coprime': 13271, 'factorizations': 5, 'divisors': 78, 'direct': 15266, 'products': 10222}
+complete p 25771 q interval 247711 743169 {'q': 18930, 'coprime': 13161, 'factorizations': 4, 'divisors': 56, 'direct': 23675, 'products': 14431}
+complete p 25819 q interval 243362 730122 {'q': 18632, 'coprime': 12945, 'factorizations': 8, 'divisors': 64, 'direct': 23695, 'products': 14146}
+complete p 25867 q interval 239179 717572 {'q': 18334, 'coprime': 12731, 'factorizations': 7, 'divisors': 124, 'direct': 19815, 'products': 12213}
+complete p 25873 q interval 238667 716036 {'q': 18304, 'coprime': 12717, 'factorizations': 9, 'divisors': 204, 'direct': 19285, 'products': 11765}
+complete p 25903 q interval 236144 708468 {'q': 18111, 'coprime': 12575, 'factorizations': 5, 'divisors': 40, 'direct': 21797, 'products': 13056}
+complete p 25933 q interval 233680 701074 {'q': 17934, 'coprime': 12449, 'factorizations': 2, 'divisors': 8, 'direct': 21873, 'products': 13447}
+complete p 25939 q interval 233194 699616 {'q': 17899, 'coprime': 12425, 'factorizations': 6, 'divisors': 30, 'direct': 15276, 'products': 9480}
+complete p 25951 q interval 232229 696720 {'q': 17820, 'coprime': 12372, 'factorizations': 5, 'divisors': 112, 'direct': 18104, 'products': 11410}
+complete p 25999 q interval 228454 685396 {'q': 17557, 'coprime': 12174, 'factorizations': 6, 'divisors': 180, 'direct': 19207, 'products': 11326}
+complete p 26017 q interval 227074 681255 {'q': 17462, 'coprime': 12109, 'factorizations': 6, 'divisors': 28, 'direct': 18440, 'products': 11355}
+complete p 26041 q interval 225262 675819 {'q': 17320, 'coprime': 12010, 'factorizations': 5, 'divisors': 38, 'direct': 17816, 'products': 9807}
+complete p 26083 q interval 222168 666535 {'q': 17101, 'coprime': 11866, 'factorizations': 4, 'divisors': 58, 'direct': 17578, 'products': 10409}
+complete p 26119 q interval 219590 658801 {'q': 16921, 'coprime': 11737, 'factorizations': 8, 'divisors': 100, 'direct': 16529, 'products': 9335}
+complete p 26161 q interval 216665 650027 {'q': 16720, 'coprime': 11606, 'factorizations': 6, 'divisors': 90, 'direct': 17479, 'products': 9863}
+complete p 26203 q interval 213827 641512 {'q': 16524, 'coprime': 11465, 'factorizations': 6, 'divisors': 156, 'direct': 18613, 'products': 12051}
+complete p 26209 q interval 213428 640315 {'q': 16492, 'coprime': 11445, 'factorizations': 4, 'divisors': 68, 'direct': 17055, 'products': 10573}
+complete p 26227 q interval 212242 636757 {'q': 16409, 'coprime': 11396, 'factorizations': 3, 'divisors': 44, 'direct': 17364, 'products': 12043}
+complete p 26251 q interval 210683 632080 {'q': 16289, 'coprime': 11306, 'factorizations': 1, 'divisors': 16, 'direct': 16918, 'products': 10440}
+complete p 26293 q interval 208017 624080 {'q': 16109, 'coprime': 11187, 'factorizations': 6, 'divisors': 66, 'direct': 17333, 'products': 10587}
+complete p 26317 q interval 206527 619610 {'q': 16002, 'coprime': 11099, 'factorizations': 3, 'divisors': 40, 'direct': 14483, 'products': 8285}
+complete p 26407 q interval 201147 603469 {'q': 15623, 'coprime': 10846, 'factorizations': 2, 'divisors': 20, 'direct': 14444, 'products': 8898}
+complete p 26437 q interval 199423 598298 {'q': 15503, 'coprime': 10773, 'factorizations': 6, 'divisors': 80, 'direct': 18681, 'products': 11520}
+complete p 26449 q interval 198743 596257 {'q': 15447, 'coprime': 10731, 'factorizations': 4, 'divisors': 36, 'direct': 15631, 'products': 8938}
+complete p 26479 q interval 197065 591224 {'q': 15322, 'coprime': 10637, 'factorizations': 6, 'divisors': 40, 'direct': 17811, 'products': 9881}
+complete p 26497 q interval 196074 588250 {'q': 15256, 'coprime': 10596, 'factorizations': 6, 'divisors': 182, 'direct': 14259, 'products': 8560}
+complete p 26539 q interval 193805 581441 {'q': 15085, 'coprime': 10477, 'factorizations': 6, 'divisors': 84, 'direct': 13582, 'products': 8380}
+complete p 26647 q interval 188234 564727 {'q': 14691, 'coprime': 10212, 'factorizations': 6, 'divisors': 34, 'direct': 15888, 'products': 9967}
+complete p 26701 q interval 185583 556773 {'q': 14523, 'coprime': 10094, 'factorizations': 5, 'divisors': 44, 'direct': 13886, 'products': 8409}
+complete p 26731 q interval 184146 552464 {'q': 14413, 'coprime': 10023, 'factorizations': 6, 'divisors': 406, 'direct': 12492, 'products': 8241}
+complete p 26737 q interval 183862 551611 {'q': 14399, 'coprime': 10013, 'factorizations': 7, 'divisors': 128, 'direct': 13995, 'products': 8331}
+complete p 26821 q interval 179986 539982 {'q': 14116, 'coprime': 9819, 'factorizations': 5, 'divisors': 44, 'direct': 12624, 'products': 7164}
+complete p 26833 q interval 179447 538366 {'q': 14086, 'coprime': 9795, 'factorizations': 3, 'divisors': 32, 'direct': 15178, 'products': 9406}
+complete p 26863 q interval 178117 534376 {'q': 13996, 'coprime': 9733, 'factorizations': 6, 'divisors': 60, 'direct': 12416, 'products': 7088}
+complete p 26881 q interval 177330 532013 {'q': 13942, 'coprime': 9698, 'factorizations': 3, 'divisors': 16, 'direct': 14587, 'products': 9423}
+complete p 26947 q interval 174510 523554 {'q': 13740, 'coprime': 9556, 'factorizations': 3, 'divisors': 56, 'direct': 10225, 'products': 6507}
+complete p 26953 q interval 174259 522801 {'q': 13723, 'coprime': 9548, 'factorizations': 4, 'divisors': 88, 'direct': 9624, 'products': 5470}
+complete p 26959 q interval 174009 522050 {'q': 13703, 'coprime': 9535, 'factorizations': 5, 'divisors': 52, 'direct': 11145, 'products': 7243}
+complete p 27031 q interval 171068 513226 {'q': 13471, 'coprime': 9365, 'factorizations': 3, 'divisors': 56, 'direct': 10758, 'products': 6225}
+complete p 27043 q interval 170589 511789 {'q': 13436, 'coprime': 9343, 'factorizations': 4, 'divisors': 48, 'direct': 12377, 'products': 7602}
+complete p 27067 q interval 169640 508942 {'q': 13354, 'coprime': 9288, 'factorizations': 3, 'divisors': 56, 'direct': 13421, 'products': 7784}
+complete p 27073 q interval 169405 508237 {'q': 13342, 'coprime': 9280, 'factorizations': 3, 'divisors': 28, 'direct': 12481, 'products': 6873}
+complete p 27091 q interval 168703 506132 {'q': 13288, 'coprime': 9248, 'factorizations': 1, 'divisors': 8, 'direct': 10504, 'products': 6137}
+complete p 27109 q interval 168008 504048 {'q': 13237, 'coprime': 9212, 'factorizations': 5, 'divisors': 72, 'direct': 9302, 'products': 6037}
+complete p 27127 q interval 167320 501984 {'q': 13185, 'coprime': 9179, 'factorizations': 6, 'divisors': 104, 'direct': 8895, 'products': 5284}
+complete p 27211 q interval 164194 492605 {'q': 12957, 'coprime': 9032, 'factorizations': 3, 'divisors': 44, 'direct': 12735, 'products': 7313}
+complete p 27241 q interval 163110 489353 {'q': 12882, 'coprime': 8978, 'factorizations': 2, 'divisors': 12, 'direct': 10409, 'products': 6559}
+complete p 27253 q interval 162681 488066 {'q': 12854, 'coprime': 8952, 'factorizations': 7, 'divisors': 124, 'direct': 10600, 'products': 6953}
+complete p 27259 q interval 162468 487426 {'q': 12839, 'coprime': 8942, 'factorizations': 6, 'divisors': 80, 'direct': 10465, 'products': 6510}
+complete p 27277 q interval 161831 485516 {'q': 12788, 'coprime': 8903, 'factorizations': 3, 'divisors': 24, 'direct': 9730, 'products': 6867}
+complete p 27337 q interval 159751 479275 {'q': 12642, 'coprime': 8800, 'factorizations': 6, 'divisors': 66, 'direct': 9459, 'products': 5912}
+complete p 27361 q interval 158937 476831 {'q': 12581, 'coprime': 8754, 'factorizations': 2, 'divisors': 12, 'direct': 10037, 'products': 6567}
+complete p 27409 q interval 157336 472029 {'q': 12460, 'coprime': 8670, 'factorizations': 4, 'divisors': 48, 'direct': 10126, 'products': 6698}
+complete p 27427 q interval 156746 470258 {'q': 12412, 'coprime': 8629, 'factorizations': 3, 'divisors': 84, 'direct': 8007, 'products': 4695}
+complete p 27457 q interval 155773 467340 {'q': 12329, 'coprime': 8579, 'factorizations': 6, 'divisors': 92, 'direct': 9458, 'products': 6655}
+complete p 27487 q interval 154814 464464 {'q': 12266, 'coprime': 8531, 'factorizations': 2, 'divisors': 8, 'direct': 10769, 'products': 7330}
+complete p 27529 q interval 153496 460507 {'q': 12163, 'coprime': 8456, 'factorizations': 4, 'divisors': 128, 'direct': 6404, 'products': 3874}
+complete p 27541 q interval 153124 459391 {'q': 12141, 'coprime': 8441, 'factorizations': 2, 'divisors': 40, 'direct': 11589, 'products': 7593}
+complete p 27583 q interval 151838 455534 {'q': 12050, 'coprime': 8377, 'factorizations': 4, 'divisors': 80, 'direct': 8257, 'products': 4383}
+complete p 27673 q interval 149168 447523 {'q': 11858, 'coprime': 8248, 'factorizations': 3, 'divisors': 28, 'direct': 8799, 'products': 5367}
+complete p 27751 q interval 146941 440844 {'q': 11710, 'coprime': 8152, 'factorizations': 5, 'divisors': 56, 'direct': 7925, 'products': 4788}
+complete p 27793 q interval 145775 437344 {'q': 11628, 'coprime': 8096, 'factorizations': 4, 'divisors': 44, 'direct': 9616, 'products': 5348}
+complete p 27799 q interval 145610 436850 {'q': 11619, 'coprime': 8092, 'factorizations': 3, 'divisors': 48, 'direct': 10212, 'products': 6108}
+complete p 27823 q interval 144955 434885 {'q': 11563, 'coprime': 8055, 'factorizations': 5, 'divisors': 56, 'direct': 8230, 'products': 5407}
+complete p 27847 q interval 144307 432941 {'q': 11502, 'coprime': 8012, 'factorizations': 3, 'divisors': 42, 'direct': 8530, 'products': 5076}
+complete p 27883 q interval 143348 430064 {'q': 11434, 'coprime': 7953, 'factorizations': 2, 'divisors': 40, 'direct': 8783, 'products': 5012}
+complete p 27919 q interval 142404 427231 {'q': 11353, 'coprime': 7898, 'factorizations': 2, 'divisors': 68, 'direct': 9081, 'products': 4870}
+complete p 27997 q interval 140409 421245 {'q': 11218, 'coprime': 7810, 'factorizations': 3, 'divisors': 42, 'direct': 11545, 'products': 7323}
+complete p 28051 q interval 139067 417218 {'q': 11123, 'coprime': 7746, 'factorizations': 1, 'divisors': 32, 'direct': 9018, 'products': 5355}
+complete p 28057 q interval 138919 416776 {'q': 11108, 'coprime': 7735, 'factorizations': 2, 'divisors': 32, 'direct': 7499, 'products': 4442}
+complete p 28087 q interval 138188 414583 {'q': 11051, 'coprime': 7690, 'factorizations': 1, 'divisors': 8, 'direct': 9803, 'products': 6079}
+complete p 28099 q interval 137899 413714 {'q': 11026, 'coprime': 7674, 'factorizations': 2, 'divisors': 36, 'direct': 6922, 'products': 4387}
+complete p 28123 q interval 137324 411988 {'q': 10983, 'coprime': 7649, 'factorizations': 4, 'divisors': 112, 'direct': 6091, 'products': 4026}
+complete p 28183 q interval 135911 407750 {'q': 10873, 'coprime': 7578, 'factorizations': 2, 'divisors': 80, 'direct': 8856, 'products': 5179}
+complete p 28201 q interval 135494 406499 {'q': 10841, 'coprime': 7555, 'factorizations': 3, 'divisors': 28, 'direct': 10090, 'products': 5589}
+complete p 28219 q interval 135080 405257 {'q': 10816, 'coprime': 7535, 'factorizations': 1, 'divisors': 4, 'direct': 9196, 'products': 5684}
+complete p 28297 q interval 133321 399979 {'q': 10690, 'coprime': 7439, 'factorizations': 3, 'divisors': 10, 'direct': 4881, 'products': 3058}
+complete p 28351 q interval 132135 396422 {'q': 10608, 'coprime': 7386, 'factorizations': 4, 'divisors': 160, 'direct': 7541, 'products': 3917}
+complete p 28387 q interval 131359 394092 {'q': 10549, 'coprime': 7346, 'factorizations': 3, 'divisors': 24, 'direct': 5486, 'products': 3173}
+complete p 28393 q interval 131230 393707 {'q': 10537, 'coprime': 7337, 'factorizations': 2, 'divisors': 8, 'direct': 5681, 'products': 3230}
+complete p 28411 q interval 130847 392558 {'q': 10505, 'coprime': 7313, 'factorizations': 1, 'divisors': 64, 'direct': 7368, 'products': 3960}
+complete p 28429 q interval 130467 391417 {'q': 10477, 'coprime': 7294, 'factorizations': 5, 'divisors': 36, 'direct': 7373, 'products': 4240}
+complete p 28477 q interval 129465 388412 {'q': 10400, 'coprime': 7246, 'factorizations': 2, 'divisors': 72, 'direct': 8006, 'products': 4911}
+complete p 28513 q interval 128726 386195 {'q': 10356, 'coprime': 7213, 'factorizations': 3, 'divisors': 30, 'direct': 6024, 'products': 3706}
+complete p 28549 q interval 127998 384009 {'q': 10292, 'coprime': 7170, 'factorizations': 2, 'divisors': 96, 'direct': 5647, 'products': 3198}
+complete p 28579 q interval 127398 382210 {'q': 10254, 'coprime': 7147, 'factorizations': 2, 'divisors': 16, 'direct': 7477, 'products': 4361}
+complete p 28591 q interval 127160 381497 {'q': 10234, 'coprime': 7135, 'factorizations': 2, 'divisors': 24, 'direct': 7340, 'products': 4121}
+complete p 28597 q interval 127042 381141 {'q': 10227, 'coprime': 7130, 'factorizations': 2, 'divisors': 8, 'direct': 5471, 'products': 3196}
+complete p 28603 q interval 126923 380786 {'q': 10216, 'coprime': 7122, 'factorizations': 3, 'divisors': 48, 'direct': 5232, 'products': 3121}
+complete p 28627 q interval 126453 379375 {'q': 10184, 'coprime': 7096, 'factorizations': 4, 'divisors': 92, 'direct': 7836, 'products': 4925}
+complete p 28663 q interval 125755 377282 {'q': 10140, 'coprime': 7061, 'factorizations': 2, 'divisors': 32, 'direct': 6858, 'products': 4088}
+complete p 28711 q interval 124840 374535 {'q': 10064, 'coprime': 7010, 'factorizations': 2, 'divisors': 24, 'direct': 6984, 'products': 3950}
+complete p 28723 q interval 124613 373856 {'q': 10047, 'coprime': 6998, 'factorizations': 1, 'divisors': 4, 'direct': 8252, 'products': 5459}
+complete p 28729 q interval 124501 373517 {'q': 10040, 'coprime': 6991, 'factorizations': 2, 'divisors': 20, 'direct': 6076, 'products': 3060}
+complete p 28759 q interval 123940 371836 {'q': 10000, 'coprime': 6962, 'factorizations': 2, 'divisors': 24, 'direct': 6763, 'products': 4248}
+complete p 28771 q interval 123718 371169 {'q': 9985, 'coprime': 6950, 'factorizations': 2, 'divisors': 24, 'direct': 5812, 'products': 3659}
+complete p 28789 q interval 123386 370174 {'q': 9968, 'coprime': 6937, 'factorizations': 4, 'divisors': 36, 'direct': 6280, 'products': 3631}
+complete p 28807 q interval 123057 369185 {'q': 9943, 'coprime': 6926, 'factorizations': 3, 'divisors': 20, 'direct': 6661, 'products': 3669}
+complete p 28813 q interval 122947 368857 {'q': 9937, 'coprime': 6922, 'factorizations': 3, 'divisors': 26, 'direct': 6745, 'products': 4045}
+complete p 28837 q interval 122512 367552 {'q': 9903, 'coprime': 6896, 'factorizations': 2, 'divisors': 18, 'direct': 5543, 'products': 3497}
+complete p 28843 q interval 122404 367227 {'q': 9895, 'coprime': 6890, 'factorizations': 1, 'divisors': 4, 'direct': 8364, 'products': 4752}
+complete p 28921 q interval 121019 363072 {'q': 9781, 'coprime': 6814, 'factorizations': 3, 'divisors': 52, 'direct': 5601, 'products': 3238}
+complete p 28927 q interval 120914 362757 {'q': 9773, 'coprime': 6812, 'factorizations': 3, 'divisors': 16, 'direct': 6553, 'products': 4155}
+complete p 28933 q interval 120809 362443 {'q': 9772, 'coprime': 6812, 'factorizations': 4, 'divisors': 36, 'direct': 7776, 'products': 4168}
+complete p 29023 q interval 119265 357810 {'q': 9666, 'coprime': 6737, 'factorizations': 2, 'divisors': 40, 'direct': 5901, 'products': 3240}
+complete p 29059 q interval 118661 355998 {'q': 9625, 'coprime': 6710, 'factorizations': 4, 'divisors': 88, 'direct': 4732, 'products': 3209}
+complete p 29101 q interval 117966 353912 {'q': 9563, 'coprime': 6666, 'factorizations': 1, 'divisors': 64, 'direct': 6933, 'products': 4052}
+complete p 29131 q interval 117475 352441 {'q': 9537, 'coprime': 6658, 'factorizations': 4, 'divisors': 42, 'direct': 6784, 'products': 3993}
+complete p 29137 q interval 117378 352148 {'q': 9524, 'coprime': 6648, 'factorizations': 1, 'divisors': 4, 'direct': 6809, 'products': 4010}
+complete p 29167 q interval 116894 350695 {'q': 9483, 'coprime': 6622, 'factorizations': 4, 'divisors': 160, 'direct': 5162, 'products': 3133}
+complete p 29173 q interval 116797 350406 {'q': 9477, 'coprime': 6619, 'factorizations': 3, 'divisors': 44, 'direct': 7074, 'products': 4183}
+complete p 29179 q interval 116701 350118 {'q': 9472, 'coprime': 6616, 'factorizations': 2, 'divisors': 12, 'direct': 7256, 'products': 4442}
+complete p 29191 q interval 116510 349543 {'q': 9454, 'coprime': 6600, 'factorizations': 1, 'divisors': 8, 'direct': 4884, 'products': 3252}
+complete p 29209 q interval 116224 348686 {'q': 9431, 'coprime': 6585, 'factorizations': 2, 'divisors': 16, 'direct': 7407, 'products': 4562}
+complete p 29251 q interval 115564 346705 {'q': 9382, 'coprime': 6553, 'factorizations': 1, 'divisors': 8, 'direct': 6254, 'products': 3790}
+complete p 29269 q interval 115284 345865 {'q': 9359, 'coprime': 6536, 'factorizations': 3, 'divisors': 32, 'direct': 5357, 'products': 3176}
+complete p 29311 q interval 114637 343924 {'q': 9312, 'coprime': 6506, 'factorizations': 4, 'divisors': 140, 'direct': 4909, 'products': 2981}
+complete p 29383 q interval 113548 340659 {'q': 9225, 'coprime': 6442, 'factorizations': 1, 'divisors': 32, 'direct': 5403, 'products': 2794}
+complete p 29389 q interval 113459 340390 {'q': 9216, 'coprime': 6432, 'direct': 4261, 'products': 2534}
+complete p 29437 q interval 112749 338261 {'q': 9164, 'coprime': 6396, 'factorizations': 2, 'divisors': 36, 'direct': 6284, 'products': 3518}
+complete p 29443 q interval 112661 337997 {'q': 9159, 'coprime': 6392, 'factorizations': 2, 'divisors': 20, 'direct': 5580, 'products': 2786}
+complete p 29473 q interval 112224 336686 {'q': 9129, 'coprime': 6366, 'factorizations': 2, 'divisors': 32, 'direct': 6721, 'products': 5123}
+complete p 29527 q interval 111448 334357 {'q': 9063, 'coprime': 6316, 'factorizations': 2, 'divisors': 18, 'direct': 3314, 'products': 2211}
+complete p 29569 q interval 110854 332574 {'q': 9026, 'coprime': 6290, 'factorizations': 3, 'divisors': 24, 'direct': 5431, 'products': 3828}
+complete p 29587 q interval 110602 331818 {'q': 9010, 'coprime': 6279, 'factorizations': 3, 'divisors': 24, 'direct': 3367, 'products': 2017}
+complete p 29599 q interval 110434 331316 {'q': 8999, 'coprime': 6271, 'factorizations': 3, 'divisors': 42, 'direct': 5858, 'products': 3296}
+complete p 29629 q interval 110019 330069 {'q': 8964, 'coprime': 6249, 'factorizations': 2, 'divisors': 40, 'direct': 5590, 'products': 3444}
+complete p 29641 q interval 109853 329573 {'q': 8953, 'coprime': 6243, 'factorizations': 4, 'divisors': 36, 'direct': 4476, 'products': 2394}
+complete p 29671 q interval 109443 328343 {'q': 8923, 'coprime': 6224, 'factorizations': 1, 'divisors': 8, 'direct': 6288, 'products': 3894}
+complete p 29683 q interval 109280 327854 {'q': 8914, 'coprime': 6216, 'factorizations': 2, 'divisors': 10, 'direct': 5683, 'products': 3349}
+complete p 29761 q interval 108236 324721 {'q': 8821, 'coprime': 6155, 'factorizations': 1, 'divisors': 8, 'direct': 5518, 'products': 3774}
+complete p 29803 q interval 107684 323065 {'q': 8787, 'coprime': 6132, 'factorizations': 2, 'divisors': 12, 'direct': 6065, 'products': 3718}
+complete p 29851 q interval 107062 321199 {'q': 8734, 'coprime': 6100, 'factorizations': 4, 'divisors': 80, 'direct': 4320, 'products': 2670}
+complete p 29863 q interval 106908 320737 {'q': 8720, 'coprime': 6087, 'factorizations': 2, 'divisors': 64, 'direct': 3840, 'products': 2429}
+complete p 29881 q interval 106678 320047 {'q': 8702, 'coprime': 6074, 'factorizations': 1, 'divisors': 4, 'direct': 6744, 'products': 4581}
+complete p 29947 q interval 105845 317548 {'q': 8641, 'coprime': 6033, 'factorizations': 2, 'divisors': 8, 'direct': 5043, 'products': 3257}
+complete p 29983 q interval 105398 316206 {'q': 8603, 'coprime': 6005, 'direct': 4882, 'products': 2485}
+complete p 29989 q interval 105324 315984 {'q': 8603, 'coprime': 6005, 'factorizations': 4, 'divisors': 24, 'direct': 4148, 'products': 2663}
+complete p 30013 q interval 105029 315099 {'q': 8573, 'coprime': 5989, 'factorizations': 1, 'divisors': 4, 'direct': 3700, 'products': 2234}
+complete p 30091 q interval 104085 312266 {'q': 8501, 'coprime': 5934, 'factorizations': 2, 'divisors': 72, 'direct': 6199, 'products': 3506}
+complete p 30097 q interval 104013 312051 {'q': 8495, 'coprime': 5930, 'factorizations': 1, 'divisors': 16, 'direct': 5007, 'products': 2908}
+complete p 30103 q interval 103942 311837 {'q': 8495, 'coprime': 5930, 'factorizations': 3, 'divisors': 32, 'direct': 3742, 'products': 2320}
+complete p 30109 q interval 103870 311622 {'q': 8485, 'coprime': 5924, 'factorizations': 1, 'divisors': 8, 'direct': 5322, 'products': 2831}
+complete p 30181 q interval 103022 309078 {'q': 8424, 'coprime': 5878, 'direct': 6303, 'products': 3728}
+complete p 30187 q interval 102952 308869 {'q': 8414, 'coprime': 5871, 'direct': 3956, 'products': 2149}
+complete p 30223 q interval 102536 307619 {'q': 8385, 'coprime': 5847, 'factorizations': 2, 'divisors': 24, 'direct': 4019, 'products': 2358}
+complete p 30241 q interval 102329 306999 {'q': 8374, 'coprime': 5844, 'factorizations': 1, 'divisors': 4, 'direct': 4705, 'products': 2884}
+complete p 30259 q interval 102124 306383 {'q': 8358, 'coprime': 5832, 'factorizations': 1, 'divisors': 16, 'direct': 4967, 'products': 2630}
+complete p 30307 q interval 101581 304754 {'q': 8318, 'coprime': 5800, 'factorizations': 2, 'divisors': 32, 'direct': 4243, 'products': 2898}
+complete p 30313 q interval 101513 304552 {'q': 8312, 'coprime': 5795, 'factorizations': 1, 'divisors': 2, 'direct': 4896, 'products': 2781}
+complete p 30319 q interval 101446 304350 {'q': 8304, 'coprime': 5788, 'factorizations': 2, 'divisors': 68, 'direct': 3954, 'products': 2216}
+complete p 30367 q interval 100912 302749 {'q': 8261, 'coprime': 5753, 'direct': 4788, 'products': 2587}
+complete p 30391 q interval 100648 301956 {'q': 8246, 'coprime': 5743, 'factorizations': 1, 'divisors': 16, 'direct': 3519, 'products': 2065}
+complete p 30427 q interval 100256 300778 {'q': 8212, 'coprime': 5718, 'factorizations': 2, 'divisors': 40, 'direct': 4245, 'products': 2432}
+complete p 30493 q interval 99546 298648 {'q': 8154, 'coprime': 5685, 'factorizations': 1, 'divisors': 4, 'direct': 5368, 'products': 3600}
+complete p 30517 q interval 99291 297883 {'q': 8136, 'coprime': 5673, 'direct': 6114, 'products': 4005}
+complete p 30529 q interval 99164 297503 {'q': 8130, 'coprime': 5667, 'factorizations': 1, 'divisors': 4, 'direct': 4940, 'products': 3137}
+complete p 30553 q interval 98912 296746 {'q': 8108, 'coprime': 5648, 'factorizations': 3, 'divisors': 96, 'direct': 2932, 'products': 1849}
+complete p 30559 q interval 98849 296557 {'q': 8104, 'coprime': 5646, 'factorizations': 4, 'divisors': 52, 'direct': 4222, 'products': 2621}
+complete p 30577 q interval 98661 295993 {'q': 8090, 'coprime': 5634, 'factorizations': 1, 'divisors': 32, 'direct': 5364, 'products': 3090}
+complete p 30637 q interval 98041 294135 {'q': 8041, 'coprime': 5602, 'factorizations': 1, 'divisors': 2, 'direct': 4948, 'products': 3138}
+complete p 30643 q interval 97980 293951 {'q': 8036, 'coprime': 5599, 'factorizations': 2, 'divisors': 48, 'direct': 4311, 'products': 2576}
+complete p 30649 q interval 97919 293767 {'q': 8029, 'coprime': 5593, 'factorizations': 1, 'divisors': 8, 'direct': 4221, 'products': 2527}
+complete p 30661 q interval 97796 293400 {'q': 8024, 'coprime': 5591, 'factorizations': 1, 'divisors': 20, 'direct': 4977, 'products': 2582}
+complete p 30697 q interval 97432 292306 {'q': 7994, 'coprime': 5570, 'factorizations': 1, 'divisors': 8, 'direct': 4512, 'products': 2432}
+complete p 30727 q interval 97131 291403 {'q': 7975, 'coprime': 5559, 'factorizations': 2, 'divisors': 36, 'direct': 3815, 'products': 2169}
+complete p 30763 q interval 96773 290329 {'q': 7941, 'coprime': 5535, 'factorizations': 1, 'divisors': 2, 'direct': 3325, 'products': 1930}
+complete p 30781 q interval 96595 289796 {'q': 7930, 'coprime': 5526, 'factorizations': 1, 'divisors': 32, 'direct': 4051, 'products': 2525}
+complete p 30829 q interval 96126 288387 {'q': 7886, 'coprime': 5499, 'factorizations': 1, 'divisors': 64, 'direct': 6176, 'products': 3423}
+complete p 30853 q interval 95893 287690 {'q': 7877, 'coprime': 5492, 'factorizations': 3, 'divisors': 20, 'direct': 6675, 'products': 4115}
+complete p 30859 q interval 95835 287516 {'q': 7876, 'coprime': 5492, 'factorizations': 2, 'divisors': 16, 'direct': 6057, 'products': 3391}
+complete p 30871 q interval 95720 287169 {'q': 7864, 'coprime': 5482, 'factorizations': 1, 'divisors': 16, 'direct': 5465, 'products': 2754}
+complete p 30937 q interval 95091 285282 {'q': 7820, 'coprime': 5454, 'factorizations': 2, 'divisors': 48, 'direct': 4099, 'products': 2502}
+complete p 30949 q interval 94977 284943 {'q': 7815, 'coprime': 5448, 'factorizations': 1, 'divisors': 16, 'direct': 4203, 'products': 2402}
+complete p 31033 q interval 94195 282595 {'q': 7764, 'coprime': 5412, 'factorizations': 1, 'divisors': 8, 'direct': 4953, 'products': 2301}
+complete p 31039 q interval 94140 282429 {'q': 7757, 'coprime': 5405, 'factorizations': 1, 'divisors': 2, 'direct': 3922, 'products': 2384}
+complete p 31069 q interval 93865 281605 {'q': 7736, 'coprime': 5392, 'factorizations': 3, 'divisors': 52, 'direct': 6159, 'products': 3978}
+complete p 31081 q interval 93756 281277 {'q': 7728, 'coprime': 5385, 'factorizations': 1, 'divisors': 32, 'direct': 4872, 'products': 3181}
+complete p 31123 q interval 93375 280136 {'q': 7693, 'coprime': 5358, 'direct': 5537, 'products': 3430}
+complete p 31147 q interval 93160 279490 {'q': 7675, 'coprime': 5349, 'factorizations': 2, 'divisors': 22, 'direct': 4993, 'products': 2387}
+complete p 31153 q interval 93106 279329 {'q': 7674, 'coprime': 5352, 'factorizations': 3, 'divisors': 16, 'direct': 4647, 'products': 2422}
+complete p 31183 q interval 92839 278528 {'q': 7658, 'coprime': 5340, 'factorizations': 2, 'divisors': 20, 'direct': 4552, 'products': 2993}
+complete p 31189 q interval 92786 278369 {'q': 7655, 'coprime': 5338, 'factorizations': 2, 'divisors': 16, 'direct': 5043, 'products': 2361}
+complete p 31237 q interval 92364 277102 {'q': 7631, 'coprime': 5320, 'factorizations': 2, 'divisors': 20, 'direct': 6443, 'products': 3638}
+complete p 31249 q interval 92259 276788 {'q': 7621, 'coprime': 5315, 'factorizations': 1, 'divisors': 4, 'direct': 5235, 'products': 3152}
+complete p 31267 q interval 92103 276318 {'q': 7616, 'coprime': 5312, 'factorizations': 2, 'divisors': 20, 'direct': 5046, 'products': 2612}
+complete p 31321 q interval 91637 274922 {'q': 7582, 'coprime': 5288, 'factorizations': 1, 'divisors': 4, 'direct': 4347, 'products': 2133}
+complete p 31333 q interval 91535 274614 {'q': 7572, 'coprime': 5281, 'direct': 3790, 'products': 2348}
+complete p 31357 q interval 91331 274002 {'q': 7558, 'coprime': 5270, 'factorizations': 1, 'divisors': 16, 'direct': 5178, 'products': 3626}
+complete p 31477 q interval 90328 270993 {'q': 7484, 'coprime': 5223, 'direct': 5866, 'products': 3737}
+complete p 31489 q interval 90229 270697 {'q': 7477, 'coprime': 5219, 'factorizations': 1, 'divisors': 16, 'direct': 3593, 'products': 2085}
+complete p 31531 q interval 89886 269667 {'q': 7452, 'coprime': 5203, 'factorizations': 3, 'divisors': 28, 'direct': 4139, 'products': 1990}
+complete p 31543 q interval 89789 269375 {'q': 7444, 'coprime': 5197, 'factorizations': 2, 'divisors': 40, 'direct': 5238, 'products': 3894}
+complete p 31567 q interval 89595 268794 {'q': 7426, 'coprime': 5185, 'factorizations': 1, 'divisors': 16, 'direct': 4771, 'products': 2656}
+complete p 31573 q interval 89546 268649 {'q': 7420, 'coprime': 5180, 'factorizations': 1, 'divisors': 4, 'direct': 4232, 'products': 2118}
+complete p 31627 q interval 89115 267354 {'q': 7386, 'coprime': 5158, 'factorizations': 1, 'divisors': 8, 'direct': 3198, 'products': 1914}
+complete p 31663 q interval 88830 266500 {'q': 7364, 'coprime': 5146, 'factorizations': 2, 'divisors': 34, 'direct': 5944, 'products': 3385}
+complete p 31687 q interval 88642 265935 {'q': 7357, 'coprime': 5141, 'factorizations': 3, 'divisors': 16, 'direct': 3558, 'products': 2036}
+complete p 31699 q interval 88548 265654 {'q': 7347, 'coprime': 5134, 'direct': 4632, 'products': 2403}
+complete p 31741 q interval 88222 264676 {'q': 7312, 'coprime': 5108, 'factorizations': 2, 'divisors': 20, 'direct': 2139, 'products': 1297}
+complete p 31771 q interval 87991 263983 {'q': 7290, 'coprime': 5092, 'factorizations': 1, 'divisors': 4, 'direct': 2802, 'products': 1837}
+complete p 31873 q interval 87218 261664 {'q': 7236, 'coprime': 5058, 'factorizations': 2, 'divisors': 12, 'direct': 3691, 'products': 2311}
+complete p 31981 q interval 86420 259268 {'q': 7174, 'coprime': 5017, 'direct': 4763, 'products': 3489}
+complete p 32029 q interval 86071 258222 {'q': 7156, 'coprime': 5003, 'factorizations': 2, 'divisors': 18, 'direct': 4893, 'products': 2712}
+complete p 32077 q interval 85726 257188 {'q': 7127, 'coprime': 4979, 'direct': 2646, 'products': 1380}
+complete p 32083 q interval 85684 257059 {'q': 7125, 'coprime': 4978, 'factorizations': 1, 'divisors': 32, 'direct': 1926, 'products': 1197}
+complete p 32089 q interval 85641 256931 {'q': 7122, 'coprime': 4976, 'factorizations': 1, 'divisors': 16, 'direct': 2065, 'products': 1511}
+complete p 32173 q interval 85048 255153 {'q': 7079, 'coprime': 4946, 'factorizations': 1, 'divisors': 2, 'direct': 3443, 'products': 2528}
+complete p 32191 q interval 84923 254777 {'q': 7063, 'coprime': 4935, 'factorizations': 1, 'divisors': 8, 'direct': 4079, 'products': 1808}
+complete p 32203 q interval 84839 254526 {'q': 7060, 'coprime': 4933, 'factorizations': 2, 'divisors': 56, 'direct': 2789, 'products': 1830}
+complete p 32233 q interval 84632 253904 {'q': 7040, 'coprime': 4919, 'factorizations': 1, 'divisors': 8, 'direct': 5168, 'products': 2945}
+complete p 32257 q interval 84467 253409 {'q': 7023, 'coprime': 4909, 'factorizations': 2, 'divisors': 20, 'direct': 1848, 'products': 1202}
+complete p 32323 q interval 84018 252061 {'q': 6993, 'coprime': 4887, 'direct': 3231, 'products': 1986}
+complete p 32341 q interval 83896 251697 {'q': 6977, 'coprime': 4877, 'factorizations': 1, 'divisors': 4, 'direct': 2051, 'products': 1178}
+complete p 32359 q interval 83775 251334 {'q': 6965, 'coprime': 4868, 'factorizations': 1, 'divisors': 8, 'direct': 3428, 'products': 1812}
+complete p 32371 q interval 83695 251093 {'q': 6958, 'coprime': 4862, 'factorizations': 1, 'divisors': 8, 'direct': 3886, 'products': 2486}
+complete p 32377 q interval 83655 250973 {'q': 6955, 'coprime': 4859, 'factorizations': 1, 'divisors': 8, 'direct': 3408, 'products': 2343}
+complete p 32401 q interval 83495 250494 {'q': 6946, 'coprime': 4857, 'factorizations': 1, 'divisors': 16, 'direct': 3671, 'products': 2149}
+complete p 32443 q interval 83217 249661 {'q': 6941, 'coprime': 4855, 'factorizations': 3, 'divisors': 50, 'direct': 2354, 'products': 1397}
+complete p 32467 q interval 83060 249188 {'q': 6927, 'coprime': 4841, 'factorizations': 1, 'divisors': 32, 'direct': 3069, 'products': 2009}
+complete p 32491 q interval 82903 248718 {'q': 6915, 'coprime': 4831, 'factorizations': 1, 'divisors': 32, 'direct': 2291, 'products': 1509}
+complete p 32497 q interval 82864 248601 {'q': 6911, 'coprime': 4827, 'factorizations': 1, 'divisors': 16, 'direct': 3027, 'products': 2234}
+complete p 32503 q interval 82825 248484 {'q': 6908, 'coprime': 4825, 'direct': 3166, 'products': 1509}
+complete p 32533 q interval 82631 247902 {'q': 6890, 'coprime': 4813, 'factorizations': 3, 'divisors': 64, 'direct': 2961, 'products': 1804}
+complete p 32569 q interval 82400 247208 {'q': 6872, 'coprime': 4805, 'direct': 3137, 'products': 1806}
+complete p 32587 q interval 82285 246863 {'q': 6864, 'coprime': 4802, 'direct': 3814, 'products': 2386}
+complete p 32611 q interval 82132 246405 {'q': 6857, 'coprime': 4797, 'factorizations': 2, 'divisors': 12, 'direct': 6050, 'products': 3549}
+complete p 32653 q interval 81867 245609 {'q': 6836, 'coprime': 4786, 'factorizations': 1, 'divisors': 12, 'direct': 5837, 'products': 3078}
+complete p 32707 q interval 81530 244597 {'q': 6806, 'coprime': 4765, 'factorizations': 1, 'divisors': 8, 'direct': 2384, 'products': 1502}
+complete p 32719 q interval 81455 244373 {'q': 6799, 'coprime': 4761, 'factorizations': 2, 'divisors': 8, 'direct': 2859, 'products': 1628}
+complete p 32749 q interval 81270 243817 {'q': 6783, 'coprime': 4746, 'direct': 4831, 'products': 3047}
+complete p 32797 q interval 80976 242935 {'q': 6763, 'coprime': 4732, 'factorizations': 1, 'divisors': 4, 'direct': 4758, 'products': 3574}
+complete p 32803 q interval 80939 242825 {'q': 6760, 'coprime': 4730, 'factorizations': 1, 'divisors': 8, 'direct': 4006, 'products': 2098}
+complete p 32833 q interval 80757 242279 {'q': 6746, 'coprime': 4724, 'direct': 4626, 'products': 2688}
+complete p 32839 q interval 80721 242170 {'q': 6744, 'coprime': 4723, 'direct': 2981, 'products': 1681}
+complete p 32887 q interval 80432 241304 {'q': 6717, 'coprime': 4705, 'factorizations': 1, 'divisors': 4, 'direct': 3915, 'products': 2335}
+complete p 32917 q interval 80253 240768 {'q': 6700, 'coprime': 4697, 'factorizations': 2, 'divisors': 20, 'direct': 2829, 'products': 1510}
+complete p 32971 q interval 79934 239810 {'q': 6684, 'coprime': 4687, 'direct': 3308, 'products': 1900}
+complete p 33013 q interval 79688 239073 {'q': 6665, 'coprime': 4674, 'factorizations': 2, 'divisors': 24, 'direct': 2405, 'products': 1331}
+complete p 33037 q interval 79549 238654 {'q': 6659, 'coprime': 4667, 'factorizations': 2, 'divisors': 72, 'direct': 3653, 'products': 2043}
+complete p 33049 q interval 79479 238446 {'q': 6653, 'coprime': 4664, 'direct': 5086, 'products': 2457}
+complete p 33073 q interval 79341 238030 {'q': 6638, 'coprime': 4654, 'factorizations': 1, 'divisors': 8, 'direct': 3685, 'products': 1851}
+complete p 33091 q interval 79238 237720 {'q': 6631, 'coprime': 4650, 'direct': 4554, 'products': 3203}
+complete p 33181 q interval 78726 236186 {'q': 6591, 'coprime': 4619, 'direct': 2390, 'products': 1717}
+complete p 33199 q interval 78625 235883 {'q': 6587, 'coprime': 4615, 'factorizations': 1, 'divisors': 4, 'direct': 1756, 'products': 1288}
+complete p 33223 q interval 78491 235480 {'q': 6580, 'coprime': 4607, 'direct': 3401, 'products': 1785}
+complete p 33247 q interval 78357 235079 {'q': 6571, 'coprime': 4599, 'factorizations': 1, 'divisors': 16, 'direct': 1966, 'products': 1121}
+complete p 33289 q interval 78125 234382 {'q': 6553, 'coprime': 4586, 'factorizations': 2, 'divisors': 24, 'direct': 2966, 'products': 2457}
+complete p 33301 q interval 78059 234184 {'q': 6544, 'coprime': 4580, 'direct': 2451, 'products': 1495}
+complete p 33331 q interval 77895 233691 {'q': 6535, 'coprime': 4573, 'direct': 3428, 'products': 2265}
+complete p 33343 q interval 77829 233495 {'q': 6531, 'coprime': 4572, 'direct': 3283, 'products': 2627}
+complete p 33349 q interval 77796 233397 {'q': 6529, 'coprime': 4571, 'direct': 2181, 'products': 1450}
+complete p 33391 q interval 77569 232714 {'q': 6517, 'coprime': 4568, 'factorizations': 1, 'divisors': 32, 'direct': 4735, 'products': 2743}
+complete p 33409 q interval 77472 232423 {'q': 6512, 'coprime': 4563, 'factorizations': 2, 'divisors': 32, 'direct': 5105, 'products': 3066}
+complete p 33457 q interval 77215 231652 {'q': 6495, 'coprime': 4548, 'factorizations': 1, 'divisors': 8, 'direct': 3191, 'products': 1660}
+complete p 33469 q interval 77151 231461 {'q': 6485, 'coprime': 4540, 'direct': 3334, 'products': 1996}
+complete p 33493 q interval 77024 231079 {'q': 6476, 'coprime': 4534, 'factorizations': 2, 'divisors': 20, 'direct': 1575, 'products': 1022}
+complete p 33547 q interval 76740 230227 {'q': 6448, 'coprime': 4519, 'factorizations': 2, 'divisors': 24, 'direct': 2842, 'products': 2063}
+complete p 33577 q interval 76583 229757 {'q': 6428, 'coprime': 4504, 'factorizations': 1, 'divisors': 8, 'direct': 1941, 'products': 1262}
+complete p 33589 q interval 76521 229570 {'q': 6424, 'coprime': 4501, 'factorizations': 1, 'divisors': 8, 'direct': 2833, 'products': 1826}
+complete p 33601 q interval 76459 229383 {'q': 6419, 'coprime': 4498, 'direct': 3608, 'products': 1946}
+complete p 33619 q interval 76366 229104 {'q': 6411, 'coprime': 4493, 'factorizations': 1, 'divisors': 2, 'direct': 2472, 'products': 1674}
+complete p 33679 q interval 76058 228181 {'q': 6385, 'coprime': 4475, 'factorizations': 1, 'divisors': 8, 'direct': 3759, 'products': 2185}
+complete p 33721 q interval 75845 227541 {'q': 6372, 'coprime': 4468, 'factorizations': 1, 'divisors': 16, 'direct': 3055, 'products': 1807}
+complete p 33751 q interval 75693 227087 {'q': 6359, 'coprime': 4459, 'factorizations': 3, 'divisors': 76, 'direct': 1857, 'products': 1284}
+complete p 33757 q interval 75663 226996 {'q': 6358, 'coprime': 4458, 'direct': 4283, 'products': 2596}
+complete p 33811 q interval 75393 226187 {'q': 6341, 'coprime': 4447, 'direct': 1596, 'products': 1035}
+complete p 33829 q interval 75304 225919 {'q': 6333, 'coprime': 4444, 'factorizations': 1, 'divisors': 2, 'direct': 2741, 'products': 2125}
+complete p 33871 q interval 75097 225297 {'q': 6319, 'coprime': 4436, 'direct': 3655, 'products': 2227}
+complete p 33889 q interval 75008 225032 {'q': 6310, 'coprime': 4430, 'factorizations': 2, 'divisors': 24, 'direct': 2093, 'products': 1154}
+complete p 33931 q interval 74803 224417 {'q': 6295, 'coprime': 4417, 'factorizations': 1, 'divisors': 8, 'direct': 2122, 'products': 1259}
+complete p 33937 q interval 74774 224330 {'q': 6295, 'coprime': 4417, 'factorizations': 2, 'divisors': 40, 'direct': 2499, 'products': 1402}
+complete p 33961 q interval 74658 223981 {'q': 6283, 'coprime': 4409, 'direct': 2763, 'products': 1960}
+complete p 33997 q interval 74485 223461 {'q': 6272, 'coprime': 4400, 'factorizations': 1, 'divisors': 48, 'direct': 3144, 'products': 1829}
+complete p 34039 q interval 74284 222858 {'q': 6258, 'coprime': 4385, 'factorizations': 1, 'divisors': 4, 'direct': 4028, 'products': 2818}
+complete p 34057 q interval 74198 222601 {'q': 6251, 'coprime': 4382, 'factorizations': 2, 'divisors': 16, 'direct': 2445, 'products': 1588}
+complete p 34129 q interval 73859 221583 {'q': 6228, 'coprime': 4367, 'factorizations': 1, 'divisors': 8, 'direct': 2148, 'products': 1257}
+complete p 34141 q interval 73803 221415 {'q': 6225, 'coprime': 4364, 'factorizations': 1, 'divisors': 16, 'direct': 1837, 'products': 1253}
+complete p 34147 q interval 73775 221330 {'q': 6225, 'coprime': 4364, 'factorizations': 1, 'divisors': 4, 'direct': 2474, 'products': 1499}
+complete p 34171 q interval 73663 220995 {'q': 6212, 'coprime': 4357, 'direct': 2848, 'products': 2096}
+complete p 34183 q interval 73607 220828 {'q': 6207, 'coprime': 4354, 'factorizations': 1, 'divisors': 2, 'direct': 2468, 'products': 1453}
+complete p 34213 q interval 73468 220412 {'q': 6195, 'coprime': 4345, 'factorizations': 2, 'divisors': 80, 'direct': 1294, 'products': 979}
+complete p 34261 q interval 73248 219751 {'q': 6175, 'coprime': 4333, 'direct': 3558, 'products': 1889}
+complete p 34267 q interval 73221 219669 {'q': 6174, 'coprime': 4332, 'factorizations': 1, 'divisors': 2, 'direct': 2258, 'products': 1378}
+complete p 34273 q interval 73193 219586 {'q': 6170, 'coprime': 4328, 'direct': 2830, 'products': 1372}
+complete p 34303 q interval 73057 219177 {'q': 6157, 'coprime': 4318, 'factorizations': 1, 'divisors': 16, 'direct': 1539, 'products': 997}
+complete p 34381 q interval 72706 218123 {'q': 6128, 'coprime': 4296, 'factorizations': 2, 'divisors': 48, 'direct': 3238, 'products': 2358}
+complete p 34471 q interval 72306 216925 {'q': 6103, 'coprime': 4276, 'factorizations': 1, 'divisors': 4, 'direct': 1669, 'products': 1097}
+complete p 34483 q interval 72254 216767 {'q': 6098, 'coprime': 4274, 'factorizations': 2, 'divisors': 40, 'direct': 1655, 'products': 1242}
+complete p 34501 q interval 72175 216530 {'q': 6092, 'coprime': 4268, 'direct': 2029, 'products': 1416}
+complete p 34513 q interval 72122 216373 {'q': 6086, 'coprime': 4264, 'factorizations': 1, 'divisors': 8, 'direct': 1331, 'products': 849}
+complete p 34519 q interval 72096 216295 {'q': 6086, 'coprime': 4264, 'factorizations': 2, 'divisors': 24, 'direct': 2134, 'products': 1220}
+complete p 34543 q interval 71992 215981 {'q': 6080, 'coprime': 4261, 'factorizations': 1, 'divisors': 8, 'direct': 3220, 'products': 1618}
+complete p 34549 q interval 71966 215903 {'q': 6079, 'coprime': 4259, 'direct': 2656, 'products': 1658}
+complete p 34591 q interval 71784 215358 {'q': 6064, 'coprime': 4250, 'factorizations': 1, 'divisors': 2, 'direct': 2924, 'products': 1715}
+complete p 34603 q interval 71732 215203 {'q': 6061, 'coprime': 4248, 'direct': 3151, 'products': 2399}
+complete p 34651 q interval 71527 214587 {'q': 6046, 'coprime': 4236, 'factorizations': 2, 'divisors': 24, 'direct': 3855, 'products': 2160}
+complete p 34687 q interval 71374 214128 {'q': 6034, 'coprime': 4229, 'direct': 3958, 'products': 1957}
+complete p 34729 q interval 71197 213597 {'q': 6024, 'coprime': 4222, 'factorizations': 1, 'divisors': 4, 'direct': 3536, 'products': 2140}
+complete p 34819 q interval 70822 212471 {'q': 6001, 'coprime': 4204, 'factorizations': 2, 'divisors': 24, 'direct': 2752, 'products': 1618}
+complete p 34843 q interval 70723 212174 {'q': 5993, 'coprime': 4197, 'direct': 2966, 'products': 1906}
+complete p 34849 q interval 70698 212100 {'q': 5991, 'coprime': 4195, 'direct': 2020, 'products': 1246}
+complete p 34897 q interval 70501 211509 {'q': 5978, 'coprime': 4186, 'factorizations': 2, 'divisors': 48, 'direct': 3469, 'products': 1817}
+complete p 34939 q interval 70330 210997 {'q': 5968, 'coprime': 4179, 'factorizations': 1, 'divisors': 64, 'direct': 2267, 'products': 1581}
+complete p 34963 q interval 70233 210706 {'q': 5963, 'coprime': 4177, 'factorizations': 1, 'divisors': 16, 'direct': 2800, 'products': 1325}
+complete p 34981 q interval 70161 210488 {'q': 5960, 'coprime': 4175, 'factorizations': 2, 'divisors': 68, 'direct': 2661, 'products': 1336}
+complete p 35053 q interval 69873 209625 {'q': 5931, 'coprime': 4156, 'factorizations': 1, 'divisors': 8, 'direct': 2259, 'products': 1344}
+complete p 35059 q interval 69849 209553 {'q': 5929, 'coprime': 4153, 'direct': 2851, 'products': 2217}
+complete p 35107 q interval 69659 208984 {'q': 5912, 'coprime': 4140, 'direct': 2876, 'products': 1791}
+complete p 35227 q interval 69192 207581 {'q': 5868, 'coprime': 4112, 'factorizations': 1, 'divisors': 32, 'direct': 1988, 'products': 1153}
+complete p 35281 q interval 68984 206959 {'q': 5849, 'coprime': 4101, 'factorizations': 1, 'divisors': 4, 'direct': 2715, 'products': 1398}
+complete p 35311 q interval 68870 206615 {'q': 5842, 'coprime': 4096, 'direct': 2797, 'products': 2206}
+complete p 35317 q interval 68847 206547 {'q': 5841, 'coprime': 4096, 'factorizations': 1, 'divisors': 4, 'direct': 2045, 'products': 1248}
+complete p 35323 q interval 68824 206479 {'q': 5840, 'coprime': 4096, 'direct': 2734, 'products': 1339}
+complete p 35401 q interval 68530 205596 {'q': 5815, 'coprime': 4076, 'factorizations': 1, 'divisors': 16, 'direct': 1751, 'products': 1313}
+complete p 35407 q interval 68508 205529 {'q': 5814, 'coprime': 4075, 'factorizations': 1, 'divisors': 8, 'direct': 2655, 'products': 1703}
+complete p 35437 q interval 68396 205193 {'q': 5802, 'coprime': 4065, 'direct': 2332, 'products': 1676}
+complete p 35449 q interval 68351 205059 {'q': 5797, 'coprime': 4062, 'factorizations': 1, 'divisors': 8, 'direct': 1537, 'products': 913}
+complete p 35509 q interval 68129 204393 {'q': 5781, 'coprime': 4053, 'direct': 2459, 'products': 1558}
+complete p 35521 q interval 68085 204260 {'q': 5777, 'coprime': 4050, 'direct': 2452, 'products': 1844}
+complete p 35527 q interval 68063 204194 {'q': 5778, 'coprime': 4051, 'factorizations': 1, 'divisors': 8, 'direct': 1712, 'products': 1111}
+complete p 35533 q interval 68041 204128 {'q': 5778, 'coprime': 4051, 'factorizations': 2, 'divisors': 24, 'direct': 2512, 'products': 1712}
+complete p 35569 q interval 67909 203733 {'q': 5768, 'coprime': 4040, 'factorizations': 1, 'divisors': 24, 'direct': 2552, 'products': 2032}
+complete p 35593 q interval 67822 203471 {'q': 5764, 'coprime': 4037, 'direct': 1342, 'products': 801}
+complete p 35677 q interval 67519 202563 {'q': 5743, 'coprime': 4022, 'factorizations': 2, 'divisors': 72, 'direct': 2125, 'products': 1349}
+complete p 35731 q interval 67326 201985 {'q': 5728, 'coprime': 4010, 'direct': 2603, 'products': 1421}
+complete p 35803 q interval 67072 201222 {'q': 5708, 'coprime': 3996, 'direct': 1750, 'products': 1053}
+complete p 35809 q interval 67051 201159 {'q': 5706, 'coprime': 3996, 'factorizations': 1, 'divisors': 16, 'direct': 1436, 'products': 873}
+complete p 35851 q interval 66904 200719 {'q': 5695, 'coprime': 3987, 'direct': 4675, 'products': 2473}
+complete p 35863 q interval 66863 200594 {'q': 5696, 'coprime': 3988, 'factorizations': 1, 'divisors': 16, 'direct': 3245, 'products': 2138}
+complete p 35869 q interval 66842 200531 {'q': 5695, 'coprime': 3987, 'factorizations': 1, 'divisors': 32, 'direct': 3160, 'products': 1622}
+complete p 35899 q interval 66738 200219 {'q': 5685, 'coprime': 3978, 'factorizations': 1, 'divisors': 8, 'direct': 2373, 'products': 1988}
+complete p 35911 q interval 66697 200095 {'q': 5686, 'coprime': 3977, 'factorizations': 2, 'divisors': 12, 'direct': 2488, 'products': 1099}
+complete p 35977 q interval 66470 199416 {'q': 5662, 'coprime': 3956, 'direct': 2205, 'products': 1253}
+complete p 35983 q interval 66450 199354 {'q': 5662, 'coprime': 3955, 'factorizations': 1, 'divisors': 16, 'direct': 1566, 'products': 1061}
+complete p 36037 q interval 66266 198804 {'q': 5649, 'coprime': 3946, 'direct': 2576, 'products': 1644}
+complete p 36067 q interval 66165 198500 {'q': 5641, 'coprime': 3944, 'factorizations': 1, 'divisors': 8, 'direct': 931, 'products': 642}
+complete p 36073 q interval 66145 198440 {'q': 5638, 'coprime': 3943, 'factorizations': 1, 'divisors': 16, 'direct': 826, 'products': 593}
+complete p 36097 q interval 66064 198198 {'q': 5628, 'coprime': 3935, 'factorizations': 1, 'divisors': 8, 'direct': 1893, 'products': 905}
+complete p 36109 q interval 66024 198078 {'q': 5623, 'coprime': 3931, 'direct': 1953, 'products': 918}
+complete p 36151 q interval 65884 197658 {'q': 5610, 'coprime': 3921, 'factorizations': 1, 'divisors': 4, 'direct': 792, 'products': 536}
+complete p 36187 q interval 65765 197300 {'q': 5598, 'coprime': 3913, 'direct': 1731, 'products': 1394}
+complete p 36229 q interval 65627 196885 {'q': 5591, 'coprime': 3908, 'factorizations': 1, 'divisors': 32, 'direct': 2054, 'products': 1203}
+complete p 36241 q interval 65587 196767 {'q': 5589, 'coprime': 3903, 'factorizations': 1, 'divisors': 24, 'direct': 2323, 'products': 1067}
+complete p 36307 q interval 65372 196122 {'q': 5576, 'coprime': 3894, 'direct': 3464, 'products': 1657}
+complete p 36313 q interval 65353 196064 {'q': 5575, 'coprime': 3895, 'factorizations': 2, 'divisors': 6, 'direct': 2468, 'products': 1208}
+complete p 36319 q interval 65333 196005 {'q': 5571, 'coprime': 3892, 'factorizations': 1, 'divisors': 8, 'direct': 2871, 'products': 1408}
+complete p 36373 q interval 65159 195483 {'q': 5560, 'coprime': 3883, 'factorizations': 3, 'divisors': 148, 'direct': 1857, 'products': 1261}
+complete p 36433 q interval 64968 194908 {'q': 5545, 'coprime': 3870, 'factorizations': 1, 'divisors': 2, 'direct': 1538, 'products': 1218}
+complete p 36451 q interval 64911 194737 {'q': 5540, 'coprime': 3867, 'factorizations': 1, 'divisors': 32, 'direct': 2604, 'products': 1137}
+complete p 36457 q interval 64892 194680 {'q': 5537, 'coprime': 3866, 'direct': 2612, 'products': 1436}
+complete p 36493 q interval 64778 194339 {'q': 5526, 'coprime': 3859, 'factorizations': 1, 'divisors': 8, 'direct': 1486, 'products': 977}
+complete p 36523 q interval 64684 194056 {'q': 5515, 'coprime': 3852, 'direct': 2647, 'products': 1276}
+complete p 36529 q interval 64665 193999 {'q': 5514, 'coprime': 3852, 'direct': 1655, 'products': 1007}
+complete p 36559 q interval 64571 193718 {'q': 5509, 'coprime': 3847, 'factorizations': 1, 'divisors': 16, 'direct': 2574, 'products': 1321}
+complete p 36571 q interval 64534 193606 {'q': 5508, 'coprime': 3844, 'direct': 2078, 'products': 1261}
+complete p 36583 q interval 64496 193494 {'q': 5504, 'coprime': 3843, 'factorizations': 1, 'divisors': 8, 'direct': 1380, 'products': 796}
+complete p 36643 q interval 64311 192937 {'q': 5487, 'coprime': 3829, 'direct': 1054, 'products': 763}
+complete p 36691 q interval 64163 192495 {'q': 5469, 'coprime': 3816, 'direct': 1025, 'products': 756}
+complete p 36697 q interval 64145 192440 {'q': 5469, 'coprime': 3816, 'factorizations': 1, 'divisors': 32, 'direct': 995, 'products': 593}
+complete p 36709 q interval 64108 192330 {'q': 5467, 'coprime': 3814, 'factorizations': 1, 'divisors': 16, 'direct': 1230, 'products': 914}
+complete p 36781 q interval 63890 191675 {'q': 5444, 'coprime': 3801, 'factorizations': 2, 'divisors': 10, 'direct': 2402, 'products': 1778}
+complete p 36787 q interval 63872 191620 {'q': 5444, 'coprime': 3802, 'direct': 3431, 'products': 2186}
+complete p 36793 q interval 63854 191566 {'q': 5442, 'coprime': 3800, 'direct': 2321, 'products': 1239}
+complete p 36877 q interval 63602 190812 {'q': 5426, 'coprime': 3788, 'factorizations': 1, 'divisors': 4, 'direct': 1528, 'products': 861}
+complete p 36901 q interval 63531 190598 {'q': 5421, 'coprime': 3784, 'factorizations': 1, 'divisors': 32, 'direct': 2142, 'products': 1260}
+complete p 36913 q interval 63495 190491 {'q': 5416, 'coprime': 3779, 'factorizations': 1, 'divisors': 4, 'direct': 1856, 'products': 1179}
+complete p 36919 q interval 63478 190438 {'q': 5417, 'coprime': 3780, 'factorizations': 3, 'divisors': 16, 'direct': 1682, 'products': 844}
+complete p 36943 q interval 63407 190226 {'q': 5412, 'coprime': 3776, 'factorizations': 1, 'divisors': 16, 'direct': 2083, 'products': 1128}
+complete p 36979 q interval 63301 189908 {'q': 5406, 'coprime': 3771, 'factorizations': 1, 'divisors': 8, 'direct': 3039, 'products': 1751}
+complete p 36997 q interval 63248 189750 {'q': 5399, 'coprime': 3766, 'direct': 2724, 'products': 1790}
+complete p 37021 q interval 63178 189540 {'q': 5393, 'coprime': 3765, 'factorizations': 1, 'divisors': 4, 'direct': 3060, 'products': 1509}
+complete p 37039 q interval 63126 189383 {'q': 5385, 'coprime': 3761, 'factorizations': 1, 'divisors': 4, 'direct': 1644, 'products': 995}
+complete p 37117 q interval 62901 188707 {'q': 5363, 'coprime': 3744, 'direct': 1352, 'products': 792}
+complete p 37123 q interval 62884 188656 {'q': 5360, 'coprime': 3742, 'direct': 1197, 'products': 695}
+complete p 37159 q interval 62781 188346 {'q': 5352, 'coprime': 3734, 'factorizations': 1, 'divisors': 8, 'direct': 1435, 'products': 872}
+complete p 37171 q interval 62746 188244 {'q': 5349, 'coprime': 3732, 'direct': 2514, 'products': 1783}
+complete p 37189 q interval 62695 188090 {'q': 5347, 'coprime': 3730, 'factorizations': 1, 'divisors': 16, 'direct': 2216, 'products': 1039}
+complete p 37243 q interval 62542 187631 {'q': 5334, 'coprime': 3724, 'factorizations': 1, 'divisors': 4, 'direct': 2362, 'products': 1098}
+complete p 37273 q interval 62458 187378 {'q': 5327, 'coprime': 3718, 'factorizations': 1, 'divisors': 32, 'direct': 2079, 'products': 1451}
+complete p 37321 q interval 62324 186975 {'q': 5313, 'coprime': 3707, 'direct': 1128, 'products': 673}
+complete p 37339 q interval 62273 186825 {'q': 5310, 'coprime': 3706, 'direct': 2304, 'products': 1065}
+complete p 37357 q interval 62223 186675 {'q': 5303, 'coprime': 3699, 'factorizations': 1, 'divisors': 32, 'direct': 1005, 'products': 686}
+complete p 37363 q interval 62207 186625 {'q': 5302, 'coprime': 3699, 'direct': 1860, 'products': 1443}
+complete p 37369 q interval 62190 186575 {'q': 5300, 'coprime': 3698, 'factorizations': 1, 'divisors': 64, 'direct': 1345, 'products': 891}
+complete p 37423 q interval 62041 186128 {'q': 5289, 'coprime': 3689, 'direct': 2266, 'products': 1306}
+complete p 37441 q interval 61992 185980 {'q': 5284, 'coprime': 3685, 'factorizations': 1, 'divisors': 16, 'direct': 1131, 'products': 622}
+complete p 37447 q interval 61975 185930 {'q': 5283, 'coprime': 3686, 'factorizations': 2, 'divisors': 36, 'direct': 1994, 'products': 916}
+complete p 37483 q interval 61877 185635 {'q': 5273, 'coprime': 3680, 'direct': 2956, 'products': 1502}
+complete p 37489 q interval 61861 185586 {'q': 5272, 'coprime': 3679, 'factorizations': 1, 'divisors': 16, 'direct': 1894, 'products': 1184}
+complete p 37501 q interval 61828 185488 {'q': 5267, 'coprime': 3675, 'factorizations': 1, 'divisors': 4, 'direct': 2247, 'products': 1243}
+complete p 37507 q interval 61812 185439 {'q': 5268, 'coprime': 3674, 'factorizations': 1, 'divisors': 8, 'direct': 2649, 'products': 1408}
+complete p 37537 q interval 61730 185196 {'q': 5261, 'coprime': 3672, 'direct': 1134, 'products': 727}
+complete p 37549 q interval 61698 185098 {'q': 5259, 'coprime': 3671, 'factorizations': 1, 'divisors': 8, 'direct': 2963, 'products': 1940}
+complete p 37567 q interval 61649 184953 {'q': 5256, 'coprime': 3666, 'factorizations': 2, 'divisors': 8, 'direct': 2430, 'products': 1391}
+complete p 37573 q interval 61633 184904 {'q': 5255, 'coprime': 3666, 'factorizations': 1, 'divisors': 16, 'direct': 3128, 'products': 1847}
+complete p 37579 q interval 61617 184856 {'q': 5255, 'coprime': 3665, 'direct': 2802, 'products': 1758}
+complete p 37591 q interval 61585 184759 {'q': 5253, 'coprime': 3664, 'factorizations': 1, 'divisors': 4, 'direct': 1655, 'products': 963}
+complete p 37633 q interval 61472 184422 {'q': 5243, 'coprime': 3658, 'direct': 2602, 'products': 1264}
+complete p 37693 q interval 61313 183944 {'q': 5229, 'coprime': 3646, 'direct': 2570, 'products': 1742}
+complete p 37699 q interval 61297 183896 {'q': 5228, 'coprime': 3646, 'factorizations': 1, 'divisors': 8, 'direct': 1780, 'products': 1170}
+complete p 37717 q interval 61250 183753 {'q': 5225, 'coprime': 3643, 'factorizations': 1, 'divisors': 8, 'direct': 1590, 'products': 915}
+complete p 37747 q interval 61171 183517 {'q': 5218, 'coprime': 3640, 'direct': 1276, 'products': 841}
+complete p 37783 q interval 61076 183234 {'q': 5205, 'coprime': 3632, 'direct': 2596, 'products': 1760}
+complete p 37831 q interval 60951 182859 {'q': 5199, 'coprime': 3627, 'direct': 920, 'products': 645}
+complete p 37879 q interval 60827 182486 {'q': 5189, 'coprime': 3622, 'direct': 2542, 'products': 1374}
+complete p 37951 q interval 60642 181932 {'q': 5175, 'coprime': 3612, 'factorizations': 1, 'divisors': 2, 'direct': 2280, 'products': 1022}
+complete p 37957 q interval 60627 181886 {'q': 5175, 'coprime': 3610, 'factorizations': 1, 'divisors': 8, 'direct': 2716, 'products': 1937}
+complete p 37963 q interval 60612 181840 {'q': 5173, 'coprime': 3610, 'direct': 2754, 'products': 2069}
+complete p 37987 q interval 60551 181657 {'q': 5167, 'coprime': 3605, 'direct': 2691, 'products': 1528}
+complete p 38011 q interval 60490 181474 {'q': 5161, 'coprime': 3601, 'direct': 1139, 'products': 762}
+complete p 38047 q interval 60399 181201 {'q': 5153, 'coprime': 3596, 'direct': 1725, 'products': 1017}
+complete p 38053 q interval 60384 181156 {'q': 5153, 'coprime': 3597, 'factorizations': 1, 'divisors': 64, 'direct': 1170, 'products': 748}
+complete p 38083 q interval 60308 180930 {'q': 5149, 'coprime': 3594, 'direct': 3344, 'products': 2140}
+complete p 38119 q interval 60218 180659 {'q': 5143, 'coprime': 3591, 'factorizations': 1, 'divisors': 16, 'direct': 2075, 'products': 1270}
+complete p 38167 q interval 60099 180301 {'q': 5139, 'coprime': 3585, 'direct': 3456, 'products': 1856}
+complete p 38197 q interval 60025 180079 {'q': 5134, 'coprime': 3581, 'direct': 1276, 'products': 842}
+complete p 38239 q interval 59921 179768 {'q': 5123, 'coprime': 3572, 'factorizations': 1, 'divisors': 8, 'direct': 928, 'products': 495}
+complete p 38281 q interval 59818 179460 {'q': 5110, 'coprime': 3561, 'factorizations': 1, 'divisors': 8, 'direct': 625, 'products': 457}
+complete p 38287 q interval 59804 179416 {'q': 5110, 'coprime': 3563, 'factorizations': 1, 'divisors': 2, 'direct': 1643, 'products': 883}
+complete p 38299 q interval 59775 179328 {'q': 5111, 'coprime': 3562, 'factorizations': 1, 'divisors': 16, 'direct': 2985, 'products': 1830}
+complete p 38329 q interval 59702 179109 {'q': 5100, 'coprime': 3555, 'direct': 1537, 'products': 958}
+complete p 38371 q interval 59600 178804 {'q': 5088, 'coprime': 3544, 'factorizations': 1, 'divisors': 32, 'direct': 1900, 'products': 1052}
+complete p 38377 q interval 59586 178761 {'q': 5088, 'coprime': 3543, 'direct': 2358, 'products': 1149}
+complete p 38431 q interval 59456 178372 {'q': 5075, 'coprime': 3537, 'factorizations': 2, 'divisors': 8, 'direct': 1563, 'products': 963}
+complete p 38449 q interval 59413 178243 {'q': 5072, 'coprime': 3535, 'factorizations': 1, 'divisors': 16, 'direct': 1778, 'products': 920}
+complete p 38461 q interval 59384 178157 {'q': 5070, 'coprime': 3533, 'direct': 3284, 'products': 1879}
+complete p 38557 q interval 59157 177475 {'q': 5052, 'coprime': 3520, 'factorizations': 1, 'divisors': 8, 'direct': 2253, 'products': 1276}
+complete p 38593 q interval 59072 177221 {'q': 5047, 'coprime': 3516, 'factorizations': 2, 'divisors': 36, 'direct': 1504, 'products': 881}
+complete p 38629 q interval 58988 176968 {'q': 5040, 'coprime': 3512, 'direct': 2901, 'products': 2040}
+complete p 38671 q interval 58890 176675 {'q': 5034, 'coprime': 3509, 'factorizations': 1, 'divisors': 8, 'direct': 2168, 'products': 1045}
+complete p 38677 q interval 58877 176634 {'q': 5033, 'coprime': 3508, 'direct': 2619, 'products': 1140}
+complete p 38707 q interval 58807 176426 {'q': 5022, 'coprime': 3500, 'direct': 1896, 'products': 1381}
+complete p 38713 q interval 58793 176384 {'q': 5017, 'coprime': 3496, 'direct': 1323, 'products': 952}
+complete p 38749 q interval 58710 176136 {'q': 5011, 'coprime': 3491, 'factorizations': 1, 'divisors': 4, 'direct': 1964, 'products': 913}
+complete p 38767 q interval 58669 176012 {'q': 5008, 'coprime': 3488, 'direct': 3457, 'products': 2044}
+complete p 38791 q interval 58614 175847 {'q': 5001, 'coprime': 3484, 'direct': 1786, 'products': 946}
+complete p 38803 q interval 58587 175765 {'q': 5000, 'coprime': 3483, 'direct': 1136, 'products': 693}
+complete p 38833 q interval 58519 175560 {'q': 4997, 'coprime': 3482, 'factorizations': 1, 'divisors': 2, 'direct': 4047, 'products': 2082}
+complete p 38839 q interval 58505 175519 {'q': 4995, 'coprime': 3480, 'direct': 3431, 'products': 1837}
+complete p 38923 q interval 58316 174951 {'q': 4986, 'coprime': 3470, 'direct': 1925, 'products': 978}
+complete p 38953 q interval 58248 174749 {'q': 4978, 'coprime': 3466, 'direct': 898, 'products': 522}
+complete p 38959 q interval 58235 174709 {'q': 4979, 'coprime': 3467, 'factorizations': 2, 'divisors': 66, 'direct': 896, 'products': 456}
+complete p 38971 q interval 58208 174628 {'q': 4974, 'coprime': 3465, 'direct': 3214, 'products': 2197}
+complete p 38977 q interval 58195 174588 {'q': 4974, 'coprime': 3466, 'factorizations': 1, 'divisors': 8, 'direct': 2185, 'products': 1324}
+complete p 39019 q interval 58101 174308 {'q': 4971, 'coprime': 3466, 'factorizations': 1, 'divisors': 8, 'direct': 3201, 'products': 1488}
+complete p 39043 q interval 58048 174149 {'q': 4968, 'coprime': 3461, 'direct': 1488, 'products': 885}
+complete p 39079 q interval 57969 173910 {'q': 4960, 'coprime': 3453, 'direct': 979, 'products': 741}
+complete p 39097 q interval 57929 173792 {'q': 4958, 'coprime': 3452, 'factorizations': 1, 'divisors': 192, 'direct': 752, 'products': 512}
+complete p 39103 q interval 57916 173752 {'q': 4956, 'coprime': 3452, 'direct': 1743, 'products': 958}
+complete p 39133 q interval 57850 173555 {'q': 4949, 'coprime': 3447, 'factorizations': 1, 'divisors': 32, 'direct': 1136, 'products': 648}
+complete p 39163 q interval 57785 173359 {'q': 4947, 'coprime': 3447, 'factorizations': 1, 'divisors': 8, 'direct': 1334, 'products': 779}
+complete p 39217 q interval 57668 173007 {'q': 4943, 'coprime': 3446, 'direct': 2521, 'products': 1218}
+complete p 39229 q interval 57642 172930 {'q': 4939, 'coprime': 3443, 'factorizations': 1, 'divisors': 32, 'direct': 2254, 'products': 1470}
+complete p 39301 q interval 57487 172465 {'q': 4927, 'coprime': 3434, 'factorizations': 1, 'divisors': 16, 'direct': 1208, 'products': 633}
+complete p 39343 q interval 57398 172196 {'q': 4917, 'coprime': 3426, 'direct': 955, 'products': 697}
+complete p 39373 q interval 57334 172005 {'q': 4913, 'coprime': 3422, 'factorizations': 1, 'divisors': 16, 'direct': 2149, 'products': 1003}
+complete p 39397 q interval 57283 171853 {'q': 4913, 'coprime': 3421, 'factorizations': 1, 'divisors': 8, 'direct': 1128, 'products': 649}
+complete p 39439 q interval 57194 171587 {'q': 4905, 'coprime': 3413, 'direct': 2440, 'products': 1169}
+complete p 39499 q interval 57069 171210 {'q': 4897, 'coprime': 3407, 'factorizations': 1, 'divisors': 8, 'direct': 2082, 'products': 1039}
+complete p 39541 q interval 56981 170948 {'q': 4890, 'coprime': 3404, 'factorizations': 2, 'divisors': 20, 'direct': 801, 'products': 539}
+complete p 39607 q interval 56845 170538 {'q': 4877, 'coprime': 3394, 'factorizations': 1, 'divisors': 4, 'direct': 1524, 'products': 937}
+complete p 39631 q interval 56795 170390 {'q': 4874, 'coprime': 3391, 'direct': 3156, 'products': 1515}
+complete p 39667 q interval 56722 170169 {'q': 4866, 'coprime': 3384, 'factorizations': 1, 'divisors': 32, 'direct': 2133, 'products': 1121}
+complete p 39679 q interval 56697 170095 {'q': 4867, 'coprime': 3384, 'factorizations': 1, 'divisors': 16, 'direct': 2066, 'products': 1173}
+complete p 39727 q interval 56599 169802 {'q': 4861, 'coprime': 3379, 'factorizations': 2, 'divisors': 32, 'direct': 1127, 'products': 697}
+complete p 39733 q interval 56587 169765 {'q': 4858, 'coprime': 3378, 'factorizations': 1, 'divisors': 8, 'direct': 2076, 'products': 1258}
+complete p 39769 q interval 56514 169547 {'q': 4852, 'coprime': 3373, 'factorizations': 1, 'divisors': 4, 'direct': 2289, 'products': 1958}
+complete p 39799 q interval 56454 169365 {'q': 4850, 'coprime': 3372, 'direct': 2551, 'products': 1372}
+complete p 39847 q interval 56358 169076 {'q': 4846, 'coprime': 3367, 'factorizations': 1, 'divisors': 8, 'direct': 2912, 'products': 1477}
+complete p 39877 q interval 56298 168897 {'q': 4839, 'coprime': 3365, 'factorizations': 2, 'divisors': 20, 'direct': 1258, 'products': 891}
+complete p 39883 q interval 56286 168861 {'q': 4839, 'coprime': 3365, 'factorizations': 1, 'divisors': 64, 'direct': 2242, 'products': 1223}
+complete p 39901 q interval 56250 168753 {'q': 4839, 'coprime': 3365, 'factorizations': 1, 'divisors': 4, 'direct': 2842, 'products': 1852}
+complete p 39979 q interval 56096 168291 {'q': 4831, 'coprime': 3364, 'factorizations': 2, 'divisors': 20, 'direct': 1675, 'products': 1199}
+complete p 40009 q interval 56037 168114 {'q': 4826, 'coprime': 3360, 'factorizations': 1, 'divisors': 4, 'direct': 1364, 'products': 786}
+complete p 40063 q interval 55931 167797 {'q': 4815, 'coprime': 3352, 'factorizations': 1, 'divisors': 16, 'direct': 1008, 'products': 639}
+complete p 40087 q interval 55884 167657 {'q': 4816, 'coprime': 3353, 'direct': 3409, 'products': 2188}
+complete p 40093 q interval 55873 167622 {'q': 4814, 'coprime': 3352, 'direct': 2708, 'products': 1202}
+complete p 40099 q interval 55861 167587 {'q': 4812, 'coprime': 3351, 'direct': 1915, 'products': 985}
+complete p 40111 q interval 55838 167517 {'q': 4813, 'coprime': 3351, 'factorizations': 2, 'divisors': 24, 'direct': 1150, 'products': 801}
+complete p 40129 q interval 55803 167412 {'q': 4812, 'coprime': 3350, 'factorizations': 2, 'divisors': 48, 'direct': 2450, 'products': 1361}
+complete p 40153 q interval 55757 167273 {'q': 4807, 'coprime': 3346, 'direct': 1894, 'products': 969}
+complete p 40177 q interval 55710 167135 {'q': 4803, 'coprime': 3344, 'factorizations': 2, 'divisors': 80, 'direct': 993, 'products': 639}
+complete p 40189 q interval 55687 167066 {'q': 4798, 'coprime': 3339, 'direct': 2867, 'products': 1452}
+complete p 40213 q interval 55641 166928 {'q': 4796, 'coprime': 3338, 'direct': 1183, 'products': 590}
+complete p 40231 q interval 55607 166824 {'q': 4795, 'coprime': 3336, 'factorizations': 1, 'divisors': 8, 'direct': 2357, 'products': 1413}
+complete p 40351 q interval 55379 166141 {'q': 4772, 'coprime': 3318, 'factorizations': 1, 'divisors': 4, 'direct': 1568, 'products': 1363}
+complete p 40357 q interval 55368 166107 {'q': 4772, 'coprime': 3318, 'factorizations': 1, 'divisors': 64, 'direct': 1493, 'products': 646}
+complete p 40387 q interval 55312 165938 {'q': 4769, 'coprime': 3318, 'direct': 2880, 'products': 1617}
+complete p 40423 q interval 55244 165736 {'q': 4763, 'coprime': 3314, 'factorizations': 1, 'divisors': 16, 'direct': 1191, 'products': 680}
+complete p 40429 q interval 55233 165703 {'q': 4761, 'coprime': 3312, 'factorizations': 1, 'divisors': 4, 'direct': 940, 'products': 604}
+complete p 40471 q interval 55155 165468 {'q': 4756, 'coprime': 3305, 'factorizations': 1, 'divisors': 8, 'direct': 882, 'products': 672}
+complete p 40483 q interval 55133 165401 {'q': 4755, 'coprime': 3304, 'factorizations': 1, 'divisors': 16, 'direct': 1319, 'products': 740}
+complete p 40519 q interval 55066 165201 {'q': 4745, 'coprime': 3294, 'direct': 724, 'products': 510}
+complete p 40531 q interval 55044 165135 {'q': 4745, 'coprime': 3294, 'factorizations': 2, 'divisors': 40, 'direct': 598, 'products': 438}
+complete p 40591 q interval 54934 164804 {'q': 4738, 'coprime': 3287, 'direct': 1866, 'products': 832}
+complete p 40597 q interval 54923 164771 {'q': 4738, 'coprime': 3288, 'direct': 1088, 'products': 903}
+complete p 40609 q interval 54901 164705 {'q': 4737, 'coprime': 3287, 'direct': 2148, 'products': 1550}
+complete p 40639 q interval 54846 164541 {'q': 4728, 'coprime': 3281, 'direct': 1276, 'products': 986}
+complete p 40693 q interval 54748 164247 {'q': 4721, 'coprime': 3277, 'factorizations': 1, 'divisors': 8, 'direct': 1373, 'products': 932}
+complete p 40759 q interval 54629 163890 {'q': 4712, 'coprime': 3274, 'factorizations': 1, 'divisors': 4, 'direct': 2224, 'products': 1290}
+complete p 40771 q interval 54607 163825 {'q': 4711, 'coprime': 3274, 'direct': 2660, 'products': 1330}
+complete p 40801 q interval 54554 163664 {'q': 4709, 'coprime': 3275, 'direct': 3558, 'products': 1579}
+complete p 40813 q interval 54532 163600 {'q': 4708, 'coprime': 3275, 'factorizations': 2, 'divisors': 40, 'direct': 1854, 'products': 1006}
+complete p 40819 q interval 54521 163568 {'q': 4706, 'coprime': 3272, 'direct': 3453, 'products': 2209}
+complete p 40867 q interval 54436 163311 {'q': 4698, 'coprime': 3270, 'direct': 1815, 'products': 1147}
+complete p 40903 q interval 54372 163120 {'q': 4695, 'coprime': 3268, 'direct': 1619, 'products': 1085}
+complete p 40927 q interval 54330 162993 {'q': 4693, 'coprime': 3266, 'factorizations': 1, 'divisors': 8, 'direct': 1414, 'products': 913}
+complete p 40933 q interval 54319 162961 {'q': 4693, 'coprime': 3267, 'factorizations': 1, 'divisors': 4, 'direct': 1390, 'products': 695}
+complete p 40939 q interval 54309 162930 {'q': 4692, 'coprime': 3266, 'direct': 2133, 'products': 1255}
+complete p 40993 q interval 54214 162645 {'q': 4678, 'coprime': 3254, 'factorizations': 1, 'divisors': 16, 'direct': 682, 'products': 415}
+complete p 41011 q interval 54183 162551 {'q': 4676, 'coprime': 3252, 'direct': 1046, 'products': 708}
+complete p 41017 q interval 54172 162520 {'q': 4674, 'coprime': 3251, 'factorizations': 1, 'divisors': 8, 'direct': 1001, 'products': 523}
+complete p 41023 q interval 54162 162488 {'q': 4673, 'coprime': 3249, 'direct': 1758, 'products': 1442}
+complete p 41143 q interval 53954 161865 {'q': 4663, 'coprime': 3242, 'direct': 1580, 'products': 794}
+complete p 41149 q interval 53944 161834 {'q': 4662, 'coprime': 3242, 'direct': 1285, 'products': 691}
+complete p 41179 q interval 53892 161680 {'q': 4659, 'coprime': 3238, 'direct': 1727, 'products': 898}
+complete p 41203 q interval 53851 161556 {'q': 4656, 'coprime': 3235, 'direct': 1837, 'products': 1246}
+complete p 41221 q interval 53820 161464 {'q': 4652, 'coprime': 3234, 'direct': 1083, 'products': 627}
+complete p 41233 q interval 53800 161403 {'q': 4651, 'coprime': 3233, 'direct': 778, 'products': 558}
+complete p 41263 q interval 53749 161250 {'q': 4648, 'coprime': 3231, 'direct': 1072, 'products': 548}
+complete p 41269 q interval 53739 161219 {'q': 4646, 'coprime': 3230, 'direct': 777, 'products': 554}
+complete p 41281 q interval 53718 161158 {'q': 4647, 'coprime': 3230, 'factorizations': 1, 'divisors': 8, 'direct': 728, 'products': 417}
+complete p 41389 q interval 53537 160613 {'q': 4628, 'coprime': 3217, 'factorizations': 1, 'divisors': 16, 'direct': 1215, 'products': 641}
+complete p 41413 q interval 53497 160493 {'q': 4626, 'coprime': 3215, 'direct': 1466, 'products': 1072}
+complete p 41443 q interval 53447 160343 {'q': 4621, 'coprime': 3212, 'direct': 769, 'products': 480}
+complete p 41521 q interval 53317 159955 {'q': 4614, 'coprime': 3211, 'factorizations': 1, 'divisors': 4, 'direct': 1487, 'products': 784}
+complete p 41539 q interval 53288 159866 {'q': 4612, 'coprime': 3208, 'factorizations': 1, 'divisors': 32, 'direct': 1435, 'products': 833}
+complete p 41611 q interval 53170 159512 {'q': 4601, 'coprime': 3199, 'direct': 1907, 'products': 813}
+complete p 41617 q interval 53160 159483 {'q': 4601, 'coprime': 3199, 'direct': 1314, 'products': 722}
+complete p 41641 q interval 53121 159366 {'q': 4597, 'coprime': 3197, 'direct': 1758, 'products': 736}
+complete p 41659 q interval 53092 159278 {'q': 4595, 'coprime': 3196, 'direct': 1820, 'products': 1130}
+complete p 41737 q interval 52965 158899 {'q': 4589, 'coprime': 3191, 'factorizations': 1, 'divisors': 4, 'direct': 1121, 'products': 711}
+complete p 41809 q interval 52850 158553 {'q': 4582, 'coprime': 3187, 'factorizations': 1, 'divisors': 8, 'direct': 1581, 'products': 1097}
+complete p 41851 q interval 52783 158352 {'q': 4579, 'coprime': 3184, 'factorizations': 1, 'divisors': 128, 'direct': 1591, 'products': 1133}
+complete p 41863 q interval 52764 158295 {'q': 4576, 'coprime': 3182, 'direct': 2096, 'products': 1612}
+complete p 41893 q interval 52716 158152 {'q': 4572, 'coprime': 3181, 'direct': 1483, 'products': 930}
+complete p 41911 q interval 52688 158066 {'q': 4569, 'coprime': 3179, 'direct': 964, 'products': 565}
+complete p 41941 q interval 52640 157924 {'q': 4563, 'coprime': 3176, 'direct': 626, 'products': 398}
+complete p 41947 q interval 52631 157896 {'q': 4563, 'coprime': 3175, 'direct': 560, 'products': 399}
+complete p 41959 q interval 52612 157839 {'q': 4562, 'coprime': 3175, 'factorizations': 1, 'divisors': 64, 'direct': 519, 'products': 343}
+complete p 41983 q interval 52574 157726 {'q': 4560, 'coprime': 3173, 'direct': 1197, 'products': 754}
+complete p 42043 q interval 52481 157445 {'q': 4554, 'coprime': 3170, 'factorizations': 1, 'divisors': 4, 'direct': 1941, 'products': 1248}
+complete p 42061 q interval 52453 157361 {'q': 4551, 'coprime': 3167, 'factorizations': 1, 'divisors': 4, 'direct': 1452, 'products': 896}
+complete p 42073 q interval 52434 157305 {'q': 4547, 'coprime': 3166, 'direct': 2133, 'products': 1402}
+complete p 42157 q interval 52304 156915 {'q': 4534, 'coprime': 3157, 'direct': 1880, 'products': 1367}
+complete p 42169 q interval 52286 156860 {'q': 4534, 'coprime': 3159, 'factorizations': 1, 'divisors': 16, 'direct': 1053, 'products': 622}
+complete p 42187 q interval 52258 156777 {'q': 4530, 'coprime': 3157, 'factorizations': 1, 'divisors': 8, 'direct': 1233, 'products': 725}
+complete p 42193 q interval 52249 156749 {'q': 4531, 'coprime': 3157, 'direct': 2043, 'products': 1484}
+complete p 42337 q interval 52030 156092 {'q': 4515, 'coprime': 3144, 'direct': 2326, 'products': 1009}
+complete p 42373 q interval 51975 155929 {'q': 4516, 'coprime': 3144, 'direct': 2244, 'products': 1794}
+complete p 42379 q interval 51966 155902 {'q': 4517, 'coprime': 3145, 'factorizations': 1, 'divisors': 8, 'direct': 1942, 'products': 916}
+complete p 42397 q interval 51939 155821 {'q': 4512, 'coprime': 3140, 'factorizations': 1, 'divisors': 4, 'direct': 1409, 'products': 906}
+complete p 42403 q interval 51930 155794 {'q': 4510, 'coprime': 3139, 'direct': 2434, 'products': 1449}
+complete p 42409 q interval 51921 155767 {'q': 4509, 'coprime': 3138, 'direct': 1659, 'products': 1097}
+complete p 42451 q interval 51859 155579 {'q': 4504, 'coprime': 3135, 'factorizations': 2, 'divisors': 6, 'direct': 919, 'products': 586}
+complete p 42457 q interval 51850 155552 {'q': 4503, 'coprime': 3132, 'factorizations': 1, 'divisors': 8, 'direct': 1889, 'products': 1040}
+complete p 42463 q interval 51841 155525 {'q': 4502, 'coprime': 3133, 'direct': 2254, 'products': 1726}
+complete p 42487 q interval 51805 155418 {'q': 4499, 'coprime': 3131, 'factorizations': 1, 'divisors': 8, 'direct': 2152, 'products': 945}
+complete p 42499 q interval 51787 155364 {'q': 4496, 'coprime': 3129, 'direct': 1768, 'products': 1082}
+complete p 42571 q interval 51681 155045 {'q': 4486, 'coprime': 3123, 'factorizations': 1, 'divisors': 4, 'direct': 638, 'products': 431}
+complete p 42589 q interval 51654 154965 {'q': 4486, 'coprime': 3121, 'direct': 1024, 'products': 570}
+complete p 42649 q interval 51566 154701 {'q': 4480, 'coprime': 3116, 'factorizations': 1, 'divisors': 4, 'direct': 1285, 'products': 783}
+complete p 42667 q interval 51540 154622 {'q': 4477, 'coprime': 3115, 'direct': 1389, 'products': 710}
+complete p 42697 q interval 51496 154491 {'q': 4474, 'coprime': 3114, 'factorizations': 1, 'divisors': 4, 'direct': 1623, 'products': 1021}
+complete p 42703 q interval 51487 154465 {'q': 4475, 'coprime': 3115, 'factorizations': 1, 'divisors': 8, 'direct': 2144, 'products': 1167}
+complete p 42709 q interval 51479 154439 {'q': 4475, 'coprime': 3115, 'factorizations': 2, 'divisors': 36, 'direct': 1598, 'products': 867}
+complete p 42751 q interval 51418 154256 {'q': 4466, 'coprime': 3109, 'factorizations': 1, 'divisors': 4, 'direct': 2062, 'products': 1100}
+complete p 42793 q interval 51357 154074 {'q': 4459, 'coprime': 3104, 'direct': 808, 'products': 575}
+complete p 42829 q interval 51305 153919 {'q': 4457, 'coprime': 3103, 'factorizations': 1, 'divisors': 8, 'direct': 1285, 'products': 814}
+complete p 42841 q interval 51288 153867 {'q': 4453, 'coprime': 3100, 'direct': 1993, 'products': 1286}
+complete p 42859 q interval 51262 153790 {'q': 4452, 'coprime': 3100, 'direct': 1958, 'products': 1216}
+complete p 42961 q interval 51117 153355 {'q': 4443, 'coprime': 3096, 'direct': 2979, 'products': 1928}
+complete p 42967 q interval 51109 153329 {'q': 4442, 'coprime': 3093, 'direct': 2505, 'products': 1100}
+complete p 43003 q interval 51058 153177 {'q': 4437, 'coprime': 3090, 'direct': 889, 'products': 524}
+complete p 43051 q interval 50990 152974 {'q': 4434, 'coprime': 3085, 'direct': 1049, 'products': 467}
+complete p 43093 q interval 50932 152798 {'q': 4425, 'coprime': 3080, 'direct': 1250, 'products': 583}
+complete p 43117 q interval 50898 152697 {'q': 4425, 'coprime': 3080, 'direct': 1685, 'products': 748}
+complete p 43159 q interval 50840 152522 {'q': 4418, 'coprime': 3075, 'direct': 1808, 'products': 1379}
+complete p 43177 q interval 50815 152447 {'q': 4420, 'coprime': 3075, 'factorizations': 1, 'divisors': 16, 'direct': 1833, 'products': 1004}
+complete p 43201 q interval 50782 152347 {'q': 4415, 'coprime': 3073, 'direct': 1328, 'products': 691}
+complete p 43237 q interval 50732 152199 {'q': 4411, 'coprime': 3069, 'direct': 1110, 'products': 571}
+complete p 43261 q interval 50699 152100 {'q': 4412, 'coprime': 3069, 'direct': 615, 'products': 433}
+complete p 43291 q interval 50658 151976 {'q': 4409, 'coprime': 3067, 'factorizations': 1, 'divisors': 16, 'direct': 1458, 'products': 621}
+complete p 43321 q interval 50617 151853 {'q': 4405, 'coprime': 3065, 'direct': 1379, 'products': 800}
+complete p 43411 q interval 50494 151486 {'q': 4393, 'coprime': 3054, 'factorizations': 1, 'divisors': 4, 'direct': 1367, 'products': 729}
+complete p 43543 q interval 50317 150954 {'q': 4373, 'coprime': 3043, 'direct': 2153, 'products': 997}
+complete p 43573 q interval 50277 150834 {'q': 4369, 'coprime': 3038, 'direct': 870, 'products': 488}
+complete p 43579 q interval 50269 150810 {'q': 4369, 'coprime': 3038, 'direct': 672, 'products': 481}
+complete p 43591 q interval 50253 150762 {'q': 4369, 'coprime': 3036, 'direct': 596, 'products': 411}
+complete p 43597 q interval 50245 150738 {'q': 4369, 'coprime': 3037, 'direct': 583, 'products': 371}
+complete p 43627 q interval 50205 150619 {'q': 4368, 'coprime': 3036, 'direct': 2640, 'products': 1646}
+complete p 43633 q interval 50197 150595 {'q': 4367, 'coprime': 3036, 'direct': 1944, 'products': 967}
+complete p 43711 q interval 50095 150286 {'q': 4358, 'coprime': 3030, 'factorizations': 1, 'divisors': 8, 'direct': 890, 'products': 481}
+complete p 43717 q interval 50087 150263 {'q': 4358, 'coprime': 3030, 'direct': 1798, 'products': 1669}
+complete p 43753 q interval 50040 150121 {'q': 4354, 'coprime': 3028, 'factorizations': 2, 'divisors': 40, 'direct': 631, 'products': 367}
+complete p 43759 q interval 50032 150098 {'q': 4353, 'coprime': 3026, 'direct': 2732, 'products': 1783}
+complete p 43783 q interval 50000 150004 {'q': 4350, 'coprime': 3025, 'direct': 1969, 'products': 925}
+complete p 43789 q interval 49993 149980 {'q': 4352, 'coprime': 3026, 'factorizations': 1, 'divisors': 4, 'direct': 1379, 'products': 778}
+complete p 43891 q interval 49860 149583 {'q': 4341, 'coprime': 3018, 'direct': 1387, 'products': 796}
+complete p 43951 q interval 49783 149352 {'q': 4337, 'coprime': 3015, 'factorizations': 1, 'divisors': 8, 'direct': 2006, 'products': 1249}
+complete p 43963 q interval 49768 149305 {'q': 4335, 'coprime': 3014, 'direct': 2369, 'products': 1092}
+complete p 43969 q interval 49760 149282 {'q': 4334, 'coprime': 3013, 'direct': 1440, 'products': 1037}
+complete p 44017 q interval 49699 149098 {'q': 4326, 'coprime': 3008, 'factorizations': 1, 'divisors': 32, 'direct': 943, 'products': 516}
+complete p 44053 q interval 49653 148961 {'q': 4325, 'coprime': 3007, 'factorizations': 1, 'divisors': 4, 'direct': 2345, 'products': 1721}
+complete p 44059 q interval 49645 148938 {'q': 4324, 'coprime': 3005, 'direct': 3229, 'products': 1618}
+complete p 44089 q interval 49607 148824 {'q': 4320, 'coprime': 3003, 'direct': 2106, 'products': 1316}
+complete p 44101 q interval 49592 148778 {'q': 4321, 'coprime': 3005, 'factorizations': 2, 'divisors': 32, 'direct': 1327, 'products': 915}
+complete p 44119 q interval 49569 148710 {'q': 4318, 'coprime': 3001, 'direct': 2090, 'products': 1163}
+complete p 44179 q interval 49494 148484 {'q': 4306, 'coprime': 2993, 'direct': 1119, 'products': 765}
+complete p 44203 q interval 49464 148393 {'q': 4303, 'coprime': 2991, 'direct': 767, 'products': 478}
+complete p 44221 q interval 49441 148326 {'q': 4301, 'coprime': 2989, 'direct': 1697, 'products': 1072}
+complete p 44257 q interval 49396 148191 {'q': 4298, 'coprime': 2985, 'direct': 2277, 'products': 1023}
+complete p 44293 q interval 49351 148057 {'q': 4296, 'coprime': 2986, 'direct': 1945, 'products': 1432}
+complete p 44371 q interval 49255 147767 {'q': 4289, 'coprime': 2983, 'factorizations': 1, 'divisors': 8, 'direct': 1004, 'products': 664}
+complete p 44389 q interval 49233 147701 {'q': 4285, 'coprime': 2981, 'direct': 1272, 'products': 844}
+complete p 44563 q interval 49020 147064 {'q': 4267, 'coprime': 2967, 'factorizations': 1, 'divisors': 8, 'direct': 586, 'products': 359}
+complete p 44587 q interval 48991 146977 {'q': 4266, 'coprime': 2967, 'factorizations': 2, 'divisors': 36, 'direct': 1724, 'products': 1206}
+complete p 44623 q interval 48948 146847 {'q': 4262, 'coprime': 2964, 'direct': 1764, 'products': 1147}
+complete p 44641 q interval 48926 146782 {'q': 4261, 'coprime': 2963, 'direct': 1011, 'products': 694}
+complete p 44647 q interval 48919 146760 {'q': 4260, 'coprime': 2961, 'direct': 991, 'products': 564}
+complete p 44683 q interval 48876 146631 {'q': 4256, 'coprime': 2959, 'factorizations': 1, 'divisors': 64, 'direct': 1159, 'products': 624}
+complete p 44797 q interval 48740 146224 {'q': 4248, 'coprime': 2952, 'direct': 2143, 'products': 1543}
+complete p 44809 q interval 48726 146181 {'q': 4246, 'coprime': 2949, 'direct': 1581, 'products': 767}
+complete p 44851 q interval 48677 146032 {'q': 4243, 'coprime': 2947, 'factorizations': 1, 'divisors': 64, 'direct': 633, 'products': 437}
+complete p 44887 q interval 48634 145905 {'q': 4239, 'coprime': 2945, 'direct': 1537, 'products': 1110}
+complete p 44893 q interval 48627 145884 {'q': 4238, 'coprime': 2944, 'direct': 1491, 'products': 756}
+complete p 44917 q interval 48599 145800 {'q': 4235, 'coprime': 2940, 'direct': 756, 'products': 529}
+complete p 44959 q interval 48550 145653 {'q': 4230, 'coprime': 2937, 'direct': 1772, 'products': 969}
+complete p 44971 q interval 48536 145611 {'q': 4230, 'coprime': 2938, 'factorizations': 1, 'divisors': 8, 'direct': 1250, 'products': 574}
+complete p 44983 q interval 48522 145569 {'q': 4230, 'coprime': 2937, 'direct': 1825, 'products': 1044}

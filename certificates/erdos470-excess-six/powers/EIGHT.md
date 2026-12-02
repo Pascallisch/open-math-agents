@@ -3,7 +3,7 @@
 Let n=3ᵃm be odd, a≥2, gcd(m,15)=1, and let m have exactly eight distinct prime factors, all to the first power. If σ(n)=2n+6, the following hold.
 
 * **a=6.** The four smallest primes of m are **7, 11, 19 and 61**.
-* The fifth prime belongs to a list of at most **875 primes** between **23,371 and 49,999**, inclusive, after the completed search through the upper band.
+* The upper-band computation below first left 875 possible fifth primes. Subsequent independent searches reduced this to **50 primes between 23,371 and 24,697**, inclusive. [Residual list and paired replays](four-prime-replay/README.md)
 * Every solution would be an odd weird number: 1 and 3 are its only divisors at most 6, and a subset summing to n would leave a complementary subset summing to 6. Existence in the surviving family remains open.
 
 ## A four-prime equation for a witness
@@ -16,7 +16,7 @@ Conversely, any four distinct primes in this range satisfying the equation give 
 
 For a fixed p let Z=21,685,120(p+1), D=21,686,049p−Z and T=qrs. Then DT+1=Z(qr+qs+rs+q+r+s+1). Since qr+qs+rs≥3T²ᐟ³, it follows that n>65,058,147·p·(3Z/D)³. With p=23,371 this puts every candidate above 2.8593×10³⁵.
 
-Two integer searches also prove that n < 10⁵⁵ for this four-prime equation. [Upper bound and both verifiers](upper/UPPER.md)
+Two integer searches first gave n < 10⁵⁵. Continuing both and using the smaller prime list puts the remaining candidates in 3.3445 × 10³⁰ < n < 10⁵³. [Upper bound and both verifiers](upper/UPPER.md)
 
 ## How the exponent is bounded
 

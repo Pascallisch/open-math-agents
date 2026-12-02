@@ -1,0 +1,665 @@
+verified 24733 q interval 415192 1245575 {'pq': 21236, 'factorizations': 20, 'divisors': 302, 'direct': 50739, 'sums': 50784}
+verified 24763 q interval 406917 1220749 {'pq': 20876, 'factorizations': 25, 'divisors': 264, 'direct': 42946, 'sums': 43130}
+verified 24781 q interval 402117 1206351 {'pq': 20654, 'factorizations': 23, 'divisors': 366, 'direct': 43788, 'sums': 43890}
+verified 24799 q interval 397437 1192309 {'pq': 20437, 'factorizations': 22, 'divisors': 314, 'direct': 41046, 'sums': 41131}
+verified 24841 q interval 386952 1160855 {'pq': 19889, 'factorizations': 14, 'divisors': 164, 'direct': 39427, 'sums': 39652}
+verified 24847 q interval 385502 1156505 {'pq': 19826, 'factorizations': 19, 'divisors': 158, 'direct': 39707, 'sums': 39934}
+verified 24907 q interval 371613 1114839 {'pq': 19180, 'factorizations': 17, 'divisors': 334, 'direct': 40608, 'sums': 40885}
+verified 24943 q interval 363780 1091339 {'pq': 18775, 'factorizations': 13, 'divisors': 348, 'direct': 41527, 'sums': 41877}
+verified 24967 q interval 358751 1076251 {'pq': 18523, 'factorizations': 12, 'divisors': 204, 'direct': 36724, 'sums': 37024}
+verified 24979 q interval 356291 1068873 {'pq': 18391, 'factorizations': 11, 'divisors': 252, 'direct': 37485, 'sums': 37737}
+verified 25033 q interval 345656 1036968 {'pq': 17915, 'factorizations': 18, 'divisors': 300, 'direct': 33604, 'sums': 33850}
+verified 25111 q interval 331441 994323 {'pq': 17224, 'factorizations': 15, 'divisors': 320, 'direct': 29145, 'sums': 29499}
+verified 25147 q interval 325295 975883 {'pq': 16925, 'factorizations': 15, 'divisors': 212, 'direct': 30610, 'sums': 30917}
+verified 25153 q interval 324294 972882 {'pq': 16881, 'factorizations': 16, 'divisors': 282, 'direct': 35051, 'sums': 35332}
+verified 25183 q interval 319389 958166 {'pq': 16639, 'factorizations': 14, 'divisors': 232, 'direct': 30892, 'sums': 31247}
+verified 25219 q interval 313710 941128 {'pq': 16369, 'factorizations': 13, 'divisors': 134, 'direct': 29742, 'sums': 31036}
+verified 25237 q interval 310951 932851 {'pq': 16256, 'factorizations': 12, 'divisors': 148, 'direct': 30005, 'sums': 30292}
+verified 25243 q interval 310043 930128 {'pq': 16218, 'factorizations': 12, 'divisors': 122, 'direct': 29755, 'sums': 31189}
+verified 25261 q interval 307353 922058 {'pq': 16079, 'factorizations': 11, 'divisors': 152, 'direct': 28641, 'sums': 29014}
+verified 25303 q interval 301269 903806 {'pq': 15800, 'factorizations': 12, 'divisors': 192, 'direct': 28748, 'sums': 29159}
+verified 25309 q interval 300421 901262 {'pq': 15763, 'factorizations': 14, 'divisors': 158, 'direct': 30435, 'sums': 30962}
+verified 25357 q interval 293819 881456 {'pq': 15452, 'factorizations': 14, 'divisors': 246, 'direct': 27803, 'sums': 28105}
+verified 25411 q interval 286758 860274 {'pq': 15103, 'factorizations': 11, 'divisors': 102, 'direct': 28341, 'sums': 28844}
+verified 25447 q interval 282252 846756 {'pq': 14872, 'factorizations': 11, 'divisors': 110, 'direct': 25318, 'sums': 26045}
+verified 25471 q interval 279333 837999 {'pq': 14748, 'factorizations': 8, 'divisors': 110, 'direct': 23892, 'sums': 24458}
+verified 25537 q interval 271634 814902 {'pq': 14344, 'factorizations': 14, 'divisors': 176, 'direct': 22132, 'sums': 22616}
+verified 25561 q interval 268949 806845 {'pq': 14207, 'factorizations': 11, 'divisors': 80, 'direct': 23782, 'sums': 24201}
+verified 25579 q interval 266972 800915 {'pq': 14117, 'factorizations': 10, 'divisors': 246, 'direct': 24987, 'sums': 25479}
+verified 25603 q interval 264385 793155 {'pq': 13979, 'factorizations': 8, 'divisors': 172, 'direct': 27341, 'sums': 27820}
+verified 25609 q interval 263747 791241 {'pq': 13955, 'factorizations': 11, 'divisors': 170, 'direct': 24837, 'sums': 26630}
+verified 25621 q interval 262481 787442 {'pq': 13885, 'factorizations': 11, 'divisors': 220, 'direct': 22189, 'sums': 22789}
+verified 25639 q interval 260607 781819 {'pq': 13785, 'factorizations': 8, 'divisors': 72, 'direct': 18579, 'sums': 19195}
+verified 25657 q interval 258762 776284 {'pq': 13703, 'factorizations': 10, 'divisors': 256, 'direct': 22582, 'sums': 23183}
+verified 25693 q interval 255156 765467 {'pq': 13545, 'factorizations': 10, 'divisors': 212, 'direct': 21580, 'sums': 23537}
+verified 25747 q interval 249950 749850 {'pq': 13271, 'factorizations': 5, 'divisors': 78, 'direct': 17102, 'sums': 18299}
+verified 25771 q interval 247711 743131 {'pq': 13161, 'factorizations': 6, 'divisors': 80, 'direct': 22447, 'sums': 22820}
+verified 25819 q interval 243362 730086 {'pq': 12945, 'factorizations': 10, 'divisors': 132, 'direct': 22233, 'sums': 22717}
+verified 25867 q interval 239179 717536 {'pq': 12731, 'factorizations': 9, 'divisors': 204, 'direct': 18469, 'sums': 20496}
+verified 25873 q interval 238667 716001 {'pq': 12717, 'factorizations': 11, 'divisors': 220, 'direct': 17766, 'sums': 18065}
+verified 25903 q interval 236144 708432 {'pq': 12575, 'factorizations': 7, 'divisors': 56, 'direct': 19917, 'sums': 20359}
+verified 25933 q interval 233680 701039 {'pq': 12449, 'factorizations': 5, 'divisors': 36, 'direct': 18924, 'sums': 19407}
+verified 25939 q interval 233194 699581 {'pq': 12425, 'factorizations': 7, 'divisors': 46, 'direct': 14846, 'sums': 15885}
+verified 25951 q interval 232229 696685 {'pq': 12372, 'factorizations': 7, 'divisors': 132, 'direct': 16809, 'sums': 17188}
+verified 25999 q interval 228454 685362 {'pq': 12174, 'factorizations': 6, 'divisors': 180, 'direct': 20214, 'sums': 20707}
+verified 26017 q interval 227074 681221 {'pq': 12109, 'factorizations': 7, 'divisors': 36, 'direct': 18156, 'sums': 18517}
+verified 26041 q interval 225262 675785 {'pq': 12010, 'factorizations': 7, 'divisors': 54, 'direct': 15177, 'sums': 15811}
+verified 26083 q interval 222168 666502 {'pq': 11866, 'factorizations': 5, 'divisors': 74, 'direct': 16798, 'sums': 17286}
+verified 26119 q interval 219590 658768 {'pq': 11737, 'factorizations': 9, 'divisors': 132, 'direct': 15733, 'sums': 16077}
+verified 26161 q interval 216665 649995 {'pq': 11606, 'factorizations': 7, 'divisors': 122, 'direct': 16335, 'sums': 16748}
+verified 26203 q interval 213827 641480 {'pq': 11465, 'factorizations': 10, 'divisors': 188, 'direct': 15038, 'sums': 15469}
+verified 26209 q interval 213428 640284 {'pq': 11445, 'factorizations': 6, 'divisors': 88, 'direct': 15418, 'sums': 15696}
+verified 26227 q interval 212242 636725 {'pq': 11396, 'factorizations': 7, 'divisors': 132, 'direct': 14191, 'sums': 14690}
+verified 26251 q interval 210683 632049 {'pq': 11306, 'factorizations': 3, 'divisors': 48, 'direct': 15473, 'sums': 16668}
+verified 26293 q interval 208017 624049 {'pq': 11187, 'factorizations': 8, 'divisors': 82, 'direct': 15592, 'sums': 15950}
+verified 26317 q interval 206527 619579 {'pq': 11099, 'factorizations': 4, 'divisors': 44, 'direct': 13663, 'sums': 14119}
+verified 26407 q interval 201147 603440 {'pq': 10846, 'factorizations': 3, 'divisors': 36, 'direct': 14017, 'sums': 14624}
+verified 26437 q interval 199423 598269 {'pq': 10773, 'factorizations': 8, 'divisors': 104, 'direct': 17104, 'sums': 17468}
+verified 26449 q interval 198743 596228 {'pq': 10731, 'factorizations': 6, 'divisors': 68, 'direct': 13282, 'sums': 13757}
+verified 26479 q interval 197065 591195 {'pq': 10637, 'factorizations': 7, 'divisors': 44, 'direct': 16866, 'sums': 17115}
+verified 26497 q interval 196074 588222 {'pq': 10596, 'factorizations': 6, 'divisors': 182, 'direct': 15128, 'sums': 15419}
+verified 26539 q interval 193805 581413 {'pq': 10477, 'factorizations': 7, 'divisors': 92, 'direct': 13163, 'sums': 14140}
+verified 26647 q interval 188234 564700 {'pq': 10212, 'factorizations': 8, 'divisors': 42, 'direct': 14557, 'sums': 14970}
+verified 26701 q interval 185583 556747 {'pq': 10094, 'factorizations': 6, 'divisors': 76, 'direct': 13265, 'sums': 13583}
+verified 26731 q interval 184146 552437 {'pq': 10023, 'factorizations': 8, 'divisors': 430, 'direct': 11341, 'sums': 13094}
+verified 26737 q interval 183862 551585 {'pq': 10013, 'factorizations': 8, 'divisors': 144, 'direct': 13416, 'sums': 14235}
+verified 26821 q interval 179986 539956 {'pq': 9819, 'factorizations': 5, 'divisors': 44, 'direct': 12976, 'sums': 13417}
+verified 26833 q interval 179447 538341 {'pq': 9795, 'factorizations': 5, 'divisors': 40, 'direct': 13441, 'sums': 13753}
+verified 26863 q interval 178117 534350 {'pq': 9733, 'factorizations': 6, 'divisors': 60, 'direct': 12808, 'sums': 13144}
+verified 26881 q interval 177330 531988 {'pq': 9698, 'factorizations': 6, 'divisors': 128, 'direct': 11712, 'sums': 12202}
+verified 26947 q interval 174510 523530 {'pq': 9556, 'factorizations': 4, 'divisors': 72, 'direct': 9803, 'sums': 10491}
+verified 26953 q interval 174259 522776 {'pq': 9548, 'factorizations': 4, 'divisors': 88, 'direct': 9824, 'sums': 10229}
+verified 26959 q interval 174009 522025 {'pq': 9535, 'factorizations': 7, 'divisors': 60, 'direct': 9428, 'sums': 9789}
+verified 27031 q interval 171068 513202 {'pq': 9365, 'factorizations': 3, 'divisors': 56, 'direct': 11153, 'sums': 11477}
+verified 27043 q interval 170589 511765 {'pq': 9343, 'factorizations': 5, 'divisors': 64, 'direct': 12083, 'sums': 12513}
+verified 27067 q interval 169640 508918 {'pq': 9288, 'factorizations': 4, 'divisors': 64, 'direct': 12631, 'sums': 13034}
+verified 27073 q interval 169405 508213 {'pq': 9280, 'factorizations': 3, 'divisors': 28, 'direct': 12609, 'sums': 12873}
+verified 27091 q interval 168703 506108 {'pq': 9248, 'factorizations': 1, 'divisors': 8, 'direct': 10957, 'sums': 11403}
+verified 27109 q interval 168008 504024 {'pq': 9212, 'factorizations': 6, 'divisors': 88, 'direct': 8832, 'sums': 9106}
+verified 27127 q interval 167320 501960 {'pq': 9179, 'factorizations': 6, 'divisors': 104, 'direct': 9357, 'sums': 9582}
+verified 27211 q interval 164194 492582 {'pq': 9032, 'factorizations': 5, 'divisors': 112, 'direct': 11839, 'sums': 12234}
+verified 27241 q interval 163110 489330 {'pq': 8978, 'factorizations': 4, 'divisors': 76, 'direct': 8272, 'sums': 8670}
+verified 27253 q interval 162681 488043 {'pq': 8952, 'factorizations': 8, 'divisors': 156, 'direct': 10370, 'sums': 10782}
+verified 27259 q interval 162468 487403 {'pq': 8942, 'factorizations': 6, 'divisors': 80, 'direct': 11328, 'sums': 11710}
+verified 27277 q interval 161831 485493 {'pq': 8903, 'factorizations': 6, 'divisors': 48, 'direct': 7401, 'sums': 7977}
+verified 27337 q interval 159751 479253 {'pq': 8800, 'factorizations': 7, 'divisors': 70, 'direct': 8482, 'sums': 8897}
+verified 27361 q interval 158937 476809 {'pq': 8754, 'factorizations': 4, 'divisors': 60, 'direct': 8524, 'sums': 8753}
+verified 27409 q interval 157336 472008 {'pq': 8670, 'factorizations': 5, 'divisors': 64, 'direct': 10074, 'sums': 10542}
+verified 27427 q interval 156746 470236 {'pq': 8629, 'factorizations': 3, 'divisors': 84, 'direct': 8303, 'sums': 8557}
+verified 27457 q interval 155773 467318 {'pq': 8579, 'factorizations': 8, 'divisors': 112, 'direct': 7649, 'sums': 8404}
+verified 27487 q interval 154814 464442 {'pq': 8531, 'factorizations': 4, 'divisors': 32, 'direct': 8886, 'sums': 9120}
+verified 27529 q interval 153496 460486 {'pq': 8456, 'factorizations': 4, 'divisors': 128, 'direct': 6748, 'sums': 7679}
+verified 27541 q interval 153124 459370 {'pq': 8441, 'factorizations': 4, 'divisors': 80, 'direct': 10176, 'sums': 10399}
+verified 27583 q interval 151838 455513 {'pq': 8377, 'factorizations': 4, 'divisors': 80, 'direct': 8108, 'sums': 8376}
+verified 27673 q interval 149168 447502 {'pq': 8248, 'factorizations': 4, 'divisors': 32, 'direct': 7958, 'sums': 8312}
+verified 27751 q interval 146941 440823 {'pq': 8152, 'factorizations': 5, 'divisors': 56, 'direct': 8394, 'sums': 8717}
+verified 27793 q interval 145775 437324 {'pq': 8096, 'factorizations': 5, 'divisors': 60, 'direct': 8488, 'sums': 8797}
+verified 27799 q interval 145610 436830 {'pq': 8092, 'factorizations': 4, 'divisors': 52, 'direct': 9345, 'sums': 9607}
+verified 27823 q interval 144955 434865 {'pq': 8055, 'factorizations': 7, 'divisors': 68, 'direct': 6150, 'sums': 6386}
+verified 27847 q interval 144307 432921 {'pq': 8012, 'factorizations': 4, 'divisors': 74, 'direct': 7706, 'sums': 7891}
+verified 27883 q interval 143348 430044 {'pq': 7953, 'factorizations': 3, 'divisors': 56, 'direct': 7752, 'sums': 8109}
+verified 27919 q interval 142404 427212 {'pq': 7898, 'factorizations': 2, 'divisors': 68, 'direct': 9022, 'sums': 9374}
+verified 27997 q interval 140409 421226 {'pq': 7810, 'factorizations': 5, 'divisors': 78, 'direct': 10139, 'sums': 10377}
+verified 28051 q interval 139067 417199 {'pq': 7746, 'factorizations': 2, 'divisors': 48, 'direct': 8197, 'sums': 8928}
+verified 28057 q interval 138919 416757 {'pq': 7735, 'factorizations': 3, 'divisors': 40, 'direct': 6395, 'sums': 6781}
+verified 28087 q interval 138188 414564 {'pq': 7690, 'factorizations': 3, 'divisors': 20, 'direct': 7404, 'sums': 7716}
+verified 28099 q interval 137899 413695 {'pq': 7674, 'factorizations': 3, 'divisors': 52, 'direct': 6144, 'sums': 6424}
+verified 28123 q interval 137324 411970 {'pq': 7649, 'factorizations': 4, 'divisors': 112, 'direct': 6740, 'sums': 7020}
+verified 28183 q interval 135911 407732 {'pq': 7578, 'factorizations': 2, 'divisors': 80, 'direct': 9297, 'sums': 9513}
+verified 28201 q interval 135494 406480 {'pq': 7555, 'factorizations': 4, 'divisors': 32, 'direct': 8931, 'sums': 9164}
+verified 28219 q interval 135080 405238 {'pq': 7535, 'factorizations': 2, 'divisors': 12, 'direct': 8495, 'sums': 8725}
+verified 28297 q interval 133321 399961 {'pq': 7439, 'factorizations': 3, 'divisors': 10, 'direct': 5256, 'sums': 5440}
+verified 28351 q interval 132135 396404 {'pq': 7386, 'factorizations': 4, 'divisors': 160, 'direct': 7338, 'sums': 7860}
+verified 28387 q interval 131359 394075 {'pq': 7346, 'factorizations': 3, 'divisors': 24, 'direct': 5639, 'sums': 5821}
+verified 28393 q interval 131230 393690 {'pq': 7337, 'factorizations': 2, 'divisors': 8, 'direct': 5792, 'sums': 5992}
+verified 28411 q interval 130847 392541 {'pq': 7313, 'factorizations': 1, 'divisors': 64, 'direct': 7382, 'sums': 8773}
+verified 28429 q interval 130467 391399 {'pq': 7294, 'factorizations': 5, 'divisors': 36, 'direct': 7600, 'sums': 7787}
+verified 28477 q interval 129465 388395 {'pq': 7246, 'factorizations': 3, 'divisors': 88, 'direct': 7032, 'sums': 7247}
+verified 28513 q interval 128726 386178 {'pq': 7213, 'factorizations': 3, 'divisors': 30, 'direct': 6483, 'sums': 6742}
+verified 28549 q interval 127998 383992 {'pq': 7170, 'factorizations': 2, 'divisors': 96, 'direct': 5797, 'sums': 5999}
+verified 28579 q interval 127398 382194 {'pq': 7147, 'factorizations': 2, 'divisors': 16, 'direct': 7860, 'sums': 9367}
+verified 28591 q interval 127160 381480 {'pq': 7135, 'factorizations': 3, 'divisors': 28, 'direct': 6062, 'sums': 6266}
+verified 28597 q interval 127042 381124 {'pq': 7130, 'factorizations': 2, 'divisors': 8, 'direct': 5673, 'sums': 5880}
+verified 28603 q interval 126923 380769 {'pq': 7122, 'factorizations': 3, 'divisors': 48, 'direct': 5474, 'sums': 5722}
+verified 28627 q interval 126453 379358 {'pq': 7096, 'factorizations': 6, 'divisors': 100, 'direct': 5743, 'sums': 5954}
+verified 28663 q interval 125755 377265 {'pq': 7061, 'factorizations': 2, 'divisors': 32, 'direct': 7255, 'sums': 7475}
+verified 28711 q interval 124840 374518 {'pq': 7010, 'factorizations': 2, 'divisors': 24, 'direct': 7207, 'sums': 7355}
+verified 28723 q interval 124613 373839 {'pq': 6998, 'factorizations': 3, 'divisors': 28, 'direct': 6204, 'sums': 6382}
+verified 28729 q interval 124501 373501 {'pq': 6991, 'factorizations': 2, 'divisors': 20, 'direct': 5848, 'sums': 5962}
+verified 28759 q interval 123940 371820 {'pq': 6962, 'factorizations': 3, 'divisors': 40, 'direct': 5762, 'sums': 5958}
+verified 28771 q interval 123718 371153 {'pq': 6950, 'factorizations': 2, 'divisors': 24, 'direct': 6282, 'sums': 6436}
+verified 28789 q interval 123386 370158 {'pq': 6937, 'factorizations': 4, 'divisors': 36, 'direct': 6489, 'sums': 6685}
+verified 28807 q interval 123057 369169 {'pq': 6926, 'factorizations': 3, 'divisors': 20, 'direct': 6762, 'sums': 6968}
+verified 28813 q interval 122947 368841 {'pq': 6922, 'factorizations': 4, 'divisors': 58, 'direct': 7167, 'sums': 7389}
+verified 28837 q interval 122512 367536 {'pq': 6896, 'factorizations': 3, 'divisors': 26, 'direct': 4612, 'sums': 4798}
+verified 28843 q interval 122404 367211 {'pq': 6890, 'factorizations': 2, 'divisors': 12, 'direct': 7421, 'sums': 7716}
+verified 28921 q interval 121019 363056 {'pq': 6814, 'factorizations': 3, 'divisors': 52, 'direct': 5814, 'sums': 6529}
+verified 28927 q interval 120914 362741 {'pq': 6812, 'factorizations': 4, 'divisors': 32, 'direct': 5746, 'sums': 5931}
+verified 28933 q interval 120809 362427 {'pq': 6812, 'factorizations': 4, 'divisors': 36, 'direct': 7755, 'sums': 8184}
+verified 29023 q interval 119265 357794 {'pq': 6737, 'factorizations': 2, 'divisors': 40, 'direct': 5929, 'sums': 6187}
+verified 29059 q interval 118661 355982 {'pq': 6710, 'factorizations': 4, 'divisors': 88, 'direct': 5340, 'sums': 5492}
+verified 29101 q interval 117966 353897 {'pq': 6666, 'factorizations': 1, 'divisors': 64, 'direct': 7252, 'sums': 7404}
+verified 29131 q interval 117475 352425 {'pq': 6658, 'factorizations': 4, 'divisors': 42, 'direct': 7151, 'sums': 7301}
+verified 29137 q interval 117378 352133 {'pq': 6648, 'factorizations': 1, 'divisors': 4, 'direct': 7114, 'sums': 7283}
+verified 29167 q interval 116894 350680 {'pq': 6622, 'factorizations': 4, 'divisors': 160, 'direct': 5513, 'sums': 5659}
+verified 29173 q interval 116797 350391 {'pq': 6619, 'factorizations': 4, 'divisors': 52, 'direct': 6131, 'sums': 6336}
+verified 29179 q interval 116701 350103 {'pq': 6616, 'factorizations': 2, 'divisors': 12, 'direct': 7811, 'sums': 7970}
+verified 29191 q interval 116510 349528 {'pq': 6600, 'factorizations': 2, 'divisors': 24, 'direct': 4176, 'sums': 4413}
+verified 29209 q interval 116224 348671 {'pq': 6585, 'factorizations': 3, 'divisors': 48, 'direct': 6258, 'sums': 6539}
+verified 29251 q interval 115564 346690 {'pq': 6553, 'factorizations': 1, 'divisors': 8, 'direct': 6678, 'sums': 6811}
+verified 29269 q interval 115284 345850 {'pq': 6536, 'factorizations': 4, 'divisors': 36, 'direct': 4227, 'sums': 4445}
+verified 29311 q interval 114637 343909 {'pq': 6506, 'factorizations': 4, 'divisors': 140, 'direct': 5255, 'sums': 5599}
+verified 29383 q interval 113548 340644 {'pq': 6442, 'factorizations': 1, 'divisors': 32, 'direct': 5280, 'sums': 5442}
+verified 29389 q interval 113459 340376 {'pq': 6432, 'direct': 4457, 'sums': 5148}
+verified 29437 q interval 112749 338247 {'pq': 6396, 'factorizations': 2, 'divisors': 36, 'direct': 6409, 'sums': 6552}
+verified 29443 q interval 112661 337983 {'pq': 6392, 'factorizations': 2, 'divisors': 20, 'direct': 5338, 'sums': 5497}
+verified 29473 q interval 112224 336672 {'pq': 6366, 'factorizations': 5, 'divisors': 68, 'direct': 3875, 'sums': 4042}
+verified 29527 q interval 111448 334343 {'pq': 6316, 'factorizations': 2, 'divisors': 18, 'direct': 3713, 'sums': 3818}
+verified 29569 q interval 110854 332560 {'pq': 6290, 'factorizations': 4, 'divisors': 56, 'direct': 4560, 'sums': 4744}
+verified 29587 q interval 110602 331804 {'pq': 6279, 'factorizations': 3, 'divisors': 24, 'direct': 3505, 'sums': 3716}
+verified 29599 q interval 110434 331302 {'pq': 6271, 'factorizations': 3, 'divisors': 42, 'direct': 6024, 'sums': 6140}
+verified 29629 q interval 110019 330055 {'pq': 6249, 'factorizations': 3, 'divisors': 44, 'direct': 4367, 'sums': 4531}
+verified 29641 q interval 109853 329559 {'pq': 6243, 'factorizations': 4, 'divisors': 36, 'direct': 4430, 'sums': 4553}
+verified 29671 q interval 109443 328329 {'pq': 6224, 'factorizations': 2, 'divisors': 16, 'direct': 5519, 'sums': 5714}
+verified 29683 q interval 109280 327840 {'pq': 6216, 'factorizations': 3, 'divisors': 18, 'direct': 4725, 'sums': 4948}
+verified 29761 q interval 108236 324707 {'pq': 6155, 'factorizations': 2, 'divisors': 16, 'direct': 4774, 'sums': 5414}
+verified 29803 q interval 107684 323052 {'pq': 6132, 'factorizations': 2, 'divisors': 12, 'direct': 6497, 'sums': 6876}
+verified 29851 q interval 107062 321186 {'pq': 6100, 'factorizations': 4, 'divisors': 80, 'direct': 4654, 'sums': 4821}
+verified 29863 q interval 106908 320723 {'pq': 6087, 'factorizations': 2, 'divisors': 64, 'direct': 4147, 'sums': 4320}
+verified 29881 q interval 106678 320033 {'pq': 6074, 'factorizations': 2, 'divisors': 12, 'direct': 6323, 'sums': 6663}
+verified 29947 q interval 105845 317535 {'pq': 6033, 'factorizations': 3, 'divisors': 12, 'direct': 4210, 'sums': 4360}
+verified 29983 q interval 105398 316193 {'pq': 6005, 'direct': 4720, 'sums': 4829}
+verified 29989 q interval 105324 315971 {'pq': 6005, 'factorizations': 4, 'divisors': 24, 'direct': 4550, 'sums': 4707}
+verified 30013 q interval 105029 315086 {'pq': 5989, 'factorizations': 1, 'divisors': 4, 'direct': 3920, 'sums': 4183}
+verified 30091 q interval 104085 312254 {'pq': 5934, 'factorizations': 3, 'divisors': 80, 'direct': 4955, 'sums': 5111}
+verified 30097 q interval 104013 312038 {'pq': 5930, 'factorizations': 1, 'divisors': 16, 'direct': 5160, 'sums': 5295}
+verified 30103 q interval 103942 311824 {'pq': 5930, 'factorizations': 3, 'divisors': 32, 'direct': 4013, 'sums': 4127}
+verified 30109 q interval 103870 311609 {'pq': 5924, 'factorizations': 1, 'divisors': 8, 'direct': 5258, 'sums': 5362}
+verified 30181 q interval 103022 309066 {'pq': 5878, 'factorizations': 1, 'divisors': 16, 'direct': 5306, 'sums': 5580}
+verified 30187 q interval 102952 308856 {'pq': 5871, 'direct': 3946, 'sums': 4076}
+verified 30223 q interval 102536 307607 {'pq': 5847, 'factorizations': 2, 'divisors': 24, 'direct': 4186, 'sums': 4657}
+verified 30241 q interval 102329 306987 {'pq': 5844, 'factorizations': 2, 'divisors': 260, 'direct': 3814, 'sums': 3935}
+verified 30259 q interval 102124 306370 {'pq': 5832, 'factorizations': 1, 'divisors': 16, 'direct': 4933, 'sums': 5034}
+verified 30307 q interval 101581 304741 {'pq': 5800, 'factorizations': 3, 'divisors': 40, 'direct': 3367, 'sums': 3546}
+verified 30313 q interval 101513 304539 {'pq': 5795, 'factorizations': 2, 'divisors': 66, 'direct': 3875, 'sums': 3962}
+verified 30319 q interval 101446 304338 {'pq': 5788, 'factorizations': 2, 'divisors': 68, 'direct': 4015, 'sums': 4092}
+verified 30367 q interval 100912 302736 {'pq': 5753, 'direct': 4825, 'sums': 5020}
+verified 30391 q interval 100648 301944 {'pq': 5743, 'factorizations': 1, 'divisors': 16, 'direct': 3604, 'sums': 3860}
+verified 30427 q interval 100256 300766 {'pq': 5718, 'factorizations': 2, 'divisors': 40, 'direct': 4386, 'sums': 4756}
+verified 30493 q interval 99546 298636 {'pq': 5685, 'factorizations': 2, 'divisors': 8, 'direct': 4751, 'sums': 5001}
+verified 30517 q interval 99291 297871 {'pq': 5673, 'factorizations': 1, 'divisors': 8, 'direct': 5390, 'sums': 5532}
+verified 30529 q interval 99164 297491 {'pq': 5667, 'factorizations': 2, 'divisors': 20, 'direct': 3982, 'sums': 4082}
+verified 30553 q interval 98912 296734 {'pq': 5648, 'factorizations': 3, 'divisors': 96, 'direct': 3179, 'sums': 3376}
+verified 30559 q interval 98849 296545 {'pq': 5646, 'factorizations': 4, 'divisors': 52, 'direct': 4557, 'sums': 4659}
+verified 30577 q interval 98661 295982 {'pq': 5634, 'factorizations': 1, 'divisors': 32, 'direct': 5599, 'sums': 5762}
+verified 30637 q interval 98041 294123 {'pq': 5602, 'factorizations': 2, 'divisors': 6, 'direct': 4063, 'sums': 4172}
+verified 30643 q interval 97980 293939 {'pq': 5599, 'factorizations': 2, 'divisors': 48, 'direct': 4577, 'sums': 4852}
+verified 30649 q interval 97919 293755 {'pq': 5593, 'factorizations': 1, 'divisors': 8, 'direct': 4441, 'sums': 4557}
+verified 30661 q interval 97796 293388 {'pq': 5591, 'factorizations': 1, 'divisors': 20, 'direct': 4868, 'sums': 5046}
+verified 30697 q interval 97432 292295 {'pq': 5570, 'factorizations': 1, 'divisors': 8, 'direct': 4516, 'sums': 4687}
+verified 30727 q interval 97131 291392 {'pq': 5559, 'factorizations': 2, 'divisors': 36, 'direct': 3930, 'sums': 4012}
+verified 30763 q interval 96773 290318 {'pq': 5535, 'factorizations': 1, 'divisors': 2, 'direct': 3442, 'sums': 3534}
+verified 30781 q interval 96595 289785 {'pq': 5526, 'factorizations': 1, 'divisors': 32, 'direct': 4447, 'sums': 4517}
+verified 30829 q interval 96126 288376 {'pq': 5499, 'factorizations': 2, 'divisors': 128, 'direct': 4835, 'sums': 4946}
+verified 30853 q interval 95893 287678 {'pq': 5492, 'factorizations': 4, 'divisors': 36, 'direct': 5756, 'sums': 5903}
+verified 30859 q interval 95835 287504 {'pq': 5492, 'factorizations': 2, 'divisors': 16, 'direct': 6155, 'sums': 6271}
+verified 30871 q interval 95720 287158 {'pq': 5482, 'factorizations': 1, 'divisors': 16, 'direct': 5298, 'sums': 5449}
+verified 30937 q interval 95091 285271 {'pq': 5454, 'factorizations': 2, 'divisors': 48, 'direct': 4386, 'sums': 4499}
+verified 30949 q interval 94977 284931 {'pq': 5448, 'factorizations': 1, 'divisors': 16, 'direct': 4358, 'sums': 5007}
+verified 31033 q interval 94195 282584 {'pq': 5412, 'factorizations': 1, 'divisors': 8, 'direct': 4576, 'sums': 4755}
+verified 31039 q interval 94140 282418 {'pq': 5405, 'factorizations': 1, 'divisors': 2, 'direct': 4177, 'sums': 4381}
+verified 31069 q interval 93865 281594 {'pq': 5392, 'factorizations': 4, 'divisors': 84, 'direct': 5200, 'sums': 5290}
+verified 31081 q interval 93756 281266 {'pq': 5385, 'factorizations': 2, 'divisors': 48, 'direct': 4093, 'sums': 4200}
+verified 31123 q interval 93375 280125 {'pq': 5358, 'factorizations': 1, 'divisors': 4, 'direct': 4554, 'sums': 4714}
+verified 31147 q interval 93160 279479 {'pq': 5349, 'factorizations': 2, 'divisors': 22, 'direct': 4686, 'sums': 4880}
+verified 31153 q interval 93106 279318 {'pq': 5352, 'factorizations': 3, 'divisors': 16, 'direct': 4501, 'sums': 4621}
+verified 31183 q interval 92839 278517 {'pq': 5340, 'factorizations': 3, 'divisors': 36, 'direct': 3769, 'sums': 3867}
+verified 31189 q interval 92786 278358 {'pq': 5338, 'factorizations': 2, 'divisors': 16, 'direct': 4716, 'sums': 4857}
+verified 31237 q interval 92364 277091 {'pq': 5320, 'factorizations': 3, 'divisors': 52, 'direct': 5373, 'sums': 5531}
+verified 31249 q interval 92259 276777 {'pq': 5315, 'factorizations': 1, 'divisors': 4, 'direct': 5595, 'sums': 6251}
+verified 31267 q interval 92103 276308 {'pq': 5312, 'factorizations': 2, 'divisors': 20, 'direct': 4964, 'sums': 5073}
+verified 31321 q interval 91637 274911 {'pq': 5288, 'factorizations': 1, 'divisors': 4, 'direct': 4135, 'sums': 4224}
+verified 31333 q interval 91535 274604 {'pq': 5281, 'factorizations': 1, 'divisors': 4, 'direct': 2884, 'sums': 3012}
+verified 31357 q interval 91331 273991 {'pq': 5270, 'factorizations': 2, 'divisors': 32, 'direct': 4551, 'sums': 4643}
+verified 31477 q interval 90328 270982 {'pq': 5223, 'factorizations': 2, 'divisors': 32, 'direct': 3465, 'sums': 3581}
+verified 31489 q interval 90229 270686 {'pq': 5219, 'factorizations': 1, 'divisors': 16, 'direct': 3757, 'sums': 3844}
+verified 31531 q interval 89886 269657 {'pq': 5203, 'factorizations': 3, 'divisors': 28, 'direct': 3853, 'sums': 3975}
+verified 31543 q interval 89789 269365 {'pq': 5197, 'factorizations': 4, 'divisors': 52, 'direct': 3265, 'sums': 3370}
+verified 31567 q interval 89595 268783 {'pq': 5185, 'factorizations': 1, 'divisors': 16, 'direct': 4918, 'sums': 5048}
+verified 31573 q interval 89546 268638 {'pq': 5180, 'factorizations': 1, 'divisors': 4, 'direct': 4071, 'sums': 4597}
+verified 31627 q interval 89115 267344 {'pq': 5158, 'factorizations': 1, 'divisors': 8, 'direct': 3371, 'sums': 3489}
+verified 31663 q interval 88830 266490 {'pq': 5146, 'factorizations': 3, 'divisors': 50, 'direct': 4407, 'sums': 4478}
+verified 31687 q interval 88642 265925 {'pq': 5141, 'factorizations': 3, 'divisors': 16, 'direct': 3675, 'sums': 3755}
+verified 31699 q interval 88548 265644 {'pq': 5134, 'direct': 4571, 'sums': 4660}
+verified 31741 q interval 88222 264665 {'pq': 5108, 'factorizations': 2, 'divisors': 20, 'direct': 2255, 'sums': 2366}
+verified 31771 q interval 87991 263973 {'pq': 5092, 'factorizations': 1, 'divisors': 4, 'direct': 3071, 'sums': 3142}
+verified 31873 q interval 87218 261654 {'pq': 5058, 'factorizations': 2, 'divisors': 12, 'direct': 3999, 'sums': 4109}
+verified 31981 q interval 86420 259258 {'pq': 5017, 'factorizations': 2, 'divisors': 12, 'direct': 2677, 'sums': 3237}
+verified 32029 q interval 86071 258212 {'pq': 5003, 'factorizations': 2, 'divisors': 18, 'direct': 4976, 'sums': 5120}
+verified 32077 q interval 85726 257178 {'pq': 4979, 'direct': 2574, 'sums': 2661}
+verified 32083 q interval 85684 257050 {'pq': 4978, 'factorizations': 1, 'divisors': 32, 'direct': 2063, 'sums': 2236}
+verified 32089 q interval 85641 256921 {'pq': 4976, 'factorizations': 1, 'divisors': 16, 'direct': 2394, 'sums': 2570}
+verified 32173 q interval 85048 255144 {'pq': 4946, 'factorizations': 2, 'divisors': 6, 'direct': 2670, 'sums': 3910}
+verified 32191 q interval 84923 254767 {'pq': 4935, 'factorizations': 1, 'divisors': 8, 'direct': 3658, 'sums': 3832}
+verified 32203 q interval 84839 254517 {'pq': 4933, 'factorizations': 2, 'divisors': 56, 'direct': 3085, 'sums': 3169}
+verified 32233 q interval 84632 253894 {'pq': 4919, 'factorizations': 2, 'divisors': 16, 'direct': 3784, 'sums': 3853}
+verified 32257 q interval 84467 253399 {'pq': 4909, 'factorizations': 2, 'divisors': 20, 'direct': 1986, 'sums': 2196}
+verified 32323 q interval 84018 252052 {'pq': 4887, 'direct': 3493, 'sums': 3545}
+verified 32341 q interval 83896 251688 {'pq': 4877, 'factorizations': 1, 'divisors': 4, 'direct': 2084, 'sums': 2188}
+verified 32359 q interval 83775 251325 {'pq': 4868, 'factorizations': 1, 'divisors': 8, 'direct': 3443, 'sums': 3601}
+verified 32371 q interval 83695 251084 {'pq': 4862, 'factorizations': 2, 'divisors': 12, 'direct': 2825, 'sums': 2887}
+verified 32377 q interval 83655 250964 {'pq': 4859, 'factorizations': 2, 'divisors': 16, 'direct': 2647, 'sums': 2720}
+verified 32401 q interval 83495 250484 {'pq': 4857, 'factorizations': 1, 'divisors': 16, 'direct': 3817, 'sums': 3882}
+verified 32443 q interval 83217 249651 {'pq': 4855, 'factorizations': 3, 'divisors': 50, 'direct': 2467, 'sums': 2565}
+verified 32467 q interval 83060 249179 {'pq': 4841, 'factorizations': 2, 'divisors': 36, 'direct': 1897, 'sums': 2040}
+verified 32491 q interval 82903 248709 {'pq': 4831, 'factorizations': 2, 'divisors': 36, 'direct': 2571, 'sums': 2635}
+verified 32497 q interval 82864 248592 {'pq': 4827, 'factorizations': 2, 'divisors': 18, 'direct': 1987, 'sums': 2071}
+verified 32503 q interval 82825 248475 {'pq': 4825, 'direct': 2955, 'sums': 3033}
+verified 32533 q interval 82631 247893 {'pq': 4813, 'factorizations': 3, 'divisors': 64, 'direct': 3134, 'sums': 3276}
+verified 32569 q interval 82400 247199 {'pq': 4805, 'direct': 3227, 'sums': 3853}
+verified 32587 q interval 82285 246854 {'pq': 4802, 'direct': 4102, 'sums': 4211}
+verified 32611 q interval 82132 246396 {'pq': 4797, 'factorizations': 3, 'divisors': 20, 'direct': 4839, 'sums': 4904}
+verified 32653 q interval 81867 245600 {'pq': 4786, 'factorizations': 1, 'divisors': 12, 'direct': 5792, 'sums': 5891}
+verified 32707 q interval 81530 244588 {'pq': 4765, 'factorizations': 2, 'divisors': 16, 'direct': 2550, 'sums': 2675}
+verified 32719 q interval 81455 244364 {'pq': 4761, 'factorizations': 2, 'divisors': 8, 'direct': 2925, 'sums': 2998}
+verified 32749 q interval 81270 243808 {'pq': 4746, 'factorizations': 1, 'divisors': 8, 'direct': 3640, 'sums': 3989}
+verified 32797 q interval 80976 242926 {'pq': 4732, 'factorizations': 3, 'divisors': 14, 'direct': 2889, 'sums': 2996}
+verified 32803 q interval 80939 242816 {'pq': 4730, 'factorizations': 1, 'divisors': 8, 'direct': 3920, 'sums': 4016}
+verified 32833 q interval 80757 242270 {'pq': 4724, 'direct': 4856, 'sums': 4950}
+verified 32839 q interval 80721 242161 {'pq': 4723, 'direct': 3092, 'sums': 3148}
+verified 32887 q interval 80432 241296 {'pq': 4705, 'factorizations': 2, 'divisors': 20, 'direct': 2714, 'sums': 2806}
+verified 32917 q interval 80253 240759 {'pq': 4697, 'factorizations': 2, 'divisors': 20, 'direct': 2815, 'sums': 2919}
+verified 32971 q interval 79934 239802 {'pq': 4687, 'direct': 3417, 'sums': 3535}
+verified 33013 q interval 79688 239064 {'pq': 4674, 'factorizations': 2, 'divisors': 24, 'direct': 2413, 'sums': 2519}
+verified 33037 q interval 79549 238646 {'pq': 4667, 'factorizations': 2, 'divisors': 72, 'direct': 3770, 'sums': 3847}
+verified 33049 q interval 79479 238437 {'pq': 4664, 'direct': 4839, 'sums': 4925}
+verified 33073 q interval 79341 238022 {'pq': 4654, 'factorizations': 1, 'divisors': 8, 'direct': 3577, 'sums': 3652}
+verified 33091 q interval 79238 237712 {'pq': 4650, 'factorizations': 2, 'divisors': 16, 'direct': 2341, 'sums': 2486}
+verified 33181 q interval 78726 236178 {'pq': 4619, 'direct': 2742, 'sums': 2906}
+verified 33199 q interval 78625 235874 {'pq': 4615, 'factorizations': 1, 'divisors': 4, 'direct': 2069, 'sums': 2144}
+verified 33223 q interval 78491 235471 {'pq': 4607, 'direct': 3382, 'sums': 3509}
+verified 33247 q interval 78357 235071 {'pq': 4599, 'factorizations': 1, 'divisors': 16, 'direct': 2005, 'sums': 2100}
+verified 33289 q interval 78125 234374 {'pq': 4586, 'factorizations': 3, 'divisors': 56, 'direct': 2362, 'sums': 2441}
+verified 33301 q interval 78059 234176 {'pq': 4580, 'direct': 2607, 'sums': 2762}
+verified 33331 q interval 77895 233683 {'pq': 4573, 'factorizations': 1, 'divisors': 4, 'direct': 2193, 'sums': 2271}
+verified 33343 q interval 77829 233486 {'pq': 4572, 'factorizations': 1, 'divisors': 16, 'direct': 2398, 'sums': 2530}
+verified 33349 q interval 77796 233388 {'pq': 4571, 'direct': 2423, 'sums': 2506}
+verified 33391 q interval 77569 232705 {'pq': 4568, 'factorizations': 1, 'divisors': 32, 'direct': 5002, 'sums': 5087}
+verified 33409 q interval 77472 232415 {'pq': 4563, 'factorizations': 3, 'divisors': 48, 'direct': 4010, 'sums': 4065}
+verified 33457 q interval 77215 231644 {'pq': 4548, 'factorizations': 1, 'divisors': 8, 'direct': 3125, 'sums': 3222}
+verified 33469 q interval 77151 231452 {'pq': 4540, 'factorizations': 1, 'divisors': 8, 'direct': 2283, 'sums': 2338}
+verified 33493 q interval 77024 231071 {'pq': 4534, 'factorizations': 2, 'divisors': 20, 'direct': 1704, 'sums': 1806}
+verified 33547 q interval 76740 230219 {'pq': 4519, 'factorizations': 3, 'divisors': 28, 'direct': 1939, 'sums': 2040}
+verified 33577 q interval 76583 229749 {'pq': 4504, 'factorizations': 1, 'divisors': 8, 'direct': 2129, 'sums': 2268}
+verified 33589 q interval 76521 229562 {'pq': 4501, 'factorizations': 2, 'divisors': 12, 'direct': 1901, 'sums': 2094}
+verified 33601 q interval 76459 229375 {'pq': 4498, 'direct': 3633, 'sums': 3682}
+verified 33619 q interval 76366 229096 {'pq': 4493, 'factorizations': 1, 'divisors': 2, 'direct': 2788, 'sums': 2864}
+verified 33679 q interval 76058 228173 {'pq': 4475, 'factorizations': 1, 'divisors': 8, 'direct': 3940, 'sums': 4095}
+verified 33721 q interval 75845 227533 {'pq': 4468, 'factorizations': 1, 'divisors': 16, 'direct': 3228, 'sums': 3305}
+verified 33751 q interval 75693 227079 {'pq': 4459, 'factorizations': 3, 'divisors': 76, 'direct': 2133, 'sums': 2166}
+verified 33757 q interval 75663 226988 {'pq': 4458, 'direct': 4597, 'sums': 4709}
+verified 33811 q interval 75393 226179 {'pq': 4447, 'direct': 1751, 'sums': 1832}
+verified 33829 q interval 75304 225911 {'pq': 4444, 'factorizations': 2, 'divisors': 6, 'direct': 1799, 'sums': 1865}
+verified 33871 q interval 75097 225289 {'pq': 4436, 'factorizations': 1, 'divisors': 8, 'direct': 2563, 'sums': 2626}
+verified 33889 q interval 75008 225024 {'pq': 4430, 'factorizations': 2, 'divisors': 24, 'direct': 2134, 'sums': 2184}
+verified 33931 q interval 74803 224409 {'pq': 4417, 'factorizations': 1, 'divisors': 8, 'direct': 2228, 'sums': 2284}
+verified 33937 q interval 74774 224322 {'pq': 4417, 'factorizations': 2, 'divisors': 40, 'direct': 2505, 'sums': 2603}
+verified 33961 q interval 74658 223973 {'pq': 4409, 'direct': 3204, 'sums': 3313}
+verified 33997 q interval 74485 223453 {'pq': 4400, 'factorizations': 1, 'divisors': 48, 'direct': 3312, 'sums': 3401}
+verified 34039 q interval 74284 222850 {'pq': 4385, 'factorizations': 2, 'divisors': 36, 'direct': 3192, 'sums': 3248}
+verified 34057 q interval 74198 222594 {'pq': 4382, 'factorizations': 2, 'divisors': 16, 'direct': 2681, 'sums': 2760}
+verified 34129 q interval 73859 221575 {'pq': 4367, 'factorizations': 1, 'divisors': 8, 'direct': 2212, 'sums': 2297}
+verified 34141 q interval 73803 221407 {'pq': 4364, 'factorizations': 1, 'divisors': 16, 'direct': 2086, 'sums': 2131}
+verified 34147 q interval 73775 221323 {'pq': 4364, 'factorizations': 1, 'divisors': 4, 'direct': 2622, 'sums': 2823}
+verified 34171 q interval 73663 220988 {'pq': 4357, 'factorizations': 1, 'divisors': 8, 'direct': 1666, 'sums': 1742}
+verified 34183 q interval 73607 220820 {'pq': 4354, 'factorizations': 1, 'divisors': 2, 'direct': 2590, 'sums': 2639}
+verified 34213 q interval 73468 220404 {'pq': 4345, 'factorizations': 2, 'divisors': 80, 'direct': 1531, 'sums': 1625}
+verified 34261 q interval 73248 219743 {'pq': 4333, 'direct': 3570, 'sums': 3703}
+verified 34267 q interval 73221 219661 {'pq': 4332, 'factorizations': 1, 'divisors': 2, 'direct': 2406, 'sums': 2523}
+verified 34273 q interval 73193 219579 {'pq': 4328, 'direct': 2670, 'sums': 2773}
+verified 34303 q interval 73057 219169 {'pq': 4318, 'factorizations': 1, 'divisors': 16, 'direct': 1635, 'sums': 1805}
+verified 34381 q interval 72706 218116 {'pq': 4296, 'factorizations': 3, 'divisors': 80, 'direct': 2423, 'sums': 2506}
+verified 34471 q interval 72306 216918 {'pq': 4276, 'factorizations': 1, 'divisors': 4, 'direct': 1843, 'sums': 1896}
+verified 34483 q interval 72254 216760 {'pq': 4274, 'factorizations': 2, 'divisors': 40, 'direct': 1965, 'sums': 2121}
+verified 34501 q interval 72175 216523 {'pq': 4268, 'direct': 2318, 'sums': 2407}
+verified 34513 q interval 72122 216366 {'pq': 4264, 'factorizations': 1, 'divisors': 8, 'direct': 1459, 'sums': 1511}
+verified 34519 q interval 72096 216287 {'pq': 4264, 'factorizations': 2, 'divisors': 24, 'direct': 2211, 'sums': 2268}
+verified 34543 q interval 71992 215974 {'pq': 4261, 'factorizations': 1, 'divisors': 8, 'direct': 3138, 'sums': 3199}
+verified 34549 q interval 71966 215896 {'pq': 4259, 'direct': 2855, 'sums': 3036}
+verified 34591 q interval 71784 215351 {'pq': 4250, 'factorizations': 1, 'divisors': 2, 'direct': 3105, 'sums': 3231}
+verified 34603 q interval 71732 215196 {'pq': 4248, 'factorizations': 1, 'divisors': 8, 'direct': 2108, 'sums': 2294}
+verified 34651 q interval 71527 214580 {'pq': 4236, 'factorizations': 2, 'divisors': 24, 'direct': 3995, 'sums': 4045}
+verified 34687 q interval 71374 214121 {'pq': 4229, 'direct': 3837, 'sums': 3905}
+verified 34729 q interval 71197 213590 {'pq': 4222, 'factorizations': 1, 'divisors': 4, 'direct': 3806, 'sums': 3918}
+verified 34819 q interval 70822 212464 {'pq': 4204, 'factorizations': 2, 'divisors': 24, 'direct': 2892, 'sums': 2963}
+verified 34843 q interval 70723 212167 {'pq': 4197, 'factorizations': 1, 'divisors': 16, 'direct': 1783, 'sums': 1835}
+verified 34849 q interval 70698 212093 {'pq': 4195, 'direct': 2176, 'sums': 2213}
+verified 34897 q interval 70501 211502 {'pq': 4186, 'factorizations': 2, 'divisors': 48, 'direct': 3428, 'sums': 3490}
+verified 34939 q interval 70330 210990 {'pq': 4179, 'factorizations': 1, 'divisors': 64, 'direct': 2595, 'sums': 2667}
+verified 34963 q interval 70233 210699 {'pq': 4177, 'factorizations': 1, 'divisors': 16, 'direct': 2596, 'sums': 2675}
+verified 34981 q interval 70161 210481 {'pq': 4175, 'factorizations': 2, 'divisors': 68, 'direct': 2562, 'sums': 2599}
+verified 35053 q interval 69873 209618 {'pq': 4156, 'factorizations': 1, 'divisors': 8, 'direct': 2357, 'sums': 2433}
+verified 35059 q interval 69849 209546 {'pq': 4153, 'factorizations': 1, 'divisors': 16, 'direct': 1857, 'sums': 1893}
+verified 35107 q interval 69659 208977 {'pq': 4140, 'direct': 3124, 'sums': 3158}
+verified 35227 q interval 69192 207574 {'pq': 4112, 'factorizations': 1, 'divisors': 32, 'direct': 2064, 'sums': 2131}
+verified 35281 q interval 68984 206952 {'pq': 4101, 'factorizations': 1, 'divisors': 4, 'direct': 2614, 'sums': 2696}
+verified 35311 q interval 68870 206609 {'pq': 4096, 'factorizations': 1, 'divisors': 8, 'direct': 1970, 'sums': 2159}
+verified 35317 q interval 68847 206540 {'pq': 4096, 'factorizations': 1, 'divisors': 4, 'direct': 2157, 'sums': 2222}
+verified 35323 q interval 68824 206472 {'pq': 4096, 'direct': 2612, 'sums': 2693}
+verified 35401 q interval 68530 205589 {'pq': 4076, 'factorizations': 1, 'divisors': 16, 'direct': 2074, 'sums': 2137}
+verified 35407 q interval 68508 205522 {'pq': 4075, 'factorizations': 2, 'divisors': 40, 'direct': 1599, 'sums': 1664}
+verified 35437 q interval 68396 205186 {'pq': 4065, 'direct': 2716, 'sums': 2773}
+verified 35449 q interval 68351 205052 {'pq': 4062, 'factorizations': 1, 'divisors': 8, 'direct': 1609, 'sums': 1667}
+verified 35509 q interval 68129 204386 {'pq': 4053, 'factorizations': 1, 'divisors': 32, 'direct': 1448, 'sums': 1522}
+verified 35521 q interval 68085 204254 {'pq': 4050, 'factorizations': 1, 'divisors': 16, 'direct': 1465, 'sums': 1515}
+verified 35527 q interval 68063 204187 {'pq': 4051, 'factorizations': 1, 'divisors': 8, 'direct': 1887, 'sums': 1945}
+verified 35533 q interval 68041 204121 {'pq': 4051, 'factorizations': 3, 'divisors': 28, 'direct': 1475, 'sums': 1509}
+verified 35569 q interval 67909 203727 {'pq': 4040, 'factorizations': 2, 'divisors': 32, 'direct': 1791, 'sums': 1857}
+verified 35593 q interval 67822 203465 {'pq': 4037, 'direct': 1383, 'sums': 1459}
+verified 35677 q interval 67519 202556 {'pq': 4022, 'factorizations': 2, 'divisors': 72, 'direct': 2296, 'sums': 2349}
+verified 35731 q interval 67326 201978 {'pq': 4010, 'direct': 2610, 'sums': 2640}
+verified 35803 q interval 67072 201216 {'pq': 3996, 'direct': 1831, 'sums': 1916}
+verified 35809 q interval 67051 201153 {'pq': 3996, 'factorizations': 1, 'divisors': 16, 'direct': 1496, 'sums': 1591}
+verified 35851 q interval 66904 200712 {'pq': 3987, 'factorizations': 1, 'divisors': 16, 'direct': 3067, 'sums': 3147}
+verified 35863 q interval 66863 200587 {'pq': 3988, 'factorizations': 2, 'divisors': 24, 'direct': 2014, 'sums': 2073}
+verified 35869 q interval 66842 200525 {'pq': 3987, 'factorizations': 1, 'divisors': 32, 'direct': 3094, 'sums': 3321}
+verified 35899 q interval 66738 200213 {'pq': 3978, 'factorizations': 2, 'divisors': 40, 'direct': 1316, 'sums': 1376}
+verified 35911 q interval 66697 200089 {'pq': 3977, 'factorizations': 2, 'divisors': 12, 'direct': 2234, 'sums': 2286}
+verified 35977 q interval 66470 199409 {'pq': 3956, 'direct': 2312, 'sums': 2344}
+verified 35983 q interval 66450 199348 {'pq': 3955, 'factorizations': 1, 'divisors': 16, 'direct': 1751, 'sums': 1810}
+verified 36037 q interval 66266 198798 {'pq': 3946, 'direct': 2838, 'sums': 2878}
+verified 36067 q interval 66165 198494 {'pq': 3944, 'factorizations': 1, 'divisors': 8, 'direct': 1036, 'sums': 1219}
+verified 36073 q interval 66145 198434 {'pq': 3943, 'factorizations': 1, 'divisors': 16, 'direct': 961, 'sums': 983}
+verified 36097 q interval 66064 198192 {'pq': 3935, 'factorizations': 1, 'divisors': 8, 'direct': 1767, 'sums': 1826}
+verified 36109 q interval 66024 198071 {'pq': 3931, 'direct': 1800, 'sums': 1842}
+verified 36151 q interval 65884 197652 {'pq': 3921, 'factorizations': 1, 'divisors': 4, 'direct': 872, 'sums': 1035}
+verified 36187 q interval 65765 197294 {'pq': 3913, 'direct': 2157, 'sums': 2251}
+verified 36229 q interval 65627 196879 {'pq': 3908, 'factorizations': 1, 'divisors': 32, 'direct': 2164, 'sums': 2206}
+verified 36241 q interval 65587 196761 {'pq': 3903, 'factorizations': 1, 'divisors': 24, 'direct': 2146, 'sums': 2194}
+verified 36307 q interval 65372 196116 {'pq': 3894, 'direct': 3247, 'sums': 3344}
+verified 36313 q interval 65353 196058 {'pq': 3895, 'factorizations': 2, 'divisors': 6, 'direct': 2359, 'sums': 2401}
+verified 36319 q interval 65333 195999 {'pq': 3892, 'factorizations': 1, 'divisors': 8, 'direct': 2751, 'sums': 2798}
+verified 36373 q interval 65159 195477 {'pq': 3883, 'factorizations': 3, 'divisors': 148, 'direct': 2086, 'sums': 2139}
+verified 36433 q interval 64968 194902 {'pq': 3870, 'factorizations': 1, 'divisors': 2, 'direct': 1888, 'sums': 1966}
+verified 36451 q interval 64911 194731 {'pq': 3867, 'factorizations': 1, 'divisors': 32, 'direct': 2317, 'sums': 2443}
+verified 36457 q interval 64892 194674 {'pq': 3866, 'direct': 2658, 'sums': 2714}
+verified 36493 q interval 64778 194333 {'pq': 3859, 'factorizations': 1, 'divisors': 8, 'direct': 1635, 'sums': 1681}
+verified 36523 q interval 64684 194050 {'pq': 3852, 'direct': 2502, 'sums': 2567}
+verified 36529 q interval 64665 193993 {'pq': 3852, 'direct': 1780, 'sums': 1829}
+verified 36559 q interval 64571 193712 {'pq': 3847, 'factorizations': 1, 'divisors': 16, 'direct': 2530, 'sums': 2606}
+verified 36571 q interval 64534 193600 {'pq': 3844, 'direct': 2203, 'sums': 2238}
+verified 36583 q interval 64496 193488 {'pq': 3843, 'factorizations': 1, 'divisors': 8, 'direct': 1419, 'sums': 1539}
+verified 36643 q interval 64311 192931 {'pq': 3829, 'direct': 1232, 'sums': 1342}
+verified 36691 q interval 64163 192489 {'pq': 3816, 'direct': 1196, 'sums': 1280}
+verified 36697 q interval 64145 192434 {'pq': 3816, 'factorizations': 1, 'divisors': 32, 'direct': 1034, 'sums': 1113}
+verified 36709 q interval 64108 192324 {'pq': 3814, 'factorizations': 1, 'divisors': 16, 'direct': 1475, 'sums': 1531}
+verified 36781 q interval 63890 191669 {'pq': 3801, 'factorizations': 3, 'divisors': 14, 'direct': 1149, 'sums': 1207}
+verified 36787 q interval 63872 191614 {'pq': 3802, 'direct': 3761, 'sums': 3813}
+verified 36793 q interval 63854 191560 {'pq': 3800, 'direct': 2327, 'sums': 2371}
+verified 36877 q interval 63602 190806 {'pq': 3788, 'factorizations': 1, 'divisors': 4, 'direct': 1551, 'sums': 1589}
+verified 36901 q interval 63531 190592 {'pq': 3784, 'factorizations': 1, 'divisors': 32, 'direct': 2253, 'sums': 2274}
+verified 36913 q interval 63495 190485 {'pq': 3779, 'factorizations': 1, 'divisors': 4, 'direct': 2021, 'sums': 2083}
+verified 36919 q interval 63478 190432 {'pq': 3780, 'factorizations': 3, 'divisors': 16, 'direct': 1592, 'sums': 1658}
+verified 36943 q interval 63407 190220 {'pq': 3776, 'factorizations': 1, 'divisors': 16, 'direct': 2101, 'sums': 2168}
+verified 36979 q interval 63301 189902 {'pq': 3771, 'factorizations': 1, 'divisors': 8, 'direct': 3159, 'sums': 3223}
+verified 36997 q interval 63248 189744 {'pq': 3766, 'direct': 3042, 'sums': 3066}
+verified 37021 q interval 63178 189534 {'pq': 3765, 'factorizations': 1, 'divisors': 4, 'direct': 2946, 'sums': 2990}
+verified 37039 q interval 63126 189377 {'pq': 3761, 'factorizations': 1, 'divisors': 4, 'direct': 1759, 'sums': 1815}
+verified 37117 q interval 62901 188701 {'pq': 3744, 'direct': 1391, 'sums': 1485}
+verified 37123 q interval 62884 188650 {'pq': 3742, 'direct': 1221, 'sums': 1253}
+verified 37159 q interval 62781 188341 {'pq': 3734, 'factorizations': 1, 'divisors': 8, 'direct': 1536, 'sums': 1581}
+verified 37171 q interval 62746 188238 {'pq': 3732, 'factorizations': 1, 'divisors': 8, 'direct': 1642, 'sums': 1680}
+verified 37189 q interval 62695 188084 {'pq': 3730, 'factorizations': 1, 'divisors': 16, 'direct': 2073, 'sums': 2181}
+verified 37243 q interval 62542 187626 {'pq': 3724, 'factorizations': 1, 'divisors': 4, 'direct': 2169, 'sums': 2255}
+verified 37273 q interval 62458 187372 {'pq': 3718, 'factorizations': 1, 'divisors': 32, 'direct': 2382, 'sums': 2424}
+verified 37321 q interval 62324 186970 {'pq': 3707, 'direct': 1185, 'sums': 1279}
+verified 37339 q interval 62273 186819 {'pq': 3706, 'direct': 2128, 'sums': 2195}
+verified 37357 q interval 62223 186669 {'pq': 3699, 'factorizations': 1, 'divisors': 32, 'direct': 1111, 'sums': 1176}
+verified 37363 q interval 62207 186619 {'pq': 3699, 'factorizations': 1, 'divisors': 8, 'direct': 979, 'sums': 1041}
+verified 37369 q interval 62190 186569 {'pq': 3698, 'factorizations': 1, 'divisors': 64, 'direct': 1519, 'sums': 1771}
+verified 37423 q interval 62041 186122 {'pq': 3689, 'direct': 2362, 'sums': 2440}
+verified 37441 q interval 61992 185974 {'pq': 3685, 'factorizations': 1, 'divisors': 16, 'direct': 1142, 'sums': 1202}
+verified 37447 q interval 61975 185925 {'pq': 3686, 'factorizations': 2, 'divisors': 36, 'direct': 1831, 'sums': 1861}
+verified 37483 q interval 61877 185630 {'pq': 3680, 'direct': 2907, 'sums': 2970}
+verified 37489 q interval 61861 185581 {'pq': 3679, 'factorizations': 1, 'divisors': 16, 'direct': 2070, 'sums': 2117}
+verified 37501 q interval 61828 185483 {'pq': 3675, 'factorizations': 1, 'divisors': 4, 'direct': 2290, 'sums': 2314}
+verified 37507 q interval 61812 185434 {'pq': 3674, 'factorizations': 1, 'divisors': 8, 'direct': 2670, 'sums': 2694}
+verified 37537 q interval 61730 185190 {'pq': 3672, 'direct': 1235, 'sums': 1280}
+verified 37549 q interval 61698 185093 {'pq': 3671, 'factorizations': 2, 'divisors': 40, 'direct': 1965, 'sums': 2333}
+verified 37567 q interval 61649 184947 {'pq': 3666, 'factorizations': 2, 'divisors': 8, 'direct': 2550, 'sums': 2673}
+verified 37573 q interval 61633 184899 {'pq': 3666, 'factorizations': 2, 'divisors': 18, 'direct': 1865, 'sums': 1918}
+verified 37579 q interval 61617 184850 {'pq': 3665, 'direct': 3038, 'sums': 3077}
+verified 37591 q interval 61585 184754 {'pq': 3664, 'factorizations': 1, 'divisors': 4, 'direct': 1698, 'sums': 1757}
+verified 37633 q interval 61472 184416 {'pq': 3658, 'direct': 2482, 'sums': 2510}
+verified 37693 q interval 61313 183938 {'pq': 3646, 'factorizations': 1, 'divisors': 12, 'direct': 1681, 'sums': 1715}
+verified 37699 q interval 61297 183890 {'pq': 3646, 'factorizations': 1, 'divisors': 8, 'direct': 1993, 'sums': 2025}
+verified 37717 q interval 61250 183748 {'pq': 3643, 'factorizations': 1, 'divisors': 8, 'direct': 1644, 'sums': 1709}
+verified 37747 q interval 61171 183511 {'pq': 3640, 'direct': 1406, 'sums': 1473}
+verified 37783 q interval 61076 183228 {'pq': 3632, 'factorizations': 1, 'divisors': 16, 'direct': 1430, 'sums': 1482}
+verified 37831 q interval 60951 182853 {'pq': 3627, 'direct': 1036, 'sums': 1111}
+verified 37879 q interval 60827 182481 {'pq': 3622, 'direct': 2569, 'sums': 2611}
+verified 37951 q interval 60642 181926 {'pq': 3612, 'factorizations': 1, 'divisors': 2, 'direct': 2042, 'sums': 2144}
+verified 37957 q interval 60627 181880 {'pq': 3610, 'factorizations': 2, 'divisors': 16, 'direct': 1601, 'sums': 1633}
+verified 37963 q interval 60612 181835 {'pq': 3610, 'factorizations': 1, 'divisors': 16, 'direct': 2058, 'sums': 2125}
+verified 37987 q interval 60551 181651 {'pq': 3605, 'direct': 2765, 'sums': 2792}
+verified 38011 q interval 60490 181469 {'pq': 3601, 'direct': 1284, 'sums': 1283}
+verified 38047 q interval 60399 181196 {'pq': 3596, 'direct': 1825, 'sums': 1894}
+verified 38053 q interval 60384 181150 {'pq': 3597, 'factorizations': 1, 'divisors': 64, 'direct': 1291, 'sums': 1332}
+verified 38083 q interval 60308 180924 {'pq': 3594, 'factorizations': 1, 'divisors': 8, 'direct': 2240, 'sums': 2302}
+verified 38119 q interval 60218 180654 {'pq': 3591, 'factorizations': 1, 'divisors': 16, 'direct': 2233, 'sums': 2294}
+verified 38167 q interval 60099 180296 {'pq': 3585, 'direct': 3491, 'sums': 3530}
+verified 38197 q interval 60025 180073 {'pq': 3581, 'direct': 1424, 'sums': 1464}
+verified 38239 q interval 59921 179763 {'pq': 3572, 'factorizations': 1, 'divisors': 8, 'direct': 901, 'sums': 953}
+verified 38281 q interval 59818 179454 {'pq': 3561, 'factorizations': 1, 'divisors': 8, 'direct': 719, 'sums': 762}
+verified 38287 q interval 59804 179411 {'pq': 3563, 'factorizations': 1, 'divisors': 2, 'direct': 1653, 'sums': 1716}
+verified 38299 q interval 59775 179323 {'pq': 3562, 'factorizations': 2, 'divisors': 24, 'direct': 1720, 'sums': 1758}
+verified 38329 q interval 59702 179104 {'pq': 3555, 'direct': 1659, 'sums': 1741}
+verified 38371 q interval 59600 178799 {'pq': 3544, 'factorizations': 1, 'divisors': 32, 'direct': 1937, 'sums': 1996}
+verified 38377 q interval 59586 178756 {'pq': 3543, 'direct': 2263, 'sums': 2310}
+verified 38431 q interval 59456 178367 {'pq': 3537, 'factorizations': 2, 'divisors': 8, 'direct': 1675, 'sums': 1749}
+verified 38449 q interval 59413 178238 {'pq': 3535, 'factorizations': 1, 'divisors': 16, 'direct': 1714, 'sums': 1803}
+verified 38461 q interval 59384 178152 {'pq': 3533, 'factorizations': 1, 'divisors': 8, 'direct': 1951, 'sums': 2033}
+verified 38557 q interval 59157 177469 {'pq': 3520, 'factorizations': 1, 'divisors': 8, 'direct': 2326, 'sums': 2388}
+verified 38593 q interval 59072 177216 {'pq': 3516, 'factorizations': 2, 'divisors': 36, 'direct': 1553, 'sums': 1599}
+verified 38629 q interval 58988 176963 {'pq': 3512, 'factorizations': 1, 'divisors': 8, 'direct': 1989, 'sums': 2054}
+verified 38671 q interval 58890 176670 {'pq': 3509, 'factorizations': 1, 'divisors': 8, 'direct': 2064, 'sums': 2116}
+verified 38677 q interval 58877 176629 {'pq': 3508, 'direct': 2368, 'sums': 2451}
+verified 38707 q interval 58807 176420 {'pq': 3500, 'factorizations': 1, 'divisors': 4, 'direct': 973, 'sums': 1014}
+verified 38713 q interval 58793 176379 {'pq': 3496, 'direct': 1549, 'sums': 1589}
+verified 38749 q interval 58710 176130 {'pq': 3491, 'factorizations': 1, 'divisors': 4, 'direct': 1815, 'sums': 1911}
+verified 38767 q interval 58669 176007 {'pq': 3488, 'factorizations': 1, 'divisors': 8, 'direct': 2426, 'sums': 2514}
+verified 38791 q interval 58614 175842 {'pq': 3484, 'direct': 1782, 'sums': 1819}
+verified 38803 q interval 58587 175760 {'pq': 3483, 'direct': 1212, 'sums': 1249}
+verified 38833 q interval 58519 175555 {'pq': 3482, 'factorizations': 2, 'divisors': 6, 'direct': 2760, 'sums': 2803}
+verified 38839 q interval 58505 175514 {'pq': 3480, 'direct': 3464, 'sums': 3503}
+verified 38923 q interval 58316 174946 {'pq': 3470, 'direct': 1871, 'sums': 1889}
+verified 38953 q interval 58248 174744 {'pq': 3466, 'direct': 929, 'sums': 967}
+verified 38959 q interval 58235 174704 {'pq': 3467, 'factorizations': 2, 'divisors': 66, 'direct': 839, 'sums': 899}
+verified 38971 q interval 58208 174623 {'pq': 3465, 'factorizations': 1, 'divisors': 16, 'direct': 2367, 'sums': 2481}
+verified 38977 q interval 58195 174583 {'pq': 3466, 'factorizations': 1, 'divisors': 8, 'direct': 2331, 'sums': 2410}
+verified 39019 q interval 58101 174303 {'pq': 3466, 'factorizations': 1, 'divisors': 8, 'direct': 3013, 'sums': 3052}
+verified 39043 q interval 58048 174144 {'pq': 3461, 'direct': 1561, 'sums': 1589}
+verified 39079 q interval 57969 173905 {'pq': 3453, 'direct': 1156, 'sums': 1213}
+verified 39097 q interval 57929 173787 {'pq': 3452, 'factorizations': 1, 'divisors': 192, 'direct': 843, 'sums': 913}
+verified 39103 q interval 57916 173747 {'pq': 3452, 'direct': 1793, 'sums': 1837}
+verified 39133 q interval 57850 173550 {'pq': 3447, 'factorizations': 1, 'divisors': 32, 'direct': 1143, 'sums': 1210}
+verified 39163 q interval 57785 173354 {'pq': 3447, 'factorizations': 1, 'divisors': 8, 'direct': 1404, 'sums': 1436}
+verified 39217 q interval 57668 173002 {'pq': 3446, 'direct': 2404, 'sums': 2444}
+verified 39229 q interval 57642 172925 {'pq': 3443, 'factorizations': 1, 'divisors': 32, 'direct': 2521, 'sums': 2621}
+verified 39301 q interval 57487 172460 {'pq': 3434, 'factorizations': 1, 'divisors': 16, 'direct': 1181, 'sums': 1221}
+verified 39343 q interval 57398 172192 {'pq': 3426, 'direct': 1122, 'sums': 1158}
+verified 39373 q interval 57334 172000 {'pq': 3422, 'factorizations': 1, 'divisors': 16, 'direct': 1991, 'sums': 2030}
+verified 39397 q interval 57283 171848 {'pq': 3421, 'factorizations': 1, 'divisors': 8, 'direct': 1155, 'sums': 1183}
+verified 39439 q interval 57194 171582 {'pq': 3413, 'direct': 2318, 'sums': 2361}
+verified 39499 q interval 57069 171205 {'pq': 3407, 'factorizations': 1, 'divisors': 8, 'direct': 2011, 'sums': 2075}
+verified 39541 q interval 56981 170943 {'pq': 3404, 'factorizations': 2, 'divisors': 20, 'direct': 895, 'sums': 940}
+verified 39607 q interval 56845 170533 {'pq': 3394, 'factorizations': 1, 'divisors': 4, 'direct': 1620, 'sums': 1659}
+verified 39631 q interval 56795 170385 {'pq': 3391, 'direct': 3014, 'sums': 3038}
+verified 39667 q interval 56722 170164 {'pq': 3384, 'factorizations': 1, 'divisors': 32, 'direct': 2093, 'sums': 2151}
+verified 39679 q interval 56697 170090 {'pq': 3384, 'factorizations': 1, 'divisors': 16, 'direct': 2114, 'sums': 2153}
+verified 39727 q interval 56599 169797 {'pq': 3379, 'factorizations': 2, 'divisors': 32, 'direct': 1219, 'sums': 1264}
+verified 39733 q interval 56587 169761 {'pq': 3378, 'factorizations': 1, 'divisors': 8, 'direct': 2221, 'sums': 2254}
+verified 39769 q interval 56514 169542 {'pq': 3373, 'factorizations': 2, 'divisors': 8, 'direct': 1321, 'sums': 1817}
+verified 39799 q interval 56454 169361 {'pq': 3372, 'direct': 2569, 'sums': 2630}
+verified 39847 q interval 56358 169072 {'pq': 3367, 'factorizations': 1, 'divisors': 8, 'direct': 2867, 'sums': 2912}
+verified 39877 q interval 56298 168892 {'pq': 3365, 'factorizations': 2, 'divisors': 20, 'direct': 1441, 'sums': 1507}
+verified 39883 q interval 56286 168856 {'pq': 3365, 'factorizations': 1, 'divisors': 64, 'direct': 2297, 'sums': 2310}
+verified 39901 q interval 56250 168749 {'pq': 3365, 'factorizations': 2, 'divisors': 68, 'direct': 1613, 'sums': 1638}
+verified 39979 q interval 56096 168286 {'pq': 3364, 'factorizations': 2, 'divisors': 20, 'direct': 1979, 'sums': 2058}
+verified 40009 q interval 56037 168109 {'pq': 3360, 'factorizations': 1, 'divisors': 4, 'direct': 1409, 'sums': 1441}
+verified 40063 q interval 55931 167792 {'pq': 3352, 'factorizations': 1, 'divisors': 16, 'direct': 1085, 'sums': 1124}
+verified 40087 q interval 55884 167652 {'pq': 3353, 'factorizations': 1, 'divisors': 2, 'direct': 2190, 'sums': 2389}
+verified 40093 q interval 55873 167617 {'pq': 3352, 'direct': 2476, 'sums': 2502}
+verified 40099 q interval 55861 167582 {'pq': 3351, 'direct': 1892, 'sums': 1904}
+verified 40111 q interval 55838 167512 {'pq': 3351, 'factorizations': 2, 'divisors': 24, 'direct': 1318, 'sums': 1355}
+verified 40129 q interval 55803 167408 {'pq': 3350, 'factorizations': 2, 'divisors': 48, 'direct': 2519, 'sums': 2547}
+verified 40153 q interval 55757 167269 {'pq': 3346, 'direct': 1828, 'sums': 1929}
+verified 40177 q interval 55710 167130 {'pq': 3344, 'factorizations': 2, 'divisors': 80, 'direct': 1091, 'sums': 1106}
+verified 40189 q interval 55687 167061 {'pq': 3339, 'direct': 2803, 'sums': 2862}
+verified 40213 q interval 55641 166923 {'pq': 3338, 'direct': 1131, 'sums': 1149}
+verified 40231 q interval 55607 166820 {'pq': 3336, 'factorizations': 1, 'divisors': 8, 'direct': 2502, 'sums': 2542}
+verified 40351 q interval 55379 166137 {'pq': 3318, 'factorizations': 2, 'divisors': 36, 'direct': 606, 'sums': 692}
+verified 40357 q interval 55368 166103 {'pq': 3318, 'factorizations': 1, 'divisors': 64, 'direct': 1310, 'sums': 1659}
+verified 40387 q interval 55312 165934 {'pq': 3318, 'factorizations': 1, 'divisors': 12, 'direct': 1720, 'sums': 1748}
+verified 40423 q interval 55244 165732 {'pq': 3314, 'factorizations': 1, 'divisors': 16, 'direct': 1213, 'sums': 1294}
+verified 40429 q interval 55233 165698 {'pq': 3312, 'factorizations': 1, 'divisors': 4, 'direct': 1036, 'sums': 1088}
+verified 40471 q interval 55155 165464 {'pq': 3305, 'factorizations': 1, 'divisors': 8, 'direct': 1053, 'sums': 1097}
+verified 40483 q interval 55133 165397 {'pq': 3304, 'factorizations': 1, 'divisors': 16, 'direct': 1346, 'sums': 1380}
+verified 40519 q interval 55066 165197 {'pq': 3294, 'direct': 822, 'sums': 851}
+verified 40531 q interval 55044 165130 {'pq': 3294, 'factorizations': 2, 'divisors': 40, 'direct': 698, 'sums': 720}
+verified 40591 q interval 54934 164800 {'pq': 3287, 'direct': 1694, 'sums': 1738}
+verified 40597 q interval 54923 164767 {'pq': 3288, 'direct': 1369, 'sums': 1426}
+verified 40609 q interval 54901 164701 {'pq': 3287, 'factorizations': 1, 'divisors': 64, 'direct': 1003, 'sums': 1033}
+verified 40639 q interval 54846 164537 {'pq': 3281, 'direct': 1544, 'sums': 1563}
+verified 40693 q interval 54748 164242 {'pq': 3277, 'factorizations': 1, 'divisors': 8, 'direct': 1562, 'sums': 1595}
+verified 40759 q interval 54629 163885 {'pq': 3274, 'factorizations': 1, 'divisors': 4, 'direct': 2318, 'sums': 2388}
+verified 40771 q interval 54607 163821 {'pq': 3274, 'direct': 2595, 'sums': 2620}
+verified 40801 q interval 54554 163660 {'pq': 3275, 'direct': 3245, 'sums': 3284}
+verified 40813 q interval 54532 163595 {'pq': 3275, 'factorizations': 2, 'divisors': 40, 'direct': 1854, 'sums': 1898}
+verified 40819 q interval 54521 163563 {'pq': 3272, 'factorizations': 1, 'divisors': 32, 'direct': 2457, 'sums': 2518}
+verified 40867 q interval 54436 163307 {'pq': 3270, 'direct': 1998, 'sums': 2021}
+verified 40903 q interval 54372 163116 {'pq': 3268, 'direct': 1831, 'sums': 1908}
+verified 40927 q interval 54330 162989 {'pq': 3266, 'factorizations': 1, 'divisors': 8, 'direct': 1563, 'sums': 1606}
+verified 40933 q interval 54319 162957 {'pq': 3267, 'factorizations': 1, 'divisors': 4, 'direct': 1330, 'sums': 1403}
+verified 40939 q interval 54309 162925 {'pq': 3266, 'direct': 2272, 'sums': 2297}
+verified 40993 q interval 54214 162641 {'pq': 3254, 'factorizations': 1, 'divisors': 16, 'direct': 705, 'sums': 743}
+verified 41011 q interval 54183 162547 {'pq': 3252, 'direct': 1181, 'sums': 1321}
+verified 41017 q interval 54172 162515 {'pq': 3251, 'factorizations': 1, 'divisors': 8, 'direct': 974, 'sums': 1005}
+verified 41023 q interval 54162 162484 {'pq': 3249, 'factorizations': 1, 'divisors': 4, 'direct': 851, 'sums': 966}
+verified 41143 q interval 53954 161861 {'pq': 3242, 'direct': 1526, 'sums': 1564}
+verified 41149 q interval 53944 161830 {'pq': 3242, 'direct': 1294, 'sums': 1323}
+verified 41179 q interval 53892 161675 {'pq': 3238, 'direct': 1711, 'sums': 1732}
+verified 41203 q interval 53851 161552 {'pq': 3235, 'direct': 2077, 'sums': 2119}
+verified 41221 q interval 53820 161460 {'pq': 3234, 'direct': 1124, 'sums': 1147}
+verified 41233 q interval 53800 161399 {'pq': 3233, 'direct': 885, 'sums': 928}
+verified 41263 q interval 53749 161246 {'pq': 3231, 'direct': 1053, 'sums': 1051}
+verified 41269 q interval 53739 161215 {'pq': 3230, 'direct': 894, 'sums': 1023}
+verified 41281 q interval 53718 161154 {'pq': 3230, 'factorizations': 1, 'divisors': 8, 'direct': 724, 'sums': 751}
+verified 41389 q interval 53537 160609 {'pq': 3217, 'factorizations': 1, 'divisors': 16, 'direct': 1206, 'sums': 1219}
+verified 41413 q interval 53497 160489 {'pq': 3215, 'direct': 1730, 'sums': 1773}
+verified 41443 q interval 53447 160339 {'pq': 3212, 'direct': 824, 'sums': 845}
+verified 41521 q interval 53317 159951 {'pq': 3211, 'factorizations': 1, 'divisors': 4, 'direct': 1481, 'sums': 1519}
+verified 41539 q interval 53288 159862 {'pq': 3208, 'factorizations': 1, 'divisors': 32, 'direct': 1490, 'sums': 1585}
+verified 41611 q interval 53170 159508 {'pq': 3199, 'direct': 1690, 'sums': 1728}
+verified 41617 q interval 53160 159479 {'pq': 3199, 'direct': 1324, 'sums': 1375}
+verified 41641 q interval 53121 159361 {'pq': 3197, 'direct': 1524, 'sums': 1571}
+verified 41659 q interval 53092 159274 {'pq': 3196, 'direct': 1994, 'sums': 2031}
+verified 41737 q interval 52965 158895 {'pq': 3191, 'factorizations': 1, 'divisors': 4, 'direct': 1217, 'sums': 1289}
+verified 41809 q interval 52850 158549 {'pq': 3187, 'factorizations': 1, 'divisors': 8, 'direct': 1815, 'sums': 1839}
+verified 41851 q interval 52783 158348 {'pq': 3184, 'factorizations': 1, 'divisors': 128, 'direct': 1856, 'sums': 1880}
+verified 41863 q interval 52764 158291 {'pq': 3182, 'factorizations': 1, 'divisors': 8, 'direct': 1268, 'sums': 1341}
+verified 41893 q interval 52716 158148 {'pq': 3181, 'direct': 1625, 'sums': 1724}
+verified 41911 q interval 52688 158062 {'pq': 3179, 'direct': 1003, 'sums': 1035}
+verified 41941 q interval 52640 157920 {'pq': 3176, 'direct': 659, 'sums': 715}
+verified 41947 q interval 52631 157892 {'pq': 3175, 'direct': 633, 'sums': 663}
+verified 41959 q interval 52612 157835 {'pq': 3175, 'factorizations': 1, 'divisors': 64, 'direct': 567, 'sums': 639}
+verified 41983 q interval 52574 157722 {'pq': 3173, 'direct': 1305, 'sums': 1358}
+verified 42043 q interval 52481 157441 {'pq': 3170, 'factorizations': 1, 'divisors': 4, 'direct': 2158, 'sums': 2368}
+verified 42061 q interval 52453 157357 {'pq': 3167, 'factorizations': 1, 'divisors': 4, 'direct': 1564, 'sums': 1663}
+verified 42073 q interval 52434 157301 {'pq': 3166, 'factorizations': 1, 'divisors': 8, 'direct': 1108, 'sums': 1136}
+verified 42157 q interval 52304 156911 {'pq': 3157, 'factorizations': 1, 'divisors': 2, 'direct': 710, 'sums': 769}
+verified 42169 q interval 52286 156856 {'pq': 3159, 'factorizations': 1, 'divisors': 16, 'direct': 1111, 'sums': 1386}
+verified 42187 q interval 52258 156773 {'pq': 3157, 'factorizations': 1, 'divisors': 8, 'direct': 1282, 'sums': 1373}
+verified 42193 q interval 52249 156745 {'pq': 3157, 'factorizations': 1, 'divisors': 8, 'direct': 1050, 'sums': 1106}
+verified 42337 q interval 52030 156088 {'pq': 3144, 'direct': 2072, 'sums': 2107}
+verified 42373 q interval 51975 155925 {'pq': 3144, 'factorizations': 1, 'divisors': 16, 'direct': 1108, 'sums': 1137}
+verified 42379 q interval 51966 155898 {'pq': 3145, 'factorizations': 1, 'divisors': 8, 'direct': 1827, 'sums': 1873}
+verified 42397 q interval 51939 155817 {'pq': 3140, 'factorizations': 1, 'divisors': 4, 'direct': 1566, 'sums': 1615}
+verified 42403 q interval 51930 155790 {'pq': 3139, 'factorizations': 1, 'divisors': 8, 'direct': 1304, 'sums': 1334}
+verified 42409 q interval 51921 155763 {'pq': 3138, 'direct': 1830, 'sums': 1867}
+verified 42451 q interval 51859 155575 {'pq': 3135, 'factorizations': 2, 'divisors': 6, 'direct': 1001, 'sums': 1073}
+verified 42457 q interval 51850 155548 {'pq': 3132, 'factorizations': 1, 'divisors': 8, 'direct': 1943, 'sums': 1977}
+verified 42463 q interval 51841 155521 {'pq': 3133, 'factorizations': 1, 'divisors': 8, 'direct': 1442, 'sums': 1481}
+verified 42487 q interval 51805 155414 {'pq': 3131, 'factorizations': 1, 'divisors': 8, 'direct': 1950, 'sums': 1984}
+verified 42499 q interval 51787 155360 {'pq': 3129, 'direct': 1885, 'sums': 1923}
+verified 42571 q interval 51681 155041 {'pq': 3123, 'factorizations': 1, 'divisors': 4, 'direct': 692, 'sums': 772}
+verified 42589 q interval 51654 154961 {'pq': 3121, 'direct': 1051, 'sums': 1063}
+verified 42649 q interval 51566 154697 {'pq': 3116, 'factorizations': 1, 'divisors': 4, 'direct': 1351, 'sums': 1384}
+verified 42667 q interval 51540 154618 {'pq': 3115, 'direct': 1341, 'sums': 1394, 'factorizations': 1, 'divisors': 16}
+verified 42697 q interval 51496 154487 {'pq': 3114, 'factorizations': 1, 'divisors': 4, 'direct': 1784, 'sums': 1804}
+verified 42703 q interval 51487 154461 {'pq': 3115, 'factorizations': 1, 'divisors': 8, 'direct': 2184, 'sums': 2213}
+verified 42709 q interval 51479 154435 {'pq': 3115, 'factorizations': 2, 'divisors': 36, 'direct': 1612, 'sums': 1663}
+verified 42751 q interval 51418 154252 {'pq': 3109, 'factorizations': 1, 'divisors': 4, 'direct': 2072, 'sums': 2236}
+verified 42793 q interval 51357 154070 {'pq': 3104, 'direct': 915, 'sums': 960}
+verified 42829 q interval 51305 153915 {'pq': 3103, 'factorizations': 1, 'divisors': 8, 'direct': 1394, 'sums': 1419}
+verified 42841 q interval 51288 153864 {'pq': 3100, 'factorizations': 1, 'divisors': 8, 'direct': 1007, 'sums': 1037}
+verified 42859 q interval 51262 153786 {'pq': 3100, 'direct': 2144, 'sums': 2179}
+verified 42961 q interval 51117 153351 {'pq': 3096, 'factorizations': 1, 'divisors': 4, 'direct': 1738, 'sums': 1782}
+verified 42967 q interval 51109 153325 {'pq': 3093, 'direct': 2264, 'sums': 3483}
+verified 43003 q interval 51058 153173 {'pq': 3090, 'direct': 922, 'sums': 978}
+verified 43051 q interval 50990 152970 {'pq': 3085, 'direct': 951, 'sums': 984}
+verified 43093 q interval 50932 152794 {'pq': 3080, 'direct': 1157, 'sums': 1195}
+verified 43117 q interval 50898 152693 {'pq': 3080, 'direct': 1514, 'sums': 1562}
+verified 43159 q interval 50840 152518 {'pq': 3075, 'factorizations': 1, 'divisors': 32, 'direct': 855, 'sums': 894}
+verified 43177 q interval 50815 152443 {'pq': 3075, 'factorizations': 1, 'divisors': 16, 'direct': 1837, 'sums': 1853}
+verified 43201 q interval 50782 152344 {'pq': 3073, 'direct': 1286, 'sums': 1370}
+verified 43237 q interval 50732 152195 {'pq': 3069, 'direct': 1059, 'sums': 1115}
+verified 43261 q interval 50699 152096 {'pq': 3069, 'direct': 699, 'sums': 717}
+verified 43291 q interval 50658 151972 {'pq': 3067, 'factorizations': 1, 'divisors': 16, 'direct': 1275, 'sums': 1314}
+verified 43321 q interval 50617 151849 {'pq': 3065, 'direct': 1423, 'sums': 1469}
+verified 43411 q interval 50494 151482 {'pq': 3054, 'factorizations': 1, 'divisors': 4, 'direct': 1369, 'sums': 1386}
+verified 43543 q interval 50317 150950 {'pq': 3043, 'direct': 1987, 'sums': 2047}
+verified 43573 q interval 50277 150830 {'pq': 3038, 'direct': 869, 'sums': 892}
+verified 43579 q interval 50269 150806 {'pq': 3038, 'direct': 789, 'sums': 813}
+verified 43591 q interval 50253 150758 {'pq': 3036, 'direct': 680, 'sums': 838}
+verified 43597 q interval 50245 150734 {'pq': 3037, 'direct': 623, 'sums': 667}
+verified 43627 q interval 50205 150615 {'pq': 3036, 'factorizations': 1, 'divisors': 16, 'direct': 1404, 'sums': 1430}
+verified 43633 q interval 50197 150591 {'pq': 3036, 'direct': 1869, 'sums': 1926}
+verified 43711 q interval 50095 150283 {'pq': 3030, 'factorizations': 1, 'divisors': 8, 'direct': 868, 'sums': 899}
+verified 43717 q interval 50087 150259 {'pq': 3030, 'factorizations': 1, 'divisors': 16, 'direct': 736, 'sums': 796}
+verified 43753 q interval 50040 150118 {'pq': 3028, 'factorizations': 2, 'divisors': 40, 'direct': 645, 'sums': 665}
+verified 43759 q interval 50032 150094 {'pq': 3026, 'factorizations': 1, 'divisors': 16, 'direct': 1525, 'sums': 1713}
+verified 43783 q interval 50000 150000 {'pq': 3025, 'direct': 1855, 'sums': 1899}
+verified 43789 q interval 49993 149977 {'pq': 3026, 'factorizations': 1, 'divisors': 4, 'direct': 1419, 'sums': 1453}
+verified 43891 q interval 49860 149580 {'pq': 3018, 'direct': 1435, 'sums': 1474}
+verified 43951 q interval 49783 149348 {'pq': 3015, 'factorizations': 1, 'divisors': 8, 'direct': 2214, 'sums': 2235}
+verified 43963 q interval 49768 149302 {'pq': 3014, 'direct': 2219, 'sums': 2284}
+verified 43969 q interval 49760 149279 {'pq': 3013, 'direct': 1690, 'sums': 1744}
+verified 44017 q interval 49699 149095 {'pq': 3008, 'factorizations': 1, 'divisors': 32, 'direct': 944, 'sums': 977}
+verified 44053 q interval 49653 148957 {'pq': 3007, 'factorizations': 2, 'divisors': 12, 'direct': 1409, 'sums': 1434}
+verified 44059 q interval 49645 148935 {'pq': 3005, 'direct': 3134, 'sums': 3185}
+verified 44089 q interval 49607 148820 {'pq': 3003, 'direct': 2287, 'sums': 2312}
+verified 44101 q interval 49592 148775 {'pq': 3005, 'factorizations': 2, 'divisors': 32, 'direct': 1512, 'sums': 1546}
+verified 44119 q interval 49569 148707 {'pq': 3001, 'direct': 2125, 'sums': 2221}
+verified 44179 q interval 49494 148480 {'pq': 2993, 'direct': 1259, 'sums': 1335}
+verified 44203 q interval 49464 148390 {'pq': 2991, 'direct': 830, 'sums': 863}
+verified 44221 q interval 49441 148322 {'pq': 2989, 'direct': 1859, 'sums': 1957}
+verified 44257 q interval 49396 148188 {'pq': 2985, 'direct': 2104, 'sums': 2142}
+verified 44293 q interval 49351 148053 {'pq': 2986, 'direct': 2341, 'sums': 2356}
+verified 44371 q interval 49255 147764 {'pq': 2983, 'factorizations': 1, 'divisors': 8, 'direct': 1123, 'sums': 1147}
+verified 44389 q interval 49233 147697 {'pq': 2981, 'direct': 1426, 'sums': 1437}
+verified 44563 q interval 49020 147060 {'pq': 2967, 'factorizations': 1, 'divisors': 8, 'direct': 609, 'sums': 634}
+verified 44587 q interval 48991 146973 {'pq': 2967, 'factorizations': 2, 'divisors': 36, 'direct': 1999, 'sums': 2144}
+verified 44623 q interval 48948 146843 {'pq': 2964, 'direct': 1944, 'sums': 1980}
+verified 44641 q interval 48926 146778 {'pq': 2963, 'direct': 1148, 'sums': 1272}
+verified 44647 q interval 48919 146757 {'pq': 2961, 'direct': 1015, 'sums': 1063}
+verified 44683 q interval 48876 146627 {'pq': 2959, 'factorizations': 1, 'divisors': 64, 'direct': 1145, 'sums': 1185}
+verified 44797 q interval 48740 146220 {'pq': 2952, 'factorizations': 1, 'divisors': 8, 'direct': 1275, 'sums': 1304}
+verified 44809 q interval 48726 146178 {'pq': 2949, 'direct': 1505, 'sums': 1524}
+verified 44851 q interval 48677 146029 {'pq': 2947, 'factorizations': 1, 'divisors': 64, 'direct': 721, 'sums': 762}
+verified 44887 q interval 48634 145902 {'pq': 2945, 'direct': 1788, 'sums': 1834}
+verified 44893 q interval 48627 145881 {'pq': 2944, 'direct': 1466, 'sums': 1494}
+verified 44917 q interval 48599 145797 {'pq': 2940, 'direct': 875, 'sums': 941}
+verified 44959 q interval 48550 145649 {'pq': 2937, 'direct': 1788, 'sums': 1867}
+verified 44971 q interval 48536 145607 {'pq': 2938, 'factorizations': 1, 'divisors': 8, 'direct': 1149, 'sums': 1170}
+verified 44983 q interval 48522 145565 {'pq': 2937, 'direct': 1907, 'sums': 1949}

@@ -14,6 +14,8 @@ Two terminal-pair searches extended the lower bound in the 5-divisible family to
 
 A further argument excludes every fifth prime above 1,151 as well. Consequently **every eleven-factor candidate divisible by 5** is 815,634,435 times five increasing primes, the smallest between 815,634,431 and 1,359,390,721. Using the divisors of the forced core gives **excess ≥ 1,631,269,518**. Equality would force its next two primes to be 815,635,081 and 815,635,091. [Fixed core, proof and independent replays](../erdos470-eight-prime-audit/eleven-1155-fixed-seed.md)
 
+For this same core, write the remaining primes x<y<z<t<w. The first and third differ by at least 815,634,426. A separate subset-sum construction proves E<10y+3x≤20,390,860,582 and restricts E to at most 234 values for each pair (x,y). [Prime spacing](../erdos470-eight-prime-audit/eleven-outer-gap.md) · [Excess upper bound and arithmetic replay](../erdos470-eight-prime-audit/OUTER-BRIDGE.md)
+
 In the 5-free family, a factorization search and a direct integer search exclude **n ≥ 10⁶⁵**. Dcz000 separately reported a lower bound of 10³⁷ for the same family. Both bounds concern an eleven-factor candidate without 5. [Upper-bound proof and both programs](../erdos470-eight-prime-audit/no5-continuation/upper/README.md)
 
 ## Excess two with two prime powers
@@ -32,7 +34,7 @@ A broader computation excludes n ≤ 10⁴² for all odd n coprime to both 3 and
 
 Suppose n = 3ᵃm, where a ≥ 2, m is odd and squarefree, and m is coprime to 15. If σ(n) = 2n + 6, then m must have at least eight distinct prime factors. If there are exactly eight, the first three primes of m must be 7, 11 and 19. Two exact searches allowed arbitrarily large a and n. This branch supplies sufficient conditions for a witness because the proper divisors cannot represent 6. [Proof, searches and transcripts](../erdos470-excess-six/powers/README.md)
 
-In the minimal case of exactly eight squarefree cofactor primes, the exponent is **a=6**, and the initial primes of m are **7, 11, 19 and 61**. Thus n=65,058,147·pqrs for four increasing primes. An exact solution of 21,685,120(p+1)(q+1)(r+1)(s+1) − 21,686,049pqrs = 1 would be an odd weird number. At most 875 choices remain for p, between 23,371 and 49,999 inclusive. A separate pair of integer searches proves n < 10⁵⁵ in this family. [Four-prime equation, exclusions and replay](../erdos470-excess-six/powers/EIGHT.md)
+In the minimal case of exactly eight squarefree cofactor primes, the exponent is **a=6**, and the initial primes of m are **7, 11, 19 and 61**. Thus n=65,058,147·pqrs for four increasing primes. An exact solution of 21,685,120(p+1)(q+1)(r+1)(s+1) − 21,686,049pqrs = 1 would be an odd weird number. Two searches have reduced the original 2,215 choices to **50 primes** for p, between 23,371 and 24,697 inclusive. Every candidate is between 3.3445 × 10³⁰ and 10⁵³. [List of 50 and paired replays](../erdos470-excess-six/powers/four-prime-replay/README.md) [Four-prime equation, exclusions and replay](../erdos470-excess-six/powers/EIGHT.md)
 
 ## Excess eight
 

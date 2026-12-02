@@ -1,0 +1,1 @@
+Threshold 100000000000000000000000000000000000000000000000000000 counts {'integer q windows': 34998, 'q with direct tests': 90, 'direct odd r': 4528} ordered odd completions 0

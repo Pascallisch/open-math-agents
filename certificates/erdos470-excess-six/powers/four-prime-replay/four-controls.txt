@@ -1,0 +1,1 @@
+positive equations 548 solver replays 6576 alternative true ordered solutions 5 work {'factorizations': 1164, 'divisors': 18284, 'direct': 316, 'products': 2813, 'sums': 2754}
