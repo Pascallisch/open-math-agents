@@ -58,3 +58,5 @@ The axiom audit for `SubsetSumIntervals.scaled_copy_invariant` reports `propext`
 [Project problem](https://lefttosolve.com/p/Erdos470.erdos_470.parts.i) · [Fang's search](https://arxiv.org/abs/2207.12906) · [Li, Ma and Zhang on odd excess-two solutions](https://publi.math.unideb.hu/paper/1759)
 
 [A separate search of products above 10²⁸](../erdos470-prime-extensions/README.md) verifies 22,848 specified deficient cores and includes an explicit 86-digit example.
+
+[The excess-six calculation](../erdos470-excess-six/README.md) gives an 11-prime lower bound for odd squarefree weird numbers of excess six, including the case where 3 divides the number.
