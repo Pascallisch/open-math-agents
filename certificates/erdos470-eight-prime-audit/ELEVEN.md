@@ -21,6 +21,8 @@ The prime 5 occurs once. Repetition would require 5² times nine other distinct 
 
 It follows that n=1155u, where u has seven prime factors counted with multiplicity. The core has divisor sum 2304, so deficiency of 1155p requires every prime p dividing u to exceed 384. No prime in 1155 can repeat. For squarefree u the smallest prime is at most 2297. [Squarefree fifth-prime bound](eleven-squarefree-high.md)
 
+The smallest excess left by the divisors of 1155 is 2310 among the allowable residues. At that excess the smallest new prime is either 1153 or 1163, and neither prime can repeat. Finding a solution to 384σ(u)=385(u+1) in one of the three specified families would give an odd weird number. [Excess 2310 and the three remaining families](eleven-1155-excess-2310.md)
+
 ## Why 7 occurs once
 
 Omitting 7 initially leaves 22 possible lists of the first five prime-power blocks. Eight use too many repeated factors to allow nine distinct primes. In ten more, the proper divisors represent every eligible excess. The last four require excess 30. An exact search for the final factors excludes all four, including completions with arbitrarily large primes. [22 initial prefixes](eleven-no7.md) · [Complete exclusion](eleven-seven.md)
