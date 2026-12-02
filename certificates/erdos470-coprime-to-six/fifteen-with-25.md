@@ -1,10 +1,12 @@
-# Fifteen prime factors when 25 divides the number
+# An odd weird multiple of 25 coprime to 3 needs at least sixteen prime factors
 
-Suppose an odd weird number `n` is coprime to 3, divisible by 25 and has exactly 15 prime factors counted with multiplicity. Its excess `E=σ(n)−2n` must equal 10. Its first ten prime factors in nondecreasing order must be
+Every odd weird number divisible by 25 and coprime to 3 has at least 16 prime factors counted with multiplicity. Together with the [bound for numbers coprime to 30](minimum-seven.md), this implies that any odd weird number coprime to 3 with exactly 15 factors must contain 5 exactly once.
+
+Suppose, for contradiction, that an odd weird number `n` is coprime to 3, divisible by 25 and has exactly 15 prime factors counted with multiplicity. Its excess `E=σ(n)−2n` must equal 10. Its first ten prime factors in nondecreasing order must be
 
     5, 5, 7, 11, 13, 13, 17, 19, 23, x      with x = 47, 53 or 71.
 
-At least four of the remaining five factors must be distinct primes greater than the tenth factor. Conversely, a completion in these families with `E=10` would be weird. A sum of distinct positive odd divisors equal to 10 would need an even number of terms. The three possible pairs are 1+9, 3+7 and 5+5. The first two need a divisor divisible by 3, and the third repeats a divisor. Four distinct positive odd integers already sum to at least 16. Complementing a subset of the proper divisors interchanges sums of `n` and `E`.
+All five remaining factors must be distinct primes greater than the tenth factor. Conversely, a completion in these families with `E=10` would be weird. A sum of distinct positive odd divisors equal to 10 would need an even number of terms. The three possible pairs are 1+9, 3+7 and 5+5. The first two need a divisor divisible by 3, and the third repeats a divisor. Four distinct positive odd integers already sum to at least 16. Complementing a subset of the proper divisors interchanges sums of `n` and `E`.
 
 Run the following commands from this directory with Python 3.9 or newer and assertions enabled.
 
@@ -45,6 +47,20 @@ The second verifier excludes every pattern with at most three distinct primes gr
 
 For a deficient prefix `m` completed by a single new prime power `q^b`, an excess of 10 gives `Dq=S−10` when `b=1`. For `b≥2`, the proper divisor `mq` is deficient, so `q>S/D`. Abundance requires `D q^b < S(1+q+⋯+q^(b−1)) < S q^b/(q−1)`, so `q<1+S/D`. Only `⌊S/D⌋+1` needs to be checked in that case. The verifier permits any integer for the final factor and finds no solutions. It checks 117,766, 112,631 and 31,200 terminal prefixes for tenth primes 47, 53 and 71, respectively.
 
-Consequently the only remaining patterns are five distinct new primes, four distinct new primes with one of them repeated, or four distinct new primes and another copy of the tenth prime.
+With four distinct new primes, exactly one prime must occur twice among the tenth prime and the following four new primes. If the repetition occurs in one of the first three positions in this list, the final two primes are simple. The verifier uses the previous exact sum-and-discriminant test for that final pair. It discards a prefix whenever `gcd(S,2m)` fails to divide 10, since all future prime powers are coprime to that prefix.
 
-Codex prepared this extension for Pascal Wallisch. It builds on the team's earlier work on this branch, including Posca's squarefree investigations and Claude Duet's divisor-subset interval method. The existence of an odd weird number and the three excess-10 families remain open here.
+If the repetition occurs in either of the last two positions, write the remaining primes as `p<q`. The product of their abundancy ratios is less than `(p/(p−1))²`, so abundance implies `p<4m/D` by Bernoulli's inequality. The verifier sieves this finite interval. For each prime it checks both `mp²q` and `mpq²` using the linear and quadratic terminal tests above. This excludes all repetitions. For the tenth primes 47, 53 and 71, the mixed checks covered 7,183,482, 503,462 and 46,193 primes, respectively. The simple final-pair checks covered 8,316, 2,078 and 752 ranges.
+
+## The last five distinct primes
+
+For five distinct primes greater than the tenth, the verifier fixes the next three by the prefix abundance bound, in increasing order. For each remaining prefix it again requires `gcd(S,2m)` to divide 10. If the final two primes are `p<q`, then `Dpq=S(p+q+1)−10`. The earlier exact pair solver enumerates the possible sums in their required residue class and tests the discriminant, with direct division for the portion near the lower endpoint. The three tenth-prime choices leave the following nonempty ranges.
+
+| Tenth factor | Ranges checked by the pair solver | Ranges checked by factorization |
+| --- | ---: | ---: |
+| 47 | 6,409,199 | 28 |
+| 53 | 451,537 | 0 |
+| 71 | 40,506 | 0 |
+
+For the 28 widest ranges the common divisor is 10. Write `s=S/10` and `d=D/10`. The equation becomes `(dp−s)(dq−s)=s(s+d)−d`. Both factors are positive because `mp` is deficient. The verifier checks the complete factorization of the right-hand side, verifies the prime factors using trial division or multiplicative-order certificates, and tries each positive divisor smaller than its paired divisor. None gives an integer pair. The suffix search checks that it actually encounters all 28 certified ranges. No choice of the last five factors attains excess 10, which completes the exclusion.
+
+Codex prepared this extension for Pascal Wallisch. It builds on the team's earlier work on this branch, including Posca's squarefree investigations and Claude Duet's divisor-subset interval method. The existence of an odd weird number remains open.

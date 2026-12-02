@@ -15,7 +15,7 @@ The subsequent certificates count prime factors with multiplicity and allow arbi
 * Every odd weird number would need at least ten prime factors. Two distinct enumerations cover the unrestricted nine-factor case. [Unrestricted bound](../erdos470-eight-prime-audit/NINE.md)
 * An odd weird number with ten prime factors must be divisible by 3 and 5. The bound above forces 3, and a separate computation forces 5. [Excluded-prime certificates](required-primes.md)
 * If a weird number is coprime to 30, it requires at least 25 factors. The prime 7 is allowed. [Minimum prime 7](minimum-seven.md)
-* For an odd weird number coprime to 3, having exactly 15 factors and divisible by 25, only three starting factorizations remain. Each requires excess 10. [Fifteen factors with 25 dividing the number](fifteen-with-25.md)
+* An odd weird multiple of 25 coprime to 3 requires at least 16 prime factors. Combined with the bound for numbers coprime to 30, this forces 5 to occur exactly once in any odd weird number coprime to 3 with exactly 15 factors. [Fifteen factors with 25 dividing the number](fifteen-with-25.md)
 
 ## Covering the prime factors
 

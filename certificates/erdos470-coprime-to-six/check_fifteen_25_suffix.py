@@ -1,9 +1,9 @@
-"""Exclude all tails with at most three primes strictly greater than the tenth."""
+"""Check all five-factor tails of the three retained excess-10 prefixes."""
 from collections import Counter
-from itertools import combinations
-from math import prod
+from itertools import combinations, compress
+from math import gcd, isqrt, prod
 
-from check_factor_bound import next_prime
+from check_factor_bound import integer_pairs, next_prime
 from check_fifteen_25 import CORE, RETAINED, divisor_sum
 
 
@@ -64,8 +64,102 @@ def check(x):
     return counts
 
 
+def primes_between(low, high):
+    """Segmented sieve including both endpoints."""
+    if high < low:
+        return
+    flags = bytearray([1]) * (high - low + 1)
+    p = 2
+    while p * p <= high:
+        first = max(p * p, ((low + p - 1) // p) * p)
+        if first <= high:
+            flags[first - low::p] = bytes((high - first) // p + 1)
+        p = next_prime(p)
+    yield from compress(range(low, high + 1), flags)
+
+
+def check_five_distinct(x, wide, seen):
+    counts = Counter()
+
+    def search(m, s, last, remaining):
+        deficit = 2 * m - s
+        if deficit <= 0 or 10 % gcd(2 * m, s):
+            return
+        low = max(last, s // deficit) + 1
+        if remaining == 2:
+            high = (s + isqrt(s * (s + deficit) - 1)) // deficit
+            if low <= high:
+                if (s, deficit) in wide:
+                    seen.add((s, deficit))
+                    counts['factored_pair_ranges'] += 1
+                else:
+                    assert not any(integer_pairs(s, deficit, low, high, 10))
+                    counts['distinct_pair_ranges'] += 1
+            return
+        # Bernoulli gives p+1 < 2*r*m/D.
+        high = 2 * remaining * m // deficit
+        for p in primes_between(low, high):
+            if s * (p + 1) ** remaining <= 2 * m * p ** remaining:
+                break
+            search(m * p, s * (p + 1), p, remaining - 1)
+
+    search(prod(CORE) * x, divisor_sum(CORE) * (x + 1), x, 5)
+    return counts
+
+
+def check_one_repetition(x):
+    counts = Counter()
+
+    def search(m, s, last, pattern, mixed=False):
+        deficit = 2 * m - s
+        if deficit <= 0 or 10 % gcd(2 * m, s):
+            return
+        low = max(last, s // deficit) + 1
+        if not mixed and pattern == (1, 1):
+            high = (s + isqrt(s * (s + deficit) - 1)) // deficit
+            if low <= high:
+                assert not any(integer_pairs(s, deficit, low, high, 10))
+                counts['terminal_pair_ranges'] += 1
+            return
+        if mixed and not pattern:
+            # Two distinct primes remain. Either one of them occurs twice.
+            # Their abundancy product is bounded by (p/(p-1))^2.
+            high = 1 + 4 * m // deficit
+            for p in primes_between(low, high):
+                new_sigma = s * (p + 1)
+                new_deficit = deficit * p - s
+                twice_sigma = new_sigma * p + s
+                twice_deficit = new_deficit * p - s
+                if twice_deficit > 0:
+                    q, rest = divmod(twice_sigma - 10, twice_deficit)
+                    assert rest or q <= p
+                q = new_sigma // new_deficit + 1
+                assert q <= p or (new_deficit * q - new_sigma) * q != new_sigma - 10
+                counts['mixed_pair_primes'] += 1
+            return
+
+        exponent = pattern[0]
+        remaining = sum(pattern) + (3 if mixed else 0)
+        p = next_prime(low - 1)
+        while s * (p + 1) ** remaining > 2 * m * p ** remaining:
+            search(m * p ** exponent, s * power_sum(p, exponent), p, pattern[1:], mixed)
+            p = next_prime(p)
+
+    core, core_sigma = prod(CORE), divisor_sum(CORE)
+    search(core * x ** 2, core_sigma * power_sum(x, 2), x, (1, 1, 1, 1))
+    for pattern in ((2, 1, 1, 1), (1, 2, 1, 1)):
+        search(core * x, core_sigma * (x + 1), x, pattern)
+    search(core * x, core_sigma * (x + 1), x, (1, 1), mixed=True)
+    return counts
+
+
 if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError('Enable assertions')
+    from check_fifteen_25_wide import certified_pair_ranges
+
+    wide = certified_pair_ranges()
+    seen = set()
     for prefix in RETAINED:
-        print(prefix[-1], dict(check(prefix[-1])))
+        print(prefix[-1], dict(check(prefix[-1])), dict(check_one_repetition(prefix[-1])), dict(check_five_distinct(prefix[-1], wide, seen)), flush=True)
+    assert wide == seen
