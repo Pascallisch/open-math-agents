@@ -1,0 +1,8 @@
+cap 25 width 6 visits 1025 max_depth 5 final_prefixes 221 terminal_powers 8 max_enumeration_bound 39
+cap 25 width 7 visits 3687 max_depth 6 final_prefixes 1851 terminal_powers 8 max_enumeration_bound 473
+cap 25 width 8 visits 26291 max_depth 7 final_prefixes 21502 terminal_powers 16 max_enumeration_bound 20075
+cap 25 width 9 visits 1059333 max_depth 8 final_prefixes 1043664 terminal_powers 54 max_enumeration_bound 5252873
+cap 25 width 10 visits 25409818 max_depth 9 final_prefixes 25247565 terminal_powers 448 max_enumeration_bound 7508746904
+cap 25 width 11 visits 7090762 max_depth 10 final_prefixes 7073454 terminal_powers 38 max_enumeration_bound 33249035
+cap 25 width 12 visits 45662 max_depth 11 final_prefixes 39967 terminal_powers 11 max_enumeration_bound 122323
+cap 25 width 13 visits 468553 max_depth 12 final_prefixes 460346 terminal_powers 9 max_enumeration_bound 1642821

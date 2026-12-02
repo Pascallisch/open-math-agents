@@ -39,6 +39,13 @@ At threshold 10⁶⁷, the factorization verifier examined 555,089 admissible pr
 
 At the stronger threshold 10⁶⁵ the factorization method examined 4,446,430 prime pairs, factored 742 integers and enumerated 12,698 divisors. A separate C++ integer search considered every odd r left by its size bounds and used divisibility of K by dr−b. It made 269,906,194 such tests. Both searches found zero completions. The direct program uses 64-bit unsigned words, 128-bit unsigned remainders and GMP for larger integers. The limit q≤(3h+4h/p)/g keeps gq below 4h for p≥105,667, so the first-coordinate products fit the word bounds. The largest q is below 4h/g, with h/g decreasing in p; even at p=105,667 its square root is below 500,000, the prime-sieve limit. The build requires C++20. [Native verifier](high_direct_native.cpp) · [Direct transcript](direct-65.log) · [Factorization transcript](factors-65.log)
 
+## Lean checks of the arithmetic bounds
+
+Lean 4.33.1 verified eleven arithmetic statements used by the integer searches. They include the two terminal-factor identities, monotonicity of the rational estimate, endpoint dominance, the necessary bounds 105,667≤p<500,000 on the first prime for this equation, the cubic inequality on the second prime, and the common-divisor test. The finite enumeration is implemented by the Python and C++ programs above. Both Lean files use only Init and can be checked from this directory. [Terminal arithmetic](TailFactors.lean) · [Bounds on the first two primes](TailPrimeBounds.lean)
+
+    lean -DwarningAsError=true TailFactors.lean
+    lean -DwarningAsError=true TailPrimeBounds.lean
+
 ## Reproduce
 
 Use Python 3.10 or newer with python-flint 0.9.0 for the first program and SymPy 1.14 for the second. Each command checks the entire first-prime range and enables internal controls. [Factorization verifier](check_factors.py) · [Direct verifier](check_direct.py)

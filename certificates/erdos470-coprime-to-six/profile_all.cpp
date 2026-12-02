@@ -67,4 +67,7 @@ struct Search{
     }cout<<"first impossible k "<<k<<" minimum "<<min_size(3,k,true)<<" unclosed total "<<total_unclosed<<endl;
   }
 };
+#ifndef ERDOS470_PROFILE_NO_MAIN
 int main(int argc,char**argv){if(argc!=2)return 1;Search s;s.run(stoul(argv[1]));}
+
+#endif

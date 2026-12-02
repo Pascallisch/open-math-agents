@@ -20,7 +20,7 @@ In the 5-free family, a factorization search and a direct integer search exclude
 
 ## Odd numbers coprime to three
 
-Any odd weird number coprime to 3 has at least **eight distinct prime factors**, regardless of size, exponents or excess. Two searches identified the same 229 nondeficient divisors that cover all seven-prime supports and certified a divisor subset for each one. This also excludes every multiple of each certified divisor. For an odd weird number coprime to 3 with excess divisible by four, a further computation excludes n ≤ 10³³ for all positive excesses in this congruence class. [Seven-prime proof and independent enumeration](../erdos470-coprime-to-six/SEVEN.md) · [Size bound and replays](../erdos470-coprime-to-six/FULL-EULER.md)
+Any odd weird number must have **at least six distinct prime factors**. If it is coprime to 3, it must have **at least nine distinct prime factors**. Two implementations checked these bounds with arbitrary exponents and excess and no upper bound on n. [Grouped search, proof and replay](../erdos470-coprime-to-six/DISTINCT.md) Two searches identified the same 229 nondeficient divisors that cover all seven-prime supports and certified a divisor subset for each one. This also excludes every multiple of each certified divisor. For an odd weird number coprime to 3 with excess divisible by four, a further computation excludes n ≤ 10³³ for all positive excesses in this congruence class. [Seven-prime proof and independent enumeration](../erdos470-coprime-to-six/SEVEN.md) · [Size bound and replays](../erdos470-coprime-to-six/FULL-EULER.md)
 
 ## Excess two with two prime powers
 
@@ -42,7 +42,7 @@ In the minimal case of exactly eight squarefree cofactor primes, the exponent is
 
 ## Excess eight
 
-An odd solution of σ(n)=2n+8 is weird exactly when 7∤n and 15∤n. Two unrestricted-exponent searches prove that any such number needs **at least eight distinct primes**. The unique odd exponent a also satisfies a≡1 modulo 8, and every prime factor of (a+1)/2 is 1 modulo 4. [Arithmetic proof and exact enumerations](../erdos470-excess-eight/README.md)
+An odd solution of σ(n)=2n+8 is weird exactly when 7∤n and 15∤n. Two unrestricted-exponent searches prove that any such number needs **at least eight distinct primes**. A separate exhaustive multiplicity search gives **at least 27 prime factors counted with repetitions**. The unique odd exponent a also satisfies a≡1 modulo 8, and every prime factor of (a+1)/2 is 1 modulo 4. [Arithmetic proof and exact enumerations](../erdos470-excess-eight/README.md)
 
 ## Work assigned to Posca and Claude Duet
 
