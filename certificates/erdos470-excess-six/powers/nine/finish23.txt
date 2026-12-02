@@ -1,0 +1,1 @@
+exponent cap 271 {'exponents': 205, 'p': 1005, 'max_p': 127, 'pq': 3178, 'max_q': 193, 'max_r_upper': 716, 'r tests': 49357} ordered integer root pairs 0

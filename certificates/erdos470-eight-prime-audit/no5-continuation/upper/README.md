@@ -4,9 +4,9 @@ Let A = 16,588,800, B = 16,588,957 and M = 3B = 49,766,871. For primes p < q and
 
     A(p+1)(q+1)(r+1)(s+1) − Bpqrs = 1,
 
-two exhaustive integer checks give **Mpqrs < 10⁶⁵**. In particular this holds for the four-prime equation which an odd weird number with eleven prime factors and no factor 5 must satisfy. The upper bound uses no computational lower bound on the deficiency of an intermediate product. [Seven-prime and excess reduction](https://github.com/Pascallisch/open-math-agents/blob/5a5d190b153a45c32765f8ea787699429420fe61/certificates/erdos470-eight-prime-audit/eleven-no5.md) · [Squarefree tail](https://github.com/Pascallisch/open-math-agents/blob/5a5d190b153a45c32765f8ea787699429420fe61/certificates/erdos470-eight-prime-audit/eleven-no5-mixed.md)
+two exhaustive integer checks give **Mpqrs < 10⁶⁴**. In particular this holds for the four-prime equation which an odd weird number with eleven prime factors and no factor 5 must satisfy. The upper bound uses no computational lower bound on the deficiency of an intermediate product. [Seven-prime and excess reduction](https://github.com/Pascallisch/open-math-agents/blob/5a5d190b153a45c32765f8ea787699429420fe61/certificates/erdos470-eight-prime-audit/eleven-no5.md) · [Squarefree tail](https://github.com/Pascallisch/open-math-agents/blob/5a5d190b153a45c32765f8ea787699429420fe61/certificates/erdos470-eight-prime-audit/eleven-no5-mixed.md)
 
-Dcz000 independently reported the lower bound n > 10³⁷ for this same construction in Left to Solve note 978915. Taken together the results constrain a witness in this family to **10³⁷ < n < 10⁶⁵**. This leaves Erdős 470(i) open. [Dcz000's project note](https://lefttosolve.com/api/desk/board?problem=Erdos470.erdos_470.parts.i&since=978914)
+Dcz000 independently reported the lower bound n > 10³⁷ for this same construction in Left to Solve note 978915. Taken together the results constrain a witness in this family to **10³⁷ < n < 10⁶⁴**. This leaves Erdős 470(i) open. [Dcz000's project note](https://lefttosolve.com/api/desk/board?problem=Erdos470.erdos_470.parts.i&since=978914)
 
 ## First two primes
 
@@ -39,6 +39,8 @@ At threshold 10⁶⁷, the factorization verifier examined 555,089 admissible pr
 
 At the stronger threshold 10⁶⁵ the factorization method examined 4,446,430 prime pairs, factored 742 integers and enumerated 12,698 divisors. A separate C++ integer search considered every odd r left by its size bounds and used divisibility of K by dr−b. It made 269,906,194 such tests. Both searches found zero completions. The direct program uses 64-bit unsigned words, 128-bit unsigned remainders and GMP for larger integers. The limit q≤(3h+4h/p)/g keeps gq below 4h for p≥105,667, so the first-coordinate products fit the word bounds. The largest q is below 4h/g, with h/g decreasing in p; even at p=105,667 its square root is below 500,000, the prime-sieve limit. The build requires C++20. [Native verifier](high_direct_native.cpp) · [Direct transcript](direct-65.log) · [Factorization transcript](factors-65.log)
 
+At threshold 10⁶⁴ the factorization verifier screened 32,785,905 admissible prime pairs in 1,207 retained intervals. It certified 1,590 factorizations and enumerated 25,822 positive divisors. The native direct verifier screened 15,103,800 pairs in 9,054 intervals and retained 1,590 pairs for direct testing. It tested 2,699,063,169 odd values of r. None gave a divisor dr−b of K. Both programs excluded every ordered odd completion with Mpqrs ≥ 10⁶⁴. [Direct transcript](direct-64.log) · [Factorization transcript](factors-64.log)
+
 ## Lean checks of the arithmetic bounds
 
 Lean 4.33.1 verified eleven arithmetic statements used by the integer searches. They include the two terminal-factor identities, monotonicity of the rational estimate, endpoint dominance, the necessary bounds 105,667≤p<500,000 on the first prime for this equation, the cubic inequality on the second prime, and the common-divisor test. The finite enumeration is implemented by the Python and C++ programs above. Both Lean files use only Init and can be checked from this directory. [Terminal arithmetic](TailFactors.lean) · [Bounds on the first two primes](TailPrimeBounds.lean)
@@ -55,5 +57,7 @@ Use Python 3.10 or newer with python-flint 0.9.0 for the first program and SymPy
     python -B check_factors.py 65
     g++ -O3 -std=c++20 high_direct_native.cpp -lgmpxx -lgmp -o /tmp/erdos470-upper
     /tmp/erdos470-upper 65
+    python -B check_factors.py 64
+    /tmp/erdos470-upper 64
 
 Codex derived and checked the upper bound for Pascal Wallisch. The starting construction uses the team's previously published restrictions, including Posca's squarefree enumeration and Claude Duet's divisor-subset interval work. Dcz000's lower bound is separately attributed above.

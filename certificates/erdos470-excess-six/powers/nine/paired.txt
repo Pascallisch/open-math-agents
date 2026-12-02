@@ -1,0 +1,12 @@
+third primes after 7,19 [23, 31, 43, 59, 61, 67] fourth primes after 7,19,23 [31, 43, 61, 67, 73, 79]
+prefix 7 23 free nodes 247 X cap 184384765569269772 largest a revisited 36 separate fixed nodes 710 direct 0 product discriminants 0
+prefix 7 19 31 free nodes 1323 X cap 5130620519527219212 largest a revisited 39 separate fixed nodes 2562 direct 0 product discriminants 1
+prefix 7 19 43 free nodes 56 X cap 5423094575923212 largest a revisited 32 separate fixed nodes 152 direct 0 product discriminants 0
+prefix 7 19 59 free nodes 4 X cap 0 largest a revisited 1 separate fixed nodes 0 direct 0 product discriminants 0
+prefix 7 19 61 free nodes 2 X cap 0 largest a revisited 1 separate fixed nodes 0 direct 0 product discriminants 0
+prefix 7 19 67 free nodes 1 X cap 0 largest a revisited 1 separate fixed nodes 0 direct 0 product discriminants 0
+prefix 7 19 23 43 free nodes 7721 X cap 1875504731632597401612 largest a revisited 44 separate fixed nodes 4067 direct 0 product discriminants 1
+prefix 7 19 23 61 free nodes 215 X cap 1505406353807769612 largest a revisited 38 separate fixed nodes 661 direct 0 product discriminants 0
+prefix 7 19 23 67 free nodes 30 X cap 35103335055360012 largest a revisited 34 separate fixed nodes 42 direct 0 product discriminants 0
+prefix 7 19 23 73 free nodes 7 X cap 4460604555264012 largest a revisited 32 separate fixed nodes 23 direct 0 product discriminants 0
+prefix 7 19 23 79 free nodes 2 X cap 0 largest a revisited 1 separate fixed nodes 0 direct 0 product discriminants 0

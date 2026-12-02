@@ -1,0 +1,4 @@
+prefix (7, 23) omitted [31] largest allowed 115 compatible sets 2 above 4/3 1 solutions 0
+prefix (7, 23, 31) omitted [37] largest allowed 161 compatible sets 49 above 4/3 4 solutions 0
+prefix (7, 23, 31, 37) omitted [43] largest allowed 142 compatible sets 1 above 4/3 1 solutions 0
+prefix (7, 19) omitted [23, 31] largest allowed 171 compatible sets 420 above 4/3 5 solutions 0
