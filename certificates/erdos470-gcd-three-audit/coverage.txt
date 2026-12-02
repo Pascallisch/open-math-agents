@@ -1,0 +1,31 @@
+rows, 105, 1155, either: 5431 3563 2057 3959
+seed 105 (3, 5, 7) new 3563 remaining 1868
+seed 165 (3, 5, 11) new 970 remaining 898
+seed 1155 (3, 5, 7, 11) new 396 remaining 502
+seed 5865 (3, 5, 17, 23) new 55 remaining 447
+seed 3927 (3, 7, 11, 17) new 50 remaining 397
+seed 666435 (3, 5, 7, 11, 577) new 47 remaining 350
+seed 701085 (3, 5, 7, 11, 607) new 38 remaining 312
+seed 708015 (3, 5, 7, 11, 613) new 36 remaining 276
+seed 712635 (3, 5, 7, 11, 617) new 35 remaining 241
+seed 728805 (3, 5, 7, 11, 631) new 30 remaining 211
+seed 740355 (3, 5, 7, 11, 641) new 27 remaining 184
+seed 747285 (3, 5, 7, 11, 647) new 24 remaining 160
+seed 754215 (3, 5, 7, 11, 653) new 22 remaining 138
+seed 763455 (3, 5, 7, 11, 661) new 21 remaining 117
+seed 777315 (3, 5, 7, 11, 673) new 18 remaining 99
+seed 781935 (3, 5, 7, 11, 677) new 17 remaining 82
+seed 3255 (3, 5, 7, 31) new 16 remaining 66
+seed 788865 (3, 5, 7, 11, 683) new 14 remaining 52
+seed 798105 (3, 5, 7, 11, 691) new 12 remaining 40
+seed 7905 (3, 5, 17, 31) new 11 remaining 29
+seed 809655 (3, 5, 7, 11, 701) new 10 remaining 19
+seed 846615 (3, 5, 7, 11, 733) new 6 remaining 13
+seed 858165 (3, 5, 7, 11, 743) new 5 remaining 8
+seed 867405 (3, 5, 7, 11, 751) new 3 remaining 5
+seed 3795 (3, 5, 11, 23) new 2 remaining 3
+seed 874335 (3, 5, 7, 11, 757) new 2 remaining 1
+seed 878955 (3, 5, 7, 11, 761) new 1 remaining 0
+2145 seed, first prime <= 933: 970 beyond original two families, all without factor 7
+uncovered examples: []
+full coverage: True

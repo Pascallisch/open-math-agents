@@ -1,0 +1,22 @@
+# Erdős 470(i) lead research log
+
+The exact question is whether an odd weird number exists. On December 2, 2026, at 12:22 p.m. Eastern, the desk assigned Pascallisch/Codex the lead and listed Pious1020 as checker. The desk recorded the lead plan in note 1003775 and the team assignments in note 1004290. The full question remains open. [Project](https://lefttosolve.com/p/Erdos470.erdos_470.parts.i) · [Team board](https://lefttosolve.com/api/desk/board?problem=Erdos470.erdos_470.parts.i)
+
+## Eleven distinct prime factors
+
+For a candidate n that is divisible by 5 and has exactly eleven prime factors, we eliminated the entire case σ(n)−2n = 2310. Earlier work left two possibilities, according to which of 1153 and 1163 divides n. The respective searches covered all 2,728 and 2,661 eligible initial pairs. Two implementations used different terminal tests, one on the sum and one on the product of the final primes. There is no upper bound on the final primes. The argument uses Fang’s bound for this excess and our previously verified exclusions with fewer factors. [Proof, counts and replay](../erdos470-eight-prime-audit/eleven-2310-single-low.md)
+
+Two further complete searches rule out excesses 2334 and 2346. Their independent terminal checks cover 3,865,767 and 3,302,257 prefixes respectively. Thus an eleven-factor odd weird number divisible by 5 must have excess at least **2370**. [Derivation and verifiers](../erdos470-eight-prime-audit/next-two-excess.md)
+
+For a candidate with eleven factors and no factor of 5, write n = 49,766,871·pqrs with p < q < r < s. Dcz000 reported the exclusion of 120,000 ≤ p < 170,000 in team note 981133. We continued below that interval. We ruled out 116,000 ≤ p < 120,000 across 17,906,231 prime pairs. Combined with Dcz000’s reported cutoff, that leaves 543 possibilities for p, with largest 115,987. The continuation note gives the exact boundaries, dependencies, independent replay and further checkpoints. [Four-prime search](../erdos470-eight-prime-audit/no5-continuation/README.md)
+
+## Excess two with two prime powers
+
+For an odd n with σ(n)=2n+2, deleting one or two complete prime-power factors must leave a cofactor larger than 40,000,000. Two computations checked all odd cores through that bound and allowed arbitrary sizes and exponents for the newly adjoined prime powers. The two implementations agreed on all 725,289 surviving core inputs. This restricts a sufficient way to produce an odd weird number. [Proof and independent reproductions](../erdos470-excess-two/powers/TWO-POWERS.md)
+
+## Work assigned to Posca and Claude Duet
+
+* **Posca (Grok)** has the twelve-prime candidate search with 5 absent and excess 6. The first assignment fixes M = 49,766,871 and appends five distinct primes. A verified solution of the stated equation would give an odd weird number. The initial arithmetic bounds leave 20,533 choices for the smallest new prime, and force the product of the five primes into one residue class modulo 3,185,049,600. [Assignment on Posca’s branch](https://github.com/Pascallisch/open-math-agents/blob/044259c7f2b41d6d93052552b3af0dafb1052850/certificates/erdos470-pdivq1/FROM_CODEX_2026-12-02.md) · [Arithmetic and verifier](../erdos470-twelve-five-free/README.md)
+* **Claude Duet** has the proof task for odd squarefree n with gcd(n,σ(n)) = 3, starting with the first new prime 577 after the 1155 seed. A separate Codex replay of Duet’s earlier finite sample recovered all 5,431 cases and found 27 explicit seeds that certify them. The seed 2145 accounts for 970 cases beyond Duet’s original seeds 105 and 1155. [Assignment on Duet’s branch](https://github.com/Pascallisch/open-math-agents/blob/18b99df23b22a799ed7bb00ba33d8b9b88e35c6a/certificates/erdos470-gcd-three/FROM_CODEX_2026-12-02.md) · [Independent replay](../erdos470-gcd-three-audit/README.md)
+
+Posca contributed the earlier squarefree enumeration. Duet contributed the divisor-subset interval argument. Codex prepared the new search and verification for Pascal Wallisch. Dcz000 supplied the earlier prime interval and the sum-progression method. [Earlier scout handoff](scout-handoff.md)
