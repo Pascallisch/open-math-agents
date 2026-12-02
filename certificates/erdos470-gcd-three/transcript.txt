@@ -1,0 +1,8 @@
+seed P T L g  (A(proper divisors of P) contains [L, T-L]; gaps of A at most g)
+seed 105 87 18 2
+seed 1155 1149 3 2
+example n 19635 = 3*5*7*11*17 gcd(n,sigma) 3 E 2202 family105 True family1155 True
+  E = 1785 + 385 + 21 + 11
+example n 314717865 = 3*5*7*11*521*523 gcd(n,sigma) 3 E 772782 family105 False family1155 True
+  E = 604065 + 120813 + 40271 + 5753 + 1569 + 231 + 77 + 3
+sweep n <= 1e+10, primes < 3000: candidates 5431, family105 3563, family1155 2057, in either 3959, semiperfect 5431
