@@ -1,0 +1,31 @@
+prefix (7, 11, 61) X cap 1011141863566150645884056428438453259639193612 largest a revisited 94 compatible exponents 62
+product nodes 71121 terminal counts {'direct': 0, 'products': 2} integral completions 0
+sum nodes 53618 terminal counts {'direct': 2, 'sums': 0} integral completions 0
+prefix (7, 19, 29, 43) X cap 139740055295234270572400129616836198412 largest a revisited 79 compatible exponents 63
+product nodes 40423 terminal counts {'direct': 0, 'products': 0} integral completions 0
+sum nodes 31625 terminal counts {'direct': 0, 'sums': 0} integral completions 0
+prefix (7, 11, 19, 31) X cap 21 largest a revisited 2 compatible exponents 1
+product nodes 352298 terminal counts {'factorizations': 10, 'divisors': 132, 'direct': 232078, 'products': 130483} integral completions 0
+sum nodes 334364 terminal counts {'factorizations': 24, 'divisors': 390, 'direct': 155800, 'sums': 159701} integral completions 0
+prefix (7, 19, 29) additional fourth primes [61, 67, 73, 79]
+cofactor prefix product 235277 next prime above 61 remaining 6 free nodes 454 X cap 195413120188416000012 maximum exponent 42 independent fixed nodes 1215 integral completions 0
+cofactor prefix product 258419 next prime above 67 remaining 6 free nodes 30 X cap 2144751876833280012 maximum exponent 38 independent fixed nodes 62 integral completions 0
+cofactor prefix product 281561 next prime above 73 remaining 6 free nodes 6 X cap 0 maximum exponent 1 independent fixed nodes 0 integral completions 0
+cofactor prefix product 304703 next prime above 79 remaining 6 free nodes 2 X cap 0 maximum exponent 1 independent fixed nodes 0 integral completions 0
+prefix (7, 11, 31) additional fourth primes [127, 151, 157, 163, 193]
+cofactor prefix product 303149 next prime above 127 remaining 6 free nodes 487 X cap 1411666654311481344012 maximum exponent 44 independent fixed nodes 1100 integral completions 0
+cofactor prefix product 360437 next prime above 151 remaining 6 free nodes 63 X cap 70264833563217100812 maximum exponent 41 independent fixed nodes 54 integral completions 0
+cofactor prefix product 374759 next prime above 157 remaining 6 free nodes 16 X cap 41113099182145536012 maximum exponent 41 independent fixed nodes 29 integral completions 0
+cofactor prefix product 389081 next prime above 163 remaining 6 free nodes 4 X cap 0 maximum exponent 1 independent fixed nodes 0 integral completions 0
+cofactor prefix product 460691 next prime above 193 remaining 6 free nodes 1 X cap 0 maximum exponent 1 independent fixed nodes 0 integral completions 0
+prefix (7, 11, 19) additional fourth primes [271, 277, 283, 313, 331, 337, 367, 397, 409, 421]
+cofactor prefix product 396473 next prime above 271 remaining 6 free nodes 276875 X cap 253755132706957962860770099212 maximum exponent 61 independent fixed nodes 128844 integral completions 0
+cofactor prefix product 405251 next prime above 277 remaining 6 free nodes 105586 X cap 137962942656777836298483793932 maximum exponent 61 independent fixed nodes 66367 integral completions 0
+cofactor prefix product 414029 next prime above 283 remaining 6 free nodes 22988 X cap 28356072807132223763251212 maximum exponent 53 independent fixed nodes 22082 integral completions 0
+cofactor prefix product 457919 next prime above 313 remaining 6 free nodes 5001 X cap 34266375225147201001881612 maximum exponent 53 independent fixed nodes 5138 integral completions 0
+cofactor prefix product 484253 next prime above 331 remaining 6 free nodes 1390 X cap 3223632429493046506291212 maximum exponent 51 independent fixed nodes 1208 integral completions 0
+cofactor prefix product 493031 next prime above 337 remaining 6 free nodes 394 X cap 11659543894896456499212 maximum exponent 46 independent fixed nodes 111 integral completions 0
+cofactor prefix product 536921 next prime above 367 remaining 6 free nodes 61 X cap 7124118054643551436812 maximum exponent 45 independent fixed nodes 65 integral completions 0
+cofactor prefix product 580811 next prime above 397 remaining 6 free nodes 8 X cap 0 maximum exponent 1 independent fixed nodes 0 integral completions 0
+cofactor prefix product 598367 next prime above 409 remaining 6 free nodes 2 X cap 0 maximum exponent 1 independent fixed nodes 0 integral completions 0
+cofactor prefix product 615923 next prime above 421 remaining 6 free nodes 1 X cap 0 maximum exponent 1 independent fixed nodes 0 integral completions 0

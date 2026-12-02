@@ -1,0 +1,2 @@
+checked fixed deficit interval 1 to 384331 all p 23343 70028 compatible (p,q) 4252814 admissible integers r 3 max trial-primality input 45091537309
+prime triples [(384331, 23761, 1327561, 728549539)]

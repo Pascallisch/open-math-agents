@@ -1,0 +1,1 @@
+first prime at least 138000; fifth cofactor prime count 59 first and last 138007 140053 matched four-prime prefixes 1919478 ordered completions 0

@@ -1,0 +1,1 @@
+seed (23761, 1327561, 728549539) three-prime deficit 384331 x through 100000000000 j through 10000000000000 counts {'prime u': 1885, 'j tested': 227364}
