@@ -1,0 +1,20 @@
+The ordinary and bitset-prefiltered C++ programs returned identical output on these six independent x windows.
+
+range 815634431 815634514 x 5 prime triples 2 projected 0 y+1 hits 0 z+1 hits 0
+range 820000101 820000184 x 3 prime triples 120377 projected 28615 y+1 hits 0 z+1 hits 0
+range 835000167 835000250 x 2 prime triples 355339 projected 124935 y+1 hits 1 z+1 hits 0
+range 845000333 845000416 x 4 prime triples 1075004 projected 147917 y+1 hits 0 z+1 hits 0
+range 855000557 855000640 x 2 prime triples 342815 projected 86609 y+1 hits 0 z+1 hits 0
+range 864400011 864400094 x 6 prime triples 2464 projected 711 y+1 hits 0 z+1 hits 0
+
+Benchmark overlap across the two fixed-modulus implementations:
+range 840000000 840000999 x 53 prime triples 11764040 projected 3150293 y+1 hits 7 z+1 hits 0
+
+Independent continued-fraction replay on the same benchmark:
+x interval 840000000 840000999 primes 53 prime pairs 105493956 prime triples with assigned excess 11764040 candidate convergents 5331515
+
+Bounded prime-triple enumeration from the published integer-product verifier:
+through first-prime offset 100000 Counter({'pair_excesses': 3968809, 'prime_triples': 2216877, 'projected': 597295})
+
+Fixed-modulus replay of the same bounded enumeration:
+range 815634431 815734435 x 4898 prime triples 2216877 projected 597318 y+1 hits 3 z+1 hits 0
