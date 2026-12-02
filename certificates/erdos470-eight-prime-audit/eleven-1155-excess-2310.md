@@ -10,7 +10,7 @@ Suppose an odd weird number `n` has eleven prime factors counted with multiplici
 
 The calculation below allows up to one repeated prime. A subsequent full check forces all seven primes to be distinct. [Squarefreeness](eleven-squarefree.md)
 
-Existence of a completion in the three rows remains open. Run `python3 -B -I check_eleven_1155_excess_2310.py` in this directory with Python 3.9 or later and assertions enabled. [Earlier factor and multiplicity restrictions](ELEVEN.md)
+A subsequent exact continuation excluded the row containing both low primes. The two single-low-prime rows remain open. [Both-low exclusion](eleven-2310-both-low.md) Run `python3 -B -I check_eleven_1155_excess_2310.py` in this directory with Python 3.9 or later and assertions enabled. [Earlier factor and multiplicity restrictions](ELEVEN.md)
 
 ## The small divisors
 

@@ -8,7 +8,7 @@ Suppose an odd weird number `n` has eleven prime factors, is divisible by 1155 a
 | 1163 only | 2311–2593 | 35 | 2333–3109 | 2,661 |
 | Both | 2311–3391 | 135 | 2333–7219 | 47,209 |
 
-Every prime in each displayed first-prime range survives the checks. The table gives necessary conditions. Existence of a completion for any listed pair remains open.
+Every prime in each displayed first-prime range survives the checks. The table gives necessary conditions. A subsequent exact continuation excluded every pair in the third row. The first two rows remain open. [Both-low exclusion](eleven-2310-both-low.md)
 
 ## Verification
 

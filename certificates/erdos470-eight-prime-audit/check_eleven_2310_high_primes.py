@@ -16,7 +16,7 @@ SIZE = 10**28
 PRIMES = prime_list(100000)
 
 
-def possible(z, s, remaining, last):
+def possible(z, s, remaining, last, primes=PRIMES):
     """z is the known part of u and s is its divisor sum."""
     if gcd(z, s) != 1:
         return False
@@ -24,14 +24,14 @@ def possible(z, s, remaining, last):
     deficit = 2*m - sigma
     assert deficit > 0
     lower = max(last+1, sigma//deficit+1)
-    index = bisect_left(PRIMES, lower)
+    index = bisect_left(primes, lower)
     minima = []
     while len(minima) < remaining:
-        if index == len(PRIMES):
+        if index == len(primes):
             # Distinct odd primes are at least two apart, including beyond the sieve.
             minima = [lower+2*i for i in range(remaining)]
             break
-        p = PRIMES[index]
+        p = primes[index]
         index += 1
         if gcd(z, p+1) == 1:
             minima.append(p)
@@ -50,7 +50,7 @@ def possible(z, s, remaining, last):
     return low + (residue-low) % modulus <= high
 
 
-def next_primes(z, s, remaining, last):
+def next_primes(z, s, remaining, last, primes=PRIMES):
     m, sigma = 1155*z, 2304*s
     deficit = 2*m - sigma
     assert deficit > 0 and remaining >= 3
@@ -63,14 +63,14 @@ def next_primes(z, s, remaining, last):
             left = mid+1
         else:
             right = mid
-    assert left <= PRIMES[-1]
-    for i in range(bisect_left(PRIMES, low), bisect_left(PRIMES, left)):
-        p = PRIMES[i]
-        if possible(z*p, s*(p+1), remaining-1, p):
+    assert left <= primes[-1]
+    for i in range(bisect_left(primes, low), bisect_left(primes, left)):
+        p = primes[i]
+        if possible(z*p, s*(p+1), remaining-1, p, primes):
             yield p
 
 
-def exclude(z, s, remaining, last, counts):
+def exclude(z, s, remaining, last, counts, primes=PRIMES):
     counts[remaining] += 1
     if remaining == 2:
         m, sigma = 1155*z, 2304*s
@@ -82,8 +82,8 @@ def exclude(z, s, remaining, last, counts):
             for p, q in integer_pairs(sigma, deficit, low, high, EXCESS):
                 assert m*p*q < SIZE, (z, p, q)
         return
-    for p in next_primes(z, s, remaining, last):
-        exclude(z*p, s*(p+1), remaining-1, p, counts)
+    for p in next_primes(z, s, remaining, last, primes):
+        exclude(z*p, s*(p+1), remaining-1, p, counts, primes)
 
 
 def verify(show_pairs=False):

@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_eleven_distinct import M, S, check_pair, check_roots, prime_list, verify
 
 
-MINIMUM, EXTENSION, LOWER, UPPER = 170_000, 188_000, 190_000, 219_999
+MINIMUM, EXTENSION, LOWER, UPPER = 160_000, 188_000, 190_000, 219_999
 EXPECTED = {
     "first primes": 2448,
     "eligible first primes": 1517,
@@ -70,11 +70,26 @@ COUNTS_170000 = {
     "positive divisors": 155_560,
 }
 
+COUNTS_160000 = {
+    "first primes": 814,
+    "eligible first primes": 500,
+    "prime pairs": 13_567_046,
+    "pair products": 6_288_893,
+    "stronger moduli": 6_446_672,
+    "nearest odd values": 3_222_783,
+    "split pairs": 464_035,
+    "direct odd values": 25_753_463,
+    "split products": 12_934_205,
+    "factored pairs": 12_348,
+    "positive divisors": 183_460,
+}
+
 INTERVAL_CHECKS = {
     (LOWER, UPPER): (EXPECTED, 189_997, 3_443_351_686_308_830_287_559_532_925_531),
     (EXTENSION, LOWER - 1): (EXTENSION_COUNTS, 187_987, 3_547_047_522_453_823_300_421_583_987_608),
     (180_000, EXTENSION - 1): (COUNTS_180000, 179_999, 4_050_349_507_619_948_594_711_002_669_257),
-    (MINIMUM, 179_999): (COUNTS_170000, 169_991, 4_970_794_271_541_042_861_461_308_830_643),
+    (170_000, 179_999): (COUNTS_170000, 169_991, 4_970_794_271_541_042_861_461_308_830_643),
+    (MINIMUM, 169_999): (COUNTS_160000, 159_937, 6_486_730_485_476_421_139_121_977_615_090),
 }
 
 
@@ -145,6 +160,17 @@ def check_lower_pair(p, q, m, w, residue, modulus, counts):
                 check_roots(p, q, r, s)
 
 
+def remaining_maximum():
+    """Count admissible first primes below the completed intervals."""
+    primes = [p for p in prime_list(MINIMUM - 1) if p >= 105_667]
+    eligible = [p for p in primes if gcd(p + 1, M // 3) == 1]
+    assert len(primes) == 4604 and len(eligible) == 2821
+    assert primes[-1] == 159_979 and eligible[-1] == 159_937
+    print("Remaining first primes, eligible first primes, largest eligible",
+          len(primes), len(eligible), eligible[-1])
+    return eligible[-1]
+
+
 def check_size_bound(cutoff, largest_prime, expected_floor):
     assert prime_list(cutoff)[-1] == largest_prime
     bound = Fraction(942*105_667**4 + 6, S*105_667**4)
@@ -177,4 +203,5 @@ if __name__ == "__main__":
     if reference is not None:
         expected, last_prime, floor = reference
         assert total == expected
-        check_size_bound(args.lower, last_prime, floor)
+        bound = remaining_maximum() if args.lower == MINIMUM else args.lower
+        check_size_bound(bound, last_prime, floor)

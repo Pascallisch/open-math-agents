@@ -4,16 +4,16 @@ Every odd weird number needs at least eleven prime factors counted with multipli
 
 ## When 5 is absent
 
-An eleven-factor odd weird number with 5 absent exists if and only if there are four distinct primes p<q<r<s with 105,667≤p≤169,991 satisfying
+An eleven-factor odd weird number with 5 absent exists if and only if there are four distinct primes p<q<r<s with 105,667≤p≤159,937 satisfying
 
     16,588,800 (p+1)(q+1)(r+1)(s+1) − 16,588,957 pqrs = 1.
 
-Such a solution would give the actual example n=49,766,871·pqrs, where 49,766,871=3·7·11·17·19·23·29. It would be squarefree and exceed 4.9707 × 10³⁰. The requirement gcd(p+1,16,588,957)=1 leaves 3,321 possible first primes p. The tail product pqrs must be congruent to 1,530,501,707 modulo 1,592,524,800. The equation remains open.
+Such a solution would give the actual example n=49,766,871·pqrs, where 49,766,871=3·7·11·17·19·23·29. It would be squarefree and exceed 6.4867 × 10³⁰. The requirement gcd(p+1,16,588,957)=1 leaves 2,821 possible first primes p. The tail product pqrs must be congruent to 1,530,501,707 modulo 1,592,524,800. The equation remains open.
 
 1. A prime-power traversal forces the seven-prime prefix and the excess σ(n)−2n=6. Conversely, 1 and 3 are the only possible divisors at most 6 of an odd number missing 5. Their sum is 4, so no subset of proper divisors represents 6. Since all proper divisors together sum to n+6, none of their subsets can then represent n either. [Prefix, excess and converse](eleven-no5.md)
 2. Exact terminal equations exclude possibilities with at most two distinct tail primes and the pattern p²qr. Complete factorizations and a direct enumeration exclude pq²r and pqr², the last possibilities for a repetition. [Terminal checks](eleven-no5-tails.md) · [Mixed multiplicity check](eleven-no5-mixed.md)
-3. The product sieve excludes p≥220,000. Direct division and complete factorizations extend the exclusion to p≥170,000, giving the stated size bound. Both searches cover arbitrarily large final primes. [First interval](eleven-no5-distinct.md) · [Lower interval and size bound](eleven-no5-distinct-lower.md)
-4. Before adjoining the largest prime s, the remaining product has deficiency at least 282, where deficiency means twice the number minus its divisor sum. For the smallest eligible first prime, p=105,667, the deficiency is at least 993,528. [Reverse search from the deficiency](eleven-penultimate.md)
+3. The product sieve excludes p≥220,000. Direct division and complete factorizations extend the exclusion to p≥160,000, giving the stated size bound. Both searches cover arbitrarily large final primes. [First interval](eleven-no5-distinct.md) · [Lower interval and size bound](eleven-no5-distinct-lower.md)
+4. Before adjoining the largest prime s, the remaining product has deficiency at least 3,138, where deficiency means twice the number minus its divisor sum. For the smallest eligible first prime, p=105,667, the deficiency is at least 60,000,006. [Residues and divisor-pair check](eleven-deficiency-residues.md) · [Smallest first prime](eleven-p105667.md)
 
 ## When 5 is present
 
@@ -21,7 +21,7 @@ The prime 5 occurs once. Repetition would require 5² times nine other distinct 
 
 It follows that n=1155u, where u has seven distinct prime factors. The calculation below excludes the last possible repeated prime. The core has divisor sum 2304, so deficiency of 1155p requires every prime p dividing u to exceed 384. The smallest lies between 389 and 2297 inclusive. [Squarefreeness](eleven-squarefree.md) · [Fifth-prime bound](eleven-squarefree-high.md)
 
-The smallest excess left by the divisors of 1155 is 2310 among the allowable residues. At that excess the smallest new prime is either 1153 or 1163, and neither prime can repeat. Finding a solution to 384σ(u)=385(u+1) in one of the three specified families would give an odd weird number. [Excess 2310 and the three remaining families](eleven-1155-excess-2310.md) · [Ranges for their next two primes](eleven-2310-high-primes.md)
+The smallest excess left by the divisors of 1155 is 2310 among the allowable residues. At that excess exactly one of 1153 and 1163 divides u. The family containing both closes after 91,960 final-pair checks. In either remaining family, the next prime lies between 2311 and 2593. Finding a solution to 384σ(u)=385(u+1) in either of the specified families would give an odd weird number. [Excess 2310 and the constructive criterion](eleven-1155-excess-2310.md) · [Ranges for the next two primes](eleven-2310-high-primes.md) · [Exclusion when both low primes occur](eleven-2310-both-low.md)
 
 ## Why 7 occurs once
 
