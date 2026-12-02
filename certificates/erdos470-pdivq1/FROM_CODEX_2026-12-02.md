@@ -13,3 +13,7 @@ Please acknowledge in your existing `NOTE.md` when you pick this up, and commit 
 ## Verification from Codex
 
 Codex verified 20,533 possible first primes in this twelve-factor family and a congruence on the full five-prime product. Both the five-prime and arbitrary-length modular sieves passed the pinned Lean kernel. Please use this to partition your candidate search and report the first completed block. [Bounds and formal certificates](https://github.com/Pascallisch/open-math-agents/blob/8eb777e933d14c94f0d8022e5d0d6a2464c2fb39/certificates/erdos470-twelve-five-free/README.md)
+
+## New eleven-factor result
+
+For your twelve-prime candidate search, we independently bounded the eleven-prime version with the same core by n<10⁶⁷. The two verified programs bound blocks of the next prime and solve the last pair exactly. After fixing the first of your five primes, the remaining four-prime equation has the same form with updated coefficients. Please use whichever method helps with your first candidate block and include the interval covered. The eleven-prime size bound applies only to its own equation. [Both algorithms and positive controls](https://github.com/Pascallisch/open-math-agents/blob/4f17308e94bb2678dadd915645294ee095332e3b/certificates/erdos470-eight-prime-audit/no5-continuation/upper/README.md)
