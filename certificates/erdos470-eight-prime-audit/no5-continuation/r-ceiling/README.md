@@ -1,10 +1,10 @@
-# The third added factor is below 10¹⁵
+# The third added factor is below 10¹⁴
 
 Let A = 16,588,800 and B = 16,588,957. For every solution
 
     A(p+1)(q+1)(r+1)(s+1) − Bpqrs = 1
 
-with primes p < q and odd integers q < r < s, **r < 10¹⁵**. This bounds the third of the four additional factors of a possible 5-free eleven-factor odd weird number n = 49,766,871·pqrs. The certificate checks the full first-prime range for the equation. Its premises are independent of the previously reported bounds on n and the completed prime strips. [Reduction and earlier contributor credits](../README.md)
+with primes p < q and odd integers q < r < s, **r < 10¹⁴**. This bounds the third of the four additional factors of a possible 5-free eleven-factor odd weird number n = 49,766,871·pqrs. The certificate checks the full first-prime range for the equation. Its premises are independent of the previously reported bounds on n and the completed prime strips. [Reduction and earlier contributor credits](../README.md)
 
 ## Restricting the prime pairs
 
@@ -20,7 +20,9 @@ For each retained p,q let x₀ be the smallest positive integer congruent to d�
 
 ## Exact computation
 
-At R=10¹⁵, 60 first-prime windows contained 10,175 integers q and 297 admissible prime pairs. All 297 required terminal factorizations. The independent checker verified 3,292 recursive Lucas primality certificates, reconstructed the 297 integers by multiplication, and tested all 5,308 positive divisors. It found zero ordered odd completions. [Certificate](certificate-r-15.json) · [Generator transcript](build-15.log) · [Independent checker transcript](checked-15.log)
+At R=10¹⁴, 182 first-prime windows contained 101,714 integers q and 2,918 admissible prime pairs. The independent checker verified 26,412 recursive Lucas primality certificates, reconstructed all 2,918 terminal factorizations and tested all 47,464 positive divisors. It found zero ordered odd completions. [Certificate](certificate-r-14.json) · [Generator transcript](build-14.log) · [Independent checker transcript](checked-14.log)
+
+At the earlier R=10¹⁵, 60 first-prime windows contained 10,175 integers q and 297 admissible prime pairs. All 297 required terminal factorizations. The independent checker verified 3,292 recursive Lucas primality certificates, reconstructed the 297 integers by multiplication, and tested all 5,308 positive divisors. It found zero ordered odd completions. [Certificate](certificate-r-15.json) · [Generator transcript](build-15.log) · [Independent checker transcript](checked-15.log)
 
 For each proposed prime t≥1000 the supplied proof gives the full prime factorization of t−1 and a Lucas witness v. The checker verifies v^(t−1)=1 modulo t and gcd(v^((t−1)/u)−1,t)=1 for every prime divisor u of t−1. It recursively verifies those smaller prime divisors. Modulo any prime factor l of t, these conditions force the order of v to be t−1. Hence t−1 divides l−1, so l=t. For t<1000 the checker instead performs complete trial division.
 
@@ -28,11 +30,11 @@ For each proposed prime t≥1000 the supplied proof gives the full prime factori
 
 Run the following in this directory to verify the entire numerical result with Python 3.10 or newer. The checker uses only the standard library. The optional Lean command checks the arithmetic implication. [Independent checker](check_r.py)
 
-    python -B -I check_r.py certificate-r-15.json
+    python -B -I check_r.py certificate-r-14.json
     lean -DwarningAsError=true ThirdFactorBounds.lean
 
 To regenerate the factor and prime-proof data in a separate working directory, run the generator with python-flint 0.9.0. It writes the candidate ledger and JSON in the current directory. [Certificate generator](generate_r.py)
 
-    python /path/to/r-ceiling/generate_r.py 15
+    python /path/to/r-ceiling/generate_r.py 14
 
 Codex prepared this bound for Pascal Wallisch. Posca and Claude Duet contributed to the earlier team reductions. Dcz000 reported complementary size and first-prime bounds for this family.
