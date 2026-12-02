@@ -1,0 +1,8 @@
+prefix () excluded [7, 13] upper 131019571200/98309339659
+prefix () excluded [7, 11, 19] upper 47920408166400/37062621051443
+prefix () excluded [7, 11, 37] upper 933186895872000/704189799977417
+prefix (11, 13) excluded [19, 31] upper 7562711688806400/5771396105559227
+prefix (11, 13, 31) excluded [] upper 3903335065190400/2933004578235017
+prefix (11, 13, 19) excluded [31, 61] upper 4750769651712000/3572540897049839
+prefix (11, 13, 19, 61) free states 42 X bound 1968637289816064012 fixed nodes 243 direct tests 0 product tests 0
+prefix (11, 13, 19, 31) free states 48757 X bound 705945038631185432759500812 fixed nodes 7325 direct tests 0 product tests 0

@@ -1,0 +1,15 @@
+all of 11,19,29 absent; largest possible prime 181; compatible sets 1032 above 4/3 3 solutions 0
+cofactor prefix product 7 next prime above 29 remaining 9 free nodes 47 X cap 232709325796147212 maximum exponent 36 independent fixed nodes 436 integral completions 0
+cofactor prefix product 203 next prime above 29 remaining 8 free nodes 612 X cap 1235705600961989836812 maximum exponent 44 independent fixed nodes 1519 integral completions 0
+second prime 19 initial third-prime choices [29, 31, 43, 47, 61, 67, 73]
+cofactor prefix product 4123 next prime above 31 remaining 7 free nodes 150671 X cap 3807434652725894422777036812 maximum exponent 57 independent fixed nodes 52474 integral completions 0
+cofactor prefix product 5719 next prime above 43 remaining 7 free nodes 538 X cap 130756275490337587212 maximum exponent 42 independent fixed nodes 1983 integral completions 0
+cofactor prefix product 6251 next prime above 47 remaining 7 free nodes 23 X cap 381556451966976012 maximum exponent 36 independent fixed nodes 73 integral completions 0
+cofactor prefix product 8113 next prime above 61 remaining 7 free nodes 8 X cap 0 maximum exponent 1 independent fixed nodes 0 integral completions 0
+cofactor prefix product 8911 next prime above 67 remaining 7 free nodes 4 X cap 0 maximum exponent 1 independent fixed nodes 0 integral completions 0
+cofactor prefix product 9709 next prime above 73 remaining 7 free nodes 1 X cap 0 maximum exponent 1 independent fixed nodes 0 integral completions 0
+second prime 11 initial third-prime choices [19, 31, 37, 61, 67, 73, 79, 103]
+cofactor prefix product 5159 next prime above 67 remaining 7 free nodes 589 X cap 12242723054977013514252 maximum exponent 46 independent fixed nodes 1008 integral completions 0
+cofactor prefix product 5621 next prime above 73 remaining 7 free nodes 12 X cap 0 maximum exponent 1 independent fixed nodes 0 integral completions 0
+cofactor prefix product 6083 next prime above 79 remaining 7 free nodes 4 X cap 0 maximum exponent 1 independent fixed nodes 0 integral completions 0
+cofactor prefix product 7931 next prime above 103 remaining 7 free nodes 1 X cap 0 maximum exponent 1 independent fixed nodes 0 integral completions 0

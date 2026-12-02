@@ -1,0 +1,10 @@
+independent fifth cofactor primes [43, 67, 73, 79, 103, 109, 127, 157, 163]
+fifth 43 exponents 81 261 counts {'p': 4087, 'pq': 150932, 'direct': 0, 'sums': 0} ordered completions 0
+fifth 67 exponents 81 268 counts {'p': 1989, 'pq': 108199, 'direct': 0, 'sums': 0} ordered completions 0
+fifth 73 exponents 81 269 counts {'p': 1418, 'pq': 19462, 'direct': 0, 'sums': 0} ordered completions 0
+fifth 79 exponents 81 270 counts {'p': 1140, 'pq': 8473, 'direct': 0, 'sums': 0} ordered completions 0
+fifth 103 exponents 81 274 counts {'p': 992, 'pq': 3794, 'direct': 0, 'sums': 0} ordered completions 0
+fifth 109 exponents 81 275 counts {'p': 713, 'pq': 1988, 'direct': 0, 'sums': 0} ordered completions 0
+fifth 127 exponents 81 277 counts {'p': 298, 'pq': 731, 'direct': 0, 'sums': 0} ordered completions 0
+fifth 157 exponents 81 280 counts {'p': 152} ordered completions 0
+fifth 163 exponents 81 281 counts {} ordered completions 0

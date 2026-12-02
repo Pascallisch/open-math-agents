@@ -9,6 +9,8 @@ In the family n = Mxyztw, where M = 815634435 and M−11 < x < y < z < t < w are
 | M+x+2 | y−x = 4, 6 or 10 |
 | M+x+y+k | k = −5, −3 or −1 |
 
+A subsequent complete search excluded the first three rows of the table, which contain the six close-pair cases. Only E=M+x+y+k remains. [Complete exclusion](type-a/README.md) · [Size interval and replays](PRIME-SUM-SIZE.md)
+
 The underlying hypotheses include the previous lower bound E ≥ 1,631,269,518 and E ≡ 6 or 30 modulo 36. The preceding interval certificate gives E < 10y+3x, x ≤ 1,359,390,724, y ≤ 1,631,268,841 and 234 possible affine formulas for E. [Lower bound](eleven-1155-fixed-seed.md) · [Interval certificate](OUTER-BRIDGE.md)
 
 ## Exact exhaustion of the two-prime shifts

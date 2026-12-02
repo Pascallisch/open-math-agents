@@ -1,0 +1,3 @@
+all 9 fifth-prime possibilities; matched (exponent,p,q) 121123
+extra (exponent,p,q) under independent coarse exponent caps 293579
+ordered integer completions 0

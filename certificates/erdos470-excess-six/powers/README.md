@@ -1,6 +1,6 @@
 # An exact-six search with an unrestricted power of 3
 
-The repeated-3 search now proves **at least nine distinct primes in the squarefree cofactor**. This page covers the first seven. [Completed eight-prime case](four-prime-replay/COMPLETE.md) · [Necessary nine-prime prefix](NINE.md)
+The repeated-3 search now proves **at least ten distinct primes in the squarefree cofactor**. With exactly ten, 7 divides the cofactor. This page covers the first seven. [Completed nine-prime case](nine/COMPLETE.md) · [Ten-prime restriction](ten/README.md) [Completed eight-prime case](four-prime-replay/COMPLETE.md) · [Necessary nine-prime prefix](NINE.md)
 
 Let n=3ᵃm be odd, with a≥2, gcd(m,15)=1, and σ(n)=2n+6. If m is squarefree, it must contain **at least eight distinct prime factors**. The computation allows every a and every size of n. The original question asks whether any odd weird number exists. This result leaves the cases with more cofactor primes and with a repeated prime in m open.
 

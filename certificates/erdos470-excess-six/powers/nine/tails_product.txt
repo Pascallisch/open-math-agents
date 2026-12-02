@@ -1,0 +1,10 @@
+X cap 259051623744979879808856747740135424012 maximum exponent 80 fifth cofactor primes [43, 67, 73, 79, 103, 109, 127, 157, 163]
+fifth 43 exponents 2 80 counts {'p': 1727, 'pq': 65341, 'direct': 15407, 'products': 11738, 'factorizations': 1, 'divisors': 2} ordered completions 0
+fifth 67 exponents 2 80 counts {'p': 804, 'pq': 42230, 'direct': 27, 'products': 24} ordered completions 0
+fifth 73 exponents 2 80 counts {'p': 574, 'pq': 7744, 'direct': 7, 'products': 5} ordered completions 0
+fifth 79 exponents 2 80 counts {'p': 456, 'pq': 3329, 'direct': 0, 'products': 0} ordered completions 0
+fifth 103 exponents 2 80 counts {'p': 329, 'pq': 1446, 'direct': 0, 'products': 0} ordered completions 0
+fifth 109 exponents 2 80 counts {'p': 274, 'pq': 757, 'direct': 0, 'products': 0} ordered completions 0
+fifth 127 exponents 2 80 counts {'p': 115, 'pq': 276, 'direct': 0, 'products': 0} ordered completions 0
+fifth 157 exponents 2 80 counts {'p': 57} ordered completions 0
+fifth 163 exponents 2 80 counts {} ordered completions 0

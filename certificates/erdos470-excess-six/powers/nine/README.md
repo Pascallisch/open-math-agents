@@ -41,4 +41,4 @@ Run these commands from this directory with Python 3.9 or later and assertions e
     python -B -I finish23.py
     python -B -I paired.py
 
-Codex prepared the repeated-3 calculation for Pascal Wallisch. The remaining prefix has five undetermined cofactor primes.
+Codex prepared the repeated-3 calculation for Pascal Wallisch. The resulting five-prime tail is exhausted in the [complete nine-prime certificate](COMPLETE.md).

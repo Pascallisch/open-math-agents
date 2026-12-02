@@ -1,6 +1,6 @@
 # The first two of nine squarefree cofactor primes at excess six
 
-Suppose n=3ᵃm is odd, a≥2, m is squarefree and coprime to 15, m has exactly nine prime factors, and σ(n)=2n+6. Then **the least prime factor of m is 7, and the second is either 19 or 23**. There is no upper bound on n or a in this argument. Two subsequent computations exclude the second prime 23 and then force 23 and 31 in third and fourth place after 7 and 19. [Four-prime prefix and reproducible checks](nine/README.md)
+Suppose n=3ᵃm is odd, a≥2, m is squarefree and coprime to 15, m has exactly nine prime factors, and σ(n)=2n+6. Then **the least prime factor of m is 7, and the second is either 19 or 23**. The completed nine-prime search subsequently excluded every such cofactor. [Full proof and replays](nine/COMPLETE.md) There is no upper bound on n or a in this argument. Two subsequent computations exclude the second prime 23 and then force 23 and 31 in third and fourth place after 7 and 19. [Four-prime prefix and reproducible checks](nine/README.md)
 
 Put X=3ᵃ. The identity X(3σ(m)−4m)=σ(m)+12 gives σ(m)/m>4/3. It also gives σ(m)≡6 modulo 9. Thus exactly one prime q in m satisfies q≡2 modulo 3. The other eight primes are 1 modulo 3, and the product of their successors is 1 modulo 3 because 2⁸≡1 modulo 3. Consequently (q+1)/3≡σ(m)/3≡2 modulo 3, so q≡5 modulo 9. Since gcd(n,σ(n))=3 and 3∤m, the cofactor m is coprime to σ(m). In particular it cannot contain both p and r when p divides r+1.
 
