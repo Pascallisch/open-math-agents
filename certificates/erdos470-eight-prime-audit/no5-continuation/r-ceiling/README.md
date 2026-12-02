@@ -22,6 +22,8 @@ For each retained p,q let x₀ be the smallest positive integer congruent to d�
 
 At R=10¹⁴, 182 first-prime windows contained 101,714 integers q and 2,918 admissible prime pairs. The independent checker verified 26,412 recursive Lucas primality certificates, reconstructed all 2,918 terminal factorizations and tested all 47,464 positive divisors. It found zero ordered odd completions. [Certificate](certificate-r-14.json) · [Generator transcript](build-14.log) · [Independent checker transcript](checked-14.log)
 
+At p=105667 the result sharpens the lower endpoint for q. Since r≤R−1 and dr>b, we must have ((R−1)g−h)q>Rh. Substitution with R=10¹⁴ gives q≥1,907,441,517.
+
 At the earlier R=10¹⁵, 60 first-prime windows contained 10,175 integers q and 297 admissible prime pairs. All 297 required terminal factorizations. The independent checker verified 3,292 recursive Lucas primality certificates, reconstructed the 297 integers by multiplication, and tested all 5,308 positive divisors. It found zero ordered odd completions. [Certificate](certificate-r-15.json) · [Generator transcript](build-15.log) · [Independent checker transcript](checked-15.log)
 
 For each proposed prime t≥1000 the supplied proof gives the full prime factorization of t−1 and a Lucas witness v. The checker verifies v^(t−1)=1 modulo t and gcd(v^((t−1)/u)−1,t)=1 for every prime divisor u of t−1. It recursively verifies those smaller prime divisors. Modulo any prime factor l of t, these conditions force the order of v to be t−1. Hence t−1 divides l−1, so l=t. For t<1000 the checker instead performs complete trial division.

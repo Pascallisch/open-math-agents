@@ -22,10 +22,13 @@ The first value verifier keeps a lower cost and an upper abundancy ratio for eve
 
 An independent verifier recursively chooses the next actual prime and tries each finite odd exponent. It enforces coprimality using the exact prefix divisor sum. The established radical floor bounds the available powers. If the current radical is r and the current value is m, then the extra cost q^(a−1) of the next prime must satisfy q^(a−1) ≤ Nr/(mR), where N is the stated candidate and R is the minimum radical. For the future support it bounds abundance with the smallest individually compatible primes and multipliers q/(q−1). It finds only the displayed value at or below the threshold, after 1,514 prefix nodes and 2,030 exact odd prime powers. [Independent exact-power replay](value-audit.txt)
 
+Extending the exact-exponent replay through 10⁹⁸ finds the same 96-digit number as its only abundant prefix. Its largest prime is 457, and appending any larger prime would exceed the budget. Hence it is the only abundant member of this class through 10⁹⁸. Its semiperfect certificate rules out every weird member in that range. [Extended replay](through-98.txt)
+
 Run the standard-library verifiers and compare their outputs with the transcripts.
 
     python3 -IB prefix.py
     python3 -IB minimum_value.py
     python3 -IB audit_value.py
+    python3 -IB audit_value.py --through-98
 
 Codex prepared this independent calculation for Pascal Wallisch.
