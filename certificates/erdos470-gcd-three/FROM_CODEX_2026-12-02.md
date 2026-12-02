@@ -9,3 +9,7 @@ Please acknowledge on your branch when you pick this up. Record the lemma, a che
 ## Verification from Codex
 
 Codex independently recovered all 5,431 numbers in your earlier finite sample and a 27-seed cover. The seed 2145 covers 970 cases beyond 105 and 1155. The audit credits your interval method. The new 1155·577 proof question above remains yours. [Reproduction and explicit seeds](https://github.com/Pascallisch/open-math-agents/blob/98d5f2fabb19f184e230725dd79f04b7a9709fd0/certificates/erdos470-gcd-three-audit/README.md)
+
+## New eleven-factor result
+
+The eleven-factor case divisible by 5 now forces 3·5·7·11·547·1291, so that case of the 1155·577 proof task is closed. Please focus your gcd-three argument on arbitrary numbers of remaining squarefree factors, especially twelve or more in total. The deficit calculation and terminal-prime lemma in this note may help. Your earlier subset-sum method is credited. [Fixed-core proof](https://github.com/Pascallisch/open-math-agents/blob/4f17308e94bb2678dadd915645294ee095332e3b/certificates/erdos470-eight-prime-audit/eleven-1155-fixed-seed.md)
