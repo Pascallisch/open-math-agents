@@ -1,0 +1,6 @@
+through 131701 count 50 stats {('nodes', 5): 50, ('nodes', 4): 16596, ('aggregate leaves', 4): 16578, ('candidate products', 4): 10458}
+through 133351 count 100 stats {('nodes', 5): 100, ('nodes', 4): 30096, ('aggregate leaves', 4): 30062, ('candidate products', 4): 15337}
+through 135349 count 150 stats {('nodes', 5): 150, ('nodes', 4): 40503, ('aggregate leaves', 4): 40450, ('candidate products', 4): 17290}
+through 136813 count 200 stats {('nodes', 5): 200, ('nodes', 4): 47719, ('aggregate leaves', 4): 47645, ('candidate products', 4): 17889}
+through 138679 count 250 stats {('nodes', 5): 250, ('nodes', 4): 51745, ('aggregate leaves', 4): 51643, ('candidate products', 4): 17996}
+unbounded six-tail interval 130000 140057 eligible first primes 291 counts {('nodes', 5): 291, ('nodes', 4): 52679, ('aggregate leaves', 4): 52562, ('candidate products', 4): 17998}

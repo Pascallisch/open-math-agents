@@ -1,0 +1,6 @@
+through 131701 50 {('nodes', 5): 50, ('nodes', 4): 16596, ('shifted leaves', 4): 16497, ('shifted products', 4): 10348}
+through 133351 100 {('nodes', 5): 100, ('nodes', 4): 30096, ('shifted leaves', 4): 29898, ('shifted products', 4): 15150}
+through 135349 150 {('nodes', 5): 150, ('nodes', 4): 40503, ('shifted leaves', 4): 40206, ('shifted products', 4): 17069}
+through 136813 200 {('nodes', 5): 200, ('nodes', 4): 47719, ('shifted leaves', 4): 47321, ('shifted products', 4): 17652}
+through 138679 250 {('nodes', 5): 250, ('nodes', 4): 51745, ('shifted leaves', 4): 51254, ('shifted products', 4): 17751}
+unbounded six-tail interval 130000 140057 first primes 291 counts {('nodes', 5): 291, ('nodes', 4): 52674, ('shifted leaves', 4): 52106, ('shifted products', 4): 17754}
