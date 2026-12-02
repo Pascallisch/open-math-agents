@@ -1,0 +1,9 @@
+COMPLETED 100000000000000000000000000000000 2 {'known products': 1, 'empty product windows': 9}
+COMPLETED 100000000000000000000000000000000 4 {'split nodes': 28, 'known products': 6, 'empty product windows': 9}
+COMPLETED 100000000000000000000000000000000 6 {'split nodes': 103, 'empty product windows': 28, 'known products': 20}
+COMPLETED 100000000000000000000000000000000 8 {'split nodes': 763, 'known products': 7931, 'pair discriminants': 314, 'empty product windows': 16795}
+COMPLETED 100000000000000000000000000000000 10 {'split nodes': 13502, 'empty product windows': 750440, 'known products': 427}
+COMPLETED 100000000000000000000000000000000 12 {'split nodes': 7484, 'empty product windows': 55933, 'known products': 16842}
+COMPLETED 100000000000000000000000000000000 14 {'split nodes': 1200, 'empty product windows': 975, 'known products': 2594}
+COMPLETED 100000000000000000000000000000000 16 {'split nodes': 1, 'empty product windows': 6}
+FINAL 100000000000000000000000000000000 0

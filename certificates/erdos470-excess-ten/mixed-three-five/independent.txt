@@ -1,0 +1,10 @@
+POWER BOUND 2 0
+COMPLETE 2 entire support {}
+POWER BOUND 4 480209810
+COMPLETE 4 entire support {'terminal intervals': 5}
+POWER BOUND 6 653476611195950090
+COMPLETE 6 entire support {'terminal intervals': 82}
+POWER BOUND 8 420103317951910939002430914915944418617589770
+COMPLETE 8 entire support {'terminal intervals': 149171, 'direct first factors': 32958, 'sum discriminants': 4479}
+POWER BOUND 10 168527378253527282098888818973534229074132487042752806922
+COMPLETE 10 outside two exceptional prefixes {'terminal intervals': 1722806, 'direct first factors': 71230, 'sum discriminants': 1325}

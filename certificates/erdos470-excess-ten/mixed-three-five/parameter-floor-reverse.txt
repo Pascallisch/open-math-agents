@@ -1,0 +1,2 @@
+support (13, 19, 31) first t 1248973 power phase 6465 coprime parameters tested 30199 distinct power residues 18432
+support (13, 19, 43) first t 1491493 power phase 25012 coprime parameters tested 33092 distinct power residues 80640

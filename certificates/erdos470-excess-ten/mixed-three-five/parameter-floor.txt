@@ -1,0 +1,2 @@
+support (13, 19, 31) remaining 7 period 36864 admissible classes 24576 min t 1248973 at a 6465 t step 23710482432
+support (13, 19, 43) remaining 7 period 161280 admissible classes 143360 min t 1491493 at a 25012 t step 45222008832

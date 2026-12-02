@@ -1,0 +1,3 @@
+Positive terminal pairs recovered: 214
+Integer-root boundary tests passed: 12987
+Positive known-product supports recovered: 367

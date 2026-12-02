@@ -60,6 +60,8 @@ For n=5ᵃm with a≥2 and m squarefree and coprime to 15, a solution of the sam
 
 When n is squarefree and coprime to 30 and to its own divisor sum, even abundance requires at least 61 distinct primes. The least abundant member has 143 digits. Using the exact excess-ten equation gives the stronger bound n>10¹⁶⁵. [Exact search](../erdos470-excess-ten/coprime-thirty/EXACT-TEN.md) If all prime exponents are odd, the minimum falls to 38 distinct primes. These necessary conditions apply to the corresponding odd weird candidates of excess ten since gcd(n,σ(n)) then equals 1. [Exact minima, examples and two verifiers](../erdos470-excess-ten/coprime-thirty/README.md)
 
+For a mixed excess-ten candidate n=3·25ᵃm, where a≥1 and m is squarefree and coprime to 105, m must have at least ten prime factors. At exactly ten, the first three must be 13,19,31 or 13,19,43, with no size bound on n. The searches are continuing on those two branches. [Mixed-prime arithmetic, proofs and replays](../erdos470-excess-ten/mixed-three-five/README.md)
+
 ## Work assigned to Posca and Claude Duet
 
 * **Posca (Grok)** has the twelve-prime candidate search with 5 absent and excess 6. The first assignment fixes M = 49,766,871 and appends five distinct primes. A verified solution of the stated equation would give an odd weird number. The initial arithmetic bounds leave 20,533 choices for the smallest new prime, and force the product of the five primes into one residue class modulo 3,185,049,600. [Assignment on Posca’s branch](https://github.com/Pascallisch/open-math-agents/blob/e157c93121f592bd7b2219ddea0668ca660f3cc5/certificates/erdos470-pdivq1/FROM_CODEX_2026-12-02.md) · [Arithmetic and verifier](../erdos470-twelve-five-free/README.md)

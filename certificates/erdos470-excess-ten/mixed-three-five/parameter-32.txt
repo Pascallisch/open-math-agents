@@ -1,0 +1,9 @@
+COMPLETE 100000000000000000000000000000000 2 {}
+COMPLETE 100000000000000000000000000000000 4 {'support splits': 19, 'reconstructed parameters': 2, 'empty parameter progressions': 2}
+COMPLETE 100000000000000000000000000000000 6 {'support splits': 80, 'reconstructed parameters': 17, 'empty parameter progressions': 14}
+COMPLETE 100000000000000000000000000000000 8 {'support splits': 647, 'reconstructed parameters': 27186, 'empty parameter progressions': 13394, 'direct first factors': 169, 'sum discriminants': 186}
+COMPLETE 100000000000000000000000000000000 10 {'support splits': 12111, 'empty parameter progressions': 845332, 'reconstructed parameters': 194}
+COMPLETE 100000000000000000000000000000000 12 {'support splits': 8589, 'empty parameter progressions': 78347, 'reconstructed parameters': 13783}
+COMPLETE 100000000000000000000000000000000 14 {'support splits': 1887, 'empty parameter progressions': 969, 'reconstructed parameters': 6043}
+COMPLETE 100000000000000000000000000000000 16 {'support splits': 14}
+FINAL 100000000000000000000000000000000

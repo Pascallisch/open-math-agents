@@ -1,0 +1,10 @@
+FINAL 2 0 0 {}
+FINAL 4 0 0 {'free 3': 2, 'free 2': 1, 'free 1': 1}
+FINAL 6 0 0 {'free 5': 3, 'free 4': 5, 'free 3': 7, 'free 2': 10, 'fixed 2': 12, 'product windows': 8, 'free 1': 18, 'fixed 1': 1}
+FINAL 8 0 0 {'free 7': 5, 'free 6': 10, 'free 5': 17, 'free 4': 34, 'free 3': 179, 'fixed 3': 22, 'fixed 2': 161618, 'product windows': 99823, 'near-pole trials': 11377, 'product discriminants': 4588, 'free 2': 10051, 'free 1': 8376, 'fixed 1': 217}
+FINAL 10 13 31 {'free 8': 1, 'free 7': 6, 'free 6': 21, 'free 5': 53, 'free 4': 193, 'fixed 4': 1, 'free 3': 1276, 'fixed 3': 74, 'fixed 2': 1426556, 'product windows': 861879, 'near-pole trials': 24849, 'product discriminants': 1245, 'free 2': 73298, 'free 1': 81647, 'fixed 1': 1359}
+FINAL 10 13 37 {'free 8': 1, 'free 7': 5, 'free 6': 11, 'free 5': 18, 'free 4': 30, 'free 3': 67, 'free 2': 237, 'fixed 2': 600, 'product windows': 565, 'free 1': 1135, 'fixed 1': 106}
+FINAL 10 13 43 {'free 8': 1, 'free 7': 4, 'free 6': 9, 'free 5': 11, 'free 4': 8, 'free 3': 5, 'free 2': 4, 'free 1': 3}
+FINAL PREFIX 10 (13, 19, 61) {'free 7': 1, 'free 6': 6, 'free 5': 20, 'free 4': 79, 'free 3': 543, 'fixed 3': 29, 'fixed 2': 216997, 'product windows': 179657, 'near-pole trials': 11, 'product discriminants': 154, 'free 2': 13276, 'free 1': 25787, 'fixed 1': 413}
+FINAL PREFIX 10 (13, 19, 67) {'free 7': 1, 'free 6': 5, 'free 5': 11, 'free 4': 24, 'free 3': 75, 'free 2': 333, 'fixed 2': 1121, 'product windows': 942, 'free 1': 1793, 'fixed 1': 106}
+FINAL PREFIX 10 (13, 19, 73) {'free 7': 1, 'free 6': 3, 'free 5': 5, 'free 4': 4, 'free 3': 2, 'free 2': 2, 'free 1': 3}
