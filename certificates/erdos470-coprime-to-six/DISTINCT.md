@@ -1,5 +1,7 @@
 # Lower bounds on the number of distinct primes in an odd weird number
 
+Liddy and Riedl established that an odd weird number must have at least six distinct prime factors in 2018. The global five-prime enumeration here independently reproduces that bound. This certificate also checks nine distinct primes as a necessary condition when 3 is absent. [Original Akron project](https://ideaexchange.uakron.edu/honors_research_projects/728/) · [Erdős Problems attribution](https://www.erdosproblems.com/470)
+
 Every odd weird number needs at least **six distinct prime factors**. An odd weird number coprime to three needs at least **nine distinct prime factors**. Both statements allow arbitrary exponents, arbitrary positive excess and arbitrary size. They are independent finite computational results on Erdős 470(i).
 
 ## Shorter supports
