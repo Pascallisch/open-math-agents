@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_eleven_distinct import M, S, check_pair, check_roots, prime_list, verify
 
 
-MINIMUM, EXTENSION, LOWER, UPPER = 180_000, 188_000, 190_000, 219_999
+MINIMUM, EXTENSION, LOWER, UPPER = 170_000, 188_000, 190_000, 219_999
 EXPECTED = {
     "first primes": 2448,
     "eligible first primes": 1517,
@@ -56,10 +56,25 @@ COUNTS_180000 = {
     "positive divisors": 104_072,
 }
 
+COUNTS_170000 = {
+    "first primes": 845,
+    "eligible first primes": 522,
+    "prime pairs": 12_947_242,
+    "pair products": 5_340_032,
+    "stronger moduli": 6_186_850,
+    "nearest odd values": 3_088_573,
+    "split pairs": 403_834,
+    "direct odd values": 22_555_822,
+    "split products": 11_328_594,
+    "factored pairs": 10_712,
+    "positive divisors": 155_560,
+}
+
 INTERVAL_CHECKS = {
     (LOWER, UPPER): (EXPECTED, 189_997, 3_443_351_686_308_830_287_559_532_925_531),
     (EXTENSION, LOWER - 1): (EXTENSION_COUNTS, 187_987, 3_547_047_522_453_823_300_421_583_987_608),
-    (MINIMUM, EXTENSION - 1): (COUNTS_180000, 179_999, 4_050_349_507_619_948_594_711_002_669_257),
+    (180_000, EXTENSION - 1): (COUNTS_180000, 179_999, 4_050_349_507_619_948_594_711_002_669_257),
+    (MINIMUM, 179_999): (COUNTS_170000, 169_991, 4_970_794_271_541_042_861_461_308_830_643),
 }
 
 

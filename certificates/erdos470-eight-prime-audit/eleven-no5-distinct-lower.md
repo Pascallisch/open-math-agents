@@ -1,6 +1,6 @@
-# The eighth prime in the 5-free eleven-factor case is at most 179,999
+# The eighth prime in the 5-free eleven-factor case is at most 169,991
 
-For any 5-free odd weird number n with eleven prime factors counted with multiplicity, the seven smallest primes are 3, 7, 11, 17, 19, 23 and 29. The eighth prime p lies in [105667, 179999]. All eleven factors are distinct, and n > 4.0503 × 10³⁰. This computation excludes every p in [180000, 219999]. The earlier product sieve covers the remaining larger p. [Prefix and excess](eleven-no5.md) · [Multiplicity reduction](eleven-no5-mixed.md) · [Earlier four-prime sieve](eleven-no5-distinct.md)
+For any 5-free odd weird number n with eleven prime factors counted with multiplicity, the seven smallest primes are 3, 7, 11, 17, 19, 23 and 29. The eighth prime p lies in [105667, 169991]. All eleven factors are distinct, and n > 4.9707 × 10³⁰. This computation excludes every p in [170000, 219999]. The earlier product sieve covers the remaining larger p. [Prefix and excess](eleven-no5.md) · [Multiplicity reduction](eleven-no5-mixed.md) · [Earlier four-prime sieve](eleven-no5-distinct.md)
 
 ## Completing a pair of initial primes
 
@@ -37,13 +37,16 @@ Use Python 3.10 or later with python-flint 0.9.0 installed in the Python environ
     python3 -B -I check_eleven_distinct_lower.py
     python3 -B -I check_eleven_distinct_lower.py 188000 189999
     python3 -B -I check_eleven_distinct_lower.py 180000 187999
+    python3 -B -I check_eleven_distinct_lower.py 170000 179999
 
 Two optional integer arguments select an inclusive subinterval. The first command covers [190000, 219999], which contains 2,448 first primes, of which 1,517 passed the prefix gcd test. Across 31,100,282 initial prime pairs, the earlier routine tested 7,518,296 nearest odd values and 9,890,412 products. The intermediate procedure covered 660,931 pairs by testing 34,645,338 odd offsets and 17,403,986 products. The factorization procedure covered the remaining difficult cases with 15,987 complete factorizations and 233,376 positive divisors.
 
 The second command covers the adjacent interval [188000, 189999]. Among 168 first primes, 103 passed the prefix gcd test, leaving 2,312,158 initial prime pairs. The earlier routine tested 554,788 nearest odd values and 847,805 products. The intermediate procedure covered 65,354 pairs, testing 3,640,390 odd offsets and 1,828,319 products. The last 1,763 factorizations produced 25,272 positive divisors to check.
 
-The third command covers [180000, 187999]. Among its 660 first primes, 398 passed the gcd test. The verifier considered 9,224,574 initial prime pairs. The earlier routine tested 2,209,533 nearest odd values and 3,529,197 candidate products. The intermediate procedure covered 268,427 pairs by testing 15,064,103 odd offsets and 7,565,467 products. The 7,282 complete factorizations yielded 104,072 divisors to test. Across the three intervals and the earlier upper interval, the search tested 118,797,612 initial prime pairs and found no ordered odd completion.
+The third command covers [180000, 187999]. Among its 660 first primes, 398 passed the gcd test. The verifier considered 9,224,574 initial prime pairs. The earlier routine tested 2,209,533 nearest odd values and 3,529,197 candidate products. The intermediate procedure covered 268,427 pairs by testing 15,064,103 odd offsets and 7,565,467 products. The 7,282 complete factorizations yielded 104,072 divisors to test, bringing the cumulative search to 118,797,612 prime pairs.
 
-For the size bound, set A = (942 + 6/105667⁴)/S and x = 1/p. The prime reciprocal bound gives M/n ≤ x(A−x)³/27. This expression decreases for x > A/4 up to A, and x > 1/180000 > A/4. The floor of 27M/[(1/180000)(A−1/180000)³] is 4,050,349,507,619,948,594,711,002,669,257. [Reciprocal bound derivation](eleven-no5-distinct.md#lower-bound-for-n)
+The fourth command covers [170000, 179999]. It checked 845 first primes, including 522 admissible first primes, and 12,947,242 prime pairs. The earlier routine tested 3,088,573 nearest odd values and 5,340,032 candidate products. The intermediate procedure checked 403,834 pairs with 22,555,822 direct odd values and 11,328,594 products. For the remaining difficult cases it inspected 155,560 divisors from 10,712 complete factorizations. Across the four intervals and the earlier upper interval, the search tested 131,744,854 initial prime pairs without finding an ordered odd completion.
+
+For the size bound, set A = (942 + 6/105667⁴)/S and x = 1/p. The prime reciprocal bound gives M/n ≤ x(A−x)³/27. This expression decreases for x > A/4 up to A, and x > 1/170000 > A/4. The floor of 27M/[(1/170000)(A−1/170000)³] is 4,970,794,271,541,042,861,461,308,830,643. [Reciprocal bound derivation](eleven-no5-distinct.md#lower-bound-for-n)
 
 Codex prepared this extension for Pascal Wallisch using the team's prefix reduction and pair sieves. [Eleven-factor results and contributor credits](ELEVEN.md)
