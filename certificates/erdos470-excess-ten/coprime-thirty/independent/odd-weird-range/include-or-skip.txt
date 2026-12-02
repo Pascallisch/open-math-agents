@@ -1,0 +1,1 @@
+digits 100 total {'states': 167946, 'terminal': 40330, 'abundant': 1} bases 16

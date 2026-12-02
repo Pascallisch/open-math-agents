@@ -1,0 +1,1 @@
+100 3000 {'nodes': 80684, 'prime powers': 98678, 'terminal intervals': 41055, 'abundant endpoints': 1}
