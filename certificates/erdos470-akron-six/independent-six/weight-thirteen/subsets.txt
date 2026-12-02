@@ -1,0 +1,5 @@
+shard 0 stop 100000000000 decoded through 91924417 lines 3341248 certificate nodes 835340
+k 3 headers 0 interval headers 0 exponent rows 0 pooled groups 0 certified rows 0 explicit subsets 0 rejected groups 0 expanded through five 0 ordered through five 0 clipped rows 0 empty rows 0
+k 4 headers 0 interval headers 0 exponent rows 0 pooled groups 0 certified rows 0 explicit subsets 0 rejected groups 0 expanded through five 0 ordered through five 0 clipped rows 0 empty rows 0
+k 5 headers 0 interval headers 0 exponent rows 0 pooled groups 0 certified rows 0 explicit subsets 0 rejected groups 0 expanded through five 0 ordered through five 0 clipped rows 0 empty rows 0
+k 6 headers 835312 interval headers 835312 exponent rows 835312 pooled groups 835312 certified rows 835312 explicit subsets 1 rejected groups 0 expanded through five 0 ordered through five 0 clipped rows 0 empty rows 0

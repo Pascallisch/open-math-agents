@@ -1,0 +1,1 @@
+explicit proper-divisor subsets 512 primitive 512 nonprimitive 0

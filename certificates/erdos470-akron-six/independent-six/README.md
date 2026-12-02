@@ -2,6 +2,8 @@
 
 Let $\omega(n)$ count distinct prime factors and let $\Omega(n)$ count them with multiplicity. Every odd abundant integer with $\omega(n)=6$ and $\Omega(n)\le 12$ is semiperfect. The proof exhausts this range over every choice of odd primes. The two enumerators generate their own candidates and require no archive input.
 
+The subsequent search covers total multiplicity thirteen as well. [Extended proof and replays](weight-thirteen/README.md)
+
 ## Reduction to primitive abundant numbers
 
 If $d$ is semiperfect, multiplying its distinct proper divisors by $n/d$ shows that every multiple $n$ of $d$ is semiperfect. Perfect numbers are semiperfect as well. An abundant integer that is weird therefore has a weird divisor all of whose proper divisors are deficient. Choose any minimal nondeficient divisor to obtain this reduction. The existing theorem for odd integers with at most five distinct prime factors covers smaller supports. Thus it suffices to test odd primitive abundant integers with six distinct prime factors and total multiplicity at most twelve. [Five-prime theorem and independent certificate](../../erdos470-coprime-to-six/DISTINCT.md)
