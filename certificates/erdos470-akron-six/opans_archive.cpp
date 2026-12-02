@@ -24,6 +24,7 @@ struct Audit {
   }
 
   vector<U> smallprimes, base;
+  vector<bool> composite;
   map<Key, Prefix> smallcache;
   map<EVec, Span> pending;
   Z lo = 0, hi = 0;
@@ -35,14 +36,29 @@ struct Audit {
   ofstream rejects;
   void sieve() {
     U n = 36550417;
-    vector<bool> cmp(n + 1);
+    composite.assign(n + 1, false);
+    composite[0] = composite[1] = true;
     for (U i = 2; i <= n; ++i)
-      if (!cmp[i]) {
+      if (!composite[i]) {
         smallprimes.push_back(i);
         if (i <= n / i)
           for (U j = i * i; j <= n; j += i)
-            cmp[j] = true;
+            composite[j] = true;
       }
+  }
+  bool prime(U n) const {
+    if (n < composite.size())
+      return !composite[n];
+    for (U p : smallprimes) {
+      if (p > n / p)
+        return true;
+      if (n % p == 0)
+        return false;
+    }
+    for (U p = smallprimes.back() + 2; p <= n / p; p += 2)
+      if (n % p == 0)
+        return false;
+    return true;
   }
   Prefix data(const EVec &e, size_t len) {
     if (!len)
@@ -267,6 +283,17 @@ struct Audit {
       }
       if (ind < 3 || ind > 6 || core.size() + 1 != ind)
         malformed(line);
+      if (!active || core != base) {
+        U previous = 2;
+        for (U p : core) {
+          if (p <= previous || !prime(p))
+            malformed(line);
+          previous = p;
+        }
+      }
+      if (!qr && (!final.fits_ulong_p() || final <= core.back() ||
+                  !prime(final.get_ui())))
+        malformed(line);
       if (active && (core != base || ind != dim))
         finish();
       base = move(core);
@@ -317,19 +344,24 @@ struct Audit {
       ++clipped[dim];
       first = base.back() + 2;
     }
-    if (first > hi) {
+    if (mpz_even_p(first.get_mpz_t()))
+      ++first;
+    Z last = hi;
+    if (mpz_even_p(last.get_mpz_t()))
+      --last;
+    if (first > last) {
       ++empty[dim];
       ++closed[dim];
     } else {
       auto &span = pending[e];
       if (!span.rows) {
         span.lo = first;
-        span.hi = hi;
+        span.hi = last;
       } else {
         if (first < span.lo)
           span.lo = first;
-        if (hi > span.hi)
-          span.hi = hi;
+        if (last > span.hi)
+          span.hi = last;
       }
       ++span.rows;
     }

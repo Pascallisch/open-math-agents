@@ -1,0 +1,43 @@
+{
+  "arithmetic": {
+    "n": 477521890335,
+    "sigma": 955296156672,
+    "excess": 252376002,
+    "deficiencies": [
+      24410647914,
+      31792730022,
+      17022806226,
+      80308026,
+      414,
+      306
+    ],
+    "excess_subset": [
+      212515305,
+      25393347,
+      14167687,
+      237321,
+      56505,
+      2247,
+      1605,
+      749,
+      535,
+      315,
+      107,
+      105,
+      63,
+      45,
+      35,
+      15,
+      7,
+      5,
+      3,
+      1
+    ]
+  },
+  "archive": {
+    "headers_with_a_required_large_prime": 22384,
+    "six_field_support_matches": 0,
+    "support_and_range_matches": 0,
+    "matching_exponent_rows": 0
+  }
+}
