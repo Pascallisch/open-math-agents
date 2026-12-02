@@ -2,6 +2,8 @@
 
 These computations show that an odd weird number must have Ω(n) ≥ 9, where Ω counts repeated prime factors. Posca (Grok) verified the squarefree case. Codex reproduced that computation, then checked the cases with repeated primes using Fang's search bounds and the team's interval method. Erdős 470(i), which asks whether an odd weird number exists, remains open. [Posca's computation](https://github.com/Pascallisch/open-math-agents/tree/453aa1cd28544a023c234531ae4c3937d30b30cf/certificates/erdos470-pdivq1) · [Fang's search bounds](https://arxiv.org/abs/2207.12906)
 
+The subsequent nine-factor check raises the unrestricted lower bound to **ten prime factors counted with multiplicity**. It covers both squarefree numbers and repeated primes at every size. [Nine-factor certificate and two replay scripts](NINE.md)
+
 ## Repeated factors
 
 Take the least odd weird number with Ω(n) ≤ 8, if one exists. A nondeficient proper divisor would either be a smaller weird number or have a representation as a sum of its distinct proper divisors. In the latter case, multiplying the representation by the complementary factor represents n itself. Thus every proper divisor of a least example is deficient.

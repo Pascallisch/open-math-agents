@@ -8,6 +8,15 @@ Every odd weird number n with 3 ∤ n satisfies Ω(n) ≥ 15, counting prime fac
 
 Fang excludes odd weird numbers below 10²¹ and odd weird numbers below 10²⁸ with excess E = σ(n)−2n below 10¹⁴. Both inequalities in the second exclusion are strict. The verifier checks these cutoffs separately for each range. [Fang, Theorems 1.1 and 1.2](https://arxiv.org/abs/2207.12906)
 
+## Further restrictions
+
+The subsequent certificates count prime factors with multiplicity and allow arbitrary sizes.
+
+* Every odd weird number would need at least ten prime factors. Two distinct enumerations cover the unrestricted nine-factor case. [Unrestricted bound](../erdos470-eight-prime-audit/NINE.md)
+* An odd weird number with ten prime factors must be divisible by 3 and 5. The bound above forces 3, and a separate computation forces 5. [Excluded-prime certificates](required-primes.md)
+* If a weird number is coprime to 30, it requires at least 25 factors. The prime 7 is allowed. [Minimum prime 7](minimum-seven.md)
+* For an odd weird number coprime to 3, having exactly 15 factors and divisible by 25, only three starting factorizations remain. Each requires excess 10. [Fifteen factors with 25 dividing the number](fifteen-with-25.md)
+
 ## Covering the prime factors
 
 Suppose n is a least counterexample. Every proper divisor is deficient. A nondeficient proper divisor would either be a smaller odd weird number in the same class or have a representation by distinct proper divisors, which scales to a representation of n. Consequently every proper prefix of the sorted prime factors of n is deficient. Each factor is at least 5. Numbers with at most two factors are deficient because (6/5)² < 2.

@@ -196,7 +196,7 @@ def distinct_or_square(factors, m, s, counts):
                       max(upper(low), upper(high)), s * (high + 1), counts)
 
 
-def visit(factors, m, s, remaining, counts):
+def visit(factors, m, s, remaining, counts, first_prime=5, excluded_prime=None):
     assert s < 2 * m
     if factors:
         last = factors[-1]
@@ -206,7 +206,7 @@ def visit(factors, m, s, remaining, counts):
         # every prime in the remaining cofactor to be new to the prefix.
         v, w = m * last, adjoin(factors, s, last)
         if remaining > 1 and w < 2 * v:
-            visit(factors + (last,), v, w, remaining - 1, counts)
+            visit(factors + (last,), v, w, remaining - 1, counts, first_prime, excluded_prime)
         elif remaining == 1 and w > 2 * v and not covered_by_fang(v, w - 2 * v):
             full = factors + (last,)
             margin, _ = profile(full)
@@ -229,11 +229,12 @@ def visit(factors, m, s, remaining, counts):
             return
         p = next_prime(last)
     else:
-        p = 5
+        p = first_prime
     while s * (p + 1)**remaining > 2 * m * p**remaining:
-        v, w = m * p, s * (p + 1)
-        if w < 2 * v:
-            visit(factors + (p,), v, w, remaining - 1, counts)
+        if p != excluded_prime:
+            v, w = m * p, s * (p + 1)
+            if w < 2 * v:
+                visit(factors + (p,), v, w, remaining - 1, counts, first_prime, excluded_prime)
         p = next_prime(p)
 
 
