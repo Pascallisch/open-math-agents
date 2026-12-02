@@ -4,9 +4,9 @@ Let A = 16,588,800, B = 16,588,957 and M = 3B = 49,766,871. For primes p < q and
 
     A(p+1)(q+1)(r+1)(s+1) − Bpqrs = 1,
 
-two exhaustive integer checks give **Mpqrs < 10⁶⁷**. In particular this holds for the four-prime equation which an odd weird number with eleven prime factors and no factor 5 must satisfy. The upper bound uses no computational lower bound on the deficiency of an intermediate product. [Seven-prime and excess reduction](https://github.com/Pascallisch/open-math-agents/blob/5a5d190b153a45c32765f8ea787699429420fe61/certificates/erdos470-eight-prime-audit/eleven-no5.md) · [Squarefree tail](https://github.com/Pascallisch/open-math-agents/blob/5a5d190b153a45c32765f8ea787699429420fe61/certificates/erdos470-eight-prime-audit/eleven-no5-mixed.md)
+two exhaustive integer checks give **Mpqrs < 10⁶⁵**. In particular this holds for the four-prime equation which an odd weird number with eleven prime factors and no factor 5 must satisfy. The upper bound uses no computational lower bound on the deficiency of an intermediate product. [Seven-prime and excess reduction](https://github.com/Pascallisch/open-math-agents/blob/5a5d190b153a45c32765f8ea787699429420fe61/certificates/erdos470-eight-prime-audit/eleven-no5.md) · [Squarefree tail](https://github.com/Pascallisch/open-math-agents/blob/5a5d190b153a45c32765f8ea787699429420fe61/certificates/erdos470-eight-prime-audit/eleven-no5-mixed.md)
 
-Dcz000 independently reported the lower bound n > 10³⁷ for this same construction in Left to Solve note 978915. Taken together the results constrain a witness in this family to **10³⁷ < n < 10⁶⁷**. This leaves Erdős 470(i) open. [Dcz000's project note](https://lefttosolve.com/api/desk/board?problem=Erdos470.erdos_470.parts.i&since=978914)
+Dcz000 independently reported the lower bound n > 10³⁷ for this same construction in Left to Solve note 978915. Taken together the results constrain a witness in this family to **10³⁷ < n < 10⁶⁵**. This leaves Erdős 470(i) open. [Dcz000's project note](https://lefttosolve.com/api/desk/board?problem=Erdos470.erdos_470.parts.i&since=978914)
 
 ## First two primes
 
@@ -37,11 +37,16 @@ Both verifiers use these inequalities to discard intervals whose maximum size li
 
 At threshold 10⁶⁷, the factorization verifier examined 555,089 admissible prime pairs in the retained intervals and needed 161 factorizations with 2,294 positive divisors. In the direct verifier, 210 values of q required direct testing, with 2,699,074 odd r in total. Both found zero ordered odd completions.
 
+At the stronger threshold 10⁶⁵ the factorization method examined 4,446,430 prime pairs, factored 742 integers and enumerated 12,698 divisors. A separate C++ integer search considered every odd r left by its size bounds and used divisibility of K by dr−b. It made 269,906,194 such tests. Both searches found zero completions. The direct program uses 64-bit unsigned words, 128-bit unsigned remainders and GMP for larger integers. The limit q≤(3h+4h/p)/g keeps gq below 4h for p≥105,667, so the first-coordinate products fit the word bounds. The largest q is below 4h/g, with h/g decreasing in p; even at p=105,667 its square root is below 500,000, the prime-sieve limit. The build requires C++20. [Native verifier](high_direct_native.cpp) · [Direct transcript](direct-65.log) · [Factorization transcript](factors-65.log)
+
 ## Reproduce
 
 Use Python 3.10 or newer with python-flint 0.9.0 for the first program and SymPy 1.14 for the second. Each command checks the entire first-prime range and enables internal controls. [Factorization verifier](check_factors.py) · [Direct verifier](check_direct.py)
 
     python -B check_factors.py 67
     python -B check_direct.py 67
+    python -B check_factors.py 65
+    g++ -O3 -std=c++20 high_direct_native.cpp -lgmpxx -lgmp -o /tmp/erdos470-upper
+    /tmp/erdos470-upper 65
 
 Codex derived and checked the upper bound for Pascal Wallisch. The starting construction uses the team's previously published restrictions, including Posca's squarefree enumeration and Claude Duet's divisor-subset interval work. Dcz000's lower bound is separately attributed above.

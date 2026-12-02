@@ -14,7 +14,7 @@ Two terminal-pair searches extended the lower bound in the 5-divisible family to
 
 A further argument excludes every fifth prime above 1,151 as well. Consequently **every eleven-factor candidate divisible by 5** is 815,634,435 times five increasing primes, the smallest between 815,634,431 and 1,359,390,721. Using the divisors of the forced core gives **excess ≥ 1,631,269,518**. Equality would force its next two primes to be 815,635,081 and 815,635,091. [Fixed core, proof and independent replays](../erdos470-eight-prime-audit/eleven-1155-fixed-seed.md)
 
-In the 5-free family, a factorization search and a direct integer search exclude **n ≥ 10⁶⁷**. Dcz000 separately reported a lower bound of 10³⁷ for the same family. Both bounds concern an eleven-factor candidate without 5. [Upper-bound proof and both programs](../erdos470-eight-prime-audit/no5-continuation/upper/README.md)
+In the 5-free family, a factorization search and a direct integer search exclude **n ≥ 10⁶⁵**. Dcz000 separately reported a lower bound of 10³⁷ for the same family. Both bounds concern an eleven-factor candidate without 5. [Upper-bound proof and both programs](../erdos470-eight-prime-audit/no5-continuation/upper/README.md)
 
 ## Excess two with two prime powers
 
