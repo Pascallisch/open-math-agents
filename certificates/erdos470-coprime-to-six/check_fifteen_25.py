@@ -27,9 +27,9 @@ def three_factor_cutoff(m, s, width, gap, common):
     return (s + required_deficit + deficit - 1) // deficit
 
 
-def check_prefix(factors, m, s, remaining, counts, retained):
+def check_prefix(factors, m, s, remaining, counts, retained, stop_prefixes=RETAINED):
     assert s < 2 * m
-    if factors in RETAINED:
+    if factors in stop_prefixes:
         retained.append(factors)
         return
     if remaining <= 2:
@@ -43,7 +43,7 @@ def check_prefix(factors, m, s, remaining, counts, retained):
     next_sigma = adjoin(factors, s, last)
     if next_sigma < 2 * m * last:
         check_prefix(factors + (last,), m * last, next_sigma, remaining - 1,
-                     counts, retained)
+                     counts, retained, stop_prefixes)
     if covers_new_tail(factors, m, s, remaining):
         counts['prefix_certificates'] += 1
         return
@@ -69,7 +69,7 @@ def check_prefix(factors, m, s, remaining, counts, retained):
     while ((stop is None or p < stop) and
            s * (p + 1) ** remaining > 2 * m * p ** remaining):
         check_prefix(factors + (p,), m * p, s * (p + 1), remaining - 1,
-                     counts, retained)
+                     counts, retained, stop_prefixes)
         p = next_prime(p)
 
 

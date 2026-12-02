@@ -30,7 +30,7 @@ def largest_abundancy(first, remaining):
     return prod(d + 1 for d in chosen), prod(chosen)
 
 
-def visit(factors, value, sigma, remaining, counts):
+def visit(factors, value, sigma, remaining, counts, *, omit_seven=False):
     assert sigma < 2 * value
     if factors:
         last = factors[-1]
@@ -41,7 +41,8 @@ def visit(factors, value, sigma, remaining, counts):
         new_value = value * last
         new_sigma = adjoin(factors, sigma, last)
         if remaining > 1 and new_sigma < 2 * new_value:
-            visit(factors + (last,), new_value, new_sigma, remaining - 1, counts)
+            visit(factors + (last,), new_value, new_sigma, remaining - 1, counts,
+                      omit_seven=omit_seven)
         elif remaining == 1 and new_sigma > 2 * new_value:
             excess = new_sigma - 2 * new_value
             if not covered_by_fang(new_value, excess):
@@ -50,7 +51,7 @@ def visit(factors, value, sigma, remaining, counts):
                 assert excess <= new_sigma - new_value - margin
                 assert excess >= margin or excess not in small_holes(full[:7], margin)
 
-        p = next_prime(last)
+        p = 11 if omit_seven and last == 5 else next_prime(last)
         if remaining == 1:
             deficit = 2 * value - sigma
             q_max = (sigma - 1) // deficit
@@ -59,7 +60,7 @@ def visit(factors, value, sigma, remaining, counts):
                               sigma - deficit * p, counts)
             return
     else:
-        p = 7
+        p = 5 if omit_seven else 7
 
     numerator, denominator = largest_abundancy(p, remaining)
     if sigma * numerator <= 2 * value * denominator:
@@ -75,8 +76,9 @@ def visit(factors, value, sigma, remaining, counts):
         new_value = value * p
         new_sigma = sigma * (p + 1)
         if new_sigma < 2 * new_value:
-            visit(factors + (p,), new_value, new_sigma, remaining - 1, counts)
-        p = next_prime(p)
+            visit(factors + (p,), new_value, new_sigma, remaining - 1, counts,
+                  omit_seven=omit_seven)
+        p = 11 if omit_seven and p == 5 else next_prime(p)
         numerator, denominator = largest_abundancy(p, remaining)
 
 

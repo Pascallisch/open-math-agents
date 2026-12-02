@@ -1,5 +1,6 @@
 """Independent prime-power-block replay for odd weird numbers through nine factors."""
 
+from argparse import ArgumentParser
 from collections import Counter
 from functools import lru_cache
 from itertools import accumulate
@@ -73,6 +74,32 @@ def cap_first(b, m, s, r):
     return min(A, (m + A) // g)
 
 
+def second_block_cutoff(blocks, m, s, remaining):
+    """Only first primes up to the returned bound can escape the two-block criterion."""
+    if not blocks or remaining < 3:
+        return None
+    deficit = 2 * m - s
+    common = gcd(2 * m, s)
+    total = s - m
+    if common * total < 2 * (remaining - 2) * m or deficit * total < 2 * remaining * m:
+        return None
+    result = profile(blocks)
+    if result is None:
+        return None
+    margin, gap, hits = result
+    width = total - 2 * margin + 1
+    cap = min(width, (m + width) // gap)
+    if ((gap + 1) * width < gap * m or common * cap < 2 * (remaining - 2) * m
+            or deficit * cap < 2 * remaining * m):
+        return None
+    if any(not ((hits >> e) & 1) for e in range(common, margin, common)):
+        return None
+    # After one copy of p the exact deficit is Dp-S. Above this upper cutoff
+    # it already controls the next block with remaining-1 factors still free.
+    required_deficit = (2 * (remaining - 1) * m + cap - 1) // cap
+    return (s + required_deficit - 1) // deficit
+
+
 def fang(n, e):
     return n < 10**21 or (n < 10**28 and e < 10**14)
 
@@ -109,7 +136,7 @@ def terminal_check(b, m, s, low, hi, Q, nmax, emax, stats):
                 assert rem or q <= p or q > Q or m * p * q < 10**28
 
 
-def search(b, m, s, r, stats):
+def search(b, m, s, r, stats, omit_prime=None, two_level=False):
     """Enumerate complete prime-power blocks, with r factors still to choose."""
     assert s < 2 * m
     last = b[-1][0] if b else 1
@@ -150,8 +177,16 @@ def search(b, m, s, r, stats):
         return
     if s * (excluded + 2) ** r <= 2 * m * (excluded + 1) ** r:
         return
+    upper = second_block_cutoff(b, m, s, r) if two_level else None
+    if upper is not None:
+        stats["two-level bounds"] += 1
+        if upper <= excluded:
+            return
     p = nextprime(excluded)
-    while s * (p + 1) ** r > 2 * m * p**r:
+    while (upper is None or p <= upper) and s * (p + 1) ** r > 2 * m * p**r:
+        if p == omit_prime:
+            p = nextprime(p)
+            continue
         power = scale = 1
         for a in range(1, r + 1):
             power *= p
@@ -164,15 +199,20 @@ def search(b, m, s, r, stats):
                     assert e <= t - n - L and (e >= L or hits >> e & 1)
                 break
             if a < r:
-                search(b + ((p, a),), n, t, r - a, stats)
+                search(b + ((p, a),), n, t, r - a, stats, omit_prime, two_level)
         p = nextprime(p)
 
 
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions")
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--factors", type=int, choices=range(3, 11), help="check a single factor count")
+    parser.add_argument("--omit-prime", type=int, help="exclude prefixes containing this prime")
+    parser.add_argument("--two-level", action="store_true", help="use the second-block deficit bound")
+    args = parser.parse_args()
     assert 4**2 < 2 * 3**2
-    for k in range(3, 10):
+    for k in ([args.factors] if args.factors else range(3, 10)):
         stats = Counter()
-        search((), 1, 1, k, stats)
+        search((), 1, 1, k, stats, args.omit_prime, args.two_level)
         print(k, dict(stats), flush=True)

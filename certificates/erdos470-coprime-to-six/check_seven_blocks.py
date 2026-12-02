@@ -29,9 +29,10 @@ def prime_power_bound(first, remaining):
     return prod(v + 1 for v in smallest), prod(smallest)
 
 
-def visit_blocks(factors, m, sigma, remaining, counts):
+def visit_blocks(factors, m, sigma, remaining, counts, first_prime=None,
+                 abundancy_bound=prime_power_bound):
     assert sigma < 2 * m
-    p = next_prime(factors[-1]) if factors else 7
+    p = first_prime if first_prime is not None else (next_prime(factors[-1]) if factors else 7)
     if remaining == 1:
         deficit = 2 * m - sigma
         q_max = (sigma - 1) // deficit
@@ -43,12 +44,12 @@ def visit_blocks(factors, m, sigma, remaining, counts):
         counts["prefix_certificates"] += 1
         return
     if remaining == 2:
-        numerator, denominator = prime_power_bound(p, remaining)
+        numerator, denominator = abundancy_bound(p, remaining)
         if sigma * numerator > 2 * m * denominator:
             distinct_or_square(factors, m, sigma, counts)
         return
 
-    numerator, denominator = prime_power_bound(p, remaining)
+    numerator, denominator = abundancy_bound(p, remaining)
     while sigma * numerator > 2 * m * denominator:
         next_p = next_prime(p)
         power = sum_of_powers = 1
@@ -68,11 +69,12 @@ def visit_blocks(factors, m, sigma, remaining, counts):
                 # Every larger exponent would leave a nondeficient proper divisor.
                 break
             else:
-                upper_num, upper_den = prime_power_bound(next_p, tail)
+                upper_num, upper_den = abundancy_bound(next_p, tail)
                 if new_sigma * upper_num > 2 * new_m * upper_den:
-                    visit_blocks(factors + (p,) * exponent, new_m, new_sigma, tail, counts)
+                    visit_blocks(factors + (p,) * exponent, new_m, new_sigma, tail, counts,
+                                 abundancy_bound=abundancy_bound)
         p = next_p
-        numerator, denominator = prime_power_bound(p, remaining)
+        numerator, denominator = abundancy_bound(p, remaining)
 
 
 if __name__ == "__main__":

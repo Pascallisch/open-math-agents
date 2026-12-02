@@ -1,6 +1,7 @@
 """Exclude all odd weird numbers with at most nine prime factors, with multiplicity."""
 
 import sys
+from argparse import ArgumentParser
 from collections import Counter
 from functools import lru_cache
 from math import gcd, isqrt
@@ -74,6 +75,29 @@ def covered_fresh_primes(factors, m, s, remaining, counts):
     return last
 
 
+def max_first_exception(factors, m, s, remaining):
+    """Bound the exceptional first prime by testing the exact second-prefix deficit."""
+    total = s - m
+    common = gcd(s, 2 * m)
+    deficit = 2 * m - s
+    if min(common * total - 2 * (remaining - 2) * m, deficit * total - 2 * remaining * m) < 0:
+        return None
+    result = profile(factors)
+    if result is None:
+        return None
+    margin, gap = result
+    width = total - 2 * margin + 1
+    # Use the conservative gap-at-most-two interleaving rule in this replay.
+    if (gap > 2 or gap * (deficit + 2 * margin - 1) > width
+            or (factors[-1] + 1) * width < m
+            or deficit * width < 2 * remaining * m
+            or common * width < 2 * (remaining - 2) * m
+            or any(e % common == 0 for e in small_holes(factors[:7], margin))):
+        return None
+    # (Dp-S) * width < 2(remaining-1)m is necessary for an uncaught prime.
+    return (s * width + 2 * (remaining - 1) * m - 1) // (deficit * width)
+
+
 def check_range(factors, m, s, p_bounds, q_max, n_upper, e_upper, counts):
     if covered_by_fang(n_upper, e_upper):
         return
@@ -142,8 +166,9 @@ def check_two_fresh(factors, m, s, cutoff, counts):
                 max(upper(low), upper(high)), s * (high + 1), counts)
 
 
-def visit(factors, m, s, remaining, counts):
+def visit(factors, m, s, remaining, counts, omit_prime=None, two_level=False):
     assert s < 2 * m
+    upper = None
     if factors:
         last = factors[-1]
         if s * (last + 1)**remaining <= 2 * m * last**remaining:
@@ -151,7 +176,7 @@ def visit(factors, m, s, remaining, counts):
         # Repeating the current largest prime precedes the coprime-cofactor tests.
         v, w = m * last, adjoin(factors, s, last)
         if remaining > 1 and w < 2 * v:
-            visit(factors + (last,), v, w, remaining - 1, counts)
+            visit(factors + (last,), v, w, remaining - 1, counts, omit_prime, two_level)
         elif remaining == 1 and w > 2 * v and not covered_by_fang(v, w - 2 * v):
             full = factors + (last,)
             margin, _ = profile(full)
@@ -173,24 +198,37 @@ def visit(factors, m, s, remaining, counts):
         if remaining == 2:
             check_two_fresh(factors, m, s, cutoff, counts)
             return
+        # The new prefix mp must be deficient while another factor remains.
+        cutoff = max(cutoff, s // (2 * m - s))
         if s * (cutoff + 2)**remaining <= 2 * m * (cutoff + 1)**remaining:
             return
+        if two_level:
+            upper = max_first_exception(factors, m, s, remaining)
+            if upper is not None:
+                counts["two_level_bounds"] += 1
+                if upper <= cutoff:
+                    return
         p = next_prime(cutoff)
     else:
         p = 3
 
-    while s * (p + 1)**remaining > 2 * m * p**remaining:
+    while (upper is None or p <= upper) and s * (p + 1)**remaining > 2 * m * p**remaining:
         v, w = m * p, s * (p + 1)
-        if w < 2 * v:
-            visit(factors + (p,), v, w, remaining - 1, counts)
+        if p != omit_prime and w < 2 * v:
+            visit(factors + (p,), v, w, remaining - 1, counts, omit_prime, two_level)
         p = next_prime(p)
 
 
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions")
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--factors", type=int, choices=range(3, 11), help="check a single factor count")
+    parser.add_argument("--omit-prime", type=int, help="exclude prefixes containing this prime")
+    parser.add_argument("--two-level", action="store_true", help="use the second-block deficit bound")
+    args = parser.parse_args()
     assert 4**2 < 2 * 3**2
-    for count in range(3, 10):
+    for count in ([args.factors] if args.factors else range(3, 10)):
         results = Counter()
-        visit((), 1, 1, count, results)
+        visit((), 1, 1, count, results, args.omit_prime, args.two_level)
         print(count, dict(sorted(results.items())), flush=True)
