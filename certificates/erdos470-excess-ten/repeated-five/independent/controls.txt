@@ -1,0 +1,1 @@
+actual E=10 base identity at n=40; exact positive two-tail and last-prime controls 376 376

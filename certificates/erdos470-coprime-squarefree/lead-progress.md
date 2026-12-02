@@ -22,9 +22,13 @@ In all three remaining formulas, both of the last two primes must exceed the exc
 
 In the 5-free family, a factorization search and a direct integer search exclude **n ≥ 10⁶⁴**. Dcz000 separately reported a lower bound of 10³⁷ for the same family. For its smallest possible first outer prime p=105,667, two searches also exclude every q from 3,814,810,269 through its maximum 5,722,215,403. [Proof of the product bound and independent range checks](../erdos470-eight-prime-audit/no5-continuation/high-product/README.md) [Upper-bound proof and both programs](../erdos470-eight-prime-audit/no5-continuation/upper/README.md)
 
+In the four-prime tail without 5, the combination of Dcz000’s interval and our completed searches leaves **330 possible first primes**, the largest 111,973. A further calculation excludes the upper range of the second prime at every remaining first prime. Two methods agreed on all 204,837,046 eligible pairs in the ranges tested. [Disjoint first-prime counts](../erdos470-eight-prime-audit/no5-continuation/README.md) · [Second-prime ranges and replay](../erdos470-eight-prime-audit/no5-continuation/high-product/README.md)
+
 ## Odd numbers coprime to three
 
 We independently reproduced Liddy and Riedl’s 2018 bound that any odd weird number must have **at least six distinct prime factors**. If it is coprime to 3, it must have **at least nine distinct prime factors**. Two implementations checked these bounds with arbitrary exponents and excess and no upper bound on n. [Grouped search, proof and replay](../erdos470-coprime-to-six/DISTINCT.md) Two searches identified the same 229 nondeficient divisors that cover all seven-prime supports and certified a divisor subset for each one. This also excludes every multiple of each certified divisor. For an odd weird number coprime to 3 with excess divisible by four, a further computation excludes n ≤ 10³³ for all positive excesses in this congruence class. [Seven-prime proof and independent enumeration](../erdos470-coprime-to-six/SEVEN.md) · [Size bound and replays](../erdos470-coprime-to-six/FULL-EULER.md)
+
+Jacob Liddy’s University of Akron archive, prepared under Jeffrey Riedl, encodes odd primitive abundant factorizations. The team checked all **228,968,379 six-prime exponent rows** over their stated ordered prime ranges. Every represented number had a subset of its proper divisors summing to the number. A separate check reconstructed explicit divisor subsets for 512 evenly spaced entries. The archive generator’s completeness proof is unfinished, so the exclusion applies to the represented families. [Archive screen, manifest and independent samples](../erdos470-akron-six/README.md)
 
 ## Excess two with two prime powers
 
@@ -43,6 +47,12 @@ A broader computation excludes n ≤ 10⁴² for all odd n coprime to both 3 and
 Suppose n = 3ᵃm with a ≥ 2, m squarefree and coprime to 15, and σ(n) = 2n + 6. Then **m has at least nine distinct prime factors**. Every positive solution in this family would be odd and weird. For exactly eight cofactor primes, the exponent and first four primes were forced, leaving 2,215 possible first tail primes. Two complete programs agreed at every one of those primes and tested 9,143,219 eligible pairs (p,q). They found zero ways to finish the required factorization. The final two primes were allowed every size consistent with the equation. [Earlier exclusions](../erdos470-excess-six/powers/README.md) · [Forced prefix](../erdos470-excess-six/powers/EIGHT.md) · [Complete proof, ledgers and controls](../erdos470-excess-six/powers/four-prime-replay/COMPLETE.md)
 
 Two searches have now excluded **all nine-prime cofactors**. After forcing the first four primes to be 7, 19, 23 and 31, both methods checked the remaining 121,123 eligible triples through exponent 80. A separate, coarser exponent bound required 293,579 additional checks and gave the same conclusion. Thus any solution in this family has **at least ten distinct cofactor primes**. With exactly ten cofactor primes, the first two are 7 and either 11 or 19. If the second is 19, the third is 29. [Complete nine-prime proof and both replays](../erdos470-excess-six/powers/nine/COMPLETE.md) · [Ten-prime case without 7](../erdos470-excess-six/powers/ten/README.md)
+
+## Two witness families at excess ten
+
+An odd solution of σ(n)=2n+10 is weird precisely when neither 9 nor 21 divides n. For a squarefree solution divisible by 3 that is weird, the cofactor n/3 consists of an even number of primes, all 1 modulo 6 and at least 13. No two can satisfy p∣q+1. Two independent calculations prove **at least 183 distinct prime factors and n>10⁵⁷²** in this family. [Abundancy bounds and independent replays](../erdos470-excess-ten/squarefree-three/README.md)
+
+For n=5ᵃm with a≥2 and m squarefree and coprime to 15, a solution of the same excess-ten equation would automatically be weird. Two programs exclude every such m with at most thirteen distinct prime factors, allowing any a or n. [Repeated-five certificate](../erdos470-excess-ten/repeated-five/README.md)
 
 ## Work assigned to Posca and Claude Duet
 

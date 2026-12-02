@@ -1,0 +1,6 @@
+Lean 4.33.1, standalone import Std
+'Erdos470.PrimeSum.fixed_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.PrimeSum.two_successor_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.PrimeSum.geometric_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos470.PrimeSum.first_product_rejected' depends on axioms: [propext]
+Independent leanchecker exit 0

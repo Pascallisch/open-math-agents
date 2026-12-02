@@ -1,0 +1,3 @@
+count nodes 3531 leaves 1766
+size nodes 4881 leaves 2441
+relaxed control: 182 cofactor primes, 573 digits

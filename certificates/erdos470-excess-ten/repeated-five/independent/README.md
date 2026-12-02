@@ -1,0 +1,44 @@
+# Support-first check at excess ten
+
+Let n=5ᵃm be odd with a≥2, m squarefree and gcd(m,15)=1. The computation excludes σ(n)=2n+10 for every m with at most thirteen prime factors. Both n and a are unrestricted in size. Such an n would be weird: its proper divisors sum to n+10, and the two distinct odd partitions of 10 are 1+9 and 3+7. With 3 absent, a representation of n would have a complement summing to 10, which is impossible.
+
+Put X=5ᵃ and write s=σ(m). The exact equation is
+
+    X(5s−8m)=s+40.
+
+In particular v₅(s+40)=a, since 5s−8m is a unit modulo 5. Also s≡10 (mod 25), so exactly one prime in the squarefree support is 4 mod 5 and its successor is divisible by 5 exactly once. The gcd of n with σ(n) is 5, implying gcd(m,s)=1. These statements justify rejecting prefix cross-divisibility or a running divisor sum divisible by 25.
+
+For k≥3 one can also write s=8u and eliminate u. The exact identities X(5u−m)=u+5 and (5X−1)(5u−m)=m+25 give m≡−25 (mod 5X−1). The independent verifier does not require this further filter. More generally, an odd 3-free solution has n≡1 (mod 3): if n≡2, a prime 2 mod 3 must occur to an odd exponent, forcing 3 to divide σ(n), whereas 2n+10≡2 (mod 3). From (5X−1)s=8(n+5) and v₂(5ᵇ−1)=2+v₂(b) it follows that v₂(n+5)=v₂(s)−1+v₂(a+1). At k≥3 this first gives n≡3 (mod 4). Since X≡1 (mod 4), one of the distinct primes of m is 3 mod 4, raising v₂(s) to at least k+1. Thus n≡19 (mod 24), and n≡475 (mod 600) when a≥2.
+
+## Bounds before fixing the power of five
+
+At a squarefree prefix m let d=8m−5s and let r be the number of remaining primes. Equality d=0 is impossible because 5 does not divide m. The fixed prefix 5ᵃm must be deficient while any prime remains. Its divisor sum is at least 31; appending a coprime prime p to a nondeficient prefix v gives excess pE(v)+σ(v)>10, and further extensions increase the excess. Thus dX+s>0. If d<0 this bounds the still unknown X strictly by s/(−d).
+
+When d>0, abundance of a completion requires the next prime p to satisfy 5s·(p/(p−1))ʳ>8m. Bernoulli's inequality gives p<8mr/d. For a final prime the sharper saturation bound is p<5s/d. The verifier also multiplies the r candidate Euler factors at the smallest possible distinct primes, allowing every future incompatibility. Once even this optimistic product gives limiting abundancy at most 2, all larger next primes fail. A complete squarefree support requires d<0; it then recovers X directly by dividing s+40 by −d and tests that X is a power of five at least 25. This order avoids guessing X over most of the tree.
+
+If the last-prime interval is longer than 5,000 odd-coordinate units, the search switches to X≤s(pmax+1)+40. This follows because the positive integer 5s(p+1)−8mp is at least 1. For each such X the last prime satisfies the exact factor identity
+
+    (dX+s)(5s−dp)=8ms+40d.
+
+Both divisions must be exact and determine p uniquely. This same identity applies to the fixed-power branches entered on a saturated proper prefix.
+
+## Two remaining primes at a fixed power
+
+Set A=(5X−1)s, B=8Xm, D=B−A>0. The next prime must exceed A/D whenever another prime follows, because the new prefix stays deficient. With two primes p<q the target is
+
+    Dpq=A(p+q+1)−40.
+
+If p₀ is the smallest permissible odd next coordinate, then q≤floor((A(p₀+1)−40)/(Dp₀−A)). Indeed q(p) decreases for p>A/D because AB−40D>0. Consequently T=p+q+1 lies in [2p₀+3, 2qmax+1] and satisfies AT≡40 (mod D). For each T the product (AT−40)/D and the discriminant (T−1)²−4pq recover both primes or exclude them. The implementation chooses between this progression and scanning the next prime, both exact. Every observed potential solution is printed and causes the negative certificate to fail.
+
+## Results and controls
+
+At ten prime factors just one admissible support has 5s>8m, namely (7,11,17,19,23,31,47,53,71,73). Here m=228,948,453,198,619 and s=366,550,796,206,080. The division for X has quotient 314 and remainder 315,187,591,448. At eleven factors the search visits 119 prefixes and 58 completed supports with 5s>8m. The only saturated proper prefix is the ten-prime tuple and allows X=25 or 125. At thirteen factors it visits 769,724 prefixes, including 740,897 completed supports with 5s>8m; the largest derived prime bound is 428,131,783. The long final ranges use the factor identity. No solution is found.
+
+The real number 40 satisfies σ(40)=90 and tests the base identity with X=5, m=8. The positive arithmetic controls also construct 376 exact two-prime equations at powers X≥25, and recover the final prime by the factor identity in all 376. Their constructed prefix divisor-sum parameter is free; the tests exercise the arithmetic of the verifier.
+
+```sh
+python3 -IB controls.py
+python3 -IB support.py 1 2 3 4 5 6 7 8 9 10 11 12 13
+```
+
+The two commands use only the Python standard library and require assertions enabled. `support-through-13.txt` and `controls.txt` contain the replay output. The case m=1 follows immediately from σ(5ᵃ)/5ᵃ<5/4. This independent Codex calculation checks the repeated-five squarefree-cofactor family proposed in the parent note.

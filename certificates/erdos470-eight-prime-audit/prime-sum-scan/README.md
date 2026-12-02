@@ -52,6 +52,13 @@ The snapshot comprises 112 receipts and 6,265,139,031 prime triples. Of 1,670,84
 
 The interval 840,300,000≤x≤840,324,999 produced one product passing both successor congruences. It has (x,y,z)=(840,322,051,861,596,027,1,701,918,079), E=2,517,552,510 and R=6,569,041,610,689,900,261. The final identity would require the sum of the two remaining primes to be 9,898,710,773,774,333,393,157,373 / 2,036,619,246,818,592 in lowest terms. This excludes the product by integrality. Its squared required sum is also strictly less than 4R, contrary to the arithmetic-geometric mean inequality. This check was completed after the frozen central snapshot above. [Standalone arithmetic replay](verify_first_rejection.py)
 
+## Optional Lean replay
+
+The standalone Lean file proves the fixed modulus for four odd factors and the two successor congruences algebraically. It also proves the stronger bound 4A²<D²R for a positive terminal pair when A=σ(Mxyz)>E and D=2Mxyz−A>0. The displayed first rejection is verified directly from its original prime coordinates by integer divisibility. These four theorems compile with the standard library of Lean 4.33.1 and passed an independent kernel replay. [Lean source](OuterProduct.lean) · [Replay transcript](lean-replay.txt)
+
+    lean -DwarningAsError=true -o OuterProduct.olean OuterProduct.lean
+    LEAN_PATH=. leanchecker OuterProduct
+
 ## Central-range checkpoints
 
 The four-worker central run is configured for [840,000,000,864,322,822]. Each completed interval of at most 25,000 integer values of x receives an atomic JSON receipt. The two ordinary workers go upward and the two accelerated workers go downward. Each pair splits even and odd chunk indices. They share file locks and each accelerated worker accepts either of the two source digests.

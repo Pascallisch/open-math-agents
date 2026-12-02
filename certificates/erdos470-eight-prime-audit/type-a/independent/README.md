@@ -10,6 +10,8 @@ All 15,583 reported gcd values have been individually matched to the full interv
 
 The reverse replay offers an independent check of the complete large-prime window, including the original negative gcds. It forms the product of the 824,637 independently generated R values, then sieves the odd primes in (2M−8,3M] in blocks. It reduces the large candidate product down balanced trees of blocks of 512 primes. Every zero remainder at a prime is detected. It then uses the product of all shared primes to compute the exact gcd for each individual R; the input candidate product file is the only input required. Each interval product is discarded after its block. No full interval primorial is used by this checker. Its reverse-window run is in progress.
 
+`TailProductBound.lean` proves the integral successor-product inequality, the resulting numerator cap and the `8C` product congruence using the Lean standard library. It compiled with Lean 4.33.1 with warnings treated as errors and passed the separate `leanchecker` kernel executable. These formal checks address the symbolic bounds. The finite enumerations are established by the programs and transcripts above. To repeat, compile the file with `lean -DwarningAsError=true -o TailProductBound.olean TailProductBound.lean`, then run `LEAN_PATH=. leanchecker TailProductBound` with the matching Lean binary directory on `PATH`.
+
 ## Run
 
 Use 64-bit GNU C++17 with GMP and Python with SymPy. The original product and gcd files can be reproduced from the parent certificate. Keep C++ assertions enabled.
