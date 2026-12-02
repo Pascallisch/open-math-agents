@@ -104,7 +104,7 @@ def fang(n, e):
     return n < 10**21 or (n < 10**28 and e < 10**14)
 
 
-def terminal_check(b, m, s, low, hi, Q, nmax, emax, stats):
+def terminal_check(b, m, s, low, hi, Q, nmax, emax, stats, eligible_excess=None):
     """Certify all incompletely resolved final pairs or singleton primes."""
     if fang(nmax, emax):
         return
@@ -124,7 +124,7 @@ def terminal_check(b, m, s, low, hi, Q, nmax, emax, stats):
     D = 2 * m - s
     G = gcd(s, D)
     for e in range(G, L, G):
-        if hits >> e & 1:
+        if hits >> e & 1 or (eligible_excess is not None and not eligible_excess(e)):
             continue
         stats["small-excess tests"] += 1
         if low is None:

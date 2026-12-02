@@ -4,6 +4,8 @@ Every odd weird number with Ω(n) = 10 must be divisible by 3 × 5 × 7 × 11, c
 
 All four primes occur exactly once. The factor 1155 has divisor sum 2304. For each prime divisor p of 1155, the proper divisor 1155p would already be abundant if p repeated. With ten factors, every proper divisor must be deficient by the nine-factor exclusion. Thus the other six primes are new to 1155. For any of them, deficiency of 1155p gives 2304(p+1) < 2310p, hence p > 384. The first eligible prime is 389. A separate calculation also gives excess at least 3462. [Reproducible excess check](small-excess.md)
 
+A subsequent computation shows that the six larger primes must also be distinct. The squarefree case remains open. [Ten-factor squarefree certificate](ten-squarefree.md)
+
 Run from this directory using Python 3.9 or newer with assertions enabled. The first program enumerates prime factors one at a time. The second enumerates complete prime-power blocks. Both permit arbitrary repetitions. They skip the specified prime in their prefix traversals. The final one- and two-prime bounds may include extra candidates containing the omitted prime, which enlarges the set checked.
 
     python3 -B -I check_nine.py --factors 10 --omit-prime 7

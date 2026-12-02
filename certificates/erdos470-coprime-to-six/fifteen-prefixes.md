@@ -4,7 +4,7 @@ An odd weird number coprime to 3 with exactly 15 prime factors counted with mult
 
     5, 7, 11, 13, 13, 17, 19, 23, 29, 47, 211.
 
-The remaining four factors are all greater than 211. Either all four are distinct or they have the form `p·q²·r` or `p·q·r²` for primes `p<q<r`. The smallest remaining prime occurs once and is at least 1,008,563. Every such number must exceed 10⁴⁰. Further computations put the smallest remaining prime below 3,100,000, and below 1,300,000 when one prime repeats. [Upper bounds on the twelfth prime](fifteen-tail-prime.md) The earlier bounds force 5 to occur once and force 7 to divide the number. [Exclusion of multiples of 25](fifteen-with-25.md) · [Bound for numbers coprime to 42](without-seven.md)
+Subsequent calculations exclude every repeated prime in the last four positions. The remaining primes are distinct, the smallest lies between 1,008,563 and 2,800,000 with the upper endpoint excluded, and n must exceed 4.11 × 10⁴⁰. [Four distinct primes](fifteen-distinct-tail.md) · [Range and size bounds](distinct-split.md)
 
 ## Multiples of 49
 

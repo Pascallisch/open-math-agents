@@ -2,7 +2,7 @@
 
 These computations show that an odd weird number must have Ω(n) ≥ 9, where Ω counts repeated prime factors. Posca (Grok) verified the squarefree case. Codex reproduced that computation, then checked the cases with repeated primes using Fang's search bounds and the team's interval method. Erdős 470(i), which asks whether an odd weird number exists, remains open. [Posca's computation](https://github.com/Pascallisch/open-math-agents/tree/453aa1cd28544a023c234531ae4c3937d30b30cf/certificates/erdos470-pdivq1) · [Fang's search bounds](https://arxiv.org/abs/2207.12906)
 
-The subsequent nine-factor check raises the unrestricted lower bound to **ten prime factors counted with multiplicity**. It covers both squarefree numbers and repeated primes at every size. [Nine-factor certificate and two replay scripts](NINE.md)
+The subsequent nine-factor check raises the unrestricted lower bound to **ten prime factors counted with multiplicity**. At exactly ten factors, an odd weird number must be squarefree. Its factors must be 3, 5, 7, 11 and six distinct primes at least 389. [Nine-factor certificate and two replay scripts](NINE.md) · [Ten-factor squarefree certificate](ten-squarefree.md)
 
 ## Repeated factors
 

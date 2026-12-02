@@ -2,6 +2,8 @@
 
 For an odd weird number coprime to 3 with fifteen factors, let p be the twelfth prime factor in sorted order. If the four remaining factors are distinct, 1,008,563 ≤ p < 3,100,000. If one repeats, 1,008,563 ≤ p < 1,300,000. These restrictions build on the [eleven fixed factors and the excess-10 reduction](fifteen-prefixes.md).
 
+The later checks [exclude both repeated-prime patterns](fifteen-distinct-tail.md) and [lower the distinct-prime cutoff to 2,800,000](distinct-split.md).
+
 ## Four distinct primes
 
 For the fixed core `M=139013220150805` with `S=σ(M)=278026164633600`, write `n=Mpqrs`, where `p<q<r<s` are four new primes, and put `T=qrs`, `m=Mp`, `W=S(p+1)`. An excess of 10 requires
