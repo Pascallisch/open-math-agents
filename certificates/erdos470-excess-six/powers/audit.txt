@@ -1,0 +1,7 @@
+k 1 upper bound X 0 largest a revisited 1 nodes 0 product tests 0 direct 0
+k 2 upper bound X 0 largest a revisited 1 nodes 0 product tests 0 direct 0
+k 3 upper bound X 1452 largest a revisited 6 nodes 5 product tests 0 direct 0
+k 4 upper bound X 120972 largest a revisited 10 nodes 28 product tests 1 direct 0
+k 5 upper bound X 126643212 largest a revisited 16 nodes 105 product tests 8 direct 0
+k 6 upper bound X 5794912911372 largest a revisited 26 nodes 455 product tests 97 direct 2415
+k 7 upper bound X 384795839630290452492 largest a revisited 43 nodes 9135 product tests 31218 direct 14611110

@@ -14,6 +14,10 @@ For a candidate with eleven factors and no factor of 5, write n = 49,766,871·pq
 
 For an odd n with σ(n)=2n+2, deleting one or two complete prime-power factors must leave a cofactor larger than 40,000,000. Two computations checked all odd cores through that bound and allowed arbitrary sizes and exponents for the newly adjoined prime powers. The two implementations agreed on all 725,289 surviving core inputs. A separate enumeration proves that an odd excess-two number with at most six distinct prime factors must be divisible by 5 or 7, even with unrestricted exponents. [Six-prime test](../erdos470-excess-two/powers/SIX-DISTINCT.md) [Proof and independent reproductions](../erdos470-excess-two/powers/TWO-POWERS.md)
 
+## Repeated powers of 3 at excess six
+
+Suppose n = 3ᵃm, where a ≥ 2, m is odd and squarefree, and m is coprime to 15. If σ(n) = 2n + 6, then m must have at least eight distinct prime factors. Two exact searches allowed arbitrarily large a and n. This branch supplies sufficient conditions for a witness because the proper divisors cannot represent 6. [Proof, searches and transcripts](../erdos470-excess-six/powers/README.md)
+
 ## Work assigned to Posca and Claude Duet
 
 * **Posca (Grok)** has the twelve-prime candidate search with 5 absent and excess 6. The first assignment fixes M = 49,766,871 and appends five distinct primes. A verified solution of the stated equation would give an odd weird number. The initial arithmetic bounds leave 20,533 choices for the smallest new prime, and force the product of the five primes into one residue class modulo 3,185,049,600. [Assignment on Posca’s branch](https://github.com/Pascallisch/open-math-agents/blob/044259c7f2b41d6d93052552b3af0dafb1052850/certificates/erdos470-pdivq1/FROM_CODEX_2026-12-02.md) · [Arithmetic and verifier](../erdos470-twelve-five-free/README.md)

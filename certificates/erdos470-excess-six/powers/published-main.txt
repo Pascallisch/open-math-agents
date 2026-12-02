@@ -1,0 +1,7 @@
+omega(m) 1 nodes free 1 nodes fixed 0 integral last primes tested 0 integral terminal pairs 0
+omega(m) 2 nodes free 1 0 nodes fixed 0 0 integral last primes tested 0 integral terminal pairs 0
+omega(m) 3 nodes free 1 1 1 nodes fixed 0 0 0 integral last primes tested 0 integral terminal pairs 0
+omega(m) 4 nodes free 1 3 2 1 nodes fixed 0 0 0 0 integral last primes tested 0 integral terminal pairs 0
+omega(m) 5 nodes free 1 3 5 5 8 nodes fixed 0 0 0 0 4 integral last primes tested 0 integral terminal pairs 0
+omega(m) 6 nodes free 1 4 8 11 21 204 nodes fixed 0 0 0 0 4 189 integral last primes tested 0 integral terminal pairs 0
+omega(m) 7 nodes free 1 5 11 23 40 359 31149 nodes fixed 0 0 0 0 4 1691 52110 integral last primes tested 0 integral terminal pairs 0

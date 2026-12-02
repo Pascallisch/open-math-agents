@@ -1,0 +1,13 @@
+(1, 7, 8) X cap 17183450726412 primary free/fixed nodes 43 independent fixed nodes 260
+(133, 19, 6) X cap 4646249596403712012 primary free/fixed nodes 5881 independent fixed nodes 3100
+(161, 23, 6) X cap 20006421135372 primary free/fixed nodes 19 independent fixed nodes 86
+(203, 29, 6) X cap 6077369548812 primary free/fixed nodes 10 independent fixed nodes 52
+(217, 31, 6) X cap 0 primary free/fixed nodes 8 independent fixed nodes 0
+(259, 37, 6) X cap 0 primary free/fixed nodes 3 independent fixed nodes 0
+(301, 43, 6) X cap 0 primary free/fixed nodes 1 independent fixed nodes 0
+(2849, 37, 5) X cap 32135217167990796 primary free/fixed nodes 740 independent fixed nodes 838
+(4697, 61, 5) X cap 1146513346068492 primary free/fixed nodes 26 independent fixed nodes 44
+(5159, 67, 5) X cap 0 primary free/fixed nodes 5 independent fixed nodes 0
+(5621, 73, 5) X cap 0 primary free/fixed nodes 2 independent fixed nodes 0
+(6083, 79, 5) X cap 0 primary free/fixed nodes 1 independent fixed nodes 0
+Eight cofactor primes force the first three to be 7,11,19 or 7,11,31.
