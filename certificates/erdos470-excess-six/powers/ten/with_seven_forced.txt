@@ -4,3 +4,6 @@ sum nodes 7975472 terminal counts {'direct': 272540, 'sums': 276009, 'factorizat
 prefix (7, 11, 19, 229) X cap 1944752116683268481260451163723693633110016012 largest a revisited 94 compatible exponents 61
 product nodes 887914 terminal counts {'direct': 0, 'products': 1} integral completions 0
 sum nodes 594919 terminal counts {'direct': 0, 'sums': 3} integral completions 0
+prefix (7, 11, 19, 211) X cap 654541682031803585323427294523162471890167028121612 largest a revisited 106 compatible exponents 70
+product nodes 2646326 terminal counts {'direct': 543, 'products': 393} integral completions 0
+sum nodes 2053250 terminal counts {'direct': 636, 'sums': 652} integral completions 0
