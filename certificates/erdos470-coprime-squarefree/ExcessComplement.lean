@@ -55,4 +55,39 @@ theorem excess_two_obstruction {pool : List Nat} {n : Nat} (htotal : pool.sum = 
   exact odd_nodup_sum_ne_two (List.Nodup.sublist hs hnd) (fun x hx => hodd x (hs.subset hx)) hsum
 
 #print axioms excess_two_obstruction
+
+/-- Distinct entries at most six that can only be one or three cannot sum to six. -/
+theorem nodup_sum_ne_six {s : List Nat} (hnd : s.Nodup)
+    (hsmall : ∀ x ∈ s, x ≤ 6 → x = 1 ∨ x = 3) : s.sum ≠ 6 := by
+  intro hsum
+  match s with
+  | [] => simp at hsum
+  | [a] =>
+    simp at hsum
+    have := hsmall a (by simp) (by omega)
+    omega
+  | [a, b] =>
+    simp at hsum
+    have := hsmall a (by simp) (by omega)
+    have := hsmall b (by simp) (by omega)
+    simp at hnd
+    omega
+  | a :: b :: c :: t =>
+    simp only [List.sum_cons] at hsum
+    have := hsmall a (by simp) (by omega)
+    have := hsmall b (by simp) (by omega)
+    have := hsmall c (by simp) (by omega)
+    simp only [List.nodup_cons, List.mem_cons, not_or] at hnd
+    omega
+
+/-- At excess six, distinct proper divisors with only one and three possible below seven cannot represent n. -/
+theorem excess_six_obstruction {pool : List Nat} {n : Nat} (htotal : pool.sum = n + 6)
+    (hnd : pool.Nodup) (hsmall : ∀ x ∈ pool, x ≤ 6 → x = 1 ∨ x = 3) :
+    ¬ ∃ s : List Nat, s.Sublist pool ∧ s.sum = n := by
+  intro hn
+  obtain ⟨s, hs, hsum⟩ := (target_iff_excess htotal).mp hn
+  exact nodup_sum_ne_six (List.Nodup.sublist hs hnd) (fun x hx => hsmall x (hs.subset hx)) hsum
+
+#print axioms excess_six_obstruction
+
 end Erdos470Scout
