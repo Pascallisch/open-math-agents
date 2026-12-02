@@ -41,6 +41,7 @@ def check(rows):
             assert (deficit*v-b)*(deficit*w-b) == constant
             counts['integer pairs'] += 1
             print('integer pair', u, v, w, flush=True)
+    assert counts['u'] == 18_605, 'Incomplete fourth-prime stream'
     print('trial primes', 1000, 'counts', dict(counts), 'sha256 complete u list', completed.hexdigest())
 
 
