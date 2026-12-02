@@ -1,0 +1,2 @@
+19-factor tail excluded by exact residue
+quadratic residue set counts [7398, 1844, 15, 0]

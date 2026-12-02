@@ -1,0 +1,4 @@
+width 61 max prime 2179 positive common exponent 1 forced primes 42 small excess alternatives [2]
+smallest possible tail residue 5641685829580805963902878662368836336371325615523702398262614299836014589033007079215985100933 upper bound 2672313309428143884452348270873724781778540279589354795788829019
+width 38 max prime 1109 positive common exponent 81 forced primes 26 small excess alternatives [2]
+38-prime support filters {'abundancy': 7398, 'mod 8': 1844, 'fixed characters': 15}

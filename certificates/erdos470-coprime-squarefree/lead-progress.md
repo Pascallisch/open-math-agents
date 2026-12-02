@@ -62,6 +62,8 @@ For n=5ᵃm with a≥2 and m squarefree and coprime to 15, a solution of the sam
 
 When n is squarefree and coprime to 30 and to its own divisor sum, even abundance requires at least 61 distinct primes. The least abundant member has 143 digits. Using the exact excess-ten equation gives the stronger bound n>10¹⁶⁵. [Exact search](../erdos470-excess-ten/coprime-thirty/EXACT-TEN.md) If all prime exponents are odd, the minimum falls to 38 distinct primes. These necessary conditions apply to the corresponding odd weird candidates of excess ten since gcd(n,σ(n)) then equals 1. [Exact minima, examples and two verifiers](../erdos470-excess-ten/coprime-thirty/README.md)
 
+For odd n coprime to both 30 and σ(n), weirdness itself now requires at least **62 distinct primes** if n is squarefree and **39 distinct primes** if every prime exponent is odd. These bounds have no size cutoff. The latter family also contains no weird n up to 10¹⁰⁰. [Divisor-subset argument and two independent support counts](../erdos470-excess-ten/coprime-thirty/independent/boundary-count/README.md) · [Independent searches through 10¹⁰⁰](../erdos470-excess-ten/coprime-thirty/independent/odd-weird-range/README.md)
+
 For a mixed excess-ten candidate n=3·25ᵃm, where a≥1 and m is squarefree and coprime to 105, m must have at least ten prime factors. At exactly ten, the first three must be 13,19,31 or 13,19,43, with no size bound on n. The searches are continuing on those two branches. [Mixed-prime arithmetic, proofs and replays](../erdos470-excess-ten/mixed-three-five/README.md)
 
 ## Work assigned to Posca and Claude Duet
