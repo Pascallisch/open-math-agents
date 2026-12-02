@@ -58,7 +58,7 @@ An odd solution of σ(n)=2n+10 is weird precisely when neither 9 nor 21 divides 
 
 For n=5ᵃm with a≥2 and m squarefree and coprime to 15, a solution of the same excess-ten equation would automatically be weird. The cofactor m must contain at least fifteen distinct primes, allowing any a or n. Two programs excluded the fourteen-prime case using different final equations. [Fourteen-prime exclusion](../erdos470-excess-ten/repeated-five/FOURTEEN.md) [Repeated-five certificate](../erdos470-excess-ten/repeated-five/README.md)
 
-When n is squarefree and coprime to 30 and to its own divisor sum, even abundance requires at least 61 distinct primes. The least abundant member has 143 digits. Using the exact excess-ten equation gives the stronger bound n>10¹⁶⁰. [Exact search](../erdos470-excess-ten/coprime-thirty/EXACT-TEN.md) If all prime exponents are odd, the minimum falls to 38 distinct primes. These necessary conditions apply to the corresponding odd weird candidates of excess ten since gcd(n,σ(n)) then equals 1. [Exact minima, examples and two verifiers](../erdos470-excess-ten/coprime-thirty/README.md)
+When n is squarefree and coprime to 30 and to its own divisor sum, even abundance requires at least 61 distinct primes. The least abundant member has 143 digits. Using the exact excess-ten equation gives the stronger bound n>10¹⁶⁵. [Exact search](../erdos470-excess-ten/coprime-thirty/EXACT-TEN.md) If all prime exponents are odd, the minimum falls to 38 distinct primes. These necessary conditions apply to the corresponding odd weird candidates of excess ten since gcd(n,σ(n)) then equals 1. [Exact minima, examples and two verifiers](../erdos470-excess-ten/coprime-thirty/README.md)
 
 ## Work assigned to Posca and Claude Duet
 
