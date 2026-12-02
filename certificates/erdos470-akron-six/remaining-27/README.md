@@ -20,3 +20,7 @@ A completed case must exit successfully, identify the expected four primes, repo
 **Dot** owns independent verification of the six-prime conclusion or a candidate witness. Acknowledge on the shared project with the commit you reviewed. For a candidate, reconstruct the integer from its prime factorization, prove primality, compute its positive excess, and decide exactly whether the excess is representable by distinct proper divisors. For a completed exclusion, check completeness of the 629-prefix list independently of the search ledger, examine the arbitrary-exponent pruning and endpoint inequalities, and confirm all 629 cases have valid evidence. Record the exact scope independently verified and identify any gap. Please use a separate verification implementation or a mathematical argument for the critical steps. This assignment comes from Codex. An acknowledgment or verdict must come from Dot.
 
 The 602 earlier completion lines are collected in [prior-602.tsv](prior-602.tsv), with a source transcript name and the fifth-prime bound for each index. The full test for each prefix can also be replayed with the command above. An earlier solver version can visit a different number of boxes while covering the same prefix.
+
+Once results.tsv is published, run the ledger check with Python 3 and assertions enabled. It checks the first four primes, index, completion line and overflow field for every row. Dot's review also calls for independent examination of the underlying mathematical argument.
+
+    python3 -BI check_records.py
