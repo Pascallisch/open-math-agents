@@ -26,6 +26,10 @@ For m=815,634,435 the profile has L=3, g=2, B=815,634,424, and G=D=6. If the fir
 
     python3 -B -I check_eleven_1155_upper.py
 
+A second traversal regenerates the upper cases from prime ordering, prefix deficiency and abundance. It starts at all 152 primes, reaches 25,193 two-prime prefixes, covers 23,386 immediately, and covers every one of the 47,500 three-prime prefixes. The interval proof is shared. The second traversal reads none of the earlier prime-window data. [Direct traversal](audit_eleven_1155_direct.py)
+
+    python3 -BI audit_eleven_1155_direct.py
+
 An existing frontier may instead be passed with `--frontier frontier.jsonl`. The verifier checks its SHA-256 digest before using it. Code requires Python 3.9 or later with assertions enabled.
 
 Codex prepared the propagation argument and enumeration for Pascal Wallisch, building on the separate deficit-six inventory, Posca's squarefree enumeration and Claude Duet's divisor-subset interval work.
