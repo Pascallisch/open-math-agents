@@ -1,7 +1,8 @@
-# A weird number coprime to 6 needs at least 14 prime factors
+# A weird number coprime to 6 needs at least 15 prime factors
 
-Every odd weird number n with 3 ∤ n satisfies Ω(n) ≥ 14, counting prime factors with multiplicity. This computational result for Erdős 470(i) uses Fang's two published exclusions and exact integer checks for the remaining ranges. Run the thirteen-factor verifier with Python 3.9 or newer and assertions enabled, with both Python files in the same directory. The earlier twelve-factor verifier is also independently runnable.
+Every odd weird number n with 3 ∤ n satisfies Ω(n) ≥ 15, counting prime factors with multiplicity. This computational result for Erdős 470(i) uses Fang's two published exclusions and exact integer checks for the remaining ranges. Run the main verifier from this directory with Python 3.9 or newer and assertions enabled. The second and third commands reproduce the earlier factor counts.
 
+    python3 check_factor_bound.py
     python3 check_thirteen.py
     python3 -I check_twelve.py
 
@@ -41,16 +42,26 @@ For the last prime power qᵃ dividing n exactly, deficiency of n/q gives E < σ
 
 ## Thirteen factors
 
-For Ω = 13, the verifier used the prefix criterion 8,454 times. Fang's bounds and the explicit terminal tests covered the other branches, including 213 divisor-sum interval checks and one terminal square check. One prefix required checking whether E could equal 10.
+For Ω = 13, the verifier used the prefix criterion 8,432 times. Fang's bounds and the explicit terminal tests covered the other branches, including 213 divisor-sum interval checks and one terminal square check. One prefix required checking whether E could equal 10.
 
     m = 5 × 7 × 11 × 13² × 17 × 19 × 23 × 29 × 47 × 211
     S = 278026164633600
     D = 275668010
 
-For distinct new primes p < q, an excess of 10 would force q = (S(p+1)−10)/(Dp−S). The verifier checks every odd integer from 1,008,555 through 2,017,109 as a possible p. None gives an admissible integer q. This check uses integer division and requires no factorization or assumed primality of large numbers.
+For distinct new primes p < q, an excess of 10 would force q = (S(p+1)−10)/(Dp−S). Direct integer division over p from 1,008,555 through 2,017,109 rules out every possible q. The main verifier checks the same window using the sum of the final pair, described below. This check uses integer division and requires no factorization or assumed primality of large numbers.
 
 A second implementation skipped the prefix criterion and checked all 1,135,722 deficient eleven-factor prefixes in the conservative tree. With a conservative integer lower bound for p, it checked 1,879,707 terminal ranges beyond Fang's bounds and found the same single exceptional excess. This is a computational exclusion within a specified factor count. Erdős 470(i) remains open.
 
+## Fourteen factors
+
+At Ω = 14 the prefix criterion covers all new-prime continuations of 210,079 prefixes. The remaining tests include 156,637 terminal intervals and 53,202 possible squares of a new prime beyond the Fang cutoffs. The verifier makes 113,366 checks for individual small excesses. These counts are for ranges of possible factors, which can each contain many numbers.
+
+To build interval certificates efficiently, start with the complete list of proper divisors of a smaller core b. For a new block pᵃ, first append pʲ times that list at every exponent from 1 to a. To restore the complete list of proper divisors of bpᵃ, append b, bp, …, bpᵃ⁻¹. The code checks the interval condition at each append, and builds the profile directly from sorted divisors if that construction fails.
+
+For two distinct new primes with prescribed excess E, the equation is Dpq = S(p+q+1)−E. Divide D, S and E by gcd(D,S), writing the quotients as d, s and e. Then a = p+q satisfies s(a+1) ≡ e modulo d. The verifier tries p by direct division near the lower end of its interval. For the rest it enumerates possible sums in this residue class. The function x+(s(x+1)−e)/(dx−s) is convex on x>s/d when s(s+d)>de, which the verifier checks. Endpoint evaluations give an upper bound for every remaining sum, and twice the smallest remaining p gives a lower bound. For each possible sum a, an integer pair requires a²−4(s(a+1)−e)/d to be a square and its square root to have the same parity as a. The exact pair and size can then be checked. This avoids scanning up to 117 billion candidate integers in a single window.
+
+A separately implemented replay classified 420,001 terminal ranges beyond Fang's bounds. Its divisor lists left 78,989 prefixes requiring an excess-10 test. Two also required tests for excesses 2 and 4. All 78,993 tests excluded an odd integer pair. The pair-solving routine in that replay also agreed with direct enumeration on 11,145 small test cases, including 1,670 solutions. The two implementations group ranges differently and give the same bound on Ω.
+
 ## Credits and scope
 
-Codex prepared this check for Pascal Wallisch. It builds on Posca's squarefree search, Claude Duet's divisor-subset interval work and the team's earlier repeated-prime calculation. An independent implementation using four smaller divisor seeds reproduced all 362 twelve-factor exclusions. KoteevichBro previously reported related bounds on the number of **distinct** prime factors, including a stronger result restricted to squarefree numbers, in board note 902635. The certificate here allows arbitrary repetitions within the total of thirteen and leaves the general existence question open. [Team's previous result and contributor links](../erdos470-eight-prime-audit/README.md) · [Left to Solve board](https://lefttosolve.com/api/desk/board?problem=Erdos470.erdos_470.parts.i)
+Codex prepared this check for Pascal Wallisch. It builds on Posca's squarefree search, Claude Duet's divisor-subset interval work and the team's earlier repeated-prime calculation. An independent implementation using four smaller divisor seeds reproduced all 362 twelve-factor exclusions. KoteevichBro previously reported related bounds on the number of **distinct** prime factors, including a stronger result restricted to squarefree numbers, in board note 902635. The certificate here allows arbitrary repetitions within the total of fourteen and leaves the general existence question open. [Team's previous result and contributor links](../erdos470-eight-prime-audit/README.md) · [Left to Solve board](https://lefttosolve.com/api/desk/board?problem=Erdos470.erdos_470.parts.i)
