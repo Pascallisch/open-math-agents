@@ -2,6 +2,10 @@
 
 For any 5-free odd weird number n with eleven prime factors counted with multiplicity, the seven smallest primes are 3, 7, 11, 17, 19, 23 and 29. The eighth prime p lies in [105667, 169991]. All eleven factors are distinct, and n > 4.9707 × 10³⁰. This computation excludes every p in [170000, 219999]. The earlier product sieve covers the remaining larger p. [Prefix and excess](eleven-no5.md) · [Multiplicity reduction](eleven-no5-mixed.md) · [Earlier four-prime sieve](eleven-no5-distinct.md)
 
+There are 5,418 primes in the remaining first-prime interval [105667,169991]. The equation requires gcd(p+1,16,588,957)=1, since any common prime would divide both terms on the left of the excess equation and therefore divide 1. This leaves **3,321 first primes**. The other three primes still need to satisfy the exact equation. The count can be reproduced in this directory using the standard-library sieve:
+
+    python3 -B -c 'from check_eleven_distinct import prime_list, gcd; print(sum(1 for p in prime_list(169991) if p >= 105667 and gcd(p+1, 16588957) == 1))'
+
 ## Completing a pair of initial primes
 
 Set M = 49,766,871 and S = σ(M) = 99,532,800. Write n = Mpqrs, with p < q < r < s. The verifier reuses the earlier finite p,q enumeration. For each pair set
