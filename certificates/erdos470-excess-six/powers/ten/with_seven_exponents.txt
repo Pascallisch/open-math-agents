@@ -1,0 +1,9 @@
+prefix (7, 11) prescribed compatible exponents [2]
+product nodes 354210 terminal counts {'factorizations': 10, 'divisors': 132, 'direct': 232082, 'products': 130486} integral completions 0
+sum nodes 335861 terminal counts {'factorizations': 24, 'divisors': 390, 'direct': 155805, 'sums': 159707} integral completions 0
+prefix (7, 19, 29) prescribed compatible exponents [2]
+product nodes 32 terminal counts {'direct': 0, 'products': 0} integral completions 0
+sum nodes 11 terminal counts {} integral completions 0
+prefix (7, 11, 19, 61) prescribed compatible exponents [2, 3]
+product nodes 3868977 terminal counts {'direct': 2935618, 'products': 1621724, 'factorizations': 141, 'divisors': 2774} integral completions 0
+sum nodes 3679863 terminal counts {'direct': 2169828, 'sums': 2197292, 'factorizations': 266, 'divisors': 5272} integral completions 0

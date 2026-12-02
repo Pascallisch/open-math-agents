@@ -1,0 +1,9 @@
+Multiplicity 6: 95 prime intervals
+Multiplicity 7: 2382 prime intervals
+Multiplicity 8: 6308 prime intervals
+Multiplicity 9: 16193 prime intervals
+Multiplicity 10: 76085 prime intervals
+Multiplicity 11: 158989 prime intervals
+Multiplicity 12: 234941 prime intervals
+Total prime intervals 494993
+Largest fifth and sixth primes 160829 8590948529

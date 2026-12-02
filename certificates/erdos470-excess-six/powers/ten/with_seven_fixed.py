@@ -11,15 +11,20 @@ from focus19 import cap
 from four import roots
 from four_verify import tail
 
-def check(prefix):
+def check(prefix,prescribed=None):
     m=prod(prefix);s=prod(p+1 for p in prefix);last=prefix[-1];left=10-len(prefix)
     assert s%6==0 and s%9!=0 and sum(p%3==2 for p in prefix)==1
-    maximum=cap(m,s,last,left)
-    exponents=[];X=9;a=2
-    while X<=maximum:
-        if gcd(m,(3*X-1)//2*s)==1:exponents.append(a)
-        X*=3;a+=1
-    print('prefix',prefix,'X cap',maximum,'largest a revisited',a-1,'compatible exponents',len(exponents),flush=True)
+    exponents=[]
+    if prescribed is None:
+        maximum=cap(m,s,last,left)
+        X=9;a=2
+        while X<=maximum:
+            if gcd(m,(3*X-1)//2*s)==1:exponents.append(a)
+            X*=3;a+=1
+        print('prefix',prefix,'X cap',maximum,'largest a revisited',a-1,'compatible exponents',len(exponents),flush=True)
+    else:
+        exponents=[a for a in prescribed if gcd(m,(3**(a+1)-1)//2*s)==1]
+        print('prefix',prefix,'prescribed compatible exponents',exponents,flush=True)
     first=Counter();second=Counter();products=Counter();sums=Counter()
     def product_pairs(sig,deficit,lower,upper,excess):
         assert excess==6 and sig%6==0 and (sig+deficit)%6==0

@@ -1,0 +1,1 @@
+seed (23761, 1327561, 728549539) penultimate deficits through 1000 counts {'factorizations': 44, 'divisors': 1284}

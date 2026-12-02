@@ -1,0 +1,9 @@
+prefix (7, 11, 31, 103) X cap 1164177299903234202753710808598659175809036 largest a revisited 88 compatible exponents 56
+product nodes 35736 terminal counts {'direct': 0, 'products': 0} integral completions 0
+sum nodes 20552 terminal counts {'direct': 0, 'sums': 0} integral completions 0
+prefix (7, 11, 31, 79) X cap 665838533576007988942891849903793784629451816972 largest a revisited 100 compatible exponents 66
+product nodes 327087 terminal counts {'direct': 3, 'products': 4} integral completions 0
+sum nodes 263670 terminal counts {'direct': 5, 'sums': 5} integral completions 0
+prefix (7, 11, 37) X cap 380952833910400110607743431940010170660270608302092 largest a revisited 106 compatible exponents 70
+product nodes 4818495 terminal counts {'direct': 29215, 'products': 16291, 'factorizations': 2, 'divisors': 20} integral completions 0
+sum nodes 4414009 terminal counts {'direct': 25492, 'sums': 26048, 'factorizations': 3, 'divisors': 28} integral completions 0

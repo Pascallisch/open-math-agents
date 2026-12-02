@@ -35,6 +35,8 @@ For each u beyond the pole, let a′=au, b′=b(u+1) and x=a′−b′=Du−b. F
 
 The extension check allows every eligible prime u with 0<x≤10¹¹ and every second deficit j=xv−b′ with 0<j≤10¹³. The ordering v<w bounds j below the square root of the right side. The residue of j is determined modulo 6x by v≡1 modulo 6. Exact division recovers w whenever j divides the right side. There are 1,885 eligible u and 227,364 divisor values to check in this rectangle. None gives an ordered completion. A larger search covers x≤10¹² and j≤10¹⁶, with 18,605 prime choices and 298,380,366 exact divisibility tests. No j divides its hyperbola constant in that rectangle.
 
+One further test places no upper bound on u. Fix the penultimate deficit j=a uv−b(u+1)(v+1), so j≡1 modulo 6. In a full completion, a uv and b(u+1)(v+1) both equal 1 modulo j. Consequently j is coprime to ab, and (ab+b−a)²−4ab² must be a square modulo j, since it is congruent to (ab)²(u−v)². Excluding negative Jacobi symbols leaves 44 values of j≤1,000, including j=1. The identity (Du−b)(Dv−b)=ab+Dj gives 1,284 divisors across their certified factorizations. None yields an ordered pair u,v in the requisite residue classes. This covers every positive penultimate deficit through 1,000 for the fixed triple, however large the final three primes are.
+
 The complementary upper band for the smallest new prime is also finite. The strict envelope A(p+1)⁶>Bp⁶ gives p≤140,057. A separate computation exhausts all completions for the 59 admissible first primes p≥138,000. Two terminal methods agree on the 1,919,478 prefixes of four new primes, with zero ordered completions. The last two primes have no arbitrary size bound in this computation.
 
 Run from this directory with Python 3.9 or later. The exact replay of the minimizing triple uses the standard library. The other commands use python-flint for primality or terminal factors.
@@ -42,6 +44,7 @@ Run from this directory with Python 3.9 or later. The exact replay of the minimi
     python -B with_seven_find_seed.py
     python -B -I with_seven_seed.py
     python -B with_seven_extend.py
+    python -B with_seven_small_deficit.py
     python -B with_seven_six_tail.py
     g++ -O3 -std=c++17 with_seven_extend.cpp -lgmpxx -lgmp -o /tmp/erdos470-extend
     python -B with_seven_extend.py --rows | /tmp/erdos470-extend

@@ -1,0 +1,39 @@
+prefix (7, 19, 29) prescribed compatible exponents [3]
+product nodes 1093 terminal counts {'direct': 7, 'products': 2} integral completions 0
+sum nodes 892 terminal counts {'direct': 6, 'sums': 7} integral completions 0
+prefix (7, 11, 19, 229) prescribed compatible exponents [3]
+product nodes 1 terminal counts {} integral completions 0
+sum nodes 1 terminal counts {} integral completions 0
+prefix (7, 11, 19, 211) prescribed compatible exponents [3]
+product nodes 2 terminal counts {} integral completions 0
+sum nodes 1 terminal counts {} integral completions 0
+prefix (7, 11, 19, 199) prescribed compatible exponents [3]
+product nodes 9 terminal counts {'direct': 0, 'products': 0} integral completions 0
+sum nodes 1 terminal counts {} integral completions 0
+prefix (7, 11, 19, 193) prescribed compatible exponents [3]
+product nodes 34 terminal counts {'direct': 0, 'products': 0} integral completions 0
+sum nodes 7 terminal counts {} integral completions 0
+prefix (7, 11, 19, 163) prescribed compatible exponents [3]
+product nodes 151 terminal counts {'direct': 0, 'products': 0} integral completions 0
+sum nodes 36 terminal counts {'direct': 0, 'sums': 0} integral completions 0
+prefix (7, 11, 19, 157) prescribed compatible exponents [3]
+product nodes 325 terminal counts {'direct': 0, 'products': 0} integral completions 0
+sum nodes 148 terminal counts {'direct': 0, 'sums': 0} integral completions 0
+prefix (7, 11, 19, 127) prescribed compatible exponents [3]
+product nodes 1527 terminal counts {'direct': 0, 'products': 0} integral completions 0
+sum nodes 975 terminal counts {'direct': 0, 'sums': 0} integral completions 0
+prefix (7, 11, 19, 103) prescribed compatible exponents [3]
+product nodes 10777 terminal counts {'direct': 154, 'products': 69} integral completions 0
+sum nodes 8912 terminal counts {'direct': 139, 'sums': 137} integral completions 0
+prefix (7, 11, 19, 79) prescribed compatible exponents [3]
+product nodes 171954 terminal counts {'factorizations': 1, 'divisors': 8, 'direct': 30144, 'products': 14221} integral completions 0
+sum nodes 158957 terminal counts {'factorizations': 3, 'divisors': 24, 'direct': 18018, 'sums': 18278} integral completions 0
+prefix (7, 11, 31, 73) prescribed compatible exponents [3]
+product nodes 384 terminal counts {'direct': 0, 'products': 0} integral completions 0
+sum nodes 235 terminal counts {'direct': 0, 'sums': 0} integral completions 0
+prefix (7, 11, 31, 67) prescribed compatible exponents [3]
+product nodes 2205 terminal counts {'direct': 1, 'products': 1} integral completions 0
+sum nodes 1843 terminal counts {'direct': 2, 'sums': 1} integral completions 0
+prefix (7, 11, 31, 37) prescribed compatible exponents [3]
+product nodes 578112 terminal counts {'direct': 153310, 'products': 81513, 'factorizations': 2, 'divisors': 24} integral completions 0
+sum nodes 546068 terminal counts {'factorizations': 9, 'divisors': 90, 'direct': 107524, 'sums': 109617} integral completions 0

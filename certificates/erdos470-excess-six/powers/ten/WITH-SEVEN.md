@@ -3,7 +3,7 @@
 Let n=3ᵃm be odd, a≥2, with m squarefree, coprime to 15 and having ten prime factors. Assume σ(n)=2n+6 and 7 divides m. Then the cofactor begins with one of the following prefixes.
 
 * 7, 19, 29, 31.
-* 7, 11, followed by 19, 31 or 37.
+* 7, 11, followed by 19 or 31.
 
 Since 9 divides n, σ(n)≡6 modulo 9. Also σ(3ᵃ)≡4 modulo 9, so σ(m)≡6 modulo 9. Exactly one of the ten cofactor primes q is 2 modulo 3. The nine other factors p+1 each equal −1 modulo 3, so q+1≡3 modulo 9 and **q≡2 modulo 9**. The other nine primes equal 1 modulo 6. The identity X(3σ(m)−4m)=σ(m)+12, with X=3ᵃ, requires σ(m)/m>4/3. Also gcd(m,σ(m))=1.
 
@@ -34,3 +34,34 @@ The supplemental verifier uses the first-crossing exponent cap to select powers 
     python -B with_seven_fixed.py
 
 This supplemental command uses python-flint for terminal factorizations. The transcript is in with_seven_fixed.txt.
+
+## Exponent two is impossible
+
+Combining the without-7 certificate with the second-prime reduction leaves the prefixes (7,11) and (7,19,29). Fixing a=2 and running both terminal methods closes both. The product traversal visits 354,210 nodes for (7,11) and 32 for (7,19,29). The sum traversal visits 335,861 and 11 respectively. Both return zero ordered completions. Thus any ten-prime cofactor in this family requires a≥3. Together with the exclusion through nine cofactor primes, this gives **at least thirteen prime factors in n when counted with multiplicity**. Indeed a ten-prime cofactor contributes ten factors beside 3ᵃ with a≥3, and a cofactor with eleven or more already contributes eleven beside a≥2.
+
+For the fixed prefix (7,11,19,61), the 4/3 crossing gives X≤804. Coprimality with σ(3ᵃ) leaves a=2,3,6. Both searches also close a=3 here. In the combined run for exponents 2 and 3, the product method visits 3,868,977 nodes and the sum method visits 3,679,863. Every remaining candidate on this prefix consequently has a=6. Its resulting six-prime equation and an explicit deficient prefix are studied in [the six-prime search](WITH-SEVEN-SIX-TAIL.md).
+
+    python -B with_seven_exponents.py --global-only
+    python -B with_seven_exponents.py
+
+The first command replays the global a=2 result. The second includes the fixed-prefix a=3 computation. Both use python-flint for the terminal search.
+
+## Further exclusions at every exponent
+
+The third prime 37 after 7,11 is impossible. The first-crossing bound gives a≤106, and two independent fixed-exponent traversals find zero ordered completions. After 7,11,31 the fourth primes 79 and 103 also give zero completions. Combined with the fourth-prime reductions above, the only remaining fourth primes in this case are **37, 67 and 73**.
+
+| Cofactor prefix | Largest exponent tested | Product-method nodes | Sum-method nodes |
+| --- | ---: | ---: | ---: |
+| 7,11,37 | 106 | 4,818,495 | 4,414,009 |
+| 7,11,31,79 | 100 | 327,087 | 263,670 |
+| 7,11,31,103 | 88 | 35,736 | 20,552 |
+
+Only exponents compatible with gcd(m,σ(n))=1 enter the traversals. Each terminal search accepts every ordered pair of integers in the necessary residue class, including composite endpoints.
+
+    python -B with_seven_deeper.py
+
+## If the exponent is three
+
+Suppose a=3. The two traversals close (7,19,29) directly at this exponent. With third prime 31 after 7,11, all remaining fourth primes 37,67,73 give zero ordered completions. With third prime 19, the traversals close the remaining fourth primes from 79 upward. The fourth prime 61 requires a=6, as proved above. Consequently **the first four cofactor primes at a=3 must be 7,11,19,67 or 7,11,19,73**. In this last reduction a=3 is held fixed throughout.
+
+    python -B with_seven_exponents.py --third-exponent

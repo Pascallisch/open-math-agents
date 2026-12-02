@@ -1,0 +1,3 @@
+Recovered 61 final factors and 1830 exact two-factor products.
+160 variable-width nodes 15719
+160 fixed-width nodes 13397
