@@ -1,0 +1,386 @@
+[
+  {
+    "fixed": 7,
+    "exponent": 6,
+    "free_min": 66,
+    "prefixes": 2676,
+    "largest": 63276912,
+    "estimate": 907931730
+  },
+  {
+    "fixed": 7,
+    "exponent": 9,
+    "free_min": 66,
+    "prefixes": 2818,
+    "largest": 448063360,
+    "estimate": 1349825280
+  },
+  {
+    "fixed": 3,
+    "exponent": 10,
+    "free_min": 6,
+    "prefixes": 2352,
+    "largest": 102097254,
+    "estimate": 1430851150
+  },
+  {
+    "fixed": 3,
+    "exponent": 16,
+    "free_min": 6,
+    "prefixes": 2889,
+    "largest": 230759139,
+    "estimate": 2003123145
+  },
+  {
+    "fixed": 3,
+    "exponent": 12,
+    "free_min": 6,
+    "prefixes": 2810,
+    "largest": 638507543,
+    "estimate": 2903853790
+  },
+  {
+    "fixed": 7,
+    "exponent": 12,
+    "free_min": 66,
+    "prefixes": 2819,
+    "largest": 2141689181,
+    "estimate": 3099114281
+  },
+  {
+    "fixed": 7,
+    "exponent": 15,
+    "free_min": 66,
+    "prefixes": 2819,
+    "largest": 2165553710,
+    "estimate": 3123194131
+  },
+  {
+    "fixed": 7,
+    "exponent": 18,
+    "free_min": 66,
+    "prefixes": 2819,
+    "largest": 2165624063,
+    "estimate": 3123265113
+  },
+  {
+    "fixed": 7,
+    "exponent": 21,
+    "free_min": 66,
+    "prefixes": 2819,
+    "largest": 2165624269,
+    "estimate": 3123265321
+  },
+  {
+    "fixed": 7,
+    "exponent": 24,
+    "free_min": 66,
+    "prefixes": 2819,
+    "largest": 2165624269,
+    "estimate": 3123265321
+  },
+  {
+    "fixed": 7,
+    "exponent": 27,
+    "free_min": 66,
+    "prefixes": 2819,
+    "largest": 2165624269,
+    "estimate": 3123265321
+  },
+  {
+    "fixed": 7,
+    "exponent": 30,
+    "free_min": 66,
+    "prefixes": 2819,
+    "largest": 2165624269,
+    "estimate": 3123265321
+  },
+  {
+    "fixed": 7,
+    "exponent": 33,
+    "free_min": 66,
+    "prefixes": 2819,
+    "largest": 2165624269,
+    "estimate": 3123265321
+  },
+  {
+    "fixed": 7,
+    "exponent": 36,
+    "free_min": 66,
+    "prefixes": 2819,
+    "largest": 2165624269,
+    "estimate": 3123265321
+  },
+  {
+    "fixed": 3,
+    "exponent": 18,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 1121131012,
+    "estimate": 3140369747
+  },
+  {
+    "fixed": 3,
+    "exponent": 19,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 1652457686,
+    "estimate": 3702094922
+  },
+  {
+    "fixed": 3,
+    "exponent": 21,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2093391226,
+    "estimate": 4157330793
+  },
+  {
+    "fixed": 3,
+    "exponent": 22,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2140999015,
+    "estimate": 4206154026
+  },
+  {
+    "fixed": 3,
+    "exponent": 24,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2162860192,
+    "estimate": 4228556576
+  },
+  {
+    "fixed": 3,
+    "exponent": 25,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2164702125,
+    "estimate": 4230443655
+  },
+  {
+    "fixed": 3,
+    "exponent": 48,
+    "free_min": 6,
+    "prefixes": 2888,
+    "largest": 2165624269,
+    "estimate": 4230768629
+  },
+  {
+    "fixed": 3,
+    "exponent": 27,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165521770,
+    "estimate": 4231283369
+  },
+  {
+    "fixed": 3,
+    "exponent": 37,
+    "free_min": 6,
+    "prefixes": 2889,
+    "largest": 2165624267,
+    "estimate": 4231333132
+  },
+  {
+    "fixed": 3,
+    "exponent": 28,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165590102,
+    "estimate": 4231353374
+  },
+  {
+    "fixed": 3,
+    "exponent": 30,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165620473,
+    "estimate": 4231384483
+  },
+  {
+    "fixed": 3,
+    "exponent": 31,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165623004,
+    "estimate": 4231387078
+  },
+  {
+    "fixed": 3,
+    "exponent": 33,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624129,
+    "estimate": 4231388231
+  },
+  {
+    "fixed": 3,
+    "exponent": 34,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624222,
+    "estimate": 4231388324
+  },
+  {
+    "fixed": 3,
+    "exponent": 36,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624264,
+    "estimate": 4231388368
+  },
+  {
+    "fixed": 3,
+    "exponent": 39,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 40,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 42,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 43,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 45,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 46,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 49,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 51,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 52,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 54,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 55,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 57,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 58,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 60,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 61,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 63,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 64,
+    "free_min": 6,
+    "prefixes": 2890,
+    "largest": 2165624269,
+    "estimate": 4231388374
+  },
+  {
+    "fixed": 3,
+    "exponent": 15,
+    "free_min": 6,
+    "prefixes": 2888,
+    "largest": 2863264393,
+    "estimate": 4927783882
+  },
+  {
+    "fixed": 3,
+    "exponent": 13,
+    "free_min": 6,
+    "prefixes": 2864,
+    "largest": 2364489905,
+    "estimate": 6705832667
+  }
+]

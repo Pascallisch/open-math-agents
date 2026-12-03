@@ -1,0 +1,4 @@
+Maximum small prime 151, three other primes above 211.
+{"ceiling": 151, "counts": {"cores": 100, "exact_tests": 2786323263, "middle_prefixes": 24464}, "largest_penultimate_cap": 2315275965}
+coarse cores 100 coarse extended prefixes 24896 penultimate cap 3472913947
+exponent contexts 165894 exact prime trials 114846897 integral 0

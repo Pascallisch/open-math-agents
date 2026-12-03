@@ -1,0 +1,94 @@
+[
+  {
+    "scope": {
+      "estimate": 1430851150,
+      "exponent": 10,
+      "fixed": 3,
+      "free_min": 6,
+      "largest": 102097254,
+      "prefixes": 2352
+    },
+    "checks": {
+      "native": {
+        "exponent": 10,
+        "exponent_contexts": 34617,
+        "fixed": 3,
+        "integral": 0,
+        "prime_cap": 153145881,
+        "prime_trials": 242540054,
+        "rows": 2352
+      },
+      "python": {
+        "counts": {
+          "exponent_tests": 65420146,
+          "penultimate_primes": 34742919,
+          "residue_quotients": 18872875
+        },
+        "exponent": 10,
+        "fixed": 3,
+        "largest_p": 102097254,
+        "rows": 2352
+      }
+    }
+  },
+  {
+    "scope": {
+      "estimate": 907931730,
+      "exponent": 6,
+      "fixed": 7,
+      "free_min": 66,
+      "largest": 63276912,
+      "prefixes": 2676
+    },
+    "checks": {
+      "native": {
+        "exponent": 6,
+        "exponent_contexts": 38001,
+        "fixed": 7,
+        "integral": 0,
+        "prime_cap": 94915368,
+        "prime_trials": 301236684,
+        "rows": 2676
+      },
+      "python": {
+        "counts": {
+          "penultimate_primes": 23776220
+        },
+        "exponent": 6,
+        "fixed": 7,
+        "largest_p": 63276912,
+        "rows": 2676
+      }
+    }
+  },
+  {
+    "scope": {
+      "estimate": 1349825280,
+      "exponent": 9,
+      "fixed": 7,
+      "free_min": 66,
+      "largest": 448063360,
+      "prefixes": 2818
+    },
+    "checks": {
+      "native": {
+        "exponent": 9,
+        "exponent_contexts": 61267,
+        "fixed": 7,
+        "integral": 0,
+        "prime_cap": 672095040,
+        "prime_trials": 613004527,
+        "rows": 2819
+      },
+      "python": {
+        "counts": {
+          "penultimate_primes": 32376845
+        },
+        "exponent": 9,
+        "fixed": 7,
+        "largest_p": 448063360,
+        "rows": 2818
+      }
+    }
+  }
+]

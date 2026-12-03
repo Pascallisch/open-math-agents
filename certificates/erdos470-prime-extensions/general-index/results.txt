@@ -1,0 +1,4 @@
+{'all factors': 26678, 'constructed': 21984, 'direct divisor sums': 29999, 'early gap': 25308, 'large exponents or primes': 3}
+separate integer-only checks {'last event': 20138, 'relative gap': 10482}
+perfect unitary factor controls 435
+Lean 4.33.1 checked GapArithmetic.lean with warnings as errors.

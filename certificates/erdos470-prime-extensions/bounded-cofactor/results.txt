@@ -1,0 +1,13 @@
+prime-all.jsonl
+{"counts": {"prefixes": 1}, "exponent_limit": 2, "negative": [], "rank": 1, "squares_before_last": 0}
+{"counts": {"full_supports": 8, "prefixes": 5}, "exponent_limit": 2, "negative": [], "rank": 2, "squares_before_last": 1}
+{"counts": {"critical_prefixes": 3, "full_supports": 2973, "prefixes": 38}, "exponent_limit": 2, "negative": [], "rank": 3, "squares_before_last": 2}
+{"counts": {"critical_prefixes": 3045, "full_supports": 6098708, "large_subcritical_prefixes": 526, "prefixes": 6104}, "exponent_limit": 2, "negative": [], "rank": 4, "squares_before_last": 3}
+{"counts": {"critical_prefixes": 80676, "full_supports": 5533113, "large_subcritical_prefixes": 138, "prefixes": 94964}, "exponent_limit": 2, "negative": [], "rank": 5, "squares_before_last": 1}
+
+patterns-all.jsonl
+{"counts": {"prefixes": 2}, "negative": [], "rank": 1, "squares_before_last": 0}
+{"counts": {"prefixes": 12, "support_axes": 10}, "negative": [], "rank": 2, "squares_before_last": 1}
+{"counts": {"prefixes": 104, "support_axes": 3029, "terminal_slices": 6}, "negative": [], "rank": 3, "squares_before_last": 2}
+{"counts": {"prefixes": 12960, "support_axes": 1387491, "terminal_slices": 9528}, "negative": [], "rank": 4, "squares_before_last": 3}
+{"counts": {"prefixes": 176371, "support_axes": 3703402, "terminal_slices": 161881}, "negative": [], "rank": 5, "squares_before_last": 1}

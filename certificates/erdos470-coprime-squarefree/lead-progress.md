@@ -22,6 +22,8 @@ For the 5-free family with excess six and fixed divisor 49,766,871, the smallest
 
 ## Seven distinct prime factors
 
+For a weird multiple of 3⁴7² whose other prime exponents are all at most two, at least five other primes are necessary. If there are exactly five, at least two of the four smaller ones must be squared. Two computations cover every size and positive excess in the excluded cases. [Proof and counts](../erdos470-prime-extensions/bounded-cofactor/README.md)
+
 An odd weird number with at most seven distinct prime factors must be divisible by 5 or 7. Together with the established restriction when 3 is absent, this requires divisibility by 15 or 21. Two computations closed the remaining 23 five-prime prefixes for all exponents and all integer sizes. [Proof, implementation and exact counts](../erdos470-seven-lifts/without-five-seven/README.md)
 
 If 7 is present and 5 is absent, one of 11, 13, 17 or 19 is also required. Taken together, these conditions say that any such example with at most seven distinct primes is divisible by at least one of 15, 231, 273, 357 and 399. [Enumeration, certificates and replay](../erdos470-seven-lifts/with-seven-large-third/README.md)
@@ -78,6 +80,10 @@ A broader computation excludes n ≤ 10⁴² for all odd n coprime to both 3 and
 
 ## Two powers at arbitrary excess and cofactor rank
 
+Every odd weird N of excess E and k distinct prime factors satisfies N≤2E(5k)^(L−1), where L is the product of min(e+1,4) over its exact prime exponents. This bounds size at fixed k and E even with unbounded multiplicities. [Proof, Lean arithmetic and independent checks](../erdos470-prime-extensions/general-index/README.md)
+
+For N=3ᵃ7ᵇ13²19²rpq with a≥4, b≥2 and distinct primes 19<r<p<q, any solution of σ(N)=2N+18 would be odd weird. A sharp limiting-index calculation and exhaustive initial checks reduce this witness search to 48 disjoint finite cases. [Proof, prime certificates and two search programs](../erdos470-prime-extensions/eighteen-three/README.md)
+
 An odd weird multiple of 3969 at excess 135 has at least 355 decimal digits. The bound allows any number of primes and all exponents. If exactly 29 distinct primes occur, at least 18 besides 3 and 7 must occur to at least the fourth power. With at most one cofactor exponent above two, at least 301,353 distinct cofactor primes are required. [Proofs and independent arithmetic certificates](../erdos470-prime-extensions/odd-square-low/mixed/README.md)
 
 An odd weird multiple of 3,969 at excess 135 must have at least 29 distinct prime factors. Two independent computations excluded all supports with 26 primes besides 3 and 7, including the final primes above 100,000, with arbitrary even exponents throughout. Separately, for every fixed odd s and excess 15s², the exponents at any fixed prime in 29 of 32 invertible residue classes modulo 120 belong to a set of density zero. [Complete 26-prime cofactor exclusion](../erdos470-prime-extensions/odd-square-low/rank26/projection/README.md) · [Exponent restriction, proof and finite exceptions](../erdos470-prime-extensions/odd-square-low/successor/README.md)
@@ -105,6 +111,8 @@ Suppose n=3ᵃ7ᵇm with a,b≥2, 3 dividing b+1, m squarefree and coprime to 21
 A direct witness search with eleven to thirteen cofactor primes subsequently checked 1,566,630 positive limiting prefixes for the starting primes 31,37,43,67,79,103,109. Both computations covered all sizes of the last prime and both exponents on their stated supports. Neither found an integral terminal. [Scope, programs and checked rows](../erdos470-excess-six/double-powers/higher/README.md)
 
 ## Repeated powers of 3 at excess six
+
+At least four cofactor primes must exceed 151, and at least three must exceed 211. The disjoint case with largest small prime 151 gave zero integral candidates in two exhaustive searches. [Counts and reproduction](../erdos470-excess-six/powers/beyond113/continuation-151.md)
 
 For N=3ᵃm of excess six, a≥2, with m squarefree and coprime to 30, at least four primes of m exceed 149 and at least three exceed 211. Two independent searches exhaust the new cases with maximum small prime in (127,149]. [Proof, counts and both programs](../erdos470-excess-six/powers/beyond113/continuation.md)
 
