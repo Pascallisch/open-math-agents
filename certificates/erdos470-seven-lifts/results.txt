@@ -1,0 +1,43 @@
+Exponent-box generation
+3 13 17 19 23 29 31 cores 19 boxes 71
+3 13 17 19 23 29 37 cores 33 boxes 121
+3 13 17 19 23 29 41 cores 39 boxes 161
+3 13 17 19 23 29 43 cores 47 boxes 209
+3 13 17 19 23 29 47 cores 57 boxes 243
+3 13 17 19 23 29 53 cores 33 boxes 143
+3 13 17 19 23 29 59 cores 48 boxes 239
+3 13 17 19 23 29 61 cores 39 boxes 189
+3 13 17 19 23 29 67 cores 29 boxes 151
+3 13 17 19 23 29 71 cores 26 boxes 133
+3 13 17 19 23 29 73 cores 46 boxes 223
+3 13 17 19 23 31 37 cores 33 boxes 133
+3 13 17 19 23 31 41 cores 29 boxes 141
+3 13 17 19 23 31 43 cores 51 boxes 229
+3 13 17 19 23 31 47 cores 33 boxes 149
+3 13 17 19 23 31 53 cores 47 boxes 215
+3 13 17 19 23 31 59 cores 36 boxes 179
+3 13 17 19 23 31 61 cores 36 boxes 177
+3 13 17 19 23 37 41 cores 47 boxes 231
+3 13 17 19 23 37 43 cores 34 boxes 179
+3 13 17 19 23 37 47 cores 16 boxes 89
+3 13 17 19 29 31 37 cores 39 boxes 165
+supports 22 semiperfect cores 817 lower boxes 3770
+
+Independent coverage and divisor subsets
+supports 22 verified divisor subsets 817
+deficient upper boxes 1271 boxes covered by a divisor 828
+largest core 9038809181074496900916517503521057973 largest core exponent sum 39
+
+Squarefree interval-union replay with per-prefix comparison
+rank 3 prefixes 0 cores 0 final prime used 0
+rank 4 prefixes 0 cores 0 final prime used 0
+rank 5 prefixes 1 cores 4 final prime used 0
+rank 6 prefixes 9 cores 99 final prime used 9
+rank 7 prefixes 198 cores 20232 final prime used 1091
+
+Posca rank-seven C program with direct bitset cross-check
+k=7 prefixes_with_5_primes=198 even=0
+this run: sumG=63294 maxG=11 cores=20292 ucand=4772 primeq=1091 rescued=1091 weird=0 flagged=0 bitset=396 apext=20886 fallback=0 verified=1950 maxH=26906480641
+
+Certificate SHA-256
+ac4bc0dede159fc4a0799f49f625dcdf6b0479863f69f219700023ec52004c53  cores.json

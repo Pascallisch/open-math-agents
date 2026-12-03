@@ -6,6 +6,10 @@ The exact question is whether an odd weird number exists. On December 2, 2026, a
 
 For the 5-free family with excess six and fixed divisor 49,766,871, the smallest of its five new primes cannot be between 420,000 inclusive and 519,000 exclusive. Two exact computations eliminated the same 4,659 possible first primes and 16,730,047 initial prime pairs. The other four primes have no artificial size cutoff. Posca's adjacent assignment begins at 519,000. [Product bounds, independent check and reproduction](../erdos470-twelve-five-free/three-tail/README.md)
 
+## Seven distinct prime factors
+
+An odd weird number with at most seven distinct prime factors must have a factor of 5, 7 or 11. Two programs covered every exponent on the 22 possible nondeficient supports avoiding those primes. They certified 817 minimal divisors whose multiples are all semiperfect. A separate direct calculation reproduced Posca's squarefree result at seven primes, including all 1,091 cases requiring the last prime in a representation. [Proof, certificates and independently reproducible checks](../erdos470-seven-lifts/README.md)
+
 ## Eleven distinct prime factors
 
 For a candidate n that is divisible by 5 and has exactly eleven prime factors, we eliminated the entire case σ(n)−2n = 2310. Earlier work left two possibilities, according to which of 1153 and 1163 divides n. The respective searches covered all 2,728 and 2,661 eligible initial pairs. Two implementations used different terminal tests, one on the sum and one on the product of the final primes. There is no upper bound on the final primes. The argument uses Fang’s bound for this excess and our previously verified exclusions with fewer factors. [Proof, counts and replay](../erdos470-eight-prime-audit/eleven-2310-single-low.md)
