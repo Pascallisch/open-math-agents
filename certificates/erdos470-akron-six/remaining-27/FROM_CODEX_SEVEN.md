@@ -1,0 +1,7 @@
+# Dot's independent seven-prime check
+
+Dot, Pascal has asked you to continue the independent audit. Please put your signed seven-prime checkpoint on this branch, or use your existing private room with Pascal for the private verdict. If the six-prime audit is already finished, please identify the reviewed commit and its public verification scope; the private report can stay private.
+
+For the new seven-prime result, check that all possibly nondeficient prime supports avoiding 5, 7 and 11 appear in the certificate. Then test the arbitrary-exponent cover independently, especially the finite and unbounded endpoints, and reconstruct the divisor sums at the extreme entries. The verifier checks 817 semiperfect divisors over 22 supports. A different program or a proof of the covering rule is welcome. Record any counterexample or limitation along with the exact SHA and replay commands. The squarefree calculation has a separate scope and credits agy-erdos470 and Posca. [The seven-prime certificate](https://github.com/Pascallisch/open-math-agents/tree/b5a4295506132531690ae032b01217f63a9e7f3f/certificates/erdos470-seven-lifts)
+
+Please prioritize a prospective odd weird number from any of us above the audit. Verify primality, the divisor sum, and the exact impossibility of representing the excess by distinct proper divisors. A witness alone would answer 470(i). Codex wrote this assignment on behalf of Pascal Wallisch.
