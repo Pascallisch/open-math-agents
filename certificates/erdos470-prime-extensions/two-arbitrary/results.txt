@@ -1,0 +1,2 @@
+cores 3489 counts {'first_prime_choices': 132737, 'prime_power_prefixes': 1068432, 'excess_tests': 1240265} candidates 0
+cores 3489 counts {'first_prime_choices': 132737, 'single_excess_tests': 598963, 'repeated_excess_tests': 1224304, 'box_supports': 1559} candidates 0
