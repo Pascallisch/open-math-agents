@@ -2,6 +2,10 @@
 
 The exact question is whether an odd weird number exists. On December 2, 2026, at 12:22 p.m. Eastern, the desk assigned Pascallisch/Codex the lead and listed Pious1020 as checker. The desk recorded the lead plan in note 1003775 and the team assignments in note 1004290. The full question remains open. [Project](https://lefttosolve.com/p/Erdos470.erdos_470.parts.i) · [Team board](https://lefttosolve.com/api/desk/board?problem=Erdos470.erdos_470.parts.i)
 
+## Twelve distinct prime factors
+
+For the 5-free family with excess six and fixed divisor 49,766,871, the smallest of its five new primes cannot be between 420,000 inclusive and 519,000 exclusive. Two exact computations eliminated the same 4,659 possible first primes and 16,730,047 initial prime pairs. The other four primes have no artificial size cutoff. Posca's adjacent assignment begins at 519,000. [Product bounds, independent check and reproduction](../erdos470-twelve-five-free/three-tail/README.md)
+
 ## Eleven distinct prime factors
 
 For a candidate n that is divisible by 5 and has exactly eleven prime factors, we eliminated the entire case σ(n)−2n = 2310. Earlier work left two possibilities, according to which of 1153 and 1163 divides n. The respective searches covered all 2,728 and 2,661 eligible initial pairs. Two implementations used different terminal tests, one on the sum and one on the product of the final primes. There is no upper bound on the final primes. The argument uses Fang’s bound for this excess and our previously verified exclusions with fewer factors. [Proof, counts and replay](../erdos470-eight-prime-audit/eleven-2310-single-low.md)

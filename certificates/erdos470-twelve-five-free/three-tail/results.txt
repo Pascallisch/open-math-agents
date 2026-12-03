@@ -1,0 +1,37 @@
+product, 420000 through 422999
+range 420000 423000 first_primes=133 prefix_pairs=888433 coprime_pairs=888433 three_prime_products=21114 factorizations=5528 split_prefixes=10760 third_prime_prefixes=1308745 two_prime_products=0 pair_factorizations=0 solutions=0
+
+successor, 420000 through 422999
+range 420000 423000 first_primes=133 prefix_pairs=888433 coprime_pairs=888433 successor_triples=38206 split_prefixes=27729 third_prime_prefixes=4493872 successor_pairs=0 solutions=0
+
+product, 423000 through 518999
+range 423000 519000 first_primes=4526 prefix_pairs=15841614 coprime_pairs=15841614 three_prime_products=27539 factorizations=7060 split_prefixes=0 third_prime_prefixes=0 two_prime_products=0 pair_factorizations=0 solutions=0
+
+successor, 423000 through 518999, 24 contiguous runs
+range 423000 427000 first_primes=198 prefix_pairs=1275971 coprime_pairs=1275971 tail_products=37409 solutions=0
+range 427000 431000 first_primes=191 prefix_pairs=1178547 coprime_pairs=1178547 tail_products=22205 solutions=0
+range 431000 435000 first_primes=199 prefix_pairs=1172389 coprime_pairs=1172389 tail_products=17135 solutions=0
+range 435000 439000 first_primes=194 prefix_pairs=1090679 coprime_pairs=1090679 tail_products=12921 solutions=0
+range 439000 443000 first_primes=194 prefix_pairs=1039128 coprime_pairs=1039128 tail_products=10382 solutions=0
+range 443000 447000 first_primes=185 prefix_pairs=943572 coprime_pairs=943572 tail_products=8104 solutions=0
+range 447000 451000 first_primes=184 prefix_pairs=890567 coprime_pairs=890567 tail_products=6494 solutions=0
+range 451000 455000 first_primes=172 prefix_pairs=790083 coprime_pairs=790083 tail_products=4979 solutions=0
+range 455000 459000 first_primes=194 prefix_pairs=841949 coprime_pairs=841949 tail_products=4681 solutions=0
+range 459000 463000 first_primes=172 prefix_pairs=703656 coprime_pairs=703656 tail_products=3495 solutions=0
+range 463000 467000 first_primes=183 prefix_pairs=704485 coprime_pairs=704485 tail_products=3016 solutions=0
+range 467000 471000 first_primes=196 prefix_pairs=704608 coprime_pairs=704608 tail_products=2673 solutions=0
+range 471000 475000 first_primes=193 prefix_pairs=645571 coprime_pairs=645571 tail_products=2344 solutions=0
+range 475000 479000 first_primes=193 prefix_pairs=595940 coprime_pairs=595940 tail_products=1687 solutions=0
+range 479000 483000 first_primes=184 prefix_pairs=522418 coprime_pairs=522418 tail_products=1348 solutions=0
+range 483000 487000 first_primes=183 prefix_pairs=474682 coprime_pairs=474682 tail_products=1081 solutions=0
+range 487000 491000 first_primes=203 prefix_pairs=475684 coprime_pairs=475684 tail_products=910 solutions=0
+range 491000 495000 first_primes=180 prefix_pairs=376974 coprime_pairs=376974 tail_products=604 solutions=0
+range 495000 499000 first_primes=186 prefix_pairs=345568 coprime_pairs=345568 tail_products=478 solutions=0
+range 499000 503000 first_primes=191 prefix_pairs=307728 coprime_pairs=307728 tail_products=386 solutions=0
+range 503000 507000 first_primes=186 prefix_pairs=255153 coprime_pairs=255153 tail_products=243 solutions=0
+range 507000 511000 first_primes=181 prefix_pairs=205957 coprime_pairs=205957 tail_products=154 solutions=0
+range 511000 515000 first_primes=192 prefix_pairs=172699 coprime_pairs=172699 tail_products=118 solutions=0
+range 515000 519000 first_primes=192 prefix_pairs=127606 coprime_pairs=127606 tail_products=59 solutions=0
+
+successor totals for the 24 runs
+first_primes=4526 prefix_pairs=15841614 coprime_pairs=15841614 tail_products=142906 solutions=0
