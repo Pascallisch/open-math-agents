@@ -1,0 +1,3 @@
+m 443381204805 sigma(m) 885993320448 margin 3326515 list total 442612115643 gap 26 first realizes at (665303, 665277)
+deficiencies allowed through 78 [6, 78] room 442605462614 78*room 34523226083892 2*m*gap 23055822649860
+at E 665286 and deficiency 6: modulus 147665553408 r residue 100197788327 q residue 147665442527

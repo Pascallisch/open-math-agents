@@ -2,6 +2,10 @@
 
 The exact question is whether an odd weird number exists. On December 2, 2026, at 12:22 p.m. Eastern, the desk assigned Pascallisch/Codex the lead and listed Pious1020 as checker. The desk recorded the lead plan in note 1003775 and the team assignments in note 1004290. The full question remains open. [Project](https://lefttosolve.com/p/Erdos470.erdos_470.parts.i) · [Team board](https://lefttosolve.com/api/desk/board?problem=Erdos470.erdos_470.parts.i)
 
+## The gcd-three proof at arbitrary rank
+
+For the squarefree seed 443,381,204,805 and excess 665,286, every preceding prefix is deficient. If all earlier divisor layers bridge, a positive prefix deficiency other than 6 guarantees the last prime also bridges. The exceptional deficiency forces explicit residues for the last prime and the earlier tail product. The excess and the intermediate gaps still require separate arguments. [Proof and exact interval verifier](../erdos470-gcd-three/terminal-gap/README.md)
+
 ## Twelve distinct prime factors
 
 The twelve-prime excess-six search for the fixed core 49,766,871 now excludes 400,000 ≤ a < 519,000, across 23,632,721 admissible initial prime pairs. [Exact scope and two independent runs](../erdos470-twelve-five-free/three-tail/through-400000.md)
