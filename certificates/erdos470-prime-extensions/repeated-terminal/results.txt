@@ -1,0 +1,13 @@
+Python, exact geometric sum
+1 {'prefixes': 1} zero low-gap solutions
+2 {'prefixes': 2, 'full_supports': 3} zero low-gap solutions
+3 {'prefixes': 7, 'critical': 1, 'full_supports': 11} zero low-gap solutions
+4 {'prefixes': 76, 'critical': 25, 'geometric_tests': 72, 'full_supports': 351} zero low-gap solutions
+5 {'prefixes': 13896, 'critical': 11654, 'geometric_tests': 127325, 'full_supports': 91683} zero low-gap solutions
+
+Python, monotone exponent boxes and direct excess recurrence
+rank 1 zero compatible solutions {'prefixes': 1}
+rank 2 zero compatible solutions {'prefixes': 2, 'full_supports': 3}
+rank 3 zero compatible solutions {'prefixes': 7, 'crossing_prefixes': 1, 'fixed_prefixes': 1, 'full_supports': 11}
+rank 4 zero compatible solutions {'prefixes': 76, 'crossing_prefixes': 25, 'fixed_prefixes': 211, 'small_prime_slices': 2, 'full_supports': 351}
+rank 5 zero compatible solutions {'prefixes': 13896, 'crossing_prefixes': 11654, 'fixed_prefixes': 468661, 'small_prime_slices': 47, 'full_supports': 91683}

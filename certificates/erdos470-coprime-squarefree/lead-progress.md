@@ -74,6 +74,8 @@ A broader computation excludes n ≤ 10⁴² for all odd n coprime to both 3 and
 
 ## Two powers at arbitrary excess and cofactor rank
 
+The largest cofactor prime can also occur to any power. Every abundant 3ᵃ7ᵇp₁⋯pₖ₋₁pₖᶜ is semiperfect for a≥4, b≥2, c≥1 and k≤5, with increasing odd cofactor primes coprime to 21. For a deficient precursor h of any rank and excess E below the repeated terminal prime, the only possible terminal prime is the quotient of 2h by 2h−σ(h). [General identity, proof and independent calculations](../erdos470-prime-extensions/repeated-terminal/README.md)
+
 For a≥4 and b≥2, every abundant 3ᵃ7ᵇt with squarefree t coprime to 21 and at most five primes in t is semiperfect. Two exhaustive signed-excess calculations cover all sizes of both exponents and all primes. If just the largest prime in t can repeat, its first weird prefix would still require one of eight excesses below 136. [Proof and independent verifiers](../erdos470-prime-extensions/signed-excess/README.md)
 
 For M=3ᵃ7ᵇ with a≥4 and b≥2 the proper-divisor sums miss exactly thirteen fixed integers and their reflections. This yields an exact low-excess weirdness test for any odd multiplier coprime to 21. At every positive excess, a weird example requires at least 37 other distinct primes when 42 divides a+1 and 3 divides b+1, or at least 86 when 294 divides a+1 and b≥3. [Exact seed, prime tests and Lean checks](../erdos470-prime-extensions/two-power-window/README.md) · [All-excess rank proof](../erdos470-prime-extensions/two-power-window/rank.md)
