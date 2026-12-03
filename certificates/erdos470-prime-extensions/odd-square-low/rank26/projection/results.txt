@@ -1,0 +1,50 @@
+E=135. Twenty-six cofactor primes, all even exponents unrestricted. No solutions.
+All checks completed with assertions enabled and no candidate alerts.
+
+Forward support enumeration. Columns after the prefix line are first-omission index, L<2 count and retained, L>2 count and retained.
+prefixes 4807852 10880
+0 10 0 0 0
+1 22835 110 0 0
+2 31282 121 0 0
+3 123252 499 0 0
+4 156991 692 0 0
+5 307714 1242 0 0
+6 563582 2225 0 0
+7 816736 3164 0 0
+8 1375375 5757 0 0
+9 123314836 6311669 103638497 103552
+
+Forward log filter and exact exponent audit
+processed 6429031 retained 10486 prefixes 313393
+1 110 0
+2 121 0
+3 499 2
+4 692 0
+5 1242 0
+6 2225 4
+7 3164 0
+8 5757 7
+9 6311669 10448
+19 103552 25
+{"boxes": 669730, "budget_excluded": 3, "supports": 10486}
+
+Reverse support enumeration and independent diagonal exponent audit
+prefixes 4807852 10880 supports 126712613 103638497 seed_filter 6429031 retained 11003 28
+{"regions": 1766483, "supports": {"H": 28, "L": 11003}}
+
+Above 100000, all 1452 crossing prefixes whose certified bound exceeds the finite sieve
+{"prefixes": {"boxes": 604464, "checked_terminals": 39459, "integers": 330142, "prefixes": 1452}, "terminal": {"boxes": 2786930, "budget_excluded": 8}}
+{"prefixes": 1452, "regions": 607480, "terminals": 85886}
+{"regions": 9538778, "supports": {"H": 85886}}
+
+Output file SHA-256
+18b16b6f68d68a7054db4b36e44082f4d3559391cc5ab166ca497c4b48f02609  minima.tsv
+60f653cd096f01c3492191d1af5f182226081182f2fe11580d15994f957dce1a  candidates.tsv
+9b8e5f737409342ff5b8419becab18257e87ae7d08997cf8f76fede8a48fcbd3  surviving.tsv
+53bad01e23966a582c3918909a3ba4538bd46f9be8af6cab09e3b6f1120e01fe  reverse.tsv
+194bb92cf7f57b98d3543bef1d862cca0d95a0965bb58bb3691f9f875acf5aa1  high-audit.tsv
+eee15610d14fdac0bcdf4c1c67cef8eb8a40fdb1d45c72b84b1fcadb28acf9a3  caps-first.tsv and caps-second.tsv
+
+Additional direct check for the first omitted prime 151. The old omissions.py first and second searches agree.
+{"direction": "first", "first_omitted": 151, "largest_cap": 1161, "supports": 156991, "regions": 23569599, "digest": "165eeb84f4bff04d07b64b37098e8945395e333225239d9bf188f4192b3b3a73"}
+{"direction": "second", "first_omitted": 151, "largest_cap": 1161, "supports": 156991, "regions": 30142704, "digest": "165eeb84f4bff04d07b64b37098e8945395e333225239d9bf188f4192b3b3a73"}
