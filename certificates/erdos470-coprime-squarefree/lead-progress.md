@@ -74,6 +74,8 @@ A broader computation excludes n ≤ 10⁴² for all odd n coprime to both 3 and
 
 Suppose n=3ᵃ7ᵇm with a,b≥2, 3 dividing b+1, m squarefree and coprime to 210, and σ(n)=2n+6. Then m has at least eleven additional primes, all at least 31 and equal to 1 modulo 3. If b≡5 modulo 9 it needs at least twelve. [Ten-prime exclusion](../erdos470-excess-six/double-powers/ten/README.md) The two independent calculations cover every value of both exponents. [Factorization, prime bounds and verification](../erdos470-excess-six/double-powers/README.md)
 
+A direct witness search with eleven to thirteen cofactor primes subsequently checked 1,566,630 positive limiting prefixes for the starting primes 31,37,43,67,79,103,109. Both computations covered all sizes of the last prime and both exponents on their stated supports. Neither found an integral terminal. [Scope, programs and checked rows](../erdos470-excess-six/double-powers/higher/README.md)
+
 ## Repeated powers of 3 at excess six
 
 In the same family at least four distinct cofactor primes must exceed 97, and at least three must exceed 211. With just three primes above 97 the two independent searches give zero integral final primes. [Proof and three-prime searches](../erdos470-excess-six/powers/three-large/README.md)

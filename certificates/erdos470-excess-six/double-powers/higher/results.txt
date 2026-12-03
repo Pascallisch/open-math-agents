@@ -1,0 +1,56 @@
+Primary search, first choices 47
+{'exact_quotients': 23451942, 'outside_positive_limiting_prefix': 11619, 'positive_prefixes': 1566630}
+Ordered first-prime rows, SHA-256 48232475c9dade4b90e9ae384584e602a06d257d1f5a002511eda5b90bc78ded
+127 {"exact_quotients": 1136012, "positive_prefixes": 169535}
+151 {"exact_quotients": 1146196, "positive_prefixes": 154750}
+163 {"exact_quotients": 1094795, "positive_prefixes": 140946}
+193 {"exact_quotients": 1059775, "positive_prefixes": 128079}
+199 {"exact_quotients": 894772, "positive_prefixes": 105757}
+211 {"exact_quotients": 837516, "positive_prefixes": 96142}
+229 {"exact_quotients": 794111, "positive_prefixes": 87224}
+241 {"exact_quotients": 828574, "positive_prefixes": 87224}
+271 {"exact_quotients": 782117, "outside_positive_limiting_prefix": 16, "positive_prefixes": 70694}
+277 {"exact_quotients": 821079, "outside_positive_limiting_prefix": 22, "positive_prefixes": 70688}
+283 {"exact_quotients": 783202, "outside_positive_limiting_prefix": 33, "positive_prefixes": 63081}
+313 {"exact_quotients": 874305, "outside_positive_limiting_prefix": 95, "positive_prefixes": 56048}
+331 {"exact_quotients": 800588, "outside_positive_limiting_prefix": 124, "positive_prefixes": 44305}
+337 {"exact_quotients": 779449, "outside_positive_limiting_prefix": 136, "positive_prefixes": 39422}
+367 {"exact_quotients": 864933, "outside_positive_limiting_prefix": 191, "positive_prefixes": 34929}
+373 {"exact_quotients": 993293, "outside_positive_limiting_prefix": 228, "positive_prefixes": 34892}
+379 {"exact_quotients": 814915, "outside_positive_limiting_prefix": 224, "positive_prefixes": 26830}
+397 {"exact_quotients": 991047, "outside_positive_limiting_prefix": 299, "positive_prefixes": 26755}
+409 {"exact_quotients": 965866, "outside_positive_limiting_prefix": 342, "positive_prefixes": 23084}
+421 {"exact_quotients": 927127, "outside_positive_limiting_prefix": 385, "positive_prefixes": 19790}
+439 {"exact_quotients": 736659, "outside_positive_limiting_prefix": 378, "positive_prefixes": 14595}
+457 {"exact_quotients": 820306, "outside_positive_limiting_prefix": 502, "positive_prefixes": 14471}
+463 {"exact_quotients": 723434, "outside_positive_limiting_prefix": 510, "positive_prefixes": 12162}
+487 {"exact_quotients": 626545, "outside_positive_limiting_prefix": 599, "positive_prefixes": 10048}
+499 {"exact_quotients": 442280, "outside_positive_limiting_prefix": 485, "positive_prefixes": 7040}
+523 {"exact_quotients": 443007, "outside_positive_limiting_prefix": 706, "positive_prefixes": 6819}
+541 {"exact_quotients": 358266, "outside_positive_limiting_prefix": 742, "positive_prefixes": 5433}
+547 {"exact_quotients": 286021, "outside_positive_limiting_prefix": 730, "positive_prefixes": 4286}
+571 {"exact_quotients": 224814, "outside_positive_limiting_prefix": 743, "positive_prefixes": 3286}
+577 {"exact_quotients": 174229, "outside_positive_limiting_prefix": 694, "positive_prefixes": 2502}
+607 {"exact_quotients": 132390, "outside_positive_limiting_prefix": 650, "positive_prefixes": 1850}
+613 {"exact_quotients": 99266, "outside_positive_limiting_prefix": 557, "positive_prefixes": 1368}
+661 {"exact_quotients": 72405, "outside_positive_limiting_prefix": 476, "positive_prefixes": 980}
+673 {"exact_quotients": 51248, "outside_positive_limiting_prefix": 393, "positive_prefixes": 686}
+691 {"exact_quotients": 34447, "outside_positive_limiting_prefix": 327, "positive_prefixes": 454}
+709 {"exact_quotients": 21109, "outside_positive_limiting_prefix": 276, "positive_prefixes": 274}
+733 {"exact_quotients": 10752, "outside_positive_limiting_prefix": 238, "positive_prefixes": 137}
+751 {"exact_quotients": 4211, "outside_positive_limiting_prefix": 193, "positive_prefixes": 53}
+757 {"exact_quotients": 881, "outside_positive_limiting_prefix": 143, "positive_prefixes": 11}
+787 {"outside_positive_limiting_prefix": 91}
+829 {"outside_positive_limiting_prefix": 50}
+877 {"outside_positive_limiting_prefix": 25}
+883 {"outside_positive_limiting_prefix": 11}
+907 {"outside_positive_limiting_prefix": 4}
+919 {"outside_positive_limiting_prefix": 1}
+967 {}
+997 {}
+
+Independent search
+rank 11 positive prefixes 11112 exact quotients 167398 integral terminals 0
+rank 12 positive prefixes 161962 exact quotients 235505 integral terminals 0
+rank 13 positive prefixes 1393556 exact quotients 7919520 integral terminals 0
+total positive prefixes 1566630 total quotients 8322423 integral terminals 0
