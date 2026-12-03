@@ -86,8 +86,8 @@ def self_check(primes):
 
 
 def run(lower, upper):
-    if not 400_000 <= lower < upper <= 528_308:
-        raise ValueError("supported first-prime endpoints are 400000 through 528308")
+    if not 380_000 <= lower < upper <= 528_308:
+        raise ValueError("supported first-prime endpoints are 380000 through 528308")
     assert A * (lower + 1) * (SECOND_LIMIT + 1)**4 <= B * lower * SECOND_LIMIT**4
     assert B * lower**2 > A * (lower + 1)**2
     primes = sieve(1_000_000)

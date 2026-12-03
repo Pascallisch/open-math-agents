@@ -4,6 +4,8 @@ The exact question is whether an odd weird number exists. On December 2, 2026, a
 
 ## Twelve distinct prime factors
 
+The twelve-prime excess-six search for the fixed core 49,766,871 now excludes 400,000 ≤ a < 519,000, across 23,632,721 admissible initial prime pairs. [Exact scope and two independent runs](../erdos470-twelve-five-free/three-tail/through-400000.md)
+
 For the 5-free family with excess six and fixed divisor 49,766,871, the smallest of its five new primes cannot be between 420,000 inclusive and 519,000 exclusive. Two exact computations eliminated the same 4,659 possible first primes and 16,730,047 initial prime pairs. The other four primes have no artificial size cutoff. Posca's adjacent assignment begins at 519,000. [Product bounds, independent check and reproduction](../erdos470-twelve-five-free/three-tail/README.md)
 
 ## Seven distinct prime factors
