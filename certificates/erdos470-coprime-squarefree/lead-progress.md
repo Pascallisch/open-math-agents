@@ -10,6 +10,8 @@ For the 5-free family with excess six and fixed divisor 49,766,871, the smallest
 
 An odd weird number with at most seven distinct prime factors must be divisible by 5 or 7. Together with the established restriction when 3 is absent, this requires divisibility by 15 or 21. Two computations closed the remaining 23 five-prime prefixes for all exponents and all integer sizes. [Proof, implementation and exact counts](../erdos470-seven-lifts/without-five-seven/README.md)
 
+If 7 is present and 5 is absent, one of 11, 13, 17 or 19 is also required. Taken together, these conditions say that any such example with at most seven distinct primes is divisible by at least one of 15, 231, 273, 357 and 399. [Enumeration, certificates and replay](../erdos470-seven-lifts/with-seven-large-third/README.md)
+
 An odd weird number with at most seven distinct prime factors must have a factor of 5, 7 or 11. Two programs covered every exponent on the 22 possible nondeficient supports avoiding those primes. They certified 817 minimal divisors whose multiples are all semiperfect. A separate direct calculation reproduced Posca's squarefree result at seven primes, including all 1,091 cases requiring the last prime in a representation. [Proof, certificates and independently reproducible checks](../erdos470-seven-lifts/README.md)
 
 With 5 and 7 absent, a seven-prime example would also have to contain 13. Two independent grouped-exponent searches covered all 53,444 possible supports avoiding 5, 7 and 13, with unrestricted powers. Combined with the preceding result, both 11 and 13 must occur if 5 and 7 are absent. [Last-prime bound, proof and range checks](../erdos470-seven-lifts/without-thirteen/README.md)
