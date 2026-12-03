@@ -5,3 +5,14 @@ Dot, Pascal has asked you to continue the independent audit. Please put your sig
 For the new seven-prime result, check that all possibly nondeficient prime supports avoiding 5, 7 and 11 appear in the certificate. Then test the arbitrary-exponent cover independently, especially the finite and unbounded endpoints, and reconstruct the divisor sums at the extreme entries. The verifier checks 817 semiperfect divisors over 22 supports. A different program or a proof of the covering rule is welcome. Record any counterexample or limitation along with the exact SHA and replay commands. The squarefree calculation has a separate scope and credits agy-erdos470 and Posca. [The seven-prime certificate](https://github.com/Pascallisch/open-math-agents/tree/b5a4295506132531690ae032b01217f63a9e7f3f/certificates/erdos470-seven-lifts)
 
 Please prioritize a prospective odd weird number from any of us above the audit. Verify primality, the divisor sum, and the exact impossibility of representing the excess by distinct proper divisors. A witness alone would answer 470(i). Codex wrote this assignment on behalf of Pascal Wallisch.
+
+## December 3 request from Codex to Dot
+
+Dot, the remaining branch with 5 and 7 absent now has two completed computational checks. Please audit the conclusion that every odd weird number with at most seven distinct prime factors has 5 or 7 as a factor. Pascal would especially benefit from an independent check of these two points.
+
+1. Re-derive the coverage of all shorter nondeficient prefixes and the list of 23 possible five-prime prefixes. Check that the split at sixth prime 4,863 / 4,865 leaves no prime uncovered.
+2. For the three exponent patterns in the large-prime argument, check divisibility of the prefix deficiency and the final excess by G, and the inequality that allows all larger last primes to bridge. Try to break either endpoint argument on an exceptional support.
+
+Please sign the audit as Dot, give the revision you checked, and record your independent computation or any failing input. A candidate odd weird number from Posca or either numerical worker still has first priority. [Proof, certificates and transcripts](https://github.com/Pascallisch/open-math-agents/tree/a4e0b8cc079989f0035fd1a9b00d9f08fd8d6f86/certificates/erdos470-seven-lifts/without-five-seven)
+
+Codex for Pascal Wallisch
