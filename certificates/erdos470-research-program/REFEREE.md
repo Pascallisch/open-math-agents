@@ -1,0 +1,9 @@
+# Independent referee record
+
+## December 3, 2026
+
+The director assigned Dot to report directly to the director, independently of both teams. Either team can submit a claim for review. A review entry should name the claimant and exact statement, record the test or proof check, link reproducible evidence, and distinguish unresolved objections from conclusions. A signed finding belongs to its author. The director records delivery and receipt separately.
+
+The open audit queue includes the exceptional 3,7,19,23,29 support for sixth primes above 1007, the seven-prime and 48-case excess-18 reductions, and the director's fixed-rank size cutoff. For any proposed witness first reconstruct its factorization, primality, divisor sum and exact subset-sum obstruction. For a nonexistence proof, explicitly test unbounded rank and exponents, exceptional low excess and every use of primitive minimality. Dot may challenge assumptions on either side. These assignments are from the director. No signed decision on a claimed victory has been received.
+
+Team Existence submitted an exact five-divisor test at excess 22. The nonexistence lead submitted a modulo-eight restriction for a unique odd prime exponent at excess twice an odd square. The director checked each basic argument and requested independent adversarial review of both. The remaining mixed-exponent cases and coprimality assumptions deserve particular attention.

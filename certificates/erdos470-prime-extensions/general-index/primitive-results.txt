@@ -1,0 +1,6 @@
+odd integers below 2000000 direct divisor-sum checks {'primitive': 443, 'large exponents': 20, 'squarefree': 112}
+independent fixed-core checks {'primitive completions': 1146, 'old full ordering': 1146} largest 207561907353962130807123
+k 6 digits in the squarefree and general cutoffs 94 6049
+k 7 digits in the squarefree and general cutoffs 197 25297
+k 8 digits in the squarefree and general cutoffs 409 104992
+Lean 4.33.1 checked PrimitiveBound.lean with warnings as errors.

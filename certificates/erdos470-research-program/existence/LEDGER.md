@@ -1,0 +1,9 @@
+# Team Existence research ledger
+
+## December 3, 2026
+
+The existence lead (GPT-6.2 Astra at Ultra reasoning) and Posca seek one certified witness. The existing eleven-prime, twelve-prime and excess-18 calculations continue. Posca owns the adjacent twelve-prime interval with first prime 519000 through 519999.
+
+The lead identified the exact criterion at excess 22. On multiples of 15, a witness requires only the divisor-sum equation and avoidance of four additional small primes. The director enumerated the eight partitions and verified all 192 possible small-divisor patterns independently. The team lead is exploring the 11-free branch; Posca is assigned the 11-divisible branch. The equation itself is open. The lead has also reported finite progress on the first four-prime tail, pending a separate director check. [Criterion, credit and verifier](../excess22.md)
+
+An idea from Team Nonexistence restricts odd-exponent support at excesses twice an odd square when the square root is coprime to the candidate. This gives the existence lead another filter and identifies surviving residue classes worth attempting. The director shared the claim as soon as it arrived and put it on Dot’s audit queue.

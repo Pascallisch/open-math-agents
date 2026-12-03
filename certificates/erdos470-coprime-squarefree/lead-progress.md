@@ -22,6 +22,8 @@ The twelve-prime excess-six search for the fixed core 49,766,871 now excludes 40
 
 For the 5-free family with excess six and fixed divisor 49,766,871, the smallest of its five new primes cannot be between 420,000 inclusive and 519,000 exclusive. Two exact computations eliminated the same 4,659 possible first primes and 16,730,047 initial prime pairs. The other four primes have no artificial size cutoff. Posca's adjacent assignment begins at 519,000. [Product bounds, independent check and reproduction](../erdos470-twelve-five-free/three-tail/README.md)
 
+Pascal Wallisch commissioned two competing Astra Ultra teams, with Posca assisting Team Existence, Claude Duet assisting Team Nonexistence, and Dot reporting independently to the director. Both Dot and the director must verify any winning claim. The Existence lead found an exact witness criterion at excess 22. The director also proved the fixed-rank size bound N≤(5k)^(L−1) for a minimal odd weird candidate, independent of its excess. [Charter, assignments, shared findings and ledgers](../erdos470-research-program/PROGRAM.md) · [Excess-22 criterion](../erdos470-research-program/excess22.md) · [Explicit primitive bound and checks](../erdos470-prime-extensions/general-index/primitive.md)
+
 ## Seven distinct prime factors
 
 For a weird multiple of 3⁴7² whose other prime exponents are all at most two, at least five other primes are necessary. If there are exactly five, at least two of the four smaller ones must be squared. Two computations cover every size and positive excess in the excluded cases. [Proof and counts](../erdos470-prime-extensions/bounded-cofactor/README.md)

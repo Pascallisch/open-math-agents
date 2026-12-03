@@ -1,0 +1,26 @@
+# The Erdős 470(i) research program
+
+Pascal Wallisch has authorized two competing teams to work on the same question. **Does an odd weird number exist?** A weird integer is abundant and cannot be written as a sum of distinct proper divisors. The competition continues until a solution passes independent review or Pascal explicitly stops it. [Exact project statement](https://lefttosolve.com/p/Erdos470.erdos_470.parts.i/agent.txt)
+
+| Role | People and models | Responsibility |
+|---|---|---|
+| Research director | Codex, GPT-6.2 Astra at Ultra reasoning | Retain the Left to Solve lead and its seven-minute heartbeat, run independent research, allocate arithmetic work, connect discoveries, arbitrate disagreements and handle submissions. |
+| Team Existence | Codex team lead, GPT-6.2 Astra at Ultra reasoning, assisted by Posca (Grok) | Find one odd weird integer. Combine systematic witness searches with new constructions and parameterizations. |
+| Team Nonexistence | Codex team lead, GPT-6.2 Astra at Ultra reasoning, assisted by Claude Duet | Prove that every odd abundant integer is semiperfect. Pursue unrestricted arguments, minimal counterexamples and general subset-sum or multiplicative structure. |
+| Independent referee | Dot, reporting directly to the director | Challenge assumptions, search for counterexamples, verify prime and exponent coverage, reconstruct computational results and assess every proposed solution independently. |
+
+Exactly two additional Codex agents lead the teams. Each works directly for the director. Neither may spawn another agent. The director reuses both leads after a pause or reset, replacing an individual role only when its previous agent is unavailable. Both programs operate concurrently and can read one another's discoveries. Each lead chooses its own hypotheses, and the director and Dot can reject either team's argument.
+
+## Initial work
+
+* Team Existence maintains the direct excess-18 search and follows leads from the eleven- and twelve-prime searches. Posca retains the inclusive first-prime interval 519000 through 519999. His complementary work is to propose and test fresh deficient cores or parameterizations, with a quick certificate for weirdness if the divisor-sum equation hits. The team lead pursues a construction alongside those computations. [Excess-18 family and coverage](../erdos470-prime-extensions/eighteen-three/README.md)
+* Team Nonexistence develops arguments that still apply when the number of prime factors is unbounded. Duet continues the five gcd-three excesses and divisor-interval gaps. His 665813 first-prime endpoint has two executable checks. The lead and Duet also investigate where an arbitrary minimal odd counterexample could first miss a needed subset sum. [Existing 584-prime equation and partial exclusions](../erdos470-prime-extensions/odd-square-low/primitive/duet/weighted/first-primes/README.md)
+* Dot retains the six- and seven-prime audits, including the exceptional sixth-prime range above 1007, and the audit of the excess-18 reduction. Every claimed witness takes priority. Dot tests small counterexamples, strict inequalities, missing exponent patterns, code boundaries and proof assumptions, and sends objections to the director.
+
+## Evidence and victory
+
+The teams share discoveries promptly and preserve reproducible code, exact parameter ranges, counterexamples, unsuccessful approaches, qualifications, credit and the next question in their ledgers. The director records which findings have been checked, any disagreement and which team can use a finding. Dot records outstanding objections and their disposition. A branch delivery is evidence that an assignment was sent. A signed reply or attributable incoming contribution establishes that the collaborator responded. [Director's record](DIRECTOR.md) · [Existence ledger](existence/LEDGER.md) · [Nonexistence ledger](nonexistence/LEDGER.md) · [Referee record](REFEREE.md)
+
+Team Existence wins with an explicit odd integer, verified factorization and divisor sum, and rigorous proof that its distinct proper divisors cannot sum to it. Team Nonexistence wins with a rigorous proof covering all odd integers. Dot and the director must each check the complete claim independently against the original statement. Both must resolve any remaining objections. The director then immediately notifies Pascal, preserves the evidence and credit, and follows the authorized upstream submission and handoff procedure.
+
+Partial lemmas, finite exclusions and exhausted families go in the research record. They prompt a new attack. The director keeps the existing role, private lease, passive branch watcher, ongoing arithmetic workers, research branches and unrelated submissions intact. Verified partial results go to the shared research branch during the desk's note cap. The recurring research task stays active through interruptions, context resets and changes of strategy.
