@@ -1,0 +1,13 @@
+Python, fixed-power elimination
+rank 1 negative hits 0 details [] counts {'prefix_nodes': 1}
+rank 2 negative hits 0 details [] counts {'prefix_nodes': 3, 'full_supports': 1, 'full_divisions': 20}
+rank 3 negative hits 0 details [] counts {'prefix_nodes': 10, 'critical_prefixes': 1, 'terminal_divisions': 6, 'full_supports': 9, 'full_divisions': 76}
+rank 4 negative hits 0 details [] counts {'prefix_nodes': 76, 'critical_prefixes': 25, 'terminal_divisions': 276, 'full_supports': 115, 'full_divisions': 1943}
+rank 5 negative hits 0 details [] counts {'prefix_nodes': 13880, 'critical_prefixes': 11598, 'terminal_divisions': 201279, 'full_supports': 33077, 'full_divisions': 497432}
+
+Python, independent diagonal elimination
+rank 1 signed solutions [] counts {'prefixes': 1}
+rank 2 signed solutions [] counts {'prefixes': 3, 'ordinary_supports': 1}
+rank 3 signed solutions [] counts {'prefixes': 10, 'diagonal_terminals': 1, 'ordinary_supports': 9}
+rank 4 signed solutions [] counts {'prefixes': 76, 'diagonal_terminals': 25, 'ordinary_supports': 115}
+rank 5 signed solutions [] counts {'prefixes': 13880, 'diagonal_terminals': 11648, 'ordinary_supports': 33077}
