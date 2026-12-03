@@ -1,0 +1,9 @@
+Maximum small prime in (127,139], three other primes above 211.
+{"ceiling": 139, "counts": {"cores": 95, "exact_tests": 56150741, "middle_prefixes": 4419}, "largest_penultimate_cap": 31636797}
+coarse cores 95 coarse extended prefixes 4500 penultimate cap 47455195
+exponent contexts 84897 exact prime trials 35912131 integral 0
+
+Maximum small prime in (139,149], three other primes above 211.
+{"ceiling": 149, "counts": {"cores": 30, "exact_tests": 7939754, "middle_prefixes": 1324}, "largest_penultimate_cap": 5653679}
+coarse cores 30 coarse extended prefixes 1366 penultimate cap 8480517
+exponent contexts 41248 exact prime trials 5527805 integral 0

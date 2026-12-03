@@ -78,6 +78,8 @@ A broader computation excludes n ≤ 10⁴² for all odd n coprime to both 3 and
 
 ## Two powers at arbitrary excess and cofactor rank
 
+An odd weird multiple of 3969 at excess 135 has at least 355 decimal digits. The bound allows any number of primes and all exponents. If exactly 29 distinct primes occur, at least 18 besides 3 and 7 must occur to at least the fourth power. With at most one cofactor exponent above two, at least 301,353 distinct cofactor primes are required. [Proofs and independent arithmetic certificates](../erdos470-prime-extensions/odd-square-low/mixed/README.md)
+
 An odd weird multiple of 3,969 at excess 135 must have at least 29 distinct prime factors. Two independent computations excluded all supports with 26 primes besides 3 and 7, including the final primes above 100,000, with arbitrary even exponents throughout. Separately, for every fixed odd s and excess 15s², the exponents at any fixed prime in 29 of 32 invertible residue classes modulo 120 belong to a set of density zero. [Complete 26-prime cofactor exclusion](../erdos470-prime-extensions/odd-square-low/rank26/projection/README.md) · [Exponent restriction, proof and finite exceptions](../erdos470-prime-extensions/odd-square-low/successor/README.md)
 
 For any fixed number of distinct primes, an explicit positive gap separates the divisor-sum index from two for all odd squares and for all odd squarefree integers. This gives an effective size bound for either family at bounded excess. In the squared-cofactor family divisible by 3969 at excess 15, every choice of five or six cofactor primes and both seed exponents has now been excluded. At least seven primes besides 3 and 7 are required. [Gap proof, Lean arithmetic and the two independent searches](../erdos470-prime-extensions/odd-square-low/gap/README.md)
@@ -103,6 +105,8 @@ Suppose n=3ᵃ7ᵇm with a,b≥2, 3 dividing b+1, m squarefree and coprime to 21
 A direct witness search with eleven to thirteen cofactor primes subsequently checked 1,566,630 positive limiting prefixes for the starting primes 31,37,43,67,79,103,109. Both computations covered all sizes of the last prime and both exponents on their stated supports. Neither found an integral terminal. [Scope, programs and checked rows](../erdos470-excess-six/double-powers/higher/README.md)
 
 ## Repeated powers of 3 at excess six
+
+For N=3ᵃm of excess six, a≥2, with m squarefree and coprime to 30, at least four primes of m exceed 149 and at least three exceed 211. Two independent searches exhaust the new cases with maximum small prime in (127,149]. [Proof, counts and both programs](../erdos470-excess-six/powers/beyond113/continuation.md)
 
 An odd excess-six solution N=3ᵃm, a≥2, with m squarefree and coprime to 30, needs four primes of m above 127 and three above 211. Two searches excluded every cofactor which would violate the strengthened bound. [Witness search and exact transcripts](../erdos470-excess-six/powers/beyond113/README.md)
 

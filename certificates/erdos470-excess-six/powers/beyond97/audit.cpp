@@ -99,7 +99,7 @@ int main(int argc, char **argv) {
     return 2;
   U cap = std::stoul(argv[1]);
   U previous = argc == 3 ? std::stoul(argv[2]) : 97;
-  if (cap < 101 || cap > 127 || previous < 97 || cap <= previous)
+  if (cap < 101 || cap > 211 || previous < 97 || cap <= previous)
     return 2;
   Engine{cap, previous}.run();
 }
