@@ -21,7 +21,7 @@ def pair(p, e):
     return n, (p * n - 1) // (p - 1)
 
 
-def inspect(ps, start, E, stats, hit):
+def inspect(ps, start, E, stats, hit, record_upper=None):
     forbidden = 5 * prod(ps[1:])
 
     @lru_cache(None)
@@ -47,9 +47,13 @@ def inspect(ps, start, E, stats, hit):
             w //= 3
         if rem < 0 or gcd(fixed_s, forbidden) > 1:
             return
-        if fixed_s * prod(ps[i] for i in free) <= 2 * fixed_n * prod(
-            ps[i] - 1 for i in free
-        ):
+        upper_num = fixed_s * prod(ps[i] for i in free)
+        upper_den = fixed_n * prod(ps[i] - 1 for i in free)
+        if upper_num <= 2 * upper_den:
+            if upper_num == 2 * upper_den:
+                assert not free
+            elif record_upper is not None:
+                record_upper(upper_num, upper_den)
             return
         low = list(lower)
         N = fixed_n

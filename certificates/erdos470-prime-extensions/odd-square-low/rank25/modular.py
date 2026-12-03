@@ -16,7 +16,7 @@ A, B = primary["A"], primary["B"]
 geom = primary["geom"]
 
 
-def check(ps, stats, hit):
+def check(ps, stats, hit, record_upper=None):
     forbid = 5 * prod(ps[1:])
 
     @lru_cache(None)
@@ -38,6 +38,10 @@ def check(ps, stats, hit):
         T = sfixed * prod(p for p, e in zip(ps, lower) if e is not None)
         D = nfixed * prod(p - 1 for p, e in zip(ps, lower) if e is not None)
         if T <= 2 * D:
+            if T == 2 * D:
+                assert not free
+            elif record_upper is not None:
+                record_upper(T, D)
             return
         least = [first(ps[i], lower[i], quota) for i in free]
         N = nfixed * prod(x[1] for x in least)
@@ -73,7 +77,7 @@ def check(ps, stats, hit):
         new[i] = e + 2
         visit(free, tuple(new), quota, nfixed, sfixed)
 
-    visit(tuple(range(len(ps))), (4, 2) + (2,) * 25, 3, 1, 1)
+    visit(tuple(range(len(ps))), (4, 2) + (2,) * (len(ps) - 2), 3, 1, 1)
 
 
 def main():

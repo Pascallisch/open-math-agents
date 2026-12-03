@@ -1,0 +1,24 @@
+Prime cutoff: 100000000
+Classification records: 1857765
+SHA-256 of each complete TSV: f1fc3daea9b372b613c11ca3274d9bf152cc02acd47aecef42b6ab0aeb43fab7
+
+Exact lower bounds from products and checked tail
+{"E": 5, "j": 0, "minimum": 1976, "special": [], "crosses_at": 253427}
+{"E": 15, "j": 0, "minimum": 4, "special": [43], "crosses_at": 41}
+{"E": 23, "j": 0, "minimum": 62, "special": [], "crosses_at": 4409}
+{"E": 45, "j": 0, "minimum": 8, "special": [19, 31], "crosses_at": 197}
+{"E": 45, "j": 1, "minimum": 24, "special": [19], "crosses_at": 1181}
+{"E": 45, "j": 2, "minimum": 1976, "special": [], "crosses_at": 253427}
+{"E": 135, "j": 0, "minimum": 1221669, "special": [199, 211, 241], "last": 99999257, "used": 412566, "extra": 809102, "upper_six": 1984261}
+
+Independently confirmed by verify.py on the second complete file.
+
+All-seed-exponent borderline checks, zero candidates
+{"E": 15, "j": 0, "k": 4, "ordinary_cap": 69, "special_cap": 75, "supports": 2, "digest": "6f553f03f9ac22c3b1f711064f709262ef999af34e1d2c1b3905641710b88d1f", "direction": "forward"}
+{"E": 23, "j": 0, "k": 62, "ordinary_cap": 4524, "special_cap": 0, "supports": 3, "digest": "317d45750296ad0eeb81c0f2dfea08769b481e7176174f93ac3d5c2e2646328a", "direction": "forward"}
+{"E": 45, "j": 0, "k": 8, "ordinary_cap": 36684, "special_cap": 36, "supports": 399, "digest": "df3302ac11fbe6c24f4b52cf6bd79720c7b2191eca2559ee1fe872067cd06cf2", "direction": "forward"}
+{"E": 45, "j": 1, "k": 24, "ordinary_cap": 1781, "special_cap": 19, "supports": 46, "digest": "cf3b2f43ace9e2af87d3c90355d4b5504fbb451b819ac863554d54b14d2b5ef1", "direction": "forward"}
+{"E": 15, "j": 0, "k": 4, "ordinary_cap": 69, "special_cap": 75, "supports": 2, "digest": "6f553f03f9ac22c3b1f711064f709262ef999af34e1d2c1b3905641710b88d1f", "direction": "backward"}
+{"E": 23, "j": 0, "k": 62, "ordinary_cap": 4524, "special_cap": 0, "supports": 3, "digest": "317d45750296ad0eeb81c0f2dfea08769b481e7176174f93ac3d5c2e2646328a", "direction": "backward"}
+{"E": 45, "j": 0, "k": 8, "ordinary_cap": 36684, "special_cap": 36, "supports": 399, "digest": "df3302ac11fbe6c24f4b52cf6bd79720c7b2191eca2559ee1fe872067cd06cf2", "direction": "backward"}
+{"E": 45, "j": 1, "k": 24, "ordinary_cap": 1781, "special_cap": 19, "supports": 46, "digest": "cf3b2f43ace9e2af87d3c90355d4b5504fbb451b819ac863554d54b14d2b5ef1", "direction": "backward"}
