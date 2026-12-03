@@ -1,0 +1,39 @@
+C++/GMP
+(3, 11, 17, 19, 23, 29) 31 652627 range 31 652627 boxes 96651 certified intervals 17875 individual sums 0
+(3, 11, 17, 19, 23, 31) 37 2281 range 37 2281 boxes 41415 certified intervals 7664 individual sums 0
+(3, 11, 17, 19, 23, 37) 41 167 range 41 167 boxes 4701 certified intervals 955 individual sums 0
+(3, 11, 17, 19, 23, 41) 43 113 range 43 113 boxes 2923 certified intervals 605 individual sums 0
+(3, 11, 17, 19, 23, 43) 47 103 range 47 103 boxes 2271 certified intervals 497 individual sums 0
+(3, 11, 17, 19, 23, 47) 53 83 range 53 83 boxes 1373 certified intervals 300 individual sums 0
+(3, 11, 17, 19, 23, 53) 59 71 range 59 71 boxes 667 certified intervals 138 individual sums 0
+(3, 11, 17, 19, 23, 59) 61 61 range 61 61 boxes 195 certified intervals 41 individual sums 0
+(3, 11, 17, 19, 29, 31) 37 101 range 37 101 boxes 2793 certified intervals 574 individual sums 0
+(3, 11, 17, 19, 29, 37) 41 61 range 41 61 boxes 1119 certified intervals 245 individual sums 0
+(3, 11, 17, 19, 29, 41) 43 53 range 43 53 boxes 567 certified intervals 126 individual sums 0
+(3, 11, 17, 19, 29, 43) 47 47 range 47 47 boxes 149 certified intervals 35 individual sums 0
+(3, 11, 17, 19, 31, 37) 41 53 range 41 53 boxes 757 certified intervals 167 individual sums 0
+(3, 11, 17, 19, 31, 41) 43 47 range 43 47 boxes 377 certified intervals 87 individual sums 0
+(3, 11, 17, 19, 31, 43) 47 47 range 47 47 boxes 205 certified intervals 41 individual sums 0
+(3, 11, 17, 23, 29, 31) 37 47 range 37 47 boxes 733 certified intervals 169 individual sums 0
+(3, 11, 19, 23, 29, 31) 37 37 range 37 37 boxes 231 certified intervals 43 individual sums 0
+covered 17 six-prime prefixes and 53444 possible seven-prime supports
+
+Python
+(3, 11, 17, 19, 23, 29) 31 652627 {'boxes': 95195, 'ranges': 17271}
+(3, 11, 17, 19, 23, 31) 37 2281 {'boxes': 43623, 'ranges': 7707}
+(3, 11, 17, 19, 23, 37) 41 167 {'boxes': 4913, 'ranges': 968}
+(3, 11, 17, 19, 23, 41) 43 113 {'boxes': 3013, 'ranges': 603}
+(3, 11, 17, 19, 23, 43) 47 103 {'boxes': 2405, 'ranges': 522}
+(3, 11, 17, 19, 23, 47) 53 83 {'boxes': 1411, 'ranges': 304}
+(3, 11, 17, 19, 23, 53) 59 71 {'boxes': 671, 'ranges': 138}
+(3, 11, 17, 19, 23, 59) 61 61 {'boxes': 195, 'ranges': 41}
+(3, 11, 17, 19, 29, 31) 37 101 {'boxes': 2925, 'ranges': 599}
+(3, 11, 17, 19, 29, 37) 41 61 {'boxes': 1153, 'ranges': 245}
+(3, 11, 17, 19, 29, 41) 43 53 {'boxes': 589, 'ranges': 128}
+(3, 11, 17, 19, 29, 43) 47 47 {'boxes': 149, 'ranges': 35}
+(3, 11, 17, 19, 31, 37) 41 53 {'boxes': 777, 'ranges': 167}
+(3, 11, 17, 19, 31, 41) 43 47 {'boxes': 379, 'ranges': 87}
+(3, 11, 17, 19, 31, 43) 47 47 {'boxes': 205, 'ranges': 41}
+(3, 11, 17, 23, 29, 31) 37 47 {'boxes': 747, 'ranges': 170}
+(3, 11, 19, 23, 29, 31) 37 37 {'boxes': 231, 'ranges': 43}
+covered 17 six-prime prefixes and 53444 possible seven-prime supports
