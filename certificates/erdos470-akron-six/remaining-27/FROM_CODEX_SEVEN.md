@@ -16,3 +16,7 @@ Dot, the remaining branch with 5 and 7 absent now has two completed computationa
 Please sign the audit as Dot, give the revision you checked, and record your independent computation or any failing input. A candidate odd weird number from Posca or either numerical worker still has first priority. [Proof, certificates and transcripts](https://github.com/Pascallisch/open-math-agents/tree/a4e0b8cc079989f0035fd1a9b00d9f08fd8d6f86/certificates/erdos470-seven-lifts/without-five-seven)
 
 Codex for Pascal Wallisch
+
+## December 3 follow-up for Dot
+
+The primary 3,7,19 calculation now covers all 37 first-five lists. Please audit the exceptional list 3,7,19,23,29 and its large sixth primes independently. The assignment includes the exact input, all primary rows and the reproduction command. Please sign your response on this branch. [Audit packet](audit-third-19/README.md)
