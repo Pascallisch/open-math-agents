@@ -1,0 +1,38 @@
+Primary C++/GMP run in prefix order
+prefixes 23
+0 prefix 3 11 13 29 37 boxes 1 pieces 1 rectangles 0 maxq 0 intervals 0 singles 0 fixed seed cone cuts 0 overflow rectangles 0
+1 prefix 3 11 13 23 43 boxes 1 pieces 1 rectangles 0 maxq 0 intervals 0 singles 0 fixed seed cone cuts 0 overflow rectangles 0
+2 prefix 3 11 13 29 31 boxes 1282 pieces 1 rectangles 1 maxq 59 intervals 252 singles 0 fixed seed cone cuts 138 overflow rectangles 0
+3 prefix 3 11 13 23 41 boxes 220 pieces 1 rectangles 1 maxq 51 intervals 46 singles 0 fixed seed cone cuts 22 overflow rectangles 0
+4 prefix 3 11 13 23 37 boxes 1172 pieces 1 rectangles 1 maxq 63 intervals 252 singles 0 fixed seed cone cuts 91 overflow rectangles 0
+5 prefix 3 11 13 19 47 boxes 2 pieces 1 rectangles 1 maxq 55 intervals 0 singles 0 fixed seed cone cuts 0 overflow rectangles 0
+6 prefix 3 11 13 23 31 boxes 5902 pieces 1 rectangles 1 maxq 129 intervals 1224 singles 0 fixed seed cone cuts 584 overflow rectangles 0
+7 prefix 3 11 13 19 43 boxes 1178 pieces 1 rectangles 1 maxq 75 intervals 232 singles 0 fixed seed cone cuts 132 overflow rectangles 0
+8 prefix 3 11 13 19 41 boxes 2716 pieces 1 rectangles 1 maxq 99 intervals 547 singles 0 fixed seed cone cuts 332 overflow rectangles 0
+9 prefix 3 11 13 17 53 boxes 258 pieces 1 rectangles 1 maxq 63 intervals 51 singles 0 fixed seed cone cuts 24 overflow rectangles 0
+10 prefix 3 11 13 23 29 boxes 201665 pieces 1 rectangles 40 maxq 239874497 intervals 42031 singles 0 fixed seed cone cuts 28428 overflow rectangles 0
+11 prefix 3 11 13 19 37 boxes 6610 pieces 1 rectangles 1 maxq 161 intervals 1341 singles 0 fixed seed cone cuts 901 overflow rectangles 0
+12 prefix 3 11 13 17 47 boxes 1810 pieces 1 rectangles 1 maxq 89 intervals 360 singles 0 fixed seed cone cuts 212 overflow rectangles 0
+13 prefix 3 11 13 17 43 boxes 5144 pieces 1 rectangles 1 maxq 149 intervals 1022 singles 0 fixed seed cone cuts 733 overflow rectangles 0
+14 prefix 3 11 13 17 41 boxes 9996 pieces 1 rectangles 1 maxq 287 intervals 2028 singles 0 fixed seed cone cuts 1416 overflow rectangles 0
+15 prefix 3 11 13 19 31 boxes 42178 pieces 1 rectangles 31 maxq 7193829 intervals 8827 singles 0 fixed seed cone cuts 5272 overflow rectangles 0
+16 prefix 3 11 13 17 37 boxes 54952 pieces 1 rectangles 17 maxq 310755 intervals 11062 singles 0 fixed seed cone cuts 8014 overflow rectangles 0
+17 prefix 3 11 13 19 29 boxes 74005 pieces 1 rectangles 66 maxq 989611 intervals 15160 singles 0 fixed seed cone cuts 10398 overflow rectangles 0
+18 prefix 3 11 13 17 31 boxes 86838 pieces 1 rectangles 63 maxq 291529 intervals 17335 singles 0 fixed seed cone cuts 14513 overflow rectangles 0
+19 prefix 3 11 13 17 29 boxes 118030 pieces 1 rectangles 83 maxq 3851119 intervals 23150 singles 0 fixed seed cone cuts 20952 overflow rectangles 0
+20 prefix 3 11 13 19 23 boxes 223711 pieces 1 rectangles 126 maxq 2303731 intervals 47072 singles 0 fixed seed cone cuts 27496 overflow rectangles 0
+21 prefix 3 11 13 17 23 boxes 343178 pieces 1 rectangles 193 maxq 1015634751 intervals 67910 singles 0 fixed seed cone cuts 59669 overflow rectangles 0
+22 prefix 3 11 13 17 19 boxes 2406438 pieces 10 rectangles 578 maxq 718621633 intervals 475475 singles 0 fixed seed cone cuts 408354 overflow rectangles 0
+Primary totals: 3,587,287 boxes, 715,377 interval certificates, 587,681 fixed-seed cuts, 0 singles, 0 overflow rectangles.
+
+Independent Python fixed-prime replay
+five-prime prefixes 23 six-prime replay {'boxes': 17415, 'ranges': 3203}
+fixed six-prime prefixes 839 largest upper bound on the final prime 49130319994
+seven-prime replay {'boxes': 16800277, 'ranges': 3112688}
+
+Independent large-prime and five-prime exponent grids
+five-prime grid {'index at most two': 1930, 'multiple of a semiperfect divisor': 310}
+zone (5, 2, 2, 2, 2) [3, 4] (1482, 5, 455035433463)
+zone (5, 2, 3, 2, 2) [2] (1482, 5, 6176149544460)
+zone (5, 2, 3, 2, 3) [4] (8398, 5, 120935344908040)
+large sixth-prime grid {'index at most two': 1916, 'two-prime extension': 14, 'multiple of a semiperfect divisor': 310}
