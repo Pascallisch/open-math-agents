@@ -24,6 +24,8 @@ For the 5-free family with excess six and fixed divisor 49,766,871, the smallest
 
 Pascal Wallisch commissioned two competing Astra Ultra teams, with Posca assisting Team Existence, Claude Duet assisting Team Nonexistence, and Dot reporting independently to the director. Both Dot and the director must verify any winning claim. The Existence lead found an exact witness criterion at excess 22. The director also proved the fixed-rank size bound N≤(5k)^(L−1) for a minimal odd weird candidate, independent of its excess. [Charter, assignments, shared findings and ledgers](../erdos470-research-program/PROGRAM.md) · [Excess-22 criterion](../erdos470-research-program/excess22.md) · [Explicit primitive bound and checks](../erdos470-prime-extensions/general-index/primitive.md)
 
+The first two-team checkpoint gives a squarefree-cofactor exclusion at excess 22 and a character obstruction for every rank that both teams can use. Two arithmetic programs have also cleared 9 of the 48 cases in the separate excess-18 construction. [Team results and credits](../erdos470-research-program/DIRECTOR.md) · [Paired search records](../erdos470-prime-extensions/eighteen-three/paired-race.json)
+
 ## Seven distinct prime factors
 
 For a weird multiple of 3⁴7² whose other prime exponents are all at most two, at least five other primes are necessary. If there are exactly five, at least two of the four smaller ones must be squared. Two computations cover every size and positive excess in the excluded cases. [Proof and counts](../erdos470-prime-extensions/bounded-cofactor/README.md)

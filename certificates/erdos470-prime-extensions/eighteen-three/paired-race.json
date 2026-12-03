@@ -1,0 +1,278 @@
+[
+  {
+    "scope": {
+      "estimate": 1430851150,
+      "exponent": 10,
+      "fixed": 3,
+      "free_min": 6,
+      "largest": 102097254,
+      "prefixes": 2352
+    },
+    "checks": {
+      "native": {
+        "exponent": 10,
+        "exponent_contexts": 34617,
+        "fixed": 3,
+        "integral": 0,
+        "prime_cap": 153145881,
+        "prime_trials": 242540054,
+        "rows": 2352
+      },
+      "python": {
+        "counts": {
+          "exponent_tests": 65420146,
+          "penultimate_primes": 34742919,
+          "residue_quotients": 18872875
+        },
+        "exponent": 10,
+        "fixed": 3,
+        "largest_p": 102097254,
+        "rows": 2352
+      }
+    }
+  },
+  {
+    "scope": {
+      "estimate": 2903853790,
+      "exponent": 12,
+      "fixed": 3,
+      "free_min": 6,
+      "largest": 638507543,
+      "prefixes": 2810
+    },
+    "checks": {
+      "native": {
+        "exponent": 12,
+        "exponent_contexts": 42347,
+        "fixed": 3,
+        "integral": 0,
+        "prime_cap": 957761314,
+        "prime_trials": 412798844,
+        "rows": 2810
+      },
+      "python": {
+        "counts": {
+          "exponent_tests": 135322651,
+          "penultimate_primes": 64536178,
+          "residue_quotients": 26514034
+        },
+        "exponent": 12,
+        "fixed": 3,
+        "largest_p": 638507543,
+        "rows": 2810
+      }
+    }
+  },
+  {
+    "scope": {
+      "estimate": 2003123145,
+      "exponent": 16,
+      "fixed": 3,
+      "free_min": 6,
+      "largest": 230759139,
+      "prefixes": 2889
+    },
+    "checks": {
+      "native": {
+        "exponent": 16,
+        "exponent_contexts": 48067,
+        "fixed": 3,
+        "integral": 0,
+        "prime_cap": 346138708,
+        "prime_trials": 376215351,
+        "rows": 2889
+      },
+      "python": {
+        "counts": {
+          "exponent_tests": 97546086,
+          "penultimate_primes": 48196843,
+          "residue_quotients": 28012208
+        },
+        "exponent": 16,
+        "fixed": 3,
+        "largest_p": 230759139,
+        "rows": 2889
+      }
+    }
+  },
+  {
+    "scope": {
+      "estimate": 3099114281,
+      "exponent": 12,
+      "fixed": 7,
+      "free_min": 66,
+      "largest": 2141689181,
+      "prefixes": 2819
+    },
+    "checks": {
+      "native": {
+        "exponent": 12,
+        "exponent_contexts": 79779,
+        "fixed": 7,
+        "integral": 0,
+        "prime_cap": 3212533771,
+        "prime_trials": 1586298804,
+        "rows": 2819
+      },
+      "python": {
+        "counts": {
+          "penultimate_primes": 62696975
+        },
+        "exponent": 12,
+        "fixed": 7,
+        "largest_p": 2141689181,
+        "rows": 2819
+      }
+    }
+  },
+  {
+    "scope": {
+      "estimate": 3123194131,
+      "exponent": 15,
+      "fixed": 7,
+      "free_min": 66,
+      "largest": 2165553710,
+      "prefixes": 2819
+    },
+    "checks": {
+      "native": {
+        "exponent": 15,
+        "exponent_contexts": 101765,
+        "fixed": 7,
+        "integral": 0,
+        "prime_cap": 3248330565,
+        "prime_trials": 1920745195,
+        "rows": 2819
+      },
+      "python": {
+        "counts": {
+          "penultimate_primes": 63101593
+        },
+        "exponent": 15,
+        "fixed": 7,
+        "largest_p": 2165553710,
+        "rows": 2819
+      }
+    }
+  },
+  {
+    "scope": {
+      "estimate": 3123265113,
+      "exponent": 18,
+      "fixed": 7,
+      "free_min": 66,
+      "largest": 2165624063,
+      "prefixes": 2819
+    },
+    "checks": {
+      "native": {
+        "exponent": 18,
+        "exponent_contexts": 119763,
+        "fixed": 7,
+        "integral": 0,
+        "prime_cap": 3248436095,
+        "prime_trials": 2234232005,
+        "rows": 2819
+      },
+      "python": {
+        "counts": {
+          "penultimate_primes": 63102806
+        },
+        "exponent": 18,
+        "fixed": 7,
+        "largest_p": 2165624063,
+        "rows": 2819
+      }
+    }
+  },
+  {
+    "scope": {
+      "estimate": 3123265321,
+      "exponent": 21,
+      "fixed": 7,
+      "free_min": 66,
+      "largest": 2165624269,
+      "prefixes": 2819
+    },
+    "checks": {
+      "native": {
+        "exponent": 21,
+        "exponent_contexts": 141281,
+        "fixed": 7,
+        "integral": 0,
+        "prime_cap": 3248436402,
+        "prime_trials": 2556345092,
+        "rows": 2819
+      },
+      "python": {
+        "counts": {
+          "penultimate_primes": 63102810
+        },
+        "exponent": 21,
+        "fixed": 7,
+        "largest_p": 2165624269,
+        "rows": 2819
+      }
+    }
+  },
+  {
+    "scope": {
+      "estimate": 907931730,
+      "exponent": 6,
+      "fixed": 7,
+      "free_min": 66,
+      "largest": 63276912,
+      "prefixes": 2676
+    },
+    "checks": {
+      "native": {
+        "exponent": 6,
+        "exponent_contexts": 38001,
+        "fixed": 7,
+        "integral": 0,
+        "prime_cap": 94915368,
+        "prime_trials": 301236684,
+        "rows": 2676
+      },
+      "python": {
+        "counts": {
+          "penultimate_primes": 23776220
+        },
+        "exponent": 6,
+        "fixed": 7,
+        "largest_p": 63276912,
+        "rows": 2676
+      }
+    }
+  },
+  {
+    "scope": {
+      "estimate": 1349825280,
+      "exponent": 9,
+      "fixed": 7,
+      "free_min": 66,
+      "largest": 448063360,
+      "prefixes": 2818
+    },
+    "checks": {
+      "native": {
+        "exponent": 9,
+        "exponent_contexts": 61267,
+        "fixed": 7,
+        "integral": 0,
+        "prime_cap": 672095040,
+        "prime_trials": 613004527,
+        "rows": 2819
+      },
+      "python": {
+        "counts": {
+          "penultimate_primes": 32376845
+        },
+        "exponent": 9,
+        "fixed": 7,
+        "largest_p": 448063360,
+        "rows": 2818
+      }
+    }
+  }
+]
