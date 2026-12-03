@@ -25,7 +25,7 @@ def index_bound(B, V):
     return (3*x-1)*V, 2*x*B
 
 
-def small_cores():
+def small_cores(ceiling=ceiling):
     primes = sieve(ceiling)
     def visit(B, V, factors, start):
         if gcd(B, V) > 1 or V % 9 == 0 or 13*V >= 18*B:

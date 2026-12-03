@@ -102,6 +102,8 @@ A direct witness search with eleven to thirteen cofactor primes subsequently che
 
 ## Repeated powers of 3 at excess six
 
+For N=3ᵃm at excess six, with a≥2 and m squarefree and coprime to 30, at least four primes of m exceed 113 and at least three exceed 211. Two exact searches eliminated the new small prime products, covering all sizes for the three remaining primes and the power of three. Any integer satisfying the equation in this family would solve the existence problem. [Bounds, witness criterion and transcripts](../erdos470-excess-six/powers/beyond97/README.md)
+
 In the same family at least four distinct cofactor primes must exceed 97, and at least three must exceed 211. With just three primes above 97 the two independent searches give zero integral final primes. [Proof and three-prime searches](../erdos470-excess-six/powers/three-large/README.md)
 
 For n=3ᵃm with a≥2 and m squarefree and coprime to 30, an excess-six solution must have at least three prime factors of m greater than 211. The searches allow arbitrarily large exponents of 3, any number of factors of m, and arbitrarily large final two primes. [Proof and independent searches](../erdos470-excess-six/powers/large-bases/README.md)

@@ -1,0 +1,7 @@
+New set of small primes from 98 through 113, combined with any admissible earlier small primes and three primes above 211.
+Primary prime-first search completed with zero integral terminal candidates.
+{"ceiling": 113, "counts": {"cores": 205, "exact_tests": 253002986, "middle_prefixes": 19228}, "largest_penultimate_cap": 68818898}
+
+Independent exponent-first search
+coarse cores 117 coarse extended prefixes 11440 penultimate cap 103228346
+exponent contexts 135237 exact prime trials 54638321 integral 0
