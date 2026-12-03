@@ -1,0 +1,11 @@
+primitive-primary
+{"square": false, "no5": false, "cap": 138, "minimum": 138, "winners": [[138, 2835, 3, 35, 3, 30]]}
+{"square": false, "no5": true, "cap": 2730, "minimum": 2730, "winners": [[2730, 243243, 3, 1001, 4, 462]]}
+{"square": true, "no5": false, "cap": 921, "minimum": 921, "winners": [[921, 11025, 5, 441, 1, 36], [921, 11025, 7, 225, 1, 74]]}
+{"square": true, "no5": true, "cap": 5541921, "minimum": 1241331, "winners": [[1241331, 1524043521, 13, 53361, 3, 87906]]}
+
+primitive-audit
+{"square": false, "no5": false, "threshold": 138, "all_hits": [[138, 2835, 3]], "excess_subsets": {"2835": [135, 3]}}
+{"square": false, "no5": true, "threshold": 2730, "all_hits": [[2730, 243243, 3]], "excess_subsets": {"243243": [2673, 39, 11, 7]}}
+{"square": true, "no5": false, "threshold": 921, "all_hits": [[921, 11025, 5], [921, 11025, 7]], "excess_subsets": {"11025": [735, 175, 7, 3, 1]}}
+{"square": true, "no5": true, "threshold": 1241331, "all_hits": [[1241331, 1524043521, 13]], "excess_subsets": {"1524043521": [1184183, 53361, 3549, 231, 7]}}
