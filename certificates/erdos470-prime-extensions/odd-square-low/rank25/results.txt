@@ -1,0 +1,8 @@
+Simple exponent splitting
+{'supports': 10880, 'boxes': 100560352, 'upper_deficient': 25216429, 'lower_nondeficient': 25069187} ordered support digest ba13be69aef1f93c95936b77382a2b1a5e12c6a8482bd11d1dbc9a81c9a52112
+
+Budgeted splitting
+{'supports': 10880, 'regions': 610860, 'valuation_prunes': 5657} digest ba13be69aef1f93c95936b77382a2b1a5e12c6a8482bd11d1dbc9a81c9a52112
+
+Independent largest-first and diagonal enumeration
+prime supports 10880 regions 706854 ordered digest ba13be69aef1f93c95936b77382a2b1a5e12c6a8482bd11d1dbc9a81c9a52112
