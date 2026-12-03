@@ -4,6 +4,8 @@ The exact question is whether an odd weird number exists. On December 2, 2026, a
 
 ## The gcd-three proof at arbitrary rank
 
+At rank 584 and excess 665,286, either the first prime is 665813 or at least two primes are at most 665813. Two independent modular searches cover every final prime in this statement. For 19 smaller first primes they also exclude 2,798 specific first/last pairs. [Proof, thresholds and reproduction](../erdos470-prime-extensions/odd-square-low/primitive/duet/weighted/first-primes/README.md)
+
 At rank 584 and excess 665,286, the exact common divisor of the successor product across all eligible abundant selections is 2^965·3^297·13³·17⁵. The prime product has one residue modulo a 1,505-bit integer. Two independent calculations exclude every possible equation with largest prime at least 1,194,000. [Proofs of the gcd, counts and final-prime interval](../erdos470-prime-extensions/odd-square-low/primitive/duet/weighted/README.md)
 
 For the rank-584 squarefree gcd-three equation, the appended prime product is fixed modulo a 1,195-bit integer. Two checks verify every one of the 584 ordered-prime bounds and the forced divisibility 2^834·3^204 of the product of the successors. Separately, the least nonprimitive excess of an odd square coprime to 5 is 1,241,331. Its unique minimizer is semiperfect. Thus every odd weird number coprime to 5 through that positive odd excess must have all proper divisors deficient, at every rank. [Product congruence and bounds](../erdos470-prime-extensions/odd-square-low/primitive/duet/README.md) · [Four sharp primitive thresholds](../erdos470-prime-extensions/odd-square-low/primitive/README.md)
@@ -79,6 +81,8 @@ An ordered prime-power enumeration also excluded n ≤ 10⁴⁶. A second traver
 A broader computation excludes n ≤ 10⁴² for all odd n coprime to both 3 and σ(n) whose excess is a positive multiple of four at most 262,144. Both programs reported zero candidates before the divisor-subset test. [Full hypotheses and reproductions](../erdos470-excess-four/SMALL.md)
 
 ## Two powers at arbitrary excess and cofactor rank
+
+Two programs have completed 6 of the 48 remaining cases in the direct excess-18 search, with zero integral candidates there. [Completed cases and counts](../erdos470-prime-extensions/eighteen-three/paired-continuation.json)
 
 Every odd weird N of excess E and k distinct prime factors satisfies N≤2E(5k)^(L−1), where L is the product of min(e+1,4) over its exact prime exponents. This bounds size at fixed k and E even with unbounded multiplicities. [Proof, Lean arithmetic and independent checks](../erdos470-prime-extensions/general-index/README.md)
 
