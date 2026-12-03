@@ -1,0 +1,29 @@
+Python interval merge and prime-count bounds
+seed 443381204805 proper-divisor total 442612115643 missing sums 164
+excess 665286 all exponents [] squarefree gcd-three [] extra representations []
+all exponents at least 581 appended primes, final prime in lower-bound test 673247
+squarefree at least 584 appended primes, final prime in lower-bound test 679751
+excess 1331718 all exponents [666427, 666431, 666433, 666437, 666439] squarefree gcd-three [666431, 666433, 666437] extra representations []
+all exponents at least 1158 appended primes, final prime in lower-bound test 1348051
+squarefree at least 1166 appended primes, final prime in lower-bound test 1360607
+excess 2661198 all exponents [1329479, 1995913] squarefree gcd-three [1995913] extra representations []
+all exponents at least 2323 appended primes, final prime in lower-bound test 2695699
+squarefree at least 2336 appended primes, final prime in lower-bound test 2722067
+excess 442609454442 all exponents [442606793249, 442608122717] squarefree gcd-three [442608122717] extra representations []
+all exponents at least 384844742 appended primes, wheel classes 480
+squarefree at least 385470796 appended primes, wheel classes 270
+excess 442611450354 all exponents [442610118637] squarefree gcd-three [442610118637] extra representations [(666427, 3), (666431, 3), (666433, 3), (666437, 3), (666439, 3), (1995913, 3)]
+all exponents at least 384846477 appended primes, wheel classes 480
+squarefree at least 385472535 appended primes, wheel classes 270
+at predecessor deficiency 6 665286 forced common divisor of q and m/3 1
+at predecessor deficiency 6 1331718 forced common divisor of q and m/3 1
+at predecessor deficiency 6 2661198 forced common divisor of q and m/3 7
+at predecessor deficiency 6 442609454442 forced common divisor of q and m/3 7
+at predecessor deficiency 6 442611450354 forced common divisor of q and m/3 5
+
+Independent C++ endpoint bitsets and threshold checks
+665286 exceptions 0 squarefree 0 minimum tail counts 581 584 terminal common divisor 1
+1331718 exceptions 5 squarefree 3 minimum tail counts 1158 1166 terminal common divisor 1
+2661198 exceptions 2 squarefree 1 minimum tail counts 2323 2336 terminal common divisor 7
+442609454442 exceptions 2 squarefree 1 minimum tail counts 384844742 385470796 terminal common divisor 7
+442611450354 exceptions 1 squarefree 1 minimum tail counts 384846477 385472535 terminal common divisor 5
