@@ -1,0 +1,9 @@
+Python, fixing the penultimate prime before the exponent
+small-prime ceiling 199 prefix maximum above 0 counts {'prefixes': 22263, 'penultimate_limit': 23663125, 'eligible_penultimate': 4987218, 'exponent_trials': 44901881, 'largest_exponent': 85} integral terminals 0
+small-prime ceiling 211 prefix maximum above 199 counts {'prefixes': 24482, 'penultimate_limit': 24736611, 'eligible_penultimate': 7155741, 'exponent_trials': 57885982, 'largest_exponent': 81} integral terminals 0
+
+C++/GMP, fixing the exponent before the penultimate prime
+coarse prefixes 31422 coarse penultimate bound 35494687
+small-prime ceiling 199 prefix maximum above 0 exponent contexts 1162812 largest exponent revisited 133 penultimate prime trials 27228890 integral last primes before primality 0
+coarse prefixes 33492 coarse penultimate bound 37104916
+small-prime ceiling 211 prefix maximum above 199 exponent contexts 1312676 largest exponent revisited 140 penultimate prime trials 32149451 integral last primes before primality 0
