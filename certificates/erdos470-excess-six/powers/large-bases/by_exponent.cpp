@@ -115,6 +115,7 @@ struct Search {
     }
 };
 
+#ifndef ERDOS470_LIBRARY
 int main(int argc,char**argv) {
 #ifdef NDEBUG
     return 2;
@@ -133,3 +134,4 @@ int main(int argc,char**argv) {
              <<" largest exponent revisited "<<s.maxa<<" penultimate prime trials "<<s.prime_trials
              <<" integral last primes before primality "<<s.integral<<"\n";
 }
+#endif

@@ -1,0 +1,7 @@
+Python, prime first
+cutoff 97 first large prime at least 223 small cores 10 extended cores 728 largest penultimate bound 13164523
+eligible penultimate primes 590557 exact quotients 1660659 integral terminals 0
+
+C++/GMP, exponent first
+cutoff 97 coarse small cores 5 coarse extended cores 769 largest penultimate bound 19746785
+exponent contexts 3195 penultimate prime trials 303563 integral terminals 0

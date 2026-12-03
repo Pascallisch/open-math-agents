@@ -72,6 +72,8 @@ A broader computation excludes n ≤ 10⁴² for all odd n coprime to both 3 and
 
 ## Repeated powers of 3 at excess six
 
+In the same family at least four distinct cofactor primes must exceed 97, and at least three must exceed 211. With just three primes above 97 the two independent searches give zero integral final primes. [Proof and three-prime searches](../erdos470-excess-six/powers/three-large/README.md)
+
 For n=3ᵃm with a≥2 and m squarefree and coprime to 30, an excess-six solution must have at least three prime factors of m greater than 211. The searches allow arbitrarily large exponents of 3, any number of factors of m, and arbitrarily large final two primes. [Proof and independent searches](../erdos470-excess-six/powers/large-bases/README.md)
 
 Suppose n = 3ᵃm with a ≥ 2, m squarefree and coprime to 15, and σ(n) = 2n + 6. Then **m has at least nine distinct prime factors**. Every positive solution in this family would be odd and weird. For exactly eight cofactor primes, the exponent and first four primes were forced, leaving 2,215 possible first tail primes. Two complete programs agreed at every one of those primes and tested 9,143,219 eligible pairs (p,q). They found zero ways to finish the required factorization. The final two primes were allowed every size consistent with the equation. [Earlier exclusions](../erdos470-excess-six/powers/README.md) · [Forced prefix](../erdos470-excess-six/powers/EIGHT.md) · [Complete proof, ledgers and controls](../erdos470-excess-six/powers/four-prime-replay/COMPLETE.md)
