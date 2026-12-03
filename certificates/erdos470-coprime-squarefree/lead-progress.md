@@ -74,6 +74,8 @@ A broader computation excludes n ≤ 10⁴² for all odd n coprime to both 3 and
 
 ## Two powers at arbitrary excess and cofactor rank
 
+A direct witness search used the repeated-prime identity on 3,489 selected deficient cores with two unknown final primes and arbitrary terminal multiplicity. Two computations found zero candidates across 60,219 eligible (core, first prime, excess) triples at 8 through 55 total distinct primes. [Core selection and exact last-two-prime search](../erdos470-prime-extensions/repeated-witness/README.md)
+
 The largest cofactor prime can also occur to any power. Every abundant 3ᵃ7ᵇp₁⋯pₖ₋₁pₖᶜ is semiperfect for a≥4, b≥2, c≥1 and k≤5, with increasing odd cofactor primes coprime to 21. For a deficient precursor h of any rank and excess E below the repeated terminal prime, the only possible terminal prime is the quotient of 2h by 2h−σ(h). [General identity, proof and independent calculations](../erdos470-prime-extensions/repeated-terminal/README.md)
 
 For a≥4 and b≥2, every abundant 3ᵃ7ᵇt with squarefree t coprime to 21 and at most five primes in t is semiperfect. Two exhaustive signed-excess calculations cover all sizes of both exponents and all primes. If just the largest prime in t can repeat, its first weird prefix would still require one of eight excesses below 136. [Proof and independent verifiers](../erdos470-prime-extensions/signed-excess/README.md)
