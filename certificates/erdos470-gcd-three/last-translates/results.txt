@@ -1,0 +1,14 @@
+Primary exact checks
+first possible crossing 584 first gap remaining-rank floors [14764300, 9805842154844, 6513010909296417062]
+number of digits in remaining-rank floor at prefix 583 3402
+rank 584 smallest prime <= 665813 largest <= 1201303 at least 473 primes <= 679751
+rank 585 requires at least 384 primes <= 679751
+seed 443381204805 proper sum 442612115643 margin 3326515 width 442605462614 gap 26
+upper-spacing comparison 34523226083892 23055822649860 lower translate threshold 6653035
+integer controls 315 times 97, 53 and 43; middle translate gives 306=53+253
+
+Independent exact checks
+independent sieve, all 584 deficient prefix bounds and first crossing verified
+small admissible interval configurations 52843
+
+Lean 4.33.1 with Std and warnings as errors, exit 0

@@ -4,6 +4,8 @@ The exact question is whether an odd weird number exists. On December 2, 2026, a
 
 ## The gcd-three proof at arbitrary rank
 
+Three translates of the preceding divisor interval settle the final-prime case, including deficiency six, whenever the earlier layers pass and the excess reaches the seed margin. Fewer than 14,764,300 added primes guarantee the first 584 spacing inequalities. Any weird example with at most 585 appended primes would contain a prefix with exactly 584 or 585 and excess 665286. The rank-584 primes lie in a finite interval ending at 1,201,303. [Proof, equation, prime bounds and Lean checks](../erdos470-gcd-three/last-translates/README.md)
+
 For the seed 443,381,204,805 the five possible excesses up to 442,612,115,643 now have an exact criterion in terms of which appended primes divide the integer. It allows arbitrary exponents. The two largest excesses require more than 385 million appended primes in the squarefree gcd-three family. Predecessor deficiency six is impossible for three of the five excesses. [Tables, proofs and independent Python and C++ checks](../erdos470-gcd-three/five-excess/README.md)
 
 For the squarefree seed 443,381,204,805 and excess 665,286, every preceding prefix is deficient. If all earlier divisor layers bridge, a positive prefix deficiency other than 6 guarantees the last prime also bridges. The exceptional deficiency forces explicit residues for the last prime and the earlier tail product. The excess and the intermediate gaps still require separate arguments. [Proof and exact interval verifier](../erdos470-gcd-three/terminal-gap/README.md)
