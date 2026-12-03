@@ -7,7 +7,8 @@ struct Engine {
   std::vector<U> regular, special{1};
   Search terminal{0, 0};
   U selected = 0;
-  explicit Engine(U cap) {
+  const U earlier;
+  Engine(U cap, U previous) : earlier(previous) {
     for (U p : primes(cap))
       if (p >= 7) {
         if (p % 3 == 1)
@@ -18,7 +19,7 @@ struct Engine {
   }
   void core(const std::vector<U> &asc, const Z &m, const Z &s, U exceptional) {
     U k = asc.size() + 3;
-    if (asc.empty() || asc.back() <= 97 || k < 10)
+    if (asc.empty() || asc.back() <= earlier || k < 10)
       return;
     if (k == 10 &&
         !(asc[0] == 7 && ((asc[1] == 11 && (asc[2] == 19 || asc[2] == 31)) ||
@@ -44,6 +45,9 @@ struct Engine {
     assert(bound.fits_ulong_p());
     for (U r : primes(bound.get_ui())) {
       if (r < 223 || n * (r + 1) * (r + 1) * (r + 1) <= 2 * d * r * r * r)
+        continue;
+      if (earlier >= 113 && exceptional == 1 && r % 3 == 2 &&
+          r % 9 != (k % 2 ? 5UL : 2UL))
         continue;
       Z v = s * (r + 1);
       if (v % 9 != 0)
@@ -91,10 +95,11 @@ int main(int argc, char **argv) {
 #ifdef NDEBUG
   return 2;
 #endif
-  if (argc != 2)
+  if (argc != 2 && argc != 3)
     return 2;
   U cap = std::stoul(argv[1]);
-  if (cap < 101 || cap > 113)
+  U previous = argc == 3 ? std::stoul(argv[2]) : 97;
+  if (cap < 101 || cap > 127 || previous < 97 || cap <= previous)
     return 2;
-  Engine{cap}.run();
+  Engine{cap, previous}.run();
 }

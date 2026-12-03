@@ -1,0 +1,7 @@
+All new cases with 127 among the small primes, every small prime at most 127, and three unrestricted primes above 211.
+Primary search, zero integral candidates.
+{"ceiling": 127, "counts": {"cores": 254, "exact_tests": 829952155, "middle_prefixes": 25639}, "largest_penultimate_cap": 704630523}
+
+Independent search
+coarse cores 254 coarse extended prefixes 26323 penultimate cap 1056945784
+exponent contexts 330276 exact prime trials 156197525 integral 0

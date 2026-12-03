@@ -4,6 +4,8 @@ The exact question is whether an odd weird number exists. On December 2, 2026, a
 
 ## The gcd-three proof at arbitrary rank
 
+At rank 584 and excess 665,286, the exact common divisor of the successor product across all eligible abundant selections is 2^965·3^297·13³·17⁵. The prime product has one residue modulo a 1,505-bit integer. Two independent calculations exclude every possible equation with largest prime at least 1,194,000. [Proofs of the gcd, counts and final-prime interval](../erdos470-prime-extensions/odd-square-low/primitive/duet/weighted/README.md)
+
 For the rank-584 squarefree gcd-three equation, the appended prime product is fixed modulo a 1,195-bit integer. Two checks verify every one of the 584 ordered-prime bounds and the forced divisibility 2^834·3^204 of the product of the successors. Separately, the least nonprimitive excess of an odd square coprime to 5 is 1,241,331. Its unique minimizer is semiperfect. Thus every odd weird number coprime to 5 through that positive odd excess must have all proper divisors deficient, at every rank. [Product congruence and bounds](../erdos470-prime-extensions/odd-square-low/primitive/duet/README.md) · [Four sharp primitive thresholds](../erdos470-prime-extensions/odd-square-low/primitive/README.md)
 
 Three translates of the preceding divisor interval settle the final-prime case, including deficiency six, whenever the earlier layers pass and the excess reaches the seed margin. Fewer than 14,764,300 added primes guarantee the first 584 spacing inequalities. Any weird example with at most 585 appended primes would contain a prefix with exactly 584 or 585 and excess 665286. The rank-584 primes lie in a finite interval ending at 1,201,303. [Proof, equation, prime bounds and Lean checks](../erdos470-gcd-three/last-translates/README.md)
@@ -101,6 +103,8 @@ Suppose n=3ᵃ7ᵇm with a,b≥2, 3 dividing b+1, m squarefree and coprime to 21
 A direct witness search with eleven to thirteen cofactor primes subsequently checked 1,566,630 positive limiting prefixes for the starting primes 31,37,43,67,79,103,109. Both computations covered all sizes of the last prime and both exponents on their stated supports. Neither found an integral terminal. [Scope, programs and checked rows](../erdos470-excess-six/double-powers/higher/README.md)
 
 ## Repeated powers of 3 at excess six
+
+An odd excess-six solution N=3ᵃm, a≥2, with m squarefree and coprime to 30, needs four primes of m above 127 and three above 211. Two searches excluded every cofactor which would violate the strengthened bound. [Witness search and exact transcripts](../erdos470-excess-six/powers/beyond113/README.md)
 
 For N=3ᵃm at excess six, with a≥2 and m squarefree and coprime to 30, at least four primes of m exceed 113 and at least three exceed 211. Two exact searches eliminated the new small prime products, covering all sizes for the three remaining primes and the power of three. Any integer satisfying the equation in this family would solve the existence problem. [Bounds, witness criterion and transcripts](../erdos470-excess-six/powers/beyond97/README.md)
 

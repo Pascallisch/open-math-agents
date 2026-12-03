@@ -1,0 +1,7 @@
+Checked outputs in the order of the reproduction commands.
+eligible 21945 initial prime divisors 531 exact gcd exponents [(2, 965), (3, 297), (13, 3), (17, 5)]
+modulus bits 1505 support upper bits 406 lower choices 360523470416823805932455583900004318515997845619425384417969851840
+synthetic one-swap control recovered 1200007
+synthetic one-swap control recovered 1200007
+threshold 1194000 budget 5091 removals 1113303 additions 2989923 candidate prefixes 5617095903 modular hits 0
+threshold 1194000 last prime choices 281 prefix cap 682107 displacement 2360 residue joins 319698758 hits 0
