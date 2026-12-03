@@ -2,6 +2,8 @@
 
 Let n=3ᵃ7ᵇm with a,b≥2, 3 dividing b+1, and m squarefree and coprime to 210. Suppose σ(n)=2n+6. Then **m contains at least ten distinct primes**. More precisely, if b≡2 modulo 9 it contains at least eleven, if b≡5 modulo 9 it contains at least ten, and b≡8 modulo 9 is impossible. All these primes are at least 31 and are 1 modulo 3. In particular every solution in this family would be an odd weird number. Its only divisors at most six are 1 and 3, so its excess cannot be represented. Both exponents and the sizes of all primes are unrestricted in the statement.
 
+The ten-prime case is now also exhausted. Thus m needs at least eleven ordinary primes, and at least twelve if b≡5 modulo 9. [Ten-prime calculation](ten/README.md)
+
 ## Possible primes
 
 Write k for the number of primes in m. Since 9 divides n, its divisor sum is 6 modulo 9, and gcd(n,σ(n))=3. As b+1 is a multiple of three, 57=1+7+49 divides σ(7ᵇ). Thus 19 does not divide m. The factor 57 already contributes the only factor of three in σ(n), so every prime in m is 1 modulo 3. None of their successors can be a multiple of 7 or of another prime dividing m. In particular 13 is excluded. Writing t=(b+1)/3 gives σ(7ᵇ)=57(1+7³+⋯+7³⁽ᵗ⁻¹⁾). Hence σ(7ᵇ)/3≡t modulo 3. Reducing σ(n)/3 modulo 3 gives t(−1)ᵏ≡2. This gives the asserted parity and excludes b≡8 modulo 9.

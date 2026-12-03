@@ -1,0 +1,7 @@
+Full support and powers of seven
+eighth prime cap 504 eight prefixes 257 ninth prime cap 7199 nine prefixes 2829 last prime cap 20865096
+ten-prime supports 1780862 power quotients 5838404 integral X at least 9 0
+
+Independent deficient-prefix search
+coarse eighth prime cap 671 positive nine-prefixes 1075 negative nine-prefixes 1942 full supports from negative prefixes 189777
+positive-prefix terminal quotients 13649 integral q above preceding prime 0 negative-prefix exponent quotients after modulus 495 integral Y 0

@@ -72,7 +72,7 @@ A broader computation excludes n ≤ 10⁴² for all odd n coprime to both 3 and
 
 ## Repeated powers of 3 and 7 at excess six
 
-Suppose n=3ᵃ7ᵇm with a,b≥2, 3 dividing b+1, m squarefree and coprime to 210, and σ(n)=2n+6. Then m has at least ten additional primes, all at least 31 and equal to 1 modulo 3. If b≡2 modulo 9 it needs at least eleven. The two independent calculations cover every value of both exponents. [Factorization, prime bounds and verification](../erdos470-excess-six/double-powers/README.md)
+Suppose n=3ᵃ7ᵇm with a,b≥2, 3 dividing b+1, m squarefree and coprime to 210, and σ(n)=2n+6. Then m has at least eleven additional primes, all at least 31 and equal to 1 modulo 3. If b≡5 modulo 9 it needs at least twelve. [Ten-prime exclusion](../erdos470-excess-six/double-powers/ten/README.md) The two independent calculations cover every value of both exponents. [Factorization, prime bounds and verification](../erdos470-excess-six/double-powers/README.md)
 
 ## Repeated powers of 3 at excess six
 
