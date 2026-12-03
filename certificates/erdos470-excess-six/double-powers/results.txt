@@ -1,0 +1,12 @@
+Fixing powers of three first
+k 8 first eight bound 167 supports 3 quotients 96 integral other exponents before power test 0 maximum last bound 0
+k 8 ordered support SHA256 63bfdeef0aea9bb615b48b206428eff35679b66d74631cf73b009f09bf9fc55a
+k 9 first eight bound 336 supports 2031 quotients 79765 integral other exponents before power test 0 maximum last bound 30894
+k 9 ordered support SHA256 e15b3951de3f923c83a6d74d4124bfa42e4c44d899a4bf312805a7a931d99f61
+exceptional prefixes and largest prime bounds [((31, 37, 43, 67, 79, 103, 109, 127), 986), ((31, 37, 43, 67, 79, 103, 109, 151), 4763), ((31, 37, 43, 67, 79, 103, 109, 163), 30894)]
+
+Fixing powers of seven first
+k 8 coarse bound 167 supports 3 quotients 55 integral other exponents before power test 0 maximum last bound 0
+k 8 ordered support SHA256 63bfdeef0aea9bb615b48b206428eff35679b66d74631cf73b009f09bf9fc55a
+k 9 coarse bound 503 supports 2031 quotients 45722 integral other exponents before power test 0 maximum last bound 30894
+k 9 ordered support SHA256 e15b3951de3f923c83a6d74d4124bfa42e4c44d899a4bf312805a7a931d99f61

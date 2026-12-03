@@ -70,6 +70,10 @@ An ordered prime-power enumeration also excluded n ≤ 10⁴⁶. A second traver
 
 A broader computation excludes n ≤ 10⁴² for all odd n coprime to both 3 and σ(n) whose excess is a positive multiple of four at most 262,144. Both programs reported zero candidates before the divisor-subset test. [Full hypotheses and reproductions](../erdos470-excess-four/SMALL.md)
 
+## Repeated powers of 3 and 7 at excess six
+
+Suppose n=3ᵃ7ᵇm with a,b≥2, 3 dividing b+1, m squarefree and coprime to 210, and σ(n)=2n+6. Then m has at least ten additional primes, all at least 31 and equal to 1 modulo 3. If b≡2 modulo 9 it needs at least eleven. The two independent calculations cover every value of both exponents. [Factorization, prime bounds and verification](../erdos470-excess-six/double-powers/README.md)
+
 ## Repeated powers of 3 at excess six
 
 In the same family at least four distinct cofactor primes must exceed 97, and at least three must exceed 211. With just three primes above 97 the two independent searches give zero integral final primes. [Proof and three-prime searches](../erdos470-excess-six/powers/three-large/README.md)
