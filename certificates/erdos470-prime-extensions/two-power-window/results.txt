@@ -1,0 +1,14 @@
+Exact seed and endpoint calculations
+proper divisor count 14 total 2928 gap 3 low holes (2, 5, 6, 14, 15, 18, 23, 26, 42, 45, 54, 126, 135)
+low allowed primes {2: (), 5: (), 6: (), 14: (), 15: (13,), 18: (13,), 23: (17,), 26: (11,), 42: (19, 37), 45: (19, 31, 43), 54: (31,), 126: (103,), 135: (109,)}
+reflected lower bounds by z at a=4,b=2 {6: 794, 15: 791, 18: 791, 42: 784, 45: 782, 54: 779, 126: 760, 135: 753}
+all-excess cofactor-rank examples (gcd,minimum deficiency,rank lower bound) {(41, 2): (147, 294, 37), (293, 3): (343, 686, 86), (11, 26): (189, 378, 48), (4, 80): (81, 81, 11)}
+
+Independent checks
+direct interval comparisons 169 including exponents (293,3) and (4,80)
+independent small rows {2: (), 5: (), 6: (), 14: (), 15: (13,), 18: (13,), 23: (17,), 26: (11,), 42: (19, 37), 45: (19, 31, 43), 54: (31,), 126: (103,), 135: (109,)}
+independent ranks by reflected E {2793: 753, 2802: 760, 2874: 779, 2883: 782, 2886: 784, 2910: 791, 2913: 791, 2922: 794}
+
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+lean -DwarningAsError=true DivisorWindow.lean
+exit 0

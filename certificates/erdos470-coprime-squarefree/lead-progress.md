@@ -70,6 +70,10 @@ An ordered prime-power enumeration also excluded n ≤ 10⁴⁶. A second traver
 
 A broader computation excludes n ≤ 10⁴² for all odd n coprime to both 3 and σ(n) whose excess is a positive multiple of four at most 262,144. Both programs reported zero candidates before the divisor-subset test. [Full hypotheses and reproductions](../erdos470-excess-four/SMALL.md)
 
+## Two powers at arbitrary excess and cofactor rank
+
+For M=3ᵃ7ᵇ with a≥4 and b≥2 the proper-divisor sums miss exactly thirteen fixed integers and their reflections. This yields an exact low-excess weirdness test for any odd multiplier coprime to 21. At every positive excess, a weird example requires at least 37 other distinct primes when 42 divides a+1 and 3 divides b+1, or at least 86 when 294 divides a+1 and b≥3. [Exact seed, prime tests and Lean checks](../erdos470-prime-extensions/two-power-window/README.md) · [All-excess rank proof](../erdos470-prime-extensions/two-power-window/rank.md)
+
 ## Repeated powers of 3 and 7 at excess six
 
 Suppose n=3ᵃ7ᵇm with a,b≥2, 3 dividing b+1, m squarefree and coprime to 210, and σ(n)=2n+6. Then m has at least eleven additional primes, all at least 31 and equal to 1 modulo 3. If b≡5 modulo 9 it needs at least twelve. [Ten-prime exclusion](../erdos470-excess-six/double-powers/ten/README.md) The two independent calculations cover every value of both exponents. [Factorization, prime bounds and verification](../erdos470-excess-six/double-powers/README.md)
