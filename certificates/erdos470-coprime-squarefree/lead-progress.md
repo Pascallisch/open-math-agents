@@ -12,6 +12,8 @@ An odd weird number with at most seven distinct prime factors must have a factor
 
 With 5 and 7 absent, a seven-prime example would also have to contain 13. Two independent grouped-exponent searches covered all 53,444 possible supports avoiding 5, 7 and 13, with unrestricted powers. Combined with the preceding result, both 11 and 13 must occur if 5 and 7 are absent. [Last-prime bound, proof and range checks](../erdos470-seven-lifts/without-thirteen/README.md)
 
+The fixed twelve-prime witness search now covers 406,000 ≤ a < 519,000 across 21,495,355 initial prime pairs. Separately, at the first nondeficient prefix of ordered odd prime powers, the cofactor after an earlier seed is deficient at every rank. This proves the upper-margin inequality in the interval argument. [Witness search continuation](../erdos470-twelve-five-free/three-tail/through-406000.md) · [Cofactor lemma and Lean arithmetic](../erdos470-seven-lifts/without-thirteen/Cofactor.md)
+
 ## Eleven distinct prime factors
 
 For a candidate n that is divisible by 5 and has exactly eleven prime factors, we eliminated the entire case σ(n)−2n = 2310. Earlier work left two possibilities, according to which of 1153 and 1163 divides n. The respective searches covered all 2,728 and 2,661 eligible initial pairs. Two implementations used different terminal tests, one on the sum and one on the product of the final primes. There is no upper bound on the final primes. The argument uses Fang’s bound for this excess and our previously verified exclusions with fewer factors. [Proof, counts and replay](../erdos470-eight-prime-audit/eleven-2310-single-low.md)
