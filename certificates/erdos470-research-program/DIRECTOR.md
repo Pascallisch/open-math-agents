@@ -211,3 +211,7 @@ Two computations leave c=3 as the only multiplier through 10000001 capable of pr
 ## Fixed excess and prime-factor structure
 
 An odd squarefree multiple of 3 of excess two would require at least 60 distinct prime factors. Two computations audited every rank-57 hyperperfect cofactor. The Violette multiplier has an explicit all-exponent semiperfectness certificate that needs only its first two retained primes. The broad/narrow argument gives E/N ≤ C exp(−c(log N)^(1/3)) for every sufficiently large primitive odd weird N. [Rank and proof](hyperperfect-structure/README.md) · [Multiplier](hyperperfect-structure/multiplier.md) · [Both signs](hyperperfect-structure/both-signs.md) · [Dominant deficiency-two powers](hyperperfect-structure/deficit.md) · [Unrestricted relative-excess bound](hyperperfect-structure/broad-narrow-shell.md)
+
+## Four divisor families and mixed prime exponents
+
+Four fixed 3-free divisor families containing the unit family represent every sufficiently large target using only the available ternary levels. Both signed 3-free hyperperfect equations require at least six distinct prime bases. A positive-sign solution with at most 57 bases requires a repeated prime at most 2825. [Proofs, exact scopes, credits and replay](four-rays-and-signed-ranks/README.md)
