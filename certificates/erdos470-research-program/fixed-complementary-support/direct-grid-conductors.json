@@ -1,0 +1,92 @@
+[
+  {
+    "p": 3,
+    "q": 5,
+    "height": 2,
+    "conductor": 23,
+    "digits": [
+      0,
+      1,
+      5
+    ],
+    "checked_top": 74,
+    "trial_limit": 128
+  },
+  {
+    "p": 5,
+    "q": 3,
+    "height": 3,
+    "conductor": 23,
+    "digits": [
+      0,
+      1,
+      12,
+      3,
+      4
+    ],
+    "checked_top": 127,
+    "trial_limit": 128
+  },
+  {
+    "p": 3,
+    "q": 7,
+    "height": 2,
+    "conductor": 136,
+    "digits": [
+      0,
+      1,
+      8
+    ],
+    "checked_top": 416,
+    "trial_limit": 512
+  },
+  {
+    "p": 7,
+    "q": 3,
+    "height": 4,
+    "conductor": 136,
+    "digits": [
+      0,
+      1,
+      9,
+      3,
+      4,
+      12,
+      13
+    ],
+    "checked_top": 965,
+    "trial_limit": 1024
+  },
+  {
+    "p": 5,
+    "q": 7,
+    "height": 3,
+    "conductor": 1739,
+    "digits": [
+      0,
+      1,
+      7,
+      8,
+      49
+    ],
+    "checked_top": 8744,
+    "trial_limit": 16384
+  },
+  {
+    "p": 7,
+    "q": 5,
+    "height": 5,
+    "conductor": 1739,
+    "digits": [
+      0,
+      1,
+      30,
+      31,
+      25,
+      5,
+      6
+    ],
+    "checked_top": 12204,
+    "trial_limit": 16384
+  }
+]

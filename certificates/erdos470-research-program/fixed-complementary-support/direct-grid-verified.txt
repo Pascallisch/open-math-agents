@@ -1,0 +1,9 @@
+conductor 3 5 2 23 74
+conductor 5 3 3 23 127
+conductor 3 7 2 136 416
+conductor 7 3 4 136 965
+conductor 5 7 3 1739 8744
+conductor 7 5 5 1739 12204
+finite strip control 3 5 8 5 23 20000 826686
+finite strip control 5 3 6 7 23 20000 1281250
+determinant identities 1116

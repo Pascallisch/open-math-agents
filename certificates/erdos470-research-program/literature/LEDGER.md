@@ -15,3 +15,7 @@ An odd number of excess two with an exact ninth power p⁹ has cofactor larger t
 ## Exponent-uniform congruences
 
 For each fixed positive even E, the bases b≤X that can solve 2y²=S_n(b)−Eb for some even n have count O(X/(log X)^A) for every fixed A. A second theorem supplies residue classes simultaneously excluding every even length. The scout, both teams and the director contributed. [Proofs and controls](../uniform-exponent-sieve/README.md)
+
+## Finiteness on fixed complementary prime sets
+
+Fix an odd n and any finite set of odd primes coprime to n. There is an effective finite list of all possible exponent vectors of their product T for a weird N=hnT with σ(N)−2N=2h and gcd(h,T)=1. The integer h is unrestricted. Both teams, the director and the literature scout contributed. [Proof, seed checks and finite examples](../fixed-complementary-support/README.md)

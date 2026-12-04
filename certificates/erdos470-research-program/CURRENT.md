@@ -1,5 +1,7 @@
 # Current verified results
 
+Fix an odd n and any finite set of odd primes coprime to n. There is an effective finite list of all possible exponent vectors of their product T for a weird N=hnT with σ(N)−2N=2h and gcd(h,T)=1. The integer h is unrestricted. Both teams, the director and the literature scout contributed. [Proof, seed checks and finite examples](fixed-complementary-support/README.md)
+
 Team Existence proved that for fixed odd n and fresh odd prime q, only finitely many effectively computable exponents a can yield an odd weird h n q^a of excess 2h, for unrestricted h. Birch’s theorem bounds the exceptional prime powers. Team Nonexistence reviewed the argument, and the director checked the proof and independent controls. A separate two-prime complementary-factor batch closes 209 identified values of Q. [Theorem](terminal-exponent-finiteness/README.md) · [Finite certificates](complementary-factors-50000/two-prime/README.md)
 
 For each fixed positive even E, the bases b≤X that can solve 2y²=S_n(b)−Eb for some even n have count O(X/(log X)^A) for every fixed A. A second theorem supplies residue classes simultaneously excluding every even length. The scout, both teams and the director contributed. [Proofs and controls](uniform-exponent-sieve/README.md)
