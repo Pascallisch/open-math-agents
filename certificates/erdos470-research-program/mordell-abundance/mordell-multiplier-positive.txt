@@ -1,0 +1,12 @@
+1 9498c34ef09ec0037a08308a161ae14440dcf9b247206b9c47bb99b1df102c1e curves 184250 points 503124 current hits 2
+2 e2c3d206cd46d2ccfc8b3c565d156b19070681aee40015dd4df8b2d01b743a54 curves 150338 points 393310 current hits 1
+3 71673fd5d0622c5f43a14be71b417098833725815f33ed1f370c5c6f675c0d67 curves 139991 points 361133 current hits 1
+4 6eec64bb2ceec755a4556b7e5eaf886e0be7e0bab640db44d9fc09b3fd8cda21 curves 133239 points 341078 current hits 0
+5 9cdb25c82dcd36510f5d32ca4cad120a1830b170cc1b803c6e60b114e0c8fb22 curves 128411 points 326880 current hits 0
+6 cb0eb6bcdf851b5cdf15ffb75d530b8a6762f5c515f19bc7d60a002a68256b0f curves 125128 points 316587 current hits 0
+7 cd1ecde72f32b0b9db887069178bab0618a9b31395e7058c8ed7b4f9315d35a3 curves 122145 points 307772 current hits 0
+8 7e5c1cf169d2b1c6fd944ba6cc2af69078f76d6d27ef5ba9dc60f1da7e54fde1 curves 119672 points 300263 current hits 0
+9 95e13917cb61744e24f4a0847eb01981d0b8beae1e36795af44f8accb5aaa612 curves 117329 points 294304 current hits 0
+10 010ee076fe2ea3f27523c754e66f02e75a4eee10d15b1598433761de28c0cf2d curves 115635 points 288863 current hits 0
+total {'curves': 1336138, 'all points': 3433314, 'positive pairs': 1142121, 'odd denominator': 736632, 'odd candidate multipliers': 1138918, 'exact sigma after saturated bound': 22087, 'actually abundant among divided': 16558}
+hits [(1, 34839, 105, 1092, 7875, 474, 147), (1, 473400, 210, 3120, 385875, 39450, 24), (1, 1324791, 585, 14196, 394875, 5226, 507), (1, 2229696, 420, 8736, 7875, 474, 9408)]

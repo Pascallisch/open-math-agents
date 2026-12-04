@@ -92,3 +92,5 @@ The director maintains this link across mathematical checkpoints. The two teams 
 * Square-neighbor and higher-power tests, plus the obstruction for composite Mersenne divisors. [Square-neighbor evidence](square-neighbors/README.md)
 
 Both teams share all results. The director and Dot independently verify any proposed solution. [Team and role records](PROGRAM.md) · [External return channels](coordination/STATUS.md)
+
+The complete Bennett–Ghadermarzi tables give two restrictions on odd weird numbers at every positive excess. Two independent rational-scale enumerations agree on all sixteen odd abundant inputs at excess through 1000, each with a divisor certificate. [Sources, arithmetic and scope](mordell-abundance/README.md)
