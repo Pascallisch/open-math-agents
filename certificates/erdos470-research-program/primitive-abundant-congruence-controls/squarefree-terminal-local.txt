@@ -1,0 +1,5 @@
+ell 2 modulus 16 exact comparisons 1650
+ell 3 modulus 27 exact comparisons 1650
+ell 5 modulus 25 exact comparisons 1650
+ell 7 modulus 49 exact comparisons 1650
+ell 11 modulus 11 exact comparisons 1650

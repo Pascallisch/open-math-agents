@@ -1,0 +1,5 @@
+m=12: 18 primes, primitive, true excess >6, all proper divisors pass the gap induction
+m=108: 37 primes, primitive, true excess >6, all proper divisors pass the gap induction
+m=360: 99 primes, primitive, true excess >6, all proper divisors pass the gap induction
+m=2520: 246 primes, primitive, true excess >6, all proper divisors pass the gap induction
+m=27720: 1089 primes, primitive, true excess >6, all proper divisors pass the gap induction

@@ -1,0 +1,2 @@
+starts 18 prefix visits 2315 distinct (core, lower cutoff) 1115 penultimate primes, sharper replay 9570 ordered integer finals 0
+primary penultimate primes including looser endpoint 9574 maximum primary endpoint 39064
