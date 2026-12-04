@@ -131,3 +131,7 @@ Every abundant odd multiple of 315 with at most seven distinct prime divisors is
 ## December 4, prime means and complementary factors
 
 The director and literature scout’s prime-mean comparison excludes tightly spaced prime supports at the 815,634,435 target, for every rank and exponent. The sum inequality extends to every positive integer slope at three or more bases. Team Existence independently reproduced the seven-prime bounds and the scout checked the mean argument. Team Existence’s complementary-factor theorem rules out any odd weird N with a prime exceeding its excess whose full power leaves a complement at most one billion. The director replayed the full divisor-pair sieve and all remaining subset-sum rows. [Proofs and reproduction](prime-mean-and-complements/README.md)
+
+## December 4, the excess-30 construction
+
+Every odd weird multiple of 15 with excess 30 must have at least nine distinct prime factors, including at least four distinct primes above 30. Team Existence and the director obtained the same exclusions by independent searches over all exponents and all prime sizes. The criterion derives from the earlier kernel work with Team Nonexistence. [Proof and programs](excess30-multiples-of-15/README.md)

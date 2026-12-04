@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "low": [
+        13,
+        19
+      ],
+      "stats": {
+        "supports": 170,
+        "exponent_boxes": 16113,
+        "max_terminal": 241
+      },
+      "digest": "edf2b8836b3ff7137808e0a34ecce18c1dcbb5a73870804c52d6e847a095dd01",
+      "hits": []
+    },
+    {
+      "low": [
+        13,
+        23
+      ],
+      "stats": {
+        "supports": 17,
+        "exponent_boxes": 3740,
+        "max_terminal": 73
+      },
+      "digest": "808ea8c890c50509c817ff8e1d6fe9ed1b734b4cd8a0eb6d17203fa43c35c25c",
+      "hits": []
+    }
+  ],
+  "controls": [
+    [
+      15,
+      24,
+      30,
+      [
+        7,
+        11,
+        379
+      ],
+      [
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          "437745",
+          "875520"
+        ]
+      ]
+    ],
+    [
+      9,
+      13,
+      921,
+      [
+        5,
+        7
+      ],
+      [
+        [
+          [
+            2,
+            2
+          ],
+          "11025",
+          "22971"
+        ]
+      ]
+    ]
+  ]
+}

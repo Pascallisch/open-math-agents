@@ -1,0 +1,2 @@
+(13, 19) 4 Counter({'nodes': 3868, 'terminal_trials': 181}) []
+(13, 23) 4 Counter({'nodes': 560, 'terminal_trials': 17}) []

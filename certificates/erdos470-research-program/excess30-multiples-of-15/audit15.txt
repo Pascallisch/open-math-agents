@@ -1,0 +1,5 @@
+Positive controls passed for Q = 29183 and 77375.
+large primes 0 small supports 12 boxes 12 terminal trials 0 solutions []
+large primes 1 small supports 12 boxes 12 terminal trials 0 solutions []
+large primes 2 small supports 12 boxes 264 terminal trials 17 solutions []
+large primes 3 small supports 12 boxes 54008 terminal trials 5689 solutions []
