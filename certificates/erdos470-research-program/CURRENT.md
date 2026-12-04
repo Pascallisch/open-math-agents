@@ -2,6 +2,7 @@
 
 The director maintains this link across mathematical checkpoints. The two teams can use the following evidence immediately.
 
+* Claude Duet closed the 665813 smallest-prime endpoint using an independent Python implementation. The director verified it with the original GMP programs. Every solution of the 584-prime equation now needs two eligible primes at most 665813. Duet also supplied an unrestricted smooth-part criterion. His 1155 corollary and the scope of the three-block experiment were independently checked. [Evidence](duet-dec4/README.md)
 * Posca independently returned seven complete excess-22 exponent patterns with zero solutions. Team Existence and the director reconstructed them. His distinct 1365Q coverage is 220,252 pairs on 1,035 prefixes. The public audit identifies the overlap and gives exact rounding for the size bound. [Evidence](posca-dec4/README.md)
 * The 4,858-digit product of the primes from 101 to 11,411 is semiperfect, and every direct representation uses at least 17,358,147,325,181 proper divisors. Team Nonexistence and the director give general deletion-depth bounds. [Exact example and methods](deep-representations/README.md) · [Posca, Dot and Duet’s returns](coordination/2026-12-04-returns.md)
 * Team Nonexistence’s general divisor-layer identities give explicit semiperfect representations. The director checked every pair on the exact four-layer boundary at 1155, including shared prime factors. [Proof and independent replays](grouped-blocks/README.md)

@@ -1,0 +1,64 @@
+director-1155.txt
+Checked the 1155 seed and the small-E edge case N=442365, E=6 and c_E=15.
+At least 579 primes outside c=666435 by the uniform bound.
+Verified all 20954 triples in the published range with 20734 direct layer computations at E>2304.
+
+upper-output.txt
+The 584 smallest eligible primes above 665813 have insufficient index. There are exactly 21 eligible primes at most 665813.
+
+last-control.txt
+synthetic one-swap control recovered 665813
+
+last-record.txt
+remaining primes from 665843 distinguished through 665813 threshold 665813 budget 4781 removals 407549 additions 668310 candidate prefixes 1232660354 modular hits 0
+
+tail-control.txt
+synthetic one-swap control recovered 665813
+
+tail-record.txt
+remaining primes from 665843 distinguished through 665813 threshold 665813 last prime choices 1 prefix cap 682396 displacement 2219 residue joins 415131 hits 0
+
+director-python.txt
+h=0 hole-products=1 extra-products=1
+h=1 hole-products=93 extra-products=91
+h=2 hole-products=2013 extra-products=2008
+h=3 hole-products=17252 extra-products=18598
+h=4 hole-products=71448 extra-products=87499
+h=5 hole-products=144214 extra-products=202586
+h=6 hole-products=130449 extra-products=232919
+h=7 hole-products=39806 extra-products=114857
+h=8 hole-products=2272 extra-products=9750
+h=9 hole-products=1 extra-products=1
+first 665813 reference 665843..680177 budget 4781 holes 94 extras 91 modular hits 0
+
+director-control.txt
+h=0 hole-products=1 extra-products=1
+h=1 hole-products=93 extra-products=91
+h=2 hole-products=2013 extra-products=2008
+h=3 hole-products=17252 extra-products=18598
+h=4 hole-products=71448 extra-products=87499
+h=5 hole-products=144214 extra-products=202586
+h=6 hole-products=130449 extra-products=232919
+h=7 hole-products=39806 extra-products=114857
+h=8 hole-products=2272 extra-products=9750
+h=9 hole-products=1 extra-products=1
+first 665813 reference 665843..680177 budget 4781 holes 94 extras 91 modular hits 1
+planted one-swap control recovered
+
+director-smooth.txt
+[1] abundant n<=30000 with 0<E<n: 6813, criterion mismatches 0, weird found 57: first [70, 836, 4030, 5830, 7192, 7912, 9272, 10430]
+[2] sums of divisors of 1155 miss [2, 1147, 1150, 1151, 1152, 1153, 1154, 1157, 2302] ; multiples of 6 missing: [1152]
+[3] random odd Q coprime to 1155: E mod 12 != 6 in 0 cases
+[4] primes all > 2310 need at least 7 distinct primes (k-th smallest is 2357)
+[5] c=666435: s(c)=665277, deficiency 1158, window (665277,666435) contains 665286: True
+[6] N=1155*467*2269*47353=57953658746445: E=870, 0<E<=2304: True, E = 1+11+77+165+231+385
+
+director-yu.txt
+one appended prime: 113 deficient cases, exact coverage in 113
+two appended primes: 0 deficient cases, exact coverage in 0
+control p=1151 (s(1155)=1149): deficient=True, first missing sums [2, 1147, 1150, 1153, 2302, 2305]
+control p=1153 (s(1155)=1149): deficient=True, first missing sums [2, 1147, 1150, 1151, 1152, 2305]
+control p=1163 (s(1155)=1149): deficient=True, first missing sums [2, 1147, 1150, 1151, 1152, 1153]
+control p=1171 (s(1155)=1149): deficient=True, first missing sums [2, 1147, 1150, 1151, 1152, 1153]
+control p=1181 (s(1155)=1149): deficient=True, first missing sums [2, 1147, 1150, 1151, 1152, 1153]
+control p=1187 (s(1155)=1149): deficient=True, first missing sums [2, 1147, 1150, 1151, 1152, 1153]
