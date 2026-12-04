@@ -1,0 +1,20 @@
+{
+  "exceptional_t_decimal_digits": 486,
+  "terminal_w_decimal_digits": 485,
+  "seed_u_decimal_digits": 321,
+  "seed_u_mod_60": 36,
+  "unit_images_mod_5": [
+    2,
+    3
+  ],
+  "required_index_mod_4": [
+    0
+  ],
+  "terminal_relative_power_depths": [
+    0,
+    0,
+    2,
+    2
+  ],
+  "compatible_terminal_points": 0
+}

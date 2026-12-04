@@ -1,0 +1,10 @@
+unconditioned exceptions [(3, 5), (5, 7), (7, 11), (11, 13), (17, 19)]
+p, q, maximizing lcm, conditioned margin, outstanding amount 3 5 3 1/3 1/15
+largest saturated index for V <= pq 65/36 at 9
+p, q, maximizing lcm, conditioned margin, outstanding amount 5 7 15 4/15 2/105
+largest saturated index for V <= pq 28/15 at 15
+p, q, maximizing lcm, conditioned margin, outstanding amount 7 11 105 19/105 1/1155
+largest saturated index for V <= pq 572/315 at 63
+p, q, maximizing lcm, conditioned margin, outstanding amount 11 13 693 160/693 -694/9009
+p, q, maximizing lcm, conditioned margin, outstanding amount 17 19 765 131/765 -959/14535
+two scarce-divisor bounds at p=53 22164361129/12406792944 148877/97344

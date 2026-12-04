@@ -1,0 +1,1 @@
+rational parameter 2 norm one, order divisible by w at every prime dividing t

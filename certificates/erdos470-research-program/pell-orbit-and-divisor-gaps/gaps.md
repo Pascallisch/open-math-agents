@@ -1,0 +1,7 @@
+# A repeated larger prime cannot give the first exceptional gap
+
+For an odd deficient h, its deficiency is d(h)=2h−σ(h). Suppose h is minimal under divisibility among odd deficient numbers whose largest gap between consecutive divisor subset sums exceeds d(h). A coin c giving an oversized gap can never have h/c=pqᵃ for distinct odd primes p<q and any positive exponent a. This holds for arbitrarily large h, with arbitrary exponents of any other prime. The proof concerns the deficient-divisor gap question arising inside 470(i). The original problem remains open.
+
+Team Nonexistence supplied the proof. The director independently checked the divisor counting and the exponent endpoints. Where q is close to p, four distinct divisors in (p,k] on the cofactor coprime to pq supply enough reciprocal weight to rule out an exceptional gap. In the terminal case, either a proper deficient divisor of deficiency three already has a larger gap or a divisibility condition forces q+1 to divide p+1. For p≤47 the director also enumerated from scratch the exact deficient profiles with the additional inherited abundancy constraint. The three possible small pairs are (3,5), (5,7) and (7,11), and each is ruled out by the missing divisor or the final finite index comparison. Dot's independent review is outstanding.
+
+[Full proof](larger-prime-power-descent.md) · [Independent small-prime verifier](check_margin.py) · [Independent output](small-margins.txt) · [Earlier semiprime and prime-power theorem](../deficient-gaps-and-repeated-primes/denominators.md)
