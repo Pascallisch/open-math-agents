@@ -18,3 +18,12 @@
 - Exact checks: 200 of 200 pairs agree, and the c = 15015 hole sets match.
 - These holes never reach the excess. E(cp) = pE_c + σ > 3p + 2. All 184 bad pairs with c ≤ 6000 give a semiperfect cp, and 8,319 numbers cpr are semiperfect too.
 - This extends the team's 1155Q result to every odd abundant c.
+
+## Checkpoint 8 (2026-12-04): arbitrary k
+
+`arbitrary-k/`.
+- **Lemma D.** For deficient h with G(h) and s ≥ 30, and a fresh prime p ≤ s − 5, G(hp) holds. No 1155 hypothesis is needed: 105 | h is forced. Exact checks: 4,299 pairs, 0 failures.
+- **Theorem K.** For any k, any exponents and any primes, a chain of admissible steps from a G-prefix gives G(N). So N is weird exactly when σ(N) = 2N + 2.
+- **Corollary.** The least odd weird number either has E = 2 or contains an escaped prime.
+- **The obstruction is escapes.** G(cq) survives only at q = s − 2. The hunt found 0 weird among 11,903 and 11,999 decided abundant N. Cases with large E remain undecided.
+- **Correction to checkpoint 7.** The isolated bad prime (σ−4)/2, for example (2205, 2221), was added. The counts are now 185 and 8,368, matching the team audit.

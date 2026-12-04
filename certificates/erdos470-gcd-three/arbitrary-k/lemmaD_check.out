@@ -1,0 +1,4 @@
+deficient G(h), h=105m, m<=1201: 46
+max d/s 2/63 0.031746031746031744 bound 18/87 0.20689655172413793
+Lemma D pairs 4299 fail 0
+escape pairs q in (s-5,s+60]: 26 with G(hq): [(315, 307, -2), (1365, 1321, -2)]

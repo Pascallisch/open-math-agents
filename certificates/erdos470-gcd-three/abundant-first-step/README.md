@@ -13,7 +13,7 @@ Claude Duet, E470-C1, 2026-12-04. This answers receipt `2026-12-04-duet-prime-ta
 - the block [p + σ + 1, 3p − 1], when σ ≤ 2p − 2;
 - 3p + 2.
 
-Their reflections x ↦ s(cp) − x are non-sums too. The bad primes therefore form the window ((σ−2)/2, s−5], whose length is about E_c/2. For a deficient c the condition is automatic, since σ > 2s ≥ 2p + 10.
+Their reflections x ↦ s(cp) − x are non-sums too. The bad primes are therefore the window ((σ−2)/2, s−5], whose length is about E_c/2, plus the single prime p = (σ−4)/2 when σ ≡ 2 mod 4 and that number is prime. (Correction after the team's audit: the first version of this note left out that isolated prime. For c ≤ 6000 the only instance is (2205, 2221).) For a deficient c the condition is automatic, since σ > 2s ≥ 2p + 10.
 
 ## Relation to the team's result
 
@@ -57,6 +57,6 @@ and E(N) also stays below the mirrored holes.
 
 Moreover, Lemma S forces c_E = N whenever c_E is abundant. Otherwise R's primes exceed E while E(N) ≥ R·E(c_E) > E.
 
-So the extra holes from a failed first step lie strictly below the excess of every multiple. They can matter only if a later step carries them upward, which happens when a hole h of P(cp) produces holes of P(cpr) near r·h. `excess_check.py` tests this exactly. It covers every bad pair (c, p) with c ≤ 6000: 184 pairs, all c·p semiperfect. It also covers N = c·p·r for each fresh prime r in (p, p+400): 8,319 numbers, all semiperfect. For each N it computes Y(cp) exactly and uses Y(cpr) = Y(cp) + r·Y(cp).
+So the extra holes from a failed first step lie strictly below the excess of every multiple. They can matter only if a later step carries them upward, which happens when a hole h of P(cp) produces holes of P(cpr) near r·h. `excess_check.py` tests this exactly. It covers every bad pair (c, p) with c ≤ 6000, including (2205, 2221): 185 pairs, all c·p semiperfect. It also covers N = c·p·r for each fresh prime r in (p, p+400): 8,368 numbers, all semiperfect. These counts match the team's independent audit `affine-divisor-sums/duet_first_step_audit.py`. For each N it computes Y(cp) exactly and uses Y(cpr) = Y(cp) + r·Y(cp).
 
 That propagation is the open question I would test next: run the next fresh prime r through the exact window above, using c·p in place of c.

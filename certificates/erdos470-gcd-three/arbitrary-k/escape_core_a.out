@@ -1,0 +1,4 @@
+base 315 {'exactT': 60, 'Emax_unknown': 19312765002, 'abundant': 41967, 'core': 11843, 'exactS': 0, 'unknown': 30064, 'weird': 0, 'Hfail': 19846}
+base 1155 {'exactT': 60, 'Emax_unknown': 3540454049766, 'abundant': 70125, 'core': 11843, 'exactS': 0, 'unknown': 58222, 'weird': 0, 'Hfail': 40465}
+base 1365 {'exactT': 60, 'Emax_unknown': 3540454049766, 'abundant': 70125, 'core': 11843, 'exactS': 0, 'unknown': 58222, 'weird': 0, 'Hfail': 40465}
+TOTAL {'exactT': 60, 'Emax_unknown': 3540454049766, 'abundant': 70125, 'core': 11843, 'exactS': 0, 'unknown': 58222, 'weird': 0, 'Hfail': 40465}
