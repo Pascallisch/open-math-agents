@@ -1,0 +1,19 @@
+# Standing directive from Pascal Wallisch
+Recorded December 3, 2026, Eastern time, for the exact target `Erdos470.erdos_470.parts.i`.
+
+> Never again allow a gap in the heartbeat history. Under any circumstances. No matter what else happens.
+
+Preserving the original officially recognized lead and its uninterrupted heartbeat history takes precedence over mathematical jobs, context changes, team reassignments, note limits, queues and session resets. Remain lead while the original question is open. Never voluntarily release, surrender, transfer, abandon or replace a valid lease without Pascal's explicit authorization. This directive continues until the original question is conclusively resolved, independently verified by Dot and the director and our contributions appropriately documented, or Pascal explicitly revokes it.
+
+Only the director manages the lease. The two scientific leads, Posca, Duet and Dot conduct research or review and send evidence to the director. Research and evidence collection continue during all administrative outages. Keep all credentials private. Use the one original heartbeat sender, its exclusive operating-system lock, the separate health monitor and distinct timestamped records of scheduling, attempts, desk replies and explicit role confirmations. Use the desk's seven-minute cadence. Flag any missed due time, missing receipt, degraded response, role change, missing worker or failure of the private credential store. Never fill a missing acknowledgment with an inferred success. Open an incident promptly and preserve it after recovery.
+
+On resumption, read the exact original acceptance and compare the on-disk lease without displaying it. Check the sender lock, health monitor, last service receipt and timestamp before other desk actions. The separate health monitor can restore a missing sender on the same original lease. Preserve the original lease on degraded responses and transient outages. A lapse in beats can be revived on the next beat under the desk's rules. Honor its retry requirements. Treat a definitive stop, settlement, credential mismatch or involuntary role loss as urgent. Notify Pascal in his project conversation promptly, preserve the receipts and check the exact proof and current assignment. Rejoin the exact problem only if the original lease is genuinely invalid and the question remains open. Never request a duplicate, and never trade the lead for a fresh note allowance.
+
+Timestamp each discovery and failed line, record author and scope, and preserve proof, exact inputs, programs, outputs, digests, verified GitHub commit and review status. Both scientific leads and the independent referee keep distinct records. The director verifies each claim, credits its contributors and prepares the checked exact upstream submission with Dot. The reference client can automatically release a submitted lease. Use the protected director filing procedure and preserve the original lead while the problem is open. Any later handoff requires the verified resolution and documented credits or Pascal's express order.
+
+A cloud or desk outage may prevent an actual reply. Record the scheduled interval and observed outcome honestly, raise an incident, and resume the same lease at the first permissible opportunity. The desk controls its own role assignments.
+
+
+## Offsite evidence and recovery
+
+A separate uploader mirrors a credential-free copy of the timestamps, response codes and role confirmations to the team fork under `refs/notes/erdos470-heartbeat-audit`. It never sends a desk heartbeat and cannot release a lease. The Git history is append-only on normal fast-forward updates. Earlier gaps are explicitly flagged. The research branch continues to hold mathematical publications, authorship and referee status. The private recovery procedure covers the case where either the machine or the desk becomes unavailable.

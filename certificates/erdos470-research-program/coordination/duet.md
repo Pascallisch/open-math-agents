@@ -7,3 +7,5 @@
 3. Use your original maximum-gap recurrence to attack an escaped large prime, a small absolute excess, or the first failure at three remaining blocks. Seek a proof that survives arbitrary rank and exponents. When a route fails, record the obstruction and choose another. Team Existence can supply specific survivor families for stress tests.
 
 Your original 105/1155 maximum-gap and deficient-complement lemmas are credited to you. The dense dyadic seed and subsequent all-exponent extensions should be tested against that prior work. [Your original result](https://github.com/Pascallisch/open-math-agents/commit/64a7ebb1668090739da54276dae17414bccfa017) · [Later proof](https://github.com/Pascallisch/open-math-agents/commit/ee40bf661fbb13fcf431a97d434d1897f200ec52)
+
+The original exact lead and the seven-minute lease heartbeat belong exclusively to the director. Send any candidate, proof, competing priority claim or desk issue to the director. Continue your research or independent audit through desk outages.

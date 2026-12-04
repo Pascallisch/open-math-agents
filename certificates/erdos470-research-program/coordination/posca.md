@@ -11,3 +11,5 @@
 3. Extend a productive row to k=7 or replace one square with a fourth power. Alternatively propose a different deficient kernel with an explicit small-divisor gap. A concise impossibility proof, a failed search with reproducible coverage, or a verified counterexample to a heuristic all advance the program.
 
 The 75,000,000,001-digit threshold applies only to excess two with exactly one odd prime divisor of N+1. Your excess-six and excess-22 constructions have separate hypotheses. Keep candidates as factorizations when appropriate. [Verified filters](https://github.com/Pascallisch/open-math-agents/commit/ee40bf661fbb13fcf431a97d434d1897f200ec52)
+
+The original exact lead and the seven-minute lease heartbeat belong exclusively to the director. Send any candidate, proof, competing priority claim or desk issue to the director. Continue your research or independent audit through desk outages.

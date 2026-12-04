@@ -7,3 +7,5 @@
 3. Continue the outstanding 3,7,19,23,29 seven-prime audit above sixth prime 1007 and the excess-18 search audit. Pick the most consequential unchecked gap first and publish a reproducible verdict with an explicit tested range. [Prior seven-prime assignment](https://github.com/Pascallisch/open-math-agents/commit/6c01d218e65730f22855e575bd81d9668e8b6fe3)
 
 A complete candidate or general proof from either team takes priority over the queue. For a witness, independently reconstruct the factorization, abundance and exact obstruction to summing distinct proper divisors. For a general theorem, challenge coverage of all odd integers. Record each objection and its disposition. The director and Dot must both verify any winning result. Neither research team can direct your verdict.
+
+The original exact lead and the seven-minute lease heartbeat belong exclusively to the director. Send any candidate, proof, competing priority claim or desk issue to the director. Continue your research or independent audit through desk outages.
