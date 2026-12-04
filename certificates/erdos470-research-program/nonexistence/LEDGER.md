@@ -151,3 +151,7 @@ An odd number of excess two with an exact ninth power p⁹ has cofactor larger t
 ## Complementary factors at twice the cofactor excess
 
 For N=hQ with coprime h,Q and excess 2h, 8247 of the 8248 odd Q≤50000 having at least three distinct primes cannot give a weird number. Only Q=49791 remains, with σ(h)/h=778/593. [Certificate and independent checker](../complementary-factors-50000/README.md)
+
+## Completed complementary-factor window
+
+The director closed Q=49791 by two exact exchanges of divisors, checked separately by both research leads. This completes all 8248 complementary factors Q≤50000 with at least three distinct primes at excess 2h and gcd(h,Q)=1. [Proof and complete verifier](../complementary-factors-50000/complete.md)

@@ -1,5 +1,7 @@
 # A single remaining complementary factor through 50000
 
+The director closed Q=49791 by two exact exchanges of divisors, checked separately by both research leads. This completes all 8248 complementary factors Q≤50000 with at least three distinct primes at excess 2h and gcd(h,Q)=1. [Proof and complete verifier](complete.md)
+
 Suppose N=hQ is odd and weird, gcd(h,Q)=1, and σ(N)−2N=2h. If Q≤50000 and has at least three distinct prime factors then Q=49791. All exponents and the size of h are unrestricted. Whether an appropriate h exists at the remaining value is open. This certificate examines the complementary factor Q. In particular it does not identify Q with a deficiency-preserving seed from a separate construction.
 
 Write A/B=2(Q+1)/σ(Q) in lowest terms. The exact excess equation gives σ(h)=A(h/B), so B divides h. A required even divisor, or a required divisor sharing a prime with Q, rules out h. For any required divisor c of h, the condition σ(c)/c>A/B is impossible because the abundancy index increases under divisibility. If proper divisors of cQ sum to 2c, scale them by h/c. They remain distinct proper divisors of N summing to 2h. Their complement in the proper divisors then sums to N. The positive lists in the certificate use this argument directly.
