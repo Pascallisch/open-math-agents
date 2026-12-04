@@ -30,6 +30,8 @@ Team Existence and Team Nonexistence proved an infinite class of forbidden prime
 
 In one unrestricted-rank excess-six family the existence of a witness would require more than eight quadrillion distinct primes above 10¹⁸. A separate unrestricted-rank twin-pair family is deficient, and the constructive team eliminated three mixed excess-22 families with paired programs. [Proofs, scope and credits](../erdos470-research-program/DIRECTOR.md)
 
+Team Nonexistence proved that primitive abundant odd squarefree numbers can meet every preselected fixed excess-two modulus with arbitrarily small relative excess. Team Existence and the director verified ten exact excess-14 construction cases and an unrestricted even-power congruence. [Team record, proofs and tested scopes](../erdos470-research-program/DIRECTOR.md)
+
 ## Seven distinct prime factors
 
 For a weird multiple of 3⁴7² whose other prime exponents are all at most two, at least five other primes are necessary. If there are exactly five, at least two of the four smaller ones must be squared. Two computations cover every size and positive excess in the excluded cases. [Proof and counts](../erdos470-prime-extensions/bounded-cofactor/README.md)

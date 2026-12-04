@@ -1,0 +1,11 @@
+{"a": 3, "b": 4, "cubic_prime": 19, "squared_base_count": 5, "counts": {"nodes": 12, "terminal_prefixes": 6, "products": 19}}
+{"a": 5, "b": 4, "cubic_prime": 19, "squared_base_count": 5, "counts": {"nodes": 10, "terminal_prefixes": 4, "products": 5}}
+{"a": 3, "b": 4, "cubic_prime": 739, "squared_base_count": 5, "counts": {"nodes": 4, "terminal_prefixes": 1}}
+{"a": 5, "b": 4, "cubic_prime": 739, "squared_base_count": 5, "counts": {"nodes": 2}}
+{"a": 3, "b": 4, "cubic_prime": 19, "squared_base_count": 6, "counts": {"nodes": 80, "terminal_prefixes": 46, "products": 98}}
+{"a": 5, "b": 4, "cubic_prime": 19, "squared_base_count": 6, "counts": {"nodes": 76, "terminal_prefixes": 53, "products": 98}}
+{"a": 3, "b": 4, "cubic_prime": 739, "squared_base_count": 6, "counts": {"nodes": 15, "terminal_prefixes": 3, "products": 1}}
+{"a": 5, "b": 4, "cubic_prime": 739, "squared_base_count": 6, "counts": {"nodes": 5}}
+{"a": 3, "b": 4, "cubic_prime": 19, "squared_base_count": 7, "counts": {"nodes": 2358, "terminal_prefixes": 1727, "products": 2930}}
+{"a": 5, "b": 4, "cubic_prime": 19, "squared_base_count": 7, "counts": {"nodes": 7110, "terminal_prefixes": 4679, "products": 7049}}
+{"h": 444648393, "sigma": 811169600, "p": 17, "q": 23, "excess": 1756492221134}

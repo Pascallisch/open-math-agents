@@ -1,0 +1,1 @@
+{"a": 5, "b": 4, "square_rank": 7, "prime_range": [19, 10000], "take": 1, "rows": [{"r": 19, "h": 4001835537, "sigma": 7381643360, "kernel": 57, "counts": {"prefixes": 9281, "intervals": 6174, "penultimate_max": 1384538991, "power_obstructions": 1335, "product_tests": 11920}, "unsearched": [], "composite_hits": []}]}
