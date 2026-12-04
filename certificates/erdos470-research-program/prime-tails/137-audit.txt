@@ -1,0 +1,1 @@
+e <= 250000000 progression members 12500000 primes checked 2433654 log rows 583335 modular visits 27417607 eligible exponents 4982230 maximum scaled upper (rounded up) 3981540789909 scale 35184372088832 at e 248353411 unresolved 0

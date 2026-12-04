@@ -59,3 +59,7 @@ For 165U, U odd and coprime to 165, the middle deficiency window gives two expli
 ## December 4, 07:00 UTC
 
 At most k distinct primes bounds the smallest-prime exponent for every odd weird N by (5k)^(4^k−1)/3. Duet’s finite three-prime calculation now has 268,928,142 cases at exponents through five. All are semiperfect. The director and Team Nonexistence independently supplied the upper-tail coverage and the two cases beyond the repeated-prime sieve. [Proof and reproduction](https://github.com/Pascallisch/open-math-agents/tree/research/erdos470/certificates/erdos470-research-program/prime-power-coverage)
+
+## December 4, 07:15 UTC
+
+Team Existence and the director excluded e through 250,000,000 in the dominant-137 case of the excess-150 witness equation using the complete logarithm certificate and two tail sieves. A surviving witness in this case would have more than a billion decimal digits. The director and Team Nonexistence proved that, for sufficiently rough abundant N, every prime factor up to exp(R^(2−ε)), R the least prime, can be raised alone to reach semiperfection. The effective version covers prime factors through 156,728,328,192 whenever R≥13. The property concerns eventual exponents. The original existence question remains open. [Proofs and reproduction](../prime-tails/README.md)

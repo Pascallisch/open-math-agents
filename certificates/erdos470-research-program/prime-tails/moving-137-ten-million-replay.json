@@ -1,0 +1,12 @@
+{
+  "E": 10000000,
+  "Y": 40000000,
+  "primes": 2433654,
+  "certified_members": 583335,
+  "congruence_hits": 1096905,
+  "rough": 199289,
+  "max_upper": "586483920636473/7000000000000000",
+  "at": 9869011,
+  "target": "113/935",
+  "archive_sha256": "4c75e06aca4e71f9dd59c6418c3b811a56389705c8767edfa07b6de9caa60325"
+}
