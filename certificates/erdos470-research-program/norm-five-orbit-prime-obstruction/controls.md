@@ -1,0 +1,15 @@
+# Nineteen simultaneous divisibility conditions and fifteen exclusions
+
+In Team Existence's replacement progression A-18, each new input p is required to divide y exactly once, so σ(p²)=p²+p+1=q must divide the required output. In the supplied list of 25 primes p the numbers r=(p−1)/2, q and s=(q+1)/2 are all prime. All q split in the five quadratic fields used in the proof. The character of (u+h)(X+h) is −1 in fifteen rows. At each of those fifteen p, every index in the entire original orbit fails the divisor-sum equation whenever v_p(y)≡1 mod 3. Indeed q has p of order three in its multiplicative group, whence q divides σ(p^{2v_p(y)}) and the result applies. The remaining ten pass the character test.
+
+Those ten are simultaneously realizable as actual complete divisor-sum factors on the replacement. Modulo p² the underlying quadratic algebra splits and the norm-one group identifies with the cyclic group of units modulo p². For the required phase, among the two targets with y=p and X²=5 modulo p², exactly one lies in the orbit under the free odd subgroup of order pr. Modulo q the quadratic algebra is an inert field extension. All four output targets lie in the free subgroup of prime order s after dividing out the starting point. Order and membership calculations appear in the programs below. For each accepted row, p,r,s are distinct, larger than 10000001 and coprime to every other accepted period, to the earlier finite period, to the group order of the older ninth-factor target and to the auxiliary obstruction period. By the Chinese remainder theorem the new local choices coexist with the original nine. Their complete 286-digit product divides the required output. The full divisor-sum equality and the three required primalities remain open. A further subdivision with 20000159 exactly dividing y fails the equality despite satisfying all nineteen divisibilities; another subdivision avoids that particular input. The two prior local options and their independent period are certified by the paired replay.
+
+To reproduce the director's check, build the earlier exact half-unit, then run the command below. The Python script requires SymPy. The independent PARI/GP scripts use the attached full-period unit residues and emit the signed products and compatible target counts. Independent computations used trial-certified PARI primality for the menu.
+
+    g++ -O3 -std=c++17 ../pell-fixed-supplier-and-split-rank/quartic48_seed_exact_unit.cpp -lgmpxx -lgmp -o makeunit
+    ./makeunit halfunit.bin
+    python -BI check.py halfunit.bin
+    gp -fq verify_quartic48_seed_signed_companions.gp
+    gp -fq verify_quartic48_seed_nine_moved.gp
+
+The first pair of small prime checks requires only the elementary computations in the main proof for its theoretical conclusion. The program additionally reconstructs every point of the actual orbits. [Director's independent output](check.txt) · [Team Existence's PARI output](quartic48-seed-signed-companions-pari.txt) · [Main proof](result.md)
