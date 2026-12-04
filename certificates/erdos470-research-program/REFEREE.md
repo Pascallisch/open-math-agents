@@ -185,3 +185,7 @@ For a smallest odd weird number the relative excess satisfies E/N ≤ C exp(−c
 ## Mixed-coordinate divisor sums and small absolute excess
 
 A mixed-coordinate proof improves the primitive relative-excess bound to C exp(−c(log N/log log N)^(1/3)), with absolute constants. An independent divisor identity combined with Fang’s second verified range forces every odd weird N of excess at most 130930734141595 to be primitive. The complete reduced-denominator filter is now b≥20003. [Proof at all ranks](sparse-divisor-rows/coordinates.md) · [Small absolute excess](sparse-divisor-rows/absolute.md) · [Census](primitive-denominators/README.md)
+
+## Ordinary hyperperfect multipliers
+
+Two computations leave c=3 as the only multiplier through 10000001 capable of producing an odd weird number in the ordinary hyperperfect construction, with no bound on the hyperperfect factor h. A 3-free 2-hyperperfect h would give the desired witness. Violette’s four-prime example supplies a certified positive control. The all-rank absolute-excess primitivity cutoff is now 141421400237333. [Construction, exact scope and tests](ordinary-hyperperfect/README.md) · [Predecessor bound](ordinary-hyperperfect/height.md)

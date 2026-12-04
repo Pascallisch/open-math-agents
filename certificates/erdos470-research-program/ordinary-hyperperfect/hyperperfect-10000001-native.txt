@@ -1,0 +1,6 @@
+seed 3 2 2 2
+ordinary-2-hyperperfect 21
+ordinary-2-hyperperfect 2133
+ordinary-2-hyperperfect 19521
+ordinary-2-hyperperfect 176661
+inclusive odd bound 10000001 eligible 79 seeds 1 ordinary controls 67 coprime-to-k-plus-one 50

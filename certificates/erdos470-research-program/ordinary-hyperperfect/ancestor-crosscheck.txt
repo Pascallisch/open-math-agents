@@ -1,0 +1,2 @@
+base and exponent pairs before final height comparison 112744
+prime pairs permitting a weird predecessor of height at least 10^28 0
