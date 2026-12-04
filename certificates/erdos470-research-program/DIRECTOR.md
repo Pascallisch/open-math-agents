@@ -107,3 +107,7 @@ Team Nonexistence and the director bracketed the smallest possible normalized de
 ## December 4, a finite interval criterion
 
 An odd weird integer exists exactly when a finite collection of rational intervals misses the target on some odd, saturating prime-power family. The director and both team leads checked the elementary converse via one padding prime. On cofinite divisor grids Team Nonexistence’s interval description gives an exact missing-sum count; the director supplied the counting formula, an independent recurrence valid on arbitrary grids, and a double check of 19,792 deficient core/prime pairs. This is a reformulation; existence remains open. [Proofs and reproduction](affine-divisor-sums/README.md)
+
+## December 4, seven-member program
+
+The literature scout started with gpt-6.2-astra and ultra reasoning, acknowledged its assignment and checked two primary papers by Amato, Hasler, Melfi and Parton. Its first project is to compare the exact hypotheses in Theorem 3.1 and the reported odd-core trials with the team’s construction. Both competing leads can contact the scout. Dot and the director independently verify any proposed victory.

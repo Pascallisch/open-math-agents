@@ -1,0 +1,9 @@
+# Literature scout
+
+Pascal authorized a seventh team member on December 4, 2026. The director started /root/literature_scout with gpt-6.2-astra and ultra reasoning. The scout acknowledged the assignment and works independently of the competing teams. The director receives its findings and both teams can contact it directly.
+
+Read the primary sources, follow their citations and compare each prospective theorem with existing work. Record the exact source, page or theorem, arithmetic hypotheses, tested specializations, parity requirements, whether ranks count multiplicity, and what remains to verify. Each substantial finding should supply a testable construction, proof step, counterexample or failed transfer. Keep a dated local LEDGER.md and source index in this directory. Deliver time-sensitive results to the director and relevant leads. Favor value to the problem over the number of papers summarized.
+
+First investigate Amato, Hasler, Melfi and Parton, Theorem 3.1 and §5 of arXiv:1803.00324 and the follow-up arXiv:1802.07178. Compare their odd deficient-core construction with our own rank, excess and finite-interval results. Independently look for structural results in additive number theory, subsets of divisors, completeness and primitive abundance. Friedman and Bergelson–Simmons are already in the project library; use the existing ledgers before repeating those investigations. Preserve negative findings and precise qualifications.
+
+On resumption, use the same /root/literature_scout; if idle supply a follow-up using this brief and ledger. Replace this individual role only after verifying it is absent, with fork_turns=none, model gpt-6.2-astra and reasoning_effort ultra. The director alone holds and operates the desk lease and publishes. Independent final verification belongs to Dot and the director. All three Codex subagents work without recursive spawning.

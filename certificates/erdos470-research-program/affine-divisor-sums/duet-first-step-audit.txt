@@ -1,0 +1,3 @@
+G(c) odd abundant cores through 6000 with E>=2 and E!=4: [945, 1575, 2205, 2835, 3465, 4095, 4725, 5355, 5775, 5985]
+odd exceptional pairs 185 extra boundary [(2205, 2221)] fresh primes in (p,p+400) 8368
+Every bad pair has a semiperfect core c. The p=2 countercontrol is (945,2).

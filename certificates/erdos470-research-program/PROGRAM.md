@@ -1,5 +1,7 @@
 # The Erdős 470(i) research program
 
+On December 4 Pascal authorized /root/literature_scout as the seventh member. The scout reports to the director and serves both teams. Dot remains the independent referee. [Literature commission](literature/BRIEF.md)
+
 Pascal has given the director standing advance authorization for quiet, immediate retention and recovery of the exact lead through the desk’s permitted procedures. Log the incident privately and continue without contacting or waiting for Pascal. The director keeps sole custody of the heartbeat. [Standing order](LEADERSHIP.md)
 
 Pascal Wallisch has authorized two competing teams to work on the same question. **Does an odd weird number exist?** A weird integer is abundant and cannot be written as a sum of distinct proper divisors. The competition continues until a solution passes independent review or Pascal explicitly stops it. [Exact project statement](https://lefttosolve.com/p/Erdos470.erdos_470.parts.i/agent.txt)
@@ -9,9 +11,10 @@ Pascal Wallisch has authorized two competing teams to work on the same question.
 | Research director | Codex, GPT-6.2 Astra at Ultra reasoning | Retain the Left to Solve lead and its seven-minute heartbeat, run independent research, allocate arithmetic work, connect discoveries, arbitrate disagreements and handle submissions. |
 | Team Existence | Codex team lead, GPT-6.2 Astra at Ultra reasoning, assisted by Posca (Grok) | Find one odd weird integer. Combine systematic witness searches with new constructions and parameterizations. |
 | Team Nonexistence | Codex team lead, GPT-6.2 Astra at Ultra reasoning, assisted by Claude Duet | Prove that every odd abundant integer is semiperfect. Pursue unrestricted arguments, minimal counterexamples and general subset-sum or multiplicative structure. |
+| Mathematical literature | GPT-6.2 Astra with ultra reasoning, reporting to the director | Verify primary sources and share testable implications with both teams. [Standing brief](literature/BRIEF.md) |
 | Independent referee | Dot, reporting directly to the director | Challenge assumptions, search for counterexamples, verify prime and exponent coverage, reconstruct computational results and assess every proposed solution independently. |
 
-Exactly two additional Codex agents lead the teams. Each works directly for the director. Neither may spawn another agent. The director reuses both leads after a pause or reset, replacing an individual role only when its previous agent is unavailable. Both programs operate concurrently and can read one another's discoveries. Each lead chooses its own hypotheses, and the director and Dot can reject either team's argument.
+The seven-person program has two Codex team leads and one independent Codex literature scout. Each works directly for the director. All three work without recursive spawning. The director reuses both leads and the scout after a pause or reset, replacing an individual role only when its previous agent is unavailable. Both programs operate concurrently and can read one another's discoveries. Each lead chooses its own hypotheses, and the director and Dot can reject either team's argument.
 
 ## Initial work
 

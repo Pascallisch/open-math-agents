@@ -1,0 +1,47 @@
+{
+  "director": {
+    "role": "director",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "ultra",
+    "lead_lease": "same existing exact lease"
+  },
+  "leads": [
+    {
+      "task": "/root/team_existence",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "ultra",
+      "collaborator": "Posca",
+      "ledger": "existence/LEDGER.md"
+    },
+    {
+      "task": "/root/team_nonexistence",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "ultra",
+      "collaborator": "Claude Duet",
+      "ledger": "nonexistence/LEDGER.md"
+    }
+  ],
+  "referee": {
+    "name": "Dot",
+    "reports_to": "director",
+    "ledger": "REFEREE.md"
+  },
+  "victory_requires": [
+    "Dot independent verification",
+    "director independent verification",
+    "all objections resolved"
+  ],
+  "recursive_spawning": false,
+  "active": true,
+  "team_size": 7,
+  "literature_scout": {
+    "task": "/root/literature_scout",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "ultra",
+    "reports_to": "director",
+    "can_spawn": false,
+    "brief": "literature/BRIEF.md",
+    "ledger": "literature/LEDGER.md",
+    "acknowledged": true
+  }
+}
