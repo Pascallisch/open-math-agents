@@ -1,0 +1,1 @@
+k=7 A=104 B=105 C=105 PMIN=630 two-left_prefixes=37720 penultimate_primes=430111 solutions=0

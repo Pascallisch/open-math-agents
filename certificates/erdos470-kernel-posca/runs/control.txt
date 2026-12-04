@@ -1,0 +1,1 @@
+control planted=(631, 641, 643, 647, 653, 659, 3541) C=5923140350876175 recovered=True n_solutions=1 stats={'prefixes': 37720, 'pen': 429125}
