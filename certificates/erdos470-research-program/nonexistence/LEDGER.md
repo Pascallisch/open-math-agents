@@ -139,3 +139,7 @@ The literature scout determined all rational points of the seventh-power curve a
 ## First independent research report
 
 The independent theorist excluded squarefree exact excess two through 24 distinct prime factors. The director and Team Nonexistence checked the argument. An independent director computation also completed rank 25, with further replication pending. [Frozen report, comparisons and arithmetic](../first-blind-report/README.md)
+
+## Squarefree coprime divisor sums through 25 primes
+
+Every odd squarefree abundant integer with at most 25 distinct prime factors and coprime to its divisor sum is semiperfect, for arbitrary positive excess. Two separate programs verify the rank-25 step. [Proof and arithmetic](../coprime-squarefree-25/README.md)

@@ -1,0 +1,5 @@
+stem 172663645 proper sum 129916067 covered 28 129916039 gaps 22
+rank 22 prefixes ending in an odd interval 2 smallest lift slack 129914696 actual minimum 464833381567011058903344370894637846
+rank 23 prefixes ending in an odd interval 377 smallest lift slack 129914696 actual minimum 1671057222875740084789168972311907906
+rank 24 prefixes ending in an odd interval 40221 smallest lift slack 129914696 actual minimum 6582883559970606697897945788216173302
+rank 25 prefixes ending in an odd interval 15234931 smallest lift slack 129914696 actual minimum 12238593641556368776441223653811415398
