@@ -1,0 +1,9 @@
+base 3 paired exponent 11 residual 2048 congruences 4
+base 5 paired exponent 0 residual 362797056 congruences 0
+base 6 paired exponent 5 residual 46656 congruences 4
+base 9 paired exponent 4 residual 55296 congruences 2
+base 10 paired exponent 0 residual 362797056 congruences 0
+base 12 paired exponent 2 residual 2519424 congruences 2
+base 15 paired exponent 0 residual 362797056 congruences 0
+base 18 paired exponent 3 residual 62208 congruences 2
+N 171747345 sigma 362797056 excess 19302366 semiperfect divisor 19635

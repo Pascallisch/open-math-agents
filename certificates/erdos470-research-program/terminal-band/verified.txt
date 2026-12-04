@@ -1,0 +1,1 @@
+{"first": 247271, "hits": [], "integer_slots": 301683, "second": 16995, "singular": []}

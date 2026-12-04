@@ -1,0 +1,1 @@
+{"counts": {"first_prime": 247271, "second_integer_slots": 301683, "second_primes": 16995}, "pending": [], "first_primes_sha256": "ab5ca5b57b8c30e8cd9e9f07dc4c00db5151865cebf5c9e6ce2bfb9bfb323613", "factors": {"7": 6, "11": 4, "13": 4, "19": 1, "41": 2}, "h": 1571280440327609011, "s": 2356920047481237100, "range": [3844831, 7689661], "reduced_equations": [], "controls": true}

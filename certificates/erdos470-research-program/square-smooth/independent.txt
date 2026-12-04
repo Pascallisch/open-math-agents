@@ -1,0 +1,9 @@
+length prime 3 smooth values 1243470 tail coefficient 1152
+length prime 5 smooth values 37771 tail coefficient 288
+length prime 7 smooth values 3949 tail coefficient 160
+length prime 11 smooth values 235 tail coefficient 56
+length prime 13 smooth values 223 tail coefficient 56
+length prime 23 smooth values 421 tail coefficient 96
+length prime 29 smooth values 506 tail coefficient 120
+semiperfect divisor certificates 8 finite supports 768 left 587
+maximizer 122213025 index 81416881/40737675 tail log 241/12500000 unrestricted index bound 40708440500000/20368444788813
