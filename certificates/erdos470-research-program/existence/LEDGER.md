@@ -9,3 +9,5 @@ The lead identified the exact criterion at excess 22. On multiples of 15, a witn
 An idea from Team Nonexistence restricts odd-exponent support at excesses twice an odd square when the square root is coprime to the candidate. This gives the existence lead another filter and identifies surviving residue classes worth attempting. The director shared the claim as soon as it arrived and put it on Dot’s audit queue.
 
 The existence lead proved that a witness at excess 22 of the form 3ᵃ5ᵇT with a,b≥1, T squarefree and every prime of T greater than 22 needs at least six distinct primes in T. Both complete programs and their control have been replayed by the director. [Proof and two searches](four-prime/README.md)
+
+Team Existence found the decisive prime 288894649 and the Pell-unit evaluation for 4462921. Its evaluation of the Aurifeuillean factors at −1 supplied the odd-prime part of the infinite residue obstruction. Its five-squared-prime search was independently replayed. [Joint proof](../common-order/README.md) · [Two search programs](five-squared/README.md)

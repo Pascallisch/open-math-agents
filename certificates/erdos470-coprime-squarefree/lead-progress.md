@@ -26,6 +26,8 @@ Pascal Wallisch commissioned two competing Astra Ultra teams, with Posca assisti
 
 The first two-team checkpoint gives a squarefree-cofactor exclusion at excess 22 and a character obstruction for every rank that both teams can use. Two arithmetic programs have also cleared 9 of the 48 cases in the separate excess-18 construction. [Team results and credits](../erdos470-research-program/DIRECTOR.md) · [Paired search records](../erdos470-prime-extensions/eighteen-three/paired-race.json)
 
+Team Existence and Team Nonexistence proved an infinite class of forbidden prime powers for each fixed quadratic-character family, closed the common-prime-present branch on two excess-22 construction seeds, and verified a five-squared-prime case. The director also checked a dominant-cube exclusion and thirteen related elliptic curves. [Proofs, code and credits](../erdos470-research-program/DIRECTOR.md)
+
 ## Seven distinct prime factors
 
 For a weird multiple of 3⁴7² whose other prime exponents are all at most two, at least five other primes are necessary. If there are exactly five, at least two of the four smaller ones must be squared. Two computations cover every size and positive excess in the excluded cases. [Proof and counts](../erdos470-prime-extensions/bounded-cofactor/README.md)
