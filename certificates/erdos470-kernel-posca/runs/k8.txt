@@ -1,0 +1,1 @@
+END k=8 C=105 branches=6396 two-left_prefixes=21923372 penultimate_primes=629277184 solutions=0 []

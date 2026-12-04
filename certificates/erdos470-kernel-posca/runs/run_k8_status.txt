@@ -1,0 +1,4 @@
+k7par exit=0
+ctrlA exit=0
+ctrlB exit=0
+k8 exit=0

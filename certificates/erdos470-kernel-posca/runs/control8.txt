@@ -1,0 +1,8 @@
+START k=8 A=104 B=105 C=2112477144917488419 PMIN=630 D=4 branches=1 W=3
+SOLUTION (631, 641, 643, 647, 653, 1117, 1123, 73973)
+DONE (631, 641, 643, 647) prefixes=4755 pen=378407 sols=1 sec=0.7
+END k=8 C=2112477144917488419 branches=1 two-left_prefixes=4755 penultimate_primes=378407 solutions=1 [(631, 641, 643, 647, 653, 1117, 1123, 73973)]
+START k=8 A=104 B=105 C=3109694588528023965 PMIN=630 D=4 branches=1 W=3
+SOLUTION (631, 641, 643, 647, 907, 911, 919, 23747)
+DONE (631, 641, 643, 647) prefixes=4755 pen=378385 sols=1 sec=0.7
+END k=8 C=3109694588528023965 branches=1 two-left_prefixes=4755 penultimate_primes=378385 solutions=1 [(631, 641, 643, 647, 907, 911, 919, 23747)]

@@ -21,7 +21,7 @@ import sys
 from math import isqrt, prod
 from sympy import nextprime, isprime, primerange
 
-def search(k, A, B, C, PMIN, log=None):
+def search(k, A, B, C, PMIN, log=None, start=()):
     sols, stats = [], {'prefixes': 0, 'pen': 0}
     def final_one(ps, m, S):
         s = A * S; d = B * m - s
@@ -54,7 +54,8 @@ def search(k, A, B, C, PMIN, log=None):
             if A * S * (p + 1) < B * m * p:            # prefix stays below B/A
                 rec(ps + [p], m * p, S * (p + 1), r - 1)
             p = nextprime(p)
-    rec([], 1, 1, k)
+    st = list(start)
+    rec(st, prod(st), prod(p + 1 for p in st), k - len(st))
     return sols, stats
 
 def control():

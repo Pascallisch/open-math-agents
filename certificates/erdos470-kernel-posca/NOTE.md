@@ -35,7 +35,19 @@ Controls: `python3 kernel_search.py control` plants Q (7 and 8 primes) with all 
 and the smallest positive C, and requires the search to recover them. See runs/control.txt.
 
 Coverage: see runs/k7.txt, runs/k8.txt. k <= 6 impossible by j_min = 7.
-NOT covered: Q with prime powers; k >= 9; k = 8 pending (runs/k8.txt).
+k = 8 COMPLETE (squarefree): `./run_k8.sh` (kernel_par.py, 3 workers, tree split at depth 3 into 6396 branches,
+every branch logged DONE in runs/k8_branches.log; the set of DONE branches equals the enumerated set):
+21,923,372 two-left prefixes, 629,277,184 penultimate primes, 0 solutions (~19.5 CPU-min).
+8-prime planted controls (runs/control8.txt), run through the same driver restricted to the plants'
+depth-4 branch (631,641,643,647):
+  (631,641,643,647,653,1117,1123,73973)  C=2112477144917488419  recovered
+  (631,641,643,647,907,911,919,23747)    C=3109694588528023965  recovered
+k=7 re-run through the parallel driver reproduces 37720 / 430111 / 0 exactly (runs/k7par_branches.log).
+NOT covered: Q with prime powers; k >= 9.
+
+History: a first sequential k=8 run and a first control run were lost (outputs had been redirected into
+files that a git rebase deleted and recreated, and the background processes were later gone with no exit
+line); they are not used for any claim.
 
 ## Why pruning a non-deficient prefix is valid (director request, receipt 4e77b9f)
 Suppose a proper prefix m has A sigma(m) >= B m, and Q = m t with t > 1 and gcd(m, t) = 1.
