@@ -1,0 +1,148 @@
+{
+  "odd": 500000000,
+  "admitted": 199719144,
+  "sigma_sum": 101949522098657435,
+  "solutions": 0,
+  "ranges": [
+    {
+      "lo": 1,
+      "hi": 50000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 1 50000000 odd 25000000 admissible 9985958 sigma_sum 254873839105937 extensions 0",
+      "at": "2026-12-04T10:32:44.305293+00:00"
+    },
+    {
+      "lo": 50000001,
+      "hi": 100000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 50000001 100000000 odd 25000000 admissible 9985957 sigma_sum 764621475844359 extensions 0",
+      "at": "2026-12-04T10:32:44.701698+00:00"
+    },
+    {
+      "lo": 100000001,
+      "hi": 150000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 100000001 150000000 odd 25000000 admissible 9985956 sigma_sum 1274368801292920 extensions 0",
+      "at": "2026-12-04T10:32:46.547128+00:00"
+    },
+    {
+      "lo": 150000001,
+      "hi": 200000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 150000001 200000000 odd 25000000 admissible 9985959 sigma_sum 1784116855864301 extensions 0",
+      "at": "2026-12-04T10:32:48.093278+00:00"
+    },
+    {
+      "lo": 200000001,
+      "hi": 250000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 200000001 250000000 odd 25000000 admissible 9985957 sigma_sum 2293864425924905 extensions 0",
+      "at": "2026-12-04T10:32:48.993201+00:00"
+    },
+    {
+      "lo": 250000001,
+      "hi": 300000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 250000001 300000000 odd 25000000 admissible 9985955 sigma_sum 2803611113480819 extensions 0",
+      "at": "2026-12-04T10:32:50.808427+00:00"
+    },
+    {
+      "lo": 300000001,
+      "hi": 350000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 300000001 350000000 odd 25000000 admissible 9985957 sigma_sum 3313359469623440 extensions 0",
+      "at": "2026-12-04T10:32:51.363090+00:00"
+    },
+    {
+      "lo": 350000001,
+      "hi": 400000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 350000001 400000000 odd 25000000 admissible 9985959 sigma_sum 3823107765158074 extensions 0",
+      "at": "2026-12-04T10:32:53.694451+00:00"
+    },
+    {
+      "lo": 400000001,
+      "hi": 450000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 400000001 450000000 odd 25000000 admissible 9985957 sigma_sum 4332854532222604 extensions 0",
+      "at": "2026-12-04T10:32:54.841021+00:00"
+    },
+    {
+      "lo": 450000001,
+      "hi": 500000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 450000001 500000000 odd 25000000 admissible 9985957 sigma_sum 4842602015222056 extensions 0",
+      "at": "2026-12-04T10:32:57.573186+00:00"
+    },
+    {
+      "lo": 500000001,
+      "hi": 550000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 500000001 550000000 odd 25000000 admissible 9985956 sigma_sum 5352349228472185 extensions 0",
+      "at": "2026-12-04T10:32:57.278563+00:00"
+    },
+    {
+      "lo": 550000001,
+      "hi": 600000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 550000001 600000000 odd 25000000 admissible 9985958 sigma_sum 5862098232366669 extensions 0",
+      "at": "2026-12-04T10:33:00.172477+00:00"
+    },
+    {
+      "lo": 600000001,
+      "hi": 650000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 600000001 650000000 odd 25000000 admissible 9985961 sigma_sum 6371847807777451 extensions 0",
+      "at": "2026-12-04T10:33:00.485538+00:00"
+    },
+    {
+      "lo": 650000001,
+      "hi": 700000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 650000001 700000000 odd 25000000 admissible 9985953 sigma_sum 6881589430378379 extensions 0",
+      "at": "2026-12-04T10:33:03.682470+00:00"
+    },
+    {
+      "lo": 700000001,
+      "hi": 750000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 700000001 750000000 odd 25000000 admissible 9985959 sigma_sum 7391341816867151 extensions 0",
+      "at": "2026-12-04T10:33:03.900839+00:00"
+    },
+    {
+      "lo": 750000001,
+      "hi": 800000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 750000001 800000000 odd 25000000 admissible 9985957 sigma_sum 7901087682421479 extensions 0",
+      "at": "2026-12-04T10:33:06.941456+00:00"
+    },
+    {
+      "lo": 800000001,
+      "hi": 850000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 800000001 850000000 odd 25000000 admissible 9985955 sigma_sum 8410833731130887 extensions 0",
+      "at": "2026-12-04T10:33:07.154696+00:00"
+    },
+    {
+      "lo": 850000001,
+      "hi": 900000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 850000001 900000000 odd 25000000 admissible 9985960 sigma_sum 8920585729104657 extensions 0",
+      "at": "2026-12-04T10:33:09.689936+00:00"
+    },
+    {
+      "lo": 900000001,
+      "hi": 950000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 900000001 950000000 odd 25000000 admissible 9985957 sigma_sum 9430330832198306 extensions 0",
+      "at": "2026-12-04T10:33:11.112321+00:00"
+    },
+    {
+      "lo": 950000001,
+      "hi": 1000000000,
+      "source": "71eb7ec8c884e990356e478e826406ed654b7200b8bc12f352de1b74e6ec460d",
+      "receipt": "range 950000001 1000000000 odd 25000000 admissible 9985956 sigma_sum 9940077314200856 extensions 0",
+      "at": "2026-12-04T10:33:12.114098+00:00"
+    }
+  ]
+}

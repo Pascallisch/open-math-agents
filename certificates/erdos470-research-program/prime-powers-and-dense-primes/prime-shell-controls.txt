@@ -1,0 +1,5 @@
+Y=100000 mod=1 support=8392 seed=4196 pool=4066 K=21 popular=41049 Lev_width>=862071 edge<=8400000 greedy_target=205590 distinct_coins=42
+  two-row input r=127 initial_width=1238404276 after_rq=160649347328 after_qq=787671676362606332 predecessor_ratio=70425664/12800000
+Y=400000 mod=3 support=15026 seed=7513 pool=7383 K=59 popular=55361 Lev_width>=3266417 edge<=94400000 greedy_target=823550 distinct_coins=118
+  two-row input r=127 initial_width=8798717686 after_rq=1150213463808 after_qq=40384949944591596865 predecessor_ratio=225780676/51200000
+Y=4000 mod=1 support=457 seed=228 pool=98 no certificate for K=2..65

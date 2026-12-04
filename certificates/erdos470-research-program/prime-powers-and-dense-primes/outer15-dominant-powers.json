@@ -1,0 +1,49 @@
+{
+  "counts": {
+    "1": {
+      "prime_powers": 161238,
+      "integral": 20225,
+      "locally_admissible": 6632,
+      "proper_block_obstruction": 2850,
+      "factored_cofactor": 3782
+    },
+    "-5": {
+      "prime_powers": 161238,
+      "integral": 59922,
+      "locally_admissible": 28396,
+      "proper_block_obstruction": 14840,
+      "factored_cofactor": 13556
+    }
+  },
+  "local_hash": {
+    "1": "5af57b5f61976dc8646d1714a94b1ba0381e02ed6da587725c538fd7021c86d8",
+    "-5": "08bd1c2f20c688bdcd6cdcb08a593fa28a79fccbb4525127e0b3dbae4f052fec"
+  },
+  "controls": [
+    [
+      5,
+      23,
+      3,
+      -1105,
+      2,
+      6
+    ],
+    [
+      625,
+      3121,
+      3,
+      -38975051,
+      4,
+      781
+    ],
+    [
+      7,
+      11,
+      3,
+      -263,
+      2,
+      8
+    ]
+  ],
+  "exact": []
+}

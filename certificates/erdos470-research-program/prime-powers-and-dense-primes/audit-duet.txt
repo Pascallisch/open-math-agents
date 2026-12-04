@@ -1,0 +1,6 @@
+preserved / nonpreserved cores, positive semiperfect controls: 6 40 12
+admissible counts min,max: 2 82
+Duet minimum ranks min,max: 28 627
+refined ranks min,max; number raised: 28 628 8
+sample (91455, 2, 64, 64, 91350, 91434)
+largest rank gain: (79065, 2, 452, 454, 78498, 78750)

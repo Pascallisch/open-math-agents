@@ -1,0 +1,13 @@
+height 1000000000000000000 max_interval_cap 32411 fnv64 17355875942086680124
+rank 0 prefixes 1 current_bases 15 admitted_powers 154
+rank 1 prefixes 154 current_bases 179 admitted_powers 1192
+rank 2 prefixes 1192 current_bases 1418 admitted_powers 6542
+rank 3 prefixes 6542 current_bases 8137 admitted_powers 26198
+rank 4 prefixes 26198 current_bases 48896 admitted_powers 98468
+rank 5 prefixes 98468 current_bases 410351 admitted_powers 400990
+rank 6 prefixes 400990 current_bases 2704810 admitted_powers 1482961
+rank 7 prefixes 1482961 current_bases 5208261 admitted_powers 2324704
+rank 8 prefixes 2324704 current_bases 741013 admitted_powers 295195
+rank 9 prefixes 295195 current_bases 0 admitted_powers 0
+target 1 raw 1 in_height 0 hits 0
+target -5 raw 1 in_height 0 hits 0

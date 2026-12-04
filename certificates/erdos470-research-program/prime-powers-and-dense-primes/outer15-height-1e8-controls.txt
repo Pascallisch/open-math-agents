@@ -1,0 +1,11 @@
+HIT 77 sigma 96 t 1 F 7^1 11^1
+HIT 29183 sigma 36480 t -5 F 7^1 11^1 379^1
+HIT 54375629 sigma 67969536 t 1 F 7^1 11^1 547^1 1291^1
+height 100000000 max_interval_cap 1139 fnv64 1356493095340004466
+rank 0 prefixes 1 current_bases 9 admitted_powers 46
+rank 1 prefixes 46 current_bases 83 admitted_powers 169
+rank 2 prefixes 169 current_bases 591 admitted_powers 429
+rank 3 prefixes 429 current_bases 645 admitted_powers 276
+rank 4 prefixes 276 current_bases 0 admitted_powers 0
+target 1 raw 15 in_height 3 hits 2
+target -5 raw 4 in_height 2 hits 1
