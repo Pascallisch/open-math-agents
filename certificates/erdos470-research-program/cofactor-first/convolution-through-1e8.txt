@@ -1,0 +1,5 @@
+limit 100000000
+odd_roots 50000000
+deficient 49203397
+sigma_checksum 208296763
+integer_quotients 0
