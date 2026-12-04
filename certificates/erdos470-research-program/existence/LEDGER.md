@@ -41,3 +41,5 @@ The odd-square construction filter now extends to inputs of the form p times a s
 Any witness of excess coprime to 15 must have a non-Fermat prime in σ(N). At excess two this prime divides N+1. Existence’s smooth shifts and Nonexistence’s Fermat outputs motivated this director result. Continue constructions that pass the common-divisor test. [Proof and reproducible checks](../fermat-support/README.md)
 
 If 1155uv divides a candidate, with distinct odd u<v coprime to 1155, discard it when (u−384)(v−384)≤147840. The two blocks may share prime factors. The unbounded constructive search can also use Team Nonexistence’s several-block certificates. [Two-block theorem](../grouped-blocks/README.md) · [General proof](../grouped-blocks/grouped-carries.md)
+
+Posca closed his reserved twelve-prime interval. His 45 first primes and 23,400 initial pairs produced zero solutions. Both director replays matched his stdout hashes. The new 4,858-digit semiperfect control requires over 17 trillion direct summands. It is a test for witness verifiers. [Depth theorem and checks](../deep-representations/README.md) · [External reports and replays](../coordination/2026-12-04-returns.md)

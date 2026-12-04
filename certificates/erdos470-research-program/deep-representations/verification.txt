@@ -1,0 +1,16 @@
+Director generator
+Primes 1352 decimal digits 4858 omitted terms 1330
+Threshold 350271203684545193 certified denominator count 16978667147041 upper mass numerator 19999997148735401897874005 scale 10000000000000000000000000
+Lower bound on every direct proper-divisor representation 17078538735321
+
+Independent decoder and finer-bin arithmetic
+Decoded 1330 distinct proper divisors. Omitting them leaves an exact sum of N.
+Exact mass and finer bins give the independent lower bound 17358147325181
+Certificate SHA-256 31ef9ede78a6d7a5c4085076182bdfc105ff8768e493b964d0ed67af3d4a3447
+
+Team Nonexistence controls replayed by the director
+terminal 383 E 6 forced individually 28 of 31 deepest individually forced 4 representation 29
+terminal 29947 E 150 forced individually 51 of 63 deepest individually forced 5 representation 55
+terminal 128194559 E 210 forced individually 114 of 127 deepest individually forced 6 representation 119
+terminal 566684450325179 E 43890 forced individually 226 of 255 deepest individually forced 7 representation 235
+arbitrary-exponent controls 2 certified primes 33
