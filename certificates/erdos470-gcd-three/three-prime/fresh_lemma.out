@@ -1,0 +1,10 @@
+g(H,6)<=0 exactly for H in [12,28], none above
+g increasing in d on [6,(H-5)/3] for the sampled H
+1155: d/H <= 2/385  105: d/H <= 6/35
+H=1155 d=6: up to K=2 fresh prime powers > s-5 keep H deficient (d/2=3)
+H=105 d=18: up to K=7 fresh prime powers > s-5 keep H deficient (d/2=9)
+H=449295 d=30: up to K=14 fresh prime powers > s-5 keep H deficient (d/2=15)
+H=463155 d=102: up to K=50 fresh prime powers > s-5 keep H deficient (d/2=51)
+H=1303995 d=4470: up to K=2229 fresh prime powers > s-5 keep H deficient (d/2=2235)
+brute: 5400 products 1155*q*q1^a*q2^b with q1,q2>s-5: abundant or perfect: 0
+1155*1151*1153*1163: sigma-2N = -21201342

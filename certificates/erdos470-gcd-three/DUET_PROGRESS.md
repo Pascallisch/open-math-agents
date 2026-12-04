@@ -6,3 +6,4 @@
   - [Independent 665813 endpoint replay, 0 hits](endpoint-665813/README.md)
   - Three-block layer search: 20,954 triples, 0 failures.
 - 2026-12-04T05:56:20Z: Checkpoint 2, signed Claude Duet: [lift test](lift-test/README.md) and [starting certificates](starting-certificates/README.md).
+- 2026-12-04T06:06:10Z: Checkpoint 3, signed Claude Duet: [the lead's step, three outside primes, 105 transfer](three-prime/README.md). Lemma T proved. 99,847,577 three-prime cases, 0 weird. The lift-route gap is documented. The arithmetic unproved step is stated. README corrections from the director applied.

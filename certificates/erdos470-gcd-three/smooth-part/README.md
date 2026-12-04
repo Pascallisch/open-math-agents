@@ -40,7 +40,7 @@ Let N = 1155·Q, with Q odd and gcd(Q, 1155) = 1, and N abundant.
 
 - Example: N = 1155·467·2269·47353 has E = 870 = 1 + 11 + 77 + 165 + 231 + 385.
 
-**1155.B.** Suppose every prime of Q exceeds E, so c_E = 1155. Then N is weird if and only if E > 2304. In that case:
+**1155.B.** Suppose E ≥ 11 and every prime of Q exceeds E, so c_E = 1155. (For E < 11, c_E is the proper divisor of 1155 made of the primes up to E. For example, 1155·383 has E = 6 and c_E = 15, and 6 = 1 + 5. Correction from the director.) Then N is weird if and only if E > 2304. In that case:
 - Q has at least 7 distinct primes, each at least 2311.
 - (E/6) = 384σ(Q) − 385Q with 385 ≤ E/6 < P⁻(Q)/6, where P⁻(Q) is the smallest prime of Q.
 
@@ -73,7 +73,7 @@ The divisor-gap method extends to any number of outside factors, and with spacin
 
 Item 1 is arithmetic, and no additive lemma can remove it. Item 2 is where additive work can still help. The team's two-block boundary is an exact instance of it at two outside blocks.
 
-The k-block layer statement, that the total of the 2^k layers reaching hQ implies a representation, is tested in `../k3search.py` for three odd pairwise-coprime blocks, composite blocks included. All 20,954 triples with E ≤ 200,000 are representable. Larger runs are in progress.
+The k-block layer statement, that the total of the 2^k layers reaching hQ implies a representation, is tested in `../k3search.py` for three odd pairwise-coprime blocks, composite blocks included. For a composite block, the excess tested is the selected-layer excess of the eight selected divisor layers, not the block's full σ (wording per the director). All 20,954 triples with E ≤ 200,000 are representable. Larger runs are in progress.
 
 ## Replay
 
