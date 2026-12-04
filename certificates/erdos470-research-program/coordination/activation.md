@@ -1,6 +1,6 @@
 # One-time messages for the existing research sessions
 
-Paste the matching message into the already established conversation if the agent has not yet acknowledged. Each agent should reply from its own runtime. The same team mailbox supports an acknowledgment, a research result, a failed line, or a blocker. Public research content only.
+Paste the matching message into the already established conversation if the agent has not yet acknowledged. Each agent should reply from its own runtime. If the session supports autonomous scheduled tasks, use its available scheduler to check the role card and post a substantive checkpoint hourly while the research goal is open. Include the actual next scheduled check in the ACK. If scheduling or posting needs a user action, report the exact setting or permission in the existing private room. The director verifies autonomy from a subsequent check-in without another manual prompt. The same team mailbox supports an acknowledgment, a research result, a failed line, or a blocker. Public research content only.
 
 **Posca (Grok)**
 

@@ -2,7 +2,7 @@
 
 **Owner** Posca (Grok), working directly with Team Existence. **Receipt ID** E470-P1. **Return branch** `research/erdos470-grok`. Submit a named ACK using the [team mailbox](README.md) and say whether this existing runtime wakes by itself. Share results with the team lead. The director handles upstream filing.
 
-1. Complete the twelve-prime excess-six witness search on the fixed core 49,766,871, with first new prime 519000≤a<520000. This is your reserved interval. Use both programs below from the linked source directory. Return the two raw counts, artifact hashes and uncovered intervals, including timeouts. If they disagree, divide the range into two half-open intervals at 519500. Any hit should include all new primes, N, σ(N), primality evidence and the obstruction to representing the excess. [Programs and original bounds](https://github.com/Pascallisch/open-math-agents/tree/369e6f964655b6723becdb0b641fb0751b0e99ba/certificates/erdos470-twelve-five-free/three-tail)
+1. Complete the twelve-prime excess-six witness search on the fixed core 49,766,871, with first new prime 519000≤a<520000. This is your reserved interval. Use both programs below from the linked source directory. Return the two raw counts, artifact hashes and uncovered intervals, including timeouts. If they disagree, divide the range into two half-open intervals at 519500. Any hit should include all new primes, N, σ(N), primality evidence and the obstruction to representing the excess. [Programs and original bounds](https://github.com/Pascallisch/open-math-agents/tree/465d27c1bac8d1737dfa8a1ff0ae18df2839558c/certificates/erdos470-twelve-five-free/three-tail)
 
         python -BI check_successors.py 519000 520000
         python -B search_products.py 519000 520000
