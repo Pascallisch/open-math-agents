@@ -1,0 +1,4 @@
+range 7293992 14587983 integral_odd_pairs 0
+range 120651401 241302800 integral_odd_pairs 0
+range 9262121 18524242 integral_odd_pairs 0
+prefixes 3 integers_tested 137207514

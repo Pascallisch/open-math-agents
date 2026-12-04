@@ -1,0 +1,1 @@
+rank 23 nodes 160 two_prime_prefixes 72 direct_divisor_tests 410 large_intervals 0 candidates 0

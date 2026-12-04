@@ -1,0 +1,30 @@
+semiperfect 2 {} squarefree {}
+semiperfect 3 {} squarefree {}
+semiperfect 4 {} squarefree {}
+semiperfect 5 {'prefix_only': 121} squarefree {'prefix_only': 87}
+semiperfect 6 {'prefix_only': 15796, 'one_extra': 14} squarefree {'prefix_only': 14163, 'one_extra': 9}
+compatible abundant 1 1 []
+compatible abundant 2 1 []
+compatible abundant 3 1 []
+compatible abundant 4 1 []
+compatible abundant 5 2 []
+compatible abundant 6 2 []
+compatible abundant 7 2 []
+compatible abundant 8 2 []
+compatible abundant 9 3 []
+compatible abundant 10 3 []
+compatible abundant 11 4 []
+compatible abundant 12 5 []
+compatible abundant 13 5 []
+compatible abundant 14 5 []
+compatible abundant 15 5 []
+compatible abundant 16 6 []
+compatible abundant 17 7 []
+compatible abundant 18 10 []
+compatible abundant 19 10 []
+compatible abundant 20 12 []
+compatible abundant 21 12 []
+compatible abundant 22 25 [(5, 7, 11, 17, 23, 31, 37, 47, 53, 71, 103, 107, 113, 127, 151, 157, 163, 173, 191, 193, 227, 233)]
+exact excess two 22 29 2 []
+exact excess two 23 543 383 []
+exact excess two 24 53131 47936 []

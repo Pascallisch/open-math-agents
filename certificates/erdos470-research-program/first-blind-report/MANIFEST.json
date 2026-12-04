@@ -1,0 +1,10 @@
+{
+  "session": "/root/independent_theorist",
+  "round": 1,
+  "frozen_at": "2026-12-04T11:10:02.462413+00:00",
+  "report": "first-pass-2026-12-04.md",
+  "sha256": {
+    "first-pass-2026-12-04.md": "734a666b0466c5becf346926348343c96902e81320711334a46a82343a48f6a2",
+    "verify.py": "6127a719452d89811aa1bb610d5960ba1efff7d28a8cdd1b26eabd70a4b33a14"
+  }
+}
