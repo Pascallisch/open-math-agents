@@ -1,0 +1,2 @@
+covered boxes 1662 maximum fringe 123 strict deficiency bound 969969/25819
+uncovered lower corners (h,deficiency,free axes) [(315, 6, ())]

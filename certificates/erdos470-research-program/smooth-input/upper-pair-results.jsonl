@@ -1,0 +1,15 @@
+{"target": 38, "cells": 2, "counts": {"prefix boxes": 33377, "last-prime boxes": 103120}, "hits": []}
+{"target": 36, "cells": 1, "counts": {"prefix boxes": 1855, "last-prime boxes": 8916}, "hits": []}
+{"target": 35, "cells": 3, "counts": {"prefix boxes": 3573, "last-prime boxes": 8391}, "hits": []}
+{"target": 34, "cells": 1, "counts": {"prefix boxes": 37374, "last-prime boxes": 138305}, "hits": []}
+{"target": 30, "cells": 3, "counts": {"prefix boxes": 11003, "last-prime boxes": 43970}, "hits": []}
+{"target": 29, "cells": 1, "counts": {"prefix boxes": 47, "last-prime boxes": 219}, "hits": []}
+{"target": 28, "cells": 1, "counts": {"prefix boxes": 6857, "last-prime boxes": 21294}, "hits": []}
+{"target": 27, "cells": 5, "counts": {"prefix boxes": 398149, "last-prime boxes": 813892}, "hits": []}
+{"target": 26, "cells": 12, "counts": {"prefix boxes": 77595, "last-prime boxes": 198985}, "hits": []}
+{"target": 25, "cells": 5, "counts": {"prefix boxes": 145606, "last-prime boxes": 233854}, "hits": []}
+{"target": 24, "cells": 1, "counts": {"prefix boxes": 2491, "last-prime boxes": 19386}, "hits": []}
+{"target": 23, "cells": 2, "counts": {"prefix boxes": 5286, "last-prime boxes": 9045}, "hits": []}
+{"target": 22, "cells": 18, "counts": {"prefix boxes": 105528, "last-prime boxes": 312326}, "hits": []}
+{"target": 21, "cells": 5, "counts": {"prefix boxes": 670, "last-prime boxes": 5392}, "hits": []}
+{"target": 20, "cells": 2, "counts": {"prefix boxes": 13, "last-prime boxes": 866}, "hits": []}

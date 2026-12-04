@@ -1,0 +1,2 @@
+E=17 failed-valuation control 23 9 121 155
+primitive midpoint control 22726076373 12 687960

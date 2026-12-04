@@ -1,0 +1,2 @@
+31-smooth primitive roots checked 1479 square candidates 0
+signed one-exterior solutions checked 47 odd excesses 0
