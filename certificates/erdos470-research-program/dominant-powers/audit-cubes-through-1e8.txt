@@ -1,0 +1,6 @@
+point 89 162 591 507091
+endpoint 100000000
+odd_primes 5761454
+small_hits 0
+curve_points 1
+curve_hits 0

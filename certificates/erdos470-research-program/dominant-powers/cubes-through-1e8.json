@@ -1,0 +1,14 @@
+{
+  "inclusive_prime_endpoint": 100000000,
+  "odd_primes": 5761454,
+  "small_cofactors": 1904,
+  "integral_curve_points": [
+    [
+      89,
+      162,
+      591,
+      507091
+    ]
+  ],
+  "full_equation": []
+}
