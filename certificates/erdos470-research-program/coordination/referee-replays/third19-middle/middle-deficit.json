@@ -1,0 +1,14 @@
+{
+  "lo": 155057,
+  "hi": 384734,
+  "stats": {
+    "primes": 18386,
+    "boxes": 804772,
+    "split": 393193,
+    "fixed": 0,
+    "nondef": 141260,
+    "tooDeficient": 270319,
+    "maxDepth": 39
+  },
+  "hits": []
+}

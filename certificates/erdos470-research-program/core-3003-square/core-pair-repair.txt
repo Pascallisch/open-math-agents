@@ -1,0 +1,6 @@
+V=9018009, sigma=18035199, S=9017190, gamma=819, missing=(2, 5, 6, 9017184, 9017185, 9017188)
+represented excesses upon raising one core exponent: {3: 1384866, 7: 310674, 11: 126594, 13: 87906}
+2203 exact offset-gap profiles; threshold=6011728, required remaining primes >=274, mean offset=111112/273
+actual controls W=315, p=211, r=223, full final central interval [7,14810810]; 64 exponent-layer inventories
+all 210 residue phases checked; minimum actual offset sum=361834, largest final offset=1792
+proved >=409 fresh primes above 9017177, with >=204 in a single dyadic shell

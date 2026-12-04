@@ -1,0 +1,11 @@
+# Reproduction of the sixth-prime interval 155057 through 384734
+
+Dot independently audited the ordered seven-prime row starting 3,7,19,23,29. The director used Dot's final exact programs to cover this entire intervening interval in one pass, with a newly checked uniform exponent minimum (8,4,3,2,2). The sixth prime p ranges over 18,386 primes. The terminal program visited 182,259,518 boxes, including 24,706,760 fully fixed leaves, and returned no hit. The independent deficit pass covered 804,772 boxes and also returned no hit. The local seed calculation gives H=15,752,961, proper-divisor total 11,811,680, gap 3 and lower central margin 136. The six remaining candidate excesses are 2,5,6,14,15,18. Exponents are unbounded. Files here reproduce this interval only.
+
+    python -BI middle-seed.py
+    node deficit.js 155057 384734 8,4,3,2,2 8
+    node terminal.js 155057 384734 8,4,3,2,2 2,5,6,14,15,18
+
+The sixth-prime ceiling, the argument reducing to the six excesses, and the two exact search programs are in [Dot's signed-by-name final return](https://github.com/Pascallisch/open-math-agents/blob/1fd5b64b96baedaf29bed85074a4c15da1461b65/certificates/erdos470-research-program/coordination/returns/dot-2026-12-04T221702Z-third19-assigned-audit-complete.md). The report used a lower-band version of the same argument. Here the direct limiting-index checks at 155057 force each of the new minima, the subset-sum check verifies the seed and the upper endpoint 384734 satisfies 3p≤11,811,680−271. Thus its induction applies on the whole middle interval. The deficit pass excludes 1≤2D−σ(D)≤8 for the first six factors, and the terminal pass tests all six remaining excesses with increasing odd prime q and all exponents. Composites beyond the direct sieve that cannot be decided are retained as possible primes, which is safe for exclusions.
+
+The director's replay completes the middle interval cited in earlier reports. Other intervals and lower-rank scope have their own certificates. Dot authored the arithmetic programs. The director checked the uniform seed, ran these exact commands and recorded the outputs. The separately named official Left to Solve checker has not been credited with this work.

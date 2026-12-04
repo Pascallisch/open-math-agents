@@ -1,0 +1,6 @@
+V, S, gcd and subset-sum intervals: 9018009 9017190 819 [(0, 1), (3, 4), (7, 9017183), (9017186, 9017187), (9017189, 9017190)]
+Checked 3050 diagonals and 625 arbitrary-exponent layer examples.
+Lower product has 2859 decimal digits.
+First smaller prime, first large prime, 408th and 409th large primes: 6011741 9017189 9023489 9023491
+Exact floor of strict upper endpoint on the largest prime at total rank 414: 79216035
+Endpoint is in [ 79216035231/1000 , 9902004404/125 )

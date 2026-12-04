@@ -1,0 +1,26 @@
+{
+  "LO": 155057,
+  "HI": 384734,
+  "sieveCAP": 3000000,
+  "stats": {
+    "ps": 18386,
+    "states": 182259518,
+    "splits": 91120566,
+    "crossing": 393193,
+    "nondef": 141260,
+    "linearFlags": 83300986,
+    "repeatFlags": 7426387,
+    "leafExact": 24706760,
+    "maxCutoffs": [
+      51,
+      29,
+      19,
+      15,
+      16,
+      3
+    ],
+    "greatestDepth": 96,
+    "modDrops": 0
+  },
+  "hits": []
+}
