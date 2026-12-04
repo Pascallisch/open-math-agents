@@ -1,0 +1,2 @@
+shift 105 last-prime upper bound 3543 six-prime prefixes 411634 solutions []
+shift 5923140350876175 last-prime upper bound 3543 six-prime prefixes 411634 solutions [(631, 641, 643, 647, 653, 659, 3541)]
