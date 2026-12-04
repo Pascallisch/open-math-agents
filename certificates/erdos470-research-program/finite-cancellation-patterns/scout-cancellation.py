@@ -80,13 +80,13 @@ def extra_input_card(E, u, d, M, B, H):
     return A.is_integer and A > 0 and A % 2 and sigma.is_integer and gcd(int(A),u*(u+d)) == 1
 
 
-def v3(n):
+def valuation(n, ell):
     n = abs(int(n))
     assert n
     v = 0
-    while n % 3 == 0:
+    while n % ell == 0:
         v += 1
-        n //= 3
+        n //= ell
     return v
 
 
@@ -153,9 +153,20 @@ def main():
               (-E*B.as_expr()/(2*M)).expand(), (-E*H.as_expr()/M).expand())
     for e in (1,3,5,7,9,11,17):
         M,B,H = coefficients(2,e,e)
-        vB, vH = v3(B.eval(3))-v3(M), v3(H.eval(3))-v3(M)
-        assert (vB,vH) == (-e,-1-v3(e+1))
+        vB = valuation(B.eval(3),3)-valuation(M,3)
+        vH = valuation(H.eval(3),3)-valuation(M,3)
+        assert (vB,vH) == (-e,-1-valuation(e+1,3))
         print("matched input (3,5), (e,v3(B(3)/M),v3(H(3)/M))", (e,vB,vH))
+    for ell,d in ((3,2),(3,8),(3,26),(5,24),(3,4),(3,10),(3,28),(5,26)):
+        h = valuation(d*d-1,ell)
+        checks = []
+        for e in (1,3,5,7,9):
+            M,B,H = coefficients(d,e,e)
+            vB = valuation(B.eval(ell),ell)-valuation(M,ell)
+            assert vB == -e*h
+            checks.append(vB)
+        print("input divides gap factor (ell,d,h), valuations at e=1,3,5,7,9",
+              (ell,d,h),checks)
 
 
 if __name__ == "__main__":

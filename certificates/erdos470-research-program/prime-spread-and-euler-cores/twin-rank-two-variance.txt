@@ -1,0 +1,2 @@
+Odd square parts s <= 100000 with 3|s; exact Euler-prime tests: 26371
+Cores of reduced deficiency eight and reduced denominator 3 modulo 12: 0

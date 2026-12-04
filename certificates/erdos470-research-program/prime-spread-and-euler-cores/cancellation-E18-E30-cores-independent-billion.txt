@@ -1,0 +1,1 @@
+limit 1000000000 roots 133333334 deficient 133063353 singleton quotients 0 0 higher Euler powers 0 0

@@ -1,0 +1,3 @@
+interval 100000000 1000000000 eligible 120000000 deficient 119758620
+curve 18 integral_single 0 prime_single 0 integral_higher 0 prime_higher 0
+curve 30 integral_single 0 prime_single 0 integral_higher 0 prime_higher 0

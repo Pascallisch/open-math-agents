@@ -1,0 +1,5 @@
+Two-base signed checks: 5040
+Two-base primitive endpoint pairs: 1260
+Cluster layouts and exponent vectors: 2800
+Three exact envelope endpoints per vector (two signed, one primitive).
+Constant checks at ranks 3 to 200 and 16 compressed four-base patterns.

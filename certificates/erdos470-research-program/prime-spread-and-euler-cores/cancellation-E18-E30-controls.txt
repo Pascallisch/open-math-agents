@@ -1,0 +1,6 @@
+actual control 3 13 1 117 182 52
+actual control 231 13 5 19812565773 39641367402 -16235856
+algebraic D=8 control, free coefficients 201169 371389 13 5
+E30 omitted 19 prior abundance envelope 18128893780549/9092321280000 minimum rank 12 s lower 13759830379436691 s lower at j=1 426554741762537421
+E30 omitted 11 prior abundance envelope 119613697879417299491/59884501061468160000 minimum rank 15 s lower 8253345153679793664879 s lower at j=1 156813557919916079632701
+small divisor tests 512 proper excess-30 control 945 exact target curves through A=4000 0

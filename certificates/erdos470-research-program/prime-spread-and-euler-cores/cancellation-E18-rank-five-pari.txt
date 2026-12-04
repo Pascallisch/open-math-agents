@@ -1,0 +1,1 @@
+["background", 488061/244036, "max fresh prime", 44370, "supports", 4637, "Euler assignments", 6947, "exponent boxes", 29764, "solutions", []]

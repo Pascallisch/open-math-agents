@@ -1,0 +1,3 @@
+Exact signed endpoint comparisons: 3316
+Exact small-spread and variance-constant checks for ranks 3 through 100.
+Minimum compressed three-prime variance with a singleton: 14/9.
