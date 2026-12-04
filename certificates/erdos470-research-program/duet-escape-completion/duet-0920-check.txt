@@ -1,0 +1,10 @@
+proper gaps 97965 20
+proper gaps 98595 334
+proper gaps 99855 1570
+proper gaps 1077615 2
+proper gaps 1084545 2
+proper gaps 1098405 2
+315 15 300 {'first_abundant': 41967, 'base_greedy': 41516, 'reserved_greedy': 451} unresolved 0 []
+1155 15 300 {'first_abundant': 28158, 'base_greedy': 28034, 'reserved_greedy': 124} unresolved 0 []
+1365 15 300 {} unresolved 0 []
+315 60 300 {'first_abundant': 69158, 'base_greedy': 68191, 'reserved_greedy': 967} unresolved 0 []

@@ -1,0 +1,4 @@
+bases, admissible steps, escaped steps, successful exceptions 46 4299 26 [(315, 307), (1365, 1321)]
+largest deficiency/s 2/63
+increasing recovery 1365 1319 1321 first proper holes 8 after both 2
+prime two invalidates literal Lemma D 315 2 True

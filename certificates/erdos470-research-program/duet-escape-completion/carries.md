@@ -1,0 +1,11 @@
+# The first successful carry in an excess-two construction
+
+Suppose h>1 is odd and deficient, δ=2h−σ(h), and q is a fresh odd prime with σ(h)−δq=2. Then hq has excess two and would already be odd weird. The statements below are conditional on such a core existing. The director and Team Existence independently verified this refinement of Team Nonexistence's earlier carry bound.
+
+Write Y(h) for subset sums of all divisors of h, and P(h) for the proper-divisor sums. In a proposed representation of hq^a, the full lower digits come from Y(h) in the layers 0,…,a−1, and the top digit comes from P(h). Starting at carry 0, a digit z allows transition i→j exactly when z=qj−i. After a layers the accepted states are h−P(h), whose minimum is δ, attained by the full proper-divisor sum. Every reachable carry after j layers is strictly smaller than σ(h)/(q−1), by summing the j geometric weights. If q≥δ+3, then σ(h)=qδ+2 and σ(h)/(q−1)≤δ+1. Therefore the only reachable accepting state is δ. On its first visit the predecessor i is strictly smaller than δ. Complementing the last digit inside Y(h), the transition is possible only if 2+i belongs to Y(h). In particular, if all of 2,…,δ+1 are missing, every power hq^a for a≥1 would be weird. Abundance persists by monotonicity.
+
+* At δ=2, q=h−2 and the sum of all proper divisors of h is q, allowing 0→1. A first transition 0→2 is impossible since 2 is missing. From 1, the edge 1→2 exists precisely when 3 belongs to Y(h), equivalently 3|h. If it does, hq² is semiperfect and all its multiples are semiperfect. Otherwise every hq^a is weird.
+* At δ=3, integrality of q=2(h−1)/3−1 forces 3∤h. No odd divisor set of that h can represent 2,3 or 4, so every hq^a would be weird.
+* At δ=1, h is a square, q=2h−3 and 2 is missing. Thus the whole ray would again be weird.
+
+All cases retain the displayed primality, size and divisor-sum hypotheses. The prime condition for the first power was already part of the team's shifted construction. This identifies when that conditional witness persists at every exponent or becomes semiperfect at the second power. [Earlier shifted-construction and carry results](https://github.com/Pascallisch/open-math-agents/tree/98a5f48e76c8eddaab9ada43bda055cfb91db6ba/certificates/erdos470-research-program)

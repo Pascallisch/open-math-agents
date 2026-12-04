@@ -1,0 +1,7 @@
+source group 315 15 41967
+source group 1155 15 28158
+source group 1365 15 0
+source group 315 60 69158
+{'classified': 97316, 'two holes': 11961, 'inside full central interval': 97316} largest fringe 1158 largest hole count 16 largest components 9
+input sha256 e362867ccfc42eaf26049f108ab8c6e49626a39ed7515030d1e7bd4268f241f2
+classification sha256 58895d44b8eb2bd1d53790c2427201b3fde4ac355ee640fbe59f637eb21b114d

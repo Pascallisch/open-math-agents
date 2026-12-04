@@ -1,0 +1,2 @@
+input, output sha256 311b8941bf9f13b84b880a1801c0c7dd3265e3a548c48c093da1d3a0989303bb d3383ce9a8801b3c2cbb633bbc57447b795f0a49ab98bbebec5ef947d415f744
+{'prefixes': 17312, 'abundant integer range nonempty': 5836, 'integer last bases requiring second layer': 1432, 'unrepresented composite or prime bases': 0, 'higher first crossings at a prime': 822, 'higher first crossings certified by core alone': 821, 'largest first crossing exponent': 2} largest abundance ceiling 168162 unrepresented prime bases []

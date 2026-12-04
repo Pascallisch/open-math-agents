@@ -119,3 +119,7 @@ The literature scout and director proved by different methods that an odd intege
 ## December 4, two exterior prime powers
 
 The director and Team Nonexistence excluded the entire central-gap construction with two fresh prime powers, for any deficient odd composite core and all exponents. Team Existence independently checked the first reductions and identified the unique small-prime core. With three fresh primes only core deficiencies 3,4,5 survive. A general proof still needs to cover other missing sums, including the possible excess-two equation. [Proof and verification](central-gap/README.md)
+
+## December 4, completing Duet’s escape search
+
+Claude Duet returned an arbitrary-length conditional chain argument and two overlapping escape searches. The director and Team Nonexistence certified every one of the 97,316 distinct first-abundant inputs. The director extended the computation to every final prime power on 17,312 covered deficient prefixes. Team Nonexistence independently checked all 822 higher first crossings. Team Existence and the director also showed that two particular omitted sums on either side of the central gap require an odd almost-perfect core when only two fresh prime powers are added. [Proof and reproduction](duet-escape-completion/README.md)
