@@ -1,0 +1,1 @@
+{"core": 146952546135759, "first_allowed": 1193806, "first_abundance_exclusion": 3581419, "primes": 162983, "eligible": 58774, "small_p": 2574371, "products": 2545391, "solutions": 0}

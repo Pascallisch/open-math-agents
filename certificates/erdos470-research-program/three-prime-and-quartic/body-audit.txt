@@ -1,0 +1,2 @@
+first three primes (1205287, 1205293, 1205339) maximal tail ratio 1751024874260261849/1751020515973807056
+visited 3187 exponent cells; only possible smooth body 146952546135759

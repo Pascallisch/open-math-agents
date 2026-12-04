@@ -1,0 +1,2 @@
+exact shifted-equation prime-power checks 1037 odd-exponent checks 902
+five-prime control fails odd-exponent divisibility with residue 25334288

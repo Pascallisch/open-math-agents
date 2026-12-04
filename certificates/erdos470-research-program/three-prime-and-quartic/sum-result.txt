@@ -1,0 +1,1 @@
+{"core": 146952546135759, "prime_sieve_limit": 4775222, "coprime_deficient_prefixes": 87009, "near_p": 1807808, "sums": 7223165, "integer_pairs": 0, "solutions": 0}

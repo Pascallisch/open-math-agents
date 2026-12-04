@@ -1,0 +1,3 @@
+local prime/square-residue checks 3138 for primes 7 through 257
+obstructed compatible core 160801
+five-prime control {'H': 841, 'U': 934899469342416, 'residual': -2528575581748846987370778186240}
