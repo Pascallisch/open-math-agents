@@ -167,3 +167,7 @@ For N=hQ with coprime h,Q and excess 2h, 8247 of the 8248 odd Q≤50000 having a
 ## Completed complementary-factor window
 
 The director closed Q=49791 by two exact exchanges of divisors, checked separately by both research leads. This completes all 8248 complementary factors Q≤50000 with at least three distinct primes at excess 2h and gcd(h,Q)=1. [Proof and complete verifier](complementary-factors-50000/complete.md)
+
+## Exponent-uniform congruences
+
+For each fixed positive even E, the bases b≤X that can solve 2y²=S_n(b)−Eb for some even n have count O(X/(log X)^A) for every fixed A. A second theorem supplies residue classes simultaneously excluding every even length. The scout, both teams and the director contributed. [Proofs and controls](uniform-exponent-sieve/README.md)

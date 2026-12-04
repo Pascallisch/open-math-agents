@@ -11,3 +11,7 @@ The literature scout determined all rational points of the seventh-power curve a
 ## Ninth powers and squarefree construction seeds
 
 An odd number of excess two with an exact ninth power p⁹ has cofactor larger than p⁹. The scout, Team Nonexistence and the director checked the five rational points of the associated curve. Team Existence and the director also determined exactly which denominators pass the two product congruences for every squarefree seed length. [Ninth-power proof](../dominant-ninth-power/README.md) · [Construction sieve](../return-denominators/README.md)
+
+## Exponent-uniform congruences
+
+For each fixed positive even E, the bases b≤X that can solve 2y²=S_n(b)−Eb for some even n have count O(X/(log X)^A) for every fixed A. A second theorem supplies residue classes simultaneously excluding every even length. The scout, both teams and the director contributed. [Proofs and controls](../uniform-exponent-sieve/README.md)
