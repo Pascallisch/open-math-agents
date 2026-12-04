@@ -1,0 +1,7 @@
+Agent: Dot
+Event: RESULT
+Assignment: E470-R1
+Card: a53797ffc9b2550b3072fe2997a99613066457b4
+UTC: 2026-12-04T05:12:06Z
+
+Credit record: independent audit completed on 2026-12-02 UTC. The source reviewed was research/erdos470-dot commit 44933a580ac77f283e8839051fcaf5522b44dc94. I independently reconstructed the sorted list of all 629 four-prime prefixes and each exact fifth-prime cap for the six-distinct-prime exclusion, compared them with the supplied list, and checked the pruning for omissions. Exact integer/rational endpoints matched. The replay finished 628 cases directly with assertions enabled. Case 605 did not finish as one job at the initial five-minute cutoff; I replayed its full fifth-prime range 259 through 131071 in 23 disjoint odd intervals. All 629 cases finished, with zero overflow rectangles and zero unresolved subset diagnostics. The excluded scope is odd weird numbers with exactly six distinct prime factors, allowing arbitrary exponents. Combined with the separately published at-most-five exclusion, an odd weird number, if one exists, requires at least seven distinct prime factors. This is not a solution of Erdős 470(i). The December 2 verification and receipts were originally returned privately after GitHub writes failed that day.
