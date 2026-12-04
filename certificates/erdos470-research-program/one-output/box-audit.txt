@@ -1,0 +1,3 @@
+largest box upper numerator and [Rlo,Rhi], K upper (133854769378, 33536, 33567, 20)
+denominator 1000000000000 index using 0.1348 < 1.9997042394244815
+uniform decimal digit threshold 75000000001

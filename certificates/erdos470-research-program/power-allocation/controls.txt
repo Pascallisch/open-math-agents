@@ -1,0 +1,2 @@
+conditions tested, grouped by (prime, V>1) [((2, False), 25), ((2, True), 508), ((3, False), 24), ((3, True), 608), ((5, False), 22), ((5, True), 509), ((7, False), 10), ((7, True), 78), ((11, False), 4), ((11, True), 7), ((13, False), 2), ((13, True), 4), ((17, False), 1), ((17, True), 1), ((19, False), 1), ((19, True), 1), ((23, False), 1)]
+total 1806

@@ -36,6 +36,8 @@ Every odd squarefree solution of σ(N)=2N+2 requires at least four distinct odd 
 
 Every odd excess-two example with exactly one odd prime divisor of N+1 has at least 23,239,681 decimal digits. A separate new theorem controls divisor-sum blocks at every positive excess and every rank. [Exact digit bound](../erdos470-research-program/one-output/size.md) · [General inequality](../erdos470-research-program/geometry/total-output-heights.md)
 
+Proper divisors of sufficiently dense prime products have a long interval of attainable sums at all exponents. Every odd abundant multiple of 1365 with all prime factors at most 659 is semiperfect. The separate one-odd-prime output family at excess two requires at least 75,000,000,001 digits. [Dense prime products](../erdos470-research-program/proper-divisors/dense-dyadic-divisors.md) · [All powers at 1365](../erdos470-research-program/proper-divisors/prime-powers.md) · [Exact size bound](../erdos470-research-program/one-output/75-billion.md)
+
 ## Seven distinct prime factors
 
 For a weird multiple of 3⁴7² whose other prime exponents are all at most two, at least five other primes are necessary. If there are exactly five, at least two of the four smaller ones must be squared. Two computations cover every size and positive excess in the excluded cases. [Proof and counts](../erdos470-prime-extensions/bounded-cofactor/README.md)

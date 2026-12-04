@@ -1,0 +1,2 @@
+h=1365 proper seed g=3, exact interval [3,1320]; induction coefficient margins [90, 11, 182, 195, 234, 221, 338, 429]
+directly checked prime-power lifts by exponent {1: 80, 2: 41, 3: 6}

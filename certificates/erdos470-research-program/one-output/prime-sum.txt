@@ -1,0 +1,8 @@
+small order 3 13 797161 [73] index < 1.987
+first remaining length 3 29 log10(M) > 2287679245496
+small order 5 11 12207031 [71, 521] index < 1.987
+small order 5 13 305175781 [31, 601] index < 1.987
+first remaining length 5 19 log10(M) > 228881835937
+upper log sum / scale, R, K (13381748932263, 33558, 0) 100000000000000
+normal count at first impossible row 33559
+uniform lower bound on decimal digits 75000000001
