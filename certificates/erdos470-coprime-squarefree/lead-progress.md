@@ -28,6 +28,8 @@ The first two-team checkpoint gives a squarefree-cofactor exclusion at excess 22
 
 Team Existence and Team Nonexistence proved an infinite class of forbidden prime powers for each fixed quadratic-character family, closed the common-prime-present branch on two excess-22 construction seeds, and verified a five-squared-prime case. The director also checked a dominant-cube exclusion and thirteen related elliptic curves. [Proofs, code and credits](../erdos470-research-program/DIRECTOR.md)
 
+In one unrestricted-rank excess-six family the existence of a witness would require more than eight quadrillion distinct primes above 10¹⁸. A separate unrestricted-rank twin-pair family is deficient, and the constructive team eliminated three mixed excess-22 families with paired programs. [Proofs, scope and credits](../erdos470-research-program/DIRECTOR.md)
+
 ## Seven distinct prime factors
 
 For a weird multiple of 3⁴7² whose other prime exponents are all at most two, at least five other primes are necessary. If there are exactly five, at least two of the four smaller ones must be squared. Two computations cover every size and positive excess in the excluded cases. [Proof and counts](../erdos470-prime-extensions/bounded-cofactor/README.md)

@@ -1,0 +1,1 @@
+{"a": 5, "b": 2, "squared_rank": 8, "single_ceiling": 499, "all_pairs": 378, "rows": [{"pair": [97, 367], "kernel": 106797, "roots": 64, "seed_mod": 406946176, "counts": {"prefixes": 167, "largest_T_bits": 41, "largest_penultimate_cap": 20739, "product_intervals": 89, "product_tests": 775}, "pending": [], "arithmetic_hits": []}]}

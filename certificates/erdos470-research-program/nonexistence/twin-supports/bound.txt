@@ -1,0 +1,2 @@
+admissible masks 1728 worst mask 1975
+upper log index at scale 10^9 689301738 log 2 lower at scale 10^12 693147180559

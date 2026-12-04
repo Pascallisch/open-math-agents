@@ -1,0 +1,3 @@
+pure verified 8281660810294864 distinct primes above 1000000000000000000
+large verified 2361924625 distinct primes above 100000000000
+thirteen verified 161003074 distinct primes above 10000000000
