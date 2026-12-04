@@ -1,0 +1,3 @@
+p, order, n mod order, D mod order, point: 1751821 350364 294558 0 (1751819, 1203196)
+full cycle of prohibited residues (0,1,2 label r,p,q): [(44959, 2), (51987, 1), (206967, 1), (213995, 2), (294558, 0), (314760, 0)]
+preliminary family: prohibited j modulo 97 [3]

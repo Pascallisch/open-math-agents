@@ -1,0 +1,6 @@
+A. Languasco and A. Zaccagnini, tables of Mertens product constants
+Source: https://www.dei.unipd.it/~languasco/Mertenscomput/BCM20/matricesC.txt
+Source file SHA-256: 8a57786585ec2e6089bfff74e94a5180baa98bdf4b98566502dd61e113377355
+The last column reports the decimal precision of each entry.
+
+[5, 1, 1.22523843853908458005760977475, 22; 5, 2, 0.546975845411263480238301287412, 23; 5, 3, 0.805951040448267864057376860306, 23; 5, 4, 1.29936454791497798816084001496, 22]

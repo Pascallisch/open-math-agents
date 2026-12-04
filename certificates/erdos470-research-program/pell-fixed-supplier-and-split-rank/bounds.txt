@@ -1,0 +1,11 @@
+thresholds 100000 and 864000000000000000
+log cost upper, scaled by 10^14: 63844782334481
+required log cost lower, scaled by 10^14: 63845018364079
+strict lower bound for count: 10712832843211441
+strict lower bound for log10(N): 750433855632418706
+thresholds 10000000 and 12500000000000000000000000
+log cost upper, scaled by 10^14: 63842885196041
+required log cost lower, scaled by 10^14: 63845018364079
+strict lower bound for count: 110023046952923188201027
+strict lower bound for log10(N): 10857082777716705754007226
+all three retained supports fit the small part cap

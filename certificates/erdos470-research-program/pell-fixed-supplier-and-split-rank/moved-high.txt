@@ -1,0 +1,9 @@
+input 19
+input 1709
+input 13499
+input 26171
+input 44171
+input 52571
+input 67931
+input 75731
+verified primes 664576 supplier exceptions 0

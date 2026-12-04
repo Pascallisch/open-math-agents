@@ -1,0 +1,3 @@
+quartic48-seed-primes-100000-full-unit.tsv agrees with exact unit
+quartic48-seed-second-full-unit-100000.tsv agrees with exact unit
+quartic48-seed-1709-f18-unit.tsv agrees with exact unit
