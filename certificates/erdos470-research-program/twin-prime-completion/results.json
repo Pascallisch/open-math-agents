@@ -1,0 +1,19 @@
+{
+  "minimum_saturated_index": "1999/1000",
+  "excluded_magnitudes": {
+    "6": "nodes 1941799 leaves 704428 solutions 0",
+    "12": "nodes 1941799 leaves 704428 solutions 0",
+    "18": "nodes 1941799 leaves 704428 solutions 0",
+    "24": "nodes 1941799 leaves 704428 solutions 0",
+    "36": "nodes 1941799 leaves 704428 solutions 0",
+    "48": "nodes 1941799 leaves 704428 solutions 0",
+    "54": "nodes 1941799 leaves 704428 solutions 0",
+    "66": "nodes 1941799 leaves 704428 solutions 0",
+    "72": "nodes 1941799 leaves 704428 solutions 0",
+    "78": "nodes 1941799 leaves 704428 solutions 0"
+  },
+  "planted_control": [
+    "omitted 18379 19309 19927",
+    "nodes 1941799 leaves 704428 solutions 1"
+  ]
+}

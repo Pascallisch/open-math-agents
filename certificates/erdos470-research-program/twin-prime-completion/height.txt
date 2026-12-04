@@ -1,0 +1,3 @@
+Digits of 474D: 305
+A < 10^184361187491230949142691840
+Partial indices checked: 2240

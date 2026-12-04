@@ -1,0 +1,3 @@
+proper divisors 2365 exact initial coins 8 seed [36, 98 ]
+full interval [36, 161619209709981398254096573380119333 ] forced primes [11, 37, 43, 59, 73, 109]
+1.999 margin, maximum prime, relative coverage, and scalar lifting inequalities passed
