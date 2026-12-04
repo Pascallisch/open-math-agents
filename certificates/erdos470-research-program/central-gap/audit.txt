@@ -1,0 +1,4 @@
+No surviving residue mod 12 in either d=3 gap value at all four exponent patterns.
+Saturation expansions pass; odd composite sanity check: {'saturated pairs pruned': 185453, 'deficient composite cores': 1445}
+Even almost-perfect quotient controls (core, pairs): [(2, 1), (4, 1), (8, 4), (16, 2), (32, 4), (64, 5), (128, 3), (256, 12), (512, 23), (1024, 32), (2048, 55)]
+Low-hole audit: 192 distinct supports, minimal cores [315, 1155, 1365, 1785, 6435, 8415, 9405]

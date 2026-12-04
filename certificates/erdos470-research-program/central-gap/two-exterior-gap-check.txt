@@ -1,0 +1,3 @@
+small-core exact ceilings (m,s,p,q,I) [(9, 4, 7, 11, '1001/540'), (15, 9, 11, 13, '143/75'), (25, 6, 11, 13, '4433/3000'), (49, 8, 11, 13, '2717/1960')]
+bounded direct two-prime-power checks 81696
+independent synthetic d=3 central excess decisions 275800
