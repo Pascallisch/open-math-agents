@@ -207,3 +207,5 @@ The complete Bennett–Ghadermarzi tables give two restrictions on odd weird num
 Both reduced Mordell parameters of a least odd weird number would exceed 1000 at every possible excess. Two computations checked all 921 slopes. [Proof and exact replay](mordell-abundance/primitive.md)
 
 The two independent primitive censuses now reach |k|≤10000 at arbitrary excess. [Extended proof and receipts](mordell-abundance/primitive.md)
+
+For odd N with σ(N)=2N+2, each sufficiently large prime factor of N+1 in two specified ranges forces an explicit square identity. The results hold at arbitrary rank. At fixed odd signed excess, a block of size comparable to √N requires an unbounded prime base, and, away from exponent two, an unbounded exponent. [Evidence on N+1](prime-block-obstructions/large-neighbor.md) · [Prime-power height proof](prime-block-obstructions/axis-summary.md)

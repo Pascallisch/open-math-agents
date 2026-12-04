@@ -209,3 +209,5 @@ Four fixed 3-free divisor families containing the unit family represent every su
 ## Three divisor families and a norm equation
 
 Three-family bounds are sharp for first coefficients 5 and 7. A constructive residue-class theorem treats unbounded first coefficients 3^k±2, and two carry computations certify all odd 3-free first coefficients from 5 to 97. A separate search excluded 233 squarefree divisor-sum parts at every size in the square companion equation. [Proofs, exceptions, code and attribution](../three-family-bounds/README.md)
+
+For odd N with σ(N)=2N+2, each sufficiently large prime factor of N+1 in two specified ranges forces an explicit square identity. The results hold at arbitrary rank. At fixed odd signed excess, a block of size comparable to √N requires an unbounded prime base, and, away from exponent two, an unbounded exponent. [Evidence on N+1](../prime-block-obstructions/large-neighbor.md) · [Prime-power height proof](../prime-block-obstructions/axis-summary.md)

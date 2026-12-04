@@ -1,0 +1,2 @@
+order 204; unique lift 24949 modulo 83436
+ten geometric controls passed; these controls do not assert the sigma equation

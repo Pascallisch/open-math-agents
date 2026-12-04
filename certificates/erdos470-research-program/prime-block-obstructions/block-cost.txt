@@ -1,0 +1,1 @@
+verified m > 10^311 at v = 9000 with 40 active costs; at least 36 distinct bases in m

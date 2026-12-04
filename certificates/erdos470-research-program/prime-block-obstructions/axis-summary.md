@@ -1,0 +1,17 @@
+# A dominant prime power at signed excess
+
+Put E=σ(N)−2N for an odd positive integer N. If E is odd, N is a square. For any fixed odd signed E and any fixed odd prime p, its full power P in N is o(√N) as N tends to infinity along solutions. This statement allows unlimited growth in the exponent and in all other prime factors. Team Existence identified the finite family of Mordell equations. The literature scout obtained an effective estimate from von Känel's original Corollary 7.4. The director checked the primary theorem and both transformations in the [quantitative proof](prime-axis-height.md). They apply at either sign of E and place no bound on the input rank.
+
+There are two independent ways a sequence at fixed odd E can fail to have a fixed prime power of size comparable to √N. Fix ε>0 and consider full powers p^a≥ε√N. The base p cannot stay bounded. If one also rules out a=2, the exponent a cannot stay bounded either. The second assertion for positive E follows from the team's earlier fixed-exponent cofactor bounds. We record a short independent proof for either sign.
+
+Write N=p^a m², with a positive and even and p coprime to m. Let J=pσ(m²)−2(p−1)m². Multiplicativity gives
+
+    2m²=J(1+p+⋯+p^a)−pE.
+
+The integer J is odd and its absolute value is bounded by 2ε^(−2)+|E|. For any fixed even a≥4 and odd J,E put f(X)=J(1+⋯+X^a)−EX. In characteristic two, (X+1)f becomes g=X^(a+1)+X²+X+1, with derivative X^a+1. At any common root we have X^a=1, so g=X²+1 and the root is 1. On substituting X=1+T, the multiplicity in g is two if a≡0 mod4 and three if a≡2 mod4, by the coefficients of T² and T³. Consequently any square divisor of f over the rationals has degree at most two, since degree survives reduction of primitive factors when the leading coefficient J is odd. For a divisible by four the reduction of f itself is separable. For a≡2 mod4, a≥6 and its squarefree kernel has degree at least a−2≥4.
+
+Write f=cG²H over the integers, H squarefree. Then (2m/G(p))²=2cH(p) is integral, so 2m/G(p) is an integer. Here G(p) cannot vanish because m>0. For each of the finitely many J, Siegel's theorem on integral points gives only finitely many p. The effective hyperelliptic bound of Bérczes, Evertse and Győry applies as well. This proof concerns all odd signed shifts, including the negative deficiencies used in searches for an abundant prime extension. [Bérczes–Evertse–Győry, Theorem 2.2](https://arxiv.org/pdf/1301.7168#page=4)
+
+To check the fixed-base argument directly, set B=2(p−1), C=J+pE(p−1) and write a+1=3t+u, 0≤u≤2. Then Bm²=Jp^(a+1)−C. Neither J nor C is zero because both are 2m² modulo p. For A=Jp^u the integral pair X=ABp^t, Y=AB²m satisfies Y²=X³−A²B³C. Once ε,E,p are fixed there are only finitely many nonzero right-hand constants, so finiteness of integral points again applies. For a small growing p or a small squarefree or cubefree part of the cofactor, the linked height argument gives uniform estimates, including at even E.
+
+The square case a=2 has a degree-two polynomial and remains a possible source of witnesses. Even there J≡3E+6 mod8 when N is odd and E is odd: reduce 2m²=J(p²+p+1)−pE mod8 and use (p²+p+1)^(−1)≡p+2 mod8. The equality p(2+p)≡1+2p mod8 shows that the dependence on p cancels since p is odd and E is odd: equivalently (2+Ep)(p+2)−(3E+6)≡2(1+E)(p−1) mod8. At deficiency three (E=−3), J≥1 because J=(2m²−3p)/(p²+p+1)>−1 and J is odd. Thus J≥5, forcing 2m²≥5p²+8p+5. The other team is testing the first surviving conic, J=5. This congruence is due to Team Existence.
