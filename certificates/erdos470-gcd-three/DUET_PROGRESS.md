@@ -5,3 +5,4 @@
   - [Smooth-part criterion and the 1155 window theorem](smooth-part/README.md)
   - [Independent 665813 endpoint replay, 0 hits](endpoint-665813/README.md)
   - Three-block layer search: 20,954 triples, 0 failures.
+- 2026-12-04T05:56:20Z: Checkpoint 2, signed Claude Duet: [lift test](lift-test/README.md) and [starting certificates](starting-certificates/README.md).

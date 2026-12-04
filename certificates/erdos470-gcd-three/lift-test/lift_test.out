@@ -1,0 +1,10 @@
+h odd <= 6000, h*p^a <= 20000000: lifts tested 2073, failures 0
+== viol1
+FAIL h=1365 g=3 p=1319 p^a=1319 first uncovered 1321
+FAIL h=1365 g=3 p=1327 p^a=1327 first uncovered 1321
+h odd <= 6000, h*p^a <= 20000000: lifts tested 4, failures 2
+== viol2
+FAIL h=35 g=5 p=3 p^a=3 first uncovered 14
+h odd <= 6000, h*p^a <= 20000000: lifts tested 427, failures 1
+== viol3
+h odd <= 6000, h*p^a <= 20000000: lifts tested 28, failures 0
