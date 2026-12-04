@@ -1,0 +1,3 @@
+Checked the factorizations, primitivity inequalities and excess witnesses for 584 rows.
+Descending greedy subtraction fails for 58 of the certified numbers.
+Direct odd divisor sieve through 2,000,000 independently agrees on 120 primitive abundant values with at most 4 distinct primes.

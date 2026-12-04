@@ -1,0 +1,584 @@
+{"n": 945, "primes": [3, 5, 7], "exponents": [3, 1, 1], "excess": 30, "excess_witness": [3, 27]}
+{"n": 1575, "primes": [3, 5, 7], "exponents": [2, 2, 1], "excess": 74, "excess_witness": [1, 3, 7, 63]}
+{"n": 2205, "primes": [3, 5, 7], "exponents": [2, 1, 2], "excess": 36, "excess_witness": [1, 35]}
+{"n": 3465, "primes": [3, 5, 7, 11], "exponents": [2, 1, 1, 1], "excess": 558, "excess_witness": [63, 495]}
+{"n": 4095, "primes": [3, 5, 7, 13], "exponents": [2, 1, 1, 1], "excess": 546, "excess_witness": [91, 455]}
+{"n": 5355, "primes": [3, 5, 7, 17], "exponents": [2, 1, 1, 1], "excess": 522, "excess_witness": [3, 9, 153, 357]}
+{"n": 5775, "primes": [3, 5, 7, 11], "exponents": [1, 2, 1, 1], "excess": 354, "excess_witness": [1, 3, 75, 275]}
+{"n": 5985, "primes": [3, 5, 7, 19], "exponents": [2, 1, 1, 1], "excess": 510, "excess_witness": [1, 5, 105, 399]}
+{"n": 6435, "primes": [3, 5, 11, 13], "exponents": [2, 1, 1, 1], "excess": 234, "excess_witness": [39, 195]}
+{"n": 6825, "primes": [3, 5, 7, 13], "exponents": [1, 2, 1, 1], "excess": 238, "excess_witness": [1, 3, 39, 195]}
+{"n": 7245, "primes": [3, 5, 7, 23], "exponents": [2, 1, 1, 1], "excess": 486, "excess_witness": [3, 483]}
+{"n": 7425, "primes": [3, 5, 11], "exponents": [3, 2, 1], "excess": 30, "excess_witness": [3, 27]}
+{"n": 8085, "primes": [3, 5, 7, 11], "exponents": [1, 1, 2, 1], "excess": 246, "excess_witness": [1, 245]}
+{"n": 8415, "primes": [3, 5, 11, 17], "exponents": [2, 1, 1, 1], "excess": 18, "excess_witness": [1, 17]}
+{"n": 8925, "primes": [3, 5, 7, 17], "exponents": [1, 2, 1, 1], "excess": 6, "excess_witness": [1, 5]}
+{"n": 9135, "primes": [3, 5, 7, 29], "exponents": [2, 1, 1, 1], "excess": 450, "excess_witness": [15, 435]}
+{"n": 9555, "primes": [3, 5, 7, 13], "exponents": [1, 1, 2, 1], "excess": 42, "excess_witness": [3, 39]}
+{"n": 9765, "primes": [3, 5, 7, 31], "exponents": [2, 1, 1, 1], "excess": 438, "excess_witness": [3, 15, 105, 315]}
+{"n": 11655, "primes": [3, 5, 7, 37], "exponents": [2, 1, 1, 1], "excess": 402, "excess_witness": [1, 5, 63, 333]}
+{"n": 12705, "primes": [3, 5, 7, 11], "exponents": [1, 1, 1, 2], "excess": 126, "excess_witness": [5, 121]}
+{"n": 12915, "primes": [3, 5, 7, 41], "exponents": [2, 1, 1, 1], "excess": 378, "excess_witness": [9, 369]}
+{"n": 13545, "primes": [3, 5, 7, 43], "exponents": [2, 1, 1, 1], "excess": 366, "excess_witness": [1, 5, 45, 315]}
+{"n": 14805, "primes": [3, 5, 7, 47], "exponents": [2, 1, 1, 1], "excess": 342, "excess_witness": [1, 3, 9, 329]}
+{"n": 16695, "primes": [3, 5, 7, 53], "exponents": [2, 1, 1, 1], "excess": 306, "excess_witness": [1, 5, 35, 265]}
+{"n": 18585, "primes": [3, 5, 7, 59], "exponents": [2, 1, 1, 1], "excess": 270, "excess_witness": [9, 21, 63, 177]}
+{"n": 19215, "primes": [3, 5, 7, 61], "exponents": [2, 1, 1, 1], "excess": 258, "excess_witness": [3, 9, 63, 183]}
+{"n": 21105, "primes": [3, 5, 7, 67], "exponents": [2, 1, 1, 1], "excess": 222, "excess_witness": [21, 201]}
+{"n": 22365, "primes": [3, 5, 7, 71], "exponents": [2, 1, 1, 1], "excess": 198, "excess_witness": [1, 21, 71, 105]}
+{"n": 22995, "primes": [3, 5, 7, 73], "exponents": [2, 1, 1, 1], "excess": 186, "excess_witness": [1, 7, 73, 105]}
+{"n": 24885, "primes": [3, 5, 7, 79], "exponents": [2, 1, 1, 1], "excess": 150, "excess_witness": [45, 105]}
+{"n": 26145, "primes": [3, 5, 7, 83], "exponents": [2, 1, 1, 1], "excess": 126, "excess_witness": [21, 105]}
+{"n": 28035, "primes": [3, 5, 7, 89], "exponents": [2, 1, 1, 1], "excess": 90, "excess_witness": [1, 89]}
+{"n": 28215, "primes": [3, 5, 11, 19], "exponents": [3, 1, 1, 1], "excess": 1170, "excess_witness": [11, 15, 99, 1045]}
+{"n": 29835, "primes": [3, 5, 13, 17], "exponents": [3, 1, 1, 1], "excess": 810, "excess_witness": [45, 765]}
+{"n": 30555, "primes": [3, 5, 7, 97], "exponents": [2, 1, 1, 1], "excess": 42, "excess_witness": [7, 35]}
+{"n": 31815, "primes": [3, 5, 7, 101], "exponents": [2, 1, 1, 1], "excess": 18, "excess_witness": [3, 15]}
+{"n": 32445, "primes": [3, 5, 7, 103], "exponents": [2, 1, 1, 1], "excess": 6, "excess_witness": [1, 5]}
+{"n": 33345, "primes": [3, 5, 13, 19], "exponents": [3, 1, 1, 1], "excess": 510, "excess_witness": [5, 19, 135, 351]}
+{"n": 34155, "primes": [3, 5, 11, 23], "exponents": [3, 1, 1, 1], "excess": 810, "excess_witness": [1, 5, 45, 759]}
+{"n": 43065, "primes": [3, 5, 11, 29], "exponents": [3, 1, 1, 1], "excess": 270, "excess_witness": [9, 261]}
+{"n": 46035, "primes": [3, 5, 11, 31], "exponents": [3, 1, 1, 1], "excess": 90, "excess_witness": [1, 3, 31, 55]}
+{"n": 47025, "primes": [3, 5, 11, 19], "exponents": [2, 2, 1, 1], "excess": 2670, "excess_witness": [5, 19, 171, 2475]}
+{"n": 49725, "primes": [3, 5, 13, 17], "exponents": [2, 2, 1, 1], "excess": 2106, "excess_witness": [117, 1989]}
+{"n": 49875, "primes": [3, 5, 7, 19], "exponents": [1, 3, 1, 1], "excess": 90, "excess_witness": [15, 75]}
+{"n": 55575, "primes": [3, 5, 13, 19], "exponents": [2, 2, 1, 1], "excess": 1690, "excess_witness": [3, 15, 247, 1425]}
+{"n": 56925, "primes": [3, 5, 11, 23], "exponents": [2, 2, 1, 1], "excess": 2214, "excess_witness": [1, 3, 25, 115, 345, 1725]}
+{"n": 67275, "primes": [3, 5, 13, 23], "exponents": [2, 2, 1, 1], "excess": 858, "excess_witness": [3, 45, 225, 585]}
+{"n": 69825, "primes": [3, 5, 7, 19], "exponents": [1, 2, 2, 1], "excess": 1710, "excess_witness": [285, 1425]}
+{"n": 71775, "primes": [3, 5, 11, 29], "exponents": [2, 2, 1, 1], "excess": 1530, "excess_witness": [225, 1305]}
+{"n": 76725, "primes": [3, 5, 11, 31], "exponents": [2, 2, 1, 1], "excess": 1302, "excess_witness": [279, 1023]}
+{"n": 78975, "primes": [3, 5, 13], "exponents": [5, 2, 1], "excess": 26, "excess_witness": [1, 25]}
+{"n": 81081, "primes": [3, 7, 11, 13], "exponents": [4, 1, 1, 1], "excess": 462, "excess_witness": [33, 429]}
+{"n": 84525, "primes": [3, 5, 7, 23], "exponents": [1, 2, 2, 1], "excess": 582, "excess_witness": [7, 575]}
+{"n": 91575, "primes": [3, 5, 11, 37], "exponents": [2, 2, 1, 1], "excess": 618, "excess_witness": [3, 5, 55, 555]}
+{"n": 101475, "primes": [3, 5, 11, 41], "exponents": [2, 2, 1, 1], "excess": 162, "excess_witness": [1, 5, 33, 123]}
+{"n": 103455, "primes": [3, 5, 11, 19], "exponents": [2, 1, 2, 1], "excess": 570, "excess_witness": [3, 15, 57, 495]}
+{"n": 121095, "primes": [3, 5, 13, 23], "exponents": [4, 1, 1, 1], "excess": 1746, "excess_witness": [5, 39, 207, 1495]}
+{"n": 131625, "primes": [3, 5, 13], "exponents": [4, 3, 1], "excess": 1014, "excess_witness": [39, 975]}
+{"n": 164835, "primes": [3, 5, 11, 37], "exponents": [4, 1, 1, 1], "excess": 1386, "excess_witness": [165, 1221]}
+{"n": 182655, "primes": [3, 5, 11, 41], "exponents": [4, 1, 1, 1], "excess": 594, "excess_witness": [99, 495]}
+{"n": 189189, "primes": [3, 7, 11, 13], "exponents": [3, 2, 1, 1], "excess": 4662, "excess_witness": [9, 99, 693, 3861]}
+{"n": 191565, "primes": [3, 5, 11, 43], "exponents": [4, 1, 1, 1], "excess": 198, "excess_witness": [33, 165]}
+{"n": 218025, "primes": [3, 5, 17, 19], "exponents": [3, 2, 1, 1], "excess": 10350, "excess_witness": [5, 9, 1615, 8721]}
+{"n": 254475, "primes": [3, 5, 13, 29], "exponents": [3, 2, 1, 1], "excess": 11850, "excess_witness": [15, 351, 1305, 10179]}
+{"n": 263925, "primes": [3, 5, 17, 23], "exponents": [3, 2, 1, 1], "excess": 7830, "excess_witness": [1, 9, 1955, 5865]}
+{"n": 272025, "primes": [3, 5, 13, 31], "exponents": [3, 2, 1, 1], "excess": 11470, "excess_witness": [1, 3, 585, 10881]}
+{"n": 294975, "primes": [3, 5, 19, 23], "exponents": [3, 2, 1, 1], "excess": 5250, "excess_witness": [75, 5175]}
+{"n": 297297, "primes": [3, 7, 11, 13], "exponents": [3, 1, 2, 1], "excess": 1246, "excess_witness": [1, 13, 143, 1089]}
+{"n": 324675, "primes": [3, 5, 13, 37], "exponents": [3, 2, 1, 1], "excess": 10330, "excess_witness": [1, 111, 1443, 8775]}
+{"n": 332775, "primes": [3, 5, 17, 29], "exponents": [3, 2, 1, 1], "excess": 4050, "excess_witness": [135, 3915]}
+{"n": 342225, "primes": [3, 5, 13], "exponents": [4, 2, 2], "excess": 1983, "excess_witness": [3, 225, 1755]}
+{"n": 351351, "primes": [3, 7, 11, 13], "exponents": [3, 1, 1, 2], "excess": 18, "excess_witness": [7, 11]}
+{"n": 355725, "primes": [3, 5, 17, 31], "exponents": [3, 2, 1, 1], "excess": 2790, "excess_witness": [155, 2635]}
+{"n": 359775, "primes": [3, 5, 13, 41], "exponents": [3, 2, 1, 1], "excess": 9570, "excess_witness": [5, 15, 325, 9225]}
+{"n": 363375, "primes": [3, 5, 17, 19], "exponents": [2, 3, 1, 1], "excess": 3330, "excess_witness": [3, 45, 375, 2907]}
+{"n": 371925, "primes": [3, 5, 19, 29], "exponents": [3, 2, 1, 1], "excess": 150, "excess_witness": [5, 145]}
+{"n": 377325, "primes": [3, 5, 13, 43], "exponents": [3, 2, 1, 1], "excess": 9190, "excess_witness": [1, 27, 387, 8775]}
+{"n": 392445, "primes": [3, 5, 17, 19], "exponents": [5, 1, 1, 1], "excess": 1350, "excess_witness": [135, 1215]}
+{"n": 412425, "primes": [3, 5, 13, 47], "exponents": [3, 2, 1, 1], "excess": 8430, "excess_witness": [1, 3, 13, 235, 1833, 6345]}
+{"n": 424125, "primes": [3, 5, 13, 29], "exponents": [2, 3, 1, 1], "excess": 3510, "excess_witness": [117, 3393]}
+{"n": 453375, "primes": [3, 5, 13, 31], "exponents": [2, 3, 1, 1], "excess": 1794, "excess_witness": [1, 13, 155, 1625]}
+{"n": 458055, "primes": [3, 5, 13, 29], "exponents": [5, 1, 1, 1], "excess": 1170, "excess_witness": [39, 1131]}
+{"n": 465075, "primes": [3, 5, 13, 53], "exponents": [3, 2, 1, 1], "excess": 7290, "excess_witness": [135, 7155]}
+{"n": 517725, "primes": [3, 5, 13, 59], "exponents": [3, 2, 1, 1], "excess": 6150, "excess_witness": [15, 117, 1593, 4425]}
+{"n": 524745, "primes": [3, 5, 13, 23], "exponents": [3, 1, 2, 1], "excess": 4590, "excess_witness": [27, 4563]}
+{"n": 532125, "primes": [3, 5, 11, 43], "exponents": [2, 3, 1, 1], "excess": 6534, "excess_witness": [1, 33, 1125, 5375]}
+{"n": 532875, "primes": [3, 5, 7, 29], "exponents": [1, 3, 2, 1], "excess": 1290, "excess_witness": [1, 15, 49, 1225]}
+{"n": 535275, "primes": [3, 5, 13, 61], "exponents": [3, 2, 1, 1], "excess": 5770, "excess_witness": [25, 195, 975, 4575]}
+{"n": 570375, "primes": [3, 5, 13], "exponents": [3, 3, 2], "excess": 1170, "excess_witness": [45, 1125]}
+{"n": 581625, "primes": [3, 5, 11, 47], "exponents": [2, 3, 1, 1], "excess": 4878, "excess_witness": [225, 4653]}
+{"n": 587925, "primes": [3, 5, 13, 67], "exponents": [3, 2, 1, 1], "excess": 4630, "excess_witness": [5, 45, 225, 4355]}
+{"n": 604395, "primes": [3, 5, 11, 37], "exponents": [3, 1, 2, 1], "excess": 4170, "excess_witness": [1, 11, 495, 3663]}
+{"n": 623025, "primes": [3, 5, 13, 71], "exponents": [3, 2, 1, 1], "excess": 3870, "excess_witness": [675, 3195]}
+{"n": 628155, "primes": [3, 5, 11, 47], "exponents": [5, 1, 1, 1], "excess": 1674, "excess_witness": [9, 15, 99, 1551]}
+{"n": 640575, "primes": [3, 5, 13, 73], "exponents": [3, 2, 1, 1], "excess": 3490, "excess_witness": [1, 9, 195, 3285]}
+{"n": 655875, "primes": [3, 5, 11, 53], "exponents": [2, 3, 1, 1], "excess": 2394, "excess_witness": [9, 2385]}
+{"n": 669735, "primes": [3, 5, 11, 41], "exponents": [3, 1, 2, 1], "excess": 1170, "excess_witness": [3, 5, 55, 1107]}
+{"n": 693225, "primes": [3, 5, 13, 79], "exponents": [3, 2, 1, 1], "excess": 2350, "excess_witness": [9, 13, 195, 2133]}
+{"n": 728325, "primes": [3, 5, 13, 83], "exponents": [3, 2, 1, 1], "excess": 1590, "excess_witness": [5, 15, 325, 1245]}
+{"n": 742203, "primes": [3, 7, 11, 17], "exponents": [4, 2, 1, 1], "excess": 5346, "excess_witness": [297, 5049]}
+{"n": 780975, "primes": [3, 5, 13, 89], "exponents": [3, 2, 1, 1], "excess": 450, "excess_witness": [5, 445]}
+{"n": 928395, "primes": [3, 5, 13, 23], "exponents": [3, 1, 1, 2], "excess": 1290, "excess_witness": [3, 45, 207, 1035]}
+{"n": 1102725, "primes": [3, 5, 13, 29], "exponents": [2, 2, 2, 1], "excess": 7020, "excess_witness": [15, 45, 435, 6525]}
+{"n": 1170675, "primes": [3, 5, 11, 43], "exponents": [2, 2, 2, 1], "excess": 17006, "excess_witness": [33, 275, 1089, 15609]}
+{"n": 1178775, "primes": [3, 5, 13, 31], "exponents": [2, 2, 2, 1], "excess": 2418, "excess_witness": [93, 2325]}
+{"n": 1192725, "primes": [3, 5, 19, 31], "exponents": [4, 2, 1, 1], "excess": 15190, "excess_witness": [465, 14725]}
+{"n": 1235475, "primes": [3, 5, 17, 19], "exponents": [2, 2, 2, 1], "excess": 3470, "excess_witness": [3, 85, 475, 2907]}
+{"n": 1273725, "primes": [3, 5, 17, 37], "exponents": [4, 2, 1, 1], "excess": 18234, "excess_witness": [27, 225, 999, 16983]}
+{"n": 1279575, "primes": [3, 5, 11, 47], "exponents": [2, 2, 2, 1], "excess": 13602, "excess_witness": [1, 5, 11, 55, 605, 12925]}
+{"n": 1380825, "primes": [3, 5, 17, 19], "exponents": [2, 2, 1, 2], "excess": 2124, "excess_witness": [9, 25, 285, 1805]}
+{"n": 1411425, "primes": [3, 5, 17, 41], "exponents": [4, 2, 1, 1], "excess": 12906, "excess_witness": [3, 51, 1377, 11475]}
+{"n": 1423575, "primes": [3, 5, 19, 37], "exponents": [4, 2, 1, 1], "excess": 3610, "excess_witness": [95, 3515]}
+{"n": 1442925, "primes": [3, 5, 11, 53], "exponents": [2, 2, 2, 1], "excess": 8496, "excess_witness": [3, 265, 1815, 6413]}
+{"n": 1468935, "primes": [3, 5, 13, 31], "exponents": [6, 1, 1, 1], "excess": 114, "excess_witness": [1, 5, 15, 93]}
+{"n": 1480275, "primes": [3, 5, 17, 43], "exponents": [4, 2, 1, 1], "excess": 10242, "excess_witness": [1, 5, 17, 85, 459, 9675]}
+{"n": 1606275, "primes": [3, 5, 11, 59], "exponents": [2, 2, 2, 1], "excess": 3390, "excess_witness": [9, 15, 121, 3245]}
+{"n": 1617975, "primes": [3, 5, 17, 47], "exponents": [4, 2, 1, 1], "excess": 4914, "excess_witness": [3, 5, 27, 85, 799, 3995]}
+{"n": 1660725, "primes": [3, 5, 11, 61], "exponents": [2, 2, 2, 1], "excess": 1688, "excess_witness": [9, 33, 121, 1525]}
+{"n": 1984905, "primes": [3, 5, 13, 29], "exponents": [4, 1, 2, 1], "excess": 15930, "excess_witness": [9, 87, 1131, 14703]}
+{"n": 1987875, "primes": [3, 5, 19, 31], "exponents": [3, 3, 1, 1], "excess": 17850, "excess_witness": [9, 171, 1767, 15903]}
+{"n": 2121795, "primes": [3, 5, 13, 31], "exponents": [4, 1, 2, 1], "excess": 7866, "excess_witness": [1, 65, 195, 7605]}
+{"n": 2122875, "primes": [3, 5, 17, 37], "exponents": [3, 3, 1, 1], "excess": 22410, "excess_witness": [5, 135, 3145, 19125]}
+{"n": 2223855, "primes": [3, 5, 17, 19], "exponents": [4, 1, 2, 1], "excess": 9930, "excess_witness": [3, 9, 57, 171, 969, 8721]}
+{"n": 2303235, "primes": [3, 5, 11, 47], "exponents": [4, 1, 2, 1], "excess": 28314, "excess_witness": [33, 363, 4653, 23265]}
+{"n": 2352375, "primes": [3, 5, 17, 41], "exponents": [3, 3, 1, 1], "excess": 12690, "excess_witness": [5, 85, 1125, 11475]}
+{"n": 2467125, "primes": [3, 5, 17, 43], "exponents": [3, 3, 1, 1], "excess": 7830, "excess_witness": [5, 85, 1161, 6579]}
+{"n": 2485485, "primes": [3, 5, 17, 19], "exponents": [4, 1, 1, 2], "excess": 7938, "excess_witness": [15, 57, 171, 7695]}
+{"n": 2488563, "primes": [3, 7, 11, 19], "exponents": [5, 2, 1, 1], "excess": 2394, "excess_witness": [7, 11, 297, 2079]}
+{"n": 2553525, "primes": [3, 5, 13, 97], "exponents": [4, 2, 1, 1], "excess": 39322, "excess_witness": [1, 9, 27, 39285]}
+{"n": 2597265, "primes": [3, 5, 11, 53], "exponents": [4, 1, 2, 1], "excess": 19602, "excess_witness": [363, 19239]}
+{"n": 2658825, "primes": [3, 5, 13, 101], "exponents": [4, 2, 1, 1], "excess": 38778, "excess_witness": [1, 5, 45, 351, 2925, 35451]}
+{"n": 2711475, "primes": [3, 5, 13, 103], "exponents": [4, 2, 1, 1], "excess": 38506, "excess_witness": [3, 325, 2025, 36153]}
+{"n": 2721411, "primes": [3, 7, 11, 17], "exponents": [3, 2, 2, 1], "excess": 15498, "excess_witness": [21, 77, 847, 14553]}
+{"n": 2816775, "primes": [3, 5, 13, 107], "exponents": [4, 2, 1, 1], "excess": 37962, "excess_witness": [405, 37557]}
+{"n": 2848125, "primes": [3, 5, 7, 31], "exponents": [1, 4, 2, 1], "excess": 1926, "excess_witness": [1, 15, 35, 1875]}
+{"n": 2869425, "primes": [3, 5, 13, 109], "exponents": [4, 2, 1, 1], "excess": 37690, "excess_witness": [15, 225, 2025, 35425]}
+{"n": 2891295, "primes": [3, 5, 11, 59], "exponents": [4, 1, 2, 1], "excess": 10890, "excess_witness": [1089, 9801]}
+{"n": 2974725, "primes": [3, 5, 13, 113], "exponents": [4, 2, 1, 1], "excess": 37146, "excess_witness": [1, 15, 405, 36725]}
+{"n": 2989305, "primes": [3, 5, 11, 61], "exponents": [4, 1, 2, 1], "excess": 7986, "excess_witness": [605, 7381]}
+{"n": 3343275, "primes": [3, 5, 13, 127], "exponents": [4, 2, 1, 1], "excess": 35242, "excess_witness": [13, 39, 225, 675, 5715, 28575]}
+{"n": 3448575, "primes": [3, 5, 13, 131], "exponents": [4, 2, 1, 1], "excess": 34698, "excess_witness": [1, 5, 27, 81, 5109, 29475]}
+{"n": 3606525, "primes": [3, 5, 13, 137], "exponents": [4, 2, 1, 1], "excess": 33882, "excess_witness": [15, 117, 2925, 30825]}
+{"n": 3650625, "primes": [3, 5, 11, 59], "exponents": [2, 4, 1, 1], "excess": 8910, "excess_witness": [1, 59, 1475, 7375]}
+{"n": 3659175, "primes": [3, 5, 13, 139], "exponents": [4, 2, 1, 1], "excess": 33610, "excess_witness": [25, 225, 2085, 31275]}
+{"n": 3774375, "primes": [3, 5, 11, 61], "exponents": [2, 4, 1, 1], "excess": 5082, "excess_witness": [1, 11, 495, 4575]}
+{"n": 3922425, "primes": [3, 5, 13, 149], "exponents": [4, 2, 1, 1], "excess": 32250, "excess_witness": [45, 225, 2925, 29055]}
+{"n": 3975075, "primes": [3, 5, 13, 151], "exponents": [4, 2, 1, 1], "excess": 31978, "excess_witness": [1, 3, 39, 225, 2265, 29445]}
+{"n": 3987375, "primes": [3, 5, 7, 31], "exponents": [1, 3, 3, 1], "excess": 12450, "excess_witness": [1, 49, 775, 11625]}
+{"n": 4052025, "primes": [3, 5, 23, 29], "exponents": [5, 2, 1, 1], "excess": 20430, "excess_witness": [3, 69, 783, 19575]}
+{"n": 4133025, "primes": [3, 5, 13, 157], "exponents": [4, 2, 1, 1], "excess": 31162, "excess_witness": [1, 75, 471, 30615]}
+{"n": 4255875, "primes": [3, 5, 13, 97], "exponents": [3, 3, 1, 1], "excess": 49530, "excess_witness": [3, 5, 97, 675, 4875, 43875]}
+{"n": 4290975, "primes": [3, 5, 13, 163], "exponents": [4, 2, 1, 1], "excess": 30346, "excess_witness": [1, 3, 39, 1053, 2925, 26325]}
+{"n": 4331475, "primes": [3, 5, 23, 31], "exponents": [5, 2, 1, 1], "excess": 3162, "excess_witness": [3, 9, 45, 3105]}
+{"n": 4396275, "primes": [3, 5, 13, 167], "exponents": [4, 2, 1, 1], "excess": 29802, "excess_witness": [1, 5, 45, 501, 2925, 26325]}
+{"n": 4431375, "primes": [3, 5, 13, 101], "exponents": [3, 3, 1, 1], "excess": 47970, "excess_witness": [1, 5, 15, 135, 3939, 43875]}
+{"n": 4519125, "primes": [3, 5, 13, 103], "exponents": [3, 3, 1, 1], "excess": 47190, "excess_witness": [15, 375, 2925, 43875]}
+{"n": 4554225, "primes": [3, 5, 13, 173], "exponents": [4, 2, 1, 1], "excess": 28986, "excess_witness": [1, 65, 2595, 26325]}
+{"n": 4576275, "primes": [3, 5, 11, 43], "exponents": [2, 2, 1, 2], "excess": 1998, "excess_witness": [3, 5, 55, 1935]}
+{"n": 4694625, "primes": [3, 5, 13, 107], "exponents": [3, 3, 1, 1], "excess": 45630, "excess_witness": [1755, 43875]}
+{"n": 4712175, "primes": [3, 5, 13, 179], "exponents": [4, 2, 1, 1], "excess": 28170, "excess_witness": [9, 81, 1755, 26325]}
+{"n": 4732425, "primes": [3, 5, 19, 41], "exponents": [5, 2, 1, 1], "excess": 13710, "excess_witness": [3, 27, 855, 12825]}
+{"n": 4764825, "primes": [3, 5, 13, 181], "exponents": [4, 2, 1, 1], "excess": 27898, "excess_witness": [9, 25, 81, 405, 1053, 26325]}
+{"n": 4782375, "primes": [3, 5, 13, 109], "exponents": [3, 3, 1, 1], "excess": 44850, "excess_witness": [975, 43875]}
+{"n": 4957875, "primes": [3, 5, 13, 113], "exponents": [3, 3, 1, 1], "excess": 43290, "excess_witness": [15, 225, 675, 42375]}
+{"n": 4963275, "primes": [3, 5, 19, 43], "exponents": [5, 2, 1, 1], "excess": 3370, "excess_witness": [1, 9, 135, 3225]}
+{"n": 5028075, "primes": [3, 5, 13, 191], "exponents": [4, 2, 1, 1], "excess": 26538, "excess_witness": [3, 15, 195, 26325]}
+{"n": 5080725, "primes": [3, 5, 13, 193], "exponents": [4, 2, 1, 1], "excess": 26266, "excess_witness": [1, 15, 195, 26055]}
+{"n": 5186025, "primes": [3, 5, 13, 197], "exponents": [4, 2, 1, 1], "excess": 25722, "excess_witness": [1, 3, 27, 81, 2561, 23049]}
+{"n": 5238675, "primes": [3, 5, 13, 199], "exponents": [4, 2, 1, 1], "excess": 25450, "excess_witness": [25, 117, 2025, 23283]}
+{"n": 5473575, "primes": [3, 5, 17, 53], "exponents": [5, 2, 1, 1], "excess": 20898, "excess_witness": [243, 20655]}
+{"n": 5554575, "primes": [3, 5, 13, 211], "exponents": [4, 2, 1, 1], "excess": 23818, "excess_witness": [1, 9, 45, 975, 5697, 17091]}
+{"n": 5572125, "primes": [3, 5, 13, 127], "exponents": [3, 3, 1, 1], "excess": 37830, "excess_witness": [9, 15, 75, 381, 8775, 28575]}
+{"n": 5747625, "primes": [3, 5, 13, 131], "exponents": [3, 3, 1, 1], "excess": 36270, "excess_witness": [225, 675, 5895, 29475]}
+{"n": 5806647, "primes": [3, 7, 11, 19], "exponents": [4, 3, 1, 1], "excess": 2706, "excess_witness": [627, 2079]}
+{"n": 5870475, "primes": [3, 5, 13, 223], "exponents": [4, 2, 1, 1], "excess": 22186, "excess_witness": [9, 13, 81, 675, 3345, 18063]}
+{"n": 5975775, "primes": [3, 5, 13, 227], "exponents": [4, 2, 1, 1], "excess": 21642, "excess_witness": [3, 9, 65, 227, 2951, 18387]}
+{"n": 6010875, "primes": [3, 5, 13, 137], "exponents": [3, 3, 1, 1], "excess": 33930, "excess_witness": [1, 3, 39, 137, 2925, 30825]}
+{"n": 6028425, "primes": [3, 5, 13, 229], "exponents": [4, 2, 1, 1], "excess": 21370, "excess_witness": [3, 5, 65, 687, 2061, 18549]}
+{"n": 6093225, "primes": [3, 5, 17, 59], "exponents": [5, 2, 1, 1], "excess": 270, "excess_witness": [15, 255]}
+{"n": 6098625, "primes": [3, 5, 13, 139], "exponents": [3, 3, 1, 1], "excess": 33150, "excess_witness": [3, 65, 1807, 31275]}
+{"n": 6133725, "primes": [3, 5, 13, 233], "exponents": [4, 2, 1, 1], "excess": 20826, "excess_witness": [3, 195, 1755, 18873]}
+{"n": 6291675, "primes": [3, 5, 13, 239], "exponents": [4, 2, 1, 1], "excess": 20010, "excess_witness": [1, 65, 585, 19359]}
+{"n": 6344325, "primes": [3, 5, 13, 241], "exponents": [4, 2, 1, 1], "excess": 19738, "excess_witness": [9, 13, 195, 19521]}
+{"n": 6375105, "primes": [3, 5, 11, 53], "exponents": [7, 1, 1, 1], "excess": 2430, "excess_witness": [45, 2385]}
+{"n": 6537375, "primes": [3, 5, 13, 149], "exponents": [3, 3, 1, 1], "excess": 29250, "excess_witness": [195, 29055]}
+{"n": 6607575, "primes": [3, 5, 13, 251], "exponents": [4, 2, 1, 1], "excess": 18378, "excess_witness": [13, 25, 2025, 16315]}
+{"n": 6625125, "primes": [3, 5, 13, 151], "exponents": [3, 3, 1, 1], "excess": 28470, "excess_witness": [1, 13, 151, 1125, 6795, 20385]}
+{"n": 6753375, "primes": [3, 5, 23, 29], "exponents": [4, 3, 1, 1], "excess": 83970, "excess_witness": [5, 15, 575, 83375]}
+{"n": 6765525, "primes": [3, 5, 13, 257], "exponents": [4, 2, 1, 1], "excess": 17562, "excess_witness": [5, 81, 771, 16705]}
+{"n": 6888375, "primes": [3, 5, 13, 157], "exponents": [3, 3, 1, 1], "excess": 26130, "excess_witness": [15, 45, 4875, 21195]}
+{"n": 6923475, "primes": [3, 5, 13, 263], "exponents": [4, 2, 1, 1], "excess": 16746, "excess_witness": [3, 39, 135, 789, 3945, 11835]}
+{"n": 7034625, "primes": [3, 5, 13, 37], "exponents": [2, 3, 2, 1], "excess": 33462, "excess_witness": [25, 507, 1665, 31265]}
+{"n": 7081425, "primes": [3, 5, 13, 269], "exponents": [4, 2, 1, 1], "excess": 15930, "excess_witness": [3, 325, 3497, 12105]}
+{"n": 7134075, "primes": [3, 5, 13, 271], "exponents": [4, 2, 1, 1], "excess": 15658, "excess_witness": [1, 15, 117, 405, 2925, 12195]}
+{"n": 7151625, "primes": [3, 5, 13, 163], "exponents": [3, 3, 1, 1], "excess": 23790, "excess_witness": [3, 27, 1755, 22005]}
+{"n": 7217775, "primes": [3, 5, 17, 37], "exponents": [3, 2, 2, 1], "excess": 30290, "excess_witness": [1, 3, 9, 85, 1887, 28305]}
+{"n": 7219125, "primes": [3, 5, 23, 31], "exponents": [4, 3, 1, 1], "excess": 58518, "excess_witness": [1, 5, 15, 31, 713, 57753]}
+{"n": 7292025, "primes": [3, 5, 13, 277], "exponents": [4, 2, 1, 1], "excess": 14842, "excess_witness": [1, 351, 2025, 12465]}
+{"n": 7327125, "primes": [3, 5, 13, 167], "exponents": [3, 3, 1, 1], "excess": 22230, "excess_witness": [5, 225, 1125, 20875]}
+{"n": 7397325, "primes": [3, 5, 13, 281], "exponents": [4, 2, 1, 1], "excess": 14298, "excess_witness": [3, 5, 15, 225, 1405, 12645]}
+{"n": 7449975, "primes": [3, 5, 13, 283], "exponents": [4, 2, 1, 1], "excess": 14026, "excess_witness": [13, 225, 1053, 12735]}
+{"n": 7553925, "primes": [3, 5, 19, 31], "exponents": [3, 2, 2, 1], "excess": 10230, "excess_witness": [3, 5, 475, 9747]}
+{"n": 7590375, "primes": [3, 5, 13, 173], "exponents": [3, 3, 1, 1], "excess": 19890, "excess_witness": [15, 375, 4875, 14625]}
+{"n": 7713225, "primes": [3, 5, 13, 293], "exponents": [4, 2, 1, 1], "excess": 12666, "excess_witness": [1, 5, 45, 135, 1053, 11427]}
+{"n": 7726455, "primes": [3, 5, 11, 43], "exponents": [3, 1, 3, 1], "excess": 6930, "excess_witness": [5, 55, 215, 6655]}
+{"n": 7853625, "primes": [3, 5, 13, 179], "exponents": [3, 3, 1, 1], "excess": 17550, "excess_witness": [2925, 14625]}
+{"n": 7887375, "primes": [3, 5, 19, 41], "exponents": [4, 3, 1, 1], "excess": 81090, "excess_witness": [75, 285, 16605, 64125]}
+{"n": 7941375, "primes": [3, 5, 13, 181], "exponents": [3, 3, 1, 1], "excess": 16770, "excess_witness": [15, 375, 1755, 14625]}
+{"n": 8081775, "primes": [3, 5, 13, 307], "exponents": [4, 2, 1, 1], "excess": 10762, "excess_witness": [1, 9, 27, 195, 1755, 8775]}
+{"n": 8187075, "primes": [3, 5, 13, 311], "exponents": [4, 2, 1, 1], "excess": 10218, "excess_witness": [39, 351, 1053, 8775]}
+{"n": 8239725, "primes": [3, 5, 13, 313], "exponents": [4, 2, 1, 1], "excess": 9946, "excess_witness": [1, 117, 1053, 8775]}
+{"n": 8272125, "primes": [3, 5, 19, 43], "exponents": [4, 3, 1, 1], "excess": 66630, "excess_witness": [3, 45, 405, 66177]}
+{"n": 8345025, "primes": [3, 5, 13, 317], "exponents": [4, 2, 1, 1], "excess": 9402, "excess_witness": [3, 39, 585, 8775]}
+{"n": 8380125, "primes": [3, 5, 13, 191], "exponents": [3, 3, 1, 1], "excess": 12870, "excess_witness": [5, 75, 375, 12415]}
+{"n": 8467875, "primes": [3, 5, 13, 193], "exponents": [3, 3, 1, 1], "excess": 12090, "excess_witness": [15, 375, 2925, 8775]}
+{"n": 8643375, "primes": [3, 5, 13, 197], "exponents": [3, 3, 1, 1], "excess": 10530, "excess_witness": [1, 39, 1625, 8865]}
+{"n": 8713575, "primes": [3, 5, 13, 331], "exponents": [4, 2, 1, 1], "excess": 7498, "excess_witness": [13, 195, 2025, 5265]}
+{"n": 8731125, "primes": [3, 5, 13, 199], "exponents": [3, 3, 1, 1], "excess": 9750, "excess_witness": [3, 117, 675, 8955]}
+{"n": 8871525, "primes": [3, 5, 13, 337], "exponents": [4, 2, 1, 1], "excess": 6682, "excess_witness": [13, 351, 1053, 5265]}
+{"n": 9041625, "primes": [3, 5, 19, 47], "exponents": [4, 3, 1, 1], "excess": 37710, "excess_witness": [15, 95, 5875, 31725]}
+{"n": 9120375, "primes": [3, 5, 11, 67], "exponents": [2, 3, 2, 1], "excess": 100482, "excess_witness": [25, 225, 8107, 92125]}
+{"n": 9122625, "primes": [3, 5, 17, 53], "exponents": [4, 3, 1, 1], "excess": 102222, "excess_witness": [1, 3, 405, 4505, 24327, 72981]}
+{"n": 9124731, "primes": [3, 7, 11, 19], "exponents": [4, 2, 2, 1], "excess": 96558, "excess_witness": [4389, 92169]}
+{"n": 9134775, "primes": [3, 5, 13, 347], "exponents": [4, 2, 1, 1], "excess": 5322, "excess_witness": [3, 9, 45, 5265]}
+{"n": 9187425, "primes": [3, 5, 13, 349], "exponents": [4, 2, 1, 1], "excess": 5050, "excess_witness": [27, 81, 405, 4537]}
+{"n": 9257625, "primes": [3, 5, 13, 211], "exponents": [3, 3, 1, 1], "excess": 5070, "excess_witness": [195, 4875]}
+{"n": 9292725, "primes": [3, 5, 13, 353], "exponents": [4, 2, 1, 1], "excess": 4506, "excess_witness": [45, 225, 1059, 3177]}
+{"n": 9450675, "primes": [3, 5, 13, 359], "exponents": [4, 2, 1, 1], "excess": 3690, "excess_witness": [9, 45, 405, 3231]}
+{"n": 9661275, "primes": [3, 5, 13, 367], "exponents": [4, 2, 1, 1], "excess": 2602, "excess_witness": [1, 9, 27, 135, 405, 2025]}
+{"n": 9664875, "primes": [3, 5, 11, 71], "exponents": [2, 3, 2, 1], "excess": 90378, "excess_witness": [3, 5, 45, 1375, 9075, 79875]}
+{"n": 9784125, "primes": [3, 5, 13, 223], "exponents": [3, 3, 1, 1], "excess": 390, "excess_witness": [15, 375]}
+{"n": 9819225, "primes": [3, 5, 13, 373], "exponents": [4, 2, 1, 1], "excess": 1786, "excess_witness": [1, 3, 27, 1755]}
+{"n": 9850005, "primes": [3, 5, 11, 67], "exponents": [5, 1, 2, 1], "excess": 52086, "excess_witness": [11, 55, 3015, 49005]}
+{"n": 9937125, "primes": [3, 5, 11, 73], "exponents": [2, 3, 2, 1], "excess": 85326, "excess_witness": [11, 165, 3025, 82125]}
+{"n": 9977175, "primes": [3, 5, 13, 379], "exponents": [4, 2, 1, 1], "excess": 970, "excess_witness": [5, 65, 225, 675]}
+{"n": 10082475, "primes": [3, 5, 13, 383], "exponents": [4, 2, 1, 1], "excess": 426, "excess_witness": [1, 5, 15, 405]}
+{"n": 10155375, "primes": [3, 5, 17, 59], "exponents": [4, 3, 1, 1], "excess": 75330, "excess_witness": [3, 17, 85, 75225]}
+{"n": 10438065, "primes": [3, 5, 11, 71], "exponents": [5, 1, 2, 1], "excess": 37854, "excess_witness": [3, 33, 2673, 35145]}
+{"n": 10499625, "primes": [3, 5, 17, 61], "exponents": [4, 3, 1, 1], "excess": 66366, "excess_witness": [81, 675, 8235, 57375]}
+{"n": 10732095, "primes": [3, 5, 11, 73], "exponents": [5, 1, 2, 1], "excess": 30738, "excess_witness": [5, 73, 1095, 29565]}
+{"n": 10753875, "primes": [3, 5, 11, 79], "exponents": [2, 3, 2, 1], "excess": 70170, "excess_witness": [45, 605, 4345, 65175]}
+{"n": 11065275, "primes": [3, 5, 13, 97], "exponents": [3, 2, 2, 1], "excess": 107610, "excess_witness": [9, 351, 12675, 94575]}
+{"n": 11298375, "primes": [3, 5, 11, 83], "exponents": [2, 3, 2, 1], "excess": 60066, "excess_witness": [1, 3, 25, 747, 9075, 50215]}
+{"n": 11521575, "primes": [3, 5, 13, 101], "exponents": [3, 2, 2, 1], "excess": 102690, "excess_witness": [1, 5, 45, 225, 3939, 98475]}
+{"n": 11532375, "primes": [3, 5, 17, 67], "exponents": [4, 3, 1, 1], "excess": 39474, "excess_witness": [9, 15, 5025, 34425]}
+{"n": 11614185, "primes": [3, 5, 11, 79], "exponents": [5, 1, 2, 1], "excess": 9390, "excess_witness": [3, 81, 1485, 7821]}
+{"n": 11749725, "primes": [3, 5, 13, 103], "exponents": [3, 2, 2, 1], "excess": 100230, "excess_witness": [5, 515, 12675, 87035]}
+{"n": 11863125, "primes": [3, 5, 19, 37], "exponents": [3, 4, 1, 1], "excess": 16150, "excess_witness": [1, 3, 27, 135, 2109, 13875]}
+{"n": 12115125, "primes": [3, 5, 11, 89], "exponents": [2, 3, 2, 1], "excess": 44910, "excess_witness": [5, 25, 825, 44055]}
+{"n": 12206025, "primes": [3, 5, 13, 107], "exponents": [3, 2, 2, 1], "excess": 95310, "excess_witness": [5, 75, 4815, 90415]}
+{"n": 12220875, "primes": [3, 5, 17, 71], "exponents": [4, 3, 1, 1], "excess": 21546, "excess_witness": [1, 125, 2295, 19125]}
+{"n": 12434175, "primes": [3, 5, 13, 109], "exponents": [3, 2, 2, 1], "excess": 92850, "excess_witness": [5, 65, 675, 92105]}
+{"n": 12565125, "primes": [3, 5, 17, 73], "exponents": [4, 3, 1, 1], "excess": 12582, "excess_witness": [3, 9, 1095, 11475]}
+{"n": 12890475, "primes": [3, 5, 13, 113], "exponents": [3, 2, 2, 1], "excess": 87930, "excess_witness": [1, 9, 45, 2825, 8775, 76275]}
+{"n": 13204125, "primes": [3, 5, 11, 97], "exponents": [2, 3, 2, 1], "excess": 24702, "excess_witness": [1, 11, 15, 375, 2475, 21825]}
+{"n": 13483125, "primes": [3, 5, 17, 47], "exponents": [3, 4, 1, 1], "excess": 25110, "excess_witness": [3, 9, 3525, 21573]}
+{"n": 13748625, "primes": [3, 5, 11, 101], "exponents": [2, 3, 2, 1], "excess": 14598, "excess_witness": [33, 125, 1815, 12625]}
+{"n": 14020875, "primes": [3, 5, 11, 103], "exponents": [2, 3, 2, 1], "excess": 9546, "excess_witness": [1, 5, 15, 75, 375, 9075]}
+{"n": 14487525, "primes": [3, 5, 13, 127], "exponents": [3, 2, 2, 1], "excess": 70710, "excess_witness": [1, 5, 15, 585, 5715, 64389]}
+{"n": 14943825, "primes": [3, 5, 13, 131], "exponents": [3, 2, 2, 1], "excess": 65790, "excess_witness": [9, 15, 135, 1965, 17685, 45981]}
+{"n": 15178995, "primes": [3, 5, 13, 31], "exponents": [5, 1, 1, 2], "excess": 3978, "excess_witness": [351, 3627]}
+{"n": 15628275, "primes": [3, 5, 13, 137], "exponents": [3, 2, 2, 1], "excess": 58410, "excess_witness": [3, 45, 10275, 48087]}
+{"n": 15760899, "primes": [3, 7, 11, 19], "exponents": [4, 2, 1, 2], "excess": 11286, "excess_witness": [513, 10773]}
+{"n": 15856425, "primes": [3, 5, 13, 139], "exponents": [3, 2, 2, 1], "excess": 55950, "excess_witness": [1, 15, 45, 845, 6255, 48789]}
+{"n": 16997175, "primes": [3, 5, 13, 149], "exponents": [3, 2, 2, 1], "excess": 43650, "excess_witness": [3, 9, 75, 975, 4563, 38025]}
+{"n": 17225325, "primes": [3, 5, 13, 151], "exponents": [3, 2, 2, 1], "excess": 41190, "excess_witness": [15, 225, 2925, 38025]}
+{"n": 17658375, "primes": [3, 5, 7, 31], "exponents": [1, 3, 2, 2], "excess": 2274, "excess_witness": [5, 15, 735, 1519]}
+{"n": 17909775, "primes": [3, 5, 13, 157], "exponents": [3, 2, 2, 1], "excess": 33810, "excess_witness": [45, 225, 2925, 30615]}
+{"n": 18594225, "primes": [3, 5, 13, 163], "exponents": [3, 2, 2, 1], "excess": 26430, "excess_witness": [15, 675, 2925, 22815]}
+{"n": 18899325, "primes": [3, 5, 17, 61], "exponents": [6, 2, 1, 1], "excess": 14778, "excess_witness": [1, 15, 1037, 13725]}
+{"n": 19050525, "primes": [3, 5, 13, 167], "exponents": [3, 2, 2, 1], "excess": 21510, "excess_witness": [1, 5, 15, 195, 1755, 19539]}
+{"n": 19734975, "primes": [3, 5, 13, 173], "exponents": [3, 2, 2, 1], "excess": 14130, "excess_witness": [45, 135, 975, 12975]}
+{"n": 20419425, "primes": [3, 5, 13, 179], "exponents": [3, 2, 2, 1], "excess": 6750, "excess_witness": [27, 135, 1755, 4833]}
+{"n": 20647575, "primes": [3, 5, 13, 181], "exponents": [3, 2, 2, 1], "excess": 4290, "excess_witness": [65, 4225]}
+{"n": 22792185, "primes": [3, 5, 13, 37], "exponents": [6, 1, 2, 1], "excess": 19962, "excess_witness": [15, 135, 1053, 18759]}
+{"n": 25849125, "primes": [3, 5, 23, 37], "exponents": [5, 3, 1, 1], "excess": 88758, "excess_witness": [9, 999, 10125, 77625]}
+{"n": 29440719, "primes": [3, 7, 11, 17], "exponents": [3, 3, 1, 2], "excess": 62562, "excess_witness": [1, 7, 11, 119, 7803, 54621]}
+{"n": 29972025, "primes": [3, 5, 19, 41], "exponents": [4, 2, 2, 1], "excess": 79452, "excess_witness": [5, 27, 5415, 74005]}
+{"n": 30203415, "primes": [3, 5, 11, 43], "exponents": [3, 1, 2, 2], "excess": 17730, "excess_witness": [1089, 16641]}
+{"n": 30587625, "primes": [3, 5, 19, 53], "exponents": [5, 3, 1, 1], "excess": 151470, "excess_witness": [15, 405, 15105, 135945]}
+{"n": 31016925, "primes": [3, 5, 17, 53], "exponents": [4, 2, 2, 1], "excess": 150228, "excess_witness": [25, 425, 11925, 137853]}
+{"n": 31065525, "primes": [3, 5, 23, 29], "exponents": [4, 2, 2, 1], "excess": 98040, "excess_witness": [15, 45, 7935, 90045]}
+{"n": 31434075, "primes": [3, 5, 19, 43], "exponents": [4, 2, 2, 1], "excess": 13614, "excess_witness": [19, 95, 675, 12825]}
+{"n": 34050375, "primes": [3, 5, 19, 59], "exponents": [5, 3, 1, 1], "excess": 40050, "excess_witness": [225, 39825]}
+{"n": 34528275, "primes": [3, 5, 17, 59], "exponents": [4, 2, 2, 1], "excess": 36870, "excess_witness": [15, 135, 2295, 34425]}
+{"n": 35204625, "primes": [3, 5, 19, 61], "exponents": [5, 3, 1, 1], "excess": 2910, "excess_witness": [3, 27, 135, 2745]}
+{"n": 36116685, "primes": [3, 5, 11, 67], "exponents": [4, 1, 3, 1], "excess": 41382, "excess_witness": [11, 99, 737, 40535]}
+{"n": 36606735, "primes": [3, 5, 11, 83], "exponents": [6, 1, 2, 1], "excess": 52506, "excess_witness": [5, 45, 2241, 50215]}
+{"n": 37389375, "primes": [3, 5, 17, 23], "exponents": [2, 4, 2, 1], "excess": 28554, "excess_witness": [3, 75, 2601, 25875]}
+{"n": 38975625, "primes": [3, 5, 13, 41], "exponents": [2, 4, 2, 1], "excess": 84708, "excess_witness": [3, 225, 7605, 76875]}
+{"n": 39169575, "primes": [3, 5, 23, 29], "exponents": [4, 2, 1, 2], "excess": 71754, "excess_witness": [3, 5, 29, 261, 3335, 68121]}
+{"n": 40793625, "primes": [3, 5, 17, 79], "exponents": [5, 3, 1, 1], "excess": 181710, "excess_witness": [405, 181305]}
+{"n": 42859125, "primes": [3, 5, 17, 83], "exponents": [5, 3, 1, 1], "excess": 139158, "excess_witness": [1, 3, 17, 51, 255, 3375, 21165, 114291]}
+{"n": 43077375, "primes": [3, 5, 11, 59], "exponents": [2, 3, 1, 2], "excess": 19026, "excess_witness": [1, 5, 15, 125, 1475, 17405]}
+{"n": 43081875, "primes": [3, 5, 23, 37], "exponents": [4, 4, 1, 1], "excess": 21162, "excess_witness": [5, 27, 4255, 16875]}
+{"n": 45079875, "primes": [3, 5, 19, 37], "exponents": [3, 3, 2, 1], "excess": 182970, "excess_witness": [45, 3375, 21375, 158175]}
+{"n": 45842625, "primes": [3, 5, 17, 47], "exponents": [3, 3, 2, 1], "excess": 267390, "excess_witness": [15, 27, 153, 3525, 59925, 203745]}
+{"n": 45957375, "primes": [3, 5, 17, 89], "exponents": [5, 3, 1, 1], "excess": 75330, "excess_witness": [9, 27, 7209, 68085]}
+{"n": 49798125, "primes": [3, 5, 13, 227], "exponents": [3, 4, 1, 1], "excess": 121830, "excess_witness": [1, 9, 375, 5675, 30645, 85125]}
+{"n": 50236875, "primes": [3, 5, 13, 229], "exponents": [3, 4, 1, 1], "excess": 119050, "excess_witness": [1, 3, 195, 2061, 30915, 85875]}
+{"n": 50979375, "primes": [3, 5, 19, 53], "exponents": [4, 4, 1, 1], "excess": 102330, "excess_witness": [15, 375, 2565, 99375]}
+{"n": 51114375, "primes": [3, 5, 13, 233], "exponents": [3, 4, 1, 1], "excess": 113490, "excess_witness": [1, 39, 75, 1625, 24375, 87375]}
+{"n": 51694875, "primes": [3, 5, 17, 53], "exponents": [3, 3, 2, 1], "excess": 56970, "excess_witness": [3, 45, 159, 2703, 8109, 45951]}
+{"n": 52430625, "primes": [3, 5, 13, 239], "exponents": [3, 4, 1, 1], "excess": 105150, "excess_witness": [3, 45, 135, 717, 14625, 89625]}
+{"n": 52869375, "primes": [3, 5, 13, 241], "exponents": [3, 4, 1, 1], "excess": 102370, "excess_witness": [25, 1125, 10845, 90375]}
+{"n": 55063125, "primes": [3, 5, 13, 251], "exponents": [3, 4, 1, 1], "excess": 88470, "excess_witness": [3, 15, 351, 88101]}
+{"n": 56379375, "primes": [3, 5, 13, 257], "exponents": [3, 4, 1, 1], "excess": 80130, "excess_witness": [1, 65, 6939, 73125]}
+{"n": 57695625, "primes": [3, 5, 13, 263], "exponents": [3, 4, 1, 1], "excess": 71790, "excess_witness": [3, 27, 75, 675, 11835, 59175]}
+{"n": 59011875, "primes": [3, 5, 13, 269], "exponents": [3, 4, 1, 1], "excess": 63450, "excess_witness": [2925, 60525]}
+{"n": 59450625, "primes": [3, 5, 13, 271], "exponents": [3, 4, 1, 1], "excess": 60670, "excess_witness": [3, 5, 125, 375, 7317, 52845]}
+{"n": 60766875, "primes": [3, 5, 13, 277], "exponents": [3, 4, 1, 1], "excess": 52330, "excess_witness": [5, 325, 8125, 43875]}
+{"n": 61644375, "primes": [3, 5, 13, 281], "exponents": [3, 4, 1, 1], "excess": 46770, "excess_witness": [15, 351, 2529, 43875]}
+{"n": 62083125, "primes": [3, 5, 13, 283], "exponents": [3, 4, 1, 1], "excess": 43990, "excess_witness": [1, 39, 75, 43875]}
+{"n": 63126063, "primes": [3, 7, 11, 13], "exponents": [2, 3, 2, 2], "excess": 310674, "excess_witness": [1, 13, 343, 3087, 33957, 273273]}
+{"n": 64276875, "primes": [3, 5, 13, 293], "exponents": [3, 4, 1, 1], "excess": 30090, "excess_witness": [15, 75, 5625, 24375]}
+{"n": 67348125, "primes": [3, 5, 13, 307], "exponents": [3, 4, 1, 1], "excess": 10630, "excess_witness": [25, 75, 1755, 8775]}
+{"n": 67989375, "primes": [3, 5, 17, 79], "exponents": [4, 4, 1, 1], "excess": 102690, "excess_witness": [5, 85, 1875, 100725]}
+{"n": 68225625, "primes": [3, 5, 13, 311], "exponents": [3, 4, 1, 1], "excess": 5070, "excess_witness": [195, 4875]}
+{"n": 68664375, "primes": [3, 5, 13, 313], "exponents": [3, 4, 1, 1], "excess": 2290, "excess_witness": [1, 39, 375, 1875]}
+{"n": 71431875, "primes": [3, 5, 17, 83], "exponents": [4, 4, 1, 1], "excess": 21762, "excess_witness": [3, 135, 459, 21165]}
+{"n": 72826875, "primes": [3, 5, 11, 107], "exponents": [2, 4, 2, 1], "excess": 183942, "excess_witness": [1, 5, 11, 125, 375, 6875, 29425, 147125]}
+{"n": 74188125, "primes": [3, 5, 11, 109], "exponents": [2, 4, 2, 1], "excess": 162140, "excess_witness": [99, 1375, 10791, 149875]}
+{"n": 76910625, "primes": [3, 5, 11, 113], "exponents": [2, 4, 2, 1], "excess": 118536, "excess_witness": [11, 55, 495, 4125, 20625, 93225]}
+{"n": 85930875, "primes": [3, 5, 23, 41], "exponents": [6, 3, 1, 1], "excess": 10314, "excess_witness": [9, 45, 135, 10125]}
+{"n": 87787125, "primes": [3, 5, 19, 37], "exponents": [3, 3, 1, 2], "excess": 19350, "excess_witness": [9, 27, 333, 18981]}
+{"n": 99198099, "primes": [3, 7, 11, 13], "exponents": [2, 2, 3, 2], "excess": 126594, "excess_witness": [7, 13, 63, 539, 4851, 121121]}
+{"n": 99411543, "primes": [3, 7, 11, 23], "exponents": [6, 2, 2, 1], "excess": 41706, "excess_witness": [9, 33, 2541, 39123]}
+{"n": 101336625, "primes": [3, 5, 13, 41], "exponents": [2, 3, 3, 1], "excess": 45630, "excess_witness": [3, 5, 15, 507, 5125, 39975]}
+{"n": 103074525, "primes": [3, 5, 19, 47], "exponents": [5, 2, 2, 1], "excess": 212742, "excess_witness": [3, 5, 27, 361, 11421, 200925]}
+{"n": 107096175, "primes": [3, 5, 17, 61], "exponents": [5, 2, 2, 1], "excess": 587306, "excess_witness": [5, 51, 2025, 585225]}
+{"n": 112626855, "primes": [3, 5, 11, 53], "exponents": [6, 1, 1, 2], "excess": 52938, "excess_witness": [3, 5, 55, 405, 5247, 47223]}
+{"n": 117234117, "primes": [3, 7, 11, 13], "exponents": [2, 2, 2, 3], "excess": 87906, "excess_witness": [13, 169, 10647, 77077]}
+{"n": 117630225, "primes": [3, 5, 17, 67], "exponents": [5, 2, 2, 1], "excess": 304334, "excess_witness": [17, 867, 13005, 290445]}
+{"n": 117759015, "primes": [3, 5, 11, 89], "exponents": [7, 1, 2, 1], "excess": 51570, "excess_witness": [27, 135, 2403, 49005]}
+{"n": 124652925, "primes": [3, 5, 17, 71], "exponents": [5, 2, 2, 1], "excess": 115686, "excess_witness": [1, 17, 51, 867, 11475, 103275]}
+{"n": 126741375, "primes": [3, 5, 17, 47], "exponents": [3, 3, 1, 2], "excess": 23490, "excess_witness": [3, 27, 153, 459, 1275, 21573]}
+{"n": 128164275, "primes": [3, 5, 17, 73], "exponents": [5, 2, 2, 1], "excess": 21362, "excess_witness": [1, 9, 255, 21097]}
+{"n": 134224695, "primes": [3, 5, 11, 83], "exponents": [5, 1, 3, 1], "excess": 130194, "excess_witness": [1, 5, 45, 165, 6723, 123255]}
+{"n": 143218125, "primes": [3, 5, 23, 41], "exponents": [5, 4, 1, 1], "excess": 122022, "excess_witness": [1, 15, 81, 675, 3375, 117875]}
+{"n": 150265125, "primes": [3, 5, 17, 97], "exponents": [6, 3, 1, 1], "excess": 245862, "excess_witness": [45, 1377, 21825, 222615]}
+{"n": 156461625, "primes": [3, 5, 17, 101], "exponents": [6, 3, 1, 1], "excess": 129438, "excess_witness": [5, 153, 505, 128775]}
+{"n": 159559875, "primes": [3, 5, 17, 103], "exponents": [6, 3, 1, 1], "excess": 71226, "excess_witness": [3, 153, 1545, 69525]}
+{"n": 160219125, "primes": [3, 5, 11, 107], "exponents": [2, 3, 3, 1], "excess": 212886, "excess_witness": [3, 5, 55, 963, 17655, 194205]}
+{"n": 163213875, "primes": [3, 5, 11, 109], "exponents": [2, 3, 3, 1], "excess": 161370, "excess_witness": [99, 605, 10791, 149875]}
+{"n": 169203375, "primes": [3, 5, 11, 113], "exponents": [2, 3, 3, 1], "excess": 58338, "excess_witness": [3, 5, 15, 565, 1815, 55935]}
+{"n": 171991125, "primes": [3, 5, 17, 23], "exponents": [2, 3, 2, 2], "excess": 313338, "excess_witness": [1, 5, 125, 867, 13225, 299115]}
+{"n": 178446807, "primes": [3, 7, 11, 17], "exponents": [6, 1, 2, 2], "excess": 132650, "excess_witness": [3, 9, 11, 363, 2673, 129591]}
+{"n": 193721625, "primes": [3, 5, 19, 53], "exponents": [4, 3, 2, 1], "excess": 911574, "excess_witness": [1, 3, 45, 1805, 48735, 860985]}
+{"n": 198176625, "primes": [3, 5, 23, 37], "exponents": [4, 3, 2, 1], "excess": 307014, "excess_witness": [9, 185, 13225, 293595]}
+{"n": 204384375, "primes": [3, 5, 13, 43], "exponents": [2, 5, 2, 1], "excess": 95706, "excess_witness": [1, 3, 65, 387, 14625, 80625]}
+{"n": 215652375, "primes": [3, 5, 19, 59], "exponents": [4, 3, 2, 1], "excess": 200610, "excess_witness": [1, 9, 1475, 199125]}
+{"n": 219983445, "primes": [3, 5, 11, 67], "exponents": [4, 1, 2, 2], "excess": 47916, "excess_witness": [11, 737, 6633, 40535]}
+{"n": 231163875, "primes": [3, 5, 17, 79], "exponents": [4, 3, 2, 1], "excess": 1266810, "excess_witness": [1, 3, 17, 51, 289, 33575, 205479, 1027395]}
+{"n": 231960267, "primes": [3, 7, 11, 23], "exponents": [5, 3, 2, 1], "excess": 834666, "excess_witness": [1, 7, 33, 253, 53361, 781011]}
+{"n": 234201429, "primes": [3, 7, 11, 19], "exponents": [3, 3, 3, 1], "excess": 77142, "excess_witness": [1, 77, 1197, 75867]}
+{"n": 239461677, "primes": [3, 7, 13, 17], "exponents": [5, 3, 2, 1], "excess": 683046, "excess_witness": [819, 682227]}
+{"n": 242868375, "primes": [3, 5, 17, 83], "exponents": [4, 3, 2, 1], "excess": 1037538, "excess_witness": [1, 27, 425, 4335, 57375, 975375]}
+{"n": 249766875, "primes": [3, 5, 19, 41], "exponents": [3, 4, 2, 1], "excess": 368730, "excess_witness": [1, 9, 95, 1875, 46125, 320625]}
+{"n": 250441875, "primes": [3, 5, 17, 97], "exponents": [5, 4, 1, 1], "excess": 593226, "excess_witness": [1, 125, 3825, 589275]}
+{"n": 258879375, "primes": [3, 5, 23, 29], "exponents": [3, 4, 2, 1], "excess": 512850, "excess_witness": [5, 9, 261, 3625, 19575, 489375]}
+{"n": 260425125, "primes": [3, 5, 17, 89], "exponents": [4, 3, 2, 1], "excess": 693630, "excess_witness": [1, 3, 9, 425, 1513, 7803, 40851, 643025]}
+{"n": 260769375, "primes": [3, 5, 17, 101], "exponents": [5, 4, 1, 1], "excess": 406674, "excess_witness": [9, 1215, 19125, 386325]}
+{"n": 265933125, "primes": [3, 5, 17, 103], "exponents": [5, 4, 1, 1], "excess": 313398, "excess_witness": [3, 255, 26265, 286875]}
+{"n": 276260625, "primes": [3, 5, 17, 107], "exponents": [5, 4, 1, 1], "excess": 126846, "excess_witness": [15, 81, 6375, 120375]}
+{"n": 281103615, "primes": [3, 5, 13, 37], "exponents": [5, 1, 2, 2], "excess": 131274, "excess_witness": [117, 585, 13689, 116883]}
+{"n": 281424375, "primes": [3, 5, 17, 109], "exponents": [5, 4, 1, 1], "excess": 33570, "excess_witness": [9, 51, 1635, 31875]}
+{"n": 283248225, "primes": [3, 5, 13, 191], "exponents": [3, 2, 3, 1], "excess": 133950, "excess_witness": [25, 225, 4775, 128925]}
+{"n": 283834125, "primes": [3, 5, 17, 97], "exponents": [4, 3, 2, 1], "excess": 235086, "excess_witness": [1, 3, 51, 291, 12125, 222615]}
+{"n": 286214175, "primes": [3, 5, 13, 193], "exponents": [3, 2, 3, 1], "excess": 104450, "excess_witness": [3, 5, 15, 351, 5211, 98865]}
+{"n": 292146075, "primes": [3, 5, 13, 197], "exponents": [3, 2, 3, 1], "excess": 45450, "excess_witness": [5, 135, 985, 44325]}
+{"n": 295112025, "primes": [3, 5, 13, 199], "exponents": [3, 2, 3, 1], "excess": 15950, "excess_witness": [3, 27, 995, 14925]}
+{"n": 295538625, "primes": [3, 5, 17, 101], "exponents": [4, 3, 2, 1], "excess": 5814, "excess_witness": [5, 153, 505, 5151]}
+{"n": 307879299, "primes": [3, 7, 13, 17], "exponents": [7, 2, 2, 1], "excess": 87642, "excess_witness": [7, 51, 833, 86751]}
+{"n": 319600125, "primes": [3, 5, 13, 41], "exponents": [2, 3, 2, 2], "excess": 246402, "excess_witness": [3, 5, 25, 1599, 34645, 210125]}
+{"n": 326413125, "primes": [3, 5, 23, 29], "exponents": [3, 4, 1, 2], "excess": 214710, "excess_witness": [1, 29, 225, 2523, 22707, 189225]}
+{"n": 327921075, "primes": [3, 5, 17, 41], "exponents": [3, 2, 2, 2], "excess": 69490, "excess_witness": [45, 85, 4335, 65025]}
+{"n": 347709375, "primes": [3, 5, 13, 317], "exponents": [3, 5, 1, 1], "excess": 161730, "excess_witness": [5, 225, 39625, 121875]}
+{"n": 363065625, "primes": [3, 5, 13, 331], "exponents": [3, 5, 1, 1], "excess": 72270, "excess_witness": [225, 1875, 5625, 64545]}
+{"n": 369646875, "primes": [3, 5, 13, 337], "exponents": [3, 5, 1, 1], "excess": 33930, "excess_witness": [45, 135, 5625, 28125]}
+{"n": 404529741, "primes": [3, 7, 11, 19], "exponents": [3, 3, 2, 2], "excess": 1708518, "excess_witness": [133, 8379, 337953, 1362053]}
+{"n": 409606875, "primes": [3, 5, 29, 31], "exponents": [6, 4, 1, 1], "excess": 273930, "excess_witness": [1, 3, 9, 31, 155, 899, 54375, 218457]}
+{"n": 431783055, "primes": [3, 5, 11, 89], "exponents": [6, 1, 3, 1], "excess": 515970, "excess_witness": [1, 11, 135, 1815, 29403, 484605]}
+{"n": 432196875, "primes": [3, 5, 11, 127], "exponents": [2, 5, 2, 1], "excess": 50922, "excess_witness": [1, 121, 3175, 47625]}
+{"n": 450613125, "primes": [3, 5, 23, 43], "exponents": [6, 4, 1, 1], "excess": 210198, "excess_witness": [3, 1215, 52245, 156735]}
+{"n": 497269125, "primes": [3, 5, 17, 107], "exponents": [7, 3, 1, 1], "excess": 167670, "excess_witness": [81, 1125, 19125, 147339]}
+{"n": 531399375, "primes": [3, 5, 13, 43], "exponents": [2, 4, 3, 1], "excess": 423410, "excess_witness": [65, 845, 73125, 349375]}
+{"n": 540381375, "primes": [3, 5, 19, 53], "exponents": [4, 3, 1, 2], "excess": 77010, "excess_witness": [15, 27, 1125, 75843]}
+{"n": 580010625, "primes": [3, 5, 19, 67], "exponents": [6, 4, 1, 1], "excess": 919630, "excess_witness": [1, 9, 45, 3015, 57285, 859275]}
+{"n": 581549787, "primes": [3, 7, 13, 17], "exponents": [5, 2, 2, 2], "excess": 2543814, "excess_witness": [1, 21, 91, 3969, 146523, 2393209]}
+{"n": 606878325, "primes": [3, 5, 17, 61], "exponents": [4, 2, 3, 1], "excess": 216990, "excess_witness": [15, 225, 21675, 195075]}
+{"n": 635689593, "primes": [3, 7, 11, 19], "exponents": [3, 2, 3, 2], "excess": 368334, "excess_witness": [1, 9, 121, 2299, 27951, 337953]}
+{"n": 654304959, "primes": [3, 7, 11, 17], "exponents": [5, 1, 3, 2], "excess": 182658, "excess_witness": [3, 891, 15147, 166617]}
+{"n": 658803375, "primes": [3, 5, 23, 41], "exponents": [5, 3, 2, 1], "excess": 1258434, "excess_witness": [5, 9, 45, 2875, 10125, 1245375]}
+{"n": 734680125, "primes": [3, 5, 19, 67], "exponents": [5, 3, 2, 1], "excess": 1799622, "excess_witness": [1, 5, 201, 9045, 243675, 1546695]}
+{"n": 762155163, "primes": [3, 7, 11, 23], "exponents": [5, 2, 2, 2], "excess": 1684326, "excess_witness": [147, 6237, 99981, 1577961]}
+{"n": 778541625, "primes": [3, 5, 19, 71], "exponents": [5, 3, 2, 1], "excess": 615438, "excess_witness": [1, 3, 81, 1805, 36423, 577125]}
+{"n": 800472375, "primes": [3, 5, 19, 73], "exponents": [5, 3, 2, 1], "excess": 23346, "excess_witness": [3, 15, 243, 23085]}
+{"n": 875255625, "primes": [3, 5, 17, 113], "exponents": [6, 4, 1, 1], "excess": 1143666, "excess_witness": [3051, 20655, 259335, 860625]}
+{"n": 904172625, "primes": [3, 5, 17, 103], "exponents": [5, 3, 2, 1], "excess": 4654302, "excess_witness": [17, 45, 1215, 8755, 625725, 4018545]}
+{"n": 939286125, "primes": [3, 5, 17, 107], "exponents": [5, 3, 2, 1], "excess": 4158054, "excess_witness": [9, 25, 963, 13375, 278307, 3865375]}
+{"n": 939426579, "primes": [3, 7, 13, 17], "exponents": [6, 3, 1, 2], "excess": 232442, "excess_witness": [1, 7, 27, 357, 4641, 227409]}
+{"n": 950833125, "primes": [3, 5, 11, 127], "exponents": [2, 4, 3, 1], "excess": 924726, "excess_witness": [1, 165, 635, 3175, 47625, 873125]}
+{"n": 956842875, "primes": [3, 5, 17, 109], "exponents": [5, 3, 2, 1], "excess": 3909930, "excess_witness": [15, 85, 157505, 3752325]}
+{"n": 966684375, "primes": [3, 5, 19, 67], "exponents": [5, 5, 1, 1], "excess": 257490, "excess_witness": [9, 81, 4275, 253125]}
+{"n": 980780625, "primes": [3, 5, 11, 131], "exponents": [2, 4, 3, 1], "excess": 485694, "excess_witness": [9, 55, 275, 7205, 81875, 396275]}
+{"n": 991956375, "primes": [3, 5, 17, 113], "exponents": [5, 3, 2, 1], "excess": 3413682, "excess_witness": [5, 9, 85, 20655, 466803, 2926125]}
+{"n": 1029447225, "primes": [3, 5, 23, 31], "exponents": [4, 2, 2, 2], "excess": 888429, "excess_witness": [2883, 147591, 737955]}
+{"n": 1114813125, "primes": [3, 5, 19, 61], "exponents": [4, 4, 2, 1], "excess": 2676372, "excess_witness": [5, 19, 513, 8235, 320625, 2346975]}
+{"n": 1114853625, "primes": [3, 5, 17, 127], "exponents": [5, 3, 2, 1], "excess": 1676814, "excess_witness": [9, 27, 289, 1445, 23409, 1651635]}
+{"n": 1149967125, "primes": [3, 5, 17, 131], "exponents": [5, 3, 2, 1], "excess": 1180566, "excess_witness": [3, 9, 375, 10611, 147375, 1022193]}
+{"n": 1202637375, "primes": [3, 5, 17, 137], "exponents": [5, 3, 2, 1], "excess": 436194, "excess_witness": [3, 5, 85, 289, 1445, 7803, 70227, 356337]}
+{"n": 1220194125, "primes": [3, 5, 17, 139], "exponents": [5, 3, 2, 1], "excess": 188070, "excess_witness": [3, 417, 10425, 177225]}
+{"n": 1248284925, "primes": [3, 5, 17, 79], "exponents": [7, 2, 2, 1], "excess": 690950, "excess_witness": [5, 9, 27, 1275, 57591, 632043]}
+{"n": 1334143629, "primes": [3, 7, 13, 17], "exponents": [6, 2, 3, 1], "excess": 687582, "excess_witness": [1, 13, 51, 1377, 15379, 670761]}
+{"n": 1356949503, "primes": [3, 7, 13, 17], "exponents": [4, 3, 2, 2], "excess": 5261394, "excess_witness": [13, 153, 1547, 52479, 236691, 4970511]}
+{"n": 1438678125, "primes": [3, 5, 17, 59], "exponents": [3, 5, 2, 1], "excess": 584550, "excess_witness": [5, 17, 153, 3125, 28125, 553125]}
+{"n": 1501500375, "primes": [3, 5, 23, 29], "exponents": [3, 3, 2, 2], "excess": 2576370, "excess_witness": [5, 45, 435, 7935, 150075, 2417875]}
+{"n": 1506954375, "primes": [3, 5, 17, 103], "exponents": [4, 4, 2, 1], "excess": 3319178, "excess_witness": [3, 5, 75, 1545, 34425, 3283125]}
+{"n": 1519691625, "primes": [3, 5, 17, 109], "exponents": [8, 3, 1, 1], "excess": 304830, "excess_witness": [5, 9, 85, 981, 30375, 273375]}
+{"n": 1558495125, "primes": [3, 5, 11, 107], "exponents": [2, 3, 2, 2], "excess": 210018, "excess_witness": [3, 5, 75, 605, 15125, 194205]}
+{"n": 1565476875, "primes": [3, 5, 17, 107], "exponents": [4, 4, 2, 1], "excess": 2321406, "excess_witness": [5, 51, 2125, 2319225]}
+{"n": 1594738125, "primes": [3, 5, 17, 109], "exponents": [4, 4, 2, 1], "excess": 1822520, "excess_witness": [5, 27, 153, 1635, 195075, 1625625]}
+{"n": 1653260625, "primes": [3, 5, 17, 113], "exponents": [4, 4, 2, 1], "excess": 824748, "excess_witness": [1, 9, 51, 459, 7803, 816425]}
+{"n": 1757705625, "primes": [3, 5, 13, 43], "exponents": [2, 4, 2, 2], "excess": 1780857, "excess_witness": [1, 3, 13, 15, 325, 1125, 5625, 138675, 1635075]}
+{"n": 1778362047, "primes": [3, 7, 11, 23], "exponents": [4, 3, 2, 2], "excess": 3047506, "excess_witness": [1, 11, 63, 2277, 181447, 2863707]}
+{"n": 1843914375, "primes": [3, 5, 19, 71], "exponents": [7, 4, 1, 1], "excess": 990450, "excess_witness": [5, 9, 27, 243, 6745, 983421]}
+{"n": 1903078125, "primes": [3, 5, 13, 347], "exponents": [3, 6, 1, 1], "excess": 45030, "excess_witness": [3, 27, 1125, 43875]}
+{"n": 2048088375, "primes": [3, 5, 19, 41], "exponents": [3, 3, 2, 2], "excess": 152370, "excess_witness": [45, 1125, 12825, 138375]}
+{"n": 2072820375, "primes": [3, 5, 23, 43], "exponents": [6, 3, 2, 1], "excess": 3159906, "excess_witness": [1, 5, 45, 1935, 87075, 3070845]}
+{"n": 2177622225, "primes": [3, 5, 17, 61], "exponents": [4, 2, 2, 2], "excess": 1095681, "excess_witness": [9, 51, 1647, 18605, 1075369]}
+{"n": 2294764425, "primes": [3, 5, 19, 47], "exponents": [7, 2, 1, 2], "excess": 306350, "excess_witness": [3, 95, 8037, 298215]}
+{"n": 2375719875, "primes": [3, 5, 29, 31], "exponents": [6, 3, 2, 1], "excess": 959226, "excess_witness": [1, 5, 15, 465, 12615, 946125]}
+{"n": 2539562625, "primes": [3, 5, 29, 31], "exponents": [6, 3, 1, 2], "excess": 308070, "excess_witness": [1, 29, 14415, 293625]}
+{"n": 3073190625, "primes": [3, 5, 19, 71], "exponents": [6, 5, 1, 1], "excess": 1350270, "excess_witness": [3, 15, 243, 4275, 51759, 1293975]}
+{"n": 3454700625, "primes": [3, 5, 23, 43], "exponents": [5, 4, 2, 1], "excess": 7797038, "excess_witness": [5, 9, 45, 2025, 10449, 52245, 1201635, 6530625]}
+{"n": 3493517445, "primes": [3, 5, 11, 89], "exponents": [6, 1, 2, 2], "excess": 271464, "excess_witness": [3, 267, 9801, 261393]}
+{"n": 3923933625, "primes": [3, 5, 17, 149], "exponents": [6, 3, 2, 1], "excess": 4026150, "excess_witness": [1, 5, 153, 21675, 516375, 3487941]}
+{"n": 3959533125, "primes": [3, 5, 29, 31], "exponents": [5, 4, 2, 1], "excess": 4497398, "excess_witness": [5, 15, 1305, 13485, 78213, 4404375]}
+{"n": 3976603875, "primes": [3, 5, 17, 151], "exponents": [6, 3, 2, 1], "excess": 3377562, "excess_witness": [3, 1359, 103275, 3272925]}
+{"n": 4009598901, "primes": [3, 7, 11, 23], "exponents": [5, 2, 4, 1], "excess": 319158, "excess_witness": [1, 23, 81, 1449, 10143, 307461]}
+{"n": 4134614625, "primes": [3, 5, 17, 157], "exponents": [6, 3, 2, 1], "excess": 1431798, "excess_witness": [3, 17, 157, 6375, 200175, 1225071]}
+{"n": 4232604375, "primes": [3, 5, 29, 31], "exponents": [5, 4, 1, 2], "excess": 3611610, "excess_witness": [3, 5, 87, 6525, 121365, 3483625]}
+{"n": 4235355135, "primes": [3, 5, 11, 97], "exponents": [8, 1, 3, 1], "excess": 737442, "excess_witness": [3, 5, 45, 3645, 88209, 645535]}
+{"n": 4236289875, "primes": [3, 5, 19, 61], "exponents": [4, 3, 3, 1], "excess": 479130, "excess_witness": [3, 5, 27, 675, 9025, 469395]}
+{"n": 4331323125, "primes": [3, 5, 19, 79], "exponents": [5, 4, 2, 1], "excess": 2330070, "excess_witness": [1, 27, 95, 711, 19197, 2310039]}
+{"n": 4858572375, "primes": [3, 5, 17, 97], "exponents": [5, 3, 1, 2], "excess": 74034, "excess_witness": [1, 5, 17, 291, 8245, 65475]}
+{"n": 4891505625, "primes": [3, 5, 17, 59], "exponents": [3, 4, 3, 1], "excess": 1356750, "excess_witness": [45, 2655, 75225, 1278825]}
+{"n": 5123644875, "primes": [3, 5, 17, 103], "exponents": [4, 3, 3, 1], "excess": 113130, "excess_witness": [17, 103, 4635, 108375]}
+{"n": 5128509375, "primes": [3, 5, 11, 137], "exponents": [2, 5, 3, 1], "excess": 1762146, "excess_witness": [375, 4521, 61875, 1695375]}
+{"n": 5203378125, "primes": [3, 5, 11, 139], "exponents": [2, 5, 3, 1], "excess": 702630, "excess_witness": [5, 1375, 20625, 680625]}
+{"n": 5953646853, "primes": [3, 7, 11, 23], "exponents": [4, 4, 3, 1], "excess": 1034550, "excess_witness": [1, 7, 33, 2401, 27951, 1004157]}
+{"n": 6122334375, "primes": [3, 5, 19, 67], "exponents": [4, 5, 2, 1], "excess": 125658, "excess_witness": [1, 5, 27, 125625]}
+{"n": 6539889375, "primes": [3, 5, 17, 149], "exponents": [5, 4, 2, 1], "excess": 11499450, "excess_witness": [3, 81, 1875, 7803, 1025865, 10463823]}
+{"n": 6627673125, "primes": [3, 5, 17, 151], "exponents": [5, 4, 2, 1], "excess": 10482326, "excess_witness": [1, 3, 9, 25, 1125, 7803, 654585, 9818775]}
+{"n": 6891024375, "primes": [3, 5, 17, 157], "exponents": [5, 4, 2, 1], "excess": 7430954, "excess_witness": [1, 5, 27, 425, 8007, 72063, 1225071, 6125355]}
+{"n": 7073614575, "primes": [3, 5, 17, 79], "exponents": [6, 2, 3, 1], "excess": 2311650, "excess_witness": [5, 9, 27, 85, 459, 11475, 309825, 1989765]}
+{"n": 7154375625, "primes": [3, 5, 17, 163], "exponents": [5, 4, 2, 1], "excess": 4379582, "excess_witness": [1, 3, 9, 85, 489, 13203, 550125, 3815667]}
+{"n": 7293796875, "primes": [3, 5, 17, 113], "exponents": [5, 6, 1, 1], "excess": 657018, "excess_witness": [3, 9, 51, 675, 20655, 635625]}
+{"n": 7329943125, "primes": [3, 5, 17, 167], "exponents": [5, 4, 2, 1], "excess": 2345334, "excess_witness": [5, 9, 85, 1275, 172125, 2171835]}
+{"n": 7796381625, "primes": [3, 5, 19, 79], "exponents": [7, 3, 2, 1], "excess": 3243150, "excess_witness": [135, 855, 202635, 3039525]}
+{"n": 8853249375, "primes": [3, 5, 17, 127], "exponents": [8, 4, 1, 1], "excess": 1632834, "excess_witness": [5, 625, 58293, 1573911]}
+{"n": 9414870975, "primes": [3, 5, 19, 53], "exponents": [9, 2, 2, 1], "excess": 488106, "excess_witness": [9, 25, 9747, 478325]}
+{"n": 9479278125, "primes": [3, 5, 19, 73], "exponents": [7, 5, 1, 1], "excess": 2730150, "excess_witness": [1, 5, 243, 13851, 115425, 2600625]}
+{"n": 9570234375, "primes": [3, 5, 13, 349], "exponents": [3, 7, 1, 1], "excess": 107250, "excess_witness": [1, 9, 45, 135, 22685, 84375]}
+{"n": 11263876875, "primes": [3, 5, 19, 43], "exponents": [3, 4, 2, 2], "excess": 3565170, "excess_witness": [27, 135, 855, 7353, 64125, 3492675]}
+{"n": 11328204375, "primes": [3, 5, 23, 47], "exponents": [6, 4, 2, 1], "excess": 2425602, "excess_witness": [5, 15, 207, 2875, 43125, 2379375]}
+{"n": 12877876125, "primes": [3, 5, 17, 163], "exponents": [7, 3, 2, 1], "excess": 6312390, "excess_witness": [1, 51, 2771, 13855, 235535, 6060177]}
+{"n": 12953570625, "primes": [3, 5, 19, 67], "exponents": [5, 4, 1, 2], "excess": 2502510, "excess_witness": [9, 201, 115425, 2386875]}
+{"n": 13193897625, "primes": [3, 5, 17, 167], "exponents": [7, 3, 2, 1], "excess": 2612430, "excess_witness": [153, 6075, 434367, 2171835]}
+{"n": 13600720125, "primes": [3, 5, 19, 61], "exponents": [4, 3, 2, 2], "excess": 4972698, "excess_witness": [3, 9, 27, 549, 17385, 4954725]}
+{"n": 13651891875, "primes": [3, 5, 19, 83], "exponents": [6, 4, 2, 1], "excess": 15886782, "excess_witness": [9, 87723, 3193425, 12605625]}
+{"n": 14755415625, "primes": [3, 5, 17, 127], "exponents": [7, 5, 1, 1], "excess": 7279470, "excess_witness": [9, 1125, 4131, 20655, 309825, 6943725]}
+{"n": 14787776025, "primes": [3, 5, 11, 67], "exponents": [2, 2, 4, 2], "excess": 813405, "excess_witness": [1, 5, 11, 45, 1675, 9075, 802593]}
+{"n": 15220153125, "primes": [3, 5, 17, 131], "exponents": [7, 5, 1, 1], "excess": 245430, "excess_witness": [3, 5, 27, 2125, 57375, 185895]}
+{"n": 15529635495, "primes": [3, 5, 11, 97], "exponents": [7, 1, 4, 1], "excess": 1476210, "excess_witness": [1, 9, 363, 6655, 49005, 1420177]}
+{"n": 16976401875, "primes": [3, 5, 17, 59], "exponents": [3, 4, 2, 2], "excess": 7794130, "excess_witness": [9, 153, 1593, 19125, 376125, 7397125]}
+{"n": 17062700625, "primes": [3, 5, 19, 73], "exponents": [9, 4, 1, 1], "excess": 799870, "excess_witness": [1, 75, 1539, 798255]}
+{"n": 19875838725, "primes": [3, 5, 19, 53], "exponents": [7, 2, 3, 1], "excess": 1135350, "excess_witness": [5, 19, 171, 3021, 41553, 1090581]}
+{"n": 22779883125, "primes": [3, 5, 17, 173], "exponents": [6, 4, 2, 1], "excess": 39601344, "excess_witness": [1, 5, 81, 519, 3152925, 36447813]}
+{"n": 23316427125, "primes": [3, 5, 19, 67], "exponents": [7, 3, 1, 2], "excess": 1660950, "excess_witness": [5, 2025, 112225, 1546695]}
+{"n": 23569936875, "primes": [3, 5, 17, 179], "exponents": [6, 4, 2, 1], "excess": 31885830, "excess_witness": [375, 21675, 1053405, 30810375]}
+{"n": 23833288125, "primes": [3, 5, 17, 181], "exponents": [6, 4, 2, 1], "excess": 29313992, "excess_witness": [9, 153, 905, 67875, 1755675, 27489375]}
+{"n": 24549105375, "primes": [3, 5, 29, 31], "exponents": [5, 3, 2, 2], "excess": 14441202, "excess_witness": [3, 45, 2025, 58725, 2257389, 12123015]}
+{"n": 24885309375, "primes": [3, 5, 19, 43], "exponents": [3, 5, 3, 1], "excess": 1195650, "excess_witness": [25, 2375, 29025, 1164225]}
+{"n": 25150044375, "primes": [3, 5, 17, 191], "exponents": [6, 4, 2, 1], "excess": 16454802, "excess_witness": [17, 85, 3375, 65025, 1755675, 14630625]}
+{"n": 25413395625, "primes": [3, 5, 17, 193], "exponents": [6, 4, 2, 1], "excess": 13882964, "excess_witness": [1, 9, 193, 3825, 325125, 13553811]}
+{"n": 25940098125, "primes": [3, 5, 17, 197], "exponents": [6, 4, 2, 1], "excess": 8739288, "excess_witness": [3, 9, 51, 18225, 975375, 7745625]}
+{"n": 26203449375, "primes": [3, 5, 17, 199], "exponents": [6, 4, 2, 1], "excess": 6167450, "excess_witness": [3, 17, 135, 5625, 117045, 6044625]}
+{"n": 29710425375, "primes": [3, 5, 23, 43], "exponents": [5, 3, 2, 2], "excess": 22287186, "excess_witness": [81, 243, 2025, 119025, 3444687, 18721125]}
+{"n": 29891138805, "primes": [3, 5, 11, 71], "exponents": [4, 1, 4, 2], "excess": 94380, "excess_witness": [1, 5, 81, 639, 16335, 77319]}
+{"n": 32293940625, "primes": [3, 5, 23, 43], "exponents": [5, 5, 1, 2], "excess": 6609438, "excess_witness": [27, 1161, 77625, 6530625]}
+{"n": 32871503025, "primes": [3, 5, 17, 79], "exponents": [6, 2, 2, 2], "excess": 8547951, "excess_witness": [15, 81, 289, 1445, 36261, 351135, 8158725]}
+{"n": 37966471875, "primes": [3, 5, 17, 173], "exponents": [5, 5, 2, 1], "excess": 15913962, "excess_witness": [17, 75, 1445, 31875, 1249925, 14630625]}
+{"n": 39283228125, "primes": [3, 5, 17, 179], "exponents": [5, 5, 2, 1], "excess": 1327590, "excess_witness": [1, 9, 135, 2295, 31875, 1293275]}
+{"n": 42840834309, "primes": [3, 7, 13, 17], "exponents": [4, 2, 3, 3], "excess": 3900582, "excess_witness": [119, 2023, 97461, 3800979]}
+{"n": 42893634375, "primes": [3, 5, 23, 31], "exponents": [3, 5, 2, 2], "excess": 8646210, "excess_witness": [45, 465, 357075, 8288625]}
+{"n": 43639306875, "primes": [3, 5, 19, 71], "exponents": [6, 4, 1, 2], "excess": 13896830, "excess_witness": [1, 19, 1215, 10125, 226845, 13658625]}
+{"n": 43916326875, "primes": [3, 5, 19, 89], "exponents": [7, 4, 2, 1], "excess": 7353450, "excess_witness": [5, 27, 513, 8455, 115425, 7229025]}
+{"n": 45018230625, "primes": [3, 5, 23, 41], "exponents": [4, 4, 2, 2], "excess": 5887069, "excess_witness": [1, 3, 15, 375, 1125, 212175, 5673375]}
+{"n": 49377083625, "primes": [3, 5, 19, 79], "exponents": [6, 3, 3, 1], "excess": 4066350, "excess_witness": [1, 5, 135, 13509, 202635, 3850065]}
+{"n": 55215462375, "primes": [3, 5, 17, 109], "exponents": [7, 3, 1, 2], "excess": 9063090, "excess_witness": [405, 4131, 397305, 8661249]}
+{"n": 55443129075, "primes": [3, 5, 19, 53], "exponents": [7, 2, 2, 2], "excess": 26590890, "excess_witness": [3, 45, 1007, 15105, 1223505, 25351225]}
+{"n": 72974631375, "primes": [3, 5, 17, 163], "exponents": [6, 3, 3, 1], "excess": 19225890, "excess_witness": [1, 5, 153, 6075, 141321, 19078335]}
+{"n": 73193878125, "primes": [3, 5, 19, 89], "exponents": [6, 5, 2, 1], "excess": 5100570, "excess_witness": [9, 2025, 289161, 4809375]}
+{"n": 83350670625, "primes": [3, 5, 17, 211], "exponents": [7, 4, 2, 1], "excess": 23039870, "excess_witness": [3, 5, 153, 459, 172125, 22867125]}
+{"n": 122961796875, "primes": [3, 5, 17, 127], "exponents": [6, 7, 1, 1], "excess": 776682, "excess_witness": [1, 5, 255, 765, 4131, 771525]}
+{"n": 123011368875, "primes": [3, 5, 17, 173], "exponents": [9, 3, 2, 1], "excess": 6895242, "excess_witness": [3, 5, 289, 13005, 132345, 6749595]}
+{"n": 129086004375, "primes": [3, 5, 17, 173], "exponents": [5, 4, 3, 1], "excess": 37462770, "excess_witness": [1, 5, 8823, 132651, 3573315, 33747975]}
+{"n": 136943149365, "primes": [3, 5, 11, 97], "exponents": [7, 1, 3, 2], "excess": 24821910, "excess_witness": [27, 135, 1485, 353565, 3889215, 20577483]}
+{"n": 138397460625, "primes": [3, 5, 19, 73], "exponents": [7, 4, 1, 2], "excess": 20219550, "excess_witness": [375, 16425, 246375, 19956375]}
+{"n": 138917784375, "primes": [3, 5, 17, 211], "exponents": [6, 5, 2, 1], "excess": 24818922, "excess_witness": [5, 17, 85, 5275, 117045, 24696495]}
+{"n": 164839809375, "primes": [3, 5, 17, 113], "exponents": [5, 5, 1, 2], "excess": 23560146, "excess_witness": [1, 3, 9, 85, 2825, 217073, 3890025, 19450125]}
+{"n": 198610734375, "primes": [3, 5, 17, 181], "exponents": [5, 6, 2, 1], "excess": 2665466, "excess_witness": [3, 5, 45, 459, 83079, 2581875]}
+{"n": 200657851425, "primes": [3, 5, 17, 83], "exponents": [9, 2, 3, 1], "excess": 486270, "excess_witness": [9, 27, 425, 4335, 73695, 407779]}
+{"n": 205304716125, "primes": [3, 5, 19, 79], "exponents": [6, 3, 2, 2], "excess": 25154658, "excess_witness": [3, 15, 171, 6399, 2399625, 22748445]}
+{"n": 230662434375, "primes": [3, 5, 19, 73], "exponents": [6, 5, 1, 2], "excess": 11150730, "excess_witness": [15, 1425, 62415, 11086875]}
+{"n": 232354807875, "primes": [3, 5, 17, 173], "exponents": [7, 3, 3, 1], "excess": 39094650, "excess_witness": [85, 867, 4913, 91125, 749955, 38247705]}
+{"n": 351139817475, "primes": [3, 5, 19, 53], "exponents": [6, 2, 3, 2], "excess": 51255010, "excess_witness": [25, 27, 285, 3249, 57399, 51194025]}
+{"n": 374787556875, "primes": [3, 5, 17, 127], "exponents": [7, 4, 1, 2], "excess": 39057930, "excess_witness": [1, 45, 153, 765, 4131, 20655, 2016125, 37016055]}
+{"n": 432309909375, "primes": [3, 5, 19, 83], "exponents": [5, 5, 3, 1], "excess": 52338690, "excess_witness": [625, 149815, 4286875, 47901375]}
+{"n": 440454965625, "primes": [3, 5, 17, 223], "exponents": [7, 5, 2, 1], "excess": 123678990, "excess_witness": [1, 3, 25, 85, 6885, 70227, 2763639, 120838125]}
+{"n": 448355503125, "primes": [3, 5, 17, 227], "exponents": [7, 5, 2, 1], "excess": 55347030, "excess_witness": [3, 75, 10935, 275805, 7235625, 47824587]}
+{"n": 452305771875, "primes": [3, 5, 17, 229], "exponents": [7, 5, 2, 1], "excess": 21181050, "excess_witness": [3, 9, 153, 3435, 309825, 20867625]}
+{"n": 472320466875, "primes": [3, 5, 17, 211], "exponents": [6, 4, 3, 1], "excess": 23489370, "excess_witness": [1, 27, 289, 7803, 614125, 22867125]}
+{"n": 624645928125, "primes": [3, 5, 17, 127], "exponents": [6, 5, 1, 2], "excess": 4035258, "excess_witness": [243, 12393, 103275, 3919347]}
+{"n": 668002359375, "primes": [3, 5, 13, 349], "exponents": [3, 6, 1, 2], "excess": 4742610, "excess_witness": [15, 45, 2925, 9423, 28125, 235575, 1177875, 3288627]}
+{"n": 675276496875, "primes": [3, 5, 17, 181], "exponents": [5, 5, 3, 1], "excess": 198677610, "excess_witness": [1, 3, 17, 289, 46155, 903125, 21185145, 176542875]}
+{"n": 792818938125, "primes": [3, 5, 17, 223], "exponents": [9, 4, 2, 1], "excess": 31447142, "excess_witness": [5, 27, 153, 867, 7803, 70227, 2926125, 28441935]}
+{"n": 1380618928125, "primes": [3, 5, 17, 233], "exponents": [8, 5, 2, 1], "excess": 139146498, "excess_witness": [1, 5, 17, 625, 2788425, 136357425]}
+{"n": 1497546883125, "primes": [3, 5, 17, 223], "exponents": [7, 4, 3, 1], "excess": 227424150, "excess_witness": [459, 54675, 9860391, 217508625]}
+{"n": 1542482409375, "primes": [3, 5, 17, 61], "exponents": [3, 5, 3, 2], "excess": 347083650, "excess_witness": [1275, 205875, 9721875, 337154625]}
+{"n": 1545732725625, "primes": [3, 5, 11, 137], "exponents": [2, 4, 4, 2], "excess": 94975705, "excess_witness": [55, 1375, 33275, 1695375, 93245625]}
+{"n": 1558746331875, "primes": [3, 5, 19, 67], "exponents": [4, 4, 3, 2], "excess": 348588930, "excess_witness": [1, 3, 125, 72561, 1279365, 347236875]}
+{"n": 1850511296475, "primes": [3, 5, 17, 83], "exponents": [7, 2, 3, 2], "excess": 33827850, "excess_witness": [1, 25, 85, 289, 1445, 132651, 663255, 33030099]}
+{"n": 1888511709375, "primes": [3, 5, 19, 83], "exponents": [5, 5, 2, 2], "excess": 248617242, "excess_witness": [1, 9, 57, 3125, 3193425, 245420625]}
+{"n": 2163720205125, "primes": [3, 5, 17, 179], "exponents": [9, 3, 3, 1], "excess": 116652150, "excess_witness": [3, 5, 45, 289, 1611, 91125, 3423375, 113135697]}
+{"n": 2495911471875, "primes": [3, 5, 17, 223], "exponents": [6, 5, 3, 1], "excess": 135050490, "excess_witness": [1215, 57375, 3316275, 131675625]}
+{"n": 4164647056479, "primes": [3, 7, 13, 19], "exponents": [7, 4, 3, 2], "excess": 1547645442, "excess_witness": [3, 21, 171, 3249, 46683, 614061, 55879551, 1491101703]}
+{"n": 4573226131875, "primes": [3, 5, 17, 227], "exponents": [8, 4, 3, 1], "excess": 904457610, "excess_witness": [15, 255, 50625, 1053405, 90335331, 813017979]}
+{"n": 4613518873125, "primes": [3, 5, 17, 229], "exponents": [8, 4, 3, 1], "excess": 558946350, "excess_witness": [1, 25, 289, 7803, 557685, 11593125, 91131237, 455656185]}
+{"n": 7093655605125, "primes": [3, 5, 17, 173], "exponents": [8, 3, 2, 2], "excess": 388382466, "excess_witness": [1, 27, 425, 4671, 117045, 1549125, 15801075, 370910097]}
+{"n": 7823507259375, "primes": [3, 5, 17, 233], "exponents": [7, 5, 3, 1], "excess": 2196367650, "excess_witness": [3, 27, 3495, 253125, 49744125, 2146366875]}
+{"n": 8024970965625, "primes": [3, 5, 17, 239], "exponents": [7, 5, 3, 1], "excess": 530772750, "excess_witness": [9, 27, 153, 4131, 39015, 1451925, 53723655, 475553835]}
+{"n": 11505157734375, "primes": [3, 5, 17, 233], "exponents": [7, 7, 2, 1], "excess": 234999090, "excess_witness": [15, 309825, 7426875, 227262375]}
+{"n": 12261081162375, "primes": [3, 5, 17, 179], "exponents": [8, 3, 4, 1], "excess": 106757730, "excess_witness": [3, 5, 289, 12393, 1989765, 104755275]}
+{"n": 12485825119125, "primes": [3, 5, 17, 167], "exponents": [6, 3, 3, 2], "excess": 531992070, "excess_witness": [1, 3, 27, 167, 13005, 1549125, 22152717, 508277025]}
+{"n": 14082313066875, "primes": [3, 5, 17, 233], "exponents": [9, 4, 3, 1], "excess": 557747370, "excess_witness": [45, 765, 54675, 1989765, 72189225, 483512895]}
+{"n": 18260375555331, "primes": [3, 7, 13, 19], "exponents": [8, 4, 2, 3], "excess": 193043058, "excess_witness": [1, 13, 27, 91, 3591, 68229, 2407509, 190563597]}
+{"n": 21242570203125, "primes": [3, 5, 17, 239], "exponents": [9, 6, 2, 1], "excess": 1197011670, "excess_witness": [1, 5, 81, 765, 16875, 522693, 11390625, 1185080625]}
+{"n": 24276376603125, "primes": [3, 5, 17, 241], "exponents": [8, 5, 3, 1], "excess": 4860938790, "excess_witness": [3, 75, 765, 208947, 4392225, 61003125, 479533365, 4315800285]}
+{"n": 24754169581875, "primes": [3, 5, 19, 89], "exponents": [6, 4, 3, 2], "excess": 2067528370, "excess_witness": [1, 9, 135, 27075, 7229025, 2060272125]}
+{"n": 25914948080625, "primes": [3, 5, 17, 227], "exponents": [7, 4, 4, 1], "excess": 442071390, "excess_witness": [1, 3, 15, 243, 10625, 397953, 23443425, 418219125]}
+{"n": 26376098024367, "primes": [3, 7, 13, 19], "exponents": [6, 4, 3, 3], "excess": 1002132866, "excess_witness": [1, 7, 27, 441, 144039, 2069613, 50557689, 949361049]}
+{"n": 33912126031329, "primes": [3, 7, 13, 19], "exponents": [8, 3, 3, 3], "excess": 4643617342, "excess_witness": [3, 39, 637, 108927, 42758037, 4600749699]}
+{"n": 35404283671875, "primes": [3, 5, 17, 239], "exponents": [8, 7, 2, 1], "excess": 321697530, "excess_witness": [9, 25, 765, 174231, 4100625, 317421875]}
+{"n": 40460627671875, "primes": [3, 5, 17, 241], "exponents": [7, 6, 3, 1], "excess": 4021299450, "excess_witness": [3, 17, 51, 289, 5625, 292815, 24889275, 3996111375]}
+{"n": 58932874400625, "primes": [3, 5, 17, 223], "exponents": [8, 4, 2, 2], "excess": 704837541, "excess_witness": [1, 5, 1215, 108375, 704727945]}
+{"n": 63517029609375, "primes": [3, 5, 17, 227], "exponents": [6, 7, 3, 1], "excess": 1248382530, "excess_witness": [1, 681, 4913, 85125, 4688685, 1243603125]}
+{"n": 64260996890625, "primes": [3, 5, 17, 241], "exponents": [10, 6, 2, 1], "excess": 627944072, "excess_witness": [5, 9, 51, 6507, 541875, 627395625]}
+{"n": 102048241078125, "primes": [3, 5, 23, 47], "exponents": [5, 6, 3, 2], "excess": 4236571110, "excess_witness": [3, 5, 47, 5625, 99405, 3378125, 128666025, 4104421875]}
+{"n": 107101661484375, "primes": [3, 5, 17, 241], "exponents": [9, 7, 2, 1], "excess": 821635986, "excess_witness": [3, 5, 125, 6075, 78125, 2986713, 56953125, 761611815]}
+{"n": 116256780829125, "primes": [3, 5, 19, 83], "exponents": [9, 3, 3, 2], "excess": 5213424630, "excess_witness": [3, 75, 1577, 34445, 654455, 17670285, 159032565, 5036031225]}
+{"n": 129101972239125, "primes": [3, 5, 17, 179], "exponents": [8, 3, 3, 2], "excess": 6228171270, "excess_witness": [27, 1611, 27387, 3262275, 268618275, 5956261695]}
+{"n": 137566134084375, "primes": [3, 5, 17, 241], "exponents": [7, 5, 4, 1], "excess": 2685192210, "excess_witness": [25, 289, 9375, 1741225, 93961125, 2589480171]}
+{"n": 208827302403447, "primes": [3, 7, 13, 19], "exponents": [10, 3, 4, 2], "excess": 3263406306, "excess_witness": [1, 3, 7, 21, 189, 2223, 29241, 793117, 114700131, 3147881373]}
+{"n": 215957900671875, "primes": [3, 5, 17, 227], "exponents": [6, 6, 4, 1], "excess": 4688831334, "excess_witness": [15, 153, 31875, 1989765, 79707645, 4607101881]}
+{"n": 346040777311875, "primes": [3, 5, 17, 227], "exponents": [7, 4, 3, 2], "excess": 11475963450, "excess_witness": [15, 30645, 83643825, 11392288965]}
+{"n": 379255427015625, "primes": [3, 5, 17, 251], "exponents": [9, 6, 3, 1], "excess": 15580456110, "excess_witness": [1, 5, 51, 459, 23409, 1600125, 139978935, 15438853125]}
+{"n": 536140350421875, "primes": [3, 5, 17, 233], "exponents": [7, 6, 2, 2], "excess": 19637598730, "excess_witness": [9, 51, 289, 17475, 1434375, 16362891, 557015625, 19062768015]}
+{"n": 1093726314860625, "primes": [3, 5, 17, 233], "exponents": [8, 4, 3, 2], "excess": 9346238010, "excess_witness": [25, 153, 867, 59415, 1683425, 9344494125]}
+{"n": 1188027446482125, "primes": [3, 5, 17, 181], "exponents": [10, 3, 3, 2], "excess": 17138290230, "excess_witness": [1, 125, 221085, 5019165, 216088479, 16916961375]}
+{"n": 1692324759515625, "primes": [3, 5, 17, 239], "exponents": [8, 6, 2, 2], "excess": 39724887967, "excess_witness": [1, 3, 153, 867, 290385, 3160215, 79005375, 3539502765, 36102928203]}
+{"n": 1910383099764867, "primes": [3, 7, 13, 19], "exponents": [7, 3, 5, 3], "excess": 6298390266, "excess_witness": [63, 3591, 68229, 1008273, 382060497, 5915249613]}
+{"n": 1950202253784375, "primes": [3, 5, 17, 241], "exponents": [7, 5, 3, 2], "excess": 60990412050, "excess_witness": [1, 17, 51, 153, 867, 13005, 929475, 10744731, 1037053125, 59941670625]}
+{"n": 2792098376579421, "primes": [3, 7, 13, 19], "exponents": [7, 3, 4, 4], "excess": 35916953158, "excess_witness": [1, 7, 81, 931, 292201, 9074457, 2408702751, 33498882729]}
+{"n": 2883673144265625, "primes": [3, 5, 17, 227], "exponents": [6, 6, 3, 2], "excess": 109051548570, "excess_witness": [1, 765, 13005, 196809, 3864675, 187823205, 6329049425, 102530600685]}
+{"n": 3046184567128125, "primes": [3, 5, 17, 239], "exponents": [10, 5, 2, 2], "excess": 34703781876, "excess_witness": [17, 45, 289, 10935, 39015, 4570875, 711048375, 33988112325]}
+{"n": 5162300083546875, "primes": [3, 5, 17, 241], "exponents": [9, 6, 2, 2], "excess": 110904678534, "excess_witness": [25, 1445, 54675, 13942125, 761611815, 110129068449]}
+{"n": 6732155530065375, "primes": [3, 5, 17, 181], "exponents": [9, 3, 4, 2], "excess": 96829187922, "excess_witness": [45, 13005, 351135, 12711087, 953331525, 95862781125]}
+{"n": 10745570432109375, "primes": [3, 5, 17, 251], "exponents": [8, 7, 4, 1], "excess": 175759666722, "excess_witness": [1, 9, 225, 1445, 111537, 33826005, 2312180625, 173413546875]}
+{"n": 31731037393640625, "primes": [3, 5, 17, 251], "exponents": [8, 6, 3, 2], "excess": 157320515610, "excess_witness": [1, 51, 4913, 172125, 5969295, 92487225, 6610116375, 150611765625]}
+{"n": 171347601925659375, "primes": [3, 5, 17, 251], "exponents": [11, 5, 3, 2], "excess": 69181812450, "excess_witness": [1, 5, 17, 85, 459, 7803, 663255, 42525675, 1715428125, 67423187025]}
+{"n": 249450402403828125, "primes": [3, 5, 17, 229], "exponents": [6, 7, 4, 2], "excess": 885932679438, "excess_witness": [1, 3, 9, 11475, 614125, 140634625, 16247532825, 869543886375]}
+{"n": 970969744245403125, "primes": [3, 5, 17, 251], "exponents": [10, 5, 4, 2], "excess": 14967207669024, "excess_witness": [3, 45, 1275, 132651, 3316275, 268618275, 34682709375, 14932252891125]}

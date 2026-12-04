@@ -1,0 +1,4 @@
+B=1: 3013855047040308471 excess 198729863514 p 22037 q 15165587
+Certificate uses q, all p times proper divisors of V, and [3, 7, 11, 13, 21, 33, 39, 49, 63, 77, 91, 117, 121, 143, 147, 169, 231, 273, 363, 429, 441, 507, 539, 637, 693, 819, 847, 1001, 1089, 1183, 1521, 1573, 1617, 1859, 1911, 2541, 3003, 3549, 4719, 4851, 5577, 5733, 5929, 7007, 7623, 8281, 9009, 10647, 11011, 13013, 14157, 16731, 20449, 21021, 24843, 33033, 39039, 53361, 61347, 63063, 74529, 77077, 91091, 99099, 117117, 143143, 184041, 231231, 273273, 429429, 693693]
+Thirteen-base square: terminal digits 193 and 384, error divisible by 44042, actual excess negative.
+Terminal primality is independently validated with the supplied PARI certificates.

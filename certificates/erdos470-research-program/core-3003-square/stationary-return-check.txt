@@ -1,0 +1,14 @@
+non-squarefree auxiliary example 91473445325 [(5, 2), (131, 1), (3191, 1), (8753, 1)] 114341806656 level 5
+root classes mod 22021 [1, 8663, 13358, 22020]
+necessary order mask 3 24024 800 5760 5/36
+necessary order mask 5 40040 2592 11520 9/40
+signed component identities 3225
+large-block, small-root and balanced partitions [23989, 8, 8771]
+wheel count and min/max span 192 830 838
+wheel count and min/max span 193 840 840
+moving-prefix scaled shortfall strictly exceeds 189922408442/9018969 above 21058
+actual p,r and certified center width 9017189 9018049 18034406
+actual p,r and certified center width 18033511 18034351 36067030
+actual p,r and certified center width 9017189 18034351 27050708
+square, cube and mixed prime-power donor controls 803
+all 412 lower-bound constant checks passed

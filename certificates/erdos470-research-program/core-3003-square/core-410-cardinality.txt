@@ -1,0 +1,7 @@
+actual two-coin completion with p=9017189, r=9020981: [9018016,27055353]
+15 actual composite donor lists, incl a repeated input; uniform budget ratio=2774520/693629
+6815 positive abstract one-remaining-prime grid profiles checked
+scaled 409-point shortfall >9000/K^2; terminal tail must have >=412 primes
+10365 exact doubled-offset gap comparisons and 24 actual full-prime-power gap bounds
+50 disjoint overlapping-reserve inventories at arbitrary sample exponents; stationary q/p > 9017190
+F(193) has 1347 digits; only the deficiency-819 two-prime branch remains

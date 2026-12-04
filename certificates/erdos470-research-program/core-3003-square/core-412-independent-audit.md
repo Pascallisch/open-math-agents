@@ -1,0 +1,30 @@
+# Every odd weird multiple of \(3003^2\) needs at least 412 fresh primes
+
+I verified Team Nonexistence’s bound of at least 412 fresh prime bases, including at least 411 above 9,017,177. This gives at least 416 distinct prime bases in total. The proof allows every positive exponent on the fresh primes. It ends before the manuscript’s later two-unbounded-prime discussion, so the cardinality result is independent of the stationary-return problem. [Team Nonexistence, “A dense set of primes near 3003² supplies the actual excess”](core-410-cardinality.md)
+
+## Building the divisor interval
+
+Use a final stalled deficient prefix \(W\) of a minimal nondeficient multiple of \(V=3003^2\) inside the proposed weird number. Any perfect or semiperfect divisor excludes weirdness of the multiple. The earlier pair-repair argument supplies \(S=s(W)\), \(K=S-13\ge9017177\), the central interval \([7,S-7]\), gap at most three, at least 409 remaining primes above \(K\) and at most one below or equal to \(K\). Even this exception exceeds \(2K/3\). Both \(S\) and \(W\) are multiples of \(\gamma=819\). The necessary reciprocal mass is greater than \((W-S)/(2W)\).
+
+Suppose the number \(t\) of remaining primes is at most 411. The upper bound \((t+1/2)/K\), together with \(K/W\ge9017177/9018009\), forces \(W-S=819\). Thus \(W=K+832\) and \(L=W+7\). The full coins of \(W\) represent every multiple of \(\gamma\) up to \(L\), using the central interval, its endpoints and the individual divisor \(W\).
+
+Pick \(k\ge15\) fresh primes in \((K,2K]\) with extremes \(p,r\) satisfying \(r-p\ge832\), and let \(B\) include them with their actual exponents. The sums of the full \(W\) coins together with the two coins \(p,r\) contain \([L,\sigma(W)+p+r-L]\). Indeed the four translations of \([7,S-7]\) by \(p,r,W+p,W+r\) join because \(r-p\le S-13\) and \(r-p\ge W-S+13\). The translations by \(W\) and by \(p+r\) reach the required endpoints because \(p<\sigma(W)-13\). The length is \(p+r-832\ge2K\); hence all other \(k-2\) individual primes fit, and the length then exceeds \(4(2K)\). Removing the single coin 1 increases the gap of the proper \(W\) sums by at most 1, since the old sums are the union of the shortened sums and their translate by 1. All the as-yet-unprocessed proper \(W\) coins times a selected individual prime can therefore be adjoined.
+
+For any remaining composite divisor \(m\mid B\), let \(h=\omega(m)\), and take any two prime factors \(a,b\mid m\) with multiplicity from its factorization. Removing one of its distinct primes gives \(h\) distinct predecessor divisors of size at least \(m/(2K)\). For each of the \(k-h\) primes \(v\) absent from \(m\), another predecessor is \(mv/(ab)\), of size at least \(m/(4K)\) and strictly less than \(m\). Its new prime \(v\) distinguishes it from every other predecessor in the list. Thus \(S\sum_{u\mid B,\,u<m}u/m\ge(h+k)S/(4K)>4\). As \(m>K^2>W+13\), the available width \(S\sum_{u<m}u-W-13\) exceeds \(3m\), enough for all shifts from the proper \(W\) coins times \(m\). This includes prime powers and residual rows of arbitrarily high degree. The missing \(Wu\), \(1<u<B\), can then be added singly because \(Wu\le WB/3<S\sigma(B)-W-13\).
+
+The resulting proper-divisor sums of \(WB\) contain the full central interval with margin \(L\), the entire low \(\gamma\)-grid and its reflection. Their largest gap is at most \(\gamma\). Each further prime \(q\le F=(S K^k-2L+1)/\gamma\) can be folded in with every exponent. At the first extension the offsets are \(qA+\{0,WB\}\), \(A\) the previous proper sums. Their two containing spans overlap and their largest gap is at most \(q\gamma\). At power \(j\) both offsets and the lower bound on the available width scale by \(q^{j-1}\). A nondeficient resulting divisor already represents its excess on the \(\gamma\)-grid.
+
+With a single remaining prime \(P\) beyond \(F\), write \(w'=W'/\gamma\) and \(h'=(2W'-\sigma(W'))/\gamma\) for the preceding deficient prefix. Its proper rows give every \(\gamma\)-digit from 0 through \(w'-h'\). When \(h'=1\), adjoining the full divisor \(W'\) extends the range to \(2w'-1\). Put \(D=2w'-P>0\); the digits \(D-1,D,\ldots,D\) on levels \(0,\ldots,e-1\) give the scaled excess for every \(P^e\). When \(h'\ge2\), abundance gives \(P<2w'/h'\) and \(h'<w'/3\), so \(P-1\le w'-h'\). The proper rows therefore cover every digit up to the target at all \(e+1\) levels. Thus at least two remaining primes must exceed \(F\).
+
+## Exact endpoint contradiction
+
+If at least 217 remaining primes exceeded \(2K\), all \(t\le411\) would contribute at most \(303/K<819/(2W)\). At least \(409-216=193\) primes therefore lie in \((K,2K]\). In the ordered positive integers coprime to 210, the 193rd entry starting from any eligible first entry exceeds it by **exactly 840**. This follows from the 48 residue classes in each period. Thus 193 primes span at least 840, exceeding the required 832. The wheel allows 192 entries spanning as little as 830. The construction forces at least two primes above \(F(193)>K^2\).
+
+Of the remaining at most 409, allow one prime the reciprocal weight \(1.5/K\), valid whether or not a low exception actually occurs. The other 408 are bounded by the first 408 positive offsets above \(K\) coprime to 210. Over every residue of \(K\), their sum of offsets is at least 361834 and their largest offset is at most 1792. Their total reciprocal mass, including the permitted exception, is therefore at most \(409.5/K-361834/[K(K+1792)]\). Its distance below \(819/(2W)\), multiplied by \(K^2\), is at least
+
+\[
+\frac{361834K}{K+1792}-340704
+\ \ge\ \frac{189922408442}{9018969}\ >21058.
+\]
+
+The two large primes jointly contribute less than \(2/K^2\), giving the contradiction. This independent margin also confirms the manuscript’s weaker 9000 estimate. The check below reconstructs the two-anchor center on actual primes at both ends of the original interval, tests 803 donor sets including repeated powers, and checks the wheel for every starting residue. [Exact checker](stationary-return-check.py) · [Output](stationary-return-check.txt)

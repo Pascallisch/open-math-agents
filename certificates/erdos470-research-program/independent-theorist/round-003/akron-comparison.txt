@@ -1,0 +1,8 @@
+Akron headers and encoded exponent rows [(3, 3), (4, 112)] [(3, 8), (4, 420)]
+equal expanded factorizations across all three sources [(3, 8), (4, 576)]
+verified two witnesses per row; different witness sets 573
+greedy failures 58 first 1575
+greatest n 970969744245403125 and greatest prime 383
+lowest case where largest fitting coin cannot participate 351351 18 = 7 + 11, 18 - 13 = 5
+five-prime attained prefix 2301031546875 last-prime cap 51134034375/1399 largest prime 36550379
+genuine primitive input 84103575129237515625 sigma minus twice n 4747950

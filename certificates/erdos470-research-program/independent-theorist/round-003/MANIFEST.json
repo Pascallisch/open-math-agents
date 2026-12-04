@@ -1,0 +1,15 @@
+{
+  "session": "/root/independent_theorist_003",
+  "round": 3,
+  "frozen_at": "2026-12-04T23:40:08.811304+00:00",
+  "report": "2026-12-04-blind-003.md",
+  "sha256": {
+    "2026-12-04-blind-003.md": "de3785e727b1a28ef9d747961111f5a5fcbceda93785bfe7effd43e3f5e96171",
+    "cells4.jsonl": "d2a0620de4bb02d3865ca1d91cd26a3a1475845683056f2c6eb279d07dcfbc4e",
+    "frontier_probe.py": "4568930deec07f4a59fdf28ff3a9fa1731efd530b65eb615b23f2822c0ae5708",
+    "proof_search.py": "17cc9e3a72ca424ee0326580fc2f0fd05326063993c7900fd32684f830c08623",
+    "summary4.json": "311462127d0a717dd675677517d24aac0baa569946cd88b9f24ecb15dffde136",
+    "validation4.txt": "319ed121758672c8d5fbeae1fda128ea6728760f68b548532e90672c56247ed0",
+    "verify.py": "9b045f00cc279ad896eb84c7e9745d51ac75f18260dad6b8702a408d089afbf3"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "k": 4,
+  "statistics": {
+    "prefixes_depth_0": 1,
+    "prefixes_depth_1": 2,
+    "prefixes_depth_2": 2,
+    "prefixes_depth_3": 10
+  },
+  "by_distinct_primes": {
+    "3": 8,
+    "4": 576
+  },
+  "total": 584,
+  "excess_witnesses": 584,
+  "largest_n": 970969744245403125,
+  "largest_excess": 14967207669024,
+  "largest_prime": 383
+}
