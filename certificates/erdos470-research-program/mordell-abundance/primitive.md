@@ -26,3 +26,14 @@ From the directory of the companion release use the first positive and negative 
     python check_primitive.py
 
 The complete integral points are prior work of Bennett and Ghadermarzi. The literature scout brought these tables into the project. The director and Team Nonexistence developed and verified the primitive inversion. Independent external referee review has been requested for this research program.
+
+## Extension through ten thousand
+
+Both reduced parameters of a least odd weird number must in fact exceed **10,000**, at every positive excess. In the disjoint interval 1001≤|k|≤10000 the same proof covers a further 5,737 positive-coordinate entries with 5,691 distinct slopes in this band. The two teams of calculations independently accounted for each point and every candidate branch. Some slopes may occur in more than one band. The director used forced denominator blocks and explicit scaled proper-divisor omissions. Team Nonexistence used its distinct valuation and prime-power traversal. The director's stored omissions are rechecked individually by the reconciliation. [Outer-window receipt](outer-check.txt)
+
+To rebuild the director's outer census, copy the scripts to a fresh local working directory and run the first command below there. It appends resumable records to outer-director.jsonl, skipping slopes already present, and uses the same primary PDFs. The independent program reads their adjacent text files. The final command compares every slope and checks that neither traversal left a branch pending.
+
+    python outer_director.py
+    python audit_mordell_primitive_window.py 1000 10000 /tmp/erdos470-independent-10000.json
+    cmp /tmp/erdos470-independent-10000.json mordell-primitive-window-1001-10000.json
+    python check_outer.py

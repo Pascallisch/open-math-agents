@@ -1,0 +1,1 @@
+TOTAL {'slopes': 5691, 'open': 0, 'positive coordinate rows': 5737, 'nodes': 3116, 'max scaling divisor': 1893} residual []

@@ -1,0 +1,1 @@
+Outer window: 5737 positive-coordinate entries; 5691 distinct slopes; 335 stored scaled certificates; unresolved 0
