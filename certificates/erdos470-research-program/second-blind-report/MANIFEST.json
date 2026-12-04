@@ -1,0 +1,13 @@
+{
+  "session": "/root/independent_theorist_002",
+  "round": 2,
+  "frozen_at": "2026-12-04T17:36:36.099617+00:00",
+  "report": "REPORT-2026-12-04.md",
+  "sha256": {
+    "REPORT-2026-12-04.md": "6365efcb695a574e83aad4461b17ba5fcd637cb966e189e1f278be2b11eef5e6",
+    "certificates.json": "eacc83407708e5c9cb8bac105257367643c1c9d5a11039f7e07183e7298c7636",
+    "certify.py": "2026edbcb8cb3b7d488286387637910d2e3f821df25fdc1b91c7dccaa7e2b7a6",
+    "classify.py": "ce8c2f579ba0279bcd3b00d5bc9c812589825d295595a759a050d27585000129",
+    "explore.py": "42d3060861a2afd3622fda7ea900c5cdd1e52fd0461394d11f52a0fe71c4cd1e"
+  }
+}

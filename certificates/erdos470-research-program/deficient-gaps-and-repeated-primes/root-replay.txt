@@ -1,0 +1,1 @@
+roots modulo 17 [{11}, {14}] digits at cutoff U,N 8431 33722

@@ -1,0 +1,6 @@
+failure primes 17 19 23 29 31 37 41 43 47
+all primes above 47 to 293 pass; limiting p 59 ratio < 0.9967773314593373
+analytic bound for p>=293 5198802147/2799190736 1.8572518407334426 against 582/293
+conditional 11 13 maximum 1226/693 at 693 margin 160/693 required 1/7
+conditional 17 19 maximum 1399/765 at 765 margin 131/765 required 1/10
+all smaller prime pairs either satisfy the unconditioned or the conditioned margin

@@ -1,0 +1,1 @@
+rank counts {3: 8, 4: 576} greedy failures 58 in prior 47-smooth certificate 207

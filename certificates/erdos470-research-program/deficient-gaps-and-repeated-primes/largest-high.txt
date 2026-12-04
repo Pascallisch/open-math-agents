@@ -1,0 +1,2 @@
+{"exponent": 4, "counts": {"primes_low": 1058074, "output_residues_low": 0, "small_z": 0, "input_classes_high": 0, "reconstructions": 0}, "hits": 0}
+{"exponent": 3, "counts": {"primes_low": 2907841, "output_residues_low": 0, "small_z": 211611, "input_classes_high": 11292, "reconstructions": 0}, "hits": 0}

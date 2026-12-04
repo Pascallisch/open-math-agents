@@ -1,0 +1,2 @@
+3 small primes, small residues, outer classes, reconstructed possible sums 1880522 0 16825 0 zero witnesses
+4 small primes, small residues, outer classes, reconstructed possible sums 1058074 0 0 0 zero witnesses

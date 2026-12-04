@@ -1,0 +1,7 @@
+2 3581420 40039 29 6 0 zero prime completions
+3 3581420 47808 0 0 0 zero prime completions
+4 3581420 162191 0 0 0 zero prime completions
+5 3581420 0 0 0 0 zero prime completions
+6 3581420 135198 0 0 0 zero prime completions
+7 3581420 47808 0 0 0 zero prime completions
+8 3581420 25054 0 0 0 zero prime completions

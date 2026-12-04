@@ -1,0 +1,2 @@
+all primes 53 through 4093 pass; largest upper ratio at 59 is below 99675563 / 10^8
+pairs needing conditioned bound [(11, 13, 693, '160/693'), (17, 19, 765, '131/765')]

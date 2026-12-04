@@ -1,0 +1,3 @@
+prime 226960 maximizer (33705, 107) value 9613/4815
+proper power 26530 maximizer (178695, 361) value 39497/19855
+three times a prime power 56265 maximizer (33705, 321) value 7477/3745

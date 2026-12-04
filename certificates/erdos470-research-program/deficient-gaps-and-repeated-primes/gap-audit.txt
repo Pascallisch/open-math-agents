@@ -1,0 +1,1 @@
+bound 6000000 deficient odd bodies >1 2987729 prime-power denominators 8316804 mixed 13721366 strict mixed violations 0
