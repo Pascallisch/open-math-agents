@@ -169,3 +169,7 @@ Fix an odd n and any finite set of odd primes coprime to n. There is an effectiv
 ## Varying complementary prime sets
 
 The literature scout removed the bound on the number of additional prime factors for a bounded-denominator test, and obtained a necessary congruence using only two large specified prime powers. Both results allow arbitrarily many other primes under the respective hypotheses. [Proof and scope](../fixed-complementary-support/varying-primes.md)
+
+## Exact factor 675 and the canonical excess
+
+Every abundant 3³5²m with gcd(m,15)=1 and at most six distinct primes of m is semiperfect for every size and exponent. The director and Team Nonexistence reached the final deficiency exclusions independently. The scout checked the proper-divisor interval. The same checkpoint gives a canonical excess criterion at unrestricted rank and 36 verified semiperfect candidates from Team Existence. [Proofs and independent computations](../exact-675-and-canonical-excess/README.md)

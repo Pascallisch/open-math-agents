@@ -179,3 +179,7 @@ Team Existence proved that for fixed odd n and fresh odd prime q, only finitely 
 ## Finiteness on fixed complementary prime sets
 
 Fix an odd n and any finite set of odd primes coprime to n. There is an effective finite list of all possible exponent vectors of their product T for a weird N=hnT with σ(N)−2N=2h and gcd(h,T)=1. The integer h is unrestricted. Both teams, the director and the literature scout contributed. [Proof, seed checks and finite examples](fixed-complementary-support/README.md)
+
+## Exact factor 675 and the canonical excess
+
+Every abundant 3³5²m with gcd(m,15)=1 and at most six distinct primes of m is semiperfect for every size and exponent. The director and Team Nonexistence reached the final deficiency exclusions independently. The scout checked the proper-divisor interval. The same checkpoint gives a canonical excess criterion at unrestricted rank and 36 verified semiperfect candidates from Team Existence. [Proofs and independent computations](exact-675-and-canonical-excess/README.md)
