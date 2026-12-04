@@ -1,0 +1,9 @@
+a 5 digits 2 residue 3 modulus 9 coefficient factor 4
+a 7 digits 1 residue 1 modulus 3 coefficient factor 1
+a 11 digits 4 residue 27 modulus 81 coefficient factor 40
+a 13 digits 3 residue 10 modulus 27 coefficient factor 13
+a 19 digits 2 residue 4 modulus 9 coefficient factor 4
+a 25 digits 5 residue 91 modulus 243 coefficient factor 121
+a 31 digits 6 residue 352 modulus 729 coefficient factor 364
+a 43 digits 5 residue 109 modulus 243 coefficient factor 121
+a 67 digits 5 residue 229 modulus 243 coefficient factor 121

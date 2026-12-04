@@ -11,3 +11,5 @@ Nine fixed sets have explicit, directly computed least thresholds for unrestrict
 **A required repeated prime divisor.** In the positive-sign equation above, a solution with at most 57 distinct prime factors must be divisible by the square of a prime at most 2825. This extends the squarefree result to arbitrary exponents on every prime above the cutoff, with no bound on their sizes. Two enumerations agree on all 31,051 admissible lists of 56 singleton primes. [Argument and commands](mixed-rank.md)
 
 All three results restrict particular routes to a witness. The existence of an odd weird number remains open in this investigation. The independent referee has been asked to examine the arguments.
+
+With only the first nonunit coefficient fixed, the sufficient threshold is linear in the other two. Every multiple of 3 through the available upper endpoint is represented by just the 1 and 5 rows. [Linear bound and exact application to odd multiples of 15](linear-rays.md)

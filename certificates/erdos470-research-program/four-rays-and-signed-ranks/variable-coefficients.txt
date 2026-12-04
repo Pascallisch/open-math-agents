@@ -1,0 +1,12 @@
+a 5 b+c at most 1000 states 5 unsafe 3 h 7 all bands t >= 19 unresolved words at this band 524288
+a 5 b+c at most 1000000 states 5 unsafe 3 h 13 all bands t >= 36 unresolved words at this band 68719476736
+a 7 b+c at most 1000 states 9 unsafe 5 h 7 all bands t >= 20 unresolved words at this band 1572863
+a 7 b+c at most 1000000 states 9 unsafe 5 h 13 all bands t >= 37 unresolved words at this band 206158430207
+a 11 b+c at most 1000 states 29 unsafe 22 h 7 all bands t >= 24 unresolved words at this band 100614175
+a 11 b+c at most 1000000 states 29 unsafe 22 h 13 all bands t >= 40 unresolved words at this band 6597057183791
+a 13 b+c at most 1000 states 40 unsafe 31 h 7 all bands t >= 28 unresolved words at this band 8299130110
+a 13 b+c at most 1000000 states 40 unsafe 31 h 13 all bands t >= 45 unresolved words at this band 1760684619972606
+a 19 b+c at most 1000 states 77 unsafe 59 h 7 all bands t >= 27 unresolved words at this band 2586541998
+a 19 b+c at most 1000000 states 77 unsafe 59 h 13 all bands t >= 43 unresolved words at this band 175228980931262
+a 31 b+c at most 1000 states 420 unsafe 406 h 7 all bands t >= 34 unresolved words at this band 6603075280916
+a 31 b+c at most 1000000 states 420 unsafe 406 h 13 all bands t >= 52 unresolved words at this band 3009525269535267043
