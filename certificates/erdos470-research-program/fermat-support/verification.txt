@@ -1,0 +1,13 @@
+Small even shifts: 261 prime predecessors: 50
+Cube-eligible bases and admissible single 3-bearing bases: [3, 7] [5, 11, 23, 29, 47, 59, 101]
+finite product <= 1980555312532 / 10^12
+tail sum <= 76386320 / 10^12
+full bound <= 1980706611420 / 10^12
+Omitted input primes (3, 5) allowed small output primes (2, 3, 5, 17, 257, 65537) finite counts (976, 256, [3, 7]) index < 1963/1000
+Omitted input primes (3,) allowed small output primes (2, 3, 17, 257, 65537) finite counts (364, 100, []) index < 193/100
+If 3 is absent from N, four 3-bearing primes or a 3-adic valuation <=5 give index <1.94.
+
+Direct enumeration agrees for 261 small shifts, 50 primes and 2 cubes.
+The independent upper rational is below 198071/100000.
+Direct overlap through 99999 contains 37 abundant odd integers with only Fermat odd outputs.
+Sharpness control verified with 58 proper divisors summing to its positive excess.

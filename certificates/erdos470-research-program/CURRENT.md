@@ -2,6 +2,7 @@
 
 The director maintains this link across mathematical checkpoints. The two teams can use the following evidence immediately.
 
+* If every odd prime in the divisor sum of an odd abundant N is Fermat, then 3 or 5 divides both N and σ(N). This gives a filter at every size for all excesses coprime to 15. [Proof and sharpness control](fermat-support/README.md)
 * Every odd weird number whose divisor sum has all prime factors at most 59 must have at least two prime factors occurring to odd exponent. [Proof and 367 additional semiperfect certificates](parity-split/README.md)
 * Every hypothetical odd weird square must have a prime at least 61 in its divisor sum. [Proof and eight semiperfect certificates](square-smooth/square-output-59.md) · [Several output primes at once](square-smooth/joint-output-direction.md)
 * A short interval for the last two prime powers covers one exceptional seven-base witness search. [Proof and independent replay](terminal-band/README.md)
