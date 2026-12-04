@@ -23,3 +23,19 @@ Indeed I(h)<2, all factors lie below 3/2, and N≥2r/3. When J contains all m su
 ## Uniformity when the excess varies
 
 For k≥2 and r>2E the same lower bound holds with a constant depending only on k. In the proof the cofactor is still deficient since 2r/3>E. Moreover 2N+E≥r^k gives N≥r²/3 for odd r≥3, so E/N≤2/r with an absolute constant. The product estimate and the finite iteration now have constants depending only on k. This observation by the director permits E to vary with N throughout this range.
+
+## A bound at every excess for a least odd weird number
+
+Team Nonexistence observed that the argument also works for a primitive odd weird N at every positive excess, with a constant depending only on k. Here primitive means no proper divisor is weird. Every proper divisor must be deficient: a semiperfect divisor gives a semiperfect multiple, and an abundant divisor without a semiperfect representation is itself weird. In particular, for any full supplier P=p^a with cofactor h₀ we have σ(N)=pσ(N/p)+σ(h₀)<2N+σ(N)/σ(P). Hence
+
+    E/N < 2/(σ(P)−1) ≤ 2/(r−1).
+
+This directly controls the error E/N in the product comparison and ensures 2N+E≤3N. The cofactor left by all suppliers is deficient. Thus for every fixed k≥1 and every odd prime with r^k|σ(N), a primitive odd weird number satisfies N ≫_k r^(k+2^(−k)), uniformly over all E. Any least odd weird number would be primitive. The proof supplies a necessary condition on such a number irrespective of its excess.
+
+## An improvement when the positive excess is fixed
+
+The literature scout sharpened the last step of the saturation argument. For fixed E,k the lower bound is N ≫_(E,k) r^(k+1/(2^k−1)). Order the m≤k supplying prime bases q₁<⋯<q_m. If the preceding dichotomy yields r≪D before all m steps, then r≪B^(2^(m−1)). Otherwise q₁≪h and each subsequent base is O(D) at its predecessor. On the full set J, the relative error in replacing each prime-power index by its limiting value is O(1/(r q₁)), since every P_i≥2r/3. Consequently
+
+    1 ≤ D_J(A_J−2) ≪_k D_J/(r q₁) + O_k(E D_J/N).
+
+The last term is O_k(E q₁/r), since D_J/N=∏(q_i−1)/P_i and the first P_i≥2r/3. Either r≪_(E,k)q₁≪_(E,k)h, or we may absorb this term and obtain r≪_k D_J/q₁. The iteration after the first supplier gives D_J≪_(E,k)(h q₁)^(2^(m−1)). Dividing by q₁ and using q₁≪_(E,k)h yields r≪_(E,k)h^(2^m−1)≪_(E,k)B^(2^k−1). This also handles m=1. The two-supplier estimate remains stronger at k=2.
