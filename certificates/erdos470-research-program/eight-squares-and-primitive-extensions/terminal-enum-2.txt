@@ -1,0 +1,2 @@
+integer final 23 41
+intervals 3214 max prime bound 42753558 candidate primes 1889334 exact terminal tests 7248 hits 0

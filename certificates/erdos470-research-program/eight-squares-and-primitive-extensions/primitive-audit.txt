@@ -1,0 +1,2 @@
+endpoint 3673845 109 20104
+odd primitive abundant inputs 638 nonnegative endpoints 1 strict violations below largest prime 0

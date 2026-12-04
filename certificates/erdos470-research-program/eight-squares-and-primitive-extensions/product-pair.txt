@@ -1,0 +1,4 @@
+positive control 23 41 [(23, 41, 'small')]
+positive control 23 100003 [(23, 100003, 'large')]
+c 2 eight primes, prefixes 3214 largest penultimate 42753558 {'root classes': 23304} integer pairs 0
+c 6 eight primes, prefixes 11186 largest penultimate 189931971 {'root classes': 94680} integer pairs 0

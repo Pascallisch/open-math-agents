@@ -1,0 +1,17 @@
+positive seven-base control [(23, 41, 71, 101, 131, 173, 233)] terminal calls 7 cap 199
+exponent 2 exterior primes 0 hits [] terminal calls 0 max bound 0
+exponent 2 exterior primes 1 hits [] terminal calls 1 max bound 0
+exponent 2 exterior primes 2 hits [] terminal calls 1 max bound 23
+exponent 2 exterior primes 3 hits [] terminal calls 2 max bound 46
+exponent 2 exterior primes 4 hits [] terminal calls 4 max bound 106
+exponent 2 exterior primes 5 hits [] terminal calls 13 max bound 221
+exponent 2 exterior primes 6 hits [] terminal calls 129 max bound 1405
+exponent 2 exterior primes 7 hits [] terminal calls 4708 max bound 18410
+exponent 6 exterior primes 0 hits [] terminal calls 0 max bound 0
+exponent 6 exterior primes 1 hits [] terminal calls 1 max bound 0
+exponent 6 exterior primes 2 hits [] terminal calls 1 max bound 23
+exponent 6 exterior primes 3 hits [] terminal calls 3 max bound 47
+exponent 6 exterior primes 4 hits [] terminal calls 5 max bound 110
+exponent 6 exterior primes 5 hits [] terminal calls 16 max bound 240
+exponent 6 exterior primes 6 hits [] terminal calls 210 max bound 2977
+exponent 6 exterior primes 7 hits [] terminal calls 20881 max bound 131542
