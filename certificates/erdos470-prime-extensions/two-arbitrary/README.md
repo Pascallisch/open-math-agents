@@ -42,3 +42,5 @@ From a scratch checkout with the sibling directories in place, run
     lean -DwarningAsError=true TwoPrimePowers.lean
 
 The Python programs use the standard library. A surviving base requiring a primality certificate is saved before a mathematical witness is claimed. Lean 4.33.1 with Std checks the displayed algebra and first-prime bound. Codex conducted the two-power search for Pascal Wallisch.
+
+At the sharp 31-smooth, coprime deficient-index extremum H=146952546135759, two computations exclude all N=H pᵃqᵇ with distinct primes 47<p<q, a,b≥1 and σ(N)=2N+2. The first prime is at most 2387613. Run both `python -BI coprime_extremum.py first` and `python -BI coprime_extremum.py second` from this directory. [First result](next-pair-first.json) · [Independent result](next-pair-second.json).

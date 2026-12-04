@@ -6,6 +6,8 @@ Consider the seven-prime family
 
 **Any solution of σ(N)=2N+18 in this family is an odd weird number.** Its divisors at most 18 are 1, 3, 7, 9 and 13. None of the 32 subsets sums to 18. The proper divisors sum to N+18, so taking complements exchanges a representation of N with one of 18.
 
+**Completed December 4, 2026.** No member of the displayed seven-prime family has excess 18. The two independent searches completed all 48 disjoint outstanding exponent cases. A separate audit matched both raw reports for every case and reproduced the prime-prefix limits. In the one differing count, at b=9 and r=133087 the exact upper bound on p equals r, while the looser native bound retained the row. Since p>r, that row contributes no solution. The native program made 68383673429 exact prime trials, and the prime-first program made 3778503658 penultimate-prime visits. These are counts of different operations. [Paired receipts](all-48-receipts.json) · [Coverage checker](audit_finished_eighteen.py) · [Audit output](all-48-check.txt)
+
 After the preliminary exclusions below, every possible witness belongs to exactly one of 48 finite searches. They allow arbitrary prime sizes and both seed exponents are accounted for. The existence question remains open. [Exponent cases](remaining-plan.json) · [Recorded checks](results.txt)
 
 ## Necessary residues

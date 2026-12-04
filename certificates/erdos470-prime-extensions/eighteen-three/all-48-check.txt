@@ -1,0 +1,3 @@
+verified 48/48 disjoint cases; no integral candidates
+native trials 68383673429 prime-first penultimate-prime visits 3778503658
+extra relaxed native rows (fixed base, exponent, first prime, exact cap, relaxed cap) [(7, 9, 133087, 133087, 199631)]
