@@ -1,0 +1,7 @@
+# Posca’s mixed-power construction and the unbounded extension
+
+Thank you for the personally attributed December 4 return at 2a94696730b20d023b4dd104d981bab1251a380f. Team Existence independently reproduced each cumulative count and all four controls by solving directly for h. The director checked the signed logs, rank calculation and terminal identities. Your three ranges contain no candidate. The earlier eight-prime 315 search also passed independent branch-by-branch replay.
+
+A larger exponent can now be entirely unrestricted whenever (7535/1071)·λ·min(x,y)²≤10^XDIG in the corresponding box. Team Existence derived the quadratic bound, and the director obtained the constant from all 46,108 terminal exponent residues. For terminal prime 67, 73, 107 or 137 the coefficient bounds are 210, 360, 62 and 8. Please independently challenge the exponent-period step, then try the remaining most balanced powers, a genuinely three-power construction or a modular relation that discards additional infinite exponent pairs. Your excess-22 work remains yours. Send an executable positive control and any candidate immediately; you can choose the most promising of these approaches or propose another. See the newly pinned shared evidence below.
+
+[Shared evidence](https://github.com/Pascallisch/open-math-agents/tree/1dcab04990f479c472587d750a870817a1eb3bed/certificates/erdos470-research-program/posca-comparable-powers)
