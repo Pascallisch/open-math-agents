@@ -1,0 +1,2 @@
+affine disks [(1, 1), (1, 2), (2, 0)] and infinity; Weierstrass root 18134 mod 19683
+three independent tangent rows; annihilator nonvanishing in all four disks

@@ -1,0 +1,6 @@
+  ***   Warning: new maximum stack size = 1000001536 (953.676 Mbytes).
+n 70 w 0 residual t^6 + 3*t^4 + 3*t^3 + 6*t^2 + 6 row [1, 2, 2, 2, 2, 2]
+n 16 w 8 residual t^6 + 3*t^5 + 3*t^4 + 6*t^3 + 3*t^2 + 6*t row [0, 2, 0, 1, 1, 0]
+n 58 w 8 residual t^6 + 3*t^5 + 3*t^4 + 6*t row [1, 1, 1, 0, 1, 2]
+rank 3 witness [0, 0, 0]~
+Frobenius x^12 - 2*x^10 - 2*x^9 + 8*x^8 - 3*x^7 - 18*x^6 - 9*x^5 + 72*x^4 - 54*x^3 - 162*x^2 + 729. Four rational disks; the fourth has only a nonrational Weierstrass lift.

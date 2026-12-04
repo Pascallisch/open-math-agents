@@ -1,0 +1,14 @@
+default(parisizemax,1000000000);
+F=2^13*subst(sum(k=0,13,x^k)-2*x,x,x/2);
+ck(b,s)=if(!b,error(s));
+reducepair(U,V)={my(u=U,v=V,n);while(poldegree(u)>6,n=(F-v^2)/u;ck(type(n)=="t_POL","bad reduction");u=n/pollead(n);v=(-v)%u);ck((F-v^2)%u==0,"invalid divisor");[u,v]};
+twice(C)={my(u=C[1],v=C[2],e=(F-v^2)/u);reducepair(u^2,v+u*lift(Mod(e,u)/Mod(2*v,u)))};
+pl(C,D)={my(u=C[1],v=C[2],w=D[1],t=D[2]);ck(poldegree(gcd(u,w))==0,"overlap");reducepair(u*w,v+u*lift(Mod(t-v,w)/Mod(u,w)))};
+P=[x+2,128];Q=[2^6*subst(polcyclo(14),x,x/2),8*x^4];C=[x^4+4*x^2+8*x+16,16*x^3-64*x];
+pow2(C,e)={my(V=C);for(i=1,e,V=twice(V));V;};
+P2=pow2(P,1);P4=pow2(P,2);P8=pow2(P,3);P16=pow2(P,4);P64=pow2(P,6);
+D1=pl(pl(P64,P8),P4);D2=pl(pl(pl(P16,P4),P2),pow2(Q,3));D3=pl(P64,pow2(C,3));
+t='t;ss=128*sqrt(subst(F,x,t-2)/16384+O(t^7));
+row(V)={my(U=subst(V[1],x,t-2),W=subst(V[2],x,t-2),s=vector(6,j,(-1)^j*polcoef(U,6-j)),z);ck(lift(Mod(1,3)*U)==t^6 && lift(Mod(polcoef(W,0),3))==2,"residue");
+ z=vector(6,i,sum(j=1,6,polcoef((t-2)^(i-1)/(2*ss),j-1)*(-1)^(j-1)*s[j]));print(lift(Mod(1,9)*U)," ",lift(Mod(1,3)*(z/3)));lift(Mod(1,3)*(z/3))};
+ck(row(D1)==[1,2,2,2,2,2],"70P");ck(row(D2)==[0,2,0,1,1,0],"16P+8Q");ck(row(D3)==[1,1,1,0,1,2],"58P+8C");

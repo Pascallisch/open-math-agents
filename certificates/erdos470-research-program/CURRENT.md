@@ -1,5 +1,7 @@
 # Current verified results
 
+Every primitive odd weird N must have relative excess bounded by a constant times (log log N/log N)². The power improves to four for odd excess or excess divisible by four. A separate genus-six rational-point computation eliminates dominant thirteenth powers at excess two. [Global theorem](primitive-relative-excess/README.md) · [Curve proof](dominant-thirteenth-power/README.md)
+
 An odd integer of excess two cannot have a dominant exact eleventh prime power. The scout determined all rational points on the associated genus-five curve, and both team leads and the director checked the result. The same release includes the general separability proof. [Proof and arithmetic certificates](dominant-eleventh-power/README.md)
 
 Every abundant 3³5²m with gcd(m,15)=1 and at most six distinct primes of m is semiperfect for every size and exponent. The director and Team Nonexistence reached the final deficiency exclusions independently. The scout checked the proper-divisor interval. The same checkpoint gives a canonical excess criterion at unrestricted rank and 36 verified semiperfect candidates from Team Existence. [Proofs and independent computations](exact-675-and-canonical-excess/README.md)

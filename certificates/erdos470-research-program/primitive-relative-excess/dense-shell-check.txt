@@ -1,0 +1,5 @@
+actual shell 500000 1000000 prime count 36960 spare 999983
+common gap 6 number of pairs 746 first span 4476 widened span 10183458
+prime interval 3567122233 24070543407 scaled seed total 27634723682346480 width 20503093119261216
+whole proper-divisor cutoff by construction 3567065159044272 theoretical 5Y³ 625000000000000000
+exact maximum-gap identities 7098
