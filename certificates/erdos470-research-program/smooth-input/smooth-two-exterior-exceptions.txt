@@ -1,0 +1,3 @@
+small-deficiency smooth cores 28
+ordered prime pair and exponent-tree counts {'prime pairs or successors': 15907, 'nodes': 18673}
+distinct explicit omitted-sum witnesses 15925
