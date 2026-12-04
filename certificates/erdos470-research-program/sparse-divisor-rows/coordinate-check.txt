@@ -1,0 +1,5 @@
+signed subsets, actual distinct coins 31 242
+mixed tensor options, actual coins 4 16
+complete residue systems 15
+prime-power exchange instances 5697
+saturated sorted-divisor chains 7290

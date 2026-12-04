@@ -1,0 +1,3 @@
+odd nonprimitive positive-abundance (N,p,e) control rows, k>=2, e<=1300: 19
+exactly matched direct sieve through 150000 : 15
+integer cutoff from the external published range: 130930734141595

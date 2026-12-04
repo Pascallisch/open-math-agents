@@ -39,3 +39,7 @@ Every primitive odd weird N must have relative excess bounded by a constant time
 ## Uniform primitive excess bound and reduced denominators
 
 For a smallest odd weird number the relative excess satisfies E/N ≤ C exp(−c(log N)^(1/4)) with absolute constants. The proof allows arbitrary primes, multiplicities and excess. A separate complete all-excess inverse census now forces reduced abundancy denominator at least 5003. [Uniform proof](../sparse-divisor-rows/quarter.md) · [Layer argument and independent checks](../sparse-divisor-rows/README.md) · [Denominator census](../primitive-denominators/README.md)
+
+## Mixed-coordinate divisor sums and small absolute excess
+
+A mixed-coordinate proof improves the primitive relative-excess bound to C exp(−c(log N/log log N)^(1/3)), with absolute constants. An independent divisor identity combined with Fang’s second verified range forces every odd weird N of excess at most 130930734141595 to be primitive. The complete reduced-denominator filter is now b≥20003. [Proof at all ranks](../sparse-divisor-rows/coordinates.md) · [Small absolute excess](../sparse-divisor-rows/absolute.md) · [Census](../primitive-denominators/README.md)

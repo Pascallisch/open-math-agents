@@ -6,7 +6,7 @@ Let σ(N) be the sum of all positive divisors of N and E=σ(N)−2N. A weird num
 
     0 < E/N ≤ Cₐ/(log N)^a.
 
-The [uniform proof](quarter.md) gives the stronger absolute estimate E/N≤C exp(−c(log N)^(1/4)).
+The [mixed-coordinate proof](coordinates.md) sharpens the estimate to E/N ≤ C exp(−c(log N/log log N)^(1/3)). For absolute excess at most 130930734141595, every odd weird candidate is primitive by the [predecessor argument and Fang search](absolute.md). The [earlier uniform proof](quarter.md) gives the stronger absolute estimate E/N≤C exp(−c(log N)^(1/4)).
 
 The constant depends on a. The quantifiers do not permit increasing a at a fixed N to force E=0. There is no bound on the number of primes, their sizes, their exponents, the excess, or the greatest common divisor of N and σ(N). In particular, the theorem leaves open the case of fixed small excess.
 
@@ -52,7 +52,7 @@ We have proved W≥T. All rows of this layer are now eligible, including the one
 
 ## 3. Consequences
 
-If pᵃ=X and V=N/X, the proper divisor N/p is deficient, so E=σ(V)+p(σ(N/p)−2N/p)<σ(V)<2N/X. This is Cohen’s component bound for primitive abundant numbers. The integer interval above therefore contains E whenever E≥g. Weirdness forces E<g≤Y^J≤(log N)^Oθ(1), using log N≥m log Y. [Cohen, Theorem 1(ii)](https://doi.org/10.1017/S1446788700019819)
+If pᵃ=X and V=N/X, the proper divisor N/p is deficient, so E=σ(V)+p(σ(N/p)−2N/p)<σ(V)<2N/X. This is Cohen’s component bound for primitive abundant numbers. The integer interval above therefore contains E whenever E≥g. Weirdness forces E<g≤Y^J≤(log N)^Oθ(1), using log N≥m log Y. [Cohen, Theorem 1(ii) and the strict deletion criterion in Remark 1](https://doi.org/10.1017/S1446788700019819)
 
 If there is no such shell above the cutoff, the bases in the small shells number at most 2(log P)^D plus a fixed constant accounting for small Y. All other shells together contain Oθ(∑_{2^k≤P}2^(kθ))=Oθ(P^θ) bases. Thus log N≤ω(N)log X≪θP^θ log X. Cohen’s estimate gives the exponential bound stated above. The dense alternative also satisfies it, after decreasing cθ and adjusting Cθ. Finally P≤X implies log N≪θX^θ log X in the sparse alternative. Given a>0 take θ<1/a. If X≤(log N)^a then the preceding inequality fails for large N, so E/N<2/(log N)^a. The dense alternative is smaller still. Increasing Cₐ handles the finitely many small N.
 
