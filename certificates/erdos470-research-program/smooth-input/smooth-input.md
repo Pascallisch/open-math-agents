@@ -49,3 +49,16 @@ The previous interval has width plus one at least \(19H/32\), by monotonicity of
 then the four translates by \(0,z,H,H+z\) join into \([C,\sigma(H)+z-C]\) in the proper sums of every \(Hq^e\), \(e\ge1\). In fact \(H\) and \(z\) are distinct fresh coins, with \(z<H\), and both adjacent spacings \(z,H-z\) are at most the width plus one. At the first abundant exponent \(e\), one has \(0<E(Hq^e)=qE(Hq^{e-1})+\sigma(H)\le\sigma(H)\). The endpoint equality is allowed when the previous multiple is perfect and already semiperfect. If every smaller positive attainable excess below \(C\) already has a representation, all abundant members of the ray and their multiples are semiperfect.
 
 In the second extremal box \(a,b\ge6\), the fixed block \(M\) is unitary and \(\gcd(M,\sigma(M))=455\), so every positive excess is at least 455. The lower corner \(H_0=M17^619^6\) has \((2H_0-\sigma(H_0))/H_0<13/10^9\), which bounds the normalized deficiency above throughout. Every admissible exterior prime \(q>31\) satisfies \(q<2/(2-v)<346307281\). Multiply prime factors of \(H\), retaining multiplicity, up to the first product \(m\ge2q\). This product exists since \(H\ge H_0>2q\) and is less than \(62q\). Thus \(H/62<z\le H/2\), and both displayed bridge inequalities hold. This excludes **every** odd weird extension on the entire box. The first extremal fixed core obeys the same argument with \(C=16\), \(\gcd(h,\sigma(h))=134995\), and \(q<471074538\). Since the third limiting index is \(3135367048405326359520/1567683530496858775429\), these first two exclusions give \(q\le249068130\) for every odd weird number with exactly one exterior prime.
+
+## Full extension through input prime 47
+
+Every odd abundant integer whose prime divisors are at most 47 is a sum of distinct proper divisors. Exactly 91438 divisibility-minimal abundant integers occur on this alphabet. The binary upper- and lower-index tree described above visited 379663 boxes. Of 91768 nondeficient lower corners, 61284 yield a represented ancestor above \(10^{21}\). All 98064 upper-index terminal boxes are nonabundant. The largest omission has 260 terms. A separate pass over the compressed table verifies the full prime factorization, positive excess, distinctness and properness of every omitted divisor, its exact sum, and deficiency after deleting each individual input prime for every root. The independent director tree tests coverage from the saved table.
+
+```sh
+python smooth-input-fast.py 47 /tmp/roots-47.txt
+gzip -n -9 -c /tmp/roots-47.txt > /tmp/roots-47.txt.gz
+cmp /tmp/roots-47.txt.gz smooth-input-47-certificates.txt.gz
+python smooth-input-cover.py 47 smooth-input-47-certificates.txt.gz --only-witnesses
+```
+
+The uncompressed table has 20682614 bytes and SHA-256 `52a877517007bcb940cb30ffb7207690d78f1af72003aecb898762bb525f704f`. The compressed table has 8610082 bytes and SHA-256 `6f54aa136763e72832e2b8621d393b2e3b7e3bd061c7f652a0c08eb0a86f2b8b`. [All 91438 certificates](smooth-input-47-certificates.txt.gz) · [Tree counts and largest root](smooth-input-47.txt) · [Independent witness replay](smooth-input-cover-47-witnesses.txt)

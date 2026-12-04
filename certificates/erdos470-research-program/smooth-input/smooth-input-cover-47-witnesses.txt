@@ -1,0 +1,2 @@
+distinct primitive abundant integers and verified omission witnesses 91438
+witness table uncompressed SHA256 52a877517007bcb940cb30ffb7207690d78f1af72003aecb898762bb525f704f

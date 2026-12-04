@@ -1,0 +1,6 @@
+largest permitted input prime 47 actual alphabet [3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47]
+stats {'nodes': 379663, 'nonabundant upper': 98064, 'witnesses': 91768, 'witnesses above 10^21': 61284}
+largest represented ancestor 279601253202925221130393334859738619296854208102496400986198570178400396728515625 largest witness length 260
+SHA256 of all represented ancestors and exact omission lists in tree order 38db5742d69a7cd3570ef1d7422d9e5f265cd16d30f9a4f864ca3a9cd2e8b31a
+distinct minimal abundant divisors 91438
+uncovered 0 []
