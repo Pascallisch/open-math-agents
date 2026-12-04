@@ -1,0 +1,3 @@
+Hard-range exact prime-residue/exponent configurations: 7432
+Selected subsets of actual odd abundant controls: 11280
+Exact lower envelope and coefficient controls at ranks 4 through 299.
