@@ -1,0 +1,11 @@
+Range 2<=h<=250, primes 2..23 coprime to h, verification window 0..8000.
+axes 1870
+certified_grids 913
+eventually_semiperfect 725
+never_semiperfect 188
+odd_certified 126
+odd_eventually_abundant 12
+positive_slope 91
+undecided_by_window 957
+zero_slope 822
+first examples indexed by (eventually semiperfect, positive hole slope): [((False, False), (21, 5)), ((False, True), (22, 7)), ((True, False), (2, 3)), ((True, True), (174, 23))]

@@ -1,0 +1,1 @@
+odd coefficient cases 6417 strict examples {'high not two': (39, 7, 16, [2, 30, 226, 1598]), 'numeric not grouped': (1197, 719, 2080, 537, 516766, 1497600)}

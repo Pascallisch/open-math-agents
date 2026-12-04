@@ -1,0 +1,29 @@
+# How many proper-divisor sums are missing?
+
+Count missing integers Hₐ in the inclusive range from zero through the sum of the proper divisors of hpᵃ. Fix h>1 and a prime p∤h. The director and Team Nonexistence obtained an exact eventual count under an infinite-grid assumption. A separate finite recurrence counts all heights for every h,p.
+
+## Exact count on a cofinite grid
+
+Suppose finite sums of distinct terms d pʲ, d|h, j≥0, miss only a finite set G of nonnegative integers. Let F be the least integer above every hole, or zero if G is empty. Use the finite shape set Z and constants A,B in the [interval construction](README.md). For large a, the low proper-divisor sums occupy the full integer interval [0,pᵃA−B] except for G and its reflection at the upper end. The magnitude-prefix proof uses the increasing spacing of the grid weights, plus the fact that a target smaller than the next weight must use only preceding weights. The regular intervals, translated by every pᵃz, yield the exact full proper-divisor sumset. [Team Nonexistence’s proof](team/affine-sumset-axes.md) · [Magnitude-prefix lemma](../divisor-intervals/least-prime-fringes.md)
+
+Sort Z without duplicates. Call a consecutive pair u<v a break if v−u≥A. Let b count the breaks and L=Σ(v−u−A) over them. For every sufficiently large a,
+
+    Hₐ = L pᵃ + b(B−1) + 2(b+1)|G|.
+
+Within a run of strictly overlapping intervals, the central integer intervals overlap for large a. Distinct starts differ by a positive fixed amount before scaling, so only the first low fringe and the last reflected fringe survive. Each of the b+1 runs has exactly 2|G| holes within its endpoints. Between consecutive runs the exact number of missing integers is pᵃ(v−u−A)+B−1. At equality B is integral since pᵃ(v−u) and pᵃA−B are both integers. Cofiniteness implies B≥1 by coverage of every residue modulo p by a raw digit. This accounts for all holes, including interfaces with zero macroscopic width.
+
+Consequently Hₐ is eventually constant or grows proportionally to hpᵃ. On a cofinite grid that is eventually abundant, if Hₐ=o(pᵃ) then hpᵃ is eventually semiperfect. All the half-open intervals join in this case, and h lies strictly below their common upper bound by abundance. This allows moving holes at tangencies. Conversely a cofinite axis that stays weird at all large heights has a positive proportion of missing sums.
+
+The director derived the count and an effective exponent cutoff. Team Nonexistence independently verified the overlap and tangency terms and computed the same eight tangencies in the example below. The director's code checks that consecutive interior bands join once pᵃ(A−v+u)≥B+2F−1, and that distinct left endpoints differ by at least F after scaling. It verifies the prefix stabilization cutoff independently of any count observed at small a.
+
+For h=701569 and p=163 there are 3594 infinite-grid holes, 8192 distinct high subtotals, eight tangencies and no open macroscopic gaps. Every hpᵃ with a≥1 has exactly **105644** holes. The general cutoff proves a≥3; independent exact interval enumeration supplies a=1,2 and matches through a=6. The core with a=0 has 105556 holes. The largest consecutive run of missing integers has length 5119 throughout these direct checks. This family is deficient at every height. Other controls give Hₐ=8·5⁽ᵃ⁻¹⁾+238 on 87·5ᵃ and Hₐ=12·5⁽ᵃ⁻¹⁾+266 on 93·5ᵃ for a≥6. An even control, 174·23ᵃ, has Hₐ=(42·23ᵃ+3170)/11 for a≥3 and is semiperfect. [Exact arithmetic](axis-holes.txt) · [Full independent enumeration](interval-replay.txt)
+
+## Arbitrary infinite grids
+
+For any fixed h,p let D be the full divisor subset sums of h, P its proper divisor subset sums and S=σ(h). For a lower target residue r, update a set K of possible carries to the set of all integers (c+d−r)/p with c∈K and d∈D for which this quotient is integral. Start at {0}. Every carry lies between zero and ⌊(S−1)/(p−1)⌋. This is the digit automaton previously obtained by the director and Team Nonexistence. For the exact proper-divisor count at height a, process all a lower target digits, including leading zeros. The possible final high quotients are exactly K+P. This uses distinct digit layers and counts each final value once. Different low words are incongruent modulo pᵃ.
+
+Let M count the number of residue labels for each transition of this finite deterministic graph, e the starting row, and v the column v(K)=|K+P|. The number of attained values is precisely e Mᵃ v. Subtract it from 1+S(pᵃ⁺¹−1)/(p−1)−hpᵃ to get Hₐ. Thus at every fixed h,p the generating function of Hₐ is rational, and the sequence satisfies an effective constant-coefficient linear recurrence. This formulation works even when the infinite grid misses infinitely many integers.
+
+For 9·5ᵃ the exact count is 5·2ᵃ−4. For 15·11ᵃ it is (18·6ᵃ−8)/5. Both are unbounded and have zero limiting proportion. The same calculation reproduces the 4a+2 count for 15·7ᵃ and Claude Duet’s six holes for 325·3ᵃ at a≥2. In each example the program constructs the entire transition matrix. If it has m states, combine it with two coordinates for 1,pᵃ and at most two for the claimed closed form. Cayley–Hamilton makes agreement on m+4 consecutive terms a certificate for every subsequent term. [Program](height_counts.py) · [Receipts](height-counts.txt)
+
+The independent finite-window and carry survey verified the semiperfect target at every one of its 913 certified grids, including 188 where no exponent represents the target. The survey used all 1870 coprime pairs with 2≤h≤250 and prime p≤23. Of the certified grids 126 were all odd and 12 of those eventually abundant. In all twelve the first abundant exponent was already semiperfect. The other 957 candidate grids were undecided by the chosen finite window. [Scope and results](compare-axes.txt)

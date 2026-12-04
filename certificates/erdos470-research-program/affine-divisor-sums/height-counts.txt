@@ -1,0 +1,4 @@
+9 5 DFA states 9 checked initial holes [1, 6, 16, 36, 76, 156, 316, 636, 1276]
+15 11 DFA states 7 checked initial holes [2, 20, 128, 776, 4664, 27992, 167960, 1007768, 6046616]
+15 7 DFA states 9 checked initial holes [2, 6, 10, 14, 18, 22, 26, 30, 34]
+325 3 DFA states 31 checked initial holes [78, 30, 6, 6, 6, 6, 6, 6, 6]

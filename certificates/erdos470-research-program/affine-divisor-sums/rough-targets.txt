@@ -1,0 +1,2 @@
+All odd 3<=h<=220000, odd fresh primes 3..301, h deficient and some hp^a abundant.
+{'saturating deficient pairs': 19792} first examples []

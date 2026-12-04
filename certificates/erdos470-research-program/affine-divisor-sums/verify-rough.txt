@@ -1,0 +1,1 @@
+independent marginal inequality: 19792 eligible core and prime pairs, 862922 proper upper shapes checked

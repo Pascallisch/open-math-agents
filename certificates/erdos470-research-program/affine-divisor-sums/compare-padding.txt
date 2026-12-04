@@ -1,0 +1,9 @@
+w, p, q, w abundant, w semiperfect, saturation abundant, distinct upper sums
+9 53 59 False False False 4
+15 97 101 False False False 8
+70 577 587 True False True 73
+836 6733 6737 True False True 827
+945 7681 7687 True True True 974
+1575 12899 12907 True True True 1648
+4030 32257 32261 True False True 4017
+5830 46663 46679 True False True 5809

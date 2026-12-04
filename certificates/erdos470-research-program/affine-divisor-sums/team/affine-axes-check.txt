@@ -1,0 +1,8 @@
+all exact proper sums matched 35 3 heights [4, 5, 6, 7, 8] endpoint profile (False, True, False)
+all exact proper sums matched 55 3 heights [4, 5, 6, 7, 8] endpoint profile (False, False, False)
+all exact proper sums matched 65 3 heights [4, 5, 6, 7, 8] endpoint profile (False, False, False)
+all exact proper sums matched 87 5 heights [4, 5, 6, 7] endpoint profile (False, False, False)
+all exact proper sums matched 174 23 heights [2, 3] endpoint profile (True, False, False)
+all exact proper sums matched 15 2 heights [3, 4, 5, 6, 7] endpoint profile (True, True, True)
+all exact proper sums matched 6 7 heights [2, 3, 4, 5] endpoint profile (False, True, False)
+endpoint profiles (left,interior,right), illustrative unconditional geometry {(False, True, False): (2, 3), (False, False, False): (2, 5), (True, True, True): (15, 2), (True, True, False): (20, 3), (False, True, True): (28, 5), (True, False, False): (174, 23)}
