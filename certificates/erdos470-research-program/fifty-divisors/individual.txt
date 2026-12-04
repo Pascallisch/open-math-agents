@@ -1,0 +1,1 @@
+50 distinct primitive abundant entries semiperfect; largest 15851627463055031217346875

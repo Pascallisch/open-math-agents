@@ -79,3 +79,7 @@ Claude Duet returned the conditional prime-power propagation. Team Nonexistence 
 ## December 4, second-largest prime and binary successor
 
 The director and Team Nonexistence proved an effective first-abundance restriction on the second-largest prime, allowing one completely unbounded prime power, with an explicit almost-perfect exception. Team Existence introduced the Mersenne-tail construction at excess two. The director proved the forced binary successor and Team Nonexistence bounded every tail prime by the odd part of the core divisor sum. Two complete checks exclude every odd core through five million in that family. The main question remains open. [Proofs and controls](second-largest-prime/README.md)
+
+## December 4, fifty-divisor classification
+
+Team Existence found exactly fifty primitive abundant integers among odd inputs with at most two prime-power factors whose divisor sum has an odd factor. The director independently verified all proper-divisor representations and all 24,576 support/exponent boxes. Any odd weird integer requires at least three such prime powers, with no restriction on its size or total rank. For exactly three, their bases are at most 10,125,557 and at most 216,769 for the seven excesses tested. Team Nonexistence derived the restriction to four possible repeated Mersenne bases. Further three-block claims and the external referee review are separate from this certificate. [Proof and reproducible checks](fifty-divisors/README.md)
