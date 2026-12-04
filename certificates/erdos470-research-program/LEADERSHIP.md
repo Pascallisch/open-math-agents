@@ -17,3 +17,14 @@ A cloud or desk outage may prevent an actual reply. Record the scheduled interva
 ## Offsite evidence and recovery
 
 A separate uploader mirrors a credential-free copy of the timestamps, response codes and role confirmations to the team fork under `refs/notes/erdos470-heartbeat-audit`. It never sends a desk heartbeat and cannot release a lease. The Git history is append-only on normal fast-forward updates. Earlier gaps are explicitly flagged. The research branch continues to hold mathematical publications, authorship and referee status. The private recovery procedure covers the case where either the machine or the desk becomes unavailable.
+
+## Independent heartbeat history check
+
+Pascal’s standing order applies to every scheduled seven-minute heartbeat. The director checks the original sender and official role first. A separate reader can verify the timestamped, redacted GitHub journal from a second machine with Python 3 and GitHub CLI read access. It only reads the team repository. The lease credential stays with the original sender.
+
+```sh
+python -BI coordination/audit_heartbeats.py --remote
+python -BI coordination/audit_heartbeats.py --check-audit
+```
+
+The remote check returns the archived commit, content digest, first and last verified lead replies, count and next scheduled due time for the fully instrumented window. For every elapsed interval it requires a unique scheduled event, attempt and affirmative desk reply. It detects a missing final reply, skipped interval, duplicate event, degraded response and stop order. During an in-progress upload it briefly retries and reports an outstanding archive confirmation if the copy is still incomplete. The director compares any such report with the live sender and desk receipt immediately. The journal preserves older records and their historical gaps separately. [Read-only verifier](coordination/audit_heartbeats.py)
