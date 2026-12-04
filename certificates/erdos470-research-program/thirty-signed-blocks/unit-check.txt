@@ -1,0 +1,1 @@
+full unit bits 62659789 62659765 local moduli 725 combined bits 29242

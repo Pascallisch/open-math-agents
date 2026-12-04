@@ -1,0 +1,7 @@
+largest allowed v = 100000; odd twin pairs = 1224; gcd(n,T)=1 = 1224
+odd A candidates = 4896; noncoprime = 6; inspected coprime A = 4890; exact hits = 0
+hits = []; sum of inspected A = 338418274716748246293016
+noncoprime [u,v,odd candidate number,gcd] = [[3, 5, 2, 3], [3, 5, 3, 5], [5, 7, 2, 5], [5, 7, 3, 7], [29, 31, 1, 31], [149, 151, 4, 149]]
+pairs with gcd(Phi3(u),Phi3(v))=7 = 231
+first [u,v,A,signed gap] = [3, 5, 523, -24180]; last = [99989, 99991, 667773383079960043253, -66483334289362488463264058231159187608220]
+smallest absolute gap, [u,v,odd candidate number,A,signed gap] = 24180 [3, 5, 1, 523, -24180]
