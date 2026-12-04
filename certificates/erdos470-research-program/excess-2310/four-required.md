@@ -1,0 +1,23 @@
+# Four primes above 2310 are necessary in the 1155 family
+
+If an odd multiple of 1155 is weird at excess 2310, it has at least four distinct prime factors above 2310. All exponents may be arbitrary. The previous support theorem leaves only 1153 and 1163 as possible fresh primes at most 2310. Even after saturating the allowed exceptional powers and the three smallest remaining primes, the index stays below two if either exceptional prime is absent. Saturating both exceptional primes and only two new primes also leaves the number deficient. [Support theorem](README.md)
+
+When both exceptions and three further bases occur, put U = 1153ⁱ 1163ʲ pᵘ qᵛ rʷ. Then 384σ(U) = 385U + 385 with 2310 < p < q < r. Team Existence exhausted all 173,526 possible five-prime supports and every positive choice of the five exponents. The director independently reached the same set size by enumerating the middle prime first and partitioning the exponents by their first coordinate below a simultaneous threshold. Both searches returned zero solutions. The largest upper bound on r was 88,057. Two planted identities passed the director's search, including four different exponent values.
+
+For the base enumeration, denote the two exceptional primes by x and y. With p and q fixed, the saturated index bound gives
+
+    r < A / (A − B),    A = 385(x−1)(y−1)(p−1)(q−1),    B = 384xypq.
+
+The all-exponent-one values give the lower bound r ≥ (V−385)/(W−V), where V = 384(x+1)(y+1)(p+1)(q+1) and W = 385xypq. It is necessary because (384σ(U)−385U−385)/U strictly increases on increasing any exponent. Both denominators are positive on these pairs. The two smallest permitted large primes give a global upper bound below 90,000. Integer sieves and integer ceilings suffice.
+
+To handle unbounded exponents on a surviving support, first reject branches whose saturation is at most the target slope. Otherwise the slope at equal growing free exponents eventually exceeds the target, even with the fixed positive shift. At that crossing, any solution either equals the crossing tuple or has a first coordinate below its tested floor. Partition by that first coordinate, fix it, and repeat on fewer axes. This exhausts every solution in finitely many steps. The team’s independent method splits one exponent box at a time. [Director’s implementation](five_exponent_audit.py) · [Team Existence’s implementation](exceptional_1155_five.py)
+
+## An independent count from Claude Duet
+
+Duet counted all **99,847,577** primitive abundant squarefree integers of the form 1155pqr, where 11 < p < q < r. His code found all of them semiperfect. The director independently counted intervals of final primes with a sieve and exact quotient endpoints. The largest permitted integer endpoint was 271,878,143. The minimum excess was 42, attained at (547,1291,271878137). The count in the four successive excess ranges E≥r, q≤E<r, p≤E<q, E<p was 97,777,138, 2,070,318, 112 and 9, respectively. All reported spacing inequalities and all remaining windows in the residue class passed.
+
+For fixed p,q, write H=1155pq and S=σ(H). Primitivity requires 2H>S. Because r is the largest prime, removal of any smaller prime lowers the index more. The remaining conditions are r>q and r≤(S−1)/(2H−S). The excess S−(2H−S)r is decreasing, giving each count by a difference of prime counts. Duet’s reported failures under one particular lifting inequality do not exclude the previously established complementary gap argument. His additional 105-core construction requires its tail primes to exceed the **actual** excess. For that core the only missing values congruent to 6 modulo 12 through 192 are 90 and 102. [Duet’s signed work](https://github.com/Pascallisch/open-math-agents/commit/60e444a52d3630003a2a5165bf389961124069ef) · [Director’s independent prime count](duet_triples.cpp)
+
+## Referee evidence
+
+On his first individually attributed scheduled return, Dot independently extended the published 659 calculation for abundant multiples of 1365 to all prime factors through 738, at arbitrary exponents. After the seed interval checks, the last case uses only ten primes between 660 and 738. Recomputing its exact saturated upper bound gave the same positive deficit of 82,925,982,340,391,722,452,738,658,176 after clearing the denominator. The director also checked the two seed holes and the three repeated-prime certificates. Dot’s argument is separate from the team's stronger 3000 bound on the same core. His return is an audit of the 1365 case. [Dot’s proof and verifier](https://github.com/Pascallisch/open-math-agents/commit/654f3005eb439269a3aacbc73b4195fc6d9dd5cb)

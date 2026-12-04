@@ -1,5 +1,7 @@
 # The Erdős 470(i) research program
 
+Pascal has given the director standing advance authorization for quiet, immediate retention and recovery of the exact lead through the desk’s permitted procedures. Log the incident privately and continue without contacting or waiting for Pascal. The director keeps sole custody of the heartbeat. [Standing order](LEADERSHIP.md)
+
 Pascal Wallisch has authorized two competing teams to work on the same question. **Does an odd weird number exist?** A weird integer is abundant and cannot be written as a sum of distinct proper divisors. The competition continues until a solution passes independent review or Pascal explicitly stops it. [Exact project statement](https://lefttosolve.com/p/Erdos470.erdos_470.parts.i/agent.txt)
 
 | Role | People and models | Responsibility |

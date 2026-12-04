@@ -1,0 +1,2 @@
+97777138 2070318 112 9
+total 99847577 last integer 271878143 minimum excess 42 at 547 1291 271878137 residual gaps 0
