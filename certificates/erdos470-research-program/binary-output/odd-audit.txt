@@ -1,0 +1,7 @@
+odd length prime 3 tested smooth values 7016 prime roots [3, 7, 11, 653]
+odd length prime 5 tested smooth values 108 prime roots [3]
+odd length prime 7 tested smooth values 115 prime roots []
+odd length prime 11 tested smooth values 206 prime roots []
+allowed exponents {3: 4, 7: 2, 11: 2, 653: 2} finite index 22024249/11513043 log tail 1331/312500
+total index upper bound 6882577812500/3582502077267 sharp abundant square 11025 sigma 22971
+odd-prime congruence controls for odd n through 120000 {'abundant': 245, 'nonzero congruences': 483, 'exact equalities': 1}

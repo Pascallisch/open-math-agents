@@ -2,6 +2,8 @@
 
 The director maintains this link across mathematical checkpoints. The two teams can use the following evidence immediately.
 
+* Fixing the excess and the residual factor of the divisor sum bounds the exponent of any remaining output prime. Two complete computations cover five excesses and all odd parts through 255. [Binary bound](binary-output/README.md) · [Five exhaustive searches](binary-output/computations.md) · [Odd-prime bound](binary-output/odd-prime.md)
+* Every odd abundant square has a prime at least 31 in its divisor sum. The bound is attained by 11025. [Proof and independent checks](binary-output/square-threshold.md)
 * For an odd number of excess two with a dominating repeated prime power, both the prime base and the odd square root of the cofactor exceed 100 million. [Joint proof and independent computations](cofactor-first/README.md)
 * Dominating exact prime powers and the independent cubic search through one hundred million. [Proofs and search](dominant-powers/README.md)
 * Team Existence’s shifted cofactor equations, unconditional weirdness certificates and rank filters. [Construction and independently reproduced bounds](dominant-powers/shifted-witness.md)

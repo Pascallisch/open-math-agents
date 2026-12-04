@@ -1,0 +1,5 @@
+excess and odd-part pairs 640 exponents covered 1743425
+odd integers in direct divisor-sum check 250000 maximum 500000
+E, S, j, N 6 27 14 442365 proper divisors omitted 1 5
+E, S, j, N 30 15 6 945 proper divisors omitted 3 27
+subset-sum controls: weird 70 and 836; semiperfect 12, 945 and 442365

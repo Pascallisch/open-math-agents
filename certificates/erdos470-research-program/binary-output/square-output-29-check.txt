@@ -1,0 +1,6 @@
+input cutoff 100000000000000 successor lengths [3, 5, 7, 9, 11]
+enumerated cyclotomic values {3: 7016, 5: 108, 7: 115, 11: 206}
+maximum allowable exponent by base {3: 4, 7: 2, 11: 2, 653: 2}
+finite index 22024249/11513043 < 1.9129824321858262
+tail log <= 1331/312500 complete index <= 1.9211650584025743
+sharp control N,sigma(N) 11025 22971
