@@ -1,0 +1,4 @@
+Frobenius x^8 + x^7 + x^6 + x^5 + 3*x^4 + 3*x^3 + 9*x^2 + 27*x + 81
+index 1 n 127 residual t^4 + 3*t^3 + 6*t + 3 log/3 mod3 [2, 0, 2, 1]
+index 2 n 67 residual t^4 + 3*t^3 + 3*t^2 + 6 log/3 mod3 [1, 2, 0, 2]
+C(Q): infinity and (-1, +/-1), (1, +/-2) in original parameters.

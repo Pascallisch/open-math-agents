@@ -1,0 +1,15 @@
+default(parisizemax,1000000000);
+F=2^9*subst(sum(k=0,9,x^k)-2*x,x,x/2);
+ck(b,s)=if(!b,error(s));
+reducepair(U,V)={my(u=U,v=V,n);while(poldegree(u)>4,n=(F-v^2)/u;ck(type(n)=="t_POL","bad reduction");u=n/pollead(n);v=(-v)%u);ck((F-v^2)%u==0,"invalid divisor");[u,v]};
+twice(C)={my(u=C[1],v=C[2],e=(F-v^2)/u);reducepair(u^2,v+u*lift(Mod(e,u)/Mod(2*v,u)))};
+pl(C,D)={my(u=C[1],v=C[2],w=D[1],t=D[2]);ck(poldegree(gcd(u,w))==0,"overlap");reducepair(u*w,v+u*lift(Mod(t-v,w)/Mod(u,w)))};
+P=[x+2,32];Q=[x-2,64]; B=vector(8);B[1]=P;for(j=2,8,B[j]=twice(B[j-1]));
+C=pl(pl(B[8],B[2]),P);
+D=pl(pl(pl(pl(B[7],B[3]),B[2]),P),Q);
+getlog(C)={my(u=subst(C[1],x,'t-2),s=vector(4,j,(-1)^j*polcoef(u,4-j)),v=subst(C[2],x,'t-2));
+ ck(lift(Mod(1,3)*u)=='t^4,"x residues");ck(lift(Mod(polcoef(v,0),3))==2,"y at P");
+ my(seriesP=32*sqrt(subst(F,x,'t-2)/1024+O('t^5)),J=vector(4,i,sum(j=1,4,polcoef(('t-2)^(i-1)/(2*seriesP),j-1)*(-1)^(j-1)*s[j])));
+ print("shifted Mumford ",lift(Mod(1,9)*u)," elementary sums ",lift(Mod(1,9)*s)," log/3 ",lift(Mod(1,3)*(J/3)));
+ lift(Mod(1,3)*(J/3));};
+v1=getlog(C);v2=getlog(D);ck(v1==[2,0,2,1] && v2==[1,2,0,2],"tangent comparison");

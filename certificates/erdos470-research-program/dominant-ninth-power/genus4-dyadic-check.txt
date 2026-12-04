@@ -1,0 +1,4 @@
+point ordinate squared (-2, -2, 1) [5654, 7718]
+point ordinate squared (-3, 3, 1, 1) [242, -386, 72]
+Minkowski <40, principal ideal norms 2,16,7,17,31; square residues modulo 8 92928
+four global, local pairs [(0, 0), (12, 1), (33, 5), (45, 4)]

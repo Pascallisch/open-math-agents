@@ -137,3 +137,7 @@ The independent theorist excluded squarefree exact excess two through 24 distinc
 ## Squarefree coprime divisor sums through 25 primes
 
 Every odd squarefree abundant integer with at most 25 distinct prime factors and coprime to its divisor sum is semiperfect, for arbitrary positive excess. Two separate programs verify the rank-25 step. [Proof and arithmetic](coprime-squarefree-25/README.md)
+
+## Ninth powers and squarefree construction seeds
+
+An odd number of excess two with an exact ninth power p⁹ has cofactor larger than p⁹. The scout, Team Nonexistence and the director checked the five rational points of the associated curve. Team Existence and the director also determined exactly which denominators pass the two product congruences for every squarefree seed length. [Ninth-power proof](dominant-ninth-power/README.md) · [Construction sieve](return-denominators/README.md)

@@ -1,0 +1,2 @@
+Rational blocks at 4, 5, 6, 7 and four 5-adic smooth rows verified.
+Direct finite-ring reachability agrees at 69 moduli and all lengths from 3 to 12.

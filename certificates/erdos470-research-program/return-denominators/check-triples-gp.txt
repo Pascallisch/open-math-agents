@@ -1,0 +1,1 @@
+rank bounds [0, 0] torsion 6 discriminant -28

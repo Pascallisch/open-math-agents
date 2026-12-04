@@ -1,0 +1,14 @@
+modulus 3 ordered triples 0
+modulus 5 ordered triples 0
+modulus 7 ordered triples 1
+modulus 11 ordered triples 6
+modulus 13 ordered triples 12
+modulus 17 ordered triples 6
+modulus 19 ordered triples 12
+modulus 23 ordered triples 18
+modulus 29 ordered triples 30
+modulus 31 ordered triples 30
+modulus 49 ordered triples 0
+modulus 121 ordered triples 66
+modulus 169 ordered triples 156
+primitive dual quartic residues mod 16 [7, 12, 15]

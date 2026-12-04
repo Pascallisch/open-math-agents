@@ -1,0 +1,4 @@
+point counts over degrees 1 to 4 [5, 11, 29, 91] Jacobian order 127
+abscissa -2 residual ascending [3, 6, 0, 3, 1] log/3 [2, 0, 2, 1]
+abscissa 2 residual ascending [0, 3, 0, 6, 1] log/3 [2, 2, 1, 1]
+annihilator [0, 2, 1, 1] nonvanishing at all five disks
