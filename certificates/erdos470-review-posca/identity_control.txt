@@ -1,0 +1,1 @@
+t-identities hold on 3000 random planted (U, A, B, C)

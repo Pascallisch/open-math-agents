@@ -1,0 +1,9 @@
+sigma lemma: failures among odd n<=300000 coprime to 6: 0; among 20000 random structured n: 0
+bases 137 t_min disagreements with wheel.json: []
+worst constant (README conditions): 7535/1071 7.035480859010271
+worst constant (+ v5(t)+v5(sigma y)=1): 7535/1071 7.035480859010271
+small bases (q, period, t_min, t_min with v5): [(67, 26400, 210, 210), (73, 400, 360, 360), (107, 160, 62, 490), (137, 1200, 8, 8)]
+largest constants after v5 sharpening: [(137, 8, '7535/1071'), (617, 8, '33935/4911'), (809, 8, '44495/6447'), (953, 8, '52415/7599'), (347, 10, '3817/689')]
+row PMAX=400 lam=10^0: hmin/lam > q^2 for every pair (so a, b >= 3)
+row PMAX=400 lam=10^20: hmin/lam > q^2 for every pair (so a, b >= 3)
+row PMAX=1000 lam=10^20: hmin/lam > q^2 for every pair (so a, b >= 3)
