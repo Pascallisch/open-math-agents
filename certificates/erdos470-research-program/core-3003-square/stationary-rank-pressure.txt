@@ -1,0 +1,5 @@
+Primes (9018009, 9114551): 6014 tested, 420 unexcluded
+Rank 409 {'reciprocal': 'entire rank excluded', 'saturation': 'entire rank excluded'}
+Rank 410 {'reciprocal': 223, 'saturation': 225}
+Rank 411 {'reciprocal': 69, 'saturation': 70}
+Rank 412 {'reciprocal': 0, 'saturation': 0}

@@ -1,0 +1,10 @@
+root-sieved inert aux primes 153841 plus 3; bound 9208009
+interval 9018010 9208009 primes 11850 eligible 826 first [9018413, 9018479, 9018791, 9018887, 9018929] digest baaa85b60d1b072da3f83217839a335333cbf4f3fd43ce31c6fd3f6dbbf8edc8
+rank 409 recip minimum exceptions 410 [(409, 9024403, '-7.1324314038238E-8', 383)]
+rank 409 index minimum exceptions 410 [(409, 9024403, '-7.2356110234449E-8', 383)]
+rank 410 recip minimum exceptions 223 [(222, 9062093, '-3.0533461460550E-10', 222), (223, 9061769, '1.8946111484472E-10', 223)]
+rank 410 index minimum exceptions 225 [(224, 9061673, '-3.4828954392167E-10', 224), (225, 9061571, '1.4065207449656E-10', 225)]
+rank 411 recip minimum exceptions 69 [(68, 9095729, '-1.3530924715003E-10', 68), (69, 9095579, '7.9857976736055E-10', 69)]
+rank 411 index minimum exceptions 70 [(69, 9095579, '-2.2994810623967E-10', 69), (70, 9095309, '7.0187517704055E-10', 70)]
+rank 412 recip minimum exceptions 0 [(0, 9112781, '3.8261613192763E-8', 0)]
+rank 412 index minimum exceptions 0 [(0, 9112781, '3.7234785298657E-8', 0)]

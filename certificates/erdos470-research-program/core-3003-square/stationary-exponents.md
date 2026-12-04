@@ -1,0 +1,15 @@
+# Exponent restrictions on the stationary auxiliary square
+
+Let V=3003²=9018009, a=22021 and D=a+1=22022. Suppose B>1 satisfies B−a(σ(B)−B)=1 and its least prime factor exceeds V. Write r for the number of distinct prime divisors of B. Then r≥410. At r=410 at least **225** prime powers in B have exponent e satisfying 3∤(e+1), hence e≥4. At r=411 at least **70** have this property. These statements apply to the [stationary construction](stationary-witness.md) and to the necessary stationary cofactor in the exactly-two-large-primes case. Other odd weird families and higher ranks are outside this bound.
+
+The auxiliary equation gives a square and the exact identity DB−aσ(B)=1. Thus each positive divisor t of σ(B) is coprime to DB and odd. Writing B=z² yields D z²≡1 (mod t). Consequently the Jacobi symbol (D/t) is +1. Whenever p^e exactly divides B and 3 divides e+1, the geometric series σ(p^e) is divisible by f(p)=p²+p+1. Any odd divisor t of f(p) with gcd(t,D)>1 or (D/t)=−1 therefore certifies that p cannot have this exponent. A composite t with this property suffices as well.
+
+Given a budget j on primes having exponents with 3∤(e+1), process increasing primes above V. Accept every base passing the necessary test, and accept bases failing it only until j have been used. The first r accepted values u₁,…,uᵣ minimize every ordered position. This follows by counting the eligible primes and at most j others in each initial interval. Primes beyond the end of the computation are automatically larger. The corresponding product bounds σ(B)/B strictly from above by ∏uᵢ/(uᵢ−1). Since all exponents are positive even integers, B≥B₀=(V+1)^(2r), and
+
+    σ(B)/B = (DB−1)/(aB) ≥ (DB₀−1)/(aB₀).
+
+The replay compares products of integers after clearing denominators. At r=410 the upper bound fails this necessary inequality even for j=224, and at r=411 it fails for j=69. At rank 409 the saturated product on the smallest unrestricted primes already falls below the threshold. For lower ranks one can use the same unrestricted 409-prime upper bound and the weaker lower bound at B≥V². The independent reciprocal calculation reports a 409-prime upper bound on Σ1/p below (V²−1)/(D V²−1), which suffices at every lower rank. At rank 412 the method gives no positive lower bound on j.
+
+The director computed actual Jacobi obstructions among divisors of the polynomial values. The literature scout independently sieved the roots of f modulo inert primes and used the saturated products, with a separate factorization cross-check. The root sieve is sufficient through H=9208009: after the overall Jacobi test, a remaining negative character among factors requires a second negative factor counted with multiplicity, so one is at most √f(p)<p+1≤H+1. The exceptional prime 3 is treated directly. The two approaches agree on the rank thresholds. This supplies a necessary condition for an exact solution; no positive candidate is asserted.
+
+[Director's replay](stationary_rank_pressure.py) · [Director's counts](stationary-rank-pressure.txt) · [Independent prime-root sieve](stationary_quota_scout.py) · [Sieve output](stationary-roots.txt)
