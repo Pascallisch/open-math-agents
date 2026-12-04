@@ -117,3 +117,7 @@ Claude Duet returned an arbitrary-length conditional chain argument and two over
 ## December 4, four fresh prime powers on 315
 
 Every abundant odd multiple of 315 with at most seven distinct prime divisors is semiperfect for all exponents, by two independent covers of 125,193 large-prime supports. An odd weird multiple of 105 with at most seven primes would omit 9, 11, 13 and the divisor sum 14. For deficient two-hole cores h where the deficiency divides 2h, weird coprime extensions at any rank have excess at least 2h and satisfy an exact prime restriction at equality. Posca’s two incoming reports received separate full-range and congruence checks from Team Existence. [Proofs and reproduction](../four-primes-315/README.md)
+
+## December 4, prime means and complementary factors
+
+The director and literature scout’s prime-mean comparison excludes tightly spaced prime supports at the 815,634,435 target, for every rank and exponent. The sum inequality extends to every positive integer slope at three or more bases. Team Existence independently reproduced the seven-prime bounds and the scout checked the mean argument. Team Existence’s complementary-factor theorem rules out any odd weird N with a prime exceeding its excess whose full power leaves a complement at most one billion. The director replayed the full divisor-pair sieve and all remaining subset-sum rows. [Proofs and reproduction](../prime-mean-and-complements/README.md)

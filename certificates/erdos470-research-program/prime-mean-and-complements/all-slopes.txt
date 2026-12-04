@@ -1,0 +1,3 @@
+Small (k,B) pairs checked: 1980 requiring sharper profiles: 14 sharper profiles verified: 224
+Minimum polynomial coefficients for the seven repeated-base profiles at k=3: 5, 17, 6, 29, 42, 78, 81
+Squarefree k=3 lower-grid surplus: 5B+2.

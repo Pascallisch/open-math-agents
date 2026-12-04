@@ -1,0 +1,8 @@
+width 32974 unrefined margin 2672867380285858802055748 refined bound < 1? True
+width 32975 unrefined margin 1000716789762770987040768 refined bound < 1? True
+width 32976 unrefined margin -671484508319774628224452 refined bound < 1? True
+width 32977 unrefined margin -2343736513961778043739936 refined bound < 1? True
+width 32978 unrefined margin -4016039227163239259505708 refined bound < 1? True
+width 32979 unrefined margin -5688392647924158275521792 refined bound < 1? True
+width 32980 unrefined margin -7360796776244535091788212 refined bound < 1? False
+All matched-mean cuts passed at k=7 to 14 over all termwise shift patterns.

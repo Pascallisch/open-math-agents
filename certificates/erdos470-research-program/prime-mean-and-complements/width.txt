@@ -1,0 +1,5 @@
+Mean reference at seven bases: 13322029077
+Mean step 1 all ranks, last certified width: 32975
+Mean step 1 seven primes, last certified width: 33317
+Mean step 2 all ranks, last certified width: 46634
+Mean step 2 seven primes, last certified width: 47117

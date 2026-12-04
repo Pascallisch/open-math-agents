@@ -1,0 +1,2 @@
+Prefixes, odd singleton choices, represented choices: 1541 19802189 19802183
+Remaining (complement, integer base, excess): [(21, 3, 2), (693, 9, 6), (2133, 3, 2), (19521, 3, 2), (176661, 3, 2), (129127041, 3, 2)]

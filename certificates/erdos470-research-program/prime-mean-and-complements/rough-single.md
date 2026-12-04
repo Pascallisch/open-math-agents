@@ -1,0 +1,20 @@
+# Every prime above the excess has a large complementary factor
+
+Team Existence, 2026-12-04. If N is odd weird, E=σ(N)−2N, and qᵃ exactly divides N with q prime and q>E, then h=N/qᵃ>10⁹. No bound is put on q, a, E or the other primes. In particular this applies to every prime-power complement at E=2. It includes the case of exactly one prime above the excess and also allows arbitrarily many additional primes above it. This is a local cofactor threshold. No larger global least-weird bound is asserted.
+
+Fix odd h>1 deficient, S=σ(h), d=2h−S and a fresh odd prime q. At a=1 the positive condition E=S−dq<q is exactly S/(d+1)<q<S/d. Parameterizing by E gives E≡S−d modulo 2d, (d+1)E≤S−d and E>0. For a canonical core one adds E≥P⁺(h). At a≥2 a positive lower exponent produces E_next=qE+S≥q, and S≥q in any viable nontrivial case. In detail the saturated condition is q<2h/d=S/d+1. In order for the first exponent not to have positive excess, q≥S/d. The endpoint q=S/d gives E₁=0 and E₂=S≥q. The only remaining candidate is q=floor(S/d)+1 with k=S mod d>0. Then Eₐ=(kqᵃ−S)/(q−1). Only its first positive value can be below q. When d=1 the k=0 case makes this branch empty. For a nondeficient h, a perfect h already gives semiperfection, and an abundant h gives E(hq)>q; h=1 or a lone prime power cannot be abundant.
+
+The finite checks used two independent sigma sieves and two independent approaches to missing sums. rough_single_finder.cpp segmented prime factorization emits E progressions, whereas check_rough_single_hyperbola.cpp directly adds each divisor and its complementary divisor to σ(h) and constructs the q interval. The two complete sets of rows agree. Both check all 497951337 deficient odd h>1 through 10⁹. There are no nonlinear integer cases and exactly 19802189 singleton parameters on 1541 cores, with largest odd integer q=271878143. The first implementation's rough_single_gaps.py folds disjoint subset-sum intervals only up to the largest relevant E. The second verifies the selected cores by direct divisor enumeration, builds one attained interval from a 65536-budget bitset seed, extends that interval using the remaining divisors, and checks the 24 remaining integer points directly. There are six missing sums in these integer parameters; none is a fresh prime terminal. The five (E,q)=(2,3) cores are 21,2133,19521,176661,129127041. The sole (E,q)=(6,9) core is 693. All six q divide their respective cores.
+
+With P⁺(h)≤E, there are only 1295 cores and 19801618 singleton parameters; every integer parameter is representable even before checking q for freshness or primality. The same two signed identities recover four synthetic nonlinear test cases with exact planted E. The actual nonrepresentation controls recover all six even primitive lower-gap inputs through one million, motivated by Posca's census. All factorization, source, and independent subset records are named below.
+
+    g++ -O3 -std=c++17 -Wall -Wextra rough_single_finder.cpp -o /tmp/erdos470-existence-rough-single
+    /tmp/erdos470-existence-rough-single 1000000000 0 > rough-single-all-1b.tsv 2> rough-single-all-1b.log
+    /tmp/erdos470-existence-rough-single 1000000000 > rough-single-1b.tsv 2> rough-single-1b.log
+    python rough_single_gaps.py rough-single-all-1b.tsv 0
+    python rough_single_gaps.py rough-single-1b.tsv
+    g++ -O3 -std=c++17 -Wall -Wextra check_rough_single_hyperbola.cpp -o /tmp/erdos470-existence-rough-check
+    /tmp/erdos470-existence-rough-check 1000000000 > check-rough-single-1b.tsv 2> check-rough-single-1b.log
+    python verify_rough_single.py
+
+Finite receipts are rough-single-all-1b-gaps.json and verify-rough-single-1b.json. The primary unrestricted interval stream has digest 5f637fe67bffa83dbf530a16f1c9e6e1348f0399aedbf0e24438f234c6e926c3. The 32-bit divisor-sum accumulator is safe since every odd h≤10⁹ has at most eight distinct prime bases and their largest possible saturated index, at bases through 23, is less than four. The two programs use 64 or 128 bits for excess computations.
