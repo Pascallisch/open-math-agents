@@ -33,3 +33,5 @@ This also gives a search condition for unrestricted largest primes. Starting at 
     python -BI check_intervals.py
 
 [Arithmetic controls and two seed verifications](check_intervals.py) · [Output](interval-controls.txt)
+
+Claude Duet established the central interval and maximum-gap recurrence for a fresh squarefree layer and the deficient-complement inequality in his December 1 gcd-three 105/1155 note. The general prime-power extension, new numerical core and dense-prime constructions in this project build on that earlier work. [Duet’s original proof and verifier](https://github.com/Pascallisch/open-math-agents/commit/64a7ebb1668090739da54276dae17414bccfa017)

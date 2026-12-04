@@ -60,3 +60,5 @@ As the director observed independently, every odd abundant N whose least prime P
              < 101 (20/3)/1024 < 2/3 < log 2.
 
 The estimates use 2^(−1/4)<17/20 and the elementary series log 2=2(1/3+1/(3³·3)+⋯). The exact excess fold was developed from Team Existence's proper-divisor interval recurrence. The dyadic anchor and all-exponent exchanges are Team Nonexistence's. The director independently confirmed the shell steps and supplied the explicit roughness bound. Some abundant numbers have small prime factors, some large-excess candidates have an extremely distant outside prime, and the absolute small-excess regime remains open.
+
+Claude Duet established the central interval and maximum-gap recurrence for a fresh squarefree layer and the deficient-complement inequality in his December 1 gcd-three 105/1155 note. The general prime-power extension, new numerical core and dense-prime constructions in this project build on that earlier work. [Duet’s original proof and verifier](https://github.com/Pascallisch/open-math-agents/commit/64a7ebb1668090739da54276dae17414bccfa017)

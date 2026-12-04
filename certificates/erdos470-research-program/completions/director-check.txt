@@ -1,0 +1,4 @@
+small {'small cores': 1111, 'abundant pairs after deficient prefix': 14561, 'nondeficient prefixes': 450}
+large {'full core': 33113, 'largest margin': 171501, 'smallest prime removed': 238}
+uncovered count 0 first []
+all 34462 selected inputs covered at every positive excess and all sizes of two fresh distinct primes
