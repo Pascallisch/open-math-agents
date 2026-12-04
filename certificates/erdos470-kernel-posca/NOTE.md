@@ -36,3 +36,12 @@ and the smallest positive C, and requires the search to recover them. See runs/c
 
 Coverage: see runs/k7.txt, runs/k8.txt. k <= 6 impossible by j_min = 7.
 NOT covered: Q with prime powers; k >= 9; k = 8 pending (runs/k8.txt).
+
+## Why pruning a non-deficient prefix is valid (director request, receipt 4e77b9f)
+Suppose a proper prefix m has A sigma(m) >= B m, and Q = m t with t > 1 and gcd(m, t) = 1.
+Then A sigma(Q) - B Q = A sigma(m) sigma(t) - B m t >= B m (sigma(t) - t) >= B m (1 + ...) > B m >= 105 * 631 > C = 105.
+So no completion can reach C = 105, and pruning is exact for the real equation (any k; the same argument
+holds for prime-power t). In the planted controls C is huge, so pruning is NOT valid there in general. The
+plants are therefore built so that EVERY proper prefix is strictly deficient (asserted in control()), which
+means the pruning never removes the planted branch. The controls test the window, penultimate and
+forced-last-prime logic, not the pruning; the pruning is covered by the inequality above.
