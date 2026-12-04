@@ -2,6 +2,7 @@
 
 The director maintains this link across mathematical checkpoints. The two teams can use the following evidence immediately.
 
+* Every odd weird number whose divisor sum has all prime factors at most 59 must have at least two prime factors occurring to odd exponent. [Proof and 367 additional semiperfect certificates](parity-split/README.md)
 * Every hypothetical odd weird square must have a prime at least 61 in its divisor sum. [Proof and eight semiperfect certificates](square-smooth/square-output-59.md) · [Several output primes at once](square-smooth/joint-output-direction.md)
 * A short interval for the last two prime powers covers one exceptional seven-base witness search. [Proof and independent replay](terminal-band/README.md)
 * Fixing the excess and the residual factor of the divisor sum bounds the exponent of any remaining output prime. Two complete computations cover five excesses and all odd parts through 255. [Binary bound](binary-output/README.md) · [Five exhaustive searches](binary-output/computations.md) · [Odd-prime bound](binary-output/odd-prime.md)

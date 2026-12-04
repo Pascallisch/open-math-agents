@@ -1,0 +1,7 @@
+reciprocal sum lower bound 14224538813/20368444788813 smallest odd-exponent prime at most 60000000000
+log tail coefficients [453600, 11200, 1680, 216, 200, 376, 448] log tail bound 11693/2500000000000
+single odd prime-power choices 180 full coprime configurations 131200
+borderline or abundant with a certified divisor 32652
+original certificates 8 additional certificates 367
+largest unrepresented-by-these-divisors index 140866435164265787340/70433227567740348377 at 31061053357373493634257
+including every allowed large prime, index <= 18535057258456024650000000000000/9267529899777638999626952969881
