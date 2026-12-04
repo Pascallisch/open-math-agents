@@ -1,0 +1,921 @@
+{"b": 1, "j": 1, "points": [[108, 6, 18], [-72, 6, 12]], "status": "impossible denominator"}
+{"b": 1, "j": 2, "points": [[8, 2, 4], [512, 8, 32], [-4, 2, 2], [-256, 8, 16]], "status": "impossible denominator"}
+{"b": 1, "j": 3, "points": [[-600, 10, 20]], "status": "impossible denominator"}
+{"b": 1, "j": 4, "points": [[54, 3, 9], [-18, 3, 3]], "status": "impossible denominator"}
+{"b": 1, "j": 6, "points": [[3, 1, 2], [192, 4, 16], [-48, 4, 4]], "status": "impossible denominator"}
+{"b": 1, "j": 7, "points": [[28, 2, 6]], "status": "impossible denominator"}
+{"b": 1, "j": 8, "points": [[500, 5, 25], [-100, 5, 5]], "status": "impossible denominator"}
+{"b": 1, "j": 10, "points": [[-180, 6, 6]], "status": "impossible denominator"}
+{"b": 1, "j": 12, "points": [[-294, 7, 7]], "status": "impossible denominator"}
+{"b": 1, "j": 14, "points": [[56, 2, 8], [-7, 2, 1], [-448, 8, 8]], "status": "impossible denominator"}
+{"b": 1, "j": 16, "points": [[8, 1, 3], [512, 4, 24], [-648, 9, 9]], "status": "impossible denominator"}
+{"b": 1, "j": 18, "points": [[-900, 10, 10]], "status": "impossible denominator"}
+{"b": 1, "j": 22, "points": [[297, 3, 18]], "status": "impossible denominator"}
+{"b": 1, "j": 23, "points": [[92, 2, 10]], "status": "impossible denominator"}
+{"b": 1, "j": 25, "points": [[-200, 6, 4]], "status": "impossible denominator"}
+{"b": 1, "j": 30, "points": [[15, 1, 4], [960, 4, 32], [-60, 4, 2]], "status": "impossible denominator"}
+{"b": 1, "j": 34, "points": [[136, 2, 12]], "status": "impossible denominator"}
+{"b": 1, "j": 46, "points": [[-207, 6, 3]], "status": "impossible denominator"}
+{"b": 1, "j": 47, "points": [[188, 2, 14]], "status": "impossible denominator"}
+{"b": 1, "j": 48, "points": [[24, 1, 5]], "status": "impossible denominator"}
+{"b": 1, "j": 52, "points": [[702, 3, 27], [-26, 3, 1]], "status": "impossible denominator"}
+{"b": 1, "j": 62, "points": [[248, 2, 16], [-496, 8, 4]], "status": "impossible denominator"}
+{"b": 1, "j": 70, "points": [[35, 1, 6]], "status": "impossible denominator"}
+{"b": 1, "j": 78, "points": [[-975, 10, 5]], "status": "impossible denominator"}
+{"b": 1, "j": 79, "points": [[316, 2, 18]], "status": "impossible denominator"}
+{"b": 1, "j": 96, "points": [[48, 1, 7]], "status": "impossible denominator"}
+{"b": 1, "j": 98, "points": [[392, 2, 20]], "status": "impossible denominator"}
+{"b": 1, "j": 106, "points": [[-212, 6, 2]], "status": "impossible denominator"}
+{"b": 1, "j": 119, "points": [[476, 2, 22]], "status": "impossible denominator"}
+{"b": 1, "j": 123, "points": [[-984, 10, 4]], "status": "impossible denominator"}
+{"b": 1, "j": 126, "points": [[63, 1, 8], [-63, 4, 1]], "status": "impossible denominator"}
+{"b": 1, "j": 142, "points": [[568, 2, 24]], "status": "impossible denominator"}
+{"b": 1, "j": 160, "points": [[80, 1, 9], [-720, 9, 3]], "status": "impossible denominator"}
+{"b": 1, "j": 167, "points": [[668, 2, 26]], "status": "impossible denominator"}
+{"b": 1, "j": 194, "points": [[776, 2, 28]], "status": "impossible denominator"}
+{"b": 1, "j": 198, "points": [[99, 1, 10]], "status": "impossible denominator"}
+{"b": 1, "j": 223, "points": [[892, 2, 30]], "status": "impossible denominator"}
+{"b": 1, "j": 240, "points": [[120, 1, 11]], "status": "impossible denominator"}
+{"b": 1, "j": 248, "points": [[-124, 5, 1]], "status": "impossible denominator"}
+{"b": 1, "j": 254, "points": [[-508, 8, 2]], "status": "impossible denominator"}
+{"b": 1, "j": 286, "points": [[143, 1, 12]], "status": "impossible denominator"}
+{"b": 1, "j": 336, "points": [[168, 1, 13]], "status": "impossible denominator"}
+{"b": 1, "j": 390, "points": [[195, 1, 14]], "status": "impossible denominator"}
+{"b": 1, "j": 430, "points": [[-215, 6, 1]], "status": "impossible denominator"}
+{"b": 1, "j": 448, "points": [[224, 1, 15]], "status": "impossible denominator"}
+{"b": 1, "j": 498, "points": [[-996, 10, 2]], "status": "impossible denominator"}
+{"b": 1, "j": 510, "points": [[255, 1, 16]], "status": "impossible denominator"}
+{"b": 1, "j": 576, "points": [[288, 1, 17]], "status": "impossible denominator"}
+{"b": 1, "j": 646, "points": [[323, 1, 18]], "status": "impossible denominator"}
+{"b": 1, "j": 684, "points": [[-342, 7, 1]], "status": "impossible denominator"}
+{"b": 1, "j": 720, "points": [[360, 1, 19]], "status": "impossible denominator"}
+{"b": 1, "j": 798, "points": [[399, 1, 20]], "status": "impossible denominator"}
+{"b": 1, "j": 880, "points": [[440, 1, 21]], "status": "impossible denominator"}
+{"b": 1, "j": 966, "points": [[483, 1, 22]], "status": "impossible denominator"}
+{"b": 1, "j": 1022, "points": [[-511, 8, 1]], "status": "impossible denominator"}
+{"b": 1, "j": 1056, "points": [[528, 1, 23]], "status": "impossible denominator"}
+{"b": 1, "j": 1150, "points": [[575, 1, 24]], "status": "impossible denominator"}
+{"b": 1, "j": 1248, "points": [[624, 1, 25]], "status": "impossible denominator"}
+{"b": 1, "j": 1350, "points": [[675, 1, 26]], "status": "impossible denominator"}
+{"b": 1, "j": 1456, "points": [[728, 1, 27], [-728, 9, 1]], "status": "impossible denominator"}
+{"b": 1, "j": 1566, "points": [[783, 1, 28]], "status": "impossible denominator"}
+{"b": 1, "j": 1680, "points": [[840, 1, 29]], "status": "impossible denominator"}
+{"b": 1, "j": 1798, "points": [[899, 1, 30]], "status": "impossible denominator"}
+{"b": 1, "j": 1920, "points": [[960, 1, 31]], "status": "impossible denominator"}
+{"b": 1, "j": 1998, "points": [[-999, 10, 1]], "status": "impossible denominator"}
+{"b": 2, "j": 1, "points": [[-25, 5, 10]], "status": "impossible denominator"}
+{"b": 2, "j": 3, "points": [[-147, 7, 14]], "status": "impossible denominator"}
+{"b": 2, "j": 5, "points": [[80, 4, 12], [-405, 9, 18]], "status": "impossible denominator"}
+{"b": 2, "j": 7, "points": [[-847, 11, 22]], "status": "impossible denominator"}
+{"b": 2, "j": 21, "points": [[336, 4, 20]], "status": "impossible denominator"}
+{"b": 2, "j": 23, "points": [[-23, 3, 2]], "status": "impossible denominator"}
+{"b": 2, "j": 45, "points": [[720, 4, 28]], "status": "impossible denominator"}
+{"b": 2, "j": 77, "points": [[-693, 9, 6]], "status": "impossible denominator"}
+{"b": 2, "j": 121, "points": [[-121, 5, 2]], "status": "impossible denominator"}
+{"b": 2, "j": 339, "points": [[-339, 7, 2]], "status": "impossible denominator"}
+{"b": 2, "j": 725, "points": [[-725, 9, 2]], "status": "impossible denominator"}
+{"b": 3, "j": 2, "points": [[9, 3, 6], [576, 12, 48], [-432, 12, 36]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 3, "j": 10, "points": [[360, 6, 24], [-135, 6, 9]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 3, "j": 19, "points": [[684, 6, 30]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 3, "j": 26, "points": [[117, 3, 12]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 3, "j": 44, "points": [[198, 3, 15]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 3, "j": 92, "points": [[414, 3, 21]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 3, "j": 122, "points": [[549, 3, 24]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 3, "j": 194, "points": [[873, 3, 30]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 4, "j": 1, "points": [[1, 2, 3], [64, 8, 24], [729, 18, 81], [-648, 18, 72]], "status": "impossible denominator"}
+{"b": 4, "j": 17, "points": [[17, 2, 5]], "status": "impossible denominator"}
+{"b": 4, "j": 19, "points": [[513, 6, 27], [-152, 6, 8]], "status": "impossible denominator"}
+{"b": 4, "j": 41, "points": [[41, 2, 7]], "status": "impossible denominator"}
+{"b": 4, "j": 73, "points": [[73, 2, 9]], "status": "impossible denominator"}
+{"b": 4, "j": 113, "points": [[113, 2, 11]], "status": "impossible denominator"}
+{"b": 4, "j": 117, "points": [[-936, 10, 8]], "status": "impossible denominator"}
+{"b": 4, "j": 161, "points": [[161, 2, 13]], "status": "impossible denominator"}
+{"b": 4, "j": 217, "points": [[217, 2, 15]], "status": "impossible denominator"}
+{"b": 4, "j": 281, "points": [[281, 2, 17]], "status": "impossible denominator"}
+{"b": 4, "j": 353, "points": [[353, 2, 19]], "status": "impossible denominator"}
+{"b": 4, "j": 433, "points": [[433, 2, 21]], "status": "impossible denominator"}
+{"b": 4, "j": 521, "points": [[521, 2, 23]], "status": "impossible denominator"}
+{"b": 4, "j": 617, "points": [[617, 2, 25]], "status": "impossible denominator"}
+{"b": 4, "j": 721, "points": [[721, 2, 27]], "status": "impossible denominator"}
+{"b": 4, "j": 833, "points": [[833, 2, 29]], "status": "impossible denominator"}
+{"b": 4, "j": 953, "points": [[953, 2, 31]], "status": "impossible denominator"}
+{"b": 5, "j": 6, "points": [[600, 10, 40], [-375, 10, 25]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 5, "j": 8, "points": [[100, 5, 15]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 5, "j": 22, "points": [[275, 5, 20]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 5, "j": 62, "points": [[775, 5, 30]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 7, "j": 2, "points": [[392, 14, 56], [-343, 14, 49]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 7, "j": 4, "points": [[98, 7, 21]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 7, "j": 18, "points": [[441, 7, 28]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 7, "j": 36, "points": [[882, 7, 35]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 8, "j": 1, "points": [[-289, 17, 68]], "status": "impossible denominator"}
+{"b": 8, "j": 9, "points": [[36, 4, 10]], "status": "impossible denominator"}
+{"b": 8, "j": 11, "points": [[-11, 3, 4], [-704, 12, 32]], "status": "impossible denominator"}
+{"b": 8, "j": 33, "points": [[132, 4, 14]], "status": "impossible denominator"}
+{"b": 8, "j": 65, "points": [[260, 4, 18], [-585, 9, 12]], "status": "impossible denominator"}
+{"b": 8, "j": 105, "points": [[420, 4, 22]], "status": "impossible denominator"}
+{"b": 8, "j": 109, "points": [[-109, 5, 4]], "status": "impossible denominator"}
+{"b": 8, "j": 153, "points": [[612, 4, 26]], "status": "impossible denominator"}
+{"b": 8, "j": 209, "points": [[836, 4, 30]], "status": "impossible denominator"}
+{"b": 8, "j": 327, "points": [[-327, 7, 4]], "status": "impossible denominator"}
+{"b": 8, "j": 713, "points": [[-713, 9, 4]], "status": "impossible denominator"}
+{"b": 9, "j": 2, "points": [[-100, 10, 30]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 9, "j": 4, "points": [[-242, 11, 33]], "status": "all multiples certified", "b_omission": [1, 3]}
+{"b": 9, "j": 8, "points": [[-676, 13, 39]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 9, "j": 10, "points": [[-980, 14, 42]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 9, "j": 14, "points": [[567, 9, 36], [-28, 4, 6]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 9, "j": 46, "points": [[-368, 8, 12]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 9, "j": 62, "points": [[-775, 10, 15]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 9, "j": 107, "points": [[-856, 10, 12]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 9, "j": 110, "points": [[-55, 4, 3]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 9, "j": 232, "points": [[-116, 5, 3]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 9, "j": 238, "points": [[-476, 8, 6]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 9, "j": 482, "points": [[-964, 10, 6]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 9, "j": 668, "points": [[-334, 7, 3]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 9, "j": 1006, "points": [[-503, 8, 3]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 9, "j": 1982, "points": [[-991, 10, 3]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 10, "j": 7, "points": [[-875, 15, 50]], "status": "impossible denominator"}
+{"b": 11, "j": 10, "points": [[605, 11, 44]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 12, "j": 1, "points": [[9, 6, 15], [576, 24, 120]], "status": "impossible denominator"}
+{"b": 12, "j": 25, "points": [[225, 6, 21]], "status": "impossible denominator"}
+{"b": 12, "j": 97, "points": [[873, 6, 33]], "status": "impossible denominator"}
+{"b": 13, "j": 6, "points": [[507, 13, 52]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 15, "j": 2, "points": [[225, 15, 60]], "status": "exhausted", "nodes": 5, "remaining": 0, "leaves": [[4095, [91, 455]]]}
+{"b": 16, "j": 17, "points": [[272, 8, 28]], "status": "impossible denominator"}
+{"b": 16, "j": 49, "points": [[784, 8, 36]], "status": "impossible denominator"}
+{"b": 16, "j": 93, "points": [[-744, 10, 16]], "status": "impossible denominator"}
+{"b": 18, "j": 89, "points": [[-89, 5, 6]], "status": "impossible denominator"}
+{"b": 18, "j": 307, "points": [[-307, 7, 6]], "status": "impossible denominator"}
+{"b": 20, "j": 9, "points": [[225, 10, 35]], "status": "impossible denominator"}
+{"b": 24, "j": 1, "points": [[36, 12, 42]], "status": "impossible denominator"}
+{"b": 25, "j": 2, "points": [[-676, 26, 130]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 25, "j": 4, "points": [[-2, 3, 5], [-128, 12, 40]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 25, "j": 14, "points": [[-112, 8, 20]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 25, "j": 46, "points": [[-828, 12, 30]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 25, "j": 58, "points": [[-116, 6, 10]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 25, "j": 78, "points": [[-39, 4, 5]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 25, "j": 112, "points": [[-504, 9, 15]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 25, "j": 206, "points": [[-412, 8, 10]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 25, "j": 382, "points": [[-191, 6, 5]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 25, "j": 636, "points": [[-318, 7, 5]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 25, "j": 974, "points": [[-487, 8, 5]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 25, "j": 1408, "points": [[-704, 9, 5]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 2, "points": [[343, 21, 98]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 10, "points": [[40, 6, 16]], "status": "all multiples certified", "b_omission": [1, 9]}
+{"b": 27, "j": 44, "points": [[22, 3, 7]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 46, "points": [[184, 6, 20]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 67, "points": [[268, 6, 22]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 74, "points": [[37, 3, 8], [-999, 12, 27]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 115, "points": [[460, 6, 26]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 142, "points": [[568, 6, 28]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 146, "points": [[73, 3, 10]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 188, "points": [[94, 3, 11]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 202, "points": [[808, 6, 32]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 235, "points": [[940, 6, 34]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 284, "points": [[142, 3, 13]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 338, "points": [[169, 3, 14]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 458, "points": [[229, 3, 16]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 524, "points": [[262, 3, 17]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 668, "points": [[334, 3, 19]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 746, "points": [[373, 3, 20]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 914, "points": [[457, 3, 22]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 1004, "points": [[502, 3, 23]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 1196, "points": [[598, 3, 25]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 1298, "points": [[649, 3, 26]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 1514, "points": [[757, 3, 28]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 1628, "points": [[814, 3, 29]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 1868, "points": [[934, 3, 31]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27, "j": 1994, "points": [[997, 3, 32]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 32, "j": 11, "points": [[297, 12, 45]], "status": "impossible denominator"}
+{"b": 32, "j": 17, "points": [[17, 4, 9], [-153, 9, 24]], "status": "impossible denominator"}
+{"b": 32, "j": 57, "points": [[57, 4, 11]], "status": "impossible denominator"}
+{"b": 32, "j": 61, "points": [[-61, 5, 8]], "status": "impossible denominator"}
+{"b": 32, "j": 105, "points": [[105, 4, 13]], "status": "impossible denominator"}
+{"b": 32, "j": 161, "points": [[161, 4, 15]], "status": "impossible denominator"}
+{"b": 32, "j": 225, "points": [[225, 4, 17]], "status": "impossible denominator"}
+{"b": 32, "j": 279, "points": [[-279, 7, 8]], "status": "impossible denominator"}
+{"b": 32, "j": 297, "points": [[297, 4, 19]], "status": "impossible denominator"}
+{"b": 32, "j": 377, "points": [[377, 4, 21]], "status": "impossible denominator"}
+{"b": 32, "j": 465, "points": [[465, 4, 23]], "status": "impossible denominator"}
+{"b": 32, "j": 561, "points": [[561, 4, 25]], "status": "impossible denominator"}
+{"b": 32, "j": 665, "points": [[665, 4, 27], [-665, 9, 8]], "status": "impossible denominator"}
+{"b": 32, "j": 777, "points": [[777, 4, 29]], "status": "impossible denominator"}
+{"b": 32, "j": 897, "points": [[897, 4, 31]], "status": "impossible denominator"}
+{"b": 36, "j": 53, "points": [[-424, 10, 24]], "status": "impossible denominator"}
+{"b": 40, "j": 1, "points": [[100, 20, 90]], "status": "impossible denominator"}
+{"b": 49, "j": 10, "points": [[-20, 6, 14]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 49, "j": 27, "points": [[-216, 10, 28]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 49, "j": 30, "points": [[-15, 4, 7], [-960, 16, 56]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 49, "j": 64, "points": [[-288, 9, 21]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 49, "j": 118, "points": [[-944, 12, 28]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 49, "j": 152, "points": [[-76, 5, 7]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 49, "j": 158, "points": [[-316, 8, 14]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 49, "j": 334, "points": [[-167, 6, 7]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 49, "j": 402, "points": [[-804, 10, 14]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 49, "j": 926, "points": [[-463, 8, 7]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 49, "j": 1360, "points": [[-680, 9, 7]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 49, "j": 1902, "points": [[-951, 10, 7]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 50, "j": 243, "points": [[-243, 7, 10]], "status": "impossible denominator"}
+{"b": 50, "j": 629, "points": [[-629, 9, 10]], "status": "impossible denominator"}
+{"b": 54, "j": 13, "points": [[208, 12, 44]], "status": "impossible denominator"}
+{"b": 54, "j": 17, "points": [[-459, 15, 54]], "status": "impossible denominator"}
+{"b": 54, "j": 61, "points": [[976, 12, 52]], "status": "impossible denominator"}
+{"b": 60, "j": 1, "points": [[225, 30, 165]], "status": "impossible denominator"}
+{"b": 63, "j": 2, "points": [[-343, 28, 147]], "status": "exhausted", "nodes": 11, "remaining": 0, "leaves": [[945, [9, 21]]]}
+{"b": 64, "j": 41, "points": [[164, 8, 26]], "status": "impossible denominator"}
+{"b": 64, "j": 97, "points": [[388, 8, 30]], "status": "impossible denominator"}
+{"b": 64, "j": 161, "points": [[644, 8, 34]], "status": "impossible denominator"}
+{"b": 64, "j": 233, "points": [[932, 8, 38]], "status": "impossible denominator"}
+{"b": 72, "j": 199, "points": [[-199, 7, 12]], "status": "impossible denominator"}
+{"b": 81, "j": 7, "points": [[252, 18, 78]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 81, "j": 14, "points": [[-847, 22, 99]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 81, "j": 38, "points": [[171, 9, 30]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 81, "j": 80, "points": [[360, 9, 33]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 81, "j": 88, "points": [[-44, 5, 9]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 81, "j": 94, "points": [[-188, 8, 18]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 81, "j": 176, "points": [[792, 9, 39]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 81, "j": 338, "points": [[-676, 10, 18]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 81, "j": 524, "points": [[-262, 7, 9]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 81, "j": 862, "points": [[-431, 8, 9]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 81, "j": 1838, "points": [[-919, 10, 9]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 84, "j": 1, "points": [[441, 42, 273]], "status": "impossible denominator"}
+{"b": 96, "j": 97, "points": [[873, 12, 51]], "status": "impossible denominator"}
+{"b": 98, "j": 533, "points": [[-533, 9, 14]], "status": "impossible denominator"}
+{"b": 108, "j": 73, "points": [[73, 6, 17]], "status": "impossible denominator"}
+{"b": 108, "j": 145, "points": [[145, 6, 19]], "status": "impossible denominator"}
+{"b": 108, "j": 313, "points": [[313, 6, 23]], "status": "impossible denominator"}
+{"b": 108, "j": 409, "points": [[409, 6, 25]], "status": "impossible denominator"}
+{"b": 108, "j": 625, "points": [[625, 6, 29]], "status": "impossible denominator"}
+{"b": 108, "j": 745, "points": [[745, 6, 31]], "status": "impossible denominator"}
+{"b": 112, "j": 1, "points": [[784, 56, 420]], "status": "impossible denominator"}
+{"b": 121, "j": 1, "points": [[-648, 54, 396]], "status": "all multiples certified", "b_omission": [1]}
+{"b": 121, "j": 8, "points": [[-4, 5, 11], [-256, 20, 88]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 121, "j": 14, "points": [[-28, 8, 22]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 121, "j": 28, "points": [[-350, 15, 55]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 121, "j": 101, "points": [[-808, 14, 44]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 121, "j": 142, "points": [[-639, 12, 33]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 121, "j": 190, "points": [[-95, 6, 11]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 121, "j": 258, "points": [[-516, 10, 22]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 121, "j": 444, "points": [[-222, 7, 11]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 121, "j": 782, "points": [[-391, 8, 11]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 121, "j": 1216, "points": [[-608, 9, 11]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 121, "j": 1758, "points": [[-879, 10, 11]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 6, "points": [[24, 10, 32]], "status": "all multiples certified", "b_omission": [1, 5]}
+{"b": 125, "j": 38, "points": [[19, 5, 12]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 39, "points": [[156, 10, 34]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 44, "points": [[594, 15, 63]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 74, "points": [[296, 10, 36]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 88, "points": [[44, 5, 13]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 111, "points": [[444, 10, 38]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 142, "points": [[71, 5, 14]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 191, "points": [[764, 10, 42]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 234, "points": [[936, 10, 44]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 262, "points": [[131, 5, 16]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 328, "points": [[164, 5, 17]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 398, "points": [[199, 5, 18]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 472, "points": [[236, 5, 19]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 632, "points": [[316, 5, 21]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 718, "points": [[359, 5, 22]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 808, "points": [[404, 5, 23]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 902, "points": [[451, 5, 24]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 1102, "points": [[551, 5, 26]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 1208, "points": [[604, 5, 27]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 1318, "points": [[659, 5, 28]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 1432, "points": [[716, 5, 29]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 1672, "points": [[836, 5, 31]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 1798, "points": [[899, 5, 32]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125, "j": 1928, "points": [[964, 5, 33]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 128, "j": 33, "points": [[528, 16, 68]], "status": "impossible denominator"}
+{"b": 128, "j": 87, "points": [[-87, 7, 16]], "status": "impossible denominator"}
+{"b": 128, "j": 473, "points": [[-473, 9, 16]], "status": "impossible denominator"}
+{"b": 135, "j": 68, "points": [[850, 15, 65]], "status": "all multiples certified", "b_omission": [3, 5, 15, 45]}
+{"b": 144, "j": 55, "points": [[-440, 14, 48]], "status": "impossible denominator"}
+{"b": 162, "j": 19, "points": [[-19, 7, 18]], "status": "impossible denominator"}
+{"b": 169, "j": 5, "points": [[-40, 14, 52]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 169, "j": 40, "points": [[-980, 21, 91]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 169, "j": 46, "points": [[-207, 12, 39]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 169, "j": 94, "points": [[-47, 6, 13]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 169, "j": 162, "points": [[-324, 10, 26]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 169, "j": 348, "points": [[-174, 7, 13]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 169, "j": 686, "points": [[-343, 8, 13]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 169, "j": 1120, "points": [[-560, 9, 13]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 169, "j": 1662, "points": [[-831, 10, 13]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 200, "j": 329, "points": [[-329, 9, 20]], "status": "impossible denominator"}
+{"b": 200, "j": 931, "points": [[-931, 11, 20]], "status": "impossible denominator"}
+{"b": 216, "j": 97, "points": [[388, 12, 46]], "status": "impossible denominator"}
+{"b": 216, "j": 193, "points": [[772, 12, 50]], "status": "impossible denominator"}
+{"b": 225, "j": 62, "points": [[-496, 16, 60]], "status": "all multiples certified", "b_omission": [3, 5, 9, 45]}
+{"b": 225, "j": 236, "points": [[-118, 7, 15]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 225, "j": 574, "points": [[-287, 8, 15]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 242, "j": 245, "points": [[-245, 9, 22]], "status": "impossible denominator"}
+{"b": 243, "j": 14, "points": [[-756, 30, 162]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 250, "j": 29, "points": [[464, 20, 92]], "status": "impossible denominator"}
+{"b": 256, "j": 17, "points": [[17, 8, 23]], "status": "impossible denominator"}
+{"b": 256, "j": 113, "points": [[113, 8, 25]], "status": "impossible denominator"}
+{"b": 256, "j": 217, "points": [[217, 8, 27]], "status": "impossible denominator"}
+{"b": 256, "j": 329, "points": [[329, 8, 29]], "status": "impossible denominator"}
+{"b": 256, "j": 449, "points": [[449, 8, 31]], "status": "impossible denominator"}
+{"b": 256, "j": 577, "points": [[577, 8, 33]], "status": "impossible denominator"}
+{"b": 256, "j": 713, "points": [[713, 8, 35]], "status": "impossible denominator"}
+{"b": 256, "j": 857, "points": [[857, 8, 37]], "status": "impossible denominator"}
+{"b": 288, "j": 755, "points": [[-755, 11, 24]], "status": "impossible denominator"}
+{"b": 289, "j": 16, "points": [[-968, 33, 187]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 289, "j": 62, "points": [[-775, 20, 85]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 289, "j": 108, "points": [[-54, 7, 17]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 289, "j": 172, "points": [[-774, 15, 51]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 289, "j": 286, "points": [[-572, 12, 34]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 289, "j": 446, "points": [[-223, 8, 17]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 289, "j": 880, "points": [[-440, 9, 17]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 289, "j": 1422, "points": [[-711, 10, 17]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 338, "j": 53, "points": [[-53, 9, 26]], "status": "impossible denominator"}
+{"b": 338, "j": 655, "points": [[-655, 11, 26]], "status": "impossible denominator"}
+{"b": 343, "j": 36, "points": [[18, 7, 19]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 40, "points": [[540, 21, 99]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 43, "points": [[172, 14, 54]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 114, "points": [[57, 7, 20]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 155, "points": [[620, 14, 58]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 214, "points": [[856, 14, 60]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 282, "points": [[141, 7, 22]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 372, "points": [[186, 7, 23]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 466, "points": [[233, 7, 24]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 564, "points": [[282, 7, 25]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 666, "points": [[333, 7, 26]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 772, "points": [[386, 7, 27]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 996, "points": [[498, 7, 29]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 1114, "points": [[557, 7, 30]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 1236, "points": [[618, 7, 31]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 1362, "points": [[681, 7, 32]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 1492, "points": [[746, 7, 33]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 1626, "points": [[813, 7, 34]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 343, "j": 1906, "points": [[953, 7, 36]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 361, "j": 7, "points": [[-56, 18, 76]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 361, "j": 28, "points": [[-126, 15, 57]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 361, "j": 46, "points": [[-828, 24, 114]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 361, "j": 142, "points": [[-284, 12, 38]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 361, "j": 302, "points": [[-151, 8, 19]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 361, "j": 736, "points": [[-368, 9, 19]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 361, "j": 1278, "points": [[-639, 10, 19]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 361, "j": 1940, "points": [[-970, 11, 19]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 375, "j": 218, "points": [[981, 15, 66]], "status": "all multiples certified", "b_omission": [3, 15, 75, 125]}
+{"b": 392, "j": 547, "points": [[-547, 11, 28]], "status": "impossible denominator"}
+{"b": 441, "j": 118, "points": [[-944, 20, 84]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 441, "j": 142, "points": [[-71, 8, 21]], "status": "all multiples certified", "b_omission": [9, 21, 49, 63]}
+{"b": 441, "j": 1118, "points": [[-559, 10, 21]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 441, "j": 1780, "points": [[-890, 11, 21]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 450, "j": 431, "points": [[-431, 11, 30]], "status": "impossible denominator"}
+{"b": 480, "j": 1, "points": [[225, 60, 465]], "status": "impossible denominator"}
+{"b": 500, "j": 89, "points": [[89, 10, 33]], "status": "impossible denominator"}
+{"b": 500, "j": 369, "points": [[369, 10, 37]], "status": "impossible denominator"}
+{"b": 500, "j": 521, "points": [[521, 10, 39]], "status": "impossible denominator"}
+{"b": 500, "j": 681, "points": [[681, 10, 41]], "status": "impossible denominator"}
+{"b": 500, "j": 849, "points": [[849, 10, 43]], "status": "impossible denominator"}
+{"b": 507, "j": 10, "points": [[-135, 24, 117]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 512, "j": 5, "points": [[-45, 21, 96]], "status": "impossible denominator"}
+{"b": 512, "j": 65, "points": [[260, 16, 66]], "status": "impossible denominator"}
+{"b": 512, "j": 201, "points": [[804, 16, 70]], "status": "impossible denominator"}
+{"b": 512, "j": 307, "points": [[-307, 11, 32]], "status": "impossible denominator"}
+{"b": 529, "j": 314, "points": [[-628, 14, 46]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 529, "j": 400, "points": [[-200, 9, 23]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 529, "j": 942, "points": [[-471, 10, 23]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 529, "j": 1604, "points": [[-802, 11, 23]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 544, "j": 1, "points": [[289, 68, 561]], "status": "impossible denominator"}
+{"b": 578, "j": 175, "points": [[-175, 11, 34]], "status": "impossible denominator"}
+{"b": 625, "j": 46, "points": [[-207, 18, 75]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 625, "j": 81, "points": [[-648, 22, 100]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 625, "j": 122, "points": [[-244, 14, 50]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 625, "j": 208, "points": [[-104, 9, 25]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 625, "j": 1412, "points": [[-706, 11, 25]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 648, "j": 35, "points": [[-35, 11, 36]], "status": "impossible denominator"}
+{"b": 648, "j": 901, "points": [[-901, 13, 36]], "status": "impossible denominator"}
+{"b": 675, "j": 2, "points": [[625, 75, 650]], "status": "exhausted", "nodes": 6, "remaining": 0, "leaves": []}
+{"b": 722, "j": 753, "points": [[-753, 13, 38]], "status": "impossible denominator"}
+{"b": 729, "j": 110, "points": [[55, 9, 28]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 729, "j": 142, "points": [[568, 18, 80]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 729, "j": 223, "points": [[892, 18, 82]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 729, "j": 224, "points": [[112, 9, 29]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 729, "j": 464, "points": [[232, 9, 31]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 729, "j": 542, "points": [[-271, 10, 27]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 729, "j": 590, "points": [[295, 9, 32]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 729, "j": 854, "points": [[427, 9, 34]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 729, "j": 992, "points": [[496, 9, 35]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 729, "j": 1204, "points": [[-602, 11, 27]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 729, "j": 1280, "points": [[640, 9, 37]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 729, "j": 1430, "points": [[715, 9, 38]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 729, "j": 1742, "points": [[871, 9, 40]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 729, "j": 1904, "points": [[952, 9, 41]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 783, "j": 2, "points": [[841, 87, 812]], "status": "exhausted", "nodes": 12, "remaining": 0, "leaves": [[458055, [117, 1053]]]}
+{"b": 800, "j": 597, "points": [[-597, 13, 40]], "status": "impossible denominator"}
+{"b": 841, "j": 46, "points": [[-368, 24, 116]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 841, "j": 318, "points": [[-159, 10, 29]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 841, "j": 366, "points": [[-732, 16, 58]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 841, "j": 980, "points": [[-490, 11, 29]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 841, "j": 1774, "points": [[-887, 12, 29]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 864, "j": 121, "points": [[121, 12, 43]], "status": "impossible denominator"}
+{"b": 864, "j": 481, "points": [[481, 12, 47]], "status": "impossible denominator"}
+{"b": 864, "j": 673, "points": [[673, 12, 49]], "status": "impossible denominator"}
+{"b": 882, "j": 433, "points": [[-433, 13, 42]], "status": "impossible denominator"}
+{"b": 961, "j": 78, "points": [[-39, 10, 31]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 961, "j": 126, "points": [[-252, 16, 62]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 961, "j": 136, "points": [[-612, 21, 93]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 961, "j": 740, "points": [[-370, 11, 31]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 961, "j": 1534, "points": [[-767, 12, 31]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 968, "j": 261, "points": [[-261, 13, 44]], "status": "impossible denominator"}
+{"b": 1000, "j": 209, "points": [[836, 20, 94]], "status": "impossible denominator"}
+{"b": 1058, "j": 71, "points": [[-639, 27, 138]], "status": "impossible denominator"}
+{"b": 1058, "j": 81, "points": [[-81, 13, 46]], "status": "impossible denominator"}
+{"b": 1089, "j": 19, "points": [[-152, 26, 132]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1225, "j": 212, "points": [[-106, 11, 35]], "status": "all multiples certified", "b_omission": [5, 7, 25, 175]}
+{"b": 1225, "j": 466, "points": [[-932, 18, 70]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1225, "j": 1006, "points": [[-503, 12, 35]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1225, "j": 1944, "points": [[-972, 13, 35]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1323, "j": 16, "points": [[-216, 33, 189]], "status": "all multiples certified", "b_omission": [7, 9]}
+{"b": 1331, "j": 42, "points": [[168, 22, 104]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1331, "j": 76, "points": [[38, 11, 37]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1331, "j": 147, "points": [[588, 22, 106]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1331, "j": 226, "points": [[113, 11, 38]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1331, "j": 380, "points": [[190, 11, 39]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1331, "j": 538, "points": [[269, 11, 40]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1331, "j": 700, "points": [[350, 11, 41]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1331, "j": 866, "points": [[433, 11, 42]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1331, "j": 1036, "points": [[518, 11, 43]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1331, "j": 1388, "points": [[694, 11, 45]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1331, "j": 1570, "points": [[785, 11, 46]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1331, "j": 1756, "points": [[878, 11, 47]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1331, "j": 1946, "points": [[973, 11, 48]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1352, "j": 671, "points": [[-671, 15, 52]], "status": "impossible denominator"}
+{"b": 1369, "j": 6, "points": [[-48, 28, 148]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1369, "j": 12, "points": [[-726, 55, 407]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1369, "j": 178, "points": [[-356, 18, 74]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1369, "j": 718, "points": [[-359, 12, 37]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1369, "j": 1656, "points": [[-828, 13, 37]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1372, "j": 65, "points": [[65, 14, 53]], "status": "impossible denominator"}
+{"b": 1372, "j": 281, "points": [[281, 14, 55]], "status": "impossible denominator"}
+{"b": 1372, "j": 505, "points": [[505, 14, 57]], "status": "impossible denominator"}
+{"b": 1372, "j": 737, "points": [[737, 14, 59]], "status": "impossible denominator"}
+{"b": 1372, "j": 977, "points": [[977, 14, 61]], "status": "impossible denominator"}
+{"b": 1404, "j": 1, "points": [[169, 78, 689]], "status": "impossible denominator"}
+{"b": 1512, "j": 1, "points": [[196, 84, 770]], "status": "impossible denominator"}
+{"b": 1568, "j": 239, "points": [[-239, 15, 56]], "status": "impossible denominator"}
+{"b": 1681, "j": 13, "points": [[-104, 30, 164]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1681, "j": 68, "points": [[-850, 35, 205]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1681, "j": 94, "points": [[-47, 12, 41]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1681, "j": 1032, "points": [[-516, 13, 41]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1682, "j": 11, "points": [[-11, 15, 58], [-704, 60, 464]], "status": "impossible denominator"}
+{"b": 1728, "j": 25, "points": [[100, 24, 118]], "status": "impossible denominator"}
+{"b": 1849, "j": 302, "points": [[-604, 20, 86]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1849, "j": 696, "points": [[-348, 13, 43]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1849, "j": 1790, "points": [[-895, 14, 43]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2025, "j": 46, "points": [[-368, 32, 180]], "status": "all multiples certified", "b_omission": [1, 5, 15, 25]}
+{"b": 2025, "j": 344, "points": [[-172, 13, 45]], "status": "all multiples certified", "b_omission": [1, 3, 9, 15, 25, 75, 81, 135]}
+{"b": 2025, "j": 1438, "points": [[-719, 14, 45]], "status": "all multiples certified", "b_omission": [1, 5, 9, 25, 27, 75, 81, 135, 405, 675]}
+{"b": 2048, "j": 11, "points": [[297, 48, 333]], "status": "impossible denominator"}
+{"b": 2048, "j": 129, "points": [[129, 16, 65]], "status": "impossible denominator"}
+{"b": 2048, "j": 393, "points": [[393, 16, 67]], "status": "impossible denominator"}
+{"b": 2048, "j": 665, "points": [[665, 16, 69]], "status": "impossible denominator"}
+{"b": 2048, "j": 817, "points": [[-817, 17, 64]], "status": "impossible denominator"}
+{"b": 2048, "j": 945, "points": [[945, 16, 71]], "status": "impossible denominator"}
+{"b": 2178, "j": 557, "points": [[-557, 17, 66]], "status": "impossible denominator"}
+{"b": 2187, "j": 20, "points": [[-270, 39, 243]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2187, "j": 44, "points": [[198, 27, 141]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2197, "j": 16, "points": [[1000, 65, 525]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2197, "j": 24, "points": [[12, 13, 47], [768, 52, 376]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2197, "j": 95, "points": [[380, 26, 134]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2197, "j": 214, "points": [[107, 13, 48]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2197, "j": 230, "points": [[920, 26, 136]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2197, "j": 408, "points": [[204, 13, 49]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2197, "j": 606, "points": [[303, 13, 50]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2197, "j": 808, "points": [[404, 13, 51]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2197, "j": 1224, "points": [[612, 13, 53]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2197, "j": 1438, "points": [[719, 13, 54]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2197, "j": 1656, "points": [[828, 13, 55]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2197, "j": 1878, "points": [[939, 13, 56]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2209, "j": 1070, "points": [[-535, 14, 47]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2401, "j": 111, "points": [[-888, 34, 196]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2401, "j": 1948, "points": [[-974, 15, 49]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2450, "j": 13, "points": [[-13, 17, 70], [-832, 68, 560]], "status": "impossible denominator"}
+{"b": 2601, "j": 122, "points": [[-244, 22, 102]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2601, "j": 286, "points": [[-143, 14, 51]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2662, "j": 5, "points": [[80, 44, 292]], "status": "impossible denominator"}
+{"b": 2744, "j": 137, "points": [[548, 28, 150]], "status": "impossible denominator"}
+{"b": 2809, "j": 1132, "points": [[-566, 15, 53]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2916, "j": 97, "points": [[97, 18, 77]], "status": "impossible denominator"}
+{"b": 2916, "j": 409, "points": [[409, 18, 79]], "status": "impossible denominator"}
+{"b": 3042, "j": 775, "points": [[-775, 19, 78]], "status": "impossible denominator"}
+{"b": 3200, "j": 459, "points": [[-459, 19, 80]], "status": "impossible denominator"}
+{"b": 3249, "j": 2, "points": [[-676, 130, 1482]], "status": "exhausted", "nodes": 3, "remaining": 0, "leaves": []}
+{"b": 3249, "j": 1694, "points": [[-847, 16, 57]], "status": "all multiples certified", "b_omission": [3, 19, 57, 171, 361, 1083]}
+{"b": 3362, "j": 135, "points": [[-135, 19, 82]], "status": "impossible denominator"}
+{"b": 3375, "j": 139, "points": [[556, 30, 166]], "status": "all multiples certified", "b_omission": [3, 9, 25, 27, 75]}
+{"b": 3375, "j": 212, "points": [[106, 15, 59]], "status": "all multiples certified", "b_omission": [3, 5, 9, 25, 45, 125]}
+{"b": 3375, "j": 692, "points": [[346, 15, 61]], "status": "all multiples certified", "b_omission": [5, 15, 25, 27, 45, 75, 125, 375]}
+{"b": 3375, "j": 938, "points": [[469, 15, 62]], "status": "all multiples certified", "b_omission": [1, 3, 5, 9, 15, 45, 125, 135, 225, 375]}
+{"b": 3375, "j": 1442, "points": [[721, 15, 64]], "status": "all multiples certified", "b_omission": [3, 5, 9, 15, 25, 75, 125, 135, 375, 675]}
+{"b": 3481, "j": 1230, "points": [[-615, 16, 59]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 3721, "j": 750, "points": [[-375, 16, 61]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 3969, "j": 62, "points": [[-496, 40, 252]], "status": "all multiples certified", "b_omission": [1, 3, 9, 49]}
+{"b": 3969, "j": 254, "points": [[-127, 16, 63]], "status": "all multiples certified", "b_omission": [1, 3, 9, 21, 27, 49, 63, 81]}
+{"b": 3969, "j": 1888, "points": [[-944, 17, 63]], "status": "all multiples certified", "b_omission": [9, 27, 49, 63, 81, 147, 189, 1323]}
+{"b": 3993, "j": 206, "points": [[927, 33, 192]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 4000, "j": 281, "points": [[281, 20, 91]], "status": "impossible denominator"}
+{"b": 4000, "j": 649, "points": [[649, 20, 93]], "status": "impossible denominator"}
+{"b": 4096, "j": 89, "points": [[356, 32, 182]], "status": "impossible denominator"}
+{"b": 4225, "j": 1376, "points": [[-688, 17, 65]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 4232, "j": 797, "points": [[-797, 21, 92]], "status": "impossible denominator"}
+{"b": 4418, "j": 425, "points": [[-425, 21, 94]], "status": "impossible denominator"}
+{"b": 4489, "j": 848, "points": [[-424, 17, 67]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 4624, "j": 13, "points": [[-104, 42, 272]], "status": "impossible denominator"}
+{"b": 4761, "j": 304, "points": [[-152, 17, 69]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 4913, "j": 174, "points": [[696, 34, 200]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 4913, "j": 256, "points": [[128, 17, 71]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 4913, "j": 542, "points": [[271, 17, 72]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 4913, "j": 832, "points": [[416, 17, 73]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 4913, "j": 1126, "points": [[563, 17, 74]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 4913, "j": 1424, "points": [[712, 17, 75]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 4913, "j": 1726, "points": [[863, 17, 76]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 5041, "j": 1582, "points": [[-791, 18, 71]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 5324, "j": 377, "points": [[377, 22, 105]], "status": "impossible denominator"}
+{"b": 5324, "j": 801, "points": [[801, 22, 107]], "status": "impossible denominator"}
+{"b": 5329, "j": 318, "points": [[-636, 28, 146]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 5329, "j": 1006, "points": [[-503, 18, 73]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 5618, "j": 931, "points": [[-931, 23, 106]], "status": "impossible denominator"}
+{"b": 5625, "j": 14, "points": [[-847, 88, 825]], "status": "all multiples certified", "b_omission": [5, 9]}
+{"b": 5832, "j": 217, "points": [[868, 36, 218]], "status": "impossible denominator"}
+{"b": 5832, "j": 503, "points": [[-503, 23, 108]], "status": "impossible denominator"}
+{"b": 5929, "j": 1860, "points": [[-930, 19, 77]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 6050, "j": 67, "points": [[-67, 23, 110]], "status": "impossible denominator"}
+{"b": 6241, "j": 1236, "points": [[-618, 19, 79]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 6561, "j": 596, "points": [[-298, 19, 81]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 6859, "j": 60, "points": [[30, 19, 83]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 6859, "j": 206, "points": [[824, 38, 236]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 6859, "j": 394, "points": [[197, 19, 84]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 6859, "j": 732, "points": [[366, 19, 85]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 6859, "j": 1074, "points": [[537, 19, 86]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 6859, "j": 1420, "points": [[710, 19, 87]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 6859, "j": 1770, "points": [[885, 19, 88]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 6889, "j": 46, "points": [[-368, 48, 332]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 6912, "j": 337, "points": [[337, 24, 119]], "status": "impossible denominator"}
+{"b": 6912, "j": 817, "points": [[817, 24, 121]], "status": "impossible denominator"}
+{"b": 7442, "j": 741, "points": [[-741, 25, 122]], "status": "impossible denominator"}
+{"b": 7569, "j": 862, "points": [[-431, 20, 87]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 7688, "j": 3, "points": [[-147, 91, 868]], "status": "impossible denominator"}
+{"b": 7688, "j": 249, "points": [[-249, 25, 124]], "status": "impossible denominator"}
+{"b": 7921, "j": 158, "points": [[-79, 20, 89]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 8000, "j": 129, "points": [[516, 40, 254]], "status": "impossible denominator"}
+{"b": 8788, "j": 113, "points": [[113, 26, 133]], "status": "impossible denominator"}
+{"b": 8788, "j": 649, "points": [[649, 26, 135]], "status": "impossible denominator"}
+{"b": 9025, "j": 472, "points": [[-236, 21, 95]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 9261, "j": 247, "points": [[988, 42, 274]], "status": "all multiples certified", "b_omission": [3, 21, 27, 49, 147]}
+{"b": 9261, "j": 296, "points": [[148, 21, 97]], "status": "all multiples certified", "b_omission": [7, 9, 21, 49, 63, 147]}
+{"b": 9261, "j": 1478, "points": [[739, 21, 100]], "status": "all multiples certified", "b_omission": [7, 9, 21, 27, 49, 147, 189, 1029]}
+{"b": 9261, "j": 1880, "points": [[940, 21, 101]], "status": "all multiples certified", "b_omission": [3, 9, 21, 27, 49, 63, 147, 189, 343, 1029]}
+{"b": 9800, "j": 83, "points": [[-83, 27, 140]], "status": "impossible denominator"}
+{"b": 9801, "j": 50, "points": [[-100, 34, 198]], "status": "all multiples certified", "b_omission": [3, 9, 11, 27]}
+{"b": 10125, "j": 152, "points": [[684, 45, 303]], "status": "all multiples certified", "b_omission": [1, 9, 15, 25, 27, 75]}
+{"b": 10201, "j": 10, "points": [[-980, 126, 1414]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 10201, "j": 894, "points": [[-447, 22, 101]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 10609, "j": 78, "points": [[-39, 22, 103]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 10647, "j": 2, "points": [[-343, 154, 1911]], "status": "exhausted", "nodes": 34, "remaining": 0, "leaves": []}
+{"b": 10976, "j": 249, "points": [[249, 28, 149]], "status": "impossible denominator"}
+{"b": 10976, "j": 849, "points": [[849, 28, 151]], "status": "impossible denominator"}
+{"b": 11449, "j": 430, "points": [[-860, 36, 214]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 11449, "j": 1436, "points": [[-718, 23, 107]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 11858, "j": 673, "points": [[-673, 29, 154]], "status": "impossible denominator"}
+{"b": 11881, "j": 572, "points": [[-286, 23, 109]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 12167, "j": 2, "points": [[8, 46, 312], [512, 184, 2496]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 12167, "j": 308, "points": [[154, 23, 111]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 12167, "j": 754, "points": [[377, 23, 112]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 12167, "j": 1204, "points": [[602, 23, 113]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 12167, "j": 1658, "points": [[829, 23, 114]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 12168, "j": 53, "points": [[-53, 29, 156]], "status": "impossible denominator"}
+{"b": 12960, "j": 1, "points": [[225, 180, 2415]], "status": "impossible denominator"}
+{"b": 13225, "j": 1198, "points": [[-599, 24, 115]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 13500, "j": 889, "points": [[889, 30, 167]], "status": "impossible denominator"}
+{"b": 13689, "j": 58, "points": [[-116, 38, 234]], "status": "exhausted", "nodes": 4, "remaining": 0, "leaves": []}
+{"b": 13689, "j": 62, "points": [[-775, 70, 585]], "status": "all multiples certified", "b_omission": [1, 9, 13, 39]}
+{"b": 13824, "j": 241, "points": [[964, 48, 334]], "status": "impossible denominator"}
+{"b": 14450, "j": 891, "points": [[-891, 31, 170]], "status": "impossible denominator"}
+{"b": 14641, "j": 196, "points": [[-882, 51, 363]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 14641, "j": 1968, "points": [[-984, 25, 121]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 14792, "j": 207, "points": [[-207, 31, 172]], "status": "impossible denominator"}
+{"b": 14884, "j": 23, "points": [[-184, 62, 488]], "status": "impossible denominator"}
+{"b": 15129, "j": 992, "points": [[-496, 25, 123]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 15625, "j": 79, "points": [[316, 50, 354]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 15625, "j": 502, "points": [[251, 25, 126]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 15625, "j": 1008, "points": [[504, 25, 127]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 15625, "j": 1518, "points": [[759, 25, 128]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 15972, "j": 97, "points": [[873, 66, 537]], "status": "impossible denominator"}
+{"b": 16000, "j": 41, "points": [[656, 80, 716]], "status": "impossible denominator"}
+{"b": 16384, "j": 721, "points": [[721, 32, 183]], "status": "impossible denominator"}
+{"b": 16641, "j": 1870, "points": [[-935, 26, 129]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 17161, "j": 830, "points": [[-415, 26, 131]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 17672, "j": 593, "points": [[-593, 33, 188]], "status": "impossible denominator"}
+{"b": 17956, "j": 25, "points": [[-200, 66, 536]], "status": "impossible denominator"}
+{"b": 18769, "j": 1828, "points": [[-914, 27, 137]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 19321, "j": 724, "points": [[-362, 27, 139]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 19652, "j": 297, "points": [[297, 34, 199]], "status": "impossible denominator"}
+{"b": 19683, "j": 235, "points": [[940, 54, 398]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 19683, "j": 962, "points": [[481, 27, 142]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 19683, "j": 1532, "points": [[766, 27, 143]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 20449, "j": 62, "points": [[-775, 80, 715]], "status": "exhausted", "nodes": 17, "remaining": 0, "leaves": [[15428954541, [251503, 754509, 9808617, 35964929]]]}
+{"b": 21025, "j": 1854, "points": [[-927, 28, 145]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 21218, "j": 439, "points": [[-439, 35, 206]], "status": "impossible denominator"}
+{"b": 23328, "j": 433, "points": [[433, 36, 217]], "status": "impossible denominator"}
+{"b": 23409, "j": 1960, "points": [[-980, 29, 153]], "status": "all multiples certified", "b_omission": [9, 51, 81, 153, 289, 1377]}
+{"b": 24025, "j": 728, "points": [[-364, 29, 155]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 24389, "j": 63, "points": [[252, 58, 442]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 24389, "j": 520, "points": [[260, 29, 157]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 24389, "j": 1150, "points": [[575, 29, 158]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 24389, "j": 1784, "points": [[892, 29, 159]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 25088, "j": 477, "points": [[-477, 37, 224]], "status": "impossible denominator"}
+{"b": 25281, "j": 91, "points": [[-728, 74, 636]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 26569, "j": 862, "points": [[-431, 30, 163]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27436, "j": 353, "points": [[353, 38, 235]], "status": "impossible denominator"}
+{"b": 27783, "j": 212, "points": [[954, 63, 501]], "status": "all multiples certified", "b_omission": [1, 3, 7, 9, 21, 27, 63, 81]}
+{"b": 29241, "j": 1100, "points": [[-550, 31, 171]], "status": "all multiples certified", "b_omission": [9, 19, 27, 171, 361, 513]}
+{"b": 29282, "j": 755, "points": [[-755, 39, 242]], "status": "impossible denominator"}
+{"b": 29791, "j": 276, "points": [[138, 31, 173]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 29791, "j": 970, "points": [[485, 31, 174]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 29791, "j": 1668, "points": [[834, 31, 175]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 32000, "j": 9, "points": [[9, 40, 253], [576, 160, 2024]], "status": "impossible denominator"}
+{"b": 32041, "j": 1454, "points": [[-727, 32, 179]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 32761, "j": 14, "points": [[-7, 32, 181], [-448, 128, 1448]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 34322, "j": 277, "points": [[-277, 41, 262]], "status": "impossible denominator"}
+{"b": 34969, "j": 46, "points": [[-828, 108, 1122]], "status": "exhausted", "nodes": 5, "remaining": 0, "leaves": []}
+{"b": 34969, "j": 366, "points": [[-732, 52, 374]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 35937, "j": 326, "points": [[163, 33, 190]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 35937, "j": 1088, "points": [[544, 33, 191]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 36481, "j": 40, "points": [[-180, 69, 573]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 38809, "j": 990, "points": [[-495, 34, 197]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 42592, "j": 665, "points": [[665, 44, 293]], "status": "impossible denominator"}
+{"b": 42849, "j": 52, "points": [[-26, 35, 207]], "status": "exhausted", "nodes": 3, "remaining": 0, "leaves": []}
+{"b": 42875, "j": 99, "points": [[396, 70, 586]], "status": "exhausted", "nodes": 2, "remaining": 0, "leaves": []}
+{"b": 42875, "j": 778, "points": [[389, 35, 208]], "status": "all multiples certified", "b_omission": [5, 25, 35, 125, 245, 343]}
+{"b": 42875, "j": 1612, "points": [[806, 35, 209]], "status": "all multiples certified", "b_omission": [1, 5, 7, 25, 49, 125, 175, 1225]}
+{"b": 43681, "j": 446, "points": [[-892, 56, 418]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 46225, "j": 862, "points": [[-431, 36, 215]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 48668, "j": 633, "points": [[633, 46, 313]], "status": "impossible denominator"}
+{"b": 49729, "j": 1848, "points": [[-924, 37, 223]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 50625, "j": 56, "points": [[-28, 37, 225]], "status": "all multiples certified", "b_omission": [5, 9, 15, 27]}
+{"b": 50653, "j": 846, "points": [[423, 37, 226]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 50653, "j": 1752, "points": [[876, 37, 227]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 51842, "j": 139, "points": [[-139, 47, 322]], "status": "impossible denominator"}
+{"b": 51894, "j": 35, "points": [[-945, 141, 1674]], "status": "impossible denominator"}
+{"b": 54289, "j": 1166, "points": [[-583, 38, 233]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 57121, "j": 2, "points": [[-676, 338, 6214]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 58482, "j": 685, "points": [[-685, 49, 342]], "status": "impossible denominator"}
+{"b": 58806, "j": 37, "points": [[-999, 147, 1782]], "status": "impossible denominator"}
+{"b": 59319, "j": 434, "points": [[217, 39, 244]], "status": "all multiples certified", "b_omission": [1, 3, 13, 27, 39, 351]}
+{"b": 59319, "j": 1412, "points": [[706, 39, 245]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 63001, "j": 1998, "points": [[-999, 40, 251]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 66248, "j": 155, "points": [[-155, 51, 364]], "status": "impossible denominator"}
+{"b": 68121, "j": 1600, "points": [[-800, 41, 261]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 68921, "j": 496, "points": [[248, 41, 263]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 68921, "j": 1550, "points": [[775, 41, 264]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 70304, "j": 17, "points": [[17, 52, 375]], "status": "impossible denominator"}
+{"b": 73441, "j": 1294, "points": [[-647, 42, 271]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 78732, "j": 145, "points": [[145, 54, 397]], "status": "impossible denominator"}
+{"b": 78961, "j": 1092, "points": [[-546, 43, 281]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 79507, "j": 34, "points": [[17, 43, 282]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 79507, "j": 187, "points": [[748, 86, 798]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 79507, "j": 1164, "points": [[582, 43, 283]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 84681, "j": 1006, "points": [[-503, 44, 291]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 85184, "j": 201, "points": [[804, 88, 826]], "status": "impossible denominator"}
+{"b": 89373, "j": 56, "points": [[252, 93, 897]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 90601, "j": 1048, "points": [[-524, 45, 301]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 91125, "j": 79, "points": [[316, 90, 854]], "status": "all multiples certified", "b_omission": [3, 9, 15, 25, 27]}
+{"b": 91125, "j": 158, "points": [[79, 45, 302]], "status": "all multiples certified", "b_omission": [1, 3, 9, 25, 45, 75]}
+{"b": 92450, "j": 293, "points": [[-293, 57, 430]], "status": "impossible denominator"}
+{"b": 96721, "j": 1230, "points": [[-615, 46, 311]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 103041, "j": 1564, "points": [[-782, 47, 321]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 103823, "j": 1012, "points": [[506, 47, 323]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 109561, "j": 366, "points": [[-732, 76, 662]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 113288, "j": 405, "points": [[-405, 61, 476]], "status": "impossible denominator"}
+{"b": 117649, "j": 1374, "points": [[687, 49, 344]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 119164, "j": 793, "points": [[793, 62, 489]], "status": "impossible denominator"}
+{"b": 124609, "j": 782, "points": [[-391, 50, 353]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 125000, "j": 47, "points": [[-47, 63, 500]], "status": "impossible denominator"}
+{"b": 132651, "j": 1148, "points": [[574, 51, 365]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 137288, "j": 49, "points": [[-49, 65, 524]], "status": "impossible denominator"}
+{"b": 137641, "j": 402, "points": [[-804, 82, 742]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 148225, "j": 1304, "points": [[-652, 53, 385]], "status": "all multiples certified", "b_omission": [7, 11, 25, 49, 55, 77, 175, 245, 275, 385]}
+{"b": 148877, "j": 238, "points": [[119, 53, 386]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 148877, "j": 1784, "points": [[892, 53, 387]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 150152, "j": 459, "points": [[-459, 67, 548]], "status": "impossible denominator"}
+{"b": 166375, "j": 178, "points": [[89, 55, 408]], "status": "exhausted", "nodes": 7, "remaining": 0, "leaves": []}
+{"b": 166375, "j": 179, "points": [[716, 110, 1154]], "status": "exhausted", "nodes": 2, "remaining": 0, "leaves": []}
+{"b": 166375, "j": 1812, "points": [[906, 55, 409]], "status": "all multiples certified", "b_omission": [5, 25, 55, 121, 275, 1331]}
+{"b": 175561, "j": 110, "points": [[-55, 56, 419]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 178802, "j": 307, "points": [[-307, 71, 598]], "status": "impossible denominator"}
+{"b": 178929, "j": 53, "points": [[-424, 142, 1692]], "status": "exhausted", "nodes": 5, "remaining": 0, "leaves": []}
+{"b": 185193, "j": 1136, "points": [[568, 57, 431]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 186624, "j": 73, "points": [[73, 72, 611]], "status": "impossible denominator"}
+{"b": 194481, "j": 55, "points": [[-440, 146, 1764]], "status": "all multiples certified", "b_omission": [7, 21, 27]}
+{"b": 194481, "j": 382, "points": [[-764, 92, 882]], "status": "all multiples certified", "b_omission": [1, 21, 27, 63, 81, 189]}
+{"b": 194481, "j": 1262, "points": [[-631, 58, 441]], "status": "all multiples certified", "b_omission": [9, 21, 49, 63, 147, 189, 343, 441]}
+{"b": 195075, "j": 74, "points": [[-999, 174, 2295]], "status": "all multiples certified", "b_omission": [3, 5, 9, 15, 17, 25]}
+{"b": 202612, "j": 545, "points": [[545, 74, 637]], "status": "impossible denominator"}
+{"b": 205209, "j": 340, "points": [[-170, 59, 453]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 205379, "j": 123, "points": [[492, 118, 1282]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 205379, "j": 1474, "points": [[737, 59, 454]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 214369, "j": 12, "points": [[-150, 175, 2315]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 219488, "j": 593, "points": [[593, 76, 663]], "status": "impossible denominator"}
+{"b": 226981, "j": 1, "points": [[108, 366, 7002]], "status": "all multiples certified", "b_omission": [1]}
+{"b": 226981, "j": 1096, "points": [[548, 61, 477]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 235225, "j": 146, "points": [[-292, 98, 970]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 246402, "j": 235, "points": [[-235, 79, 702]], "status": "impossible denominator"}
+{"b": 265225, "j": 154, "points": [[-308, 102, 1030]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 275625, "j": 118, "points": [[-944, 164, 2100]], "status": "all multiples certified", "b_omission": [1, 5, 7, 9, 15, 21, 25, 35]}
+{"b": 275684, "j": 681, "points": [[681, 82, 743]], "status": "impossible denominator"}
+{"b": 285768, "j": 251, "points": [[-251, 83, 756]], "status": "impossible denominator"}
+{"b": 300763, "j": 1276, "points": [[638, 67, 549]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 328509, "j": 1934, "points": [[967, 69, 574]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 344569, "j": 72, "points": [[-900, 205, 2935]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 357911, "j": 1780, "points": [[890, 71, 599]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 388129, "j": 1776, "points": [[-888, 73, 623]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 389017, "j": 718, "points": [[359, 73, 624]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 421201, "j": 1348, "points": [[-674, 75, 649]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 438976, "j": 17, "points": [[68, 152, 1874]], "status": "impossible denominator"}
+{"b": 442368, "j": 745, "points": [[745, 96, 941]], "status": "impossible denominator"}
+{"b": 455625, "j": 1816, "points": [[-908, 77, 675]], "status": "all multiples certified", "b_omission": [1, 5, 9, 25, 27, 75, 81, 125, 225, 243, 375, 625]}
+{"b": 456533, "j": 886, "points": [[443, 77, 676]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 531441, "j": 79, "points": [[316, 162, 2062]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 562432, "j": 857, "points": [[857, 104, 1061]], "status": "impossible denominator"}
+{"b": 614125, "j": 1062, "points": [[531, 85, 784]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 616137, "j": 176, "points": [[792, 177, 2355]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 628849, "j": 30, "points": [[-60, 136, 1586]], "status": "exhausted", "nodes": 111, "remaining": 0, "leaves": []}
+{"b": 635209, "j": 1694, "points": [[-847, 86, 797]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 657721, "j": 1564, "points": [[-782, 87, 811]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 704969, "j": 1262, "points": [[631, 89, 840]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 760384, "j": 107, "points": [[-856, 230, 3488]], "status": "impossible denominator"}
+{"b": 829921, "j": 1326, "points": [[-663, 94, 911]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 842402, "j": 355, "points": [[-355, 119, 1298]], "status": "impossible denominator"}
+{"b": 857375, "j": 202, "points": [[101, 95, 926]], "status": "exhausted", "nodes": 3, "remaining": 0, "leaves": []}
+{"b": 912025, "j": 1296, "points": [[-648, 97, 955]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 930248, "j": 371, "points": [[-371, 123, 1364]], "status": "impossible denominator"}
+{"b": 953312, "j": 537, "points": [[537, 124, 1381]], "status": "impossible denominator"}
+{"b": 970225, "j": 148, "points": [[-74, 99, 985]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 986049, "j": 58, "points": [[-116, 158, 1986]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1024144, "j": 95, "points": [[-760, 254, 4048]], "status": "impossible denominator"}
+{"b": 1030225, "j": 152, "points": [[-76, 101, 1015]], "status": "all multiples certified", "b_omission": [7, 145]}
+{"b": 1073296, "j": 97, "points": [[-776, 258, 4144]], "status": "impossible denominator"}
+{"b": 1092025, "j": 1404, "points": [[-702, 103, 1045]], "status": "all multiples certified", "b_omission": [19, 25, 55, 95, 121, 209, 275, 605]}
+{"b": 1157625, "j": 302, "points": [[151, 105, 1076]], "status": "all multiples certified", "b_omission": [1, 5, 7, 9, 15, 21, 25, 27, 35, 45, 49, 63]}
+{"b": 1190281, "j": 1470, "points": [[-735, 106, 1091]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1225043, "j": 812, "points": [[406, 107, 1107]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1295029, "j": 30, "points": [[15, 109, 1138], [960, 436, 9104]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1404225, "j": 1406, "points": [[-703, 112, 1185]], "status": "all multiples certified", "b_omission": [1, 3, 5, 25, 45, 75, 79, 225, 237, 711]}
+{"b": 1442401, "j": 992, "points": [[-496, 113, 1201]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1462050, "j": 107, "points": [[-107, 143, 1710]], "status": "impossible denominator"}
+{"b": 1481089, "j": 910, "points": [[-455, 114, 1217]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1520289, "j": 1172, "points": [[-586, 115, 1233]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1524258, "j": 109, "points": [[-109, 145, 1746]], "status": "impossible denominator"}
+{"b": 1560001, "j": 1790, "points": [[-895, 116, 1249]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1825201, "j": 290, "points": [[-580, 194, 2702]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1940449, "j": 298, "points": [[-596, 198, 2786]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2047761, "j": 1244, "points": [[-622, 127, 1431]], "status": "exhausted", "nodes": 6, "remaining": 0, "leaves": []}
+{"b": 2107392, "j": 25, "points": [[225, 336, 6159]], "status": "impossible denominator"}
+{"b": 2146225, "j": 14, "points": [[-847, 638, 16115]], "status": "exhausted", "nodes": 3, "remaining": 0, "leaves": []}
+{"b": 2146225, "j": 928, "points": [[-464, 129, 1465]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2328482, "j": 499, "points": [[-499, 167, 2158]], "status": "impossible denominator"}
+{"b": 2328676, "j": 111, "points": [[-888, 334, 6104]], "status": "impossible denominator"}
+{"b": 2352637, "j": 1038, "points": [[519, 133, 1534]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2405601, "j": 1006, "points": [[-503, 134, 1551]], "status": "all multiples certified", "b_omission": [99, 121, 363, 423]}
+{"b": 2499848, "j": 515, "points": [[-515, 171, 2236]], "status": "impossible denominator"}
+{"b": 2515456, "j": 137, "points": [[548, 272, 4486]], "status": "impossible denominator"}
+{"b": 2627641, "j": 862, "points": [[-431, 138, 1621]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2685619, "j": 1404, "points": [[702, 139, 1639]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2725888, "j": 449, "points": [[449, 176, 2335]], "status": "impossible denominator"}
+{"b": 2819876, "j": 873, "points": [[873, 178, 2375]], "status": "impossible denominator"}
+{"b": 3307949, "j": 1624, "points": [[812, 149, 1819]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 3374569, "j": 46, "points": [[-207, 312, 5511]], "status": "exhausted", "nodes": 970, "remaining": 0, "leaves": []}
+{"b": 3374569, "j": 862, "points": [[-431, 150, 1837]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 3429500, "j": 161, "points": [[161, 190, 2619]], "status": "impossible denominator"}
+{"b": 3455881, "j": 238, "points": [[-476, 240, 3718]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 3869089, "j": 1608, "points": [[-804, 157, 1967]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 4019679, "j": 692, "points": [[346, 159, 2005]], "status": "all multiples certified", "b_omission": [3, 53, 159, 477]}
+{"b": 4121204, "j": 233, "points": [[233, 202, 2871]], "status": "impossible denominator"}
+{"b": 4173281, "j": 1136, "points": [[568, 161, 2043]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 4330561, "j": 372, "points": [[-186, 163, 2081]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 4478976, "j": 97, "points": [[873, 432, 8979]], "status": "impossible denominator"}
+{"b": 4804839, "j": 50, "points": [[225, 351, 6576]], "status": "all multiples certified", "b_omission": [1, 9, 13, 27]}
+{"b": 5177717, "j": 90, "points": [[360, 346, 6436]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 5544450, "j": 667, "points": [[-667, 223, 3330]], "status": "impossible denominator"}
+{"b": 5726449, "j": 254, "points": [[-508, 284, 4786]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 5735339, "j": 1372, "points": [[686, 179, 2395]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 5848200, "j": 683, "points": [[-683, 227, 3420]], "status": "impossible denominator"}
+{"b": 5929225, "j": 1032, "points": [[-516, 181, 2435]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 6483584, "j": 33, "points": [[528, 592, 14404]], "status": "impossible denominator"}
+{"b": 6538249, "j": 1908, "points": [[-954, 187, 2557]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 7414729, "j": 292, "points": [[-146, 195, 2723]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 7645225, "j": 296, "points": [[-148, 197, 2765]], "status": "all multiples certified", "b_omission": [5, 7, 25, 35, 49, 175]}
+{"b": 8290592, "j": 191, "points": [[-191, 255, 4072]], "status": "impossible denominator"}
+{"b": 8346321, "j": 482, "points": [[-964, 322, 5778]], "status": "exhausted", "nodes": 6, "remaining": 0, "leaves": []}
+{"b": 8487200, "j": 193, "points": [[-193, 257, 4120]], "status": "impossible denominator"}
+{"b": 8661249, "j": 490, "points": [[-980, 326, 5886]], "status": "exhausted", "nodes": 12, "remaining": 0, "leaves": []}
+{"b": 9393931, "j": 588, "points": [[294, 211, 3065]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 10503459, "j": 1244, "points": [[622, 219, 3241]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 10647169, "j": 1662, "points": [[-831, 220, 3263]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 10975969, "j": 62, "points": [[-496, 560, 13252]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 11819522, "j": 859, "points": [[-859, 287, 4862]], "status": "impossible denominator"}
+{"b": 12320648, "j": 875, "points": [[-875, 291, 4964]], "status": "impossible denominator"}
+{"b": 12326391, "j": 1460, "points": [[730, 231, 3511]], "status": "all multiples certified", "b_omission": [7, 9, 11, 21, 27, 49, 63, 77, 99, 121, 147, 189, 297, 343]}
+{"b": 14348907, "j": 74, "points": [[37, 243, 3788]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 15069223, "j": 1402, "points": [[701, 247, 3882]], "status": "exhausted", "nodes": 3, "remaining": 0, "leaves": []}
+{"b": 15927368, "j": 277, "points": [[-277, 317, 5644]], "status": "impossible denominator"}
+{"b": 18132242, "j": 207, "points": [[-207, 331, 6022]], "status": "impossible denominator"}
+{"b": 18258529, "j": 258, "points": [[-516, 418, 8546]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 18609625, "j": 1942, "points": [[971, 265, 4314]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 19465109, "j": 1270, "points": [[635, 269, 4412]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 22559008, "j": 73, "points": [[73, 356, 6717]], "status": "impossible denominator"}
+{"b": 25411681, "j": 1006, "points": [[-503, 294, 5041]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 26791200, "j": 233, "points": [[-233, 377, 7320]], "status": "impossible denominator"}
+{"b": 27258841, "j": 78, "points": [[-975, 880, 26105]], "status": "bounded", "nodes": 2000, "remaining": 9, "leaves": []}
+{"b": 28933641, "j": 1604, "points": [[-802, 307, 5379]], "status": "all multiples certified", "b_omission": [9, 11, 33, 99, 363, 1089]}
+{"b": 31080625, "j": 142, "points": [[-639, 654, 16725]], "status": "exhausted", "nodes": 90, "remaining": 0, "leaves": []}
+{"b": 31760450, "j": 299, "points": [[-299, 399, 7970]], "status": "impossible denominator"}
+{"b": 32240450, "j": 301, "points": [[-301, 401, 8030]], "status": "impossible denominator"}
+{"b": 33698025, "j": 484, "points": [[-242, 323, 5805]], "status": "all multiples certified", "b_omission": [3, 5, 9, 15, 25, 43, 45, 75, 129, 135]}
+{"b": 34327881, "j": 488, "points": [[-244, 325, 5859]], "status": "all multiples certified", "b_omission": [7, 21, 27, 49, 63, 81, 93, 147]}
+{"b": 37575724, "j": 113, "points": [[113, 422, 8669]], "status": "impossible denominator"}
+{"b": 39651821, "j": 776, "points": [[388, 341, 6297]], "status": "exhausted", "nodes": 2, "remaining": 0, "leaves": []}
+{"b": 46788332, "j": 11, "points": [[297, 1362, 50265]], "status": "impossible denominator"}
+{"b": 51064811, "j": 1010, "points": [[505, 371, 7146]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 51968964, "j": 97, "points": [[873, 978, 30585]], "status": "impossible denominator"}
+{"b": 52577001, "j": 46, "points": [[-368, 944, 29004]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 73085401, "j": 16, "points": [[-648, 1809, 76941]], "status": "exhausted", "nodes": 4, "remaining": 0, "leaves": []}
+{"b": 94105480, "j": 1, "points": [[100, 2660, 137190]], "status": "impossible denominator"}
+{"b": 95054472, "j": 431, "points": [[-431, 575, 13788]], "status": "impossible denominator"}
+{"b": 96049800, "j": 433, "points": [[-433, 577, 13860]], "status": "impossible denominator"}
+{"b": 99588352, "j": 65, "points": [[65, 584, 14113]], "status": "impossible denominator"}
+{"b": 101847563, "j": 1802, "points": [[901, 467, 10092]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 112678225, "j": 724, "points": [[-362, 483, 10615]], "status": "exhausted", "nodes": 3, "remaining": 0, "leaves": []}
+{"b": 114083761, "j": 728, "points": [[-364, 485, 10681]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 183250369, "j": 126, "points": [[-63, 568, 13537]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 221444161, "j": 1928, "points": [[-964, 605, 14881]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 240024050, "j": 587, "points": [[-587, 783, 21910]], "status": "impossible denominator"}
+{"b": 241868018, "j": 589, "points": [[-589, 785, 21994]], "status": "impossible denominator"}
+{"b": 307546369, "j": 1012, "points": [[-506, 675, 17537]], "status": "exhausted", "nodes": 5, "remaining": 0, "leaves": []}
+{"b": 310288225, "j": 1016, "points": [[-508, 677, 17615]], "status": "exhausted", "nodes": 3, "remaining": 0, "leaves": []}
+{"b": 325660672, "j": 97, "points": [[388, 1376, 51042]], "status": "impossible denominator"}
+{"b": 353673608, "j": 755, "points": [[-755, 891, 26596]], "status": "impossible denominator"}
+{"b": 368601601, "j": 424, "points": [[-212, 717, 19199]], "status": "exhausted", "nodes": 23, "remaining": 0, "leaves": []}
+{"b": 375544418, "j": 593, "points": [[-593, 909, 27406]], "status": "impossible denominator"}
+{"b": 406869021, "j": 440, "points": [[220, 741, 20171]], "status": "all multiples certified", "b_omission": [3, 9, 19, 27, 39, 57, 117, 169]}
+{"b": 454755625, "j": 1968, "points": [[-984, 769, 21325]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 510082225, "j": 348, "points": [[-174, 799, 22585]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 531440809, "j": 382, "points": [[-191, 810, 23053]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 535299200, "j": 767, "points": [[-767, 1023, 32720]], "status": "impossible denominator"}
+{"b": 538444928, "j": 769, "points": [[-769, 1025, 32816]], "status": "impossible denominator"}
+{"b": 562432000, "j": 521, "points": [[521, 1040, 33539]], "status": "impossible denominator"}
+{"b": 726572025, "j": 1348, "points": [[-674, 899, 26955]], "status": "all multiples certified", "b_omission": [1, 3, 9, 15, 25, 75, 81, 135, 405, 599]}
+{"b": 731432025, "j": 1352, "points": [[-676, 901, 27045]], "status": "all multiples certified", "b_omission": [1, 3, 5, 9, 15, 25, 27, 45, 81, 135, 405, 601]}
+{"b": 822656953, "j": 342, "points": [[171, 937, 28682]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 825700225, "j": 118, "points": [[-944, 2364, 114940]], "status": "exhausted", "nodes": 146, "remaining": 0, "leaves": []}
+{"b": 1024192009, "j": 1006, "points": [[-503, 1008, 32003]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1033364331, "j": 1970, "points": [[985, 1011, 32146]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1085873202, "j": 971, "points": [[-971, 1295, 46602]], "status": "impossible denominator"}
+{"b": 1090912050, "j": 973, "points": [[-973, 1297, 46710]], "status": "impossible denominator"}
+{"b": 1366128396, "j": 649, "points": [[649, 1398, 52271]], "status": "impossible denominator"}
+{"b": 1469878353, "j": 1136, "points": [[568, 1137, 38339]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1540798009, "j": 1732, "points": [[-866, 1155, 39253]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1548816025, "j": 1736, "points": [[-868, 1157, 39355]], "status": "exhausted", "nodes": 19, "remaining": 0, "leaves": []}
+{"b": 1560896000, "j": 129, "points": [[516, 2320, 111746]], "status": "impossible denominator"}
+{"b": 1655594721, "j": 1532, "points": [[-766, 1183, 40689]], "status": "all multiples certified", "b_omission": [3, 9, 11, 81, 99, 121, 137, 297, 363, 411]}
+{"b": 2263570929, "j": 736, "points": [[-368, 1313, 47577]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 2470984681, "j": 46, "points": [[-828, 4464, 298254]], "status": "bounded", "nodes": 2000, "remaining": 11, "leaves": []}
+{"b": 2994387841, "j": 254, "points": [[-508, 2288, 109442]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 3230671875, "j": 92, "points": [[414, 3075, 170517]], "status": "exhausted", "nodes": 8, "remaining": 0, "leaves": []}
+{"b": 4475809792, "j": 185, "points": [[740, 3296, 189226]], "status": "impossible denominator"}
+{"b": 5630251225, "j": 1828, "points": [[-914, 1779, 75035]], "status": "exhausted", "nodes": 8, "remaining": 0, "leaves": []}
+{"b": 6393430016, "j": 209, "points": [[836, 3712, 226158]], "status": "impossible denominator"}
+{"b": 8780064047, "j": 1514, "points": [[757, 2063, 93702]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 10021811881, "j": 1070, "points": [[-535, 2156, 100109]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 12551141376, "j": 217, "points": [[217, 2928, 158437]], "status": "impossible denominator"}
+{"b": 15252991009, "j": 1982, "points": [[-991, 2480, 123503]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 21325052961, "j": 482, "points": [[-964, 4402, 292062]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 24490059049, "j": 430, "points": [[-215, 2904, 156493]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 28849701763, "j": 282, "points": [[141, 3067, 169852]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 29727997448, "j": 431, "points": [[-431, 3903, 243836]], "status": "impossible denominator"}
+{"b": 36964676644, "j": 85, "points": [[-680, 8394, 769048]], "status": "impossible denominator"}
+{"b": 67867385039, "j": 6, "points": [[24, 8158, 736844]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 71692076452, "j": 17, "points": [[17, 5234, 378661]], "status": "impossible denominator"}
+{"b": 92836605481, "j": 942, "points": [[-471, 4528, 304691]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 141828313201, "j": 348, "points": [[-174, 5215, 376601]], "status": "exhausted", "nodes": 4, "remaining": 0, "leaves": []}
+{"b": 156852433457, "j": 1318, "points": [[659, 5393, 396046]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 176086819129, "j": 1992, "points": [[-996, 5605, 419627]], "status": "exhausted", "nodes": 3, "remaining": 0, "leaves": []}
+{"b": 187976874969, "j": 62, "points": [[-775, 16750, 2167815]], "status": "all multiples certified", "b_omission": [1, 9, 13, 39]}
+{"b": 393420867584, "j": 513, "points": [[513, 9232, 887041]], "status": "impossible denominator"}
+{"b": 746915963049, "j": 62, "points": [[-775, 26530, 4321215]], "status": "exhausted", "nodes": 26, "remaining": 0, "leaves": []}
+{"b": 778687999489, "j": 1022, "points": [[-511, 9200, 882433]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1478816515457, "j": 1798, "points": [[899, 11393, 1216066]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 1649305768009, "j": 732, "points": [[-366, 11815, 1284253]], "status": "exhausted", "nodes": 4, "remaining": 0, "leaves": []}
+{"b": 11360276991001, "j": 1998, "points": [[-999, 22480, 3370501]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 27909116936037, "j": 854, "points": [[427, 30333, 5282908]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 52057430530592, "j": 377, "points": [[377, 47044, 10203669]], "status": "impossible denominator"}
+{"b": 317759074335919, "j": 1770, "points": [[885, 68239, 17825798]], "status": "exhausted", "nodes": 1, "remaining": 0, "leaves": []}
+{"b": 413227805477792, "j": 297, "points": [[297, 93844, 28748141]], "status": "impossible denominator"}
+{"b": 804673004194336, "j": 353, "points": [[353, 117188, 40116655]], "status": "impossible denominator"}
+{"b": 1174802970717378, "j": 7, "points": [[-847, 657547, 533200074]], "status": "impossible denominator"}
+{"b": 5528584086093601, "j": 46, "points": [[-207, 367806, 223063347]], "status": "bounded", "nodes": 2000, "remaining": 12, "leaves": []}
+{"b": 20745851159602308, "j": 25, "points": [[225, 720114, 611085363]], "status": "impossible denominator"}
+{"b": 74805251419106551, "j": 1236, "points": [[618, 421351, 273505487]], "status": "exhausted", "nodes": 2, "remaining": 0, "leaves": []}
+{"b": 415009753765458048, "j": 307, "points": [[-307, 939787, 911054064]], "status": "impossible denominator"}

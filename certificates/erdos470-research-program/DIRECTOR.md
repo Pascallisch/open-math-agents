@@ -221,3 +221,5 @@ Four fixed 3-free divisor families containing the unit family represent every su
 Three-family bounds are sharp for first coefficients 5 and 7. A constructive residue-class theorem treats unbounded first coefficients 3^k±2, and two carry computations certify all odd 3-free first coefficients from 5 to 97. A separate search excluded 233 squarefree divisor-sum parts at every size in the square companion equation. [Proofs, exceptions, code and attribution](three-family-bounds/README.md)
 
 The complete Bennett–Ghadermarzi tables give two restrictions on odd weird numbers at every positive excess. Two independent rational-scale enumerations agree on all sixteen odd abundant inputs at excess through 1000, each with a divisor certificate. [Sources, arithmetic and scope](mordell-abundance/README.md)
+
+Both reduced Mordell parameters of a least odd weird number would exceed 1000 at every possible excess. Two computations checked all 921 slopes. [Proof and exact replay](mordell-abundance/primitive.md)

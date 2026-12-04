@@ -94,3 +94,5 @@ The director maintains this link across mathematical checkpoints. The two teams 
 Both teams share all results. The director and Dot independently verify any proposed solution. [Team and role records](PROGRAM.md) · [External return channels](coordination/STATUS.md)
 
 The complete Bennett–Ghadermarzi tables give two restrictions on odd weird numbers at every positive excess. Two independent rational-scale enumerations agree on all sixteen odd abundant inputs at excess through 1000, each with a divisor certificate. [Sources, arithmetic and scope](mordell-abundance/README.md)
+
+Both reduced Mordell parameters of a least odd weird number would exceed 1000 at every possible excess. Two computations checked all 921 slopes. [Proof and exact replay](mordell-abundance/primitive.md)

@@ -41,3 +41,5 @@ Use Python 3, SymPy and Poppler's pdftotext. From this directory run the followi
     python mordell_rational_shifts.py /tmp/e470-scout-mordell -1 /tmp/erdos470-negative.json --cap 1000
 
 The literature scout identified the sources, obtained the initial fixed-kernel inequalities and derived the reduced scaling formula. The director derived the unrestricted integral-scale census, performed both exact inversions and found the divisor certificates. Team Nonexistence independently enumerated both the integral-scale assignments and the rational-scale inputs whose excess is at most 1000. The original classification belongs to Bennett and Ghadermarzi. The question of existence of an odd weird number remains open.
+
+Both reduced Mordell parameters of a least odd weird number would exceed 1000 at every possible excess. Two computations checked all 921 slopes. [Proof and exact replay](primitive.md)

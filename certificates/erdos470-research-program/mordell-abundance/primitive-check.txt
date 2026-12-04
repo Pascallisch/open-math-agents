@@ -1,0 +1,1 @@
+Signs combined: 967 positive coordinate rows; 921 distinct slopes; 3 refinements; 4 explicit terminal omissions; unresolved 0
