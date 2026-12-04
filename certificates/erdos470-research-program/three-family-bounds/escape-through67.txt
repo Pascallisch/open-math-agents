@@ -1,0 +1,22 @@
+a 5 masks 5 unsafe 3 components [(3, ('4',))] unresolved [] b 101 escape height 2
+a 7 masks 9 unsafe 5 components [(4, ('8',))] unresolved [] b 101 escape height 3
+a 11 masks 29 unsafe 22 components [(6, ('10',))] unresolved [] b 101 escape height 8
+a 13 masks 40 unsafe 31 components [(6, ('14',)), (12, ('14',))] unresolved [] b 101 escape height 10
+a 17 masks 62 unsafe 40 components [(8, ('16',))] unresolved [] b 101 escape height 14
+a 19 masks 77 unsafe 59 components [(8, ('20',))] unresolved [] b 101 escape height 20
+a 23 masks 183 unsafe 164 components [(10, ('22',))] unresolved [] b 101 escape height 30
+a 25 masks 203 unsafe 192 components [(10, ('26',))] unresolved [] b 101 escape height 30
+a 29 masks 440 unsafe 418 components [(12, ('28',))] unresolved [] b 101 escape height 39
+a 31 masks 420 unsafe 406 components [(10, ('32',)), (48, ('34/5', '88/5'))] unresolved [] b 101 escape height 39
+a 35 masks 934 unsafe 852 components [(12, ('34',))] unresolved [] b 101 escape height 59
+a 37 masks 967 unsafe 903 components [(12, ('38',))] unresolved [] b 101 escape height 79
+a 41 masks 575 unsafe 524 components [(14, ('40',)), (28, ('40',)), (46, ('40',))] unresolved [] b 101 escape height 27
+a 43 masks 991 unsafe 803 components [(14, ('44',))] unresolved [] b 101 escape height 42
+a 47 masks 1785 unsafe 1411 components [(16, ('46',))] unresolved [] b 101 escape height 44
+a 49 masks 1751 unsafe 1445 components [(14, ('50',))] unresolved [] b 101 escape height 50
+a 53 masks 1597 unsafe 1372 components [(16, ('52',))] unresolved [] b 101 escape height 66
+a 55 masks 2169 unsafe 1978 components [(16, ('56',))] unresolved [] b 101 escape height 68
+a 59 masks 3466 unsafe 3264 components [(18, ('58',))] unresolved [] b 101 escape height 61
+a 61 masks 4705 unsafe 4424 components [(18, ('62',))] unresolved [] b 101 escape height 77
+a 65 masks 3997 unsafe 3659 components [(20, ('64',))] unresolved [] b 101 escape height 56
+a 67 masks 7636 unsafe 6934 components [(16, ('68',))] unresolved [] b 101 escape height 61

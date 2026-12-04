@@ -1,0 +1,3 @@
+upper kernel 10000 upper root power of ten 350 counts {'classes': 423, 'soluble': 287, 'points': 8804, 'eligible': 4071, 'all points divisible by 3': 97, 'soluble with 3-free minimum, s>1': 189}
+controls [(1, 1, 1), (1, 9, 11), (13, 3, 1), (1093, 27, 1), (9841, 81, 1)] undecided 0 ordered eligible-point SHA256 c0834af65580c235013a0da3656b5d9128c2346a3205f92412def29e78854ab0
+first twenty soluble kernels with 3-free minimum [1, 37, 61, 73, 109, 157, 181, 229, 253, 277, 349, 373, 421, 433, 481, 517, 541, 673, 709, 733]

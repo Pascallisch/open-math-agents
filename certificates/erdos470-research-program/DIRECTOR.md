@@ -215,3 +215,7 @@ An odd squarefree multiple of 3 of excess two would require at least 60 distinct
 ## Four divisor families and mixed prime exponents
 
 Four fixed 3-free divisor families containing the unit family represent every sufficiently large target using only the available ternary levels. Both signed 3-free hyperperfect equations require at least six distinct prime bases. A positive-sign solution with at most 57 bases requires a repeated prime at most 2825. [Proofs, exact scopes, credits and replay](four-rays-and-signed-ranks/README.md)
+
+## Three divisor families and a norm equation
+
+Three-family bounds are sharp for first coefficients 5 and 7. A constructive residue-class theorem treats unbounded first coefficients 3^k±2, and two carry computations certify all odd 3-free first coefficients from 5 to 97. A separate search excluded 233 squarefree divisor-sum parts at every size in the square companion equation. [Proofs, exceptions, code and attribution](three-family-bounds/README.md)

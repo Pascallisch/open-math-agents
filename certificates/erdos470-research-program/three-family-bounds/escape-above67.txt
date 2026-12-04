@@ -1,0 +1,10 @@
+a 71 masks 10575 unsafe 10447 components [(18, ('70',))] unresolved [] b 101 escape height 199
+a 73 masks 13739 unsafe 13628 components [(20, ('74',))] unresolved [] b 101 escape height 202
+a 77 masks 15438 unsafe 15391 components [(20, ('76',))] unresolved [] b 101 escape height 132
+a 79 masks 16753 unsafe 16727 components [(22, ('80',))] unresolved [] b 101 escape height 114
+a 83 masks 28480 unsafe 28414 components [(24, ('82',))] unresolved [] b 101 escape height 120
+a 85 masks 27364 unsafe 27331 components [(20, ('86',)), (158, ('238/19', '248/19', '572/19'))] unresolved [] b 101 escape height 99
+a 89 masks 47139 unsafe 46991 components [(22, ('88',))] unresolved [] b 101 escape height 194
+a 91 masks 44224 unsafe 44168 components [(20, ('92',)), (186, ('112/5', '274/5'))] unresolved [] b 101 escape height 214
+a 95 masks 44844 unsafe 44605 components [(24, ('94',))] unresolved [] b 101 escape height 120
+a 97 masks 42277 unsafe 41268 components [(22, ('98',))] unresolved [] b 101 escape height 67

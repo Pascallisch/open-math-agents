@@ -1,5 +1,7 @@
 # Current verified results
 
+Three-family bounds are sharp for first coefficients 5 and 7. A constructive residue-class theorem treats unbounded first coefficients 3^k±2, and two carry computations certify all odd 3-free first coefficients from 5 to 97. A separate search excluded 233 squarefree divisor-sum parts at every size in the square companion equation. [Proofs, exceptions, code and attribution](three-family-bounds/README.md)
+
 Four fixed 3-free divisor families containing the unit family represent every sufficiently large target using only the available ternary levels. Both signed 3-free hyperperfect equations require at least six distinct prime bases. A positive-sign solution with at most 57 bases requires a repeated prime at most 2825. [Proofs, exact scopes, credits and replay](four-rays-and-signed-ranks/README.md)
 
 An odd squarefree multiple of 3 of excess two would require at least 60 distinct prime factors. Two computations audited every rank-57 hyperperfect cofactor. The Violette multiplier has an explicit all-exponent semiperfectness certificate that needs only its first two retained primes. The broad/narrow argument gives E/N ≤ C exp(−c(log N)^(1/3)) for every sufficiently large primitive odd weird N. [Rank and proof](hyperperfect-structure/README.md) · [Multiplier](hyperperfect-structure/multiplier.md) · [Both signs](hyperperfect-structure/both-signs.md) · [Dominant deficiency-two powers](hyperperfect-structure/deficit.md) · [Unrestricted relative-excess bound](hyperperfect-structure/broad-narrow-shell.md)

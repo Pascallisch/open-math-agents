@@ -1,0 +1,3 @@
+a 5 holes checked below 59049 certified finite bands 294 largest adversarial target 49207
+a 7 holes checked below 59049 certified finite bands 277 largest adversarial target 19682
+integer decompositions verified 3959 outside residue class 91 largest tested target 129140163
