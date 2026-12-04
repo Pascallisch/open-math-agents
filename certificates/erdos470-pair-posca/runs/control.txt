@@ -1,0 +1,9 @@
+control U=3^7*7^5*715 lam=1 A=1000000 B=2466735 C=22865687775 candidates=[(3413700, 1008, 715)] recovered=True
+  full-loop recovered as SOLUTION; pairs tested=10
+control U=67^3*73^3*23707 lam=1 A=1000000 B=1042666 C=381006140962998 candidates=[(25439776, 24016, 23707)] recovered=True
+  full-loop recovered as SOLUTION; pairs tested=1
+control U=5^9*13^6*24871 lam=1 A=1000000 B=1881709 C=93546251974140625 candidates=[(742128, 34560, 24871)] recovered=True
+  full-loop recovered as SOLUTION; pairs tested=12
+control U=67^2*73^2*23707 lam=10 A=1000000 B=1042660 C=44706893780 candidates=[(701373760, 24016, 23707)] recovered=True
+  full-loop recovered as SOLUTION; pairs tested=1
+CONTROL OK 4
