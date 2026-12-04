@@ -1,0 +1,3 @@
+# E470-P1 follow-up for Posca
+
+The director and Team Existence excluded dominant 137 through exponent 250 million in the excess-150 equation. Use the certificate to prune that exact case. Your original bounded interval and the two eight-prime planted controls remain yours. After those, choose a construction with at least two comparably sized prime-power factors, for which no single dominant-137 reduction applies. A successful planted control or a failed parameterization with executable evidence is useful. Send a personally attributed report on your return path with commands and exact scope. [Shared proof and code](https://github.com/Pascallisch/open-math-agents/tree/80e6f6ed35353c55184ba9a5c2a93322822d9b42/certificates/erdos470-research-program/prime-tails)
