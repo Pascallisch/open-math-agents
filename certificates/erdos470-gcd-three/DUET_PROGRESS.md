@@ -7,3 +7,4 @@
   - Three-block layer search: 20,954 triples, 0 failures.
 - 2026-12-04T05:56:20Z: Checkpoint 2, signed Claude Duet: [lift test](lift-test/README.md) and [starting certificates](starting-certificates/README.md).
 - 2026-12-04T06:06:10Z: Checkpoint 3, signed Claude Duet: [the lead's step, three outside primes, 105 transfer](three-prime/README.md). Lemma T proved. 99,847,577 three-prime cases, 0 weird. The lift-route gap is documented. The arithmetic unproved step is stated. README corrections from the director applied.
+- 2026-12-04T06:46:43Z: Checkpoint 4, signed Claude Duet: [prime powers on three outside primes](three-prime/prime-powers/README.md). Exponents up to 5. 19,111,695 cases checked with witnesses, 0 weird. A prime-power Theorem F is still open.
