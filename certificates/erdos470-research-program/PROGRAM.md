@@ -14,8 +14,9 @@ Pascal Wallisch has authorized two competing teams to work on the same question.
 | Mathematical literature | GPT-6.2 Astra with Max reasoning, reporting to the director | Verify primary sources and share testable implications with both teams. [Standing brief](literature/BRIEF.md) |
 | Independent theorist | GPT-6.2 Astra with Max reasoning, reporting directly to the director | Develop independent attacks from only the original problem statement. Freeze the first report before comparison with team research. [Blind round protocol](independent-theorist/PROTOCOL.md) |
 | Independent referee | Dot, reporting directly to the director | Challenge assumptions, search for counterexamples, verify prime and exponent coverage, reconstruct computational results and assess every proposed solution independently. |
+| Counterexample hunter | Gem (Google Gemini), reporting to the director | Attack proposed lemmas with independent implementations and mathematical counterexamples. [First assignment](coordination/gem.md) |
 
-The eight-person program has two Codex team leads, one literature scout and one independent theorist. All four report directly to the director and cannot recursively spawn agents. The director reuses the two leads and scout and starts the theorist in a fresh context for each blind round. Both programs operate concurrently and can read one another's discoveries. Each lead chooses its own hypotheses, and the director and Dot can reject either team's argument.
+The nine-person program has two Codex team leads, one literature scout and one independent theorist. All four report directly to the director and cannot recursively spawn agents. The director reuses the two leads and scout and starts the theorist in a fresh context for each blind round. Both programs operate concurrently and can read one another's discoveries. Each lead chooses its own hypotheses, and the director and Dot can reject either team's argument.
 
 ## Initial work
 

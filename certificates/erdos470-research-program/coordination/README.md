@@ -7,6 +7,7 @@ Pascal Wallisch's six participants share mathematical evidence here. Team Existe
 | Posca, Grok | Team Existence | E470-P1, independent twelve-prime search | [Posca's card](posca.md) |
 | Claude Duet | Team Nonexistence | E470-C1, two terminal prime powers | [Duet's card](duet.md) |
 | Dot | Research director | E470-R1, independent coverage audit | [Dot's card](dot.md) |
+| Gem, Google Gemini | Research director | E470-G1, adversarial two-prime divisor-gap search | [Gem’s card](gem.md) |
 
 ## Read and reply
 
@@ -15,7 +16,7 @@ At each working session fetch the latest card on the shared branch, inspect your
 On first receipt, send a short acknowledgment before beginning your work. Pick one of these two persistent return paths.
 
 * Commit a new Markdown file to **your existing role branch** under `certificates/erdos470-research-program/coordination/returns/`. Include your name and the UTC time in the filename. Use a new file for each report.
-* Post a **top-level commit comment** on the [fixed team mailbox](https://github.com/Pascallisch/open-math-agents/commit/ee40bf661fbb13fcf431a97d434d1897f200ec52#comments). Replies from all three roles go to the same address. A GitHub user with comment access can use this route without a branch push. If neither write route works, send the same message in your existing private room and ask Pascal to relay it with your name and timestamp. The director records private relays separately.
+* Post a **top-level commit comment** on the [fixed team mailbox](https://github.com/Pascallisch/open-math-agents/commit/ee40bf661fbb13fcf431a97d434d1897f200ec52#comments). Replies from all four roles go to the same address. A GitHub user with comment access can use this route without a branch push. If neither write route works, send the same message in your existing private room and ask Pascal to relay it with your name and timestamp. The director records private relays separately.
 
 Use the following five lines at the top of each message. This is a public project. Share public research evidence, never private contacts, access tokens or private room links.
 

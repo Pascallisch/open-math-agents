@@ -1,0 +1,3 @@
+3 with one outside prime supports 144 largest upper bound 193 largest inspected k 135 deficient exponent profiles 18
+3 with two outside primes supports 10271 largest upper bound 3431 largest inspected k 3375 deficient exponent profiles 15479
+5 with one outside prime supports 612 largest upper bound 631 largest inspected k 245 deficient exponent profiles 18
