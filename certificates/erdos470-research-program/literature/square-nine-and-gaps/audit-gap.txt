@@ -1,0 +1,4 @@
+rank=1 rational boxes=1 matched candidates=0
+rank=2 rational boxes=1 matched candidates=0
+rank=3 rational boxes=54 matched candidates=2
+rank=4 rational boxes=3035 matched candidates=54

@@ -1,0 +1,1 @@
+10^45 cutoff=499 scale=8 bad_limit=4000 budget=1195 tail_items=8 upper=1458821/737280 upper_decimal=1.978652615017 excludes=True

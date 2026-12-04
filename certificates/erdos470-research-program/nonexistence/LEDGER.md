@@ -99,3 +99,7 @@ Team Nonexistence and the director bracketed the smallest possible normalized de
 ## December 4, a finite interval criterion
 
 An odd weird integer exists exactly when a finite collection of rational intervals misses the target on some odd, saturating prime-power family. The director and both team leads checked the elementary converse via one padding prime. On cofinite divisor grids Team Nonexistence’s interval description gives an exact missing-sum count; the director supplied the counting formula, an independent recurrence valid on arbitrary grids, and a double check of 19,792 deficient core/prime pairs. This is a reformulation; existence remains open. [Proofs and reproduction](../affine-divisor-sums/README.md)
+
+## December 4, excess nine and divisor gaps
+
+The literature scout and director proved by different methods that an odd integer coprime to 3 with excess nine would exceed 10^45. Every solution in that family would be weird. The director used the scout’s least-counterexample restriction to verify Team Existence’s deficient-divisor gap identity for every odd deficient number with at most four distinct prime factors. [Proofs and independent computations](../literature/square-nine-and-gaps/README.md)

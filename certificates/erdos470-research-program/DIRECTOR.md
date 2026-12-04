@@ -111,3 +111,7 @@ An odd weird integer exists exactly when a finite collection of rational interva
 ## December 4, seven-member program
 
 The literature scout started with gpt-6.2-astra and ultra reasoning, acknowledged its assignment and checked two primary papers by Amato, Hasler, Melfi and Parton. Its first project is to compare the exact hypotheses in Theorem 3.1 and the reported odd-core trials with the team’s construction. Both competing leads can contact the scout. Dot and the director independently verify any proposed victory.
+
+## December 4, excess nine and divisor gaps
+
+The literature scout and director proved by different methods that an odd integer coprime to 3 with excess nine would exceed 10^45. Every solution in that family would be weird. The director used the scout’s least-counterexample restriction to verify Team Existence’s deficient-divisor gap identity for every odd deficient number with at most four distinct prime factors. [Proofs and independent computations](literature/square-nine-and-gaps/README.md)
