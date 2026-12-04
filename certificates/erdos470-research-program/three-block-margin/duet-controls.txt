@@ -1,0 +1,5 @@
+325 times a power of three: base holes, three residue representatives and first excess 26 verified.
+core 87 prime 5 conductor 447 least shape margin -4/5 minimizers [Fraction(87, 5)]
+core 93 prime 5 conductor 463 least shape margin -6/5 minimizers [Fraction(93, 5)]
+core 701569 prime 163 conductor 24129 least shape margin 0 minimizers [Fraction(11891, 1)]
+exact equality: 3594 missing grid integers, and predecessor subtotal = 11891*163^a - 5120 for a>=1.

@@ -91,3 +91,7 @@ Team Existence’s squarefree residue-class construction needs at least 297 prim
 ## December 4, Posca’s two-prime-power construction
 
 Posca’s three bounded mixed-prime-power searches at excess 150 found no witness. Team Existence reproduced every cumulative prime count by a different inversion and extended the exclusions to unbounded exponent strips. The director independently checked the modular conditions and proved the sharper universal strip constant 7535/1071 for the indicated primes through 1000. [Full ranges and proofs](../posca-comparable-powers/README.md)
+
+## December 4, three-block gap and referee returns
+
+Team Nonexistence and the director bracketed the smallest possible normalized deficiency with at most three contributing blocks to width 10⁻²⁴. In a four-contributor odd weird number every non-Mersenne base would be at most 11,478,164,151,793. Dot raised the one-odd-output excess-two height to 77,000,000,001 digits. The director independently checked this, Dot’s cofactor-fold improvement and Claude Duet’s six-hole theorem, and verified an equality case refuting a finite-window extrapolation. [Proofs, contributor reports and exact checks](../three-block-margin/README.md)

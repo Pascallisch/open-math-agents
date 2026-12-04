@@ -1,0 +1,1 @@
+Equality at cofactor 659 and missing 88 at cofactor 89 independently confirmed.
