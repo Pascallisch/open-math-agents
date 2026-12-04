@@ -1,0 +1,94 @@
+{
+  "sha": "2a94696730b20d023b4dd104d981bab1251a380f",
+  "program_sha256": "59cb79751476f5e220213489d7ae3a725f17b592ee8a37738f9d82ad0d004a03",
+  "saturated_signed_differences": [
+    -3310169861870782479102838941404075200239461904,
+    1655830052352335337397653327002033021317265681136
+  ],
+  "rows": [
+    {
+      "arguments": "400-200-0",
+      "external_progress_rows": 47,
+      "last": [
+        397,
+        4675440
+      ],
+      "log_sha256": "57ab31b1f5c4e11fec402df44c6891f28e96f4063cbb47a6b741e763dd133a9e",
+      "independent": "bound 400 digits 200 lambda_exp 0 total 4675440 pre_or_gcd_excluded 1625624 inversions 3049816 within_h_cap 0 within_rank 0 min_exponent 18"
+    },
+    {
+      "arguments": "400-200-20",
+      "external_progress_rows": 47,
+      "last": [
+        397,
+        5964737
+      ],
+      "log_sha256": "d554a3e97d3a36001c176b3e907b8a0fdfe11d2a02758bbd28991fdbcdc748e0",
+      "independent": "bound 400 digits 200 lambda_exp 20 total 5964737 pre_or_gcd_excluded 2026308 inversions 3938429 within_h_cap 0 within_rank 0 min_exponent 10"
+    },
+    {
+      "arguments": "1000-120-20",
+      "external_progress_rows": 137,
+      "last": [
+        997,
+        12175336
+      ],
+      "log_sha256": "326ec9e70ac539e7bcc9f9748af7326786412cdb054596aead5d3bc8f4c4df48",
+      "independent": "bound 1000 digits 120 lambda_exp 20 total 12175336 pre_or_gcd_excluded 4134872 inversions 8040464 within_h_cap 0 within_rank 0 min_exponent 9"
+    }
+  ],
+  "controls": [
+    {
+      "p": 3,
+      "a": 7,
+      "q": 7,
+      "b": 5,
+      "h": 715,
+      "lam": 1,
+      "s": 1008,
+      "D": 3413700,
+      "B": 2466735,
+      "C": 22865687775,
+      "rows": 10
+    },
+    {
+      "p": 67,
+      "a": 3,
+      "q": 73,
+      "b": 3,
+      "h": 23707,
+      "lam": 1,
+      "s": 24016,
+      "D": 25439776,
+      "B": 1042666,
+      "C": 381006140962998,
+      "rows": 1
+    },
+    {
+      "p": 5,
+      "a": 9,
+      "q": 13,
+      "b": 6,
+      "h": 24871,
+      "lam": 1,
+      "s": 34560,
+      "D": 742128,
+      "B": 1881709,
+      "C": 93546251974140625,
+      "rows": 12
+    },
+    {
+      "p": 67,
+      "a": 2,
+      "q": 73,
+      "b": 2,
+      "h": 23707,
+      "lam": 10,
+      "s": 24016,
+      "D": 701373760,
+      "B": 1042660,
+      "C": 44706893780,
+      "rows": 1
+    }
+  ]
+}

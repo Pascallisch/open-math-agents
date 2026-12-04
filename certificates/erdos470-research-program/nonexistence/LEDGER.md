@@ -87,3 +87,7 @@ Team Nonexistence proved that every odd weird integer would require at least fou
 ## Construction and prime density
 
 Team Existence’s squarefree residue-class construction needs at least 297 primes and 937 digits modulo six, or 87,065 primes and 500,036 digits modulo ten. Team Nonexistence proved a sufficient condition using the density of fresh primes, including a deficient core allowing 29,260,006 arbitrary fresh prime powers. These bounds are specific to the stated families. [Proof and exact checks](../four-contributing-blocks/constructive-and-sparse.md)
+
+## December 4, Posca’s two-prime-power construction
+
+Posca’s three bounded mixed-prime-power searches at excess 150 found no witness. Team Existence reproduced every cumulative prime count by a different inversion and extended the exclusions to unbounded exponent strips. The director independently checked the modular conditions and proved the sharper universal strip constant 7535/1071 for the indicated primes through 1000. [Full ranges and proofs](../posca-comparable-powers/README.md)

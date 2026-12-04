@@ -1,0 +1,1 @@
+bound 400 digits 200 lambda_exp 20 total 5964737 pre_or_gcd_excluded 2026308 inversions 3938429 within_h_cap 0 within_rank 0 min_exponent 10

@@ -1,0 +1,3 @@
+137 allowed primes, all exponent residues, global constant 7535/1071
+Smallest permitted coefficients bounded below by 210, 360, 62, 8 on the four small bases.
+Checked elementary divisor-sum congruences on odd cofactors coprime to six through 20000.

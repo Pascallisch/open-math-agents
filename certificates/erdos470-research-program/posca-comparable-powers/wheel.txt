@@ -1,0 +1,4 @@
+through 400 worst {'q': 137, 'period': 240, 'possible_residues': 192, 'smallest_t': 8, 'quadratic_factor': '7535/1071'}
+through 1000 worst {'q': 137, 'period': 240, 'possible_residues': 192, 'smallest_t': 8, 'quadratic_factor': '7535/1071'}
+first four [{'q': 67, 'period': 1056, 'possible_residues': 960, 'smallest_t': 210, 'quadratic_factor': '737/2809'}, {'q': 73, 'period': 80, 'possible_residues': 72, 'smallest_t': 360, 'quadratic_factor': '803/5251'}, {'q': 107, 'period': 160, 'possible_residues': 144, 'smallest_t': 62, 'quadratic_factor': '5885/6609'}, {'q': 137, 'period': 240, 'possible_residues': 192, 'smallest_t': 8, 'quadratic_factor': '7535/1071'}]
+total bases 137 complete exponent periods tested 46108

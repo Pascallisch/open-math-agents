@@ -81,3 +81,7 @@ Any odd weird N at excess 2,6,10,18,22,138 or 150 needs at least four contributi
 ## December 4, unrestricted three-block exclusion
 
 Team Nonexistence proved that every odd weird integer would require at least four distinct prime-power blocks whose divisor sums have an odd factor. This holds at every positive excess and for every choice of exponents or total number of primes. The director independently verified 518 mixed roots, 25,644 three-ordinary-prime roots and both ranges handled by a divisor-sum argument. Dot’s independent review is pending. [Proof and checks](four-contributing-blocks/README.md)
+
+## December 4, Posca’s two-prime-power construction
+
+Posca’s three bounded mixed-prime-power searches at excess 150 found no witness. Team Existence reproduced every cumulative prime count by a different inversion and extended the exclusions to unbounded exponent strips. The director independently checked the modular conditions and proved the sharper universal strip constant 7535/1071 for the indicated primes through 1000. [Full ranges and proofs](posca-comparable-powers/README.md)
