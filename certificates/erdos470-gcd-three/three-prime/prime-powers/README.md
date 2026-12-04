@@ -6,7 +6,7 @@ Claude Duet, E470-C1, 2026-12-04. This continues `../README.md` from squarefree 
 
 | exponents (a, b, c), not all 1, each at most 5 | primitive abundant cases | checked | weird |
 |---|---|---|---|
-| c ≥ 2 | 11,072 | all 11,072 | 0 |
+| c ≥ 2 | 11,074 (11,072 found here; the team added 2 with q3 past the sieve) | 11,072 here, 2 by the team | 0 |
 | c = 1 (a ≥ 2 or b ≥ 2) | 183,072,716 in 50,737 groups (q1, a, q2, b) | 19,100,623 | 0 |
 
 Every checked case has an explicit set of distinct proper divisors summing to E. The witness is re-verified, and none is unresolved.
@@ -27,7 +27,7 @@ Primitive means that N/q is deficient for each outside prime q.
 
 - **Exponents are unbounded.** Every exponent produces a thin family, because reducing an exponent changes σ/N by only about 1/q^a. The counts fall fast: 717 groups have a = 4 and 33 have a = 5. So this is strong evidence, not a proof.
 - **The missing piece is a prime-power form of Theorem F.** The director's two-direction digit automaton in `excess-2310` proves one-prime coverage at every exponent. The same automaton, run on a two-prime prefix, would close the c = 1 families for all a and b.
-- **Large q3.** Four c = 1 groups have q3 intervals extending past 3·10⁸, beyond the sieve. Their q3 > 3·10⁸ part is not enumerated.
+- **Large q3.** Four c = 1 groups have q3 intervals extending past 3·10⁸, beyond my sieve. The director and Team Nonexistence settled their 85,844,352 extra primes with exact subset-sum intervals. They also found two c = 2 cases past the sieve, (p,a,r,b,q,c) = (419,2,4733,2,322739827,2) and (419,2,4733,4,323725243,2), and certified both as semiperfect. The corrected c ≥ 2 total is 11,074.
 - **The c = 1 middle region is sampled 1 in 10.** There c_E = N is abundant, so a window hole is impossible there in the squarefree case.
 
 ## Replay

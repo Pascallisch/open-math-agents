@@ -1,0 +1,606 @@
+done h 3
+done h 5
+done h 7
+done h 9
+done h 11
+done h 13
+done h 15
+done h 17
+done h 19
+PAIR h=21 p=5 a=5 p_smallest=False fills=True margin=5
+done h 21
+done h 23
+PAIR h=25 p=3 a=7 p_smallest=True fills=True margin=19/6
+done h 25
+PAIR h=27 p=5 a=5 p_smallest=False fills=True margin=16/5
+PAIR h=27 p=7 a=4 p_smallest=False fills=True margin=5/3
+done h 27
+done h 29
+done h 31
+PAIR h=33 p=5 a=5 p_smallest=False fills=True margin=14/5
+PAIR h=33 p=7 a=4 p_smallest=False fills=True margin=1
+done h 33
+PAIR h=35 p=3 a=7 p_smallest=True fills=True margin=50/9
+done h 35
+done h 37
+PAIR h=39 p=5 a=5 p_smallest=False fills=True margin=12/5
+done h 39
+done h 41
+done h 43
+PAIR h=45 p=7 a=5 p_smallest=False fills=True margin=13
+PAIR h=45 p=11 a=4 p_smallest=False fills=True margin=54/5
+PAIR h=45 p=13 a=4 p_smallest=False fills=True margin=19/2
+PAIR h=45 p=17 a=3 p_smallest=False fills=True margin=None
+PAIR h=45 p=19 a=3 p_smallest=False fills=True margin=None
+done h 45
+done h 47
+PAIR h=49 p=3 a=8 p_smallest=True fills=True margin=41/18
+done h 49
+PAIR h=51 p=5 a=5 p_smallest=False fills=True margin=8/5
+done h 51
+done h 53
+PAIR h=55 p=3 a=8 p_smallest=True fills=True margin=47/9
+done h 55
+PAIR h=57 p=5 a=6 p_smallest=False fills=True margin=6/5
+done h 57
+done h 59
+done h 61
+PAIR h=63 p=5 a=6 p_smallest=False fills=True margin=52/5
+PAIR h=63 p=11 a=4 p_smallest=False fills=True margin=47/5
+PAIR h=63 p=13 a=4 p_smallest=False fills=True margin=23/3
+PAIR h=63 p=17 a=3 p_smallest=False fills=True margin=11/2
+PAIR h=63 p=19 a=3 p_smallest=False fills=True margin=43/9
+done h 63
+PAIR h=65 p=3 a=8 p_smallest=True fills=True margin=49/9
+done h 65
+done h 67
+PAIR h=69 p=5 a=6 p_smallest=False fills=True margin=2/5
+done h 69
+done h 71
+done h 73
+PAIR h=75 p=7 a=5 p_smallest=False fills=True margin=173/21
+PAIR h=75 p=11 a=4 p_smallest=False fills=True margin=32/5
+PAIR h=75 p=13 a=4 p_smallest=False fills=True margin=13/3
+PAIR h=75 p=17 a=3 p_smallest=False fills=True margin=27/4
+done h 75
+PAIR h=77 p=3 a=8 p_smallest=True fills=True margin=67/9
+PAIR h=77 p=5 a=6 p_smallest=True fills=True margin=13/5
+done h 77
+done h 79
+PAIR h=81 p=5 a=6 p_smallest=False fills=True margin=29/4
+PAIR h=81 p=7 a=5 p_smallest=False fills=True margin=151/42
+done h 81
+done h 83
+PAIR h=85 p=3 a=8 p_smallest=True fills=True margin=142/27
+done h 85
+done h 87
+done h 89
+PAIR h=91 p=3 a=8 p_smallest=True fills=True margin=148/27
+PAIR h=91 p=5 a=6 p_smallest=True fills=True margin=19/5
+done h 91
+done h 93
+PAIR h=95 p=3 a=8 p_smallest=True fills=True margin=146/27
+done h 95
+done h 97
+PAIR h=99 p=5 a=6 p_smallest=False fills=True margin=10
+PAIR h=99 p=7 a=5 p_smallest=False fills=True margin=48/7
+PAIR h=99 p=13 a=4 p_smallest=False fills=True margin=4
+PAIR h=99 p=17 a=4 p_smallest=False fills=True margin=3/4
+done h 99
+done h 101
+done h 103
+PAIR h=105 p=11 a=4 p_smallest=False fills=True margin=101/5
+PAIR h=105 p=13 a=4 p_smallest=False fills=True margin=17
+PAIR h=105 p=17 a=4 p_smallest=False fills=True margin=22
+PAIR h=105 p=19 a=3 p_smallest=False fills=True margin=62/3
+done h 105
+done h 107
+done h 109
+done h 111
+done h 113
+PAIR h=115 p=3 a=9 p_smallest=True fills=True margin=154/27
+done h 115
+PAIR h=117 p=5 a=6 p_smallest=False fills=True margin=21/2
+PAIR h=117 p=7 a=5 p_smallest=False fills=True margin=181/21
+PAIR h=117 p=11 a=4 p_smallest=False fills=True margin=26/5
+done h 117
+PAIR h=119 p=3 a=9 p_smallest=True fills=True margin=152/27
+PAIR h=119 p=5 a=6 p_smallest=True fills=True margin=16/5
+done h 119
+done h 121
+done h 123
+PAIR h=125 p=3 a=9 p_smallest=True fills=True margin=158/27
+done h 125
+done h 127
+done h 129
+done h 131
+PAIR h=133 p=3 a=9 p_smallest=True fills=True margin=154/27
+PAIR h=133 p=5 a=6 p_smallest=True fills=True margin=12/5
+done h 133
+PAIR h=135 p=7 a=5 p_smallest=False fills=True margin=145/7
+PAIR h=135 p=11 a=4 p_smallest=False fills=True margin=192/11
+PAIR h=135 p=13 a=4 p_smallest=False fills=True margin=23
+PAIR h=135 p=17 a=4 p_smallest=False fills=True margin=21
+PAIR h=135 p=19 a=4 p_smallest=False fills=True margin=58/3
+done h 135
+done h 137
+done h 139
+done h 141
+PAIR h=143 p=3 a=9 p_smallest=True fills=True margin=121/27
+done h 143
+PAIR h=145 p=3 a=9 p_smallest=True fills=True margin=137/27
+done h 145
+PAIR h=147 p=5 a=6 p_smallest=False fills=True margin=251/25
+PAIR h=147 p=11 a=4 p_smallest=False fills=True margin=29/5
+PAIR h=147 p=13 a=4 p_smallest=False fills=True margin=2
+done h 147
+done h 149
+done h 151
+PAIR h=153 p=5 a=6 p_smallest=False fills=True margin=473/50
+PAIR h=153 p=7 a=5 p_smallest=False fills=True margin=46/7
+PAIR h=153 p=11 a=4 p_smallest=False fills=True margin=12/5
+done h 153
+PAIR h=155 p=3 a=9 p_smallest=True fills=True margin=139/27
+done h 155
+done h 157
+done h 159
+PAIR h=161 p=3 a=9 p_smallest=True fills=True margin=158/27
+done h 161
+done h 163
+PAIR h=165 p=7 a=5 p_smallest=False fills=True margin=124/7
+PAIR h=165 p=13 a=4 p_smallest=False fills=True margin=26
+PAIR h=165 p=17 a=4 p_smallest=False fills=True margin=20
+PAIR h=165 p=19 a=4 p_smallest=False fills=True margin=18
+done h 165
+done h 167
+done h 169
+PAIR h=171 p=5 a=6 p_smallest=False fills=True margin=243/25
+PAIR h=171 p=7 a=5 p_smallest=False fills=True margin=139/21
+PAIR h=171 p=11 a=4 p_smallest=False fills=True margin=1
+done h 171
+done h 173
+PAIR h=175 p=3 a=9 p_smallest=True fills=True margin=350/27
+PAIR h=175 p=11 a=4 p_smallest=False fills=True margin=329/55
+PAIR h=175 p=13 a=4 p_smallest=False fills=True margin=263/39
+PAIR h=175 p=17 a=4 p_smallest=False fills=True margin=7/2
+done h 175
+done h 177
+done h 179
+done h 181
+done h 183
+PAIR h=185 p=3 a=9 p_smallest=True fills=True margin=145/27
+done h 185
+PAIR h=187 p=3 a=9 p_smallest=True fills=True margin=161/27
+done h 187
+PAIR h=189 p=5 a=6 p_smallest=False fills=True margin=381/25
+PAIR h=189 p=11 a=4 p_smallest=False fills=True margin=194/11
+PAIR h=189 p=13 a=4 p_smallest=False fills=True margin=686/39
+PAIR h=189 p=17 a=4 p_smallest=False fills=True margin=19
+PAIR h=189 p=19 a=4 p_smallest=False fills=True margin=151/9
+done h 189
+done h 191
+done h 193
+PAIR h=195 p=7 a=5 p_smallest=False fills=True margin=130/7
+PAIR h=195 p=11 a=4 p_smallest=False fills=True margin=653/55
+PAIR h=195 p=17 a=4 p_smallest=False fills=True margin=19
+PAIR h=195 p=19 a=4 p_smallest=False fills=True margin=50/3
+done h 195
+done h 197
+done h 199
+done h 201
+PAIR h=203 p=3 a=9 p_smallest=True fills=True margin=178/27
+done h 203
+PAIR h=205 p=3 a=9 p_smallest=True fills=True margin=149/27
+done h 205
+PAIR h=207 p=5 a=6 p_smallest=False fills=True margin=256/25
+PAIR h=207 p=7 a=5 p_smallest=False fills=True margin=53/7
+done h 207
+PAIR h=209 p=3 a=9 p_smallest=True fills=True margin=181/27
+done h 209
+done h 211
+done h 213
+PAIR h=215 p=3 a=9 p_smallest=True fills=True margin=151/27
+done h 215
+PAIR h=217 p=3 a=9 p_smallest=True fills=True margin=194/27
+done h 217
+done h 219
+PAIR h=221 p=3 a=9 p_smallest=True fills=True margin=169/27
+done h 221
+done h 223
+PAIR h=225 p=7 a=5 p_smallest=False fills=True margin=1021/42
+PAIR h=225 p=11 a=4 p_smallest=False fills=True margin=2513/110
+PAIR h=225 p=13 a=4 p_smallest=False fills=True margin=3007/156
+PAIR h=225 p=17 a=4 p_smallest=False fills=True margin=531/16
+PAIR h=225 p=19 a=4 p_smallest=False fills=True margin=547/18
+done h 225
+done h 227
+done h 229
+PAIR h=231 p=5 a=6 p_smallest=False fills=True margin=399/25
+PAIR h=231 p=13 a=4 p_smallest=False fills=True margin=240/13
+PAIR h=231 p=17 a=4 p_smallest=False fills=True margin=23
+PAIR h=231 p=19 a=4 p_smallest=False fills=True margin=61/3
+done h 231
+done h 233
+PAIR h=235 p=3 a=9 p_smallest=True fills=True margin=161/27
+done h 235
+done h 237
+done h 239
+done h 241
+PAIR h=243 p=5 a=6 p_smallest=False fills=True margin=242/25
+PAIR h=243 p=7 a=5 p_smallest=False fills=True margin=197/21
+done h 243
+PAIR h=245 p=3 a=9 p_smallest=True fills=True margin=863/81
+PAIR h=245 p=11 a=5 p_smallest=False fills=True margin=146/55
+PAIR h=245 p=13 a=4 p_smallest=False fills=True margin=99/26
+done h 245
+PAIR h=247 p=3 a=9 p_smallest=True fills=True margin=430/81
+done h 247
+done h 249
+done h 251
+PAIR h=253 p=3 a=9 p_smallest=True fills=True margin=454/81
+done h 253
+PAIR h=255 p=7 a=5 p_smallest=False fills=True margin=125/7
+PAIR h=255 p=11 a=5 p_smallest=False fills=True margin=771/55
+PAIR h=255 p=13 a=4 p_smallest=False fills=True margin=135/13
+PAIR h=255 p=19 a=4 p_smallest=False fills=True margin=14
+done h 255
+done h 257
+PAIR h=259 p=3 a=9 p_smallest=True fills=True margin=442/81
+done h 259
+PAIR h=261 p=5 a=7 p_smallest=False fills=True margin=493/50
+PAIR h=261 p=7 a=5 p_smallest=False fills=True margin=72/7
+done h 261
+done h 263
+PAIR h=265 p=3 a=9 p_smallest=True fills=True margin=430/81
+done h 265
+done h 267
+done h 269
+done h 271
+PAIR h=273 p=5 a=7 p_smallest=False fills=True margin=437/25
+PAIR h=273 p=11 a=5 p_smallest=False fills=True margin=989/55
+PAIR h=273 p=17 a=4 p_smallest=False fills=True margin=21
+PAIR h=273 p=19 a=4 p_smallest=False fills=True margin=161/9
+done h 273
+PAIR h=275 p=3 a=9 p_smallest=True fills=True margin=920/81
+PAIR h=275 p=7 a=5 p_smallest=False fills=True margin=13
+done h 275
+done h 277
+PAIR h=279 p=5 a=7 p_smallest=False fills=True margin=251/25
+PAIR h=279 p=7 a=5 p_smallest=False fills=True margin=235/21
+done h 279
+done h 281
+done h 283
+PAIR h=285 p=7 a=6 p_smallest=False fills=True margin=129/7
+PAIR h=285 p=11 a=5 p_smallest=False fills=True margin=177/11
+PAIR h=285 p=13 a=4 p_smallest=False fills=True margin=157/13
+PAIR h=285 p=17 a=4 p_smallest=False fills=True margin=16
+done h 285
+PAIR h=287 p=3 a=9 p_smallest=True fills=True margin=446/81
+done h 287
+done h 289
+done h 291
+done h 293
+PAIR h=295 p=3 a=9 p_smallest=True fills=True margin=442/81
+done h 295
+PAIR h=297 p=5 a=7 p_smallest=False fills=True margin=388/25
+PAIR h=297 p=7 a=6 p_smallest=False fills=True margin=129/7
+PAIR h=297 p=13 a=4 p_smallest=False fills=True margin=238/13
+PAIR h=297 p=17 a=4 p_smallest=False fills=True margin=15
+PAIR h=297 p=19 a=4 p_smallest=False fills=True margin=35/3
+done h 297
+PAIR h=299 p=3 a=9 p_smallest=True fills=True margin=458/81
+done h 299
+PAIR h=301 p=3 a=9 p_smallest=True fills=True margin=448/81
+done h 301
+done h 303
+PAIR h=305 p=3 a=9 p_smallest=True fills=True margin=446/81
+done h 305
+done h 307
+done h 309
+done h 311
+done h 313
+PAIR h=315 p=11 a=5 p_smallest=False fills=True margin=2407/55
+PAIR h=315 p=13 a=4 p_smallest=False fills=True margin=491/13
+PAIR h=315 p=17 a=4 p_smallest=False fills=True margin=713/17
+PAIR h=315 p=19 a=4 p_smallest=False fills=True margin=161/3
+done h 315
+done h 317
+PAIR h=319 p=3 a=9 p_smallest=True fills=True margin=299/81
+done h 319
+done h 321
+PAIR h=323 p=3 a=9 p_smallest=True fills=True margin=5/3
+done h 323
+PAIR h=325 p=3 a=9 p_smallest=True fills=True margin=967/81
+PAIR h=325 p=7 a=6 p_smallest=False fills=True margin=40/3
+done h 325
+done h 327
+PAIR h=329 p=3 a=10 p_smallest=True fills=True margin=452/81
+done h 329
+done h 331
+PAIR h=333 p=5 a=7 p_smallest=False fills=True margin=529/50
+PAIR h=333 p=7 a=6 p_smallest=False fills=True margin=226/21
+done h 333
+PAIR h=335 p=3 a=10 p_smallest=True fills=True margin=458/81
+done h 335
+done h 337
+done h 339
+PAIR h=341 p=3 a=10 p_smallest=True fills=True margin=301/81
+done h 341
+PAIR h=343 p=3 a=10 p_smallest=True fills=True margin=454/81
+done h 343
+PAIR h=345 p=7 a=6 p_smallest=False fills=True margin=752/49
+PAIR h=345 p=11 a=5 p_smallest=False fills=True margin=1113/55
+PAIR h=345 p=13 a=4 p_smallest=False fills=True margin=201/13
+PAIR h=345 p=17 a=4 p_smallest=False fills=True margin=14
+PAIR h=345 p=19 a=4 p_smallest=False fills=True margin=10
+done h 345
+done h 347
+done h 349
+PAIR h=351 p=5 a=7 p_smallest=False fills=True margin=444/25
+PAIR h=351 p=7 a=6 p_smallest=False fills=True margin=2374/147
+PAIR h=351 p=11 a=5 p_smallest=False fills=True margin=254/11
+PAIR h=351 p=17 a=4 p_smallest=False fills=True margin=10
+PAIR h=351 p=19 a=4 p_smallest=False fills=True margin=55/9
+done h 351
+done h 353
+PAIR h=355 p=3 a=10 p_smallest=True fills=True margin=466/81
+done h 355
+PAIR h=357 p=5 a=7 p_smallest=False fills=True margin=533/25
+PAIR h=357 p=11 a=5 p_smallest=False fills=True margin=1053/55
+PAIR h=357 p=13 a=4 p_smallest=False fills=True margin=189/13
+PAIR h=357 p=19 a=4 p_smallest=False fills=True margin=13
+done h 357
+done h 359
+done h 361
+PAIR h=363 p=5 a=7 p_smallest=False fills=True margin=312/25
+PAIR h=363 p=7 a=6 p_smallest=False fills=True margin=1280/147
+done h 363
+PAIR h=365 p=3 a=10 p_smallest=True fills=True margin=470/81
+done h 365
+done h 367
+PAIR h=369 p=5 a=7 p_smallest=False fills=True margin=547/50
+PAIR h=369 p=7 a=6 p_smallest=False fills=True margin=473/49
+done h 369
+PAIR h=371 p=3 a=10 p_smallest=True fills=True margin=458/81
+done h 371
+done h 373
+PAIR h=375 p=7 a=6 p_smallest=False fills=True margin=762/49
+PAIR h=375 p=11 a=5 p_smallest=False fills=True margin=802/55
+PAIR h=375 p=13 a=4 p_smallest=False fills=True margin=223/13
+PAIR h=375 p=17 a=4 p_smallest=False fills=True margin=13
+PAIR h=375 p=19 a=4 p_smallest=False fills=True margin=26/3
+done h 375
+PAIR h=377 p=3 a=10 p_smallest=True fills=True margin=5/3
+done h 377
+done h 379
+done h 381
+done h 383
+PAIR h=385 p=3 a=10 p_smallest=True fills=True margin=1403/81
+PAIR h=385 p=13 a=4 p_smallest=False fills=True margin=166/13
+PAIR h=385 p=17 a=4 p_smallest=False fills=True margin=250/17
+PAIR h=385 p=19 a=4 p_smallest=False fills=True margin=294/19
+done h 385
+PAIR h=387 p=5 a=7 p_smallest=False fills=True margin=47/5
+PAIR h=387 p=7 a=6 p_smallest=False fills=True margin=1444/147
+done h 387
+done h 389
+done h 391
+done h 393
+PAIR h=395 p=3 a=10 p_smallest=True fills=True margin=482/81
+done h 395
+done h 397
+PAIR h=399 p=5 a=7 p_smallest=False fills=True margin=98/5
+PAIR h=399 p=11 a=5 p_smallest=False fills=True margin=160/11
+PAIR h=399 p=13 a=4 p_smallest=False fills=True margin=571/39
+PAIR h=399 p=17 a=4 p_smallest=False fills=True margin=145/17
+done h 399
+done h 401
+PAIR h=403 p=3 a=10 p_smallest=True fills=True margin=1/3
+done h 403
+PAIR h=405 p=7 a=6 p_smallest=False fills=True margin=1213/49
+PAIR h=405 p=11 a=5 p_smallest=False fills=True margin=1608/55
+PAIR h=405 p=13 a=4 p_smallest=False fills=True margin=841/26
+PAIR h=405 p=17 a=4 p_smallest=False fills=True margin=4179/136
+PAIR h=405 p=19 a=4 p_smallest=False fills=True margin=1750/57
+done h 405
+PAIR h=407 p=3 a=10 p_smallest=True fills=True margin=343/81
+done h 407
+done h 409
+done h 411
+PAIR h=413 p=3 a=10 p_smallest=True fills=True margin=464/81
+done h 413
+PAIR h=415 p=3 a=10 p_smallest=True fills=True margin=407/81
+done h 415
+done h 417
+done h 419
+done h 421
+PAIR h=423 p=5 a=7 p_smallest=False fills=True margin=48/5
+PAIR h=423 p=7 a=6 p_smallest=False fills=True margin=67/7
+done h 423
+PAIR h=425 p=3 a=10 p_smallest=True fills=True margin=976/81
+PAIR h=425 p=7 a=6 p_smallest=False fills=True margin=431/49
+done h 425
+PAIR h=427 p=3 a=10 p_smallest=True fills=True margin=466/81
+done h 427
+PAIR h=429 p=5 a=7 p_smallest=False fills=True margin=73/5
+PAIR h=429 p=7 a=6 p_smallest=False fills=True margin=822/49
+done h 429
+done h 431
+done h 433
+PAIR h=435 p=7 a=6 p_smallest=False fills=True margin=782/49
+PAIR h=435 p=11 a=5 p_smallest=False fills=True margin=166/11
+PAIR h=435 p=13 a=4 p_smallest=False fills=True margin=267/13
+PAIR h=435 p=17 a=4 p_smallest=False fills=True margin=11
+PAIR h=435 p=19 a=4 p_smallest=False fills=True margin=6
+done h 435
+done h 437
+done h 439
+PAIR h=441 p=5 a=7 p_smallest=False fills=True margin=397/20
+PAIR h=441 p=11 a=5 p_smallest=False fills=True margin=3001/110
+PAIR h=441 p=13 a=4 p_smallest=False fills=True margin=1395/52
+PAIR h=441 p=17 a=4 p_smallest=False fills=True margin=5269/272
+PAIR h=441 p=19 a=4 p_smallest=False fills=True margin=1933/114
+done h 441
+done h 443
+PAIR h=445 p=3 a=10 p_smallest=True fills=True margin=413/81
+done h 445
+done h 447
+done h 449
+PAIR h=451 p=3 a=10 p_smallest=True fills=True margin=13/3
+done h 451
+done h 453
+PAIR h=455 p=3 a=10 p_smallest=True fills=True margin=1324/81
+PAIR h=455 p=11 a=5 p_smallest=False fills=True margin=926/55
+PAIR h=455 p=17 a=4 p_smallest=False fills=True margin=246/17
+PAIR h=455 p=19 a=4 p_smallest=False fills=True margin=880/57
+done h 455
+done h 457
+PAIR h=459 p=5 a=7 p_smallest=False fills=True margin=403/25
+PAIR h=459 p=7 a=6 p_smallest=False fills=True margin=619/49
+PAIR h=459 p=11 a=5 p_smallest=False fills=True margin=170/11
+PAIR h=459 p=13 a=4 p_smallest=False fills=True margin=15
+done h 459
+done h 461
+done h 463
+PAIR h=465 p=7 a=6 p_smallest=False fills=True margin=792/49
+PAIR h=465 p=11 a=5 p_smallest=False fills=True margin=844/55
+PAIR h=465 p=13 a=4 p_smallest=False fills=True margin=276/13
+PAIR h=465 p=17 a=4 p_smallest=False fills=True margin=10
+PAIR h=465 p=19 a=4 p_smallest=False fills=True margin=14/3
+done h 465
+done h 467
+PAIR h=469 p=3 a=10 p_smallest=True fills=True margin=472/81
+done h 469
+done h 471
+PAIR h=473 p=3 a=10 p_smallest=True fills=True margin=11/3
+done h 473
+PAIR h=475 p=3 a=10 p_smallest=True fills=True margin=1013/81
+PAIR h=475 p=7 a=6 p_smallest=False fills=True margin=1252/147
+done h 475
+PAIR h=477 p=5 a=7 p_smallest=False fills=True margin=99/10
+PAIR h=477 p=7 a=6 p_smallest=False fills=True margin=258/49
+done h 477
+done h 479
+done h 481
+PAIR h=483 p=5 a=7 p_smallest=False fills=True margin=106/5
+PAIR h=483 p=11 a=5 p_smallest=False fills=True margin=804/55
+PAIR h=483 p=13 a=5 p_smallest=False fills=True margin=219/13
+PAIR h=483 p=17 a=4 p_smallest=False fills=True margin=163/17
+PAIR h=483 p=19 a=4 p_smallest=False fills=True margin=17/3
+done h 483
+PAIR h=485 p=3 a=10 p_smallest=True fills=True margin=421/81
+done h 485
+done h 487
+done h 489
+done h 491
+done h 493
+PAIR h=495 p=7 a=6 p_smallest=False fills=True margin=1507/49
+PAIR h=495 p=13 a=5 p_smallest=False fills=True margin=662/13
+PAIR h=495 p=17 a=4 p_smallest=False fills=True margin=1505/34
+PAIR h=495 p=19 a=4 p_smallest=False fills=True margin=834/19
+done h 495
+PAIR h=497 p=3 a=10 p_smallest=True fills=True margin=476/81
+done h 497
+done h 499
+done h 501
+done h 503
+PAIR h=505 p=3 a=10 p_smallest=True fills=True margin=425/81
+done h 505
+PAIR h=507 p=5 a=7 p_smallest=False fills=True margin=51/5
+PAIR h=507 p=7 a=6 p_smallest=False fills=True margin=428/49
+done h 507
+done h 509
+PAIR h=511 p=3 a=10 p_smallest=True fills=True margin=478/81
+done h 511
+PAIR h=513 p=5 a=7 p_smallest=False fills=True margin=441/25
+PAIR h=513 p=7 a=6 p_smallest=False fills=True margin=1891/147
+PAIR h=513 p=11 a=5 p_smallest=False fills=True margin=168/11
+PAIR h=513 p=13 a=5 p_smallest=False fills=True margin=35/3
+done h 513
+PAIR h=515 p=3 a=10 p_smallest=True fills=True margin=427/81
+done h 515
+PAIR h=517 p=3 a=10 p_smallest=True fills=True margin=7/3
+done h 517
+done h 519
+done h 521
+done h 523
+PAIR h=525 p=11 a=5 p_smallest=False fills=True margin=2011/55
+PAIR h=525 p=13 a=5 p_smallest=False fills=True margin=1223/39
+PAIR h=525 p=17 a=4 p_smallest=False fills=True margin=699/17
+PAIR h=525 p=19 a=4 p_smallest=False fills=True margin=6409/171
+done h 525
+done h 527
+done h 529
+PAIR h=531 p=5 a=7 p_smallest=False fills=True margin=51/5
+PAIR h=531 p=7 a=6 p_smallest=False fills=True margin=253/49
+done h 531
+done h 533
+PAIR h=535 p=3 a=10 p_smallest=True fills=True margin=431/81
+done h 535
+done h 537
+PAIR h=539 p=3 a=10 p_smallest=True fills=True margin=1093/81
+PAIR h=539 p=5 a=7 p_smallest=True fills=True margin=261/25
+done h 539
+done h 541
+done h 543
+PAIR h=545 p=3 a=10 p_smallest=True fills=True margin=433/81
+done h 545
+done h 547
+PAIR h=549 p=5 a=7 p_smallest=False fills=True margin=103/10
+PAIR h=549 p=7 a=6 p_smallest=False fills=True margin=754/147
+done h 549
+done h 551
+PAIR h=553 p=3 a=10 p_smallest=True fills=True margin=484/81
+done h 553
+PAIR h=555 p=7 a=6 p_smallest=False fills=True margin=822/49
+PAIR h=555 p=11 a=5 p_smallest=False fills=True margin=986/55
+PAIR h=555 p=13 a=5 p_smallest=False fills=True margin=180/13
+PAIR h=555 p=17 a=4 p_smallest=False fills=True margin=7
+PAIR h=555 p=19 a=4 p_smallest=False fills=True margin=2/3
+done h 555
+done h 557
+done h 559
+PAIR h=561 p=5 a=7 p_smallest=False fills=True margin=427/25
+PAIR h=561 p=7 a=6 p_smallest=False fills=True margin=741/49
+PAIR h=561 p=13 a=5 p_smallest=False fills=True margin=1
+done h 561
+done h 563
+PAIR h=565 p=3 a=10 p_smallest=True fills=True margin=437/81
+done h 565
+PAIR h=567 p=5 a=7 p_smallest=False fills=True margin=624/25
+PAIR h=567 p=11 a=5 p_smallest=False fills=True margin=1699/55
+PAIR h=567 p=13 a=5 p_smallest=False fills=True margin=1091/39
+PAIR h=567 p=17 a=4 p_smallest=False fills=True margin=889/34
+PAIR h=567 p=19 a=4 p_smallest=False fills=True margin=3922/171
+done h 567
+done h 569
+done h 571
+done h 573
+PAIR h=575 p=3 a=10 p_smallest=True fills=True margin=1087/81
+PAIR h=575 p=7 a=6 p_smallest=False fills=True margin=390/49
+done h 575
+done h 577
+done h 579
+PAIR h=581 p=3 a=10 p_smallest=True fills=True margin=502/81
+done h 581
+PAIR h=583 p=3 a=10 p_smallest=True fills=True margin=1/3
+done h 583
+PAIR h=585 p=7 a=6 p_smallest=False fills=True margin=1599/49
+PAIR h=585 p=11 a=5 p_smallest=False fills=True margin=2381/55
+PAIR h=585 p=17 a=4 p_smallest=False fills=True margin=3089/68
+PAIR h=585 p=19 a=4 p_smallest=False fills=True margin=2570/57
+done h 585
+done h 587
+done h 589
+done h 591
+done h 593
+PAIR h=595 p=3 a=10 p_smallest=True fills=True margin=1343/81
+PAIR h=595 p=11 a=5 p_smallest=False fills=True margin=1502/55
+PAIR h=595 p=13 a=5 p_smallest=False fills=True margin=276/13
+PAIR h=595 p=19 a=4 p_smallest=False fills=True margin=292/19
+done h 595
+done h 597
+done h 599
+done h 601
+pairs with finite-complement grid tested 304 agree 304 disagree 0 ; pairs skipped (grid not finite-complement at this a): 1482
+EXIT 0

@@ -1,0 +1,25 @@
+325*3^0: n=325 deficient E=-216 s=109 #nonsums=78 lower-half nonsums=[2, 3, 4, 7, 8, 9, 10, 11, 12, 15, 16, 17]... max_lower=54
+325*3^1: n=975 deficient E=-214 s=761 #nonsums=30 lower-half nonsums=[2, 7, 10, 11, 12, 27, 35, 50, 51, 190, 191, 206]... max_lower=246
+325*3^2: n=2925 deficient E=-208 s=2717 #nonsums=6 lower-half nonsums=[2, 7, 11] max_lower=11
+325*3^3: n=8775 deficient E=-190 s=8585 #nonsums=6 lower-half nonsums=[2, 7, 11] max_lower=11
+325*3^4: n=26325 deficient E=-136 s=26189 #nonsums=6 lower-half nonsums=[2, 7, 11] max_lower=11
+325*3^5: n=78975 abundant E=26 s=79001 #nonsums=6 lower-half nonsums=[2, 7, 11] max_lower=11
+325*3^6: n=236925 abundant E=512 s=237437 #nonsums=6 lower-half nonsums=[2, 7, 11] max_lower=11
+325*3^7: n=710775 abundant E=1970 s=712745 #nonsums=6 lower-half nonsums=[2, 7, 11] max_lower=11
+325*3^8: n=2132325 abundant E=6344 s=2138669 #nonsums=6 lower-half nonsums=[2, 7, 11] max_lower=11
+325*3^9: n=6396975 abundant E=19466 s=6416441 #nonsums=6 lower-half nonsums=[2, 7, 11] max_lower=11
+325*3^10: n=19190925 abundant E=58832 s=19249757 #nonsums=6 lower-half nonsums=[2, 7, 11] max_lower=11
+325*3^11: n=57572775 abundant E=176930 s=57749705 #nonsums=6 lower-half nonsums=[2, 7, 11] max_lower=11
+325*3^12: n=172718325 abundant E=531224 s=173249549 #nonsums=6 lower-half nonsums=[2, 7, 11] max_lower=11
+325*3^13: n=518154975 abundant E=1594106 s=519749081 #nonsums=6 lower-half nonsums=[2, 7, 11] max_lower=11
+325*3^14: n=1554464925 abundant E=4782752 s=1559247677 #nonsums=6 lower-half nonsums=[2, 7, 11] max_lower=11
+15*7^0: n=15 deficient E=-6 s=9 #nonsums=2 lower-half nonsums=[2] max_lower=2
+15*7^1: n=105 deficient E=-18 s=87 #nonsums=6 lower-half nonsums=[2, 14, 17] max_lower=17
+15*7^2: n=735 deficient E=-102 s=633 #nonsums=10 lower-half nonsums=[2, 14, 17, 119, 122] max_lower=122
+15*7^3: n=5145 deficient E=-690 s=4455 #nonsums=14 lower-half nonsums=[2, 14, 17, 119, 122, 854, 857] max_lower=857
+15*7^4: n=36015 deficient E=-4806 s=31209 #nonsums=18 lower-half nonsums=[2, 14, 17, 119, 122, 854, 857, 5999, 6002] max_lower=6002
+15*7^5: n=252105 deficient E=-33618 s=218487 #nonsums=22 lower-half nonsums=[2, 14, 17, 119, 122, 854, 857, 5999, 6002, 42014, 42017] max_lower=42017
+15*7^6: n=1764735 deficient E=-235302 s=1529433 #nonsums=26 lower-half nonsums=[2, 14, 17, 119, 122, 854, 857, 5999, 6002, 42014, 42017, 294119]... max_lower=294122
+15*7^7: n=12353145 deficient E=-1647090 s=10706055 #nonsums=30 lower-half nonsums=[2, 14, 17, 119, 122, 854, 857, 5999, 6002, 42014, 42017, 294119]... max_lower=2058857
+15*7^8: n=86472015 deficient E=-11529606 s=74942409 #nonsums=34 lower-half nonsums=[2, 14, 17, 119, 122, 854, 857, 5999, 6002, 42014, 42017, 294119]... max_lower=14412002
+(5*7^j-1)/2 for j<=8: [2, 17, 122, 857, 6002, 42017, 294122, 2058857, 14412002]
