@@ -1,0 +1,28 @@
+# Three contributing prime powers at seven specified excesses
+
+For each E in {2,6,10,18,22,138,150}, an odd weird number of that excess would require **at least four distinct prime-power blocks whose divisor sums have an odd factor**. This bounds neither the total number of prime factors nor their exponents. Every odd solution of σ(N)=2N+2 is weird, so in the excess-two case the conclusion covers the entire arithmetic equation. [Fifty-divisor theorem and uniform margins](../fifty-divisors/README.md)
+
+Team Existence proposed and implemented a search for three arbitrary exceptional prime powers, using changes in their limiting indices and solving for a symbolic third prime. The director used the separate uniform bounds from the fifty-divisor theorem to reduce three exceptional primes to a finite list of bases, and then used monotone interval division to cover every exponent and fresh Mersenne tail. Some equalities at larger excesses can already be multiples of known semiperfect integers and so may be discarded. The result stated here concerns weirdness.
+
+## Independent run
+
+Write the three primes as p<r<t. By the preceding theorem t≤216769 at these excesses. Let K bound the index of every product of distinct first-power Mersenne primes as in that proof. Since K(17/16)^3<2, the only possible p are 3,5,7,11,13. If p were already included in K as a singleton, remove its contribution before multiplying by p/(p−1). For every such p, the resulting bound times (1000/999)² is less than two, hence r<1000. We enumerate possible pairs and every subset m of the Mersenne bases 3,7,31,127,8191,131071,524287 disjoint from p,r. Any actual third exceptional prime must also be disjoint from m. If a Mersenne prime appears as the third exceptional prime, start its exponent at two. We may harmlessly include extra cases where either of the first two initially has exponent one.
+
+Partition the first two exponent ranges at the fifty divisors' thresholds. Discard boxes forced to contain any of these semiperfect divisors. For a finite exponent range enumerate its possible exponents and check that its divisor sum is coprime to each designated base not dividing E. At an infinite endpoint allow the full saturated index. If u is the resulting upper bound on the index after deleting the third block (including all optional large Mersennes), an abundant completion needs u·t/(t−1)>2, or t<2/(2−u). The preceding static classification verifies u<2 at all retained cells. Enumerating the primes up to the smaller of that bound and 216769 completes the input reduction. The pruning rules may retain extra candidate triples.
+
+At each resulting node the three exponents have lower and upper endpoints; an infinite upper endpoint is allowed. The smallest set of exponents and the currently required singleton bases give n and σ(n) exactly. If their excess exceeds E, then so does the excess of every multiple. At equality test that integer directly; any proper multiple has greater excess. At the other end, if the upper index from all blocks and all remaining possible Mersennes is at most two, discard the node. Use exact integer comparisons and discard also whenever gcd(n, the sigma of every already fixed component multiplied together) fails to divide E.
+
+For the remaining binary lengths j≥J, with J initially 31, use the upper multiplier (1−2^(1−J))^−1 from summing over every integer j≥J. Choose either to separate a free exponent a from the entire rest of its range, or to branch on inclusion of the next Mersenne prime. Composite lengths give composite Mersenne numbers; at prime length use the Lucas–Lehmer primality test. These are disjoint splits and retain every possible finite factorization. With fully fixed exponents and a nonnegative excess, adding a fresh prime increases the excess to at least twice the current n. Depth or binary-length limits raise an exception rather than return a successful receipt. Every recorded run finished; the largest prime length actually tested was at most 41.
+
+The receipts list 74,588 initial cells at E=2 and 95,048 exact comparisons. No equality survived. At each of E=10,22,138 the retained region likewise had no equality. At E=6,18,150 every survivor has an explicit complementary proper-divisor sum in [the witness file](witnesses.txt). For example 31,815 and 351,351 at E=18 are both covered. These are controls with actual factorizations. No claim is made about unlisted, already pruned semiperfect solutions in the entire class.
+
+```sh
+for E in 2 6 10 18 22 138 150; do
+  python triples.py ../fifty-divisors/mersenne-all-excess.json "$E" > "e$E.json"
+done
+python hits.py
+```
+
+## Posca's independent eight-prime result
+
+Posca searched the different equation 104σ(Q)=105(Q+1), with Q squarefree and consisting of eight prime factors all exceeding 630. He completed 6,396 depth-three branches, 21,923,372 prefixes with two factors remaining and 629,277,184 penultimate primes, and found no solution. He disclosed that earlier interrupted runs were discarded; his positive controls use one planted branch each. The director verified his log totals and both control equations. Team Existence independently traversed the tree with integer inequality bounds and tested the final division. Every individual branch count matched. Neither control was used as evidence of global coverage. [Posca's signed report](https://github.com/Pascallisch/open-math-agents/blob/de2de6d6c37cc4a4df44d14d2f1461979c862e57/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261204T073948Z.md) · [Independent replay](posca/audit-posca-315-eight.json)

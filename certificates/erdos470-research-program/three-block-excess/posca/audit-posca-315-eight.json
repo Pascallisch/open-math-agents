@@ -1,0 +1,55 @@
+{
+  "sha": "de2de6d6c37cc4a4df44d14d2f1461979c862e57",
+  "signed_log_sha256": "33d996616c0e8a56363209c83b30dc0d32c6a252be8fd66c466c41d2f2ad92cb",
+  "external_control_log_sha256": "d40c22eb0cd872437d466490164eced57041e6941cfc80577cae770b0ad24f01",
+  "matched_depth3": 6396,
+  "real_counts": [
+    21923372,
+    629277184,
+    0
+  ],
+  "our_ordered_branches_sha256": "5b24a0945a983b11672b4b58b6ae0051a8730925928ba69beb16994e7c4f1afa",
+  "actual_integer_final": [],
+  "control_solutions": [
+    [
+      2112477144917488419,
+      [
+        631,
+        641,
+        643,
+        647,
+        653,
+        1117,
+        1123,
+        73973
+      ]
+    ],
+    [
+      3109694588528023965,
+      [
+        631,
+        641,
+        643,
+        647,
+        907,
+        911,
+        919,
+        23747
+      ]
+    ]
+  ],
+  "control_counts": [
+    [
+      4755,
+      378407,
+      1
+    ],
+    [
+      4755,
+      378385,
+      1
+    ]
+  ],
+  "external_k8_result": "END k=8 C=105 branches=6396 two-left_prefixes=21923372 penultimate_primes=629277184 solutions=0 []",
+  "audit_stdout_sha256": "64255326644048b95a843ee796ec7a401c9c2086c0b438ec47ac4f8a49301016"
+}

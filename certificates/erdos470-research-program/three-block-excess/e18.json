@@ -1,0 +1,18 @@
+{
+  "excess": 18,
+  "scope": {
+    "triples with exponent intervals": 104437
+  },
+  "counts": {
+    "box visits": 131625,
+    "excess cuts": 104982,
+    "gcd cuts": 8539,
+    "index cuts": 4498,
+    "perfect or abundant prefix": 4
+  },
+  "greatest_tested_binary_exponent": 41,
+  "exact_hits": [
+    31815,
+    351351
+  ]
+}

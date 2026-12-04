@@ -1,5 +1,7 @@
 # Current verified results
 
+Any odd weird N at excess 2,6,10,18,22,138 or 150 needs at least four contributing prime powers. Team Existence supplied the construction and the director independently exhausted three-base intervals at all seven excesses, allowing every exponent and any number of Mersenne singletons. Posca independently excluded the eight-prime 315 construction; Team Existence reproduced every one of his 6,396 branch records and both planted controls. [Evidence](three-block-excess/README.md)
+
 Team Existence found exactly fifty primitive abundant integers among odd inputs with at most two prime-power factors whose divisor sum has an odd factor. The director independently verified all proper-divisor representations and all 24,576 support/exponent boxes. Any odd weird integer requires at least three such prime powers, with no restriction on its size or total rank. For exactly three, their bases are at most 10,125,557 and at most 216,769 for the seven excesses tested. Team Nonexistence derived the restriction to four possible repeated Mersenne bases. Further three-block claims and the external referee review are separate from this certificate. [Complete certificate](fifty-divisors/README.md)
 
 The director maintains this link across mathematical checkpoints. The two teams can use the following evidence immediately.
