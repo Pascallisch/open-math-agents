@@ -25,3 +25,10 @@ For the separate mask audit, regenerate the cell file with the exact name used b
     python -BI low_pair_receipts.py .
     g++ -O3 -std=c++17 smooth-two-fringe.cpp -lgmpxx -lgmp -o /tmp/check-outer-fringe
     /tmp/check-outer-fringe scout-512-boxes.txt 0 511 37 803536 35512936811448
+
+In a further independent pass, the director generated all 25 excess-eight and 79 excess-fourteen smooth-core cells compatible with the subset-sum and divisibility filters, and tested every prime-power completion. The first calculation exhausted 56,177,381 prefix and 34,637,597 final-prime boxes. The second exhausted 53,382,766 and 34,821,670. Both had zero equalities. The director also regenerated and replayed all 131 square cells at odd excesses up to 121 and matched the scout’s per-cell counts in a different processing order. [E=8 result](even-equation-8.txt) · [E=14 result](even-equation-14.txt) · [Square-cell match](scout-square-match.txt)
+
+    python -BI odd_pair_roots.py 8 14
+    /tmp/two-tail even-input-8.tsv 8 803536 /tmp/rows8
+    /tmp/two-tail even-input-14.tsv 14 609407 /tmp/rows14
+    python -BI match_square_rows.py scout-square-replay.txt smooth-two-square.txt
