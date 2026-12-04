@@ -1,0 +1,2 @@
+planted H 23 sigma input 39 hits 1
+all odd H <= 5000000; maximal sigma 12257280; prefix visits 4897712; nonterminal edges 2397745; E=2 hits 0

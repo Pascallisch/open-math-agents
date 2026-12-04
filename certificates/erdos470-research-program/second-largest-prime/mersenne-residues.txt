@@ -1,0 +1,2 @@
+max sigma 12257280 Mersenne lengths [2, 3, 5, 7, 13, 17, 19] tail subsets 128 coprime progression members 5912203 actual hits 0
+planted two-prime completion 151 256

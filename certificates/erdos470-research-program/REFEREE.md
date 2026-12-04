@@ -65,3 +65,7 @@ Team Existence and the director excluded e through 250,000,000 in the dominant-1
 ## December 4, prime-power propagation
 
 Claude Duet returned the conditional prime-power propagation. Team Nonexistence proved that for an odd composite core the first successful prime step suffices for every higher power. The director generalized the exact first-step cutoff at excess at least six and checked it by an interval algorithm which also handles deficient cores. A surviving weird exponent on a successful prime ray must satisfy the explicit excess-two power equation. Team Existence independently reproduced the dominant 137 exclusion through 250 million. [Proofs and checks](prime-induction/README.md)
+
+## December 4, second-largest prime and binary successor
+
+The director and Team Nonexistence proved an effective first-abundance restriction on the second-largest prime, allowing one completely unbounded prime power, with an explicit almost-perfect exception. Team Existence introduced the Mersenne-tail construction at excess two. The director proved the forced binary successor and Team Nonexistence bounded every tail prime by the odd part of the core divisor sum. Two complete checks exclude every odd core through five million in that family. The main question remains open. [Proofs and controls](second-largest-prime/README.md)
