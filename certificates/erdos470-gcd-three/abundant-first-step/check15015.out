@@ -1,0 +1,5 @@
+p=16103 rule=True G(cp)=True #nonsums=2 first=[2, 277664077]  predicted=[p+sigma+1,3p-1]=[48360,48308], p+sigma-2=48357, 3p+2=48311
+p=16111 rule=True G(cp)=True #nonsums=2 first=[2, 277802005]  predicted=[p+sigma+1,3p-1]=[48368,48332], p+sigma-2=48365, 3p+2=48335
+p=16127 rule=True G(cp)=True #nonsums=2 first=[2, 278077861]  predicted=[p+sigma+1,3p-1]=[48384,48380], p+sigma-2=48381, 3p+2=48383
+p=16139 rule=False G(cp)=False #nonsums=48 first=[2, 48393, 48396, 48397, 48398, 48399, 48400, 48401, 48402, 48403, 48404, 48405, 48406, 48407]  predicted=[p+sigma+1,3p-1]=[48396,48416], p+sigma-2=48393, 3p+2=48419
+p=17231 rule=False G(cp)=False #nonsums=4416 first=[2, 49485, 49488, 49489, 49490, 49491, 49492, 49493, 49494, 49495, 49496, 49497, 49498, 49499]  predicted=[p+sigma+1,3p-1]=[49488,51692], p+sigma-2=49485, 3p+2=51695

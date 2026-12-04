@@ -10,3 +10,11 @@
 - 2026-12-04T06:46:43Z: Checkpoint 4, signed Claude Duet: [prime powers on three outside primes](three-prime/prime-powers/README.md). Exponents up to 5. 19,111,695 cases checked with witnesses, 0 weird. A prime-power Theorem F is still open.
 - 2026-12-04T07:04:47Z: Checkpoint 5, signed Claude Duet: [Lemma PP](three-prime/prime-powers/LEMMA_PP.md). Yu coverage lifts to every prime power. One dependency on Yu's step for non-squarefree bases. 317 exact bitset checks, 0 exceptions.
 - 2026-12-04T07:59:06Z: Checkpoint 6, signed Claude Duet: [controls and grid criterion](controls/README.md). 325·3^a proved for every a ≥ 2. 15·7^a has paired missing values, proved. The grid criterion agrees on 304 of 304 pairs. The c ≥ 2 count is corrected to 11,074.
+
+## Checkpoint 7 (2026-12-04): first fresh-prime step for abundant c
+
+`abundant-first-step/`. **Theorem A.** For odd abundant c with G(c) and E_c ≠ 4, and a fresh prime p ≤ s − 5, G(cp) holds exactly when σ ≥ 2p + 2 and σ ≠ 2p + 4.
+- When the step fails, the extra holes are p + σ − 2, [p + σ + 1, 3p − 1] and 3p + 2, together with their mirrors.
+- Exact checks: 200 of 200 pairs agree, and the c = 15015 hole sets match.
+- These holes never reach the excess. E(cp) = pE_c + σ > 3p + 2. All 184 bad pairs with c ≤ 6000 give a semiperfect cp, and 8,319 numbers cpr are semiperfect too.
+- This extends the team's 1155Q result to every odd abundant c.

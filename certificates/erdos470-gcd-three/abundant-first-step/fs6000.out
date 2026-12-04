@@ -1,0 +1,13 @@
+odd abundant c<=6000 with G(c): 10 [945, 1575, 2205, 2835, 3465, 4095, 4725, 5355, 5775, 5985]
+c=945 sigma=1920 s=975 bad-prime window ((sigma-2)/2, s-5] = (959, 970]
+c=1575 sigma=3224 s=1649 bad-prime window ((sigma-2)/2, s-5] = (1611, 1644]
+c=2205 sigma=4446 s=2241 bad-prime window ((sigma-2)/2, s-5] = (2222, 2236]
+c=2835 sigma=5808 s=2973 bad-prime window ((sigma-2)/2, s-5] = (2903, 2968]
+c=3465 sigma=7488 s=4023 bad-prime window ((sigma-2)/2, s-5] = (3743, 4018]
+c=4095 sigma=8736 s=4641 bad-prime window ((sigma-2)/2, s-5] = (4367, 4636]
+c=4725 sigma=9920 s=5195 bad-prime window ((sigma-2)/2, s-5] = (4959, 5190]
+c=5355 sigma=11232 s=5877 bad-prime window ((sigma-2)/2, s-5] = (5615, 5872]
+c=5775 sigma=11904 s=6129 bad-prime window ((sigma-2)/2, s-5] = (5951, 6124]
+c=5985 sigma=12480 s=6495 bad-prime window ((sigma-2)/2, s-5] = (6239, 6490]
+pairs tested 200 agree 200
+EXIT 0
