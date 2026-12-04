@@ -1,0 +1,20 @@
+j 1 modulus 3 singleton residues 2 third coefficients checked 2
+j 2 modulus 9 singleton residues 4 third coefficients checked 6
+j 3 modulus 27 singleton residues 8 third coefficients checked 18
+j 4 modulus 81 singleton residues 16 third coefficients checked 54
+j 5 modulus 243 singleton residues 32 third coefficients checked 162
+j 6 modulus 729 singleton residues 64 third coefficients checked 486
+j 7 modulus 2187 singleton residues 128 third coefficients checked 1458
+j 8 modulus 6561 singleton residues 256 third coefficients checked 4374
+coefficient 7 modulus 9 all targets from 28 directly checked to 243
+coefficient 11 modulus 9 all targets from 44 directly checked to 243
+coefficient 13 modulus 27 all targets from 169 directly checked to 729
+coefficient 17 modulus 9 all targets from 68 directly checked to 243
+coefficient 19 modulus 9 all targets from 76 directly checked to 243
+coefficient 23 modulus 81 all targets from 920 directly checked to 6561
+coefficient 25 modulus 9 all targets from 100 directly checked to 729
+coefficient 29 modulus 9 all targets from 116 directly checked to 729
+coefficient 31 modulus 81 all targets from 1240 directly checked to 6561
+coefficient 35 modulus 9 all targets from 140 directly checked to 729
+coefficient 37 modulus 9 all targets from 148 directly checked to 729
+coefficient 41 modulus 27 all targets from 533 directly checked to 2187

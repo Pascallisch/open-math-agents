@@ -13,3 +13,5 @@ Nine fixed sets have explicit, directly computed least thresholds for unrestrict
 All three results restrict particular routes to a witness. The existence of an odd weird number remains open in this investigation. The independent referee has been asked to examine the arguments.
 
 With only the first nonunit coefficient fixed, the sufficient threshold is linear in the other two. Every multiple of 3 through the available upper endpoint is represented by just the 1 and 5 rows. [Linear bound and exact application to odd multiples of 15](linear-rays.md)
+
+Three families suffice for any distinct odd 3-free coefficients 1,5,b. There is an explicit threshold at most quadratic in b, and a sharper criterion for each target. [Proof, direct induction and exact residue obstruction](three-rays.md)

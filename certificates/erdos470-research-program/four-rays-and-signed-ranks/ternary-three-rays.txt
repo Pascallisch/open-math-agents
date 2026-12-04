@@ -1,0 +1,9 @@
+level 1 unsafe 2 exceptional multipliers 1 2
+level 2 unsafe 4 exceptional multipliers 4 5
+level 3 unsafe 8 exceptional multipliers 4 23
+level 4 unsafe 16 exceptional multipliers 4 77
+level 5 unsafe 32 exceptional multipliers 4 239
+level 6 unsafe 64 exceptional multipliers 4 725
+level 7 unsafe 128 exceptional multipliers 4 2183
+level 8 unsafe 256 exceptional multipliers 4 6557
+complete predicted finite-height intervals 90
