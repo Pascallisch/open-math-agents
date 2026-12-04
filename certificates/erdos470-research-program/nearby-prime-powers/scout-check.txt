@@ -1,0 +1,26 @@
+(5,2), d=2: raw, reduced, divisor 7411887 50421 147
+B coefficients high to low [-5234, -24733, -35366, -18902, -42226, -14786, -26016]
+H coefficients high to low [-5234, -14265, -1602, 3801, -7791, 12348, -7203]
+(x,B,H) mod 3 [(0, 0, 0), (1, 2, 1), (2, 0, 1)]
+unequal odd simple collisions 48 exceptional (a,b,ell,root) [(1, 5, 7, 0), (3, 5, 5, 3), (5, 1, 7, 5), (5, 3, 5, 0)]
+equal-odd jet (e,d,ell,h,c,unit classes) (1, 2, 3, 1, 2, 1)
+equal-odd jet (e,d,ell,h,c,unit classes) (3, 4, 5, 1, 2, 3)
+equal-odd jet (e,d,ell,h,c,unit classes) (3, -4, 3, 1, 1, 1)
+equal-odd jet (e,d,ell,h,c,unit classes) (5, 2, 3, 1, 2, 1)
+equal-odd jet (e,d,ell,h,c,unit classes) (5, 8, 3, 2, 2, 1)
+equal-odd jet (e,d,ell,h,c,unit classes) (5, -8, 7, 1, 5, 5)
+equal-odd jet (e,d,ell,h,c,unit classes) (7, 24, 5, 2, 2, 3)
+equal-odd jet (e,d,ell,h,c,unit classes) (7, -24, 23, 1, 21, 21)
+equal-odd jet (e,d,ell,h,c,unit classes) (9, 14, 3, 1, 1, 1)
+equal-odd jet (e,d,ell,h,c,unit classes) (9, 14, 5, 1, 4, 3)
+equal-odd jet (e,d,ell,h,c,unit classes) (9, -14, 13, 1, 11, 11)
+equal-odd jet (e,d,ell,h,c,unit classes) (11, 80, 3, 4, 2, 1)
+equal-odd jet (e,d,ell,h,c,unit classes) (11, -80, 79, 1, 77, 77)
+equal-odd jet (e,d,ell,h,c,unit classes) (17, 8, 3, 2, 2, 1)
+equal-odd jet (e,d,ell,h,c,unit classes) (17, -8, 7, 1, 5, 5)
+equal odd nonzero jet identities 15
+singleton symbolic identities 3 twin j mod 6: square 1, nonsquare 4
+square control (p,q,A,T,(An+1)%T,actual sigma,required sigma) (71, 73, 203401, 5328, 2664, 229159, 395731)
+exceptional phase: ranks y,N and lower digit count 795 797 11584
+floor(10^12 times 794-product, target, 795-product) 1999939337611 1999975347801 2000087349700
+uniform saturation identities 2

@@ -1,0 +1,6 @@
+seed 21339984 t 455394917120251 prime 292622413 Legendre(t,p) 1
+period factors [(2, 2), (3, 1), (29, 1), (41, 1), (20509, 1)] unit order 292622412
+continued-fraction terms 36606346 unit mod p (191814286, 121670018)
+A-75 index mod (p-1) 125051886 (U,y) mod p (292622412, 85053678)
+((p-1)^2-5) mod t 13631586090551
+All indices in A-75 have a proper factor p of U+1.

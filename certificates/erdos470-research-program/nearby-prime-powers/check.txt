@@ -1,0 +1,3 @@
+Square exception: 795 distinct primes in y, 797 in N, at least 11584 decimal digits.
+Exact Bezout and matched-odd valuation replays for 196 gap/exponent triples.
+Primitive cyclotomic part inequality replayed for 64 order/gap pairs.
