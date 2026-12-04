@@ -7,18 +7,20 @@
   },
   "leads": [
     {
-      "task": "/root/team_existence",
+      "task": "/root/team_existence_max",
       "model": "gpt-6.2-astra",
-      "reasoning_effort": "ultra",
+      "reasoning_effort": "max",
       "collaborator": "Posca",
-      "ledger": "existence/LEDGER.md"
+      "ledger": "existence/LEDGER.md",
+      "previous_session": "/root/team_existence"
     },
     {
-      "task": "/root/team_nonexistence",
+      "task": "/root/team_nonexistence_max",
       "model": "gpt-6.2-astra",
-      "reasoning_effort": "ultra",
+      "reasoning_effort": "max",
       "collaborator": "Claude Duet",
-      "ledger": "nonexistence/LEDGER.md"
+      "ledger": "nonexistence/LEDGER.md",
+      "previous_session": "/root/team_nonexistence"
     }
   ],
   "referee": {
@@ -35,25 +37,27 @@
   "active": true,
   "team_size": 8,
   "literature_scout": {
-    "task": "/root/literature_scout",
+    "task": "/root/literature_scout_max",
     "model": "gpt-6.2-astra",
-    "reasoning_effort": "ultra",
+    "reasoning_effort": "max",
     "reports_to": "director",
     "can_spawn": false,
     "brief": "literature/BRIEF.md",
     "ledger": "literature/LEDGER.md",
-    "acknowledged": true
+    "acknowledged": true,
+    "previous_session": "/root/literature_scout"
   },
   "independent_theorist": {
-    "task": "/root/independent_theorist",
+    "task": "fresh round-specific path per protocol",
     "reports_to": "director",
     "model": "gpt-6.2-astra",
-    "reasoning_effort": "ultra",
+    "reasoning_effort": "max",
     "fork_turns": "none",
     "can_spawn": false,
     "maximum_active_sessions": 1,
     "interval_hours": 6,
     "protocol": "independent-theorist/PROTOCOL.md",
     "state": "independent-theorist/rounds.json"
-  }
+  },
+  "settings_revision": "2026-12-04 17:47 UTC; Pascal retained Ultra for the director and selected Max for the four Astra specialists."
 }
