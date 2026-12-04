@@ -1,0 +1,1 @@
+END2 PMAX=200 R=[7, 13, 17, 19, 23, 29, 31] MAXC=10 pairs_sieved=34 newly_excluded=0
