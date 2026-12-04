@@ -1,0 +1,2 @@
+verified core 1155 with successive-prime ratio 4 and core 1365 with ten arbitrary additional primes
+ell 50021 r 19508191 D at least 117049146 arbitrary prime-power blocks 29260006 appending 13 gives abundance

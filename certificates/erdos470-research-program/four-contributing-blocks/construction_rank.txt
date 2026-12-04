@@ -1,0 +1,2 @@
+modulus 6 first abundant rank 296 last prime 4441 first permitted rank 297 minimum digits 937
+modulus 10 primes checked 87062 last prime 4999961 first possible permitted rank 87065 minimum digits at least 500036 index strictly below 1600022 /1000000
