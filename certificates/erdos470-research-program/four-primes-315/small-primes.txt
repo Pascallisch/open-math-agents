@@ -1,0 +1,2 @@
+Two exceptional power lifts verified at (315,307), (105,13).
+Eight semiperfect core divisors and the 1155 saturation bound verified.

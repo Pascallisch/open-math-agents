@@ -1,0 +1,4 @@
+decisions {'supports': 125193, 'boxes': 209801, 'base greedy': 142945, 'reserved greedy': 1956, 'deficient': 22378, 'known triple': 218}
+lower corners by largest exponent {1: 113518, 2: 31057, 3: 325, 4: 1}
+max individual exponent, exponent sum, integer excess [4, 12, 105223854537032941860057810]
+unresolved 0 []

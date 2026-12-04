@@ -1,0 +1,2 @@
+All one-prime digit rows on 315, 1155, 1365 agree on the boundary and the lower targets.
+Core 815634435 has deficiency six, two valid lifts, and four composite exceptions.

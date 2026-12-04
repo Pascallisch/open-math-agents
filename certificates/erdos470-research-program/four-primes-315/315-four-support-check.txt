@@ -1,0 +1,5 @@
+strict p>=311, provisional pairs 232 provisional triples 3277
+viable bases 16 pairs 212 triples 3158 four-supports 125193
+component maxima 401 463 619 largest formal last 106022
+largest formal upper-bound triple (311, 313, 317, 106022)
+exceptional at-most-one-repeater row [(311, 313, 317, 106022, 10042)]

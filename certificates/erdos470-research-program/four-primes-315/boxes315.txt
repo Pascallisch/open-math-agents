@@ -1,0 +1,2 @@
+Largest possible fourth prime as integer bound 106022
+{'boxes': 228716, 'deficient boxes': 31614, 'distinct supports': 125193, 'exact interval fallback corners': 46, 'exact singleton corners': 123758, 'explicit semiperfect corners': 31337, 'largest index exponent': 4}

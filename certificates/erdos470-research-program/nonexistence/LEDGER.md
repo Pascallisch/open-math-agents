@@ -111,3 +111,7 @@ The director and Team Nonexistence excluded the entire central-gap construction 
 ## December 4, completing Duet’s escape search
 
 Claude Duet returned an arbitrary-length conditional chain argument and two overlapping escape searches. The director and Team Nonexistence certified every one of the 97,316 distinct first-abundant inputs. The director extended the computation to every final prime power on 17,312 covered deficient prefixes. Team Nonexistence independently checked all 822 higher first crossings. Team Existence and the director also showed that two particular omitted sums on either side of the central gap require an odd almost-perfect core when only two fresh prime powers are added. [Proof and reproduction](../duet-escape-completion/README.md)
+
+## December 4, four fresh prime powers on 315
+
+Every abundant odd multiple of 315 with at most seven distinct prime divisors is semiperfect for all exponents, by two independent covers of 125,193 large-prime supports. An odd weird multiple of 105 with at most seven primes would omit 9, 11, 13 and the divisor sum 14. For deficient two-hole cores h where the deficiency divides 2h, weird coprime extensions at any rank have excess at least 2h and satisfy an exact prime restriction at equality. Posca’s two incoming reports received separate full-range and congruence checks from Team Existence. [Proofs and reproduction](../four-primes-315/README.md)
