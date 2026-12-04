@@ -1,0 +1,1 @@
+Independent factorization replay: 1015 abundant integers, 1697 split reduced outputs, 1045 nonsplit internal occurrences.

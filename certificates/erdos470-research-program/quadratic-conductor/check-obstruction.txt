@@ -1,0 +1,8 @@
+All odd N from 3 through 500000
+even excess 1010
+external local prime-power checks 3300
+nonsplit internal prime occurrences 1045
+odd abundant 1015
+odd excess 5
+odd reduced output prime occurrences 1697
+proper first prefix 624
