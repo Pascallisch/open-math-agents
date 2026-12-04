@@ -1,0 +1,2 @@
+Cluster Bézout and parity controls pass on five patterns.
+Seven Pell index implications and residue exclusions at 5,7,19,61 pass.

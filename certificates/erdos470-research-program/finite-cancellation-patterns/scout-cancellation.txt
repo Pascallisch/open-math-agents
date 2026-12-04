@@ -1,0 +1,43 @@
+even and odd rectangular cards 261075 113535
+E | after simple collision and matched test | before Euler | final
+1 0 [] []
+2 2 [] []
+3 0 [] []
+4 2 [] []
+5 0 [] []
+6 3 [(2, 1, 1)] []
+7 1 [] []
+8 2 [] []
+9 0 [] []
+10 3 [] []
+11 0 [] []
+12 3 [] []
+13 0 [] []
+14 7 [(2, 1, 2)] []
+15 0 [] []
+16 2 [] []
+17 0 [] []
+18 3 [(2, 1, 1)] [(2, 1, 1)]
+19 0 [] []
+20 3 [] []
+21 1 [] []
+22 3 [] []
+23 0 [] []
+24 3 [] []
+25 0 [] []
+26 3 [] []
+27 0 [] []
+28 7 [] []
+29 0 [] []
+30 7 [(2, 1, 1), (2, 1, 3), (4, 1, 1)] [(4, 1, 1)]
+odd preliminary survivors [(7, [(2, 2, 2)]), (21, [(2, 2, 2)])]
+finite input-equals-obstruction cards (even, odd) 36 3 [(3, 5), (3, 7), (5, 7), (7, 11), (11, 13), (13, 17), (29, 31)] passed 0
+surviving (E,d,a,b), required A and sigma(A) (18, 2, 1, 1) 6*x + 15 12*x + 6
+surviving (E,d,a,b), required A and sigma(A) (30, 4, 1, 1) 2*x + 7 4*x + 6
+matched input (3,5), (e,v3(B(3)/M),v3(H(3)/M)) (1, -1, -1)
+matched input (3,5), (e,v3(B(3)/M),v3(H(3)/M)) (3, -3, -1)
+matched input (3,5), (e,v3(B(3)/M),v3(H(3)/M)) (5, -5, -2)
+matched input (3,5), (e,v3(B(3)/M),v3(H(3)/M)) (7, -7, -1)
+matched input (3,5), (e,v3(B(3)/M),v3(H(3)/M)) (9, -9, -1)
+matched input (3,5), (e,v3(B(3)/M),v3(H(3)/M)) (11, -11, -2)
+matched input (3,5), (e,v3(B(3)/M),v3(H(3)/M)) (17, -17, -3)

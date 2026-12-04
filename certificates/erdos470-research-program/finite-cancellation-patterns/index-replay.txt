@@ -1,0 +1,7 @@
+Split primes 794,795: 13499 13513 | floor(10^15 I): 1999939337611754 2000087349700092
+Exact ranks and decimal digits: omega(y) >= 795; omega(N) >= 797; y >= a 2896-digit integer; N >= an 11584-digit integer.
+Certified forcing edges (index, input, excluded output): [(3, 11, 7), (5, 109, 7), (11, 23, 7), (13, 1117, 7), (17, 373, 7), (23, 47, 61), (47, 1223, 19)]
+Upper bound on 1000 log I at (17, 19, 23) < 659
+Upper bound on 1000 log I at (13, 17, 1117) < 547
+Upper bound on 1000 log I at (5, 19, 109) < 672
+Orders coprime to 14 through 100000: 2722 ; saturation <= 1575503368539413876 /10^18; hence at least 23946 input prime bases.
