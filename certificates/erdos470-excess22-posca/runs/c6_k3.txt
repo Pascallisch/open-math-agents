@@ -1,0 +1,1 @@
+c=6 k=3 K=276717814 L=301970625 cap=10000000 penultimate_primes_tested=9 last_solves=9 solutions=0 untested_intervals=0

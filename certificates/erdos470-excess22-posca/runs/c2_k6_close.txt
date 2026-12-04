@@ -1,0 +1,1 @@
+c=2 k=6 prefix=[23, 29, 127, 1319] penultimate in [97085969,194171892] primes_tested=5170829 solutions=0

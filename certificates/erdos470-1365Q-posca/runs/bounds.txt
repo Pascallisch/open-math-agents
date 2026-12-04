@@ -1,0 +1,2 @@
+any exponents : omega(Q) >= 46 (primes 2731..3119), log10(Q) > 159.4
+squarefree    : omega(Q) >= 46 (primes 2731..3119), log10(Q) > 159.4

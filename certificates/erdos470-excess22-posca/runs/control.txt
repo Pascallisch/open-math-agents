@@ -1,0 +1,6 @@
+control K=335303566 L=375107417 found=[(23, 29, 31)] untested=[]
+CONTROL OK
+control K=302904915171 L=348268703522 found=[(23, 29, 31, 37)] untested=[]
+CONTROL OK
+control K=26207474818552009 L=29456231065918778 found=[(29, 41, 43, 59, 61)] untested=[]
+CONTROL OK

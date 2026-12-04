@@ -1,0 +1,7 @@
+control m=(2741, 2749) planted=(2753,2767) C=-52056934668335 recovered=[(2753, 2767)]
+control m=(2731, 2741, 2749) planted=(3001,1000003) C=-56104240702811330905 recovered=[(3001, 1000003)]
+control m=(2731,) planted=(2741,1000000007) C=-7135398570514577 recovered=[(2741, 1000000007)]
+CONTROL OK
+last-prime control [2741] 2749 planted q 2753 recovered 2753
+last-prime control [2731, 2741, 2749] 3001 planted q 1000003 recovered 1000003
+LAST-PRIME CONTROL OK

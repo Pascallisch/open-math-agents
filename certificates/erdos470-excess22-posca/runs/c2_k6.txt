@@ -1,0 +1,2 @@
+c=2 k=6 K=18886 L=20625 cap=10000000 penultimate_primes_tested=2575767 last_solves=2575767 solutions=0 untested_intervals=1
+UNTESTED prefix=(23, 29, 127, 1319) penultimate_prime_in=[97085969,194171892]
