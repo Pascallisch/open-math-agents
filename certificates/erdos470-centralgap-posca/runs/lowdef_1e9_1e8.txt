@@ -1,0 +1,6 @@
+A m=1 sigma=1 d=1
+A m=3 sigma=4 d=2
+A m=5 sigma=6 d=4
+A m=9 sigma=13 d=5
+B k=3 m=k^2 d=5
+exit=0
