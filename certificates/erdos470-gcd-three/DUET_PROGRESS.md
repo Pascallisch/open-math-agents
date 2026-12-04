@@ -35,3 +35,4 @@
 - **No local obstruction.** All 40 cores with d ∤ 2h (m ≤ 1201) keep 2 to 82 admissible values of E, with k₀ between 28 and 627.
 - **Controls.** In 12 cores a single small prime q = ⌈s/d⌉ < E reaches the gap, and every one of them is semiperfect.
 - **Obstruction.** What remains is a near-multiperfect equation in Q.
+- **Corrections to checkpoint 9, from the director's review.** Item 5 of Lemma CG needs E > s, as the counterexample h = 315, Q = 103 with E = 6 shows. The approximation strip is |I(Q) − 2h/σ(h) − 1/(2Q)| < d/(2Qσ(h)), not "less than 1/(2Q)". The director's refined ranks run from 28 to 628.
