@@ -227,3 +227,5 @@ Both reduced Mordell parameters of a least odd weird number would exceed 1000 at
 The two independent primitive censuses now reach |k|≤10000 at arbitrary excess. [Extended proof and receipts](mordell-abundance/primitive.md)
 
 For odd N with σ(N)=2N+2, each sufficiently large prime factor of N+1 in two specified ranges forces an explicit square identity. The results hold at arbitrary rank. At fixed odd signed excess, a block of size comparable to √N requires an unbounded prime base, and, away from exponent two, an unbounded exponent. [Evidence on N+1](prime-block-obstructions/large-neighbor.md) · [Prime-power height proof](prime-block-obstructions/axis-summary.md)
+
+At every fixed positive excess E, any odd prime whose square divides the divisor sum of an odd weird N is O_E(N^(1/3)). The two teams also excluded every geometrically admissible ternary cofactor with squarefree part through five million, and proved that an additional even-exponent prime is compulsory in the quadratic large-output family. [Proofs and evidence](prime-block-obstructions/shift-prime-spectrum.md) · [Quadratic cofactor proof](prime-block-obstructions/neighbor-seven-euler.md)

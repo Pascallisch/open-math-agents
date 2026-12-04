@@ -1,0 +1,2 @@
+surviving primes and possible composites 2083959
+reciprocal weight at scale 1000000000000000 : 90331894721689

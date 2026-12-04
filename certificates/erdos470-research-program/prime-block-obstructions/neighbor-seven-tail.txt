@@ -1,0 +1,7 @@
+decade 9 log2(level) 7 running upper 0.103714267417634
+decade 20 log2(level) 22 running upper 0.190240090165634
+decade 50 log2(level) 69 running upper 0.246991678795634
+decade 99 log2(level) 148 running upper 0.272400285239634
+finite 43549779066767221389683/499999999500000000000000 first tail until 10^100 0.272400285239634
+infinite main 0.08296036776033142 infinite error 30603/25000000000000000000
+all odd-exponent sigma log-index upper 0.35536065299996666

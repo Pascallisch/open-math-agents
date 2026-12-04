@@ -1,0 +1,2 @@
+valid supplier identities 6515 square-divisible controls 1031 above interval threshold 471
+The generated controls test necessary equations. They do not certify divisor sums or weirdness.
