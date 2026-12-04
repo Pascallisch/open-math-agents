@@ -1,0 +1,11 @@
+# The near-perfect cofactor at a single repeated input
+
+Suppose N=h p^e is odd primitive abundant, p∤h prime and e≥2. Write d=2h−σ(h), T=2h−dp. Comparing abundance of h p^e against strict deficiency after deleting one p gives
+
+    σ(h)<Tp^e<pσ(h).
+
+Since h p is proper, dp>σ(h)=2h−d. Hence 0<T<d, p=floor(2h/d), and p^(e−2)<σ(h)/(pT)=[d(p−1)+T]/(pT)<d. In particular d|2h is impossible. At d=3, h is an odd square, since σ(h) is odd. When 3∤h, h≡1 mod3 so T=2 and p=(2h−2)/3 is even. At d=4, σ(h)≡2 mod4; the single odd-exponent base of h is 1 mod4, and consequently h≡1 mod4. Then T=2 and p=(h−1)/2 is even. Deficiencies 1 and 2 already divide 2h. These results apply at every repeated input prime, regardless of the number of other supplying blocks or the excess.
+
+The true excess is E=T(1+p+...+p^(e−1))−d. When p>d, only e=2 is possible. Put Y(h) equal to the finite set of subsets sums of ALL h-divisors, including h and the empty choice. Since E=Tp−(d−T)<p², all divisors usable in an omission of E have the form a or p a with a|h. Thus N is semiperfect iff for some b∈Y(h), 0≤b≤T−1, the integer E−pb belongs to Y(h). Complementing its h-layer about σ(h)=dp+T−d gives the equivalent condition (d−T+b)p∈Y(h). This reduces the large-p, fixed-d problem to a finite list with at most d−1 integer tests at any one h. A missing additive theorem would have to guarantee one such test positive as h varies; the number-theoretic comparison of indices alone does not prove it.
+
+One primitive control is h=18802575=3²5²·11·71·107, σ(h)=37604736, d=414, p=90833, T=288. Then N=155133162495464175, E=26159778, and σ(p²)=8250724723 is prime and exceeds 20√N. Deleting the primes 3,5,11,71,107,p gives positive deficiencies 7955546786590026, 2001718220684742, 2350502459872506, 60693725182626, 26848937538234, 126, respectively. The ten divisors 18802575,6267525,752103,264825,68373,3905,355,107,9,1 of h sum to E. Alternatively b=0 passes the complementary test with (d−T)p=6267525+3760515+1253505+113955+37985+10593+825+55. This finite example disproves the exact inequality r≤√N for all primitive abundant numbers and supplies a semiperfect near-perfect-cofactor control. It does not disprove a possible absolute constant in that inequality or give a weird number.

@@ -39,3 +39,5 @@ The literature scout sharpened the last step of the saturation argument. For fix
     1 ≤ D_J(A_J−2) ≪_k D_J/(r q₁) + O_k(E D_J/N).
 
 The last term is O_k(E q₁/r), since D_J/N=∏(q_i−1)/P_i and the first P_i≥2r/3. Either r≪_(E,k)q₁≪_(E,k)h, or we may absorb this term and obtain r≪_k D_J/q₁. The iteration after the first supplier gives D_J≪_(E,k)(h q₁)^(2^(m−1)). Dividing by q₁ and using q₁≪_(E,k)h yields r≪_(E,k)h^(2^m−1)≪_(E,k)B^(2^k−1). This also handles m=1. The two-supplier estimate remains stronger at k=2.
+
+In a least odd weird number N, any odd prime r with r² dividing σ(N) satisfies r ≪ N^(8/19). At r³ dividing σ(N), one gets N ≫ r^(19/6). Both bounds apply at arbitrary excess and input rank. The director’s congruences modulo q and q−1 eliminate both exceptional terminal exponent pairs. [Paired remainders and attribution](paired-remainders.md) · [General denominator argument](output-prime-denominator.md)
