@@ -16,6 +16,8 @@ Let P=p^a, b≥J, B=q^(J+1), and P≥C(B+1). The q-rows numbered 0 through J in 
 
 Each remaining fixed prime r can be appended with any exponent t. From an existing interval [C,V], take copies on the disjoint rows multiplied by 1,r,…,r^t. The same translate argument gives an interval from C to V(1+r+⋯+r^t) whenever V≥C(r+1). Increase the initial thresholds on a,b so that this condition already holds for every remaining r. It follows that Y(T) contains all integers in [C,δT] when the two chosen exponents exceed computable thresholds, regardless of the other exponents.
 
+Fang and Y.-G. Chen also give explicit bounds on both the height and the conductor of a finite strip. [Fang and Chen, Theorem 1.1](https://www.impan.pl/shop/publication/transaction/download/product/92185#page=1)
+
 ## The forced divisors of h
 
 Set I=∏pᵢ/(pᵢ−1), so σ(T)≤IT. Since T is coprime to hn,
@@ -40,8 +42,10 @@ strictly from above. One can compute a common exponent threshold M at which this
 
 ## Attribution and independent checks
 
-Team Existence developed the one- and two-prime finite-exponent construction and the elementary proof using disjoint bands of divisors. The director supplied the Birch-only terminating procedure for its finite-height interval. The director and Team Nonexistence independently obtained the bounded-denominator argument for all fixed supports. Team Nonexistence gave a second interior-interval proof using four nearby smaller divisors. The literature scout identified the independent S-unit gcd route due to Corvaja and Zannier. Both team leads reviewed the complete elementary proof and its induction. The scout independently derived the disjoint-band proof from the finite-strip result. The alternative proof via small greatest common divisors uses Corvaja and Zannier’s Corollary 1. The elementary proof above gives effective finiteness. Dot’s external referee review is pending. [Corvaja and Zannier](https://arxiv.org/pdf/math/0311030#page=2)
+Team Existence developed the one- and two-prime finite-exponent construction and the elementary proof using disjoint bands of divisors. The director supplied the Birch-only terminating procedure for its finite-height interval. The director and Team Nonexistence independently obtained the bounded-denominator argument for all fixed supports. Team Nonexistence gave a second interior-interval proof using four nearby smaller divisors. Team Existence proposed a separate application of the S-unit gcd theorem, and the literature scout verified its exact statement in Corvaja and Zannier. Both team leads reviewed the complete elementary proof and its induction. The scout independently derived the disjoint-band proof from the finite-strip result. The alternative proof via small greatest common divisors uses Corvaja and Zannier’s Corollary 1. The elementary proof above gives effective finiteness. Dot’s external referee review is pending. [Corvaja and Zannier](https://arxiv.org/pdf/math/0311030#page=2)
 
 For the explicit p=3, q=5 control, C=23, J=2 works. At modest exponents one can test all integers in the asserted interval directly by enumerating divisor subset sums. The standard-library checker below also verifies the induction base with residue digits 0,1,5, two disjoint bands, and an additional fresh prime.
 
     python3 -BI verify_intervals.py
+
+For the case in which other primes and their number may vary, see the [denominator restriction and progression count](varying-primes.md).

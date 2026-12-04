@@ -167,3 +167,7 @@ Team Existence proved that for fixed odd n and fresh odd prime q, only finitely 
 ## Finiteness on fixed complementary prime sets
 
 Fix an odd n and any finite set of odd primes coprime to n. There is an effective finite list of all possible exponent vectors of their product T for a weird N=hnT with σ(N)−2N=2h and gcd(h,T)=1. The integer h is unrestricted. Both teams, the director and the literature scout contributed. [Proof, seed checks and finite examples](../fixed-complementary-support/README.md)
+
+## Varying complementary prime sets
+
+The literature scout removed the bound on the number of additional prime factors for a bounded-denominator test, and obtained a necessary congruence using only two large specified prime powers. Both results allow arbitrarily many other primes under the respective hypotheses. [Proof and scope](../fixed-complementary-support/varying-primes.md)
