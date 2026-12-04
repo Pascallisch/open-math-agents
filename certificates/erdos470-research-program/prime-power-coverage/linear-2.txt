@@ -1,0 +1,2 @@
+progress 2 20000
+complete first exponent 2 integer groups 39642 exceptional integers 1453 exceptional primes 128 resolved 128

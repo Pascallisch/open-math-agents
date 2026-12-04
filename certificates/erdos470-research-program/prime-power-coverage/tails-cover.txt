@@ -1,0 +1,4 @@
+row 389 2 37321 1 full H intervals 6 remaining q bands [(1028509295, 1028509295)] prime exceptions solved 0
+row 419 2 4733 2 full H intervals 6 remaining q bands [] prime exceptions solved 0
+row 419 2 4733 3 full H intervals 6 remaining q bands [] prime exceptions solved 0
+row 419 2 4733 4 full H intervals 6 remaining q bands [] prime exceptions solved 0

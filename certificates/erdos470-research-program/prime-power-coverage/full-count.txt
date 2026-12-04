@@ -1,0 +1,1 @@
+integer groups 88260 prime-containing groups 50739 primitive linear cases 268917068 maximum endpoint 2057018590

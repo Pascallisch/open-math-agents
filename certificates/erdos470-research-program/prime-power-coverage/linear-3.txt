@@ -1,0 +1,2 @@
+progress 3 20000
+complete first exponent 3 integer groups 22946 exceptional integers 3 exceptional primes 0 resolved 0

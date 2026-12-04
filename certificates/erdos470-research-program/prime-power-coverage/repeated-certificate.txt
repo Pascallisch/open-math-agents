@@ -1,0 +1,1 @@
+all repeated terminal cases semiperfect 11074
