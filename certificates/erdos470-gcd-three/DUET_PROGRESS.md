@@ -27,3 +27,11 @@
 - **Corollary.** The least odd weird number either has E = 2 or contains an escaped prime.
 - **The obstruction is escapes.** G(cq) survives only at q = s − 2. The hunt found 0 weird among 11,903 and 11,999 decided abundant N. Cases with large E remain undecided.
 - **Correction to checkpoint 7.** The isolated bad prime (σ−4)/2, for example (2205, 2221), was added. The counts are now 185 and 8,368, matching the team audit.
+
+## Checkpoint 9 (2026-12-04): central gap when d ∤ 2h
+
+`central-gap/`.
+- **Lemma CG.** Necessary conditions for any k: gcd(h, σh) | E; gcd(E, σh) | 2h, and likewise gcd(E, σ(p^a)) | 2h for every exterior block; E ≡ 2 mod 4 when 4 | σh; and k ≥ k₀(h) > d(s+1)/(2h).
+- **No local obstruction.** All 40 cores with d ∤ 2h (m ≤ 1201) keep 2 to 82 admissible values of E, with k₀ between 28 and 627.
+- **Controls.** In 12 cores a single small prime q = ⌈s/d⌉ < E reaches the gap, and every one of them is semiperfect.
+- **Obstruction.** What remains is a near-multiperfect equation in Q.
