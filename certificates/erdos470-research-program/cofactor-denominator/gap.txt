@@ -1,0 +1,4 @@
+Reduced odd-denominator rational controls: 282200 at/below threshold: 323
+Even-denominator parity control: (a,b,q,e,h)=(13,8,5,2,3)
+Odd deficient cofactor and fresh-prime-power controls: 3120
+Deficient-perfect control: g=819, formal exterior base=97*227, excess represented by 21+1617
