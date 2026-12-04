@@ -1,5 +1,7 @@
 # Current verified results
 
+A least odd weird number has reduced abundancy denominator at least 1003. Two independent inverse searches allowed every excess and all integers of unbounded size at each denominator through 1001. Each of the 88 primitive abundant integers has an explicit divisor representation. [Proof and census](primitive-denominators/README.md)
+
 Every primitive odd weird N must have relative excess bounded by a constant times (log log N/log N)². The power improves to four for odd excess or excess divisible by four. A separate genus-six rational-point computation eliminates dominant thirteenth powers at excess two. [Global theorem](primitive-relative-excess/README.md) · [Curve proof](dominant-thirteenth-power/README.md)
 
 An odd integer of excess two cannot have a dominant exact eleventh prime power. The scout determined all rational points on the associated genus-five curve, and both team leads and the director checked the result. The same release includes the general separability proof. [Proof and arithmetic certificates](dominant-eleventh-power/README.md)
