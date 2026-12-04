@@ -1,0 +1,3 @@
+control U=67^6*73^6*151 A=305 B=316 C=944894480153895056004 mu=599062133 D=328 Dmax=328 admissible=5745 planted_class_present=True
+control U=107^5*137^5*157 A=43 B=44 C=353003707955913459964 mu=89334505 D=7518 Dmax=7518 admissible=161868 planted_class_present=True
+CONTROL OK
