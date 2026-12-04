@@ -1,0 +1,6 @@
+7 e-menu [1, 2, 5, 8, 17] extras {11: [1, 2]} finite bases 401 cap 2.0219844524077435
+forced [5, 11, 13, 17, 23, 31, 37, 41, 47, 53, 71, 83]
+quintic rows [[4, 2, 3, 2], [1, 4, 2, 1], [1, 0, 4, 4], [3, 3, 3, 3]] det mod 5 1
+13 e-menu [1, 2, 3, 5, 8, 11, 17] extras {5: [1, 3], 7: [1, 2]} finite bases 291 cap 2.146049342803694
+forced [5, 7, 11]
+largest nonsquare-class cap 1.6950232415906008

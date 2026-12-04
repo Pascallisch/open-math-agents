@@ -1,0 +1,5 @@
+independent cover widths 5 55 1105 surviving alphabets [(3, 7, 19), (3, 13, 19)]
+joint-omission upper index below 1.99839
+character tests (11, 31, 41, 71) only the zero residue vector survives
+character tests (11, 31, 71, 151) only the zero residue vector survives
+character tests (11, 31, 71, 191) only the zero residue vector survives

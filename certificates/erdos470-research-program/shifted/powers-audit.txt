@@ -1,0 +1,4 @@
+all powers, 3,7,19. Upper index < 2.023. Required [5, 11, 13, 17, 23, 31, 37, 41, 47, 53, 71, 83, 97, 107, 113]
+allowed exponents [1, 2, 5, 8, 17] small nonlinear bases {11: (1, 2)}
+all powers, 3,13,19. Nonsquare classes have upper index below 1.7.
+allowed exponents [1, 2, 3, 5, 8, 11, 17] small nonlinear bases {5: (1, 3), 7: (1, 2)}

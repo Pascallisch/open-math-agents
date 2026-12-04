@@ -1,0 +1,7 @@
+unconditional cubic Thue forms 255
+('eisen', 7) forms 125 integral coordinate pairs 48 all positive roots [1, 2, 4, 7, 11, 18, 30]
+odd prime roots [7, 11]
+('eisen', 13) forms 125 integral coordinate pairs 42 all positive roots [1, 3, 7, 22, 68]
+odd prime roots [3, 7]
+('gauss', 13) forms 5 integral coordinate pairs 8 all positive roots [1, 5, 239]
+odd prime roots [5, 239]

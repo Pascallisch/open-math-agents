@@ -32,6 +32,8 @@ In one unrestricted-rank excess-six family the existence of a witness would requ
 
 Team Nonexistence proved that primitive abundant odd squarefree numbers can meet every preselected fixed excess-two modulus with arbitrarily small relative excess. Team Existence and the director verified ten exact excess-14 construction cases and an unrestricted even-power congruence. [Team record, proofs and tested scopes](../erdos470-research-program/DIRECTOR.md)
 
+Every odd squarefree solution of σ(N)=2N+2 requires at least four distinct odd primes in N+1. If their set is exactly {3,7,19,λ}, then λ exceeds 50 million. The general odd weird number question remains open. [Proofs, independent checks and credit](../erdos470-research-program/shifted/README.md) · [Fourth-prime bound](../erdos470-research-program/shifted/fourth.md)
+
 ## Seven distinct prime factors
 
 For a weird multiple of 3⁴7² whose other prime exponents are all at most two, at least five other primes are necessary. If there are exactly five, at least two of the four smaller ones must be squared. Two computations cover every size and positive excess in the excluded cases. [Proof and counts](../erdos470-prime-extensions/bounded-cofactor/README.md)

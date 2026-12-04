@@ -1,0 +1,4 @@
+bases (2, 3, 7, 19) probes (11, 31, 41, 71) rows [[1, 3, 2, 3], [1, 4, 2, 1], [1, 0, 4, 4], [1, 1, 1, 1]] obstruction [1, 2, 1, 0, 4, 0, 0]
+bases (2, 3, 13, 19) probes (11, 31, 71, 151) rows [[1, 3, 1, 3], [1, 4, 4, 1], [1, 1, 4, 1], [0, 1, 1, 0]] obstruction [1, 2, 4, 0, 1, 1, 0]
+bases (2, 3, 13, 19) probes (11, 31, 71, 191) rows [[1, 3, 1, 3], [1, 4, 4, 1], [1, 1, 4, 1], [1, 4, 3, 4]] obstruction [1, 3, 1, 0, 2, 0, 1]
+combined rank 3 kernel fraction among units 1/ 125 modulus 17456736275
