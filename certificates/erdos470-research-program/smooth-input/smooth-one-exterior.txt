@@ -1,0 +1,3 @@
+31-smooth deficient boxes 1653
+cover statistics {'uniform intervals': 1601, 'small-excess boxes': 426264, 'core splits': 39, 'saturation': 90, 'small core and exterior prime': 1, 'ordinary nodes': 17, 'ordinary fallback boxes': 1}
+distinct ordinary omitted-sum witnesses 17

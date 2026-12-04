@@ -1,0 +1,2 @@
+prime ceiling 31 deficient gap 23102/5441381982751 abundant or perfect / deficient / split boxes [7878, 4393, 6135]
+individually certified primitive divisors 1479 SHA256 3be27bdfc9a207116ecc1452d7bd2a107da7ca9f2d49232d1bd751be169ef841

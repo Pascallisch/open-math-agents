@@ -1,0 +1,4 @@
+odd input primes (3, 5, 7, 11, 13, 17, 19, 23, 29, 31)
+distinct primitive abundant integers and explicit witnesses 1479
+witness table SHA256 3be27bdfc9a207116ecc1452d7bd2a107da7ca9f2d49232d1bd751be169ef841
+independent coordinate-threshold boxes {'nodes': 2376203, 'nonabundant boxes': 454361, 'covered boxes': 1316517}

@@ -1,0 +1,4 @@
+smooth 17 boxes {'boxes': 115, 'deficient': 61} minimal abundant 47 largest N 42840834309 largest exponent 7 failures 0 sha256 3297b23dd2f82556f3e162090c9c33fc28ad48df8452f7f1286201856bbb92e0
+smooth 23 boxes {'boxes': 732, 'deficient': 423} minimal abundant 259 largest N 674431969285588989475 largest exponent 10 failures 0 sha256 e27ce09dbd5173f0355985634b1424c0f83a68a36e0aff166e57386acff5d45b
+smooth 31 boxes {'boxes': 5114, 'deficient': 3100} minimal abundant 1479 largest N 292210459765634328314801626540200511773 largest exponent 16 failures 0 sha256 8e5398667f865815762ec917cf88ad8bf7923b9d1119e13d69aad3687a92f43f
+smooth 37 boxes {'boxes': 13225, 'deficient': 7994} minimal abundant 3573 largest N 292210459765634328314801626540200511773 largest exponent 16 failures 0 sha256 c1d0e3dba6264eacb58fb8fa595eb480e075988e1e698d71eeaf8c16660b43ec

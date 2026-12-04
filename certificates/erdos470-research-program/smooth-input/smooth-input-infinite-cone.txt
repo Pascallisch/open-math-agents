@@ -1,0 +1,3 @@
+base 8062482471027312333005 proper divisors 3359 central fringe 34 reciprocal gap certificate bound 32
+successful higher row (10, 10) (True, True) 346302751 2
+Counter({'boxes': 95, 'cleared': 48, 'corrected row 2': 1}) uncleared 0 []
