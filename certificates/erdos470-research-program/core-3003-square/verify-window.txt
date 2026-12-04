@@ -1,0 +1,2 @@
+Least prime at least 9001561 and greatest at most 14675016
+Upper bounds with and without the exceptional low prime: 14291887 14675016

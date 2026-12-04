@@ -291,3 +291,7 @@ For any odd weird N, delete a full prime-power block leaving a deficient V. If b
 Every odd weird multiple of 3003² would have at least 410 distinct primes above 6,011,728, including at least 409 above 9,017,177. With exactly 414 distinct prime factors in total, its largest prime is at most 79,216,035. Team Existence supplied the core, Team Nonexistence proved the two-prime construction, and the director proved the extremal bound. The sources include an independent four-prime proof of a weaker bound and reproducible checks. [Proof](../core-3003-square/extremal.md).
 
 The director reproduced Dot’s exceptional-row middle interval over 18,386 sixth primes, with 182,259,518 terminal boxes and zero hits. [Referee replay](../coordination/referee-replays/third19-middle/README.md).
+
+For every odd weird N and every exact prime-power divisor qᵉ with reduced remaining cofactor denominator b, b²(σ(N)/N−2)≥1+(q−1)/q²+1/q³. Equality needs e=3 and excess at least 34, congruent to 2 modulo 16. Team Nonexistence supplied an explicit omission eliminating the seven-squared equality cell. The director verified the construction and resulting inequality. [Proof and elliptic-curve source](../cofactor-denominator/denominator-refinement.md).
+
+At exactly 414 distinct prime factors in the odd weird 3003² family, Team Existence narrowed all 410 exterior primes to [9,001,561,14,675,016]. The director independently reproduced the prime enumeration, rectangle inequalities and rational endpoints. [Argument and controls](../core-3003-square/cofactor-pair-window.md).

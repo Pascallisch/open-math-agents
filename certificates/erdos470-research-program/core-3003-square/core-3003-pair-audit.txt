@@ -1,0 +1,35 @@
+V=9018009, s(V)=9017190, gcd(V,σ(V))=819, K0=9017177; 80 proper divisors; holes [2, 5, 6, 9017184, 9017185, 9017188].
+Core multiplier 3: excess 1384866 represented.
+Core multiplier 7: excess 310674 represented.
+Core multiplier 11: excess 126594 represented.
+Core multiplier 13: excess 87906 represented.
+210 residues, 408 positive offsets: hand sum 350460; exact minimum 361834 at [10], maximum 366832 at [199].
+Largest 408th offset 1792; at K0 mod 210 = 197: (sum, last, first) = (365856, 1790, 2).
+Last strict comparison: 9756K-352347840; at K0 87619230972.
+410 total at final stall: 819K0−818V = 8336601.
+204 in one dyadic interval: 819K0−815V = 35390628.
+First high prime strictly above K0: 9017189.
+Pair p=6011741 r=6011749
+  (1,0): divisors=161, missing=64, max_gap=24
+  (0,1): divisors=161, missing=112, max_gap=48
+  (1,1): divisors=323, missing=6, max_gap=3
+  (2,1): divisors=485, missing=6, max_gap=3
+  (1,2): divisors=485, missing=6, max_gap=3
+  (2,2): divisors=728, missing=6, max_gap=3
+  (3,4): divisors=1619, missing=6, max_gap=3
+Pair p=6011741 r=9017167
+  (1,0): divisors=161, missing=64, max_gap=24
+  (0,1): divisors=161, missing=18032620, max_gap=9016302
+  (1,1): divisors=323, missing=6, max_gap=3
+  (2,1): divisors=485, missing=6, max_gap=3
+  (1,2): divisors=485, missing=6, max_gap=3
+  (2,2): divisors=728, missing=6, max_gap=3
+  (3,4): divisors=1619, missing=6, max_gap=3
+Pair p=9017161 r=9017167
+  (1,0): divisors=161, missing=18032584, max_gap=9016284
+  (0,1): divisors=161, missing=18032620, max_gap=9016302
+  (1,1): divisors=323, missing=6, max_gap=3
+  (2,1): divisors=485, missing=6, max_gap=3
+  (1,2): divisors=485, missing=6, max_gap=3
+  (2,2): divisors=728, missing=6, max_gap=3
+  (3,4): divisors=1619, missing=6, max_gap=3
