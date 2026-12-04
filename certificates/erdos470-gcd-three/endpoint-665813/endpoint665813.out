@@ -1,0 +1,11 @@
+h=0 hole-products=1 extra-products=1
+h=1 hole-products=93 extra-products=91
+h=2 hole-products=2013 extra-products=2008
+h=3 hole-products=17252 extra-products=18598
+h=4 hole-products=71448 extra-products=87499
+h=5 hole-products=144214 extra-products=202586
+h=6 hole-products=130449 extra-products=232919
+h=7 hole-products=39806 extra-products=114857
+h=8 hole-products=2272 extra-products=9750
+h=9 hole-products=1 extra-products=1
+first 665813 reference 665843..680177 budget 4781 holes 94 extras 91 modular hits 0

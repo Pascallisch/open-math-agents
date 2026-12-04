@@ -1,0 +1,6 @@
+[1] abundant n<=30000 with 0<E<n: 6813, criterion mismatches 0, weird found 57: first [70, 836, 4030, 5830, 7192, 7912, 9272, 10430]
+[2] sums of divisors of 1155 miss [2, 1147, 1150, 1151, 1152, 1153, 1154, 1157, 2302] ; multiples of 6 missing: [1152]
+[3] random odd Q coprime to 1155: E mod 12 != 6 in 0 cases
+[4] primes all > 2310 need at least 7 distinct primes (k-th smallest is 2357)
+[5] c=666435: s(c)=665277, deficiency 1158, window (665277,666435) contains 665286: True
+[6] N=1155*467*2269*47353=57953658746445: E=870, 0<E<=2304: True, E = 1+11+77+165+231+385

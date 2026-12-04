@@ -1,0 +1,8 @@
+one appended prime: 113 deficient cases, exact coverage in 113
+two appended primes: 0 deficient cases, exact coverage in 0
+control p=1151 (s(1155)=1149): deficient=True, first missing sums [2, 1147, 1150, 1153, 2302, 2305]
+control p=1153 (s(1155)=1149): deficient=True, first missing sums [2, 1147, 1150, 1151, 1152, 2305]
+control p=1163 (s(1155)=1149): deficient=True, first missing sums [2, 1147, 1150, 1151, 1152, 1153]
+control p=1171 (s(1155)=1149): deficient=True, first missing sums [2, 1147, 1150, 1151, 1152, 1153]
+control p=1181 (s(1155)=1149): deficient=True, first missing sums [2, 1147, 1150, 1151, 1152, 1153]
+control p=1187 (s(1155)=1149): deficient=True, first missing sums [2, 1147, 1150, 1151, 1152, 1153]

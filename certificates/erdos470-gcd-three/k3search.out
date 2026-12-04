@@ -1,0 +1,1 @@
+triples checked 20954 failures 0   (python3 -I k3search.py 200000)
