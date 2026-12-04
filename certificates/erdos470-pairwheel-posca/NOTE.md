@@ -51,3 +51,25 @@ The excluded pairs are listed in runs/*.txt. Among the exceptional primes:
 
 ## Relation to the fifty-divisor filter (693ff66)
 N = 165U already has the contributing blocks 5 (sigma 6) and 11 (sigma 12). x and y contribute whenever a, b >= 2, which is automatic for p, q <= 1000 in scope. So N has >= 4 contributing blocks, and the three-block bound of 216,769 does not apply to this scope.
+
+## Stage 3 (pair_wheel3.py): extra local conditions on h and s = sigma(h)
+Applied to the stage-1 survivors in the same scope (mu = p+q, a and b unbounded). All conditions are forced:
+- **(R5)** If 5 | M, then V = 0 and 25 | D.
+  - Why: 48pq·s = D + 55·P1·h gives s ≡ D/(48pq) (mod 5), and V + v5(s) = v5(sigma U) = 1.
+  - Also I2 = 5(5pq + 11hM), so 5 | M forces v5(D) + V >= 2.
+- **(R2)** h ≡ 17(xy)^-1 (mod 48). For each of the 24 lifts hL of h mod 1152 with 48 | D + 55·P1·hL:
+  - s mod 24 = ((D + 55·P1·hL)/48)·(pq)^-1.
+  - Require d(h) | s, by the sigma lemma reviewed in ../erdos470-review-posca.
+  - If s is odd, h is a square. Then hL must be a square mod 1152, and h mod 5 must be 1 or 4 when 5 does not divide M. Here h mod 5 = ((D·sx·sy mod 25)/5)·(11M)^-1.
+
+**Control** (`python3 pair_wheel3.py control`): the sigma and square predicates hold on 20000 random true (h, sigma h), and the identity 48pq·s = D + 55·P1·h and I2 hold on 3000 planted U. These predicates are specific to E=150, so no full planted E=150 solution can exist to test them on.
+
+**Results:**
+
+| PMAX | pairs | excluded by stage 1 | newly excluded by stage 3 | total excluded | classes left |
+|---|---|---|---|---|---|
+| 400 | 1081 | 214 | 440 | 654 | 13,337 |
+| 1000 | 9316 | 1769 | 3641 | 5410 | 188,957 |
+
+- The stage-3 test depends on p and q only mod 316800, so the residue lifts still apply. Spot-checked on 5 pairs.
+- (67, 73) is now excluded in this scope.

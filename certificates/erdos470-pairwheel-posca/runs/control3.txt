@@ -1,0 +1,1 @@
+CONTROL OK: sigma/square predicates on 20000 random h; identities on 3000 planted U
