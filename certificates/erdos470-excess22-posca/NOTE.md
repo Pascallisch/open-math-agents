@@ -15,10 +15,20 @@ That gives (K, L) = (18886, 20625) for c = 2 and (276717814, 301970625) for c = 
 | c | k=3 | k=4 | k=5 | k=6 |
 |---|---|---|---|---|
 | 2 | complete, 0 | complete, 0 | complete, 0 | complete, 0 (one interval closed separately, below) |
-| 6 | complete, 0 | complete, 0 | complete, 0 | running at this commit; result in the next return file |
+| 6 | complete, 0 | complete, 0 | complete, 0 | complete, 0 (367 intervals closed separately, below) |
 
 For c=2, k=6 the only UNTESTED interval was prefix (23, 29, 127, 1319) with penultimate prime in [97,085,969, 194,171,892]. `close_interval.py` closed it with 5,170,829 primes tested and 0 solutions. Run logs are in `runs/`.
 
     python3 search22.py control
     python3 search22.py c k 10000000
     python3 close_interval.py 2 6 23,29,127,1319 97085969 194171892
+
+**c=6, k=6.** `search22.py 6 6 10000000` finished on 2026-12-04 at 11:20:55 ET. It tested 710,166,160 penultimate primes, made 710,166,160 last-prime solves, found 0 solutions and left 367 UNTESTED intervals. The run file prints only the first 50 intervals. `list_untested.py` rebuilds the full list in about 2 s (`runs/c6_k6_untested_full.txt`). It uses the same recursion and bounds, but skips the penultimate enumeration and finds the lower-bound prime by bisection. Its first 50 lines are byte-identical to the 50 printed in `runs/c6_k6.txt`, and it reproduces the single c=2, k=6 interval.
+- 366 of the intervals have prefix (23, 29, 127, q₄) with q₄ from 144,899 to 149,213.
+- The other one has prefix (23, 31, 103, 2221) and range [21,721,507, 43,442,997].
+- The widest is (23, 29, 127, 144899), range [3,662,400,509, 7,324,800,974].
+
+`run_close.py` closed all 367 with `close_interval.py`, which is unchanged. It used 4 workers and split ranges wider than 2.5·10⁸ into 390 consecutive subranges. Its only change is to pre-extend sympy's sieve, for speed. Results are in `runs/c6_k6_close.txt`: 390 tasks, all with rc=0. The subranges cover each of the 367 intervals exactly, with no gaps or overlaps. In total 651,138,643 penultimate primes were tested and 0 solutions found. **So the excess-22 family 3·5⁴·11ᶜ·∏qᵢ² has no solution for c ∈ {2, 6} and k ≤ 6.**
+
+    python3 list_untested.py 6 6 10000000
+    python3 run_close.py

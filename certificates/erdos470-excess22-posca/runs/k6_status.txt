@@ -1,1 +1,4 @@
 c=2 exit=0 secs=74
+c=6 exit=137 secs=1298
+note: exit=137 above is the killed 'timeout 1800' wrapper (removed on purpose so the c=6 k=6 search could continue); the search process itself kept running and writes runs/c6_k6.txt
+c=6 k=6 search finished 2026-12-04 11:20:55 ET (runs/c6_k6.txt written then): solutions=0, untested_intervals=367; all 367 closed in runs/c6_k6_close.txt
