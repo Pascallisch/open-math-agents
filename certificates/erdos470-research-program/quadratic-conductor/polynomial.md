@@ -1,0 +1,19 @@
+# Polynomial conductor bounds at every ordered prime position
+
+Fix j≥1. Under the finite active-order hypothesis in the [prefix conductor theorem](conductor.md), the jth prime of the first nondeficient prefix of any odd abundant N is at most (3f)^K, whenever this prime exists. Here f is the same quadratic conductor as in that theorem and K depends only on j and the chosen order list D. The total number of primes and all exponents may vary. This strengthens the earlier [iterated bound](ordered.md), whose dependence on the conductor could grow much faster after the first position. The result applies to the whole factorization of a least odd weird number whenever the coverage hypothesis holds.
+
+## Uniform deficiency gap
+
+For any s≥1 put M_s=2^(s+3)(s+1), ε_s=M_s^(−4^s), and ε₀=1. For every deficient odd H supported on at most s prime bases, I(H)=σ(H)/H≤2−ε_s. The gap is uniform over all choices of bases.
+
+For a proof with s actual bases, sort the 2s integers p and p^(e+1) for prime powers pᵉ exactly dividing H. Begin at index 1. On encountering p multiply the current index by p/(p−1), and on encountering p^(e+1) multiply by 1−1/p^(e+1). The final value equals I(H). At any stage a prime's factor is absent, saturated at p/(p−1), or complete at I(pᵉ). If there is a saturated factor, the largest saturated prime divides the displayed numerator and no denominator once complete factors are written over powers of their own bases. Being odd, that prime precludes a partial index of two. If there is no saturated factor, the index is the index of a divisor of the deficient H and therefore lies below two.
+
+Let Pᵢ be the product of the first i event integers. The rational denominator of the current index is at most Pᵢ. Its distance from two is at least 1/Pᵢ. For an event t the absolute change is at most (3/2)^(s+1)/t, since every partial index is at most (3/2)^s and t/(t−1)≤3/2 for t≥3. At the first i with tᵢ₊₁≥M_s Pᵢ the total change from the remaining events is at most 2s(3/2)^(s+1)/(M_sPᵢ)≤1/(2Pᵢ). Prior to this cut Pᵢ≤M_s^(2ⁱ−1). If there is no cut, H≤P₂ₛ≤M_s^(4^s−1) and the positive integer 2H−σ(H) gives distance at least 1/H. Both cases give the claimed gap. The bound weakens with s, so a smaller support is included.
+
+A second proof uses only the earlier fixed-support gap. If ε is a uniform gap for at most s−1 bases, remove the largest block qᵉ of H. Its cofactor remains deficient. For q≥1+4/ε, the addition raises its index by at most 2/(q−1)≤ε/2. Otherwise all bases are bounded by 1+4/ε, and the earlier support gap applies to T≤(1+4/ε)^s. Taking the smaller of the two bounds yields a positive gap depending only on s.
+
+## Applying the sieve
+
+Use the earlier effective tail constant A_D for the sum of log I(pᵉ) from covered bases greater than y, bounded by A_D√(log(3f)/log(2y)). When q is the jth prime of the first nondeficient prefix C, the first j−1 full blocks form a deficient odd divisor. By the uniform gap the later blocks must contribute at least −log(1−ε_(j−1)/2)≥ε_(j−1)/2. Taking y=q−1 proves the theorem with K=4A_D²/ε_(j−1)². If the finite list misses blocks, their contribution beyond this prefix must be at least the stated required mass less the covered sieve tail. There is no established uniform bound on f or a fixed list covering every possible least odd weird number.
+
+Team Nonexistence derived the rank-only induction and the quantitative event proof. The director checked both arguments and the sieve application. Dickson's bounded-rank saturation argument is a classical antecedent. The new conclusion combines a bound uniform in the prime bases with the conductor sieve, and permits arbitrarily many later blocks. Referee review is pending. [Dickson, 1913, §§5–6](https://doi.org/10.2307/2370405) · [Integer and fraction checks](check_events.py) · [Output](events.txt)
