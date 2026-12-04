@@ -1,0 +1,2 @@
+actual abundant-core/fresh-prime comparisons 125 near-boundary counts [(-2, 9), (-1, 0), (0, 0), (1, 0), (2, 7), (3, 0), (4, 1), (5, 1), (6, 2)]
+formal interval endpoints -2 through 9 also passed

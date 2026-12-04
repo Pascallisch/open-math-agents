@@ -1,0 +1,2 @@
+exact fresh-prime checks 408 failed G predictions identified 404
+even weird control 70; 1155-family interior hole 48416 ; 4423-bit scaling control passed

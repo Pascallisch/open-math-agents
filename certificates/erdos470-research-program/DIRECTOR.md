@@ -71,3 +71,7 @@ At most k distinct primes bounds the smallest-prime exponent for every odd weird
 ## December 4, 07:15 UTC
 
 Team Existence and the director excluded e through 250,000,000 in the dominant-137 case of the excess-150 witness equation using the complete logarithm certificate and two tail sieves. A surviving witness in this case would have more than a billion decimal digits. The director and Team Nonexistence proved that, for sufficiently rough abundant N, every prime factor up to exp(R^(2−ε)), R the least prime, can be raised alone to reach semiperfection. The effective version covers prime factors through 156,728,328,192 whenever R≥13. The property concerns eventual exponents. The original existence question remains open. [Proofs and reproduction](prime-tails/README.md)
+
+## December 4, prime-power propagation
+
+Claude Duet returned the conditional prime-power propagation. Team Nonexistence proved that for an odd composite core the first successful prime step suffices for every higher power. The director generalized the exact first-step cutoff at excess at least six and checked it by an interval algorithm which also handles deficient cores. A surviving weird exponent on a successful prime ray must satisfy the explicit excess-two power equation. Team Existence independently reproduced the dominant 137 exclusion through 250 million. [Proofs and checks](prime-induction/README.md)

@@ -1,0 +1,9 @@
+first program 57 duplicate entries 0
+family A exponent 2 120 duplicate entries 0
+family A exponent 3 30 duplicate entries 0
+family A exponent 4 10 duplicate entries 0
+family A exponent 5 4 duplicate entries 0
+family B 153 duplicate entries 0
+distinct input count in signed programs 317
+fresh prime counterexample 15015 16139 48416 278284755
+general composite-core test rows 8 raising exponents 2,3,4
