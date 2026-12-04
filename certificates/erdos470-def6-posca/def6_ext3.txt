@@ -1,0 +1,4 @@
+END h0=7 w-range=(1, 6] primes_w=3 found=1
+END h0=15 w-range=(4, 14] primes_w=3 found=0
+END h0=315 w-range=(104, 314] primes_w=38 found=0
+END h0=1155 w-range=(384, 1154] primes_w=115 found=0

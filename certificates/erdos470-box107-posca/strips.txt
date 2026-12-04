@@ -1,0 +1,2 @@
+class a==10 b==15 (mod 20): every b covered for all a <= 5270; every a covered for all b <= 4735
+class a==14 b==3 (mod 20): every b covered for all a <= 5254; every a covered for all b <= 4743

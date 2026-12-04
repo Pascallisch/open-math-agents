@@ -1,0 +1,6 @@
+planted a=3 b=2 h=23707 C=-3027836272998695 D=-1898380048: survivors in 8x8 box=[(3, 2, 23707, 24016)] recovered=True
+planted a=4 b=3 h=163 C=-323673478067530925 D=-13843792: survivors in 8x8 box=[(4, 3, 163, 164)] recovered=True
+planted a=2 b=5 h=4110371 C=-11969715539222027527333 D=-312287691152: survivors in 8x8 box=[(2, 5, 4110371, 4187904)] recovered=True
+conflict control a=50: [(173, 86, [57]), (431, 430, [25])] incompatible=True
+conflict control a=54: [(239, 238, [201]), (307, 306, [255])] incompatible=True
+CONTROL OK
