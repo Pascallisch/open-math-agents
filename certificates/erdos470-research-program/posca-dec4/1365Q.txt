@@ -1,0 +1,3 @@
+At least 46 distinct primes; product of the first 46 has 159.383 < log10(product) < 159.4.
+First basket / union prefix counts [45, 1035] pair counts [11036, 220252] integral final quotients 0
+Total visits 231288 distinct pairs 220252 overlap 11036 solutions 0

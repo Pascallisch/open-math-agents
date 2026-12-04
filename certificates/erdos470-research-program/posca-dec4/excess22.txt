@@ -1,0 +1,14 @@
+high region 2 6 23,29,127,1319 97085947 194171892 5170829
+integer 0 0 23,29,31
+integer 0 1 23,29,31,37
+integer 0 2 29,41,43,59,61
+result 0 0 1 1 0 1
+result 0 1 2 1 0 1
+result 0 2 58 347 0 1
+result 2 3 3 7 0 0
+result 2 4 26 153 0 0
+result 2 5 420 7561 0 0
+result 2 6 18206 2575767 5170829 0
+result 6 3 3 9 0 0
+result 6 4 26 169 0 0
+result 6 5 458 22332 0 0
