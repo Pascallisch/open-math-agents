@@ -1,0 +1,106 @@
+{
+  "rows": [
+    [
+      16,
+      2,
+      4,
+      2,
+      2880,
+      0,
+      null
+    ],
+    [
+      24,
+      2,
+      6,
+      2,
+      4320,
+      0,
+      null
+    ],
+    [
+      32,
+      2,
+      4,
+      4,
+      2880,
+      0,
+      null
+    ],
+    [
+      32,
+      2,
+      8,
+      2,
+      5760,
+      0,
+      null
+    ],
+    [
+      40,
+      2,
+      10,
+      2,
+      1440,
+      0,
+      null
+    ],
+    [
+      48,
+      2,
+      4,
+      6,
+      2880,
+      0,
+      null
+    ],
+    [
+      48,
+      2,
+      6,
+      4,
+      4320,
+      288,
+      7
+    ],
+    [
+      48,
+      2,
+      12,
+      2,
+      8640,
+      0,
+      null
+    ],
+    [
+      48,
+      4,
+      6,
+      2,
+      8640,
+      0,
+      null
+    ],
+    [
+      56,
+      2,
+      14,
+      2,
+      10080,
+      0,
+      null
+    ]
+  ],
+  "height": {
+    "bootstrap_rank": 164,
+    "bootstrap_last": 2281,
+    "bootstrap_v_lower_digits": 468,
+    "rank": 1370,
+    "rank_last": 24851,
+    "previous_rank_upper_times_10_9": 1999924529,
+    "v_lower_digits": 5353,
+    "T_lower_digits": 10708,
+    "N_lower_digits": 21416,
+    "least_locally_allowed_exceptional_prime": 571
+  }
+}
