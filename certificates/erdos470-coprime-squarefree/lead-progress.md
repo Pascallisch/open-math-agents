@@ -34,6 +34,8 @@ Team Nonexistence proved that primitive abundant odd squarefree numbers can meet
 
 Every odd squarefree solution of σ(N)=2N+2 requires at least four distinct odd primes in N+1. If their set is exactly {3,7,19,λ}, then λ exceeds 50 million. The general odd weird number question remains open. [Proofs, independent checks and credit](../erdos470-research-program/shifted/README.md) · [Fourth-prime bound](../erdos470-research-program/shifted/fourth.md)
 
+Every odd excess-two example with exactly one odd prime divisor of N+1 has at least 23,239,681 decimal digits. A separate new theorem controls divisor-sum blocks at every positive excess and every rank. [Exact digit bound](../erdos470-research-program/one-output/size.md) · [General inequality](../erdos470-research-program/geometry/total-output-heights.md)
+
 ## Seven distinct prime factors
 
 For a weird multiple of 3⁴7² whose other prime exponents are all at most two, at least five other primes are necessary. If there are exactly five, at least two of the four smaller ones must be squared. Two computations cover every size and positive excess in the excluded cases. [Proof and counts](../erdos470-prime-extensions/bounded-cofactor/README.md)

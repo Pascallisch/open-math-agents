@@ -1,0 +1,8 @@
+{"parameters": {"lam": 137, "bound": 100000000, "depth": 8, "v5": 1, "v7": 1}, "result": {"classes": 1, "visits": 1, "open": 0, "example": null}}
+{"parameters": {"lam": 157, "bound": 100000000, "depth": 8, "v5": 1, "v7": 1}, "result": {"classes": 1, "visits": 1, "open": 0, "example": null}}
+{"parameters": {"lam": 457, "bound": 100000000, "depth": 8, "v5": 1, "v7": 1}, "result": {"classes": 1, "visits": 1, "open": 0, "example": null}}
+{"parameters": {"lam": 491, "bound": 100000000, "depth": 8, "v5": 1, "v7": 1}, "result": {"classes": 0, "visits": 0, "open": 0, "example": null}}
+{"parameters": {"lam": 439, "bound": 100000000, "depth": 8, "v5": 1, "v7": 1}, "result": {"classes": 1, "visits": 1, "open": 0, "example": null}}
+{"parameters": {"lam": 109, "bound": 100000000, "depth": 8, "v5": 1, "v7": 1}, "result": {"classes": 1, "visits": 1, "open": 0, "example": null}}
+{"parameters": {"lam": 829, "bound": 100000000, "depth": 8, "v5": 1, "v7": 1}, "result": {"classes": 1, "visits": 1, "open": 0, "example": null}}
+{"parameters": {"lam": 967, "bound": 100000000, "depth": 8, "v5": 1, "v7": 1}, "result": {"classes": 1, "visits": 1, "open": 0, "example": null}}

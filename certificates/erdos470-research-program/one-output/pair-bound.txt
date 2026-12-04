@@ -1,0 +1,3 @@
+minimum decimal orders, R, K, length (23239680, 712, 0, 6529)
+second smallest (23667600, 711, 5, 6521)
+at final length 6529 vertices 829 disjoint pairs 118

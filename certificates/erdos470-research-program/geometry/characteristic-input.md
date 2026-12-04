@@ -1,0 +1,11 @@
+# The input prime as residue characteristic
+
+Suppose N is odd and σ(N)=2(N+1). Put M=N+1, take pᵉ exactly dividing N, let U=σ(pᵉ) and let A and W be the prime-valuation vectors of M and U, respectively, over primes in 2M. None of the coordinates’ primes are p. Put k=vₚ(gcdₛ Aₛ). Then k≤e−1. If e≥k+2, the two rows A/pᵏ and W are linearly independent modulo p. If e=k+1 and the rows are dependent, the exact scalar is determined by the other prime powers of N:
+
+    A/pᵏ ≡ (N/pᵉ) W     (mod p).
+
+Indeed, put M'=M^(1/pᵏ). Since the p-power map is an automorphism of the residue field, M'≡1 mod p; LTE gives vₚ(M'−1)=e−k. If e=k+1 write M'=1+pc; the binomial theorem gives M≡1+pᵏ⁺¹c mod pᵏ⁺², hence c≡N/pᵉ mod p. For units z let Fₚ(z)=(z^(p−1)−1)/p mod p, an additive homomorphism from multiplicative units computed modulo p². Since U≡1+p mod p², Fₚ(U)=−1. The functional with coefficients Fₚ(s) thus takes W to −1, while on A/pᵏ it takes value zero if e≥k+2 and −N/pᵉ if e=k+1. The normalized A row is nonzero mod p by construction, proving both statements.
+
+Thus when e≥k+2 the gcd of all two-by-two minors of (A,W) has p-adic valuation exactly k. The equality is sharp at the boundary considered as a local block constraint: choosing M=U^(pᵉ⁻¹) gives vₚ(M−1)=e, parallel rows, and k=e−1 because Fₚ(W)≠0 forces at least one entry of W prime to p. These local sharpness tests do not satisfy the full divisor-sum equation in general. Every input prime requires at least one output generator s that is non-Wieferich, or Fₚ(s)≠0. If exactly one such s occurs and e≥2, p divides vₛ(M) and does not divide vₛ(U).
+
+For M=2ᵃTᵇ and U=2ᵘTᵛ with T>1 odd (possibly composite), the same argument in these two generators applies with k=vₚ(gcd(a,b)); it gives p∤(av−bu)/pᵏ whenever e≥k+2. For each purely odd block U=Tᵛ with e≥2 it also gives vFₚ(T)=−1, and b≡avFₚ(2) mod p. These congruences combine simultaneously by CRT over all such odd input primes. Team Existence previously used characteristic-p Fermat quotient rows to enforce exact squarefreeness on mandatory primes. The independence and boundary scalar above extend the characteristic-p test to arbitrary repeated exponents and whole-support minors. [Arithmetic checks](check_output_heights.py) · [Receipt](output-heights-check.txt)

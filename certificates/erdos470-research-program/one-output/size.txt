@@ -1,0 +1,3 @@
+index ceiling in units of 1e-9 1999998961
+minimum decimal orders, R, K and normal length (19580000, 712, 0, 5501)
+minimum decimal digits of N 19580001

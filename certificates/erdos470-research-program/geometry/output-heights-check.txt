@@ -1,0 +1,3 @@
+exact signed zonotopes 450 at sharp area equality 156
+Fermat row checks 2908 forced independence 2179 collinear boundary 18 constructed boundary controls 28
+odd abundant controls 245 independent blocks 998 cross-block gcd gains 84 elementary diamond checks 66 nonintegral common rational 227

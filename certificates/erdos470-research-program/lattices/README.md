@@ -1,0 +1,18 @@
+# Local divisibility and eight further exclusions with four output primes
+
+This result concerns odd squarefree N with σ(N)=2N+2 and the set of odd prime divisors of N+1 exactly {3,13,19,λ}. For λ<1000 only fifteen values remain possible after these tests.
+
+    29, 41, 43, 79, 97, 229, 307, 379, 397, 523, 643, 691, 761, 797, 929
+
+These are possible values of one prime parameter. The equation remains open on each surviving support. The rank and the prime sizes of N, and all five exponents in N+1, were unrestricted in the exclusions.
+
+First put Q=(2,3,13,19,λ). Any input prime p must have p+1 supported on Q, and its local index is (p+1)/p. Sum the reciprocal weights 1/(p+1) for every even Q-smooth shift, including composite predecessors. This total is ∏_{q∈Q,q odd}q/(q−1). After enumerating shifts through B, retain the entire residual reciprocal mass T. The product over known eligible primes multiplied by 1/(1−T) bounds every extension. Deleting or forcing primes is legitimate with this infinite tail still present. The first pass checks all 164 possible λ from 5 to 999 except the fixed outputs 13 and 19. Whenever omitting 5 would give deficiency and 5 itself is eligible, the zero vector of exponents in N+1 modulo 5 would force 25|N. Normalize the last nonzero coordinate to one. A class survives only if its character at 25 is nonzero, all compulsory prime characters vanish, and deleting all mismatching optional primes leaves enough index. Twenty-three λ survive this first pass at B=10⁶. [Uniform method](../shifted/README.md) · [First-pass list](small.json)
+
+For a set H of required input primes, write B for an integral column basis of all exponent vectors satisfying N+1≡1 mod p for every p in H, plus the linear condition that the vector mod 5 is on its prescribed projective line. Retaining the zero multiple in this last lattice only enlarges the search. Test an optional prime p by computing the extra lattice K inside the current one that requires N+1≡1 mod p. At each mandatory prime r, the next digit (N+1−1)/r modulo r must be nonzero because N is squarefree. It is a linear functional on the current lattice. If it vanishes on all of K, adjoining p is impossible. At p itself, (u^(p−1)−1)/p is additive on the exponent vectors of units. Whenever it vanishes throughout the current lattice, a squarefree N cannot include p. The index [B:K] divides p−1, so adding the condition at p does not change which lifts are available at primes coprime to this index. When K equals B, p is required. Iterate, using the full upper index for remaining choices and the exact lower excess from required primes. A nondeficient proper divisor cannot be extended to excess two here, since multiplying by another eligible prime raises nonnegative excess by at least its divisor sum.
+
+Team Existence used cyclic image characters and exact exponent lattices to exclude 109, 137, 157, 439, 457, 491, 829 and 967. The director checked these from scratch at B=10⁸. The independent implementation reduces each extra row by Bézout column operations before imposing its one remaining diagonal congruence. It then computes the next digits on that whole kernel directly. The eight cases closed without any include/exclude split. A deeper check on the other fifteen left live branches in all fifteen, recorded solely as controls.
+
+    python -BI first_pass.py
+    python -BI direct.py 109 --bound 100000000 --depth 8
+
+The second command can be run at each of the other seven listed primes. Python with SymPy is sufficient. [Eight complete outputs](eight.jsonl) · [Fifteen controls](other-fourth.jsonl) · [Director checker](direct.py) · [Team's finite group controls](local-group-controls.json)

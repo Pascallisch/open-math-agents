@@ -1,0 +1,17 @@
+single-power triples [(3, 3, 13), (3, 7, 1093), (5, 3, 31), (7, 5, 2801), (13, 5, 30941), (17, 3, 307)]
+broad upper 13 True 1.9968421859704875
+broad upper 31 False 1.9730686188318283
+broad upper 307 False 1.6912748115708356
+broad upper 30941 True 1.9765706274497903
+small upper 3 False 1.8643670638062246
+small upper 5 True 1.9689479894574937
+small upper 7 False 1.5190812309573263
+small upper 11 False 1.8282558021547903
+large-prime output interval 149 1000 1.999518589774446
+large-prime output interval 1000 10000 1.9886084368411956
+large-prime output interval 10000 100000 1.9915760468604642
+large-prime output interval 100000 320000 1.9997357424564657
+at most 711 further large even blocks 1.9999909607126996
+small safe output 59 1.6149855415895196
+small safe output 83 1.6066201735495256
+small safe output 107 1.6020968781060594
