@@ -1,0 +1,1 @@
+q <= 10000000000 primes 2 modulo 3 227482710 within z bound 153788 both congruences 0

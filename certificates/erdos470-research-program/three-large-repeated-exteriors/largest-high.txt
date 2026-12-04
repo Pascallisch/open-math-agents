@@ -1,0 +1,1 @@
+z <= 1326116230 tested classes 2 modulo 6 221019372 locally soluble 29137 both congruences and size 0

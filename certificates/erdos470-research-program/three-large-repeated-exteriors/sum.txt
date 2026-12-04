@@ -1,0 +1,5 @@
+pair 5 7 11
+pair 5 7 1009
+b 2 primes 13620642 eligible 3363829 large_integral 0 hits 0
+b 3 primes 13620642 eligible 4020003 large_integral 0 hits 0
+b 4 primes 13620642 eligible 13620642 large_integral 0 hits 0

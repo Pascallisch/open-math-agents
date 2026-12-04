@@ -1,0 +1,4 @@
+PAIR 5 7 11 E 14358
+b 2 inputs 6810595 congruent 3363829 close 0 integer_pairs 0 hits 0
+b 3 inputs 6810047 congruent 4020003 close 0 integer_pairs 0 hits 0
+b 4 inputs 6810595 congruent 6810595 close 0 integer_pairs 0 hits 0

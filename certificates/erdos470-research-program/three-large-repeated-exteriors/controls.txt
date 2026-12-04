@@ -1,0 +1,6 @@
+initial deficiency 2 3406558367683166142
+initial deficiency 3 4105880515015835423712754
+initial deficiency 4 4948764408301890936435628050398
+positive terminal control 7 31 41 z 6824
+positive terminal control 7 19 29 z 3708
+positive terminal control 13 19 23 z 38838
