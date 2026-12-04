@@ -1,0 +1,10 @@
+Exact common divisor sum across all overlapped extensions: 48761565826632074
+Blocked 312th-power residues (prime, certificate): [(157, 64), (11945508531757, 11945505075530)]
+One ordinary exponent ten: admissible residues modulo 157: [3, 154]
+Prime pair: 350896839950407285548447170833 350896839950407285548447170837
+Cofactor A: 701793679900814571096894341673
+sigma(A): 1017417036738922188260005639954
+Required sigma(A) minus actual: 386170323062706953933783043384
+Excess of the full integer: -47548608261797302741638017472564108467912534973242469956098637963425616063798679280890498
+Divisors through 30: [1, 3, 9]
+Independent prime certificates and splitting/residue checks passed.

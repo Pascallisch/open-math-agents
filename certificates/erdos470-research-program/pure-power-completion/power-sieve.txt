@@ -1,0 +1,3 @@
+Exhaustive local-congruence checks: 30000
+seed 18031697287406503359610164450838726911780520513192833 common divisor 4082 obstructing prime powers [(157, 1)]
+seed 701793679900814571096894341673 common divisor 48761565826632074 obstructing prime powers [(157, 1), (11945508531757, 1)]
