@@ -33,7 +33,7 @@
   ],
   "recursive_spawning": false,
   "active": true,
-  "team_size": 7,
+  "team_size": 8,
   "literature_scout": {
     "task": "/root/literature_scout",
     "model": "gpt-6.2-astra",
@@ -43,5 +43,17 @@
     "brief": "literature/BRIEF.md",
     "ledger": "literature/LEDGER.md",
     "acknowledged": true
+  },
+  "independent_theorist": {
+    "task": "/root/independent_theorist",
+    "reports_to": "director",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "ultra",
+    "fork_turns": "none",
+    "can_spawn": false,
+    "maximum_active_sessions": 1,
+    "interval_hours": 6,
+    "protocol": "independent-theorist/PROTOCOL.md",
+    "state": "independent-theorist/rounds.json"
   }
 }

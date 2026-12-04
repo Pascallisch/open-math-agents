@@ -1,0 +1,2 @@
+unit pivots 39 residual monic coefficients [10, 15, 10, 1] symmetric coordinates mod 25 [15, 15, 15] log(80D)/5 mod 5 [4, 2, 0]
+curve point counts [3, 35, 114] Jacobian over F5 80

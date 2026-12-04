@@ -12,9 +12,10 @@ Pascal Wallisch has authorized two competing teams to work on the same question.
 | Team Existence | Codex team lead, GPT-6.2 Astra at Ultra reasoning, assisted by Posca (Grok) | Find one odd weird integer. Combine systematic witness searches with new constructions and parameterizations. |
 | Team Nonexistence | Codex team lead, GPT-6.2 Astra at Ultra reasoning, assisted by Claude Duet | Prove that every odd abundant integer is semiperfect. Pursue unrestricted arguments, minimal counterexamples and general subset-sum or multiplicative structure. |
 | Mathematical literature | GPT-6.2 Astra with ultra reasoning, reporting to the director | Verify primary sources and share testable implications with both teams. [Standing brief](literature/BRIEF.md) |
+| Independent theorist | GPT-6.2 Astra with ultra reasoning, reporting directly to the director | Develop independent attacks from only the original problem statement. Freeze the first report before comparison with team research. [Blind round protocol](independent-theorist/PROTOCOL.md) |
 | Independent referee | Dot, reporting directly to the director | Challenge assumptions, search for counterexamples, verify prime and exponent coverage, reconstruct computational results and assess every proposed solution independently. |
 
-The seven-person program has two Codex team leads and one independent Codex literature scout. Each works directly for the director. All three work without recursive spawning. The director reuses both leads and the scout after a pause or reset, replacing an individual role only when its previous agent is unavailable. Both programs operate concurrently and can read one another's discoveries. Each lead chooses its own hypotheses, and the director and Dot can reject either team's argument.
+The eight-person program has two Codex team leads, one literature scout and one independent theorist. All four report directly to the director and cannot recursively spawn agents. The director reuses the two leads and scout and starts the theorist in a fresh context for each blind round. Both programs operate concurrently and can read one another's discoveries. Each lead chooses its own hypotheses, and the director and Dot can reject either team's argument.
 
 ## Initial work
 

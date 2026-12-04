@@ -1,0 +1,11 @@
+unit mask 0 dyadic matches [0]
+unit mask 3 dyadic matches []
+unit mask 5 dyadic matches []
+unit mask 6 dyadic matches []
+unit mask 8 dyadic matches []
+unit mask 11 dyadic matches []
+unit mask 13 dyadic matches [1]
+unit mask 14 dyadic matches []
+field discriminant -1857472 septic units signed norms [-1, -1, -1, 1] Minkowski below 18
+squares mod 8 5568 ramified quadratic valuation 2 normalized unit mod8 (3, 0) sqrt mod8 (1, 3)
+dyadic survivors [0, 13] unit products locally square [0]

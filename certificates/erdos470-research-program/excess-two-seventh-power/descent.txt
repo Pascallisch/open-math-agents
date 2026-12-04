@@ -1,0 +1,11 @@
+global fundamental-unit norms [-1, -1, -1, 1]
+mask   matching dyadic image masks
+0   [0]
+3   []
+5   []
+6   []
+8   []
+11   []
+13   [1]
+14   []
+Rank at most one.

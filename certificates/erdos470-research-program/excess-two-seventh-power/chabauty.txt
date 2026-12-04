@@ -1,0 +1,5 @@
+Frobenius polynomial mod 5 x^6 - 3*x^5 + 9*x^4 - 22*x^3 + 45*x^2 - 75*x + 125
+initial [x^3 + 6*x^2 + 12*x + 8, -25/2*x^2 - 46*x - 26]
+83 s mod25 [15, 15, 15]
+log vector mod5 [4, 2, 0]
+C(Q) consists of infinity and (-2,+16),(-2,-16).
