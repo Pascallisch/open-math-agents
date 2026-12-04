@@ -1,0 +1,157 @@
+{
+  "witnesses": 1154,
+  "cutoff": 20000,
+  "target_lower_units": 32217394199738,
+  "results": [
+    {
+      "present": [],
+      "strict": false,
+      "minimum": 191,
+      "excluded_upper": 32216931347010,
+      "next_upper": 32246956868930
+    },
+    {
+      "present": [],
+      "strict": true,
+      "minimum": 220,
+      "excluded_upper": 32185391225331,
+      "next_upper": 32218608299213
+    },
+    {
+      "present": [
+        101
+      ],
+      "strict": false,
+      "minimum": 162,
+      "excluded_upper": 32180344682134,
+      "next_upper": 32218917488784
+    },
+    {
+      "present": [
+        101
+      ],
+      "strict": true,
+      "minimum": 195,
+      "excluded_upper": 32186287160930,
+      "next_upper": 32228259879280
+    },
+    {
+      "present": [
+        53
+      ],
+      "strict": false,
+      "minimum": 141,
+      "excluded_upper": 32200787455365,
+      "next_upper": 32247073038233
+    },
+    {
+      "present": [
+        53
+      ],
+      "strict": true,
+      "minimum": 146,
+      "excluded_upper": 32200293901196,
+      "next_upper": 32244966673885
+    },
+    {
+      "present": [
+        53,
+        101
+      ],
+      "strict": false,
+      "minimum": 122,
+      "excluded_upper": 32184415778143,
+      "next_upper": 32239285464019
+    },
+    {
+      "present": [
+        53,
+        101
+      ],
+      "strict": true,
+      "minimum": 127,
+      "excluded_upper": 32211259358689,
+      "next_upper": 32264835572133
+    },
+    {
+      "present": [
+        19
+      ],
+      "strict": false,
+      "minimum": 84,
+      "excluded_upper": 32176384816080,
+      "next_upper": 32258822990569
+    },
+    {
+      "present": [
+        19
+      ],
+      "strict": true,
+      "minimum": 121,
+      "excluded_upper": 32152936638138,
+      "next_upper": 32243148642452
+    },
+    {
+      "present": [
+        19,
+        101
+      ],
+      "strict": false,
+      "minimum": 74,
+      "excluded_upper": 32178387908220,
+      "next_upper": 32273984023657
+    },
+    {
+      "present": [
+        19,
+        101
+      ],
+      "strict": true,
+      "minimum": 112,
+      "excluded_upper": 32191061021498,
+      "next_upper": 32291412259223
+    },
+    {
+      "present": [
+        19,
+        53
+      ],
+      "strict": false,
+      "minimum": 65,
+      "excluded_upper": 32180949894625,
+      "next_upper": 32286663251368
+    },
+    {
+      "present": [
+        19,
+        53
+      ],
+      "strict": true,
+      "minimum": 68,
+      "excluded_upper": 32163255027503,
+      "next_upper": 32269005211966
+    },
+    {
+      "present": [
+        19,
+        53,
+        101
+      ],
+      "strict": false,
+      "minimum": 57,
+      "excluded_upper": 32116000052309,
+      "next_upper": 32245463097595
+    },
+    {
+      "present": [
+        19,
+        53,
+        101
+      ],
+      "strict": true,
+      "minimum": 60,
+      "excluded_upper": 32098138314852,
+      "next_upper": 32227612844467
+    }
+  ]
+}
