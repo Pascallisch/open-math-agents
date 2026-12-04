@@ -1,0 +1,2 @@
+Odd coprime omissions below V+7: 219 or 218 when V+2 divides W
+Exact normalized power identities checked: 64

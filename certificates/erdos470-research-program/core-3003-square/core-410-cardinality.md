@@ -110,3 +110,51 @@ At fresh degree j=1,…,a we first include pʲ times the proper W₀ divisors (j
 Apply the preceding overlap argument with H=Wpᵃ and q in place of p. Its hypothesis qγ≤σ(H)−2L+1 follows from q≤p s₀+σ(W) and p,w≫s₀, with σ(H)≥pσ(W). For example p>2w≥10000s₀ and σ(W)>10000γs₀ make γ[p s₀+σ(W)]≤pσ(W)/2. This again represents the excess at every pair of positive exponents. Thus q>p s₀+σ(W)−2L+1. Saturation imposes (p−2w)q<2wp, which gives the claimed bounds on p−2w and q.
 
 The largest gap of the proper W sums must be exactly γ. If it were at most γ−1, the reserved-p fold would succeed since (γ−1)p<2(γ−1)w(1+1/s₀)<σ(W)−2L+1. Only the inherited gap between s₀ and W₀, or its reflection, can have length γ; the other base gaps there have length at most three and the center is full. Thus there is no proper-divisor sum of W strictly between s₀ and W₀. In particular no absorbed fresh prime t is below W₀. For 11≤t≤s₀−6, add t to the represented W₀ value s₀+1−t. For s₀−5≤t≤s₀, add the old coin 13. A prime between s₀ and W₀ is already a witness. A fresh 5 is also excluded because s₀−4 is present by reflection. This proves a support restriction at every stationary normalization, while the remaining two-prime case at unbounded W remains open.
+
+## Five exceptional rows at a singleton smaller prime
+
+Keep the stationary hypotheses and let the integer N=Wpᵃqᵇ be minimal nondeficient among divisors of the putative weird input that contain V. In particular N/p and N/q are deficient. Write u=p−2w, g=2w−1=p−u−1 and w₀=W₀/γ. Here w=11011 times an odd square coprime to three because W is a square with its original 3-exponent two and 11011=V/γ. Thus w≡1 modulo three. The positive odd u cannot be one, since that would make p divisible by three. Hence u≥3 and q<(p−u)p/u<p²/3. The standing scale and the earlier low fringe give
+
+    γu+2(L+γ)<p,       q>p s₀+σ(W)−2L+1>819p+L.
+
+In fact u<2w/s₀<p/s₀, s₀≥9,017,190, and p>2w≥20000(L+γ). These inequalities require no comparison between u² and p.
+
+First take a=1, leaving b arbitrary. Write H=E(N)/γ. The hypothesis that N/q is deficient gives E(N)=q E(N/q)+σ(Wp)<σ(Wp), so 0<H<g(p+1). To study the sums of all W divisors choose a symmetric subset of the sums of the proper divisors as follows. Up to s₀ use the proper W₀ sums, with maximum spacing three. From W₀ to L use W₀+{0,1,3,4,7}. Include the entire [L,s(W)−L] and the reflections of the preceding lower values in s(W). Form the union with its W translate, using the separate coin W. In this selected set the only five gaps longer than three all have length γ. Their upper endpoints are γz for
+
+    z ∈ Z = {w₀, w−w₀, w, w+w₀, 2w−w₀}.
+
+In particular all multiples of γ from zero through σ(W) occur as full W divisor sums, as was also proved by the grid lemma. Extra sums of actual divisors can only assist.
+
+If H has remainder at most g upon division by p, the quotient is also at most g and both digits, in γ units, are obtainable from the two disjoint rows of Wp. Otherwise H=pz−j with 1≤j≤u and 1≤z≤g. For z outside Z there is a represented integer y=γz−k with 1≤k<γ, since the endpoints of this γ-cell are represented and the entire cell cannot be one of the five gaps. Use py from the scaled row, leaving c=kp−γj in the unscaled row. For 1≤k≤409 one has L≤c≤409p≤s(W)−L. For 410≤k≤818, W+L≤c≤818p≤σ(W)−L. All these comparisons follow from p>γu+2(L+γ) and 2W=γ(p−u). Thus H=pz−j with z in Z is necessary.
+
+To restrict H further, use each selected y and the actual unscaled interval [L,s(W)−L]. The ordinates py+[L,s(W)−L] can fail to meet across at most five internal gaps because 3p≤s(W)−2L+1. Each uncovered internal interval has length less than γp<q. Inside [0,σ(Wp)] the two outer fringes have respective lengths L and W+L, also less than q. Thus at most seven integer intervals, each of diameter less than q, are left uncovered. If E(N)≥10q, translate the target by λq for the eight distinct λ=0,1,3,4,7,8,9,10. Each λ is obtainable from the W₀ divisors in the new q row, disjoint from both old rows. The eight translated targets lie in [0,σ(Wp)], pairwise separated by at least q, so at least one belongs to the attained intervals. This would represent the excess. Hence E(N)<10q. For the other four values z≥w−w₀, the contrary E(N)=γ(pz−j)>γp²/3>10q follows at once from p>20000(L+γ), u<p/s₀ and w=(p−u)/2. We have proved
+
+    E(N)=γ(pw₀−j),      1≤j≤u.
+
+This used only N/q deficient as the minimality condition. For c=u+1=d(Wp)/γ, exact multiplicativity gives
+
+    H=(2wp−cq)(1+q+⋯+q^(b−1))−c.
+
+Its first coefficient is a positive integer since H>0. If b≥2 then H≥q+1−c>p w₀, contradicting the displayed formula. Consequently b=1. In this case (u+1)q=p(2w−w₀)−k for some 1≤k≤u. The last step excluding all b≥2 was supplied by the director.
+
+## Finite exponent list for the stationary pair
+
+The scale and two deficient immediate divisors also bound both exponents when a≥2. Let J=(p−u)(p−1)−u q. It is a positive integer, because the saturated index of Wpᵃqᵇ is larger than two. For any nonnegative exponents i,j the exact normalized excess, multiplied by (p−1)(q−1), equals
+
+    J pⁱqʲ − g(p^(i+1)+q^(j+1)−1).
+
+Applying this identity to the deficient N/p and N/q respectively gives
+
+    J < g[p/qᵇ+q/p^(a−1)],       J < g[p/q^(b−1)+q/pᵃ].
+
+When a≥4 and b≥2 the first bound is at most p²/q²+q/p²<1. When a≥3 and b≥3 the second yields the same contradiction, using q>p s₀ and q<p²/3.
+
+If b=1, exact saturation of p gives
+
+    E(Wpᵃq)/γ=(gp−u q)(1+p+⋯+p^(a−1))−(q−g).
+
+The first coefficient is positive. Were a≥4, the same formula at exponent a−1 would be positive since p²>q. This contradicts the deficiency of N/p. If a=2 then d(Wp²)/γ=u(p+1)+1<q². Saturating q gives a positive integer times 1+q+⋯+q^(b−1) minus that deficiency. At b≥4 lowering b by one still gives a positive result. Hence b≤3. Altogether the stationary pair has only six possible exponent patterns, independently of rank and heights:
+
+    (1,1), (2,1), (3,1), (2,2), (2,3), (3,2).
+
+These are necessary conditions. None is asserted to have a weird solution.
