@@ -1,0 +1,1 @@
+prime bound 100000000 primes 1 mod 24 719781 periodic survivors 0

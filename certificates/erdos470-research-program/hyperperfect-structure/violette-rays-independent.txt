@@ -1,0 +1,3 @@
+all eight divisor rays audited through t=33; first representation at 33
+number of distinct coins 32 sum 11118121133111046
+pair-of-rays cache entries 4162

@@ -1,0 +1,1 @@
+nodes 1059133 leaves 829035 nondeficient 52 by_modulus 828979 possible_large 0 exact_divisions 4 integer_lasts 0

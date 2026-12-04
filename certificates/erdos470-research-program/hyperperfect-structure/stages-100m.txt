@@ -1,0 +1,3 @@
+bound 100000000 wheel prime bound 5000 input 179324 covered 160817 remaining 18507
+first remaining [3889, 6529, 8521, 14281, 14449, 15649, 16369, 18121, 20809, 30241, 33409, 34849, 54409, 55849, 56929, 57241, 59929, 64489, 65809, 68161]
+period 5040 moduli through 1201 input 18507 covered 18507 remaining 0 first []

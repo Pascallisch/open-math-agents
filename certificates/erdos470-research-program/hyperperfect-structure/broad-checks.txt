@@ -1,0 +1,2 @@
+multisets checked against direct subset enumeration 8007
+truncated unitary-cofactor systems checked by inserting each individual coin 426

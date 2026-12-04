@@ -1,0 +1,2 @@
+compulsory primes [7, 19, 31, 43, 67, 73, 79, 103, 109, 127, 163, 193, 199, 211, 229, 241, 271, 277, 283, 313, 331, 337, 367, 373, 409, 439, 463, 487, 499, 523, 571]
+nodes 1059133 leaves 829035 exact divisions 828983 integral quotients 0 eligible terminal integers 0

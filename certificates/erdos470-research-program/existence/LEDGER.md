@@ -197,3 +197,7 @@ A mixed-coordinate proof improves the primitive relative-excess bound to C exp(�
 ## Ordinary hyperperfect multipliers
 
 Two computations leave c=3 as the only multiplier through 10000001 capable of producing an odd weird number in the ordinary hyperperfect construction, with no bound on the hyperperfect factor h. A 3-free 2-hyperperfect h would give the desired witness. Violette’s four-prime example supplies a certified positive control. The all-rank absolute-excess primitivity cutoff is now 141421400237333. [Construction, exact scope and tests](../ordinary-hyperperfect/README.md) · [Predecessor bound](../ordinary-hyperperfect/height.md)
+
+## Fixed excess and prime-factor structure
+
+An odd squarefree multiple of 3 of excess two would require at least 60 distinct prime factors. Two computations audited every rank-57 hyperperfect cofactor. The Violette multiplier has an explicit all-exponent semiperfectness certificate that needs only its first two retained primes. The broad/narrow argument gives E/N ≤ C exp(−c(log N)^(1/3)) for every sufficiently large primitive odd weird N. [Rank and proof](../hyperperfect-structure/README.md) · [Multiplier](../hyperperfect-structure/multiplier.md) · [Both signs](../hyperperfect-structure/both-signs.md) · [Dominant deficiency-two powers](../hyperperfect-structure/deficit.md) · [Unrestricted relative-excess bound](../hyperperfect-structure/broad-narrow-shell.md)

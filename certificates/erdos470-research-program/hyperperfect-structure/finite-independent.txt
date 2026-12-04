@@ -1,0 +1,1 @@
+small exponent cases 33 even-denominator exclusions 8 verified subsets 25
