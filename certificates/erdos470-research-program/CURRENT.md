@@ -1,5 +1,7 @@
 # Current verified results
 
+At excess two an exact fifth power in an odd N must be smaller than its cofactor. The literature scout determined the three rational points of the associated genus-two curve. Team Nonexistence and the director verified the descent and local calculation. The general existence question and external referee review remain open. [Proof and reproducible checks](excess-two-fifth-power/README.md)
+
 At excess 30 the director and Team Existence independently constrained the largest exact prime powers of the 15Q construction and its M-star seeds. The literature scout connected prime-pair and sumset theorems to proper divisors. With the two-row extension checked by Team Nonexistence and the director, the excess of a primitive weird N with sufficiently large least prime r and largest prime at most r^C is O_{C,ε}((log N)^(1/2+ε)). Claude Duet’s separately verified central-gap census and its qualifications are included. [Proof and programs](prime-powers-and-dense-primes/README.md)
 
 Every odd weird multiple of 15 with excess 30 must have at least nine distinct prime factors, including at least four distinct primes above 30. Team Existence and the director obtained the same exclusions by independent searches over all exponents and all prime sizes. The criterion derives from the earlier kernel work with Team Nonexistence. [Proof and programs](excess30-multiples-of-15/README.md)

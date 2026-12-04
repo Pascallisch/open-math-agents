@@ -1,0 +1,4 @@
+class number, certification, field discriminant, order index: [1, 1, 8752, 1]
+irreducible local factors, actual generators: [[2, 2], [8, 2]]
+global classes, square norm, pass 2, pass both: [128, 16, 4, 2]
+survivors: [Mod(1, x^5 + x^4 + x^3 + x^2 - x + 1), Mod(-x^3 - x^2 - x, x^5 + x^4 + x^3 + x^2 - x + 1)]
