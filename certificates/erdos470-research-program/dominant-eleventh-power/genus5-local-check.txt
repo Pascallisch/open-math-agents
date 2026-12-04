@@ -1,0 +1,8 @@
+  ***   Warning: new maximum stack size = 1500000256 (1430.512 Mbytes).
+r=-29
+r=-29/2
+t2-2t-2
+t2+3t+1
+P
+Q
+local basis ["r=-29", "r=-29/2", "t2-2t-2", "t2+3t+1", "P", "Q"]

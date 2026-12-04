@@ -1,0 +1,10 @@
+  ***   Warning: new maximum stack size = 1000001536 (953.676 Mbytes).
+Frobenius x^10 - x^9 + 3*x^8 - 3*x^7 + 11*x^6 - 18*x^5 + 33*x^4 - 27*x^3 + 81*x^2 - 81*x + 243
+  *** _*_: Warning: increasing stack size to 16000000.
+  *** _*_: Warning: increasing stack size to 32000000.
+  *** _inv: Warning: increasing stack size to 64000000.
+  *** _inv: Warning: increasing stack size to 128000000.
+484P residual t^5 + 3*t + 3
+Normalized log rows [0, 0, 1, 2, 0; 2, 0, 1, 2, 0]
+X^4 times dX/(2Y) modulo 3 spans a nonvanishing choice on all three rational disks.
+Rational points are infinity and (-1,+/-1) in the original model.

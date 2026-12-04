@@ -27,3 +27,7 @@ The literature scout removed the bound on the number of additional prime factors
 ## Exact factor 675 and the canonical excess
 
 Every abundant 3³5²m with gcd(m,15)=1 and at most six distinct primes of m is semiperfect for every size and exponent. The director and Team Nonexistence reached the final deficiency exclusions independently. The scout checked the proper-divisor interval. The same checkpoint gives a canonical excess criterion at unrestricted rank and 36 verified semiperfect candidates from Team Existence. [Proofs and independent computations](../exact-675-and-canonical-excess/README.md)
+
+## Eleventh prime powers at excess two
+
+An odd integer of excess two cannot have a dominant exact eleventh prime power. The scout determined all rational points on the associated genus-five curve, and both team leads and the director checked the result. The same release includes the general separability proof. [Proof and arithmetic certificates](../dominant-eleventh-power/README.md)

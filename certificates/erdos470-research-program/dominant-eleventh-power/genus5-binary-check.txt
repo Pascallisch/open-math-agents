@@ -1,0 +1,4 @@
+  ***   Warning: new maximum stack size = 1000001536 (953.676 Mbytes).
+  *** _%_: Warning: increasing stack size to 16000000.
+t^5 + 6*t + 6 [0, 0, 2, 1, 0]
+t^5 + 3*t^4 + 3*t^3 [2, 0, 1, 2, 0]

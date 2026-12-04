@@ -1,0 +1,13 @@
+default(parisizemax,1000000000);
+F=2^11*subst(sum(k=0,11,x^k)-2*x,x,x/2);
+ck(b,s)=if(!b,error(s));
+reducepair(U,V)={my(u=U,v=V,n);while(poldegree(u)>5,n=(F-v^2)/u;ck(type(n)=="t_POL","bad reduction");u=n/pollead(n);v=(-v)%u);ck((F-v^2)%u==0,"invalid divisor");[u,v]};
+twice(C)={my(u=C[1],v=C[2],e=(F-v^2)/u);reducepair(u^2,v+u*lift(Mod(e,u)/Mod(2*v,u)))};
+pl(C,D)={my(u=C[1],v=C[2],w=D[1],t=D[2]);ck(poldegree(gcd(u,w))==0,"overlap");reducepair(u*w,v+u*lift(Mod(t-v,w)/Mod(u,w)))};
+P=[x+2,64];Q=[x^2-2*x+4,32*x-64];B=vector(8);B[1]=P;for(j=2,8,B[j]=twice(B[j-1]));
+C=B[8];forstep(j=7,1,-1,if(bittest(247,j-1),C=pl(C,B[j])));
+t='t;ss=64*sqrt(subst(F,x,t-2)/4096+O(t^6));
+triple=[(x+2)^3,sum(j=0,2,polcoef(ss,j)*(x+2)^j)];D=pl(triple,Q);
+row(V)={my(U=subst(V[1],x,t-2),W=subst(V[2],x,t-2),s=vector(5,j,(-1)^j*polcoef(U,5-j)),z);ck(lift(Mod(1,3)*U)==t^5 && lift(Mod(polcoef(W,0),3))==1,"residue");
+ z=vector(5,i,sum(j=1,5,polcoef((t-2)^(i-1)/(2*ss),j-1)*(-1)^(j-1)*s[j]));print(lift(Mod(1,9)*U)," ",lift(Mod(1,3)*(z/3)));lift(Mod(1,3)*(z/3))};
+ck(row(C)==[0,0,2,1,0],"242P");ck(row(D)==[2,0,1,2,0],"Q-2P");

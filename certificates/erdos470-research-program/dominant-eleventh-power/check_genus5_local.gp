@@ -1,0 +1,15 @@
+default(parisizemax,1500000000);
+F=sum(j=0,11,x^j)-2*x; K=bnfinit(F,1);T=Mod(x,F);D=idealprimedec(K,2);
+test(b,s)=if(!b,error(s));
+sq(z)=vecprod(vector(#D,i,nfislocalpower(K,D[i],z,2)));
+sprod(C,m)={my(z=T^0);for(i=1,#C,if(bittest(m,i-1),z*=C[i]));z;};
+test(polisirreducible(F) && K.index==1 && K.no==1 && bnfcertify(K)==1,"global field");
+L=[T^0];V=[];
+add(z,l)={if(vecmin(vector(#L,i,1-sq(z*L[i]))),V=concat(V,[l]);L=concat(L,vector(#L,i,z*L[i]));print(l));};
+add(2*(-29-T),"r=-29");add(-29-2*T,"r=-29/2");add(T^2-2*T-2,"t2-2t-2");add(T^2+3*T+1,"t2+3t+1");add(2*(-1-T),"P");add(T^2-T+1,"Q");
+{if(#L<64,for(d=0,3,for(r=-60,60,if(issquare(2*subst(F,x,r/2^d)+O(2^80)),add(2*(r/2^d-T),[r,2^d]));if(#L==64,break(2)))));};
+print("local basis ",V);
+G=concat(concat([-T^0],K.fu),vector(#D,i,nfbasistoalg(K,bnfisprincipal(K,D[i])[2])));
+GS=select(i->issquare(norm(sprod(G,i))),[0..255]);RS=[];
+{for(i=1,#GS,my(m=GS[i],z=sprod(G,m),hits=select(j->sq(z*L[j]),[1..#L]));if(#hits,RS=concat(RS,[[m,hits[1]-1]])));};
+test(#L==64 && #GS==64 && RS==[[0,0],[51,16],[149,32],[166,48]],"cross-check");print("survivors ",RS);
