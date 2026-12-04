@@ -1,0 +1,4 @@
+seven genuine disjoint signed blocks, actual tensor coins 2186
+exchange and smallest-deletion endpoint, degree 2 deletion coins 14
+exchange and smallest-deletion endpoint, degree 3 deletion coins 91
+exchange and smallest-deletion endpoint, degree 4 deletion coins 364

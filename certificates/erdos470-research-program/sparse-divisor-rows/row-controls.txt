@@ -1,0 +1,3 @@
+prefixes including first gap checked 45000
+mixed rows with repeated exponents, distinct divisor counts by deletion degree {3: 120, 2: 120, 1: 60}
+exact rational closure controls {'stalled': 69, 'closed': 155}

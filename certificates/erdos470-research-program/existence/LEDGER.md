@@ -185,3 +185,7 @@ Every primitive odd weird N must have relative excess bounded by a constant time
 ## Complete small-denominator census
 
 A least odd weird number has reduced abundancy denominator at least 1003. Two independent inverse searches allowed every excess and all integers of unbounded size at each denominator through 1001. Each of the 88 primitive abundant integers has an explicit divisor representation. [Proof and census](../primitive-denominators/README.md)
+
+## Uniform primitive excess bound and reduced denominators
+
+For a smallest odd weird number the relative excess satisfies E/N ≤ C exp(−c(log N)^(1/4)) with absolute constants. The proof allows arbitrary primes, multiplicities and excess. A separate complete all-excess inverse census now forces reduced abundancy denominator at least 5003. [Uniform proof](../sparse-divisor-rows/quarter.md) · [Layer argument and independent checks](../sparse-divisor-rows/README.md) · [Denominator census](../primitive-denominators/README.md)

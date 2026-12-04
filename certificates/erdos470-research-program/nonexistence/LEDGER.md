@@ -183,3 +183,7 @@ An odd integer of excess two cannot have a dominant exact eleventh prime power. 
 ## Primitive relative excess and thirteenth powers
 
 Every primitive odd weird N must have relative excess bounded by a constant times (log log N/log N)². The power improves to four for odd excess or excess divisible by four. A separate genus-six rational-point computation eliminates dominant thirteenth powers at excess two. [Global theorem](../primitive-relative-excess/README.md) · [Curve proof](../dominant-thirteenth-power/README.md)
+
+## Uniform primitive excess bound and reduced denominators
+
+For a smallest odd weird number the relative excess satisfies E/N ≤ C exp(−c(log N)^(1/4)) with absolute constants. The proof allows arbitrary primes, multiplicities and excess. A separate complete all-excess inverse census now forces reduced abundancy denominator at least 5003. [Uniform proof](../sparse-divisor-rows/quarter.md) · [Layer argument and independent checks](../sparse-divisor-rows/README.md) · [Denominator census](../primitive-denominators/README.md)

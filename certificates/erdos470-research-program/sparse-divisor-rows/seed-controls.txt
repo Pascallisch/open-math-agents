@@ -1,0 +1,3 @@
+two genuine shell primes with five disjoint signed expansions each 5693 5717
+all 529 ordered pairs of steps through 24, including noncoprime failures
+uniform exchange, progression, widening and row inequalities at four scales

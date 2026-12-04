@@ -1,4 +1,8 @@
-# The smallest odd weird number would have reduced abundancy denominator at least 1003
+# The smallest odd weird number would have reduced abundancy denominator at least 5003
+
+Three computations extended the complete census to every odd denominator through 5001, all positive reduced excesses and arbitrary integer size. They covered 69,955 reduced indices and found the same 341 primitive odd abundant integers. Each has a checked proper-divisor omission. The largest is 357968466446085. Run python3 -BI independent.py solutions-through-5001.json to repeat the grouped verification. [Extended census](solutions-through-5001.json) · [Grouped result](grouped-through-5001.txt) · [Two single-base orders](one-base-orders-through-5001.txt)
+
+## Original complete census through 1001
 
 The abundancy index is σ(N)/N. Its reduced denominator is b=N/gcd(N,σ(N)). Every odd abundant N whose proper divisors are all deficient and whose b≤1001 is a sum of distinct proper divisors. Thus a smallest possible odd weird number has b≥1003. Every exponent, size, prime count and positive excess is allowed. The two exhaustive enumerations found exactly 88 primitive odd abundant integers in the range. The largest, 709933138551, is also semiperfect.
 

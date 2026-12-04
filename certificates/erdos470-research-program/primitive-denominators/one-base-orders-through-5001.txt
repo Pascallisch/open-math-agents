@@ -1,0 +1,1 @@
+complete independent largest-first inversion 3 5001 slope 0 nodes 213955 solutions 341 91e8fd15575635bc2576945e0d14af6a3bd0f7810d520680597f0bc0095cd9d6

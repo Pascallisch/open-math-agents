@@ -1,0 +1,3 @@
+denominator ceiling 5001 slopes 69955 grouped nodes 536651
+exact solutions with checked proper omissions 341
+maximum N 357968466446085
