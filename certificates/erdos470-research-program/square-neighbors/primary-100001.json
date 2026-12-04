@@ -1,0 +1,11 @@
+{
+  "limit": 100001,
+  "counts": {
+    "cores": 40316,
+    "even_divisors": 6260760,
+    "neighbor_divides": 1785
+  },
+  "largest_tested_n_after_divisibility": 177747964606515374304241959999,
+  "sha256_rows": "8c8724fdc75acb9adac4b89a6b8face048c062da8e92e4b5b6d396d5d78bcee5",
+  "hits": []
+}

@@ -1,0 +1,2 @@
+abundant n, neighboring blocks, nonfresh cases 31 97 14
+exact polynomial divisions, permitted zero remainders 14250 12
