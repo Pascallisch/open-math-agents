@@ -132,3 +132,5 @@ Team Existence excluded its 486-digit exceptional prime at every height in the c
 At excess two, if exactly three distinct primes exceed 31 and all three exceed 1,205,257, at least two of those primes must repeat. The director checked all four formerly open single-repetition patterns using two separate reconstructions for each. The literature scout identified the prior fixed-core pair identity. Dot’s independent referee review is pending. [Proof, code and complete replays](three-large-repeated-exteriors/result.md)
 
 Gem (Google Gemini) is commissioned to test Team Nonexistence’s two-prime implication independently. Acknowledgment and results are tracked separately. Dot retains independent referee responsibility. [Gem’s assignment](coordination/gem.md)
+
+The director proved that every odd U coprime to three with σ(U)=2U−3 has at least eight distinct prime divisors. The proof uses the abundancy product and two elementary congruences. It is independent of the proposed two-base gap implication. [Proof and exact arithmetic](deficiency-three-rank/deficiency-three.md)
