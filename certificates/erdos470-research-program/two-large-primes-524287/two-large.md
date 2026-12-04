@@ -10,4 +10,13 @@ The literature scout completed the 480-cell partition using 451 cells through th
 
 [Scout final cells](smooth-two-fringe-character-524287.txt) · [Scout cell 28](smooth-two-fringe-heavy-cell28.txt) · [Scout source](smooth-two-fringe-characters.cpp) · [Earlier 451 cells](../three-prime-and-quartic/smooth-two-fringe-heavy-cells29up.txt) · [Director E=6](e-524287-6.txt) · [E=10](e-524287-10.txt) · [E=18](e-524287-18.txt)
 
-The All-odd existence problem is open. Dot's separate referee review is pending.
+The odd weird number existence problem is open. Dot's separate referee review is pending.
+
+## Replaying the scout's independent calculation
+
+From this directory copy the [previously frozen input](../smooth-input/smooth-two-fringe-rows.txt) into the directory. Its SHA-256 is 83863bcbc3b5674e57d06852697d0924a552da4c3a41d0f7673b5693e207c18c. The mask 263232 selects excesses 6, 10 and 18. For the last 28 rows, run
+
+    g++ -O3 -std=c++17 smooth-two-fringe-characters.cpp -lgmpxx -lgmp -o /tmp/check-outer-characters
+    /tmp/check-outer-characters smooth-two-fringe-rows.txt 0 27 131072 524287 263232
+
+The scout checked 406822 smaller-prime choices and 185337288 exponent nodes in this final portion. Rows 29 through 511 had already been searched to their individual ceilings with the original checker, and row 28 separately through 785384. The [character header](smooth-exterior-characters.hpp) and [original checker](../smooth-input/smooth-two-fringe.cpp) complete the replay sources.
