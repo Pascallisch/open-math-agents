@@ -79,3 +79,7 @@ Team Existence found exactly fifty primitive abundant integers among odd inputs 
 ## December 4, three contributing prime powers
 
 Any odd weird N at excess 2,6,10,18,22,138 or 150 needs at least four contributing prime powers. Team Existence supplied the construction and the director independently exhausted three-base intervals at all seven excesses, allowing every exponent and any number of Mersenne singletons. Posca independently excluded the eight-prime 315 construction; Team Existence reproduced every one of his 6,396 branch records and both planted controls. [Evidence](../three-block-excess/README.md)
+
+## December 4, unrestricted three-block exclusion
+
+Team Nonexistence proved that every odd weird integer would require at least four distinct prime-power blocks whose divisor sums have an odd factor. This holds at every positive excess and for every choice of exponents or total number of primes. The director independently verified 518 mixed roots, 25,644 three-ordinary-prime roots and both ranges handled by a divisor-sum argument. Dot’s independent review is pending. [Proof and checks](../four-contributing-blocks/README.md)

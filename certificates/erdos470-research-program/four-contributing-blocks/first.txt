@@ -1,0 +1,9 @@
+one ordinary base 5 gap 353434/388674125
+one ordinary base 11 gap 4407983571144786183257678076819288170/289430619630631106421876091683088354012252739637
+mixed 127 5 proved upper cap 111 checked 25
+mixed 3 11 proved upper cap 52 checked 9
+mixed 3 13 proved upper cap 29 checked 4
+mixed 3 17 proved upper cap 19 checked 1
+mixed 3 5 proved upper cap 627 checked 133
+mixed 31 5 proved upper cap 125 checked 25
+mixed 7 5 proved upper cap 1232 checked 321

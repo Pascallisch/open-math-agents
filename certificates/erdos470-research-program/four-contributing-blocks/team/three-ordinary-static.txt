@@ -1,0 +1,4 @@
+independent ordinary pair table 42
+three-ordinary-through-10000.json roots 7533 exact integer certificates 15352 static cells 16920800
+three-ordinary-through-216747-pair-107.json roots 18111 exact integer certificates 19711 static cells 44969472
+total ordinary triples 25644 total exact Cartesian cells 61890272

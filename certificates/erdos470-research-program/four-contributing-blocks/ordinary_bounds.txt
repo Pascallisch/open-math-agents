@@ -1,0 +1,6 @@
+smaller ordinary prime 5 largest allowed other ordinary prime at most 1232
+smaller ordinary prime 11 largest allowed other ordinary prime at most 131321097258
+smaller ordinary prime 13 largest allowed other ordinary prime at most 79
+smaller ordinary prime 17 largest allowed other ordinary prime at most 31
+smaller ordinary prime 19 largest allowed other ordinary prime at most 26
+missing 945 opens an abundant exponent box

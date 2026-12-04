@@ -1,0 +1,3 @@
+59 Euler cells surviving beyond 10000 32 exponent cap cells ['(2, 2)', '(2, None)', '(5, 2)', '(5, None)'] smallest proper-subtotal 55752229 ordinary terminal cap 667867
+109 Euler cells surviving beyond 10000 38 exponent cap cells ['(5, 1)', '(5, 2)', '(5, None)', '(6, 1)', '(None, 1)'] smallest proper-subtotal 218224965 ordinary terminal cap 10078039
+genuine starter intervals [(0, 1), (3, 13), (15, 16), (18, 2871), (2873, 2874), (2876, 2886), (2888, 2889)] sum 2889

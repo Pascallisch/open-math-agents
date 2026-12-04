@@ -1,0 +1,3 @@
+checked distinct factorizations 15352 cumulative roots 7533
+checked distinct factorizations 19711 cumulative roots 25644
+caps [((5, 109), 10078039), ((5, 59), 667867), ((5, 107), 216747)]

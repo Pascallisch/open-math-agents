@@ -1,0 +1,8 @@
+verified 127 5 roots 25 integer witnesses 49 static cells 9072 worst total index 9973638011820690691325952/4986819493764256569908125
+verified 3 11 roots 9 integer witnesses 33 static cells 9072 worst total index 85316191340906676224/42658569871697444819
+verified 3 13 roots 4 integer witnesses 19 static cells 7040 worst total index 36461142583191535616/18230584178510897661
+verified 3 17 roots 1 integer witnesses 6 static cells 3072 worst total index 5780176575032445741563904/2890097613281637607984639
+verified 3 5 roots 133 integer witnesses 202 static cells 64176 worst total index 9973638011820690691325952/4986819493764256569908125
+verified 31 5 roots 25 integer witnesses 61 static cells 14264 worst total index 9973638011820690691325952/4986819493764256569908125
+verified 7 5 roots 321 integer witnesses 283 static cells 136960 worst total index 18919513948192396804096/9459757772208964423875
+distinct exact divisor witnesses 521 static cells 243656
