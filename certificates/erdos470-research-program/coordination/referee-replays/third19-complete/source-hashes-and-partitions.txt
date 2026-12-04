@@ -1,0 +1,20 @@
+source dot-2026-12-04T191645Z-third19-through-384735.md f019aa869472236864deb614275a091f10c8b766 95f38405d8e0d4e33b27591109fe8dff70c122cf 5508c0bb134956752c70b41202e513bd25f656ad1a17080a06a472c95c3db234
+source dot-2026-12-04T211630Z-third19-through-27205.md 827a639af3793a795afeaac6baa1ed6071d7dace 2c34cc34113184f6b93816f51fd3ffe4cdfbd203 8dfbe3665b636a5fcfef7c18b39d4db65ac8fba8600b7217b376ea476598a273
+source dot-2026-12-04T221702Z-third19-assigned-audit-complete.md 1fd5b64b96baedaf29bed85074a4c15da1461b65 616ec99ced68126c45325bae7b1eacaf9d99ae46 a4152e6df1afc55b30d142a48bc03c4f968ad593c1816fe6cb3d68be9e5dfbe7
+first-five nondeficient cores 4 cover states 71 ceiling 24149924309720/12074975418681
+prefixes 37 other maximum sixth cap 900 exceptional cap (rank seven, rank six) (1820738, 910369)
+fixed-six records 635 exceptional 158 other 477
+sixth-prime interval 31 1007 count 158 first 31 last 997
+sixth-prime interval 1009 27204 count 2811 first 1009 last 27197
+sixth-prime interval 27205 155056 count 11298 first 27211 last 155047
+sixth-prime interval 155057 384734 count 18386 first 155069 last 384733
+sixth-prime interval 384735 609406 count 17152 first 384737 last 609403
+sixth-prime interval 609407 1820738 count 86690 first 609407 last 1820737
+independent five-exponent partition 163 9 all
+independent five-exponent partition 709 17 all
+independent five-exponent partition 1009 25 all
+independent five-exponent partition 5923 31 all
+independent five-exponent partition 27205 91 A,B,C,D,F,G,fixed
+independent five-exponent partition 155057 47 all
+independent five-exponent partition 384735 83 fixed,square23
+independent five-exponent partition 609407 71 fixed

@@ -1,0 +1,4 @@
+37 exact support caps with exceptional maximum 1820738; next largest 900.
+All 635 distinct prime-specific receipts through 1007: {'boxes': 13527158, 'ranges': 2511815}
+Four explicit five-base excess omissions and all 37 lower-support bounds match.
+All 37 primary completed rows include zero overflow rectangles.

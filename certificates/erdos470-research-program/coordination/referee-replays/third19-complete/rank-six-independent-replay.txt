@@ -1,0 +1,38 @@
+first-six 3 7 19 23 29 31 910369 {'boxes': 74363, 'ranges': 13874}
+first-six 3 7 19 23 31 33 450 {'boxes': 5373, 'ranges': 1025}
+first-six 3 7 19 23 37 39 131 {'boxes': 1401, 'ranges': 253}
+first-six 3 7 19 23 41 43 97 {'boxes': 901, 'ranges': 171}
+first-six 3 7 19 23 43 45 87 {'boxes': 857, 'ranges': 175}
+first-six 3 7 19 23 47 49 74 {'boxes': 691, 'ranges': 131}
+first-six 3 7 19 23 53 55 63 {'boxes': 201, 'ranges': 37}
+first-six 3 7 19 23 59 61 56 {}
+first-six 3 7 19 23 61 63 54 {}
+first-six 3 7 19 23 67 69 50 {}
+first-six 3 7 19 23 71 73 48 {}
+first-six 3 7 19 23 73 75 47 {}
+first-six 3 7 19 23 79 81 45 {}
+first-six 3 7 19 23 83 85 44 {}
+first-six 3 7 19 29 31 33 86 {'boxes': 875, 'ranges': 169}
+first-six 3 7 19 29 37 39 59 {'boxes': 491, 'ranges': 89}
+first-six 3 7 19 29 41 43 51 {'boxes': 253, 'ranges': 50}
+first-six 3 7 19 29 43 45 48 {'boxes': 169, 'ranges': 34}
+first-six 3 7 19 29 47 49 44 {}
+first-six 3 7 19 29 53 55 39 {}
+first-six 3 7 19 29 59 61 37 {}
+first-six 3 7 19 29 61 63 36 {}
+first-six 3 7 19 31 37 39 52 {'boxes': 363, 'ranges': 68}
+first-six 3 7 19 31 41 43 45 {'boxes': 83, 'ranges': 15}
+first-six 3 7 19 31 43 45 43 {}
+first-six 3 7 19 31 47 49 40 {}
+first-six 3 7 19 31 53 55 36 {}
+first-six 3 7 19 31 59 61 34 {}
+first-six 3 7 19 31 61 63 33 {}
+first-six 3 7 19 37 41 43 37 {}
+first-six 3 7 19 37 43 45 35 {}
+first-six 3 7 19 37 47 49 33 {}
+first-six 3 7 19 37 53 55 30 {}
+first-six 3 7 19 41 43 45 32 {}
+first-six 3 7 19 41 47 49 30 {}
+first-six 3 7 19 41 53 55 28 {}
+first-six 3 7 19 43 47 49 29 {}
+all 37 boxes 86021 interval certificates 16091

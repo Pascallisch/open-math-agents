@@ -1,0 +1,4 @@
+Exact prime count: 549884 largest count in diameter 831: 74 first extremal endpoints: (11280989, 11281819)
+Number above cutoff, anchor count, lower digits per large prime, lower digits of N: 2 407 2835 8508
+Number above cutoff, anchor count, lower digits per large prime, lower digits of N: 216 193 1347 4043
+Number above cutoff, anchor count, lower digits per large prime, lower digits of N: 334 75 526 1580
