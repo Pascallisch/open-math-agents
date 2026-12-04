@@ -1,0 +1,3 @@
+ascending pairs below the large-p proof: 2744
+independent unbounded quadratic checks (p,C), square discriminants, positive integer q: (595, 36, [(8, 2, 2), (27, 3, 3)])
+boundary q=p^3 checked at p=2,...,100 in addition to the symbolic identity

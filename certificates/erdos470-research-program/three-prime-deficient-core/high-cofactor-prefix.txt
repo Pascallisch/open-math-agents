@@ -1,0 +1,4 @@
+double-square equality comparisons with 5 <= p < q < 6000 304590
+integral (t-1)/s(t) pairs []
+exact general two-power identities 8316
+strict deficiency-three ratio comparisons 9999

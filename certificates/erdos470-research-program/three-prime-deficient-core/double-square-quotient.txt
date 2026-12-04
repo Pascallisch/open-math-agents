@@ -1,0 +1,2 @@
+all integer base pairs in the exact finite complement 2744
+integral residual solutions []
