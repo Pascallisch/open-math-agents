@@ -145,3 +145,7 @@ Every odd squarefree abundant integer with at most 25 distinct prime factors and
 ## Ninth powers and squarefree construction seeds
 
 An odd number of excess two with an exact ninth power p⁹ has cofactor larger than p⁹. The scout, Team Nonexistence and the director checked the five rational points of the associated curve. Team Existence and the director also determined exactly which denominators pass the two product congruences for every squarefree seed length. [Ninth-power proof](../dominant-ninth-power/README.md) · [Construction sieve](../return-denominators/README.md)
+
+## Complementary factors at twice the cofactor excess
+
+For N=hQ with coprime h,Q and excess 2h, 8247 of the 8248 odd Q≤50000 having at least three distinct primes cannot give a weird number. Only Q=49791 remains, with σ(h)/h=778/593. [Certificate and independent checker](../complementary-factors-50000/README.md)

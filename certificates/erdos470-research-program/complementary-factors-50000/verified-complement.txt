@@ -1,0 +1,2 @@
+odd complements by number of prime bases {3: 7100, 4: 1127, 5: 21}
+complete covered complements 8247 sole unexcluded Q [49791]
