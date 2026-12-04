@@ -1,0 +1,4 @@
+support omitted {241} branch nodes visited 855795 survivors 0 all exponents >=10 enclosed
+planted interval hit recovered 239
+support omitted {239} branch nodes visited 724289 survivors 0 all exponents >=10 enclosed
+planted interval hit recovered 241

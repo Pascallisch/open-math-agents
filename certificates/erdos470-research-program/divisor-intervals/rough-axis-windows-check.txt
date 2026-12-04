@@ -1,0 +1,11 @@
+base 165 proper_sum 123 low_holes [2, 7, 10, 13, 22, 25, 28, 40, 43, 46] middle_excesses_checked 4
+base 495 proper_sum 441 low_holes [2, 7, 22] middle_excesses_checked 4
+upper-window exhaustive low-prime rescue 495 10
+base 1485 proper_sum 1395 low_holes [2, 7, 22] middle_excesses_checked 8
+base 4455 proper_sum 4257 low_holes [2, 7, 22] middle_excesses_checked 16
+base 585 proper_sum 507 low_holes [2, 7, 11, 35] middle_excesses_checked 7
+upper-window exhaustive low-prime rescue 585 11
+base 1755 proper_sum 1605 low_holes [2, 7, 11] middle_excesses_checked 12
+upper-window exhaustive low-prime rescue 1755 44
+base 5265 proper_sum 4899 low_holes [2, 7, 11] middle_excesses_checked 31
+base 15795 proper_sum 14781 low_holes [2, 7, 11] middle_excesses_checked 84

@@ -1,0 +1,15 @@
+coefficient grid [1, 5, 7, 35] conductor 3 residue budget 5
+coefficient grid [1, 5, 11, 55] conductor 23 residue budget 5
+coefficient grid [1, 7, 11, 77] conductor 27 residue budget 8
+coefficient grid [1, 11, 13, 143] conductor 69 residue budget 11
+coefficient grid [1, 13, 17, 221] conductor 47 residue budget 14
+coefficient grid [11, 13, 17, 19] conductor 106 residue budget 13
+p h conductor margin_mu sufficient_a last_observed_failure 2 35 0 3 9 1 proper/full at a−1,a [(True, True), (True, True)]
+p h conductor margin_mu sufficient_a last_observed_failure 3 35 3 2 6 2 proper/full at a−1,a [(True, True), (True, True)]
+p h conductor margin_mu sufficient_a last_observed_failure 3 175 3 4 8 1 proper/full at a−1,a [(True, True), (True, True)]
+p h conductor margin_mu sufficient_a last_observed_failure 3 245 3 4 9 1 proper/full at a−1,a [(True, True), (True, True)]
+p h conductor margin_mu sufficient_a last_observed_failure 3 275 23 4 9 2 proper/full at a−1,a [(True, True), (True, True)]
+p h conductor margin_mu sufficient_a last_observed_failure 3 325 12 2 10 4 proper/full at a−1,a [(True, True), (True, True)]
+p h conductor margin_mu sufficient_a last_observed_failure 3 385 3 6 9 1 proper/full at a−1,a [(True, True), (True, True)]
+p h conductor margin_mu sufficient_a last_observed_failure 3 21505 8 14 16 1 proper/full at a−1,a [(True, True), (True, True)]
+negative 7-adic fringe move 7 15 six missing targets

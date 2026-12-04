@@ -1,0 +1,2 @@
+22 bases ending 239 exponents <=3 except any one unbounded; free-prime choices 22 visited 16171 terminal divisions 2127 solutions 0
+22 bases ending 241 exponents <=3 except any one unbounded; free-prime choices 22 visited 7617 terminal divisions 957 solutions 0

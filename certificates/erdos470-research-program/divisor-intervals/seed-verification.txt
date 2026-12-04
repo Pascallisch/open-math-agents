@@ -1,0 +1,11 @@
+coprime (p,h) for h<=120: finite/infinite grid complements 228 111 shape totals checked 2906 nonpositive shapes 424
+p=3 h 35 finite induction at 3 F 3 proper/full True True
+p=3 h 175 finite induction at 2 F 3 proper/full True True
+p=3 h 245 finite induction at 2 F 3 proper/full True True
+p=3 h 275 finite induction at 3 F 23 proper/full True True
+p=3 h 325 finite induction at 5 F 12 proper/full True True
+rough family 55 previous proper gaps [2, 7, 10, 13, 22, 25, 28, 40, 43, 46] from exponent 2 permanent low holes [2, 7, 22]
+p=3 h 55 finite induction at 2 F 23 proper/full True False
+rough family 65 previous proper gaps [2, 7, 11, 35] from exponent 3 permanent low holes [2, 7, 11]
+p=3 h 65 finite induction at 3 F 12 proper/full True False
+moving-hole negative control: 7,15; first-abundant control: 3912195 omits 14,17

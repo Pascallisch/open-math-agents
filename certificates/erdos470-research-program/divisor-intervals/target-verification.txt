@@ -1,0 +1,26 @@
+E 138 permitted exceptions used () requires at least 28 tail primes
+E 138 permitted exceptions used (61,) requires at least 25 tail primes
+E 138 permitted exceptions used (113,) requires at least 27 tail primes
+E 138 permitted exceptions used (131,) requires at least 27 tail primes
+E 138 permitted exceptions used (61, 113) requires at least 23 tail primes
+E 138 permitted exceptions used (61, 131) requires at least 24 tail primes
+E 138 permitted exceptions used (113, 131) requires at least 26 tail primes
+E 138 permitted exceptions used (61, 113, 131) requires at least 22 tail primes
+overall 138 22 no exceptional primes 28 residue U mod 48 31
+E 150 permitted exceptions used () requires at least 30 tail primes
+E 150 permitted exceptions used (67,) requires at least 27 tail primes
+E 150 permitted exceptions used (73,) requires at least 27 tail primes
+E 150 permitted exceptions used (107,) requires at least 29 tail primes
+E 150 permitted exceptions used (137,) requires at least 29 tail primes
+E 150 permitted exceptions used (67, 73) requires at least 24 tail primes
+E 150 permitted exceptions used (67, 107) requires at least 25 tail primes
+E 150 permitted exceptions used (67, 137) requires at least 26 tail primes
+E 150 permitted exceptions used (73, 107) requires at least 26 tail primes
+E 150 permitted exceptions used (73, 137) requires at least 26 tail primes
+E 150 permitted exceptions used (107, 137) requires at least 27 tail primes
+E 150 permitted exceptions used (67, 73, 107) requires at least 23 tail primes
+E 150 permitted exceptions used (67, 73, 137) requires at least 23 tail primes
+E 150 permitted exceptions used (67, 107, 137) requires at least 24 tail primes
+E 150 permitted exceptions used (73, 107, 137) requires at least 25 tail primes
+E 150 permitted exceptions used (67, 73, 107, 137) requires at least 22 tail primes
+overall 150 22 no exceptional primes 30 residue U mod 48 17
