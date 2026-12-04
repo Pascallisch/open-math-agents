@@ -1,0 +1,6 @@
+full core holes [2, 1147, 1150, 1151, 1152, 1153, 1154, 1157, 2302] exceptional bases [1153, 1163]
+all powers 185 primes 11831 8984 states
+prefix () min rank 7 equation 384 385 385
+prefix (1153,) min rank 5 equation 443136 443905 385
+prefix (1163,) min rank 5 equation 446976 447755 385
+prefix (1153, 1163) min rank 3 equation 515810304 516261515 385
