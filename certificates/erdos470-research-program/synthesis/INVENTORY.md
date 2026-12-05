@@ -4,6 +4,20 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Derived arbitrary odd-label valuation budgets and ternary input residue identities, checked exact mixed-index and shared-prime controls, and independently replayed both team audits.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredfiftyninth/RESUME.md | 2d854537fb3b7e250fe746c5c6e99f818bf29295101a1b382b137a461e8c01c5 |
+| hundredfiftyninth/check-layer-budgets.out | 41ac3f136b0122ccc46b054276a74fff69a2f8bad1b9d0466a8dd64aa21827a8 |
+| hundredfiftyninth/check-layer-budgets.py | 2c84cbde53a9e6c425edf845738474c92ed11e78ffef47ae37d744abbc2ec988 |
+| hundredfiftyninth/odd-output-layer-budget.md | 6f6ce05f6fe6a5aeea5a9dcbc6060e3d58c0f8116872c09be475988257db7f78 |
+| hundredfiftyninth/precursor-pure-ternary-audit.md | dd151d3147e699f4da86247bdfec933b1bac598f8e6793553569a0b0ac6d092a |
+| hundredfiftyninth/successor-layer-budget.md | c7ae3e14e7a772d84cb58027ad2d5c07ceb201b095cae53377852d8634f798fb |
+| hundredfiftyninth/successor-layer-budget.out | 240446893ef11d410d31a5b2fa9a8f914c4f8d16d4d0ba505db868f66e1e43f3 |
+| hundredfiftyninth/successor-layer-budget.py | 62bb9cbce1730a016d954bdea8bc5b6b75f5a6002e2fcde79b5f4262921a635a |
+| hundredfiftyninth/ternary-unit-obstruction.md | e6ef3bf0c1f3a26fdb8caaa42e941b7c3853596d15e16fbedcb59a1a6afa8072 |
+
 Re-derived the exact input/output overlap threshold, wrote and checked the general Hensel supplier lift, and independently ran both new fixed-supplier control certificates. Neither exact residual is zero.
 
 | Current artifact path | SHA-256 |
