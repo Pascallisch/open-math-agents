@@ -4,6 +4,18 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Analyzed actual output-prime primitive roots of each fixed order; independent mathematical audit, exact finite CRT means, and explicit Selberg weights check.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredfiftythird/RESUME.md | 0a7273d1609eb68f871ace3dbd541a12c3606bc77f4080379ab3b8865c2e2c7d |
+| hundredfiftythird/check-local-orders.out | 326f10876a41c72cf5b7b8411b78173062823c95bbffccf102d9e9d51015ff84 |
+| hundredfiftythird/check-local-orders.py | 47c450611f59bdbfc6b98001a8d148dbabafb470bdf317ccd83cecd3578f2216 |
+| hundredfiftythird/general-index-sieve-audit.md | 68e73cb474c06f8389f9125c093cabde763d4b2bfceb808f7d9d3710b227772f |
+| hundredfiftythird/low-successor-sieve.md | 922034fd7e72cfd2807afbf236d4f3d7139cba06d2d2ea6ae3512e5fceb6ccf9 |
+| hundredfiftythird/low-v2-dimension-audit.md | 5a2e1bac9d5841af253f74d96d7d3c1f706e328dfbd79cea530909d81e25d00b |
+
+
 Director checked all-factor signatures, the Gaussian unit identity, the finite-field cloning rule at zeros, and exact successor prime classes. Team Nonexistence independently verified the density and supplied direct integer polynomial replays.
 
 | Current artifact path | SHA-256 |

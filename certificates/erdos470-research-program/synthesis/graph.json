@@ -3616,6 +3616,21 @@
       "open_obligation": "Does not give uniform density with varying other kernels or orientations away from r≡1 mod t.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "unique-kernel-fixed-order-output-sieve",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For the exact precursor with one odd-exponent block r^a, fix a finite set W of divisors w>1 of a+1. Possible r≤X are O_W(X/log^κ X), κ=1+(#even W+#odd w∈W with 8633∤w)/2. Distinct primitive orders give disjoint forbidden root classes; the extra two-adic bit forces a half contribution at every even w.",
+      "attribution": "Director individual-symbol sieve and elementary Selberg deduction; Team Nonexistence independent analytic audit and exact CRT means.",
+      "source": "../hundredfiftythird/low-successor-sieve.md",
+      "depends_on": [
+        "exact-deficit-squarefree-output-character",
+        "cyclotomic-screen-quarter-density"
+      ],
+      "candidate_scope_and_significance": "Cuts the Gaussian v2=1 lane using real output primes; 6|m gives exponent 5/2 and any fixed set can give a stronger log-power.",
+      "open_obligation": "No uniformity in a growing mandatory index set, nor a contradiction for all actual unique-kernel or multiple-kernel inputs.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
