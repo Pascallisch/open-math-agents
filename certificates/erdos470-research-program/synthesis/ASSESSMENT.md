@@ -1,5 +1,9 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+Withholding a full top row gives a recursive replay construction. It allows additional primes at arbitrary powers after the old internal divisor-density condition has failed. With enough accumulated cofactor, the certified split family now handles two final fresh prime powers at any heights, using top recovery or a saturation cap that fits replay. Actual examples check a failure of density and a separate jump that even exceeds the ordinary replay budget and thus uses top recovery. [Proof, independent audit and controls](../hundredthirtyeighth/recursive-row-replay.md)
+
+The E42 quartic controls have been strengthened and corrected. Earlier q=103,757 examples were already rejected by a simpler 2-adic criterion for square H. New q=5443 passes those tests and the quadratic screens but fails the quartic condition. [Exact corrected controls](../hundredthirtyeighth/quartic-correction-review.md)
+
 Actual sorted cofactor divisors can now bridge adjacent prime jumps above S/D. After the first two-row start, a new prime q may be as large as t Bprev/p1² under the internally t-dense scale condition. A large verified four-terminal control exceeds the old S/D threshold by more than 25%, with every triple deficient and an explicit 30-coin final certificate. The new remaining obstacle is failure of the accumulated product budget or the initial recovery conditions. [Theorem and exact control](../hundredthirtyseventh/internal-divisor-ratio-bridge.md) · [Independent audit](../hundredthirtyseventh/two-stage-row-threshold-audit.md)
 
 Singleton E42 forced prime outputs also yield higher-power congruences. One moving family and marked prime pass tested quadratic conditions yet fail the exact required quartic class; this is a prefilter rather than an unrestricted obstruction. [Exact scope and control](../hundredthirtyseventh/e42-quartic-moving.md)

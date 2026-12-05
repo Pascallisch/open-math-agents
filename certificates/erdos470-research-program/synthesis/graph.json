@@ -2753,6 +2753,49 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "recursive-full-row-replay",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a fixed actual recovered root Y, smallest cofactor prime p and M=max(D,Dp−S), an initial internally dense cofactor B permits replay of its full rows except top at any scale v from outside width≥Mv. Recursively append q^a whenever qM≤S(σ(C)−C)−(2F−1) for the current actual C lower-row interval. No re-assertion of internal density or intermediate deficiency is required.",
+      "attribution": "Director developed the withheld-top ladder and scaled recursive template. Team Nonexistence independently checked disjointness, inherited margins, p<B caveat and actual certificate.",
+      "source": "../hundredthirtyeighth/recursive-row-replay.md",
+      "depends_on": [
+        "internal-divisor-ratio-bridge"
+      ],
+      "candidate_scope_and_significance": "Allows arbitrary many admissible fresh primes at unrestricted exponents even when internal scale density is genuinely lost.",
+      "open_obligation": "Handle a future prime outside the increased exact row budget or construct the initial certified prefix generally.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "arbitrary-last-two-after-replay",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Under recovered split root hypotheses, δ≤D−1 and B≥max(4F−2,9D p²) at the initial replayable cofactor, every abundant completion by two arbitrary larger fresh primes at arbitrary powers is semiperfect. A similar B≥max(4F−2,5D p²) suffices for one. Top-recovery or strict reciprocal saturation supplies the dichotomy.",
+      "attribution": "Director derived the unrestricted final-prime and final-two dichotomies; Team Nonexistence independently verified size transport and derived the arbitrary-tail harmonic inequality.",
+      "source": "../hundredthirtyeighth/recursive-row-replay.md",
+      "depends_on": [
+        "recursive-full-row-replay",
+        "general-split-three-four-terminal"
+      ],
+      "candidate_scope_and_significance": "Removes both final height restrictions after a sufficient accumulated actual cofactor. Exact controls test a prime that breaks density and one that even exceeds the first replay budget.",
+      "open_obligation": "Analyze recovered-prefix failures and larger unrestricted terminal sets after a top recovers.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rough45-quartic-strong-controls",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "With square H in singleton E42, exact equality forces q=19 mod24 and q mod13 in {1,3,9}. Earlier q=103,757 controls already fail the 2-adic condition. In H=43² Z² with gcd(Z,43)=1, q5443 survives these and the factorwise tests but fails the required output quartic class, whereas q523 passes that prefilter. An actual q5443 control fails exact equality.",
+      "attribution": "Team Existence derived the 2-adic refinement and corrected moving controls; director independently checked exact Euler residues, factorwise values and negative residual.",
+      "source": "../hundredthirtyeighth/quartic-correction-review.md",
+      "depends_on": [
+        "rough45-singleton-higher-output-powers"
+      ],
+      "candidate_scope_and_significance": "Gives a genuinely stricter prefilter than elementary and quadratic tests for the specified moving family.",
+      "open_obligation": "No witness or unrestricted exclusion of varying q.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "deficit-twelve-three-base-seed-exclusion",
       "status": "internally independently checked theorem",
       "statement_and_hypotheses": "M=45 is the only odd core divisible by 3 and having at most two distinct prime factors with deficiency 12. Its G=3 lattice is complete. No core of shape 3^a5^b p^e with all exponents positive and fresh p≥7 has deficiency 12.",

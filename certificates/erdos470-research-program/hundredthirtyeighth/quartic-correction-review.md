@@ -1,0 +1,7 @@
+# Strengthened quartic controls and correction of their scope
+
+Team Existence and director. The [previous quadratic-passing examples](../hundredthirtyseventh/e42-quartic-moving.md) q=103 and 757 really have their stated quartic behavior. But both fail the simpler necessary q≡3 mod 8 when H is square, so q=757 was not a good demonstration of improvement over **all** elementary tests. The current controls repair that distinction. The earlier mathematical test remains valid.
+
+For odd H square, each factor σ(p^(4j)) is 1 mod4 for odd p (sum by blocks of length four), hence S=σ(H²)≡1. Since H²≡1 mod16, reduce 13(q+1)S=15qH²+7 first modulo 8 and then modulo 16 (q+1 now divisible by 4): q≡3 mod4 and then q≡3 mod8. With the rough E42 mod-3 rule q≡1 mod3, get q≡19 mod24, and qH²≡3 mod13 gives q mod13 in {1,3,9} since H² is a fourth power. The exact cyclotomic output once 43²||H forces c=−7/(15q·43⁴) to be a fourth power modulo 3500201 in the H=43²Z², 43∤Z family.
+
+The [independent replay](quartic-correction-replay.py) checks that both q=523 and q=5443 pass the newly explicit elementary tests, the (105/ℓ)=1 condition for odd ℓ|q+1, and the output's quadratic test. But the fourth-power Euler exponent gives +1 for 523 and −1 for 5443. Thus q=5443 still cannot complete **any** such cofactor, whereas q=523 only passes a prefilter (is not a witness). The actual q5443, H=43²47² input lacks the required quartic class and has an independently checked negative exact residual. No restriction is claimed for q=5443 with a different H shape, or for every moving q.

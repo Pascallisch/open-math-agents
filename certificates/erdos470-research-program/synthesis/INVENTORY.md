@@ -8,6 +8,19 @@ December 5 whole-cap, exact seed and rough-45 tranche. Director personally revie
 
 | Current artifact path | SHA-256 |
 |---|---|
+| hundredthirtyeighth/recursive-row-replay.md | 61e6744fd8b3432d56663b7659bb160c143af9323e7da6fddff690754999cc20 |
+| hundredthirtyeighth/recursive-row-replay-audit.md | 6394c5553d64e1867b5d275e38b0a5fd04a1d6e1a9e7a473ac2a885458c95d6f |
+| hundredthirtyeighth/final-block-ladder-audit.md | 9dbc1edc9e8bece35468b9de1e45ba1b79350dbf29a77bcba18c5072f0223cec |
+| hundredthirtyeighth/check-final-ladder-control.py | 89153cad9c94508604a7d6a05c19467e29cb6b824613c4070b690cf82f1505a3 |
+| hundredthirtyeighth/check-final-ladder-control.out | 31118f9162544bf4baa3d2de639be27e15c76078dceba273bb8f8e4eab8ff6ef |
+| hundredthirtyeighth/beyond-ladder-control.py | 6e4c0f3cf185cb4bb90784cfc410568805e56b3519a987adc1de2c18a0da0263 |
+| hundredthirtyeighth/beyond-ladder-control.out | 763f66053eeeb8309b31d63ed654b1c662e35612ea959979a76fdfdb0cbd0b94 |
+| hundredthirtyeighth/quartic-correction-review.md | 89589bf0ecd15114fe378d91a5f68714f149ee31926483ebccc8b1dedbb05b57 |
+| hundredthirtyeighth/quartic-correction-replay.py | 659d3028340169f15f50afb5bd1027e8de7383ef109436a4dcd50eb1e06874dd |
+| hundredthirtyeighth/quartic-correction-replay.out | 3d2770d2502587a55bc6795c245e2af04ec68b77e6c4dd84496f02ca19427ffc |
+| hundredthirtyeighth/e42-quartic-moving-strong.md | e72a445d357a42262218bbb71180fecf6606f166086b51189265acc3b5f26cb5 |
+| hundredthirtyeighth/e42-quartic-moving-strong.py | 8ee3fa15ca5851c1ec255de7787a0693919c889c45e5cb49b87332790952ccc7 |
+| hundredthirtyeighth/e42-quartic-moving-strong.out | 49f4bd38277b7796ed9e21b1d25e9c6b0b52f24d7e7307d31b66130566adfba9 |
 | hundredthirtyseventh/internal-divisor-ratio-bridge.md | 27ad962987f2cae96cea2f0621aa9f8e9f46c0e78e5b53c2ce7bc11394e2ae8f |
 | hundredthirtyseventh/two-stage-row-threshold-audit.md | d21e4cd22f635e5961661a98b17c0cae8013a15622191381bef0e33aa94b8489 |
 | hundredthirtyseventh/large-jump-control.py | 39092452dfbf16e045f2fcb9da7c78d5d0c97ef0c05f69eefff09da8ea1b6ff0 |
