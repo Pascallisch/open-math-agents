@@ -1380,6 +1380,20 @@
       "open_obligation": "Find a prefix realizing the additional absolute inequality or equality, not simply a strict crossing.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "escaped-pair-analytic-rectangle",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "At X=906465, every fresh singleton prime pair 393401≤q≤1300000 with 2≤r−q≤786792 has a full proper-divisor center at F=q(184+k)+92(r−q+1), k=max(0,ceil((q−786792)/(r−q))). It persists through arbitrary exponents whenever the stated actual gap/width tests pass, in particular for all subsequent primes ≤3900000. Any surviving weird number has 210|E and E<F≤333896784956.",
+      "attribution": "Claude Duet supplied signed J2/T and W*; director replayed 67 exact checks, replaced the large grid by an analytic rectangle proof and corrected its numerical radius; Team Nonexistence audited W*, inheritance and the direct two-window fold.",
+      "source": "../duet-full-window-analytic/duet-window-correction.md",
+      "depends_on": [
+        "duet-joint-fold"
+      ],
+      "candidate_scope_and_significance": "Rejoins two close escaped singleton rows, then keeps the middle window across tails; not a global additive closure.",
+      "open_obligation": "One or both pair exponents, isolated escapes and actual low excess remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

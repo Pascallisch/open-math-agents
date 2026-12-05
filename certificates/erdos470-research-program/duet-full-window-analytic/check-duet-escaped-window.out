@@ -1,0 +1,11 @@
+Duet's 67 exact-small cases replayed, X,s,g,L,Delta 105 87 18 52 2
+product-fold corner False 393401 2 1022732019874
+product-fold corner False 393401 786792 1735920962534
+product-fold corner False 786792 2 1426399179576
+product-fold corner False 786792 786792 1520555912456
+product-fold corner True 786792 2 1426397605992
+product-fold corner True 786792 786792 1520554338872
+product-fold corner True 1300000 2 355292479768
+product-fold corner True 1300000 786792 30394175445218792/98349
+countercell to stated F estimate 1000003 1000033 7292024728 7108
+rigorous global F upper 333896784956 ; safe later-prime ceiling 3900000
