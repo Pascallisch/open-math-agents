@@ -250,3 +250,5 @@ Reviewed Team Existence’s sparse-231 equation, both infinite-exponent support 
 2026-12-05T12:45Z — Audited complement transition and deficiency-two endpoints, derived a two-exponent centered decision through the unused-or-used divisor 1, then extended to the full large-prime window. Independently checked Team Existence’s two-base zero-sum obstructions and replayed the actual odd centered controls and 15 deficiency-two pairs.
 
 2026-12-05T12:49Z — Recomputed the seed σ(906465)=1693440 and exact 256 divisibility. Combined the valuation-one actual excess with the ranked low fringe and rank-free terminal lemma. Team Nonexistence independently audited the single terminal proof at unrestricted rank, conditional on explicit additive hypotheses.
+
+2026-12-05T12:58Z — Linked exact normalized seed deficiency to two-block saturation, extracted all-ratio exponent caps, and independently checked the sorted residual-row argument across all seven boxes with synthetic width replays. Team Nonexistence independently audited both stages and the exact ratio limitation.

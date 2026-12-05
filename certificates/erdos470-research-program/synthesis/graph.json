@@ -1646,6 +1646,37 @@
       "open_obligation": "Obtain comparable coverage generally, or handle several irregular far blocks without assuming fold persistence.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "recovered-two-terminal-exponent-boxes",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "After a first irregular terminal fold in the recovered 906465 center geometry, two fresh prime blocks in a hypothetical odd weird completion force D(M)=210, P=L+t with L=M/105 and 2≤t<L even, and Q<LP/t. Every abundant pair has an abundant divisor in seven exponent boxes with exponents at most three.",
+      "attribution": "Director derived the deficiency, exact bound and saturation numerator truncations; Team Nonexistence independently checked parity, thresholds and term estimates.",
+      "source": "../two-terminal-rows/two-terminal-rows.md",
+      "depends_on": [
+        "recovered-rank-free-last-prime",
+        "centered-terminal-two-exponent"
+      ],
+      "candidate_scope_and_significance": "Removes unbounded exponents in the surviving two-block geometry without requiring a center after the first irregular block.",
+      "open_obligation": "Eliminate or construct lopsided pairs in the finite exponent boxes.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "recovered-two-terminal-wide-ratio",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "In the same recovered geometry, if the proper-W spacing is at most two and Q/P≤s(W)/2, every abundant two-block completion is semiperfect, at arbitrary original exponents and predecessor rank.",
+      "attribution": "Director developed the sorted residual two-row fold, degree schedule and exact actual-excess top row. Team Nonexistence independently audited all steps; prior center and fringe work due to Duet and the two teams as recorded.",
+      "source": "../two-terminal-rows/two-terminal-rows.md",
+      "depends_on": [
+        "recovered-two-terminal-exponent-boxes",
+        "recovered-rank-free-last-prime",
+        "recovered-low-band-bridge"
+      ],
+      "candidate_scope_and_significance": "Eliminates two irregular exterior blocks across a broad ratio region, without assuming the first giant block preserves the center.",
+      "open_obligation": "The extreme lopsided range Q/P>s(W)/2 still needs its own local or arithmetic proof.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
