@@ -1,0 +1,6 @@
+E=7 rank=16 first two prime digits=62/122, all-high third=365
+  min exponent <= 16, total digits by case=13082/7151/10968
+  largest prime in all cases <= 3575 digits, all fresh exponents <= 194
+E=11 rank=16 first two prime digits=86/171, all-high third=510
+  min exponent <= 16, total digits by case=16383/9044/13904
+  largest prime in all cases <= 4522 digits, all fresh exponents <= 174

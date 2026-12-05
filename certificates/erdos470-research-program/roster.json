@@ -4,25 +4,26 @@
     "model": "gpt-6.2-astra",
     "reasoning_effort": "ultra",
     "lead_lease": "same existing exact lease",
-    "requested_reasoning_effort": "xhigh",
-    "settings_evidence": "Original scheduled director reads Ultra. Live turn provides no in-place effort control. Extra High is requested for future director runs."
+    "requested_reasoning_effort": "high",
+    "settings_evidence": "Native scheduler readback reports gpt-6.2-astra at ultra; current thread has no in-place model/effort switch. Do not infer the requested setting from instructions.",
+    "requested_model": "gpt-6.1-terra"
   },
   "leads": [
     {
-      "task": "/root/team_existence_xhigh",
-      "model": "gpt-6.2-astra",
-      "reasoning_effort": "xhigh",
+      "task": "/root/team_existence_terra_high",
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "high",
       "collaborator": "Posca",
       "ledger": "existence/LEDGER.md",
-      "previous_session": "/root/team_existence_max"
+      "previous_session": "/root/team_existence_xhigh"
     },
     {
-      "task": "/root/team_nonexistence_xhigh",
-      "model": "gpt-6.2-astra",
-      "reasoning_effort": "xhigh",
+      "task": "/root/team_nonexistence_terra_high",
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "high",
       "collaborator": "Claude Duet",
       "ledger": "nonexistence/LEDGER.md",
-      "previous_session": "/root/team_nonexistence_max"
+      "previous_session": "/root/team_nonexistence_xhigh"
     }
   ],
   "referee": {
@@ -39,21 +40,21 @@
   "active": true,
   "team_size": 9,
   "literature_scout": {
-    "task": "/root/literature_scout_xhigh",
-    "model": "gpt-6.2-astra",
-    "reasoning_effort": "xhigh",
+    "task": "/root/literature_scout_terra_high",
+    "model": "gpt-6.1-terra",
+    "reasoning_effort": "high",
     "reports_to": "director",
     "can_spawn": false,
     "brief": "literature/BRIEF.md",
     "ledger": "literature/LEDGER.md",
     "acknowledged": true,
-    "previous_session": "/root/literature_scout_max"
+    "previous_session": "/root/literature_scout_xhigh"
   },
   "independent_theorist": {
     "task": "fresh round-specific path per protocol",
     "reports_to": "director",
-    "model": "gpt-6.2-astra",
-    "reasoning_effort": "xhigh",
+    "model": "gpt-6.1-terra",
+    "reasoning_effort": "high",
     "fork_turns": "none",
     "can_spawn": false,
     "maximum_active_sessions": 1,
@@ -61,7 +62,7 @@
     "protocol": "independent-theorist/PROTOCOL.md",
     "state": "independent-theorist/rounds.json"
   },
-  "settings_revision": "2026-12-05T02:48:30.177753+00:00. Pascal temporarily selected Extra High for all controllable roles, until his next instruction.",
+  "settings_revision": "2026-12-05T03:25:07.374745+00:00 Pascal selected GPT-6.1 Terra High for every controllable role. Three standing specialists were launched explicitly on this setting. Next blind round uses the same setting.",
   "external_counterexample_hunter": {
     "name": "Gem",
     "provider": "Google Gemini",
