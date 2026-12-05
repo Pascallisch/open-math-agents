@@ -931,3 +931,5 @@ Personally read Team Existence’s CRT source, its exact factor list and Lucas v
 Personally checked full parity and both supplier orders, all input-output exclusions, generated 410 boxes and wrote an independent integer cross-multiplication checker. Team Nonexistence rederived the residue lists and separately verified coverage.
 
 Personally checked the a=1mod4 complementary proof (low q43/q127 and independent q>=181 endpoint cover) and both exponent classes. Read incoming Dot R2-B pinned artifact and replayed all 718 stages including reduced-denominator controls.
+
+Personally rederived mixed-prime and square-supplier tests, ten inert prime certificates and both independent arithmetic implementations. Verified one-fresh terminal q149 and all-parity scope. Proved and checked the shifted abundancy STOP-marker argument and exact signed controls.

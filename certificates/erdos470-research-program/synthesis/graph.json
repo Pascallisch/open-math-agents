@@ -4138,6 +4138,37 @@
       "open_obligation": "Rank is not bounded; remaining primitive branches not covered.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e14-square-four-core-three-fresh",
+      "status": "internally independently checked theorem and exact covers",
+      "statement_and_hypotheses": "If an odd weird N has exact excess 14, 3||N and positive even exponents on 5,7,89,97, at least three additional distinct primes divide N. All exponent heights unrestricted.",
+      "attribution": "Director synthesis and replay; Team Existence independent mixed-parity covers; Team Nonexistence independent square and spacing proof; prior two-odd result",
+      "source": "../hundredsixtyeighth/e14-square-core-at-least-three.md",
+      "depends_on": [
+        "e14-two-odd-all-dyadic-suppliers",
+        "e14-two-odd-height-closure",
+        "e14-inverse-witness"
+      ],
+      "candidate_scope_and_significance": "Closes every fresh exponent parity at at most two added bases. Square members also satisfy rank-independent base spacing.",
+      "open_obligation": "Other core parities, other excesses, and three or more added bases remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "shifted-even-denominator-stop-marker",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For odd n with r prime factors, reduced u/v>0, even v and gcd(n,u)=1, n≤|vσ(n)−un| B^(2^(2r)) with explicit B. Applies to E2/E14 on 3||N at fixed rank without fixing its core.",
+      "attribution": "Director STOP-marker and non-equality invariant; Team Nonexistence independent proof; sorted height precursor from Dot and director",
+      "source": "../hundredsixtyeighth/stop-marker-height.md",
+      "depends_on": [
+        "odd-omissions",
+        "dot-r2b-fixed-odd-omissions"
+      ],
+      "candidate_scope_and_significance": "Effective fixed-rank height control linear in absolute signed residual, independent of prime exponents.",
+      "open_obligation": "Too large for a straightforward census; no bound on r.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

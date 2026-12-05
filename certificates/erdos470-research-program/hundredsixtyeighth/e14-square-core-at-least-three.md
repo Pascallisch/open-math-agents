@@ -1,0 +1,32 @@
+# Excess 14 on the four-prime square core requires at least three fresh primes
+
+5 December 2026. Director synthesis and exact covers. Team Existence independently closed both mixed-parity branches. Team Nonexistence independently closed the square branch and proved stronger no-rank-cutoff spacing bounds. The both-odd branch was previously independently checked. This is an E=14 reduction, not a resolution of Erdős 470(i).
+
+**Theorem.** Suppose N is odd, 3 divides N exactly once, and each of 5, 7, 89 and 97 occurs in N to a positive even exponent. If N is weird and σ(N)−2N=14, then at least three distinct prime divisors of N lie outside {3,5,7,89,97}. No restriction is placed on the total exponent heights. The consequence does not cover cores with an odd or zero prescribed exponent, other excesses, or the remaining cases with three or more fresh primes.
+
+Write N=3H and A=5^b7^c89^d97^e for the complete four-base core. The target is 2σ(H)−3H=7. The primes 11 and 13 are absent by the exact E14 criterion: 3+11 or 1+13 would be an excess certificate. In the equation, 3∤σ(H), gcd(H,σ(H))=7, and v₇(σ(H))=1. None of 5,7,89,97 can supply 7: at 7 the sigma block is 1 mod7, and the others have even multiplicative orders modulo 7 while their successors are odd. Exactly one exterior block supplies 7. Always c,e≥4 because their exponents are even and cannot be 2 mod3 at the bases 7 and 97.
+
+## Two fresh primes, both odd exponents
+
+This is the [published all-height two-odd closure](https://github.com/Pascallisch/open-math-agents/commit/cb09f83f96b9d4e4af7c937cea6bee8b28b2fff5). It does not assume either input prime is larger or either odd exponent is one.
+
+## Two fresh primes, one odd exponent
+
+Name the odd-exponent base q and the even-exponent base r. Then H is nonsquare with sole odd-exponent prime q. The previously [checked nonsquare character theorem](../hundredsixtyfourth/e14-nonsquare-supplier.md) gives q≡19 mod24 and q mod7 in {2,4,5,6}.
+
+- **Odd block supplies 7.** The same theorem gives q≥7027, q≡139 mod168, v₇(q+1)=1, and the odd exponent is 1 mod4. Saturate the core and q at its least admissible value. The necessary bound is r<2136803328/13560143, so only 16 primes r can pass the lower deficient-prefix test. We deliberately do not impose all local signs on q or an additional supplier restriction on r's block. Exact prefix enclosures then leave 11 pairs, and 81 terminal box nodes certify no equality. Team Existence independently used tighter local tests and reached the same verdict in 8 pairs and 58 terminal nodes.
+- **Even block supplies 7.** The odd q cannot be 6 mod7. Every prime factor of the odd part (q+1)/4 has positive quadratic character for 21 and cannot be a prescribed input. This follows from the exact equation at an output of q+1, where q is −1 and H has squarefree kernel q. Below 163, the only q surviving is 67: q19 collides with input 5. But already the minimal core (2,4,2,4) times 67 makes the true normalized excess larger than 7. Thus q≥163. Saturating it gives r<49268736/17471. The even supplier r has order 1 or 3 mod7. In order 1 its exponent is 6 mod14; in order 3 it is 2 mod6, r≡2 mod3, r is 2 or 4 mod7, and r³≠1 mod49. These conditions and a lower deficient-prefix test leave 120 r primes. Exact bounds reduce the director cover to 187 pairs and 945 terminal nodes. Team Existence's wider independent cover uses 210 terminal pairs and 1046 nodes. Neither finds a match.
+
+## Two fresh primes, both even exponents
+
+Here H is square. The previously [audited output character and exponent floors](../hundredsixtythird/e14-factorwise.md) give c≥12,e≥36 and χ_{−21}(p)=1 for every odd output prime p≠7. Call the even supplier q. Its mod7 order is again 1 or 3. In order 1 it has q≡1 mod28: dividing Φ₇(q) by its unique factor of 7 gives an odd factor F with F≡1 mod3 and 7 and F≡q mod4. Its character must be +1, hence F≡1 mod4. In order 3 the same necessary residues and progressions as the even mixed supplier apply.
+
+Below 317 this leaves exactly the two suppliers q=29 and q=149 after ten explicit inert-output eliminations. Each bad prime in the checker divides the mandatory Φ₇(q)/7 or Φ₃(q)/7 and is prime, distinct from 7, and inert for −21. The minimal core times 29⁶ already overshoots. At q149, exchange the axes: a deficient prefix A·149^a has uniform index ceiling below 3/2, so r<639360000/60451. The 1268 possible r values are then exhausted at all heights with 3864 terminal nodes. For q≥317, saturation gives r<96104448/321313, leaving 41 r and 1164 pairs after the deficient-prefix enclosure. There are 4032 terminal nodes, all excluding equality. Team Nonexistence's independent rational implementation reproduces both branches.
+
+## At most one fresh prime and exact coverage
+
+With no fresh prime, I(A)≤302155/202752<3/2. With just an odd supplier, q≥7027, so full saturation is still below 3/2. With just an even supplier, q29 overshoots and q≥317 cannot reach 3/2 under saturation. The sole remaining q149 is excluded directly by five terminal nodes without requiring a second base.
+
+For the finite reductions, if y=I(A) is bounded by U<3/2 on a deficient prefactor box, a final arithmetic block p must satisfy p<3/(3−2U), since I(p^h)<p/(p−1). The same inequality bounds a partner starting from A and one saturated large base. In a terminal box, an upper saturating index below 3/2 precludes positive excess. A smallest-corner positive true excess already greater than 7 also excludes the entire box because both its size H and its positive bracket 2I(H)−3 are nondecreasing. A split fixes the lowest allowed exponent on one branch and raises the floor by the permitted stride on the other. Thus it partitions every exponent, not a chosen finite height range. The [integer and rational replay](e14-mixed-and-even-check.py) never reaches its unresolved guard. It reproduces exact bounds and prime lists before the terminal stage.
+
+A separate rank-independent consequence by Team Nonexistence is useful beyond this cover. In any square-H instance on this core, every fresh prime is at least 71. At the minimal core, A₀·17²(2I(A₀)I(67²)−3)>7; any fresh prime from 17 to 67 would overshoot by this common lower bound. If 71 is present, every other fresh prime exceeds 2776: for B=A₀·71² and S=σ(B), the true normalized excess of B·r² is the concave quadratic (2S−3B)r²+2Sr+2S, and its endpoint values at 1 and 2776 both exceed 7. Other powers or primes can only increase this positive excess. See [the independent square audit](e14-square-two-prime-audit.md).

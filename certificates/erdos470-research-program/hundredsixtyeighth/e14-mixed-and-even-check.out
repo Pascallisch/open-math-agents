@@ -1,0 +1,6 @@
+mixed odd supplier: 16 50 11 81
+mixed even supplier: 120 134 187 945
+both even q=149: 5 1268 3864
+both even q>=317: 41 75 1164 4032
+At most one fresh base: sole remaining q=149 has 5 terminal nodes.
+Rank-independent square bounds: fresh primes >=71, and 71 requires partner >2776.
