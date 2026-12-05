@@ -4,6 +4,27 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Independently checked the pair criterion and content of four actual divisors controls, derived the off-lattice extension, completed the explicit simultaneous CRT control and built its deterministic primality certificate.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredfiftyseventh/RESUME.md | 8c25cd418abe79335e19f0fcc566e2bee1a7cb2946072d390226f72930463794 |
+| hundredfiftyseventh/check-combined-precursor.out | ce9437719f5fe33beae2fe5160cb1accdb0e9afe871b8f0adab7a725445f048f |
+| hundredfiftyseventh/check-combined-precursor.py | 152144cae830ef06726f659a03a5dadc0e5176753d33f10136aef2c3d40dcfe7 |
+| hundredfiftyseventh/check-disjoint-bundles.out | c276f974f2f43ca357770c47d394ba89e335f70899d5e5fdfea3275b21dbe7ae |
+| hundredfiftyseventh/check-disjoint-bundles.py | 6ba865bb3b510eb6645584b59b615fb2c095605f0d7445569d3ea478a988d7c1 |
+| hundredfiftyseventh/combined-precursor-controls.md | 9fa7b9915ea6e5c2e97a645c5f239d51806061656408217e579c77461ea6893d |
+| hundredfiftyseventh/combined-primality-certificate.json | 3cd5169c868f8cbc8d3aaf8918f0e00a9983f6e8edf987f62721266b7c5718eb |
+| hundredfiftyseventh/disjoint-bundle-extension.md | 9905a7f8066de5e7d0705607cbec8e25e24f613304ac7e81eae570c01b62cb7a |
+| hundredfiftyseventh/m6-combined-conditional.md | a37470e05dd478668c5fe3e51aed18eb1766f5419f5165b64f0406c0f434fde2 |
+| hundredfiftyseventh/m6-combined-conditional.out | 964e9f8a7cd3bba1323c33a19695c7afef0ca643913f989836114cbd1a517cad |
+| hundredfiftyseventh/m6-combined-conditional.py | afc5309d1b8253d7f17b967d8218ac2c22ffd6a2519f23ec6feca7f2b76a5de3 |
+| hundredfiftyseventh/m6-square-clean-strong-lucas.json | d300eba084330b01286845f10f80ac37f7735d81478b901f003c981442aed222 |
+| hundredfiftyseventh/m6-square-clean-strong.md | 08c2771b96fc65361e60df58ad33d2640d83c0b58640ffda626bcae08b606db5 |
+| hundredfiftyseventh/m6-square-clean-strong.out | 1c58dc508473b09393f3180b1451c5507c8f24286a3faad67612283093268c1e |
+| hundredfiftyseventh/m6-square-clean-strong.py | a9e8ea351dba57168b2653bec8f9aea8a469faa9dd725daaa8a556a11379eebf |
+| hundredfiftyseventh/zero-sum-bundle-reservoir.md | e3134d0013ddf7679a21763dad432270bc4c92cd105c90b53d351f7c72c7de6f |
+
 Re-derived the normalized anchor/exchange criteria and Fermat supplier bounds, replayed both actual abundance controls, independently checked the full 65537 root map in the specialized quotient, and read Thing 2’s actual GMP source and scope. Independent census coverage remains pending.
 
 | Current artifact path | SHA-256 |

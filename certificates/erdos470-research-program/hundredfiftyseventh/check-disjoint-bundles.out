@@ -1,0 +1,4 @@
+5985 excess 510 all-multiples misses: True certificate: [315, 9, 21, 15, 45, 105]
+600495 excess 2850 all-multiples misses: True certificate: [1995, 43, 147, 665]
+43065 excess 270 all-multiples misses: False certificate: [165, 1, 5, 11, 55, 33]
+15015 excess 2226 all-multiples misses: False certificate: [1155, 39, 143, 91, 273, 7, 21, 35, 77, 385]

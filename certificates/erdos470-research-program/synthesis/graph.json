@@ -3805,6 +3805,35 @@
       "open_obligation": "Independent JavaScript traversals for 101 and 107 pending in incoming report; author code smoke test does not suffice.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "normalized-disjoint-residue-bundles",
+      "status": "internally independently checked theorem with exact controls",
+      "statement_and_hypotheses": "For an odd abundant N at even excess E and a normalized cut, off-lattice divisor pairs with opposite residues give even shifts that extend odd normalized coverage by the exact width inequality. Zero-sum selections partition into bundles of at most g. Complementary fresh prime multipliers or residue counts provide sufficient pair supply.",
+      "attribution": "Director normalized decomposition, counts, orbit and two strict separation controls; Team Nonexistence independent interval lemma and fresh prime construction",
+      "source": "../hundredfiftyseventh/disjoint-bundle-extension.md",
+      "depends_on": [
+        "actual-even-target-normalized-reservoir"
+      ],
+      "candidate_scope_and_significance": "Proves strictly more than every-multiple-only target recovery on two actual strictly primitive abundant controls.",
+      "open_obligation": "No general bundle supply or width inequality across all possible cuts.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "precursor-fully-compatible-local-control",
+      "status": "independently reproduced computation, not an exact solution",
+      "statement_and_hypotheses": "An explicit certified exact precursor-shaped V passes exact AZ²=r+kR_a, parity and integrality of required sigma, both numerator residues of actual sigma, gcds and all factorwise odd-output characters. Its exact residual is nonzero.",
+      "attribution": "Team Existence lifted root and independent arithmetic; director CRT synthesis, combined search and recursive plus Pocklington certificates",
+      "source": "../hundredfiftyseventh/combined-precursor-controls.md",
+      "depends_on": [
+        "precursor-movable-k-sigma-control",
+        "precursor-exact-k-identity"
+      ],
+      "candidate_scope_and_significance": "Separates a full collection of local necessary conditions from the actual divisor-sum equality. There are infinitely many models of the residue and aggregate character tests by Dirichlet.",
+      "open_obligation": "All individual output characters only certified for the displayed control, and exact equality absent in this fixed-core family.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
