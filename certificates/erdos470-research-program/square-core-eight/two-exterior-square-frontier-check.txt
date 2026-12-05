@@ -1,0 +1,10 @@
+E 6 nodes 8701 pruned [4581, 1515, 12, 414] inside boxes 4 outside None
+box ((12, 0, 0, 4, 6, 0, 0, 6, 6, 6), (True, False, False, False, True, False, False, True, True, True))
+box ((12, 0, 0, 4, 6, 0, 0, 6, 4, 6), (True, False, False, False, True, False, False, True, False, True))
+box ((12, 0, 0, 4, 6, 0, 0, 4, 6, 6), (True, False, False, False, True, False, False, False, True, True))
+box ((12, 0, 0, 4, 6, 0, 0, 4, 4, 6), (True, False, False, False, True, False, False, False, False, True))
+E 18 nodes 2817 pruned [1361, 463, 149, 136] inside boxes 4 outside None
+box ((12, 0, 0, 4, 6, 0, 0, 6, 6, 6), (True, False, False, False, True, False, False, True, True, True))
+box ((12, 0, 0, 4, 6, 0, 0, 6, 4, 6), (True, False, False, False, True, False, False, True, False, True))
+box ((12, 0, 0, 4, 6, 0, 0, 4, 6, 6), (True, False, False, False, True, False, False, False, True, True))
+box ((12, 0, 0, 4, 6, 0, 0, 4, 4, 6), (True, False, False, False, True, False, False, False, False, True))

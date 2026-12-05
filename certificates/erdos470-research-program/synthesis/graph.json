@@ -262,6 +262,41 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "square-envelope",
+      "status": "independently reproduced computation",
+      "statement_and_hypotheses": "For square 31-smooth core with exactly two exterior primes, both exterior orientations are below the half threshold and q≤57013110.",
+      "attribution": "Thing 2 independently synthesized the sharpened index bound and orientations; director reproduced",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/cb0969dc47a420ab640984dd7af7364ae7b644b0",
+      "depends_on": [
+        "two",
+        "half"
+      ],
+      "candidate_scope_and_significance": "Uniform upper bound on the larger exterior prime.",
+      "open_obligation": "Does not reach nonsquare cores.",
+      "combine_with": [
+        "square-eight"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "square-eight",
+      "status": "independently reproduced computation",
+      "statement_and_hypotheses": "Every odd weird N with exactly two primes above 31 and square 31-smooth core has complete core 3^a 11^4 13^b 23^c 29^d 31^f, even exponents with a≥12,b≥6,c,d≥4,f≥6; 524309≤p<803537, q≤1719019. Conversely actual E=6 or 18 on this profile gives an odd weird number.",
+      "attribution": "Director, Team Nonexistence, literature scout; complementary bound by Thing 2, actual seed audit by Posca",
+      "source": "../square-core-eight/frontier.md",
+      "depends_on": [
+        "two",
+        "excess",
+        "smooth"
+      ],
+      "candidate_scope_and_significance": "Reduces an unrestricted-exponent square branch to one eight-prime form.",
+      "open_obligation": "Settle the exact excess equations.",
+      "combine_with": [
+        "square-envelope"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "two-witness",
       "status": "Lean-checked implication",
       "statement_and_hypotheses": "Odd n>0 with σ(n)=2n+2 has n.Weird ∧ Odd n in Mathlib.",
