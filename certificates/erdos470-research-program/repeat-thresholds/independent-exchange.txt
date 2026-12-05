@@ -1,0 +1,4 @@
+regenerated distinct pairs: 1421 outside-list first primes: [11, 13, 17, 23]
+t, least k, last prime: [(0, 6157, 160141), (1, 658, 13831), (2, 142, 2521), (3, 53, 769), (4, 31, 349)]
+All exact saturated-product thresholds verified.
+actual control: v3 sigma 13 odd 2-mod-3 bases 9 active matched conflicts [(7, 13), (19, 37), (31, 61)] outside-L after exchange 12 charged gcd endpoints 3

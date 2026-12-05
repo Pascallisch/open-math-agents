@@ -1,0 +1,8 @@
+{"rank": 4, "repeats": 1, "mode": "any", "nodes": 6, "closed_leaves": 6, "max_generated_prime": 19, "relaxed_solutions": []}
+{"rank": 5, "repeats": 1, "mode": "any", "nodes": 6, "closed_leaves": 0, "max_generated_prime": 37, "relaxed_solutions": [[[3, 0], [5, 1], [7, 0], [31, 0], [37, 0]]]}
+{"rank": 8, "repeats": 1, "mode": "odd", "nodes": 14, "closed_leaves": 14, "max_generated_prime": 53, "relaxed_solutions": []}
+{"rank": 9, "repeats": 1, "mode": "odd", "nodes": 13, "closed_leaves": 3, "max_generated_prime": 103, "relaxed_solutions": [[[3, 1], [7, 0], [19, 0], [31, 0], [43, 0], [67, 0], [73, 0], [79, 0], [103, 0]]]}
+{"rank": 2, "repeats": 2, "mode": "any", "nodes": 1, "closed_leaves": 1, "max_generated_prime": 0, "relaxed_solutions": []}
+{"rank": 3, "repeats": 2, "mode": "any", "nodes": 5, "closed_leaves": 1, "max_generated_prime": 7, "relaxed_solutions": [[[3, 1], [5, 1], [7, 0]]]}
+{"rank": 6, "repeats": 2, "mode": "odd", "nodes": 11, "closed_leaves": 11, "max_generated_prime": 37, "relaxed_solutions": []}
+{"rank": 7, "repeats": 2, "mode": "odd", "nodes": 17, "closed_leaves": 9, "max_generated_prime": 73, "relaxed_solutions": [[[3, 1], [7, 1], [19, 0], [31, 0], [43, 0], [67, 0], [73, 0]]]}

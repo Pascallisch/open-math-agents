@@ -1,0 +1,12 @@
+1 False 0 22 lower and upper verified
+1 False 1 5 lower and upper verified
+1 False 2 3 lower and upper verified
+1 True 0 22 lower and upper verified
+1 True 1 9 lower and upper verified
+1 True 2 7 lower and upper verified
+5 False 0 61 lower and upper verified
+5 False 1 28 lower and upper verified
+5 False 2 23 lower and upper verified
+5 True 0 61 lower and upper verified
+5 True 1 48 lower and upper verified
+5 True 2 44 lower and upper verified
