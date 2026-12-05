@@ -1,0 +1,16 @@
+[
+  {
+    "name": "claude-duet-2026-12-06T0005Z-progress.md",
+    "path": "certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-06T0005Z-progress.md",
+    "commit": "1d22af5ff8fa848a9cd8ccae8a33a23becf67f78",
+    "sha256": "caf09886c4c27532e7a778b07b010a5f684e34f66959aba6b949e973d245ea0a",
+    "blob": "bc07f85634d9a96a623ef7866d50765604c75269"
+  },
+  {
+    "name": "duet25-proof.md",
+    "path": "certificates/erdos470-gcd-three/c2b-beyond-s/README.md",
+    "commit": "1d22af5ff8fa848a9cd8ccae8a33a23becf67f78",
+    "sha256": "afca913dcc1fd15418ce4826e828e029d23ee1e85b3b59009b04c6478903afb9",
+    "blob": "b5406f4b8313d31779f83889b265413ec11b2ad2"
+  }
+]

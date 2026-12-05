@@ -274,3 +274,7 @@ A sufficiently long covered initial lattice interval propagates by ordinary divi
 ### Keep only the low holes that an actual excess can hit
 
 After the exact unit filter, a moving ordinary/near-cap order needs to preserve only the eligibility of low holes, not every multiple of three. The normalized center remains tiny, so even after arbitrarily many successful repairs a genuine first escape still leaves at least 105 fresh bases. A unit restriction on the normalized deficiency sharpens the previous small-suffix branch to D=210 whenever at most 524 bases remain. At the minimum size, a true jump beyond the old proper sum leaves ten possible offsets for the first prime and an explicit first-band repair. Larger excess and high old holes remain open.
+
+### What a beyond-s obstruction actually looks like
+
+Duet's verified clean/dead digit rules distinguish an empty radix class from a large but finite gap. In the moving minimal 105-tail class, an exact empty-digit test survives without the full clean-band margin: just one specified low-hole sum or difference can cause emptiness. After the original marked block and ordinary folds, the possible short differences come from the original two finite source/shift sets, not from the number of holes. The actual-excess band repair from the preceding packet applies even if a digit is empty. This is closer to the original obstruction, but much larger actual excess and additional repaired blocks remain open.
