@@ -1,0 +1,21 @@
+quartic discriminant and leading-coefficient factorization verified: -12232497909448626680999116800
+simple local root 3 (2, 2)
+simple local root 11 (1, 9)
+simple local root 13 (1, 11)
+simple local root 17 (2, 9)
+simple local root 19 (1, 15)
+simple local root 23 (2, 18)
+simple local root 29 (5, 8)
+simple local root 31 (1, 19)
+simple local root 37 (2, 8)
+simple local root 47 (1, 22)
+simple local root 71 (1, 43)
+simple local root 173 (3, 168)
+simple local root 283 (6, 255)
+simple local root 353 (6, 323)
+simple local root 5591 (4, 756)
+simple local root 174649 (2, 165501)
+minimal exceptional tuple 5 (1, 2, 3) derivative 2
+minimal exceptional tuple 7 (1, 1, 1, 3) derivative 3
+2-adic group checks at precisions 5..15 passed
+All finite checks passed; analytic and extension theorems are separate dependencies.

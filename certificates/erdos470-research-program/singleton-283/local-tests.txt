@@ -1,0 +1,23 @@
+all square block states [(1, 1), (1, 3), (9, 5), (9, 7)]
+possible excess mod 32 at singleton 43 [14, 22]
+possible excess mod 32 at singleton 283 [6, 30]
+quartic 100252*x**4 + 39760*x**3 - 22424*x**2 - 119280*x - 58788
+bad primes {2: 30, 3: 4, 5: 2, 7: 2, 47: 2, 71: 3, 173: 1, 353: 1, 5591: 1, 174649: 1}
+3 (2, 2) derivative 1
+5 (1, 2, 3) derivative 2
+7 (1, 1, 1, 3) derivative 3
+11 (1, 9) derivative 8
+13 (1, 11) derivative 10
+17 (2, 9) derivative 6
+19 (1, 15) derivative 4
+23 (2, 18) derivative 5
+29 (5, 8) derivative 1
+31 (1, 19) derivative 1
+37 (2, 8) derivative 7
+47 (1, 22) derivative 44
+71 (1, 43) derivative 15
+173 (3, 168) derivative 33
+353 (6, 323) derivative 43
+5591 (4, 756) derivative 2468
+174649 (2, 165501) derivative 80756
+first index above two 646 10607
