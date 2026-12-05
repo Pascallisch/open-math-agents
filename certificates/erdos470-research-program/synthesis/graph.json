@@ -3834,6 +3834,21 @@
       "open_obligation": "All individual output characters only certified for the displayed control, and exact equality absent in this fixed-core family.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "precursor-two-sided-divisibility-overlap",
+      "status": "internally independently checked theorem with certified controls",
+      "statement_and_hypotheses": "For the exact square-identity candidate, let S=σ(U), J the required positive odd output, D|gcd(S,J), and odd C coprime to D with J≡S mod C. If B S≤A U and S/D≤min(2Cr,2CB(r+1)/((A−B)r−B)), then J=S.",
+      "attribution": "Director two-sided bridge, fixed supplier lifting and certified control; Team Nonexistence exact ratio audit and refinement; Team Existence separate certified supplier control",
+      "source": "../hundredfiftyeighth/exact-overlap-bridge.md",
+      "depends_on": [
+        "precursor-exact-k-identity",
+        "precursor-fully-compatible-local-control"
+      ],
+      "candidate_scope_and_significance": "Partial exact output divisibility plus input residues imply equality at unrestricted rank; numerator residue alone permits an odd leftover as high as 244697.",
+      "open_obligation": "No general proof that the needed overlap divisor exists. Fixed-core controls have too large an unmatched factor and are not solutions.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

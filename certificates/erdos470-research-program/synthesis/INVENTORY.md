@@ -4,6 +4,21 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Re-derived the exact input/output overlap threshold, wrote and checked the general Hensel supplier lift, and independently ran both new fixed-supplier control certificates. Neither exact residual is zero.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredfiftyeighth/RESUME.md | cd8c383adaedc3b0ee991c24726dc4f66f152ced8e92c03fd143a5e37a7e6ac0 |
+| hundredfiftyeighth/check-overlap-control.out | 4b200bf3c00a2ef8d923cfff779285689fda6d80b19a0bd87a96f30602e593f7 |
+| hundredfiftyeighth/check-overlap-control.py | aa7e9dbd873cf44b3e3381653f0f3676e7c7c3074172149098148c40dddad22d |
+| hundredfiftyeighth/exact-overlap-bridge.md | f896612c629857798a4c31ab9aba700b968043fec3dcbee20d8307c8afc14716 |
+| hundredfiftyeighth/m6-1723-supplier-lucas.json | fef662370b394631a2dcfa0624b43d29b45f97471307e0ebe9278069b3b2f544 |
+| hundredfiftyeighth/m6-1723-supplier.md | c9a46a96daff06df70a9ac7b8b509d19dbf1256e94fc54c25640212fe73a0b1f |
+| hundredfiftyeighth/m6-1723-supplier.out | e0277d982dd9d80ce9af22f2a60aa59904c79e3c2801813cf3d2249cb3fa9025 |
+| hundredfiftyeighth/m6-1723-supplier.py | 9b4bf7a5dfda32dd2f1b20748979c2704398c74cb8f1a22dd678d2f821c64ceb |
+| hundredfiftyeighth/overlap-primality-certificate.json | 9ce33e48d6410fbcd7234933a7c190f31f30a93d56f19c636a767c1d8af09d3c |
+| hundredfiftyeighth/precursor-overlap-criterion.md | 9eb3291195cc69201b9d35039fc2b3ef490e92d06439e6533615c83fa5106743 |
+
 Independently checked the pair criterion and content of four actual divisors controls, derived the off-lattice extension, completed the explicit simultaneous CRT control and built its deterministic primality certificate.
 
 | Current artifact path | SHA-256 |
