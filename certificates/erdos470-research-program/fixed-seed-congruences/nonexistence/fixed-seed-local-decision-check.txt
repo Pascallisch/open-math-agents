@@ -1,0 +1,9 @@
+sample quartic 3 4 2 c 1 discriminant 469654673817600
+sample quartic 1 1 2 c 1 discriminant -84787200
+sample quartic 5 6 6 c 1 discriminant -8427035827372032
+sample quartic 1 1 3 c 1 discriminant -740710656
+B=3,T=2,ell=5 reachable states: 8 target reachable
+B=1,T=0,ell=3: no unit state; nonunit input 441 is a local countercontrol
+ell=7 padding: D_minus=0, D_u=3 mod7; u lifts from 3 to 17 mod49
+adjustable-exponent seed: B=43, q=181, r=4351601, exponent=26, digits 179
+All finite checks passed; local-global and extension theorem dependencies are separate.

@@ -1,0 +1,14 @@
+seed 43 target 6 auxiliary coordinate 1 finite primes [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 43, 179, 1783]
+obstruction modulo 32
+seed 283 target 6 auxiliary coordinate 1 finite primes [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 71, 73, 283, 10243]
+passes every fixed modulus
+seed 7 target 42 auxiliary coordinate 1 finite primes [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37]
+passes every fixed modulus
+seed 5 target 10 auxiliary coordinate 1 finite primes [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 71]
+obstruction modulo 4
+seed 1 target 6 auxiliary coordinate 1 finite primes [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 67]
+obstruction modulo 2
+seed 9 target 6 auxiliary coordinate 1 finite primes [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 144751]
+obstruction modulo 2
+seed 11 target 22 auxiliary coordinate 1 finite primes [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37]
+obstruction modulo 3

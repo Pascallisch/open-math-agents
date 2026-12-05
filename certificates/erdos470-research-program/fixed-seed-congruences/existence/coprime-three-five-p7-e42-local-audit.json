@@ -1,0 +1,104 @@
+{
+  "quartic_coefficients": [
+    16,
+    4,
+    -71,
+    60,
+    72
+  ],
+  "quartic_discriminant": -884866768128,
+  "bad_primes": [
+    2,
+    3,
+    7,
+    2539
+  ],
+  "odd_unit_hensel_witnesses": [
+    {
+      "prime": 3,
+      "x": 2,
+      "y": 2,
+      "dx": 1,
+      "dy": 1
+    },
+    {
+      "prime": 5,
+      "x": 1,
+      "y": 2,
+      "dx": 3,
+      "dy": 2
+    },
+    {
+      "prime": 7,
+      "x": 1,
+      "y": 2,
+      "dx": 0,
+      "dy": 4
+    },
+    {
+      "prime": 11,
+      "x": 1,
+      "y": 5,
+      "dx": 0,
+      "dy": 7
+    },
+    {
+      "prime": 13,
+      "x": 1,
+      "y": 10,
+      "dx": 10,
+      "dy": 8
+    },
+    {
+      "prime": 17,
+      "x": 1,
+      "y": 4,
+      "dx": 11,
+      "dy": 1
+    },
+    {
+      "prime": 19,
+      "x": 1,
+      "y": 12,
+      "dx": 1,
+      "dy": 18
+    },
+    {
+      "prime": 23,
+      "x": 1,
+      "y": 19,
+      "dx": 1,
+      "dy": 18
+    },
+    {
+      "prime": 29,
+      "x": 1,
+      "y": 18,
+      "dx": 15,
+      "dy": 18
+    },
+    {
+      "prime": 31,
+      "x": 1,
+      "y": 13,
+      "dx": 16,
+      "dy": 18
+    },
+    {
+      "prime": 37,
+      "x": 1,
+      "y": 8,
+      "dx": 17,
+      "dy": 18
+    },
+    {
+      "prime": 2539,
+      "x": 1,
+      "y": 1524,
+      "dx": 1745,
+      "dy": 18
+    }
+  ],
+  "two_adic_square_residue": 1,
+  "hasse_removed_points_upper_bound": 10
+}

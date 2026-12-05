@@ -1,0 +1,11 @@
+direct comparisons 13800
+criterion 19 6 False
+criterion 43 6 True
+seed 43 target 6 test modulus 337920 fresh q, r, even exponent 97189889 419834842928117761 27410742
+criterion 283 6 True
+seed 283 target 6 test modulus 337920 fresh q, r, even exponent 41727305729 496532997554578463846401 12656608722
+criterion 7 42 True
+seed 7 target 42 test modulus 337920 fresh q, r, even exponent 3647489 138771264952321 2922156
+criterion 1 1 True
+seed 1 target 1 test modulus 337920 fresh q, r, even exponent 675839 913516707841 337922
+criterion 9 6 False
