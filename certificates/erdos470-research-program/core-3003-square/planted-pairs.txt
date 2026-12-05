@@ -1,0 +1,3 @@
+Certified midpoint up to gap 4000; at most one allowed half-gap in [817,2000].
+Recovered planted rank 410 with run 18027431 18034351 and outside primes 9018011 9018013 half-gap 1
+Recovered planted rank 818 with run 9018011 9031109 and outside primes 18017621 18019621 half-gap 1000

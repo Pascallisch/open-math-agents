@@ -1,0 +1,6 @@
+floor(10^25 delta) 5583951
+floor(10^15 epsilon) 45402822046
+floor(10^9 squared-gap width) 1637621085377
+floor(10^40 combined cubic error) 137157529
+planted common rational level, midpoint 18032394 half-gaps 13 25 endpoint primes 18032381 18032407 18032369 18032419 D0/d 1/8 floor(1000 D1/d) 403
+planted common rational level, midpoint 18032441 half-gaps 12 30 endpoint primes 18032429 18032453 18032411 18032471 D0/d 1/8 floor(1000 D1/d) 586

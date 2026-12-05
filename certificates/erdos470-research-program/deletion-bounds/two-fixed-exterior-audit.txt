@@ -1,0 +1,19 @@
+explicit rectangles 12 fringe [2, 7, 11, 22] exponent-two 3-side misses 36; exponent-one 5-side misses 26
+675 exterior primes 7..311; original passes, added passes, actual fails [52, 3, 6]
+675 boundary (p,F-2p,original,refined,first actual seed-row hole) [(251, 63, True, True, None), (257, 51, True, True, None), (263, 39, False, True, None), (269, 27, False, True, None), (271, 23, False, True, None), (277, 11, False, False, 820), (281, 3, False, False, 824), (283, -1, False, False, 826), (293, -21, False, False, 836), (307, -49, False, False, 850), (311, -57, False, False, 854)]
+all 46 possible short overlaps tested; forbidden fringe sums [4, 9, 13, 14, 18, 22, 24, 29, 33, 44]
+repeated and two-exterior actual seed-row centers [(675, 343), (675, 841), (2025, 1849), (675, 847), (675, 15659)]
+full proper rows at 675 with fresh p<1000, guaranteed 94 509 first failure (521, 543) larger successful primes [523]
+full repeated or second-exterior center 675 509 2 147013165
+full repeated or second-exterior center 675 29 3 14859825
+full repeated or second-exterior center 8775 8539 1 73324675
+common seed 1 3 3 15 forced larger primes 8 strict prime threshold 2820
+common seed 2 19 5 225 forced larger primes 113 strict prime threshold 3177622848780
+common seed 3 99 17 3375 forced larger primes 1688 strict prime threshold 114683871114160307896401288435742078714966248469299687731580
+deletion 7425 primitive True excess 30 strict bound 372
+deletion 78975 primitive True excess 26 strict bound 434
+deletion 4725 primitive False excess 470 strict bound 248
+exact least reserve 17807175 3 size 109544 unscaled 245178
+exact least reserve 95229675 3 size 234722 unscaled 407556
+exact least reserve 263925 3 size 1406 unscaled 3612
+exact least reserve 263925 5 size 222 unscaled 6720

@@ -1,0 +1,3 @@
+Floors of ratio-excess multipliers: [49713933074, 9181466, 5513]
+Maximum numerical constant in Gaussian bound: 4.054138740439305
+All upward matchings through the middle verified for 91 small rectangles.

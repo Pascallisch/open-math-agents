@@ -1,0 +1,12 @@
+mod-3 survivor 9452959 9460259 13248467 13249337 430 [(0, 0, 104)] through-31-fail
+mod-3 survivor 12053147 12061549 15791977 15792941 548 [(0, 0, 120)] through-13-fail
+mod-3 survivor 15201779 15213299 11807183 11808163 690 [(1, 0, 230)] through-7-fail
+mod-3 survivor 15751963 15763651 12276137 12276937 715 [(1, 0, 240)] through-7-fail
+distinct logged supports 423
+rank-dependent saturation passes 423
+rank range of saturation passes 412 818
+passes all 69
+passes through-3 4
+passes through-7 2
+passes through-13 1
+passes through-31 0

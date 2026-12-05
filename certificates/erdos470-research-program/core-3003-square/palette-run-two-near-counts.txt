@@ -1,0 +1,8 @@
+primes 549830 endpoints 9018011 18034351
+close prime pairs 66910780
+run lengths 408 816
+runs 224630571
+fresh labeled placements 15011792363911518
+run windows 821834
+log hits 425
+fresh log hits 423

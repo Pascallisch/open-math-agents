@@ -1,0 +1,194 @@
+{
+  "lower": {
+    "count": 16244,
+    "eligible3": 1146,
+    "eligible3_or_5": 2333,
+    "histogram": {
+      "0": 1146,
+      "1": 1187,
+      "2": 3170,
+      "4": 1517,
+      "5": 1765,
+      "7": 2306,
+      "8": 1868,
+      "10": 478,
+      "13": 992,
+      "14": 493,
+      "17": 504,
+      "19": 280,
+      "20": 199,
+      "22": 121,
+      "25": 218
+    },
+    "ranks": {
+      "410": {
+        "cubic": {
+          "minimum": 225,
+          "first_passing_last": 9061571,
+          "last_failing_last": 9061673
+        },
+        "cubic_or_quintic": {
+          "minimum": 136,
+          "first_passing_last": 9048943,
+          "last_failing_last": 9048973
+        },
+        "weighted": {
+          "weight_bound": 474,
+          "lambda_integer": 8516125133802637,
+          "rank_number_last": 9047279,
+          "target_integer": 4541016734426993051549,
+          "margin_integer": 111810727,
+          "total_exponent_lower": 1768
+        }
+      },
+      "411": {
+        "cubic": {
+          "minimum": 70,
+          "first_passing_last": 9095309,
+          "last_failing_last": 9095579
+        },
+        "cubic_or_quintic": {
+          "minimum": 0,
+          "first_passing_last": 9065297,
+          "last_failing_last": null
+        },
+        "weighted": {
+          "weight_bound": 78,
+          "lambda_integer": 72914694780725667,
+          "rank_number_last": 9094469,
+          "target_integer": 4541016734426993051549,
+          "margin_integer": 112083437,
+          "total_exponent_lower": 978
+        }
+      },
+      "412": {
+        "cubic": {
+          "minimum": 0,
+          "first_passing_last": 9112781,
+          "last_failing_last": null
+        },
+        "cubic_or_quintic": {
+          "minimum": 0,
+          "first_passing_last": 9065363,
+          "last_failing_last": null
+        }
+      }
+    }
+  },
+  "upper": {
+    "count": 15625,
+    "eligible3": 1072,
+    "eligible3_or_5": 2249,
+    "histogram": {
+      "0": 1072,
+      "1": 1177,
+      "2": 3064,
+      "4": 1493,
+      "5": 1719,
+      "7": 2213,
+      "8": 1728,
+      "10": 499,
+      "13": 986,
+      "14": 428,
+      "17": 498,
+      "19": 279,
+      "20": 182,
+      "22": 113,
+      "25": 174
+    },
+    "ranks": {
+      "814": {
+        "cubic": {
+          "minimum": 0,
+          "first_passing_last": 17843069,
+          "last_failing_last": null
+        },
+        "cubic_or_quintic": {
+          "minimum": 0,
+          "first_passing_last": 17940803,
+          "last_failing_last": null
+        }
+      },
+      "815": {
+        "cubic": {
+          "minimum": 49,
+          "first_passing_last": 17854283,
+          "last_failing_last": 17854247
+        },
+        "cubic_or_quintic": {
+          "minimum": 0,
+          "first_passing_last": 17940757,
+          "last_failing_last": null
+        },
+        "weighted": {
+          "weight_bound": 50,
+          "lambda_integer": 52722671716041983,
+          "rank_number_last": 17854283,
+          "target_integer": 4541016734426993051549,
+          "margin_integer": 222257904,
+          "total_exponent_lower": 1730
+        }
+      },
+      "816": {
+        "cubic": {
+          "minimum": 158,
+          "first_passing_last": 17878043,
+          "last_failing_last": 17877989
+        },
+        "cubic_or_quintic": {
+          "minimum": 0,
+          "first_passing_last": 17940749,
+          "last_failing_last": null
+        },
+        "weighted": {
+          "weight_bound": 177,
+          "lambda_integer": 36386896145275332,
+          "rank_number_last": 17881169,
+          "target_integer": 4541016734426993051549,
+          "margin_integer": 222530613,
+          "total_exponent_lower": 1986
+        }
+      },
+      "817": {
+        "cubic": {
+          "minimum": 287,
+          "first_passing_last": 17905859,
+          "last_failing_last": 17904713
+        },
+        "cubic_or_quintic": {
+          "minimum": 27,
+          "first_passing_last": 17944033,
+          "last_failing_last": 17943509
+        },
+        "weighted": {
+          "weight_bound": 416,
+          "lambda_integer": 16516603930263922,
+          "rank_number_last": 17922677,
+          "target_integer": 4541016734426993051549,
+          "margin_integer": 222803322,
+          "total_exponent_lower": 2466
+        }
+      },
+      "818": {
+        "cubic": {
+          "minimum": 467,
+          "first_passing_last": 17948657,
+          "last_failing_last": 17948519
+        },
+        "cubic_or_quintic": {
+          "minimum": 277,
+          "first_passing_last": 17974909,
+          "last_failing_last": 17974787
+        },
+        "weighted": {
+          "weight_bound": 980,
+          "lambda_integer": 4219876139616292,
+          "rank_number_last": 17989747,
+          "target_integer": 4541016734426993051549,
+          "margin_integer": 223076031,
+          "total_exponent_lower": 3596
+        }
+      }
+    }
+  }
+}

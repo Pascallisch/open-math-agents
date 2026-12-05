@@ -1,0 +1,21 @@
+# Packing prime supports in the stationary cofactor window
+
+Use the common palette of primes in `(V,Y]`, with `V=3003²=9018009`, `Y=18034354` and `n=549830`. Let `A(S)=∏p/(p−1)` over a support `S`, `d=818/V³`, `X=22022`, `K=22021`. The only input needed for packing is the strict window `X/K < A(S) < X/[K(1−d)]`. Every true stationary cofactor `XB−Kσ(B)=1` in the two-exterior-prime family satisfies it. For the lower endpoint, saturation of any one full `pᵉ` already raises the actual index past `X/K` because `X(B/pᵉ)>p`. There is another squared prime above `V`, and `p≤Y<V²`. For the upper endpoint use `I(B)=A(S)∏(1−p^(−e−1))`, the union bound, `e≥2`, and `|S|≤818`. [Director's stationary inversion](finite-palette.md)
+
+## Independent cross-rank check
+
+The ratio of the indices of any two admissible supports and its reciprocal are both strictly less than `1/(1−d)`. Inclusion forces one ratio to be at least `Y/(Y−1)`. After removing common primes, if the smaller difference has size `a>0` and the larger has size `b≥2a`, the ratio toward the larger difference is at least `[VY²/((V+1)(Y−1)²)]ᵃ`. In a one-for-one substitution `p<q`, the larger ratio is `1+(q−p)/(q(p−1))>1+2/Y²`. All three proposed lower bounds exceed the permitted upper bound, with respective ratio of excesses over one greater than `49713933074`, `9181466`, `5513`. Thus both differences have size at least two and `max(a,b)<2 min(a,b)`.
+
+An inclusion `S−{p}⊆T−{q}` implies `|S\T|≤1`, so it is impossible for distinct supports. The shadows of a single support are also distinct and incomparable. For `c_k` admissible supports of size `k`, the one-deletion shadows therefore form a single antichain with exactly `k c_k` elements at level `k−1`. A uniform random maximal chain gives the director's inequality `Σ k c_k/binom(n,k−1)≤1`. [Director's theorem](prime-recovery.md)
+
+## A second bound using the order of the primes
+
+At a fixed `k`, represent a support by increasing indices `0≤i₁<⋯<i_k<n` in the ordered palette. Two distinct admissible supports cannot be comparable under the coordinatewise order. Each strict increase of a coordinate replaces one prime by a larger prime, giving a factor at least `1+2/Y²` in the same direction. Thus `c_k` is at most the middle coefficient of the Gaussian binomial polynomial `[n choose k]_z`. Equivalently the upper bound is the number of increasing index tuples whose sum is `k(k−1)/2+floor(k(n−k)/2)`.
+
+Here is a matching proof of that bound. Give `e₀,…,e_(n−1)` orthogonal squared lengths `1/binom(n−1,i)`. The raising map `U e_i=(n−1−i)e_(i+1)` and the lowering map `D e_i=i e_(i−1)` are adjoints. Extend both as derivations on the kth exterior power, with its induced inner product. On basis `e_(i₁)∧⋯∧e_(i_k)` of rank `r=Σi_j−k(k−1)/2`, the commutator `DU−UD` acts as the scalar `k(n−k)−2r`. Thus `||U z||²−||D z||²=[k(n−k)−2r]||z||²`, and `U` is injective below the middle. The nonzero coordinates of an image are immediate successors in the tuple order. For every set of basis vectors its images are linearly independent, so its neighborhood has at least the same cardinality. Hall's theorem gives a matching into the next level. Reversing the indices gives the descending matching above the middle. The matchings partition the poset into chains each containing one middle-level tuple (the two middle levels match perfectly when `k(n−k)` is odd). This proves the bound.
+
+For this palette the middle coefficient is strictly smaller than `4.2 binom(n,k)/(n√k)` throughout `410≤k≤818`. To see this, draw `k` independent uniform integers from `{0,…,n−1}`, conditioned on being distinct. Conditioning costs at most `exp[k(k−1)/(2(n−k+1))]<exp(0.61)`. The maximum point probability of the unconditioned sum is bounded by
+
+    √(3π/2)/√(k(n²−1)) + 1/[n(k−1)].
+
+Indeed write `φ(t)` for the characteristic function of one draw and `Z` for the difference of two independent draws. At `0≤t≤π/n`, `|φ(t)|²=E cos(tZ)≤1−(n²−1)t²/(3π²)`, since `1−cos z≥2z²/π²` on `|z|≤π`. At `π/n≤t≤π` the geometric sum gives `|φ(t)|≤π/(nt)`. Integrating `|φ(t)|ᵏ/π` with the Gaussian bound on the first part and the power bound on the second proves the claim. The two estimates constrain different features of the candidate family. Their application does not enumerate the surviving supports.

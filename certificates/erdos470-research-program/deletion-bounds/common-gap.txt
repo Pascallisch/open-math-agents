@@ -1,0 +1,3 @@
+Nine exact 3,7 rectangles and three joins, including the largest passing prime at 3969 and a repeated exponent.
+First 199 congruence minima checked by modular exponentiation. First class requires 74 large primes.
+The six-prime support beginning at 5 passes the unrestricted sufficient criterion.
