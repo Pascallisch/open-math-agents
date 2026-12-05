@@ -1,0 +1,4 @@
+945 q 3 M 35 P 315 d 6 E 30 least reserve 6 unscaled remainder 12
+1984905 q 3 M 24505 P 661635 d 5670 E 15930 least reserve 2500 unscaled remainder 8430
+272025 q 31 M 8775 P 8775 d 190 E 11470 least reserve 0 unscaled remainder 11470
+direct signed row product inclusions 354

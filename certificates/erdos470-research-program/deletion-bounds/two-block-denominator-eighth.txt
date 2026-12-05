@@ -1,0 +1,9 @@
+finite rational crossings 28235
+first reduction [('both large', 7), ('small P only', 377), ('small Q', 27851)]
+cubical crossings 46
+scale control (41, 2693) A/X (197, 101) branch both large
+scale control (113, 20981) A/X (557, 281) branch both large
+scale control (1013, 1707581) A/X (5057, 2531) branch both large
+scale control (10037, 167875517) A/X (50177, 25091) branch both large
+scale control (100613, 16871357981) A/X (503057, 251531) branch both large
+scale control (1000121, 1667067357413) A/X (5000597, 2500301) branch both large

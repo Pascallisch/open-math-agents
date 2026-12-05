@@ -1,0 +1,4 @@
+Two symbolic cubic identities and worst T=64 height comparison passed.
+Rational crossings and signs of Dp−2X: (72089, {-1: 22018, 1: 50071})
+Large prime rational (4,2) crossing and both deficient deletions independently verified.
+Exact sorted-prefix and reduced-height checks on actual odd primitive deletions: 56
