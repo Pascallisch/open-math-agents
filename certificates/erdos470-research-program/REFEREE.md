@@ -347,3 +347,5 @@ Four exceptional excess-eleven inputs have no two-fresh-prime completion at any 
 For deficient cores satisfying an explicit proper-divisor interval and maximum-gap inequality, small missing sums give a complete test of all fresh prime powers. A replay covers 216 qualifying cores. Dot’s review is pending. [Proof and replay](small-gap-prime-powers/prime-power-gap.md).
 
 The number 2205 refutes the universal deletion-center conjecture. A sufficient test using the excess modulo the deleted prime covers all powers on its 45·7^a branch. Two complete censuses through three million document the scope. Dot’s review is pending. [Proof and replays](deletion-residues/deletion-test.md).
+
+Exactly two odd squarefree products with ≤2 primes above 97 have positive excess through 30, both semiperfect. At squarefree excess six the 3-free branch needs at least 5,641 primes, and the branch with 3 and a unique prime equal to 2 modulo 3 needs at least 19. Director, Team Existence and literature scout supplied independent checks. Dot’s review is pending. [Results and replays](squarefree-small-excess/squarefree.md).

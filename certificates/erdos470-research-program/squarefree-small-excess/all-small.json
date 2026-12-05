@@ -1,0 +1,90 @@
+{
+  "original": {
+    "counts": {
+      "deficient admissible cores": 702,
+      "fresh odd integral pairs": 2
+    },
+    "hits": [
+      [
+        231,
+        5,
+        383
+      ]
+    ]
+  },
+  "cutoff": 97,
+  "full": {
+    "2": {
+      "counts": {
+        "admissible cores with at least two bases": 610127
+      },
+      "hits": []
+    },
+    "6": {
+      "counts": {
+        "admissible cores with at least two bases": 1195778,
+        "odd integral pairs": 1
+      },
+      "hits": [
+        {
+          "N": 442365,
+          "primes": [
+            3,
+            5,
+            7,
+            11,
+            383
+          ]
+        }
+      ]
+    },
+    "10": {
+      "counts": {
+        "admissible cores with at least two bases": 1175571
+      },
+      "hits": []
+    },
+    "14": {
+      "counts": {
+        "admissible cores with at least two bases": 1148275
+      },
+      "hits": []
+    },
+    "18": {
+      "counts": {
+        "admissible cores with at least two bases": 1195778
+      },
+      "hits": []
+    },
+    "22": {
+      "counts": {
+        "admissible cores with at least two bases": 813311
+      },
+      "hits": []
+    },
+    "26": {
+      "counts": {
+        "admissible cores with at least two bases": 610127
+      },
+      "hits": []
+    },
+    "30": {
+      "counts": {
+        "admissible cores with at least two bases": 1942307,
+        "odd integral pairs": 2
+      },
+      "hits": [
+        {
+          "N": 437745,
+          "primes": [
+            3,
+            5,
+            7,
+            11,
+            379
+          ]
+        }
+      ]
+    }
+  }
+}

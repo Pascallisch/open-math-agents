@@ -1,0 +1,162 @@
+{
+  "palette": [
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83,
+    89,
+    97
+  ],
+  "outside_threshold": 97,
+  "maximum_p_bound": 7257535,
+  "counts": {
+    "nodes": 3365462,
+    "gcd_rejected_nodes": 273998,
+    "eligible_kernels": 3091464,
+    "empty_kernel": 1,
+    "nondeficient": 407800,
+    "deficient": 2683664,
+    "per_target": {
+      "2": {
+        "eligible_kernels": 610152,
+        "zero": 0,
+        "one_integer": 0,
+        "one_prime": 0,
+        "two_bound_kernels": 0,
+        "two_prime_p_trials": 0,
+        "two_integer_q": 0,
+        "two_prime_q": 0
+      },
+      "6": {
+        "eligible_kernels": 1219104,
+        "zero": 0,
+        "one_integer": 2,
+        "one_prime": 1,
+        "two_bound_kernels": 15132,
+        "two_prime_p_trials": 766802,
+        "two_integer_q": 0,
+        "two_prime_q": 0
+      },
+      "10": {
+        "eligible_kernels": 1175640,
+        "zero": 0,
+        "one_integer": 0,
+        "one_prime": 0,
+        "two_bound_kernels": 186,
+        "two_prime_p_trials": 4004,
+        "two_integer_q": 0,
+        "two_prime_q": 0
+      },
+      "14": {
+        "eligible_kernels": 1148352,
+        "zero": 0,
+        "one_integer": 0,
+        "one_prime": 0,
+        "two_bound_kernels": 121,
+        "two_prime_p_trials": 4070,
+        "two_integer_q": 0,
+        "two_prime_q": 0
+      },
+      "18": {
+        "eligible_kernels": 1219104,
+        "zero": 0,
+        "one_integer": 1,
+        "one_prime": 0,
+        "two_bound_kernels": 15132,
+        "two_prime_p_trials": 766802,
+        "two_integer_q": 0,
+        "two_prime_q": 0
+      },
+      "22": {
+        "eligible_kernels": 813336,
+        "zero": 0,
+        "one_integer": 0,
+        "one_prime": 0,
+        "two_bound_kernels": 0,
+        "two_prime_p_trials": 0,
+        "two_integer_q": 0,
+        "two_prime_q": 0
+      },
+      "26": {
+        "eligible_kernels": 610152,
+        "zero": 0,
+        "one_integer": 0,
+        "one_prime": 0,
+        "two_bound_kernels": 0,
+        "two_prime_p_trials": 0,
+        "two_integer_q": 0,
+        "two_prime_q": 0
+      },
+      "30": {
+        "eligible_kernels": 2350080,
+        "zero": 0,
+        "one_integer": 1,
+        "one_prime": 1,
+        "two_bound_kernels": 65424,
+        "two_prime_p_trials": 3911197,
+        "two_integer_q": 1,
+        "two_prime_q": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "excess": 6,
+      "N": 442365,
+      "factors": [
+        3,
+        5,
+        7,
+        11,
+        383
+      ],
+      "exterior": [
+        383
+      ],
+      "representation": [
+        1,
+        5
+      ],
+      "weird": false
+    },
+    {
+      "excess": 30,
+      "N": 437745,
+      "factors": [
+        3,
+        5,
+        7,
+        11,
+        379
+      ],
+      "exterior": [
+        379
+      ],
+      "representation": [
+        3,
+        5,
+        7,
+        15
+      ],
+      "weird": false
+    }
+  ]
+}
