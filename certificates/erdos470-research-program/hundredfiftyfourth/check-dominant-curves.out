@@ -1,0 +1,9 @@
+k and CRT rows: 2464 [(55, 81)] [3809, 9185, 14561]
+k and CRT rows: 6064 [(65, 44), (65, 89)] [977, 6353, 11729]
+k and CRT rows: 8584 [(70, 7)] [5177, 10553, 15929]
+2464 good reduction: 5 empty rows: [5] 89^2 / 97^2 row counts: 44 48
+6064 good reduction: 5 empty rows: [5] 89^2 / 97^2 row counts: 44 96
+8584 good reduction: 5 empty rows: [5] 89^2 / 97^2 row counts: 44 48
+5-compatible minimum: 14632 CRT [(19, 8)] [4505, 9881, 15257]
+all CRT controls below 5-compatible minimum: [2464, 6064, 8584]
+common exponent period: 7657816320

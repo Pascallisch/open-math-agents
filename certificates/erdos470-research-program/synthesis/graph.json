@@ -3631,6 +3631,64 @@
       "open_obligation": "No uniformity in a growing mandatory index set, nor a contradiction for all actual unique-kernel or multiple-kernel inputs.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "precursor-dominant-odd-exponent-progression",
+      "status": "internally independently checked theorem and exact computation",
+      "statement_and_hypotheses": "Let V=r^a Z² be odd and coprime to 906465 with r prime, r∤Z and a≡5 mod 7657816320. If 8633V−8064σ(V)=1 then r^a<(8633/14632)Z².",
+      "attribution": "Director arithmetic, mod-5 obstruction and refined period; Team Nonexistence independent derivation and CRT audit",
+      "source": "../hundredfiftyfourth/dominant-odd-block.md",
+      "depends_on": [
+        "exact-deficit-squarefree-output-character",
+        "all-factor-cyclotomic-successor-screen"
+      ],
+      "candidate_scope_and_significance": "Excludes a dominant single odd-exponent block at unrestricted square rank and heights on an infinite exponent progression.",
+      "open_obligation": "Other progressions, multiple odd blocks, and the square-dominant lane are not covered.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "precursor-singleton-deficiency",
+      "status": "internally independently checked theorem and exact computation",
+      "statement_and_hypotheses": "For the same exact precursor with V=rZ², put D=8633Z²−8064σ(Z²). Then D≥137 and r≤(8633Z²+1)/137−1. If r>Z², 46 enumerated D values survive local tests.",
+      "attribution": "Team Nonexistence proof and code; director replay",
+      "source": "../hundredfiftyfourth/8633-singleton-deficiency.md",
+      "depends_on": [
+        "exact-deficit-squarefree-output-character"
+      ],
+      "candidate_scope_and_significance": "Finite deficiency menu even at unrestricted square rank when the singleton dominates.",
+      "open_obligation": "At least the smallest D is locally compatible. Actual divisor-sum equality remains unchecked in the general square family.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "precursor-m6-factorwise-local-control",
+      "status": "independently reproduced computation, not an exact solution",
+      "statement_and_hypotheses": "V=9473^5·41²·167892661² passes all factor-wise odd output characters and the displayed exact congruences, but 8633V−8064σ(V)≠1.",
+      "attribution": "Team Existence construction and primality certificates; director full replay",
+      "source": "../hundredfiftyfourth/m6-two-squares-control.md",
+      "depends_on": [
+        "exact-deficit-squarefree-output-character",
+        "unique-kernel-fixed-order-output-sieve"
+      ],
+      "candidate_scope_and_significance": "Proves all displayed factor-level and numerator tests are insufficient to enforce the exact equation.",
+      "open_obligation": "No precursor solution or odd weird witness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-square-core-endpoints",
+      "status": "verified progress, independent completeness audit open",
+      "statement_and_hypotheses": "Dot regenerated 4400 cells, re-derived both endpoints and replayed all 633 supplied pairs independently in 849 boxes.",
+      "attribution": "Dot independent referee; director checked the exact endpoints",
+      "source": "../hundredfiftyfourth/collaborator-review.md",
+      "depends_on": [
+        "square-eight"
+      ],
+      "candidate_scope_and_significance": "Checks strict positivity and inclusive width without losing terminal cases in the supplied list.",
+      "open_obligation": "Independently regenerate the exterior-pair list and challenge upstream support and prime bounds.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

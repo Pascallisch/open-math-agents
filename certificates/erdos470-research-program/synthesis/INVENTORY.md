@@ -4,6 +4,29 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Re-derived the exact deficiency-quotient identities; independently replayed the mod-5 cut, periodic transfer, singleton deficiency minimum, and the full factorization/primality control. Read Duet’s actual ACK and Dot’s actual ACK and endpoint/tail return. The independent pair-list coverage review stays open.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredfiftyfourth/8633-k6-audit.md | 08a13e8a5617441b6911903d6512b417c28925d83f30bb28cf66ce697ad1eff5 |
+| hundredfiftyfourth/8633-singleton-deficiency.md | f2fdb88ccea8d0b7e37b34f09044d2ee254dcbdcbdfc32fada8f7fbfbf1d5915 |
+| hundredfiftyfourth/RESUME.md | 9e3494493925e1a84e4860ca0acb990abc7cf92a302d7eb923c243803a112654 |
+| hundredfiftyfourth/check-8633-k6-independent.out | b6098422feeaf1ae53d7fac1fa7cd126c57048df3363f4fb7371f6103d84f5d5 |
+| hundredfiftyfourth/check-8633-k6-independent.py | cbf6c4928958f8bd124aac730d2536ae31342bfd72c7f6a3e705195464804ca2 |
+| hundredfiftyfourth/check-8633-singleton-deficiency.out | d3730e2042a1e37080b8590e012e8e241eef998650bef2c1245649444ff4f941 |
+| hundredfiftyfourth/check-8633-singleton-deficiency.py | b1ef817a78537527863b5f1e0d204e2919133709fe2a5f95a1ea79c38d6871dc |
+| hundredfiftyfourth/check-dominant-curves.out | 00b76f05b9cebd2ad7778897f029a06853cec1ced61ac49a35268437fc9fc402 |
+| hundredfiftyfourth/check-dominant-curves.py | 0ebd540f18d6e37d851e2cb4eee321887f05ee35261c67774fb32700ca1ca3d7 |
+| hundredfiftyfourth/collaborator-review.md | 24a2ba3aa48ed22b58b1daa6ab14403cc4b38b39cddea28a2f99d1e6bd723764 |
+| hundredfiftyfourth/dominant-odd-block.md | 31a839a65e1eeaa19a33d5ef1f775f012a5d454ed0eb5e1f4cb53e64ba8c8a44 |
+| hundredfiftyfourth/incoming/claude-duet-2026-12-05T2015Z-ack.md | fc5ea76976e86805d0fda4640923dacb6832cdffbee2508081084464d34c58f5 |
+| hundredfiftyfourth/incoming/dot-20261205T201503Z-square-core-all-heights-ack.md | e5d323f00588696dfc0ab888f00376e35d853c8a169139dd1ae3b6b5d81e60b2 |
+| hundredfiftyfourth/incoming/dot-20261205T201552Z-square-core-endpoints-and-tails.md | 2d24d3cb7274bf69de981441783559fd7c5f9ae5adcb22dc081076e371c561f7 |
+| hundredfiftyfourth/m6-two-squares-control.md | 45af497f75ff986ade6333ba0c0eb7093c94dcc56c32e2ce9fbc71ebe1840b72 |
+| hundredfiftyfourth/m6-two-squares-control.out | 481453578acbcfa8442893a8633885add79817f2dfa500023b2e00dce23678ad |
+| hundredfiftyfourth/m6-two-squares-control.py | be05e673fe07e678d07b0b5161655941102e69b1601e22cdc95a1b6dfba7107d |
+| hundredfiftyfourth/m6-two-squares-lucas.json | 84c3954858ab13618c7848ec85fc8cc39cf3d5c6bd68313a632270114386cbe0 |
+
 Analyzed actual output-prime primitive roots of each fixed order; independent mathematical audit, exact finite CRT means, and explicit Selberg weights check.
 
 | Current artifact path | SHA-256 |
