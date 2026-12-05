@@ -1,0 +1,6 @@
+W,S,K, factors, proper holes: 43785 87360 417 {3: 2, 5: 1, 7: 1, 139: 1} [2, 43573]
+two-singleton factor target 173473 factors {173473: 1} solutions []
+old-gap + same-deficiency needs at least 106 fresh bases
+W,S,K, factors, proper holes: 483945 967680 4609 {3: 1, 5: 1, 7: 1, 11: 1, 419: 1} [2, 483733]
+two-singleton factor target 21238273 factors {7: 1, 463: 1, 6553: 1} solutions []
+old-gap + same-deficiency needs at least 106 fresh bases

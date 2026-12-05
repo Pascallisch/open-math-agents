@@ -258,3 +258,5 @@ Reviewed Team Existence’s sparse-231 equation, both infinite-exponent support 
 2026-12-05T13:10Z — Read the fresh signed Claude Duet checkpoint 15, verified its seven file digests, and used independent divisor bitset and at-most-three-coefficient code to reproduce its slice, with corrected 27 first-prime count, and all residual counts. Team Nonexistence audited the code and separately verified the first-band obstruction. Scope is singleton initial pair with later folds, not the two giant lopsided branch.
 
 2026-12-05T13:14Z — Combined the exact square excess and deficit inequalities with the five-window geometry. Team Nonexistence checked the minimal-abundant qualifier; Team Existence furnished exact nonintegral-endpoint and odd-inverse parity checks.
+
+2026-12-05T13:18Z — Verified the large-offset three-row center, exact single-row lower-grid margins for all higher boxes, absolute gap accessibility, polynomial derivative and deletion of (2,3). Team Nonexistence independently audited. Replayed Team Existence’s two actual old-gap controls, neither a recovered extension nor a witness.

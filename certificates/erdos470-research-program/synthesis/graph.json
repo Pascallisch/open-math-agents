@@ -1722,6 +1722,22 @@
       "open_obligation": "Handle first exponent at least two in the remaining lopsided boxes and the actual singleton inverse.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "recovered-lopsided-five-inverses",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Under the strong recovered fringe and lopsided ratio, every minimal abundant weird two-terminal completion has exponents in (1,1),(2,1),(2,2),(3,1),(3,2). In each box its actual excess lies in the same genuine old gap (PW−210(t+1),PW), with at most one integer Q by the monotone descending inverse and an exact low-Q-coin test.",
+      "attribution": "Director derived the large-offset center, lower degree schedule, gap transfer, exponent deletion and polynomial slope bound; Team Nonexistence independently audited each. Team Existence supplied alternate old-gap controls and congruence scope.",
+      "source": "../lopsided-box-inverses/lopsided-box-inverses.md",
+      "depends_on": [
+        "recovered-lopsided-second-power",
+        "recovered-two-terminal-exponent-boxes",
+        "recovered-lopsided-singleton-inverse"
+      ],
+      "candidate_scope_and_significance": "Removes the second-prime scan in all minimal lopsided boxes for each fixed predecessor and first prime, without assuming centered intermediate P powers.",
+      "open_obligation": "Establish whether a valid recovered predecessor and first prime can pass one of the five inverse tests. General odd candidates outside this recovered shape remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

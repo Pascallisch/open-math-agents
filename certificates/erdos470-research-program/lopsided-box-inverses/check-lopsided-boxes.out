@@ -1,0 +1,2 @@
+80 exact synthetic lopsided row and top-overlap schedules
+These are integer width checks, not actual recovered predecessors or candidates.
