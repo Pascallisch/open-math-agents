@@ -843,6 +843,42 @@
         "e22"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-cofactor-rigidity",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Fix odd deficient H and 0<e<σ(H). At most one fresh odd singleton and at most one other fresh odd prime power attain excess e. Simultaneous attainment forces q∥d and e>d≥q for the repeated base q and d=2H−σ(H). At e=2 there is at most one fresh odd prime power in total.",
+      "attribution": "Director; Team Nonexistence proof audit; Team Existence and Team Nonexistence actual collision; Lean certifies the final arithmetic obstruction",
+      "source": "../fixed-cofactor-rigidity/result.md",
+      "depends_on": [
+        "repeated-interval",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "All cofactor ranks and exponents. Given H and e, one singleton division and one possible base valuation decide every completion.",
+      "open_obligation": "No bound on the deficient core H; find an exact positive completion.",
+      "combine_with": [
+        "two-witness",
+        "finite-excess-obstructions"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "omitted-block-equality",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For strictly primitive odd abundant N=Hqᵇ, any 0<e<2H with e≡σ(N) mod 2 and H dividing σ(N)−e is the exact excess.",
+      "attribution": "Director; independent Team Nonexistence scope check and countercontrols",
+      "source": "../fixed-cofactor-rigidity/omitted-prime-block-equality.md",
+      "depends_on": [
+        "primitive",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "One entire input prime-power block can be omitted from an exact-excess congruence certificate.",
+      "open_obligation": "The cofactor modulus grows with candidate size.",
+      "combine_with": [
+        "two-witness",
+        "fixed-cofactor-rigidity"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

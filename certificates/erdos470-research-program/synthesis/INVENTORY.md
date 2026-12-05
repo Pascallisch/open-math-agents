@@ -193,3 +193,8 @@ The director read the core-support proof, both all-heights square-core programs 
 - literature/fixed-core-progression-priority.md · 25511d7819d16e3520ff3b2c5b25c478e7d95ca8e561a09d165802b53760a455
 - existence/singleton-progression-controls.md · a019c513705c260343842692e9e70a75b397ee588ccd489e1e2c5111d5ad5441
 - existence/singleton_progression_controls.py · 707fe2e0a3e42bb216c64c2307370faed4d884d039ecd01c3cbfabc724d9aee1
+- hundredsecond/prime-power/result.md · 674f520d04d577157ca488cb01f4fbe0b1ef1334914d6fb25a1240c0eece8143
+- nonexistence/omitted-prime-block-equality.md · 2d959e620ecfb11872c37e18c7f960b9ac6e1c50ae4163422fd88823e29e8eba
+- nonexistence/fresh-prime-power-cofactor-rigidity.md · fa870fd08b5d9ec68105f701be05419ac0d370e980d2b402a452dd443bc4a80f
+- existence/cofactor-rigidity-collision.md · 74b3b4c08e460ed67c1b9d66c82bafb7e9156e0ae66991d2f2c3387fe7ccc73a
+- synthesis/CofactorRigidity.lean · 14829953f7aaaf0d955f03cab3abd57606bfd9b73980218cb061ee7e8946a90e
