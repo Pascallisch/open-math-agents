@@ -4,6 +4,24 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Derived the elementary output menu and quadratic valuation argument, verified their exact boundary/countercontrols, and read and replayed the received Dot support and terminal source against the pinned original rows. Dot’s own full independent pair regeneration is recorded separately from the director second run.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredsixtyfirst/RESUME.md | f28c9b9e0ca9d5b38c74cfad1a9c476882245edac383b17a04f100a6a6f7b495 |
+| hundredsixtyfirst/check-successor-menu.out | 4e3a07aaaca9329fc91ddd461c1dbd3d77528635727f057a31390334eac77f73 |
+| hundredsixtyfirst/check-successor-menu.py | 854f9987b0ce347213d8f3c351394d5e5d4d15a6b0528ba6b211becac6eb87df |
+| hundredsixtyfirst/dot-all-height-review.md | 1f2b6f8b57a7cb73629a1daddbb254a585c806e20682338708825180767c0d31 |
+| hundredsixtyfirst/dot-audit.cjs | e48d85a2d71e7215c74da121eeac1c4a993eb93f51962940431cb769c980d2d0 |
+| hundredsixtyfirst/dot-support-terminal-only.cjs | 06828043c5bdac22b8409e73ce806d07f2bff7c205a7c85e83a5b4c1bb435579 |
+| hundredsixtyfirst/dot-support-terminal-only.out | c0045a2cd55161710b93ccc281388ce340d77d4e8cbc345335da38df7eadf4c6 |
+| hundredsixtyfirst/elementary-output-count-audit.md | 189bc5a0e3679d412bdbe369e84c199eba7250d96a7010620e0cd8d0161f3376 |
+| hundredsixtyfirst/elementary-successor-menu.md | fa492914d89f9cfa0f42080efdc851230dad6e32950ae1a4817cca4b7435b81a |
+| hundredsixtyfirst/one-moving-output-parity.md | 9ccfee39771b06267813902e974c29843af8445f78e2ed3ac0316fb16f94447f |
+| hundredsixtyfirst/one-output-odd-layer-audit.md | 6614db302a6f1292e3d36ce67b3fc57949f5354f2a6d53696952de4f54ee6456 |
+| hundredsixtyfirst/one-output-odd-layer-audit.out | 9b0d99df1f66f2aaac45e7bdf8e43d27e8ff0ee0f237736913a70e57cb9e6d40 |
+| hundredsixtyfirst/one-output-odd-layer-audit.py | fcffac6028bbb339cf4613b3507c607ccf389a17c064666b24aa1a6f2fc41ad2 |
+
 Re-derived the even-index strip and fixed-support superelliptic cutoff from the primary bound, proved the distinct-order and total-valuation inequalities, and independently checked the exact ordinary even and odd label controls and singleton limitation.
 
 | Current artifact path | SHA-256 |

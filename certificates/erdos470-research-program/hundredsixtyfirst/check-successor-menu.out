@@ -1,0 +1,8 @@
+sharp composite endpoint: Phi3(3)=13; Phi9(3)=757; successor 9=3²
+square repunits and stripped-exception control: 121, 400, 98283
+p,n 3 9 fixed [13] outside [757] forced labels [9]
+p,n 3 9 fixed [] outside [13, 757] forced labels [3, 9]
+p,n 313 3 fixed [3] outside [181] forced labels [3]
+p,n 67 3 fixed [7, 31] outside [3] forced labels []
+p,n 47 5 fixed [11, 31] outside [14621] forced labels []
+p,n 23 21 fixed [7, 43, 79] outside [29, 170689, 5336717, 408030421] forced labels []

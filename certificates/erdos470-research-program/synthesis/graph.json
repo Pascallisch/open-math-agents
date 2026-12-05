@@ -3692,7 +3692,7 @@
     },
     {
       "id": "dot-square-core-endpoints",
-      "status": "verified progress, independent completeness audit open",
+      "status": "verified historical progress, superseded by complete referee replay",
       "statement_and_hypotheses": "Dot regenerated 4400 cells, re-derived both endpoints and replayed all 633 supplied pairs independently in 849 boxes.",
       "attribution": "Dot independent referee; director checked the exact endpoints",
       "source": "../hundredfiftyfourth/collaborator-review.md",
@@ -3700,7 +3700,7 @@
         "square-eight"
       ],
       "candidate_scope_and_significance": "Checks strict positivity and inclusive width without losing terminal cases in the supplied list.",
-      "open_obligation": "Independently regenerate the exterior-pair list and challenge upstream support and prime bounds.",
+      "open_obligation": "Pair regeneration subsequently completed by Dot. See dot-square-core-complete-audit.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
     },
@@ -3891,6 +3891,50 @@
       ],
       "candidate_scope_and_significance": "Controls all large input exponent shapes regardless of input rank and outside prime sizes. For a fixed square cofactor output set, exact precursor is effectively finite with odd block unrestricted.",
       "open_obligation": "No general constraint forcing fixed or low-count outside outputs. Singleton exponent 1 remains outside the smooth-output cutoff.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "elementary-output-successor-menu",
+      "status": "internally independently checked theorem and exact controls",
+      "statement_and_hypotheses": "At an odd square input block, the number of divisors of its successor n above L is at most t, with L the largest possible fixed-output odd order and t outside output primes. If n>L^(t+1) then Ω(n)≤t, independently of input prime size.",
+      "attribution": "Director elementary menu and union-order refinement; Team Nonexistence independent proof and t=2 refinement",
+      "source": "../hundredsixtyfirst/elementary-successor-menu.md",
+      "depends_on": [
+        "joint-odd-cyclotomic-output-budget"
+      ],
+      "candidate_scope_and_significance": "One exceptional output forces primality of all successors above L², with a verified sharp boundary control.",
+      "open_obligation": "Number of outside output primes is not bounded in general.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "one-moving-prime-quadratic-valuation-cost",
+      "status": "internally independently checked theorem and exact controls",
+      "statement_and_hypotheses": "For an odd square with one outside output prime ℓ and long prime successors, the full output layer is ℓ to an odd power. If m_n counts long blocks with a fixed successor n, sum m_n²≤v_ℓ(σ(U)).",
+      "attribution": "Director grouping and valuation cost; literature scout Ljunggren source; Team Existence independent proof and exception control",
+      "source": "../hundredsixtyfirst/one-moving-output-parity.md",
+      "depends_on": [
+        "elementary-output-successor-menu"
+      ],
+      "candidate_scope_and_significance": "Replaces the linear input count by a quadratic valuation cost in each successor class.",
+      "open_obligation": "Multiple moving outputs, short labels, and why the one-moving restriction should hold remain unknown.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-square-core-complete-audit",
+      "status": "independent external referee replay",
+      "statement_and_hypotheses": "Dot regenerated the square 31-smooth core with precisely two primes above 31 support, the 633 exterior row set and all 849 tails with no solution, conditional on the established exterior-count, prime and excess cutoffs.",
+      "attribution": "Dot independently regenerated the complete all-height stage; director matched source, support and tail output",
+      "source": "../hundredsixtyfirst/dot-all-height-review.md",
+      "depends_on": [
+        "square-eight",
+        "two-square-closed",
+        "dot-square-core-endpoints"
+      ],
+      "candidate_scope_and_significance": "Completes the formerly outstanding omitted-pair check by Dot.",
+      "open_obligation": "Upstream cutoffs were not newly reproduced by Dot. Nonsquare cores and three exterior primes remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
     }

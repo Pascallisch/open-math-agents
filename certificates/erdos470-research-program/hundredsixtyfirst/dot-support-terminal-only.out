@@ -1,0 +1,31 @@
+[
+  {
+    E: 6,
+    nodes: 1226,
+    covered: 8,
+    outside: [],
+    reasons: { hi: 380, low: 708, add: 14, gcd: 15 }
+  },
+  {
+    E: 10,
+    nodes: 1034,
+    covered: 0,
+    outside: [],
+    reasons: { hi: 335, low: 646, add: 47, gcd: 1 }
+  },
+  {
+    E: 18,
+    nodes: 1140,
+    covered: 8,
+    outside: [],
+    reasons: { hi: 347, low: 677, add: 38, gcd: 12 }
+  }
+]
+{
+  tested: 849,
+  nonabundant: 108,
+  tooMuch: 633,
+  splits: 108,
+  leaves: 0,
+  solutions: []
+}

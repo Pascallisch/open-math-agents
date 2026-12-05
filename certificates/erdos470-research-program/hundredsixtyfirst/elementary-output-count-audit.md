@@ -1,0 +1,7 @@
+# Elementary output-count restriction
+
+Fix a finite set E of possible output primes, let L=max(2,max(E)−1), and suppose σ(U) has at most t distinct prime factors outside E. For every odd prime-power input p^e||U with odd n=e+1>1, at most t divisors d|n have d>L. Indeed Zsigmondy supplies for every odd d>1 a primitive output prime ℓ of p^d−1; it divides Φ_d(p)|σ(U) and satisfies d|ℓ−1, so d>L forces ℓ∉E. Distinct labels have distinct orders for the same input p, hence distinct primes. When E is empty take L=2. As in the effective version, the same output may be reused across *different* bases, so this is per-base.
+
+If n>L^(t+1), then Ω(n)≤t. Otherwise write its K≥t+1 prime factors in nondecreasing order. The product of the largest K−t is at least n^((K−t)/K)≥n^(1/(t+1))>L; multiplying it successively by the remaining t prime factors produces t+1 distinct divisors of n above L, a contradiction.
+
+Factor n=ab with a L-smooth and b L-rough. Every divisor of a times a nonunit divisor of b exceeds L, so τ(a)(τ(b)−1)≤t. For all n, a≤L^(t+1): this is immediate when n≤L^(t+1), while in the larger case Ω(n)≤t gives the sharper a≤L^t. In that larger case b>1. For t=1 every n>L² is a prime >L. For t=2 every n>L³ has one of the forms q, q² or pq, with q>L and prime p≤L; two distinct >L prime factors are forbidden by the divisor count. No effective superelliptic height bound or input-prime cutoff is used, and no uniform conclusion over different input bases is asserted.
