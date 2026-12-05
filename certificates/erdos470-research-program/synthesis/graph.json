@@ -966,6 +966,41 @@
         "repair"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "reciprocal-mass-shell",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For deficient odd unitary prefix T let ρ=(2T−σ(T))/(2T). If adding primes at least p≥10 gives abundance and pρ⁴≥700⁴, a dyadic interval [Y,2Y) contains ≥100Y^(3/4) fresh prime bases. Their complete blocks M give a proper-divisor interval [5Y³, σ(B)s(M)−5Y³] after including the qualifying cofactor blocks B.",
+      "attribution": "Team Nonexistence proposed reciprocal-mass extraction and audited the fold; director removed any bound on the number of shells or greatest prime. Earlier dense-shell work is credited in the source.",
+      "source": "../window-escape-tail/complement.md",
+      "depends_on": [
+        "propagated-window-tail",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Covers the true excess if it lies in the interval, at arbitrary rank and across unbounded prime ranges.",
+      "open_obligation": "The low and high excess alternatives remain; strict primitivity removes the high alternative on a full fold.",
+      "combine_with": [
+        "relative",
+        "ordered-fringes"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sparse-231-witness",
+      "status": "internally independently checked conditional witness criterion",
+      "statement_and_hypotheses": "For odd t coprime to 1155, 64σ(t)−77t=1 gives an odd weird 231t. It requires t≡1 mod 3, t≡59 mod 64 and at least four distinct prime bases in t at all exponents. For t=r x² with r a fresh prime, r≡43,67 or 91 mod 120 and x has a prime p≡1 mod 3 of exponent e≡1 mod 3.",
+      "attribution": "Team Existence constructed the target and gave congruence-based exclusions; director supplied the mod-three restriction, independent monotone proof and character condition.",
+      "source": "../window-escape-tail/complement.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Exhibits a low divisor-sum hole left by the inherited gcd test. Actual equality suffices with arbitrarily many distinct primes.",
+      "open_obligation": "Find actual equality or an arithmetic obstruction valid across all supports.",
+      "combine_with": [
+        "propagated-window-tail",
+        "reciprocal-mass-shell"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

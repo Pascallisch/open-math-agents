@@ -58,3 +58,5 @@ The repeated constructive failures support a precise research question: which lo
 ## Recovered intervals and rough tails
 
 A verified window can exclude every admissible extension up to the first abundance, regardless of rank or prime exponents. If it fails, the remaining primes must collectively supply enough abundancy. For the unitary seed 906465 there must be at least 53 fresh primes at least 393401. Arbitrarily large fresh primes can permanently miss a residue in their first block, so unrestricted one-step recovery fails. The next obligation concerns the actual excess after a failed prefix. [Proof and source credit](../window-escape-tail/result.md)
+
+The common next question is whether the actual excess can land outside the intervals forced by the tail. For a sufficiently large first prime compared with the relative deficiency, a dense dyadic prime interval is compulsory even when the later primes have no upper bound. Team Existence’s 231 construction gives a specific low hole where exact equality would resolve existence. The multiplicative equality remains open. [Combined arguments](../window-escape-tail/complement.md)
