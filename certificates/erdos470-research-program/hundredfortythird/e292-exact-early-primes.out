@@ -1,0 +1,6 @@
+101 early [281] total fresh after p ≥ 40 above E ≥ 39 last 541 without early (41, 557) core-only odd base ≤E [101] forced odd base: total ≥ 41 above E ≥ 40
+103 early [281] total fresh after p ≥ 40 above E ≥ 39 last 541 without early (41, 557) core-only odd base ≤E [] forced odd base: total ≥ 41 above E ≥ 40
+107 early [281] total fresh after p ≥ 41 above E ≥ 40 last 547 without early (42, 563) core-only odd base ≤E [] forced odd base: total ≥ 41 above E ≥ 40
+109 early [181, 281] total fresh after p ≥ 39 above E ≥ 37 last 521 without early (42, 563) core-only odd base ≤E [] forced odd base: total ≥ 39 above E ≥ 37
+113 early [181, 281] total fresh after p ≥ 39 above E ≥ 37 last 521 without early (42, 563) core-only odd base ≤E [113] forced odd base: total ≥ 40 above E ≥ 38
+first passing core-output tests 373 first also passing every self-output test 1117

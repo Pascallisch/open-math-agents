@@ -8,6 +8,22 @@ December 5 whole-cap, exact seed and rough-45 tranche. Director personally revie
 
 | Current artifact path | SHA-256 |
 |---|---|
+| hundredfortythird/arbitrary-tail-lowband-audit.md | 29a6b7638269e218b8fe0a08eaf349d50ac27b2a425e8b5e31ac9609380b5d7c |
+| hundredfortythird/check-late-tail-control.out | 61c31397ceca160cd27b9db358dc05bb24dc8ce09187afcf81f7eb87f80eee1d |
+| hundredfortythird/check-late-tail-control.py | 0ffa987d852d8a5a0b46020b805884273cd8c9a1e872940a9d1ebf1d7f206b9a |
+| hundredfortythird/check-lowband-classification.out | aa5d759bf9c00b0e34d1e88c108789e88635318988b1ba52f814f4c1a53c45fc |
+| hundredfortythird/check-lowband-classification.py | ce206e9986cc23280b17470461b61dcd8b4248fcd9b2a1076dfcef2f310d61ca |
+| hundredfortythird/duet-reflected-pivot.md | 7f453b8fd6b74bb4d6ca5a8d22662daf57fc696d560e09af35bf5b9695f48ead |
+| hundredfortythird/duet-reflected-pivot.py | 9f5f902e9d5c0fa1fe0b8a80201eaf059fed91c91a0a78b8b96128777b365f12 |
+| hundredfortythird/e292-exact-early-primes.out | 1d152377fb0849bb7aea41dabe72bf79de73652f068166298974570dece086df |
+| hundredfortythird/e292-exact-early-primes.py | a8583595790e6f896d2dad3e525486c8fbb1d86f3696da442bb7088f90eef1f9 |
+| hundredfortythird/e292-mixed-early-late.md | 315cfc346d598b282035bd5ccb19a5ee0d3f4bbb1aaf2944cd7c403e8d7db923 |
+| hundredfortythird/late-tail-interval.md | 8c475f66a1357f6651b8867df9068b4cb2f3e650b355be26b6f6bbb6827a988b |
+| hundredfortythird/lowband-classification.md | 3d715c2dc02eb42324158ccab6819209f3722692942dde8faa14fc9cc8a2c3b1 |
+| hundredfortythird/lowband-converse.md | 8a4c265d6d7d9964a0bfca9256906bb88191f146b444f090bba8c82873056721 |
+| hundredfortythird/reflected-292-early-audit.md | ada287b9af06c34489585b8e5e27d47eb27766ba07a033e601fe664efeb61ec1 |
+| hundredfortythird/reflected-292-early-audit.out | 7650b0dd46c118c3b55ba5164be3d93f22fd4af979044a5894efaa35e548aa37 |
+| hundredfortythird/reflected-292-early-audit.py | 1d5bcaac407bf5937ea98bd67d3f4511d59107d4e92a5d59630d747621201ea5 |
 | hundredfortysecond/OPEN-WORK.md | 6bef50e20ba5405579e3fa354b5a7ccad9584fc17c8b07190dd19299ab99674f |
 | hundredfortysecond/duet-1814-return.md | 7d3f3dee7a6490b022b1681045eef1c655f40dd3a9b51ff01dfa3a5bfdac74b1 |
 | hundredfortysecond/duet-pivot-source.md | 2ee4999f8bb5cde6fd971c3676ffb8d68f3ebaec88b5a6471a7a0b152f9f6193 |

@@ -1,0 +1,12 @@
+p 101 early [281] first saturated crossing late 39 total further 40 last late 541
+p 103 early [281] first saturated crossing late 39 total further 40 last late 541
+p 107 early [281] first saturated crossing late 40 total further 41 last late 547
+p 109 early [181, 281] first saturated crossing late 37 total further 39 last late 521
+p 113 early [181, 281] first saturated crossing late 37 total further 39 last late 521
+eligible early/pivot bases: [101, 113] first eligible late prime: 373
+first odd base after self-output screen: 1117 r+1 factors: {2: 1, 13: 1, 43: 1}
+p 101 mandatory-odd relaxed crossing late 40 total further 41
+p 103 mandatory-odd relaxed crossing late 40 total further 41
+p 107 mandatory-odd relaxed crossing late 40 total further 41
+p 109 mandatory-odd relaxed crossing late 37 total further 39
+p 113 mandatory-odd relaxed crossing late 38 total further 40

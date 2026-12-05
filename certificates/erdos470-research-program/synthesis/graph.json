@@ -3132,6 +3132,96 @@
       "open_obligation": "Does not force small-order reciprocal mass.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-lowband-oriented-converse",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For an odd deficient unitary core, first fresh p≤L and F≤n<3p, after orienting by full two-row reflection, every missing n is Duet’s first-row alignment or an overlap of the old central gaps. No separation condition. Gap overlap only if s+1<2p and p≤g−2.",
+      "attribution": "Director obtained the exact orientation and bounds; Team Nonexistence independently checked the proof and reduced boundary. Duet supplied the original sufficient criterion.",
+      "source": "../hundredfortythird/lowband-classification.md",
+      "depends_on": [
+        "first-row-exact-band-all-powers",
+        "duet20-first-row-gap"
+      ],
+      "candidate_scope_and_significance": "Completes low-band converse at arbitrary pivot exponent, with real overlap controls.",
+      "open_obligation": "Does not cover full-center targets ≥3p or initial p>L.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-lowband-arbitrary-tail",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "At first fresh p≤L and F≤n<3p, a missing first-pivot target survives an arbitrary fresh tail iff each later q≤n equals n−h for an old low hole h. In particular second q>n−F≥p+L, and exact unitary E lies in the core-only gcd-filtered gap/shifted-hole list.",
+      "attribution": "Director; Team Nonexistence independently audited the exact tail condition.",
+      "source": "../hundredfortythird/lowband-classification.md",
+      "depends_on": [
+        "first-lowband-oriented-converse",
+        "low-excess-unit-seam"
+      ],
+      "candidate_scope_and_significance": "Makes low-band survival an exact finite prime residue-and-hole check even at unbounded rank and exponents.",
+      "open_obligation": "Force target in the proved band or cover the high and low remaining seams.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "late-tail-interval-exact",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "With old full divisor sums containing [F,U], n≥2F and least remaining q≥n−U, absence in any fresh tail is exactly absence of n and of each n−q in old sums. A greedy stop after captured whole prime powers gives the q bound if n≤2U−F+1.",
+      "attribution": "Director derived; literature scout independently checked proof and opposite-tail actual control at C=227175.",
+      "source": "../hundredfortythird/late-tail-interval.md",
+      "depends_on": [
+        "first-lowband-arbitrary-tail",
+        "paired-offset-far-tail"
+      ],
+      "candidate_scope_and_significance": "Collapses arbitrary residual tail to one-prime tests beyond the original 3p interval under a checkable old interval.",
+      "open_obligation": "General initial interval and targets above twice the surviving width remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "reflected-e292-five",
+      "status": "independently checked computation",
+      "statement_and_hypotheses": "On 36 separated deficient cores, reflected first-row scan gives five genuinely new even E292 shapes M225, pivots 101,103,107,109,113; four odd certificates are excluded by the mandatory square-output character.",
+      "attribution": "Team Existence originated the reflected scan and full proofs. Director reviewed the overlap and used its concrete shapes.",
+      "source": "../hundredfortythird/duet-reflected-pivot.md",
+      "depends_on": [
+        "duet20-first-row-gap",
+        "first-row-exact-band-all-powers"
+      ],
+      "candidate_scope_and_significance": "Identifies actual new conserved holes as constructive seeds, not exact witnesses.",
+      "open_obligation": "Find exact E in the even cases or exclude them globally.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "moving-odd-block-fixed-real-character",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "At fixed positive E divisible by 4, the unique odd-exponent base r has every odd output l|r+1 outside 2E split for the real character of 2E. For nonsquare 2E the possible r have count O_E(X/log^(3/2) X) and convergent reciprocals.",
+      "attribution": "Director specializes the prior order-two theorem and fixed-order sieve; literature scout independently checked scope and prior specialized quantitative precedent.",
+      "source": "../hundredfortythird/e292-mixed-early-late.md",
+      "depends_on": [
+        "fixed-odd-excess-growing-tail-mass",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Controls the moving odd input without fixing its own squarefree kernel field in advance.",
+      "open_obligation": "No direct bound on the other even-exponent inputs, or nontrivial character when 2E is square.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e292-exact-early-mask",
+      "status": "independently reproduced computation",
+      "statement_and_hypotheses": "In five reflected E292 shapes, only 281 or 181 and 281 are permitted later bases at most E. The unique odd base is at least 1117; exact relaxed further-rank minima are 41,41,41,39,40 respectively.",
+      "attribution": "Director and independent Team Existence bitset, character and saturation arithmetic.",
+      "source": "../hundredfortythird/e292-mixed-early-late.md",
+      "depends_on": [
+        "reflected-e292-five",
+        "moving-odd-block-fixed-real-character"
+      ],
+      "candidate_scope_and_significance": "Refines candidate masks without assuming all later primes exceed the target.",
+      "open_obligation": "No exact excess equality or contradiction across unlimited later primes.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
