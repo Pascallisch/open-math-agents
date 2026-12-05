@@ -2024,6 +2024,50 @@
       "open_obligation": "First obtain any actual solution to the exact 906465 precursor equation.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "lattice-high-seams-closed",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "In the normalized-deficiency-two lattice-complete branch with m≥9 and fresh singletons m<p<q, all abundant completions with normalized excess e≥q are semiperfect. The second high seam contradicts a tight prime divisibility condition; the first is filled with a 2Gq subset-sum packet in the independent q-row. There is no small-divisor assumption on m.",
+      "attribution": "Director derived both seam eliminations and replaced the intermediate small-divisor condition by a lattice packet. Team Nonexistence independently audited each endpoint.",
+      "source": "../hundredtwentysixth/lattice-seam-repair.md",
+      "depends_on": [
+        "lattice-two-singleton-seams"
+      ],
+      "candidate_scope_and_significance": "Removes all high-excess failures from the two-singleton lattice branch, retaining only the low e<q residue class.",
+      "open_obligation": "Handle all remaining low residue cases and repeated final exponents.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "lattice-isolated-hole-low-repair",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For G=3 in the remaining low e<q branch, no pair of holes within distance two and the single proper-sum hit p−3 suffice to represent E. The hole-spacing invariant persists through the specified 3-lattice folds. A radius-7 center is an alternative sufficient condition.",
+      "attribution": "Director developed the two opposite residue adjustments and translate-spacing invariant; Team Nonexistence independently checked both.",
+      "source": "../hundredtwentysixth/lattice-seam-repair.md",
+      "depends_on": [
+        "lattice-high-seams-closed",
+        "excess-lattice-completeness-fold"
+      ],
+      "candidate_scope_and_significance": "Replaces a whole ordinary center by one exact subset-sum target in this proof route.",
+      "open_obligation": "Show that p−3 is always available in broader d=2 lattice families, or find a different local repair.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "certified-3-lattice-two-singleton-closure",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Starting from W=5·3^a, t=3^a, suppose the first nontrivial row multiplier Q satisfies 2Q≤t+1 and later certified 3-lattice folds use the stated local inequalities. Such descendants admit no weird abundant completion by two fresh odd singleton primes.",
+      "attribution": "Director combined the stable ordinary center, lattice folding, hole-spacing and high repairs. Team Nonexistence independently verified the certified class.",
+      "source": "../hundredtwentysixth/lattice-seam-repair.md",
+      "depends_on": [
+        "lattice-isolated-hole-low-repair",
+        "lattice-two-base-first-failure"
+      ],
+      "candidate_scope_and_significance": "Rules out an infinite multi-rank class of two-singleton completions without a fresh center assumption at the last prefix.",
+      "open_obligation": "Remove the first-multiplier condition, and extend from two singletons to arbitrary terminal prime powers.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,0 +1,9 @@
+formal high seam 57 79 97 4498 repaired by q-row packet 2q; residual 4304
+formal high seam 343 397 1237 136162 repaired by q-row packet 2q; residual 133688
+formal high seam 357 521 563 185874 repaired by q-row packet 2q; residual 184748
+formal high seam 2053 2927 3433 6008762 repaired by q-row packet 2q; residual 6001896
+the last formal control has no small divisor of m
+actual folded controls: all six preserve 3-lattice completeness and spacing
+three actual controls preserve the required fixed ordinary center
+actual low repair 107 3691 954 = 107 * 7 + 205
+actual low repair 127 571 1074 = 127 * 7 + 185

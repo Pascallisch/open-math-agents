@@ -4,6 +4,14 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+December 5 high- and low-seam tranche. Director and Team Nonexistence checked the endpoint algebra, independent row repair, exact target identities and ordinary-center propagation. Director replayed actual and formal controls; the latter are not realized precursors.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredtwentysixth/lattice-seam-repair.md | e38a7cd055ddd04b4c78cb35115ffc8c171265548933e7178ea87c1cfd89df9e |
+| hundredtwentysixth/independent-audit.md | b055a57191507a37382bd16f2b279408c195f9a0e02c39880353ddc2f2eef16e |
+| hundredtwentysixth/replay.py | 66e3080ae4bbfa30605c25d179589bf45174af75ec08b3a527a76bd171fcd922 |
+
 December 5 lattice transfer tranche. Director reviewed the independent fold and seam audit and the latest signed external acknowledgment; no planned computation is counted as a research result. The exact replay covered formal seam cells and verified explicit certificates for the only two surviving low cases in the M=315 control.
 
 | Current artifact path | SHA-256 |
