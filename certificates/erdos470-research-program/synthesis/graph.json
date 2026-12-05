@@ -1453,6 +1453,50 @@
       "open_obligation": "Exact seed deficiency 210 in nonsquare classes and arbitrary original families remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "recovered-low-band-bridge",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a recovered deficient W with center of length L and fringe holes pairwise distance at least three including 2, three fresh primes q<S<R close the complete low band if W−L≤S−q≤R−q≤L/3, R≤2W and q≤W+L. In the recovered 906465 family every first late escape with at most 106 remaining prime bases is semiperfect at arbitrary exponents.",
+      "attribution": "Director derived the three-prime bridge; Team Nonexistence and literature scout independently checked it; Team Existence supplied the exact primary-gap obstruction and a related wheel method.",
+      "source": "../recovered-low-band-chain/low-band-chain.md",
+      "depends_on": [
+        "rank106-giant-terminal-exit",
+        "repeated-pair-and-105-prime-shell"
+      ],
+      "candidate_scope_and_significance": "Closes the actual excess band left by the rank-106 terminal theorem. The bridge itself does not depend on rank.",
+      "open_obligation": "Extend coverage when the close-prime shelves are absent, and handle ranks with an isolated giant terminal.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "recovered-rank107-near-perfect-prefix",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For exactly 107 remaining primes at a first late escape in the same recovered family, a hypothetical odd weird number requires p106<W²/20 and final P>W^104. The predecessor M obtained by removing the P power must satisfy 0<1−σ(M)/(2M)<1/P<W^−104.",
+      "attribution": "Director combined low-band bridge, pair folding and integer inverse separation; Team Nonexistence checked the geometric and inverse endpoints. The final deficit inequality follows from saturation.",
+      "source": "../recovered-low-band-chain/low-band-chain.md",
+      "depends_on": [
+        "recovered-low-band-bridge",
+        "seed-906465-squareclass-rank"
+      ],
+      "candidate_scope_and_significance": "Separates a nearly perfect predecessor from an isolated huge last prime, rather than leaving all rank-107 tails open.",
+      "open_obligation": "Exclude or construct the near-perfect predecessor in the unbounded multiplier problem.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "folded-prefix-exact-output",
+      "status": "internally independently checked restrictions",
+      "statement_and_hypotheses": "For V>1 with all prime bases at least 393401 and 8633V−8064σ(V)=1, gcd(V,σ(V))=1, both specified output signs modulo 89 and 97 are negative, and V has at least 26823 distinct prime factors.",
+      "attribution": "Team Nonexistence derived the constraints; director repeated the exact integer and character checks.",
+      "source": "../recovered-low-band-chain/folded-prefix-exact-output.md",
+      "depends_on": [
+        "seed-906465-squareclass-rank"
+      ],
+      "candidate_scope_and_significance": "Constrains the already-folded part of a recovered D=210 escape, separately from the remaining tail.",
+      "open_obligation": "Exact solvability of the folded-cofactor equation. Finite-modulus sign tests alone cannot force separate suppliers.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

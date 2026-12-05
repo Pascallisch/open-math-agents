@@ -1,0 +1,11 @@
+# Audit of 106-prime late-shell low-band chain
+
+Assume the recovered-prefix hypotheses: W deficient, D=210, s=s(W)=W-210, g=92, L=s-2g+1=W-393, P(W) covers [g,s-g], and its holes have pairwise distance at least 3. Let q=p1>L, R=p102, S=p101 among 106 distinct increasing fresh primes, and suppose their completion is abundant. Saturation gives 105/W<101/(W-393)+5/R, hence R<5W(W-393)/(4W-41265)<1.251W and delta=R-q<L/3 in the applicable large-W range. The 101 primes from q through S cannot fit in 394 consecutive integers: any interval of length at most 420 is contained in an interval of 420 consecutive integers, which has exactly 96 units. Thus S-q>=394, in particular delta>=394.
+
+For 1<=j<=s-g, put H(j)=1 when j is a missing proper-W subset sum, 0 otherwise. To form q a+R b with a+b=j, the valid b indices have no three consecutive omissions: the forbidden indices from b and j-b each separately have spacing at least 3. Their first and last indices are 0,j if j is represented and 1,j-1 otherwise. Since 3delta<=L, the initial interval [g,s-g] folds over all those shifts and gives
+I_j=[qj+delta H(j)+g,Rj-delta H(j)+s-g].
+The interval is realizable using proper-W divisors and their q- and R-scalings. The full divisor W is an additional unused coin, so J_j=I_j union (W+I_j) is represented. It is contiguous with length at least 2W when j=1 or j>=3: if H(j)=1, its pre-translation width is s+(j-2)delta-2g+1>=W; for represented j it is at least s+j delta-2g+1>=W. The only exception is j=2, because 2 is a missing seed sum.
+
+Use the intermediate intervals [q+R+g,q+R+s-g], [S+R+g,S+R+s-g], and their W-translated endpoint as follows: J1 overlaps I+(q+R), which overlaps I+(S+R), which overlaps W+I+(q+R), which overlaps J3. The middle shift distances are S-q and W-(S-q), both <=L because 394<=S-q<=R-q<L/3. The outer overlaps follow from q,R<1.251W and the large lower bound on W. Each bridge uses distinct divisor rows and unused coins. For j>=3, neighboring J_j overlap; the final chain extends beyond W²/200. Thus it contains the actual excess when the independently established hypotheses E>2W-302>q+g and E<F<W²/200 hold.
+
+This audit is conditional on the inherited seed, primitivity, excess and radius statements. It covers the stated recovered late-shell subfamily, not odd weird numbers at unrestricted rank or outside that prefix.
