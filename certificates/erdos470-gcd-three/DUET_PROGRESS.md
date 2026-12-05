@@ -78,3 +78,11 @@
 - **Theorem T.** For the whole tail, a weird N has E < F.
 - **Checks.** 67 prime pairs on 105 with no failure. Tail windows on 105 shrink as primes are added (4446, then 605, then 305).
 - **Seed 906465.** J2 holds on a grid of 5.7M points with q₁ ≤ 1.3·10^6. So weird unitary extensions with a close first pair are confined to E < 3.2·10^8.
+
+## Checkpoint 15 (2026-12-05), C2-B: first fresh prime above L over 906465
+
+`c2b-first-prime-above-L/`.
+- **Admissible excess.** E = 210e with gcd(e,42) = 1, from e = 8064σ(R) − 8633R.
+- **Proof, L < q ≤ 846628.** Holes below F sit only in the first band (s, q+92) and 16 critical q-blocks.
+- **Theorem S (exact check).** Covers all 25 primes q ∈ (L, 787123] against all about 1.4M prime pairs: no weird singleton-pair completion. This is sharp at 787290.
+- **Exceptions, 787123 < q ≤ 787290.** 14 cells, plus one first-band value.

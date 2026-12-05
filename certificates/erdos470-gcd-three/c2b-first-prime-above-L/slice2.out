@@ -1,0 +1,53 @@
+786803 Fmax 221877526 q-row holes ≡0 mod 210: [] r tested 56345 uncovered (r,v) 0
+786823 Fmax 229749556 q-row holes ≡0 mod 210: [] r tested 56346 uncovered (r,v) 0
+786829 Fmax 232111243 q-row holes ≡0 mod 210: [] r tested 56345 uncovered (r,v) 0
+786833 Fmax 233685721 q-row holes ≡0 mod 210: [] r tested 56344 uncovered (r,v) 0
+786859 Fmax 243920218 q-row holes ≡0 mod 210: [] r tested 56345 uncovered (r,v) 0
+786881 Fmax 252580705 q-row holes ≡0 mod 210: [] r tested 56346 uncovered (r,v) 0
+786887 Fmax 254942740 q-row holes ≡0 mod 210: [] r tested 56346 uncovered (r,v) 0
+786889 Fmax 255730093 q-row holes ≡0 mod 210: [] r tested 56345 uncovered (r,v) 0
+786901 Fmax 260454295 q-row holes ≡0 mod 210: [] r tested 56344 uncovered (r,v) 0
+786931 Fmax 272265430 q-row holes ≡0 mod 210: [] r tested 56347 uncovered (r,v) 0
+786937 Fmax 274627765 q-row holes ≡0 mod 210: [] r tested 56347 uncovered (r,v) 0
+786941 Fmax 276202675 q-row holes ≡0 mod 210: [] r tested 56346 uncovered (r,v) 0
+786949 Fmax 279352543 q-row holes ≡0 mod 210: [] r tested 56345 uncovered (r,v) 0
+786959 Fmax 283289968 q-row holes ≡0 mod 210: [] r tested 56344 uncovered (r,v) 0
+786971 Fmax 288015010 q-row holes ≡0 mod 210: [] r tested 56344 uncovered (r,v) 0
+786979 Fmax 291165118 q-row holes ≡0 mod 210: [] r tested 56344 uncovered (r,v) 0
+786983 Fmax 292740196 q-row holes ≡0 mod 210: [] r tested 56343 uncovered (r,v) 0
+787021 Fmax 307704235 q-row holes ≡0 mod 210: [55210890, 71738310] r tested 56345 uncovered (r,v) 0
+787043 Fmax 316368286 q-row holes ≡0 mod 210: [12592650, 14953890, 69379170] r tested 56346 uncovered (r,v) 0
+787051 Fmax 319518970 q-row holes ≡0 mod 210: [] r tested 56346 uncovered (r,v) 0
+787057 Fmax 321882025 q-row holes ≡0 mod 210: [67019190] r tested 56345 uncovered (r,v) 0
+787067 Fmax 325820530 q-row holes ≡0 mod 210: [59029950] r tested 56344 uncovered (r,v) 0
+787069 Fmax 326608243 q-row holes ≡0 mod 210: [68474910, 70836150, 73197390] r tested 56343 uncovered (r,v) 0
+787079 Fmax 330546868 q-row holes ≡0 mod 210: [] r tested 56342 uncovered (r,v) 0
+787091 Fmax 335273350 q-row holes ≡0 mod 210: [11138610, 13499850, 69383370, 71744610] r tested 56342 uncovered (r,v) 0
+787099 Fmax 338424418 q-row holes ≡0 mod 210: [] r tested 56341 uncovered (r,v) 0
+787123 Fmax 347878006 q-row holes ≡0 mod 210: [12593910, 57579270, 73202430] r tested 56342 uncovered (r,v) 0
+  survivor v 3148530 for 22 r; e.g. [1454927, 1454939, 1454941]
+787139 Fmax 354180718 q-row holes ≡0 mod 210: [3148530, 70842450, 73203690] r tested 56344 uncovered (r,v) 22
+  survivor v 3148530 for 24 r; e.g. [1454821, 1454839, 1454927]
+787153 Fmax 359695801 q-row holes ≡0 mod 210: [3148530, 11139450, 56675010, 67027170] r tested 56346 uncovered (r,v) 24
+  survivor v 3148530 for 25 r; e.g. [1454891, 1454897, 1454899]
+787181 Fmax 370726555 q-row holes ≡0 mod 210: [3148530, 12594750, 14956410, 55221810, 57583470, 68484570, 70846230] r tested 56348 uncovered (r,v) 25
+  survivor v 1693650 for 17 r; e.g. [906461, 906473, 906481]
+787187 Fmax 373090390 q-row holes ≡0 mod 210: [1693650, 11139870, 14956410, 55222230, 71753010, 73208310] r tested 56347 uncovered (r,v) 17
+  survivor v 1693650 for 17 r; e.g. [906461, 906473, 906481]
+787207 Fmax 380970100 q-row holes ≡0 mod 210: [1693650, 12595170, 67031790, 69393450] r tested 56347 uncovered (r,v) 17
+  survivor v 787290 for 56344 r; e.g. [787309, 787331, 787333]
+  survivor v 1693650 for 18 r; e.g. [906431, 906461, 906473]
+787217 Fmax 384910105 q-row holes ≡0 mod 210: [787290, 1693650, 55224330, 57585990, 71755950] r tested 56348 uncovered (r,v) 56362
+  survivor v 1693650 for 20 r; e.g. [906421, 906427, 906431]
+  survivor v 3148950 for 23 r; e.g. [1455151, 1455253, 1455257]
+787243 Fmax 395154586 q-row holes ≡0 mod 210: [1693650, 3148950, 13502370, 55226010, 56681310, 67034730, 68490030] r tested 56349 uncovered (r,v) 43
+  survivor v 1693650 for 22 r; e.g. [906391, 906403, 906421]
+  survivor v 3148950 for 25 r; e.g. [1455151, 1455227, 1455241]
+787261 Fmax 402247315 q-row holes ≡0 mod 210: [1693650, 3148950, 11140710, 12596010, 13502370, 55227270, 56682570, 69398070, 70853370, 71759730, 73215030] r tested 56349 uncovered (r,v) 47
+  survivor v 1693650 for 25 r; e.g. [906371, 906377, 906383]
+  survivor v 3148950 for 25 r; e.g. [1455211, 1455227, 1455241]
+787277 Fmax 408552235 q-row holes ≡0 mod 210: [1693650, 3148950, 55228530, 56683830, 69399330, 70854630] r tested 56350 uncovered (r,v) 50
+  survivor v 1693650 for 25 r; e.g. [906371, 906377, 906383]
+  survivor v 3148950 for 28 r; e.g. [1455197, 1455199, 1455203]
+787289 Fmax 413281093 q-row holes ≡0 mod 210: [1693650, 3148950, 57591030, 67038510, 69400590, 70855890, 71762250] r tested 56350 uncovered (r,v) 53
+SOME SURVIVE
