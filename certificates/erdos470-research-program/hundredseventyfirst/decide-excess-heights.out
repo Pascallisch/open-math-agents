@@ -1,0 +1,8 @@
+H,q 14 5 prefix ['not abundant', 'weird'] period ['semi']
+H,q 10 7 prefix ['not abundant', 'weird'] period ['semi']
+H,q 1 3 prefix ['not abundant'] period ['not abundant']
+H,q 105 11 prefix ['not abundant', 'not abundant'] period ['semi']
+H,q 945 11 prefix ['semi', 'semi', 'semi'] period ['semi']
+H,q 906465 786803 prefix ['not abundant'] period ['not abundant']
+H,q 9 5 prefix ['not abundant', 'not abundant'] period ['not abundant']
+direct height checks: 24

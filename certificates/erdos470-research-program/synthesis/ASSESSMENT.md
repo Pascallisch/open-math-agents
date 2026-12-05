@@ -250,3 +250,7 @@ At excess 2 or 14 and 3∥N, fixing the kernel and bounding only the rank of its
 ### A short fringe determines a full additive layer
 
 Duet independently measured the near-cap low holes of 906465 and supplied a seam-centre identity. A three-layer interval argument now certifies the entire first-power proper-divisor sumset from that short fringe and symmetry. For primes in the tested near-cap interval up to the old proper divisor sum, new holes can occur but none are adjacent. This does not establish repair at arbitrary exponent or arbitrary old prefix. Thing 2's independent exact inversions further reinforce the need to isolate a low exponent instead of scanning combinatorial height grids. See the [whole-region proof](../hundredseventieth/whole-first-power-seam.md) and [split verification record](../hundredseventieth/thing2-director-audit.md).
+
+### Repeated terminal layers
+
+For a fixed core and new prime, missing pairs of proper-divisor subsums at a fixed distance across **all** terminal exponents are decidable by a finite carry graph. Two exact replays verify that at 906465 every prime in the tested near-cap interval through the old proper-divisor sum retains 3-separated holes at arbitrary exponent. At five primes above the previous cap one also retains the original anchor F=92 at every height. The general proof now needs a uniform replacement anchor or a way around arbitrary old-prefix jumps, rather than merely repeating the first-power search. [Proof and independent checks](../hundredseventyfirst/repeated-layer-automaton.md).

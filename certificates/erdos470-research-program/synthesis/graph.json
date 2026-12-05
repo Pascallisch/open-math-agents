@@ -4289,6 +4289,50 @@
       "open_obligation": "Obtain actual replay sources and verify terminal coverage before upgrading full result.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "repeated-layers-finite-carry",
+      "status": "internally independently checked theorem and two exact replays",
+      "statement_and_hypotheses": "For fixed H and fresh prime q, the existence of two missing proper-divisor subset sums at any fixed distance d<q and any height k≥1 is exactly decidable by a finite carry graph. For H=906465 and all 16 primes in [s−230,s], s=786975, all missing sums of Hq^k are 3-separated at every height.",
+      "attribution": "Director carry-graph theorem and two exact replays; Team Nonexistence independent mathematical audit; Duet original first-power measurements",
+      "source": "../hundredseventyfirst/repeated-layer-automaton.md",
+      "depends_on": [
+        "duet24-whole-first-power-fringe"
+      ],
+      "candidate_scope_and_significance": "Eliminates an unbounded exponent concern for the near-cap band and gives a general exact test at fixed core and base.",
+      "open_obligation": "No uniform replacement anchor or arbitrary H/q theorem of 3-separation.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "repeated-layers-fixed-anchor",
+      "status": "internally independently checked theorem and exact input verification",
+      "statement_and_hypotheses": "If all divisor sums of H cover residues modulo q and the proper divisor sums of Hq have center F satisfying the two explicit width bounds, then the same center is obtained for Hq^k at all heights. For 906465 this repairs five concrete primes above the prior cap at unchanged F=92.",
+      "attribution": "Director permanence lemma; Team Nonexistence independent proof and residue arithmetic; Duet low-fringe data verified and extended",
+      "source": "../hundredseventyfirst/repeated-layer-automaton.md",
+      "depends_on": [
+        "duet24-whole-first-power-fringe",
+        "repeated-layers-finite-carry"
+      ],
+      "candidate_scope_and_significance": "Preserves the original short anchor and eight holes after a genuine cap failure in the five named lanes.",
+      "open_obligation": "Other near-cap primes may need a larger anchor; arbitrary later jumps remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-pair-true-excess-carry",
+      "status": "director proof and exact controls",
+      "statement_and_hypotheses": "For a fixed H and fresh prime q the exact status of E=σ(Hq^k)−2Hq^k and its proper-divisor representability at all heights can be decided until recurrence of one deterministic reachable-carry subset and capacity carry, plus a zero flag.",
+      "attribution": "Director; standard complement identity; follows finite carry graph",
+      "source": "../hundredseventyfirst/repeated-layer-automaton.md",
+      "depends_on": [
+        "repeated-layers-finite-carry",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Gives a reusable exact all-exponent route independent of sufficient interval bounds.",
+      "open_obligation": "Cannot by itself handle unbounded base or arbitrary core; not the terminal lemma under independent blind audit.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
