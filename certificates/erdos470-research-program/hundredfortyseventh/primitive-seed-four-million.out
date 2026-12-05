@@ -1,0 +1,4 @@
+limit 4000000 strictly primitive abundant 684 first failed seed controls []
+total no interval certificate at actual E 0
+first cases encountering a partial certificate [(8925, 6, {'no_center': 19, 'partial_success': 4, 'above_E': 17}), (32445, 6, {'no_center': 3, 'partial_success': 1}), (442365, 6, {'partial_success': 1})]
+low holes at or above actual E [(8925, 6, [14])]

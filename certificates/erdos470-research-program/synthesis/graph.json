@@ -3385,6 +3385,50 @@
       "open_obligation": "Force stages, seed, and a small enough anchor from arbitrary prime support.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "row-sorted-prefix-mass",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a fixed symmetric seed interval, sort disjoint scaled proper-core blocks and unused full-core individual coins by their internal gap costs. Each joins if its cost is at most initial width plus earlier joined mass. The resulting full interval has no uniform prime-ratio hypothesis; the primitive 1155·383 control verifies an actual large separated bridge.",
+      "attribution": "Team Nonexistence proof, director independent proof check and replay.",
+      "source": "../hundredfortyseventh/sorted-row-prefix.md",
+      "depends_on": [
+        "layer-restart-full-center"
+      ],
+      "candidate_scope_and_significance": "Replaces the uniform prime span condition by explicit accumulated mass.",
+      "open_obligation": "The greedy certificate is sufficient, not necessary for representation.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "cut-before-actual-excess",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For any fixed symmetric seed of anchor A≤E, sorted individual coins stop before reaching E only at a first unused divisor d with used mass U_d≤min(d+2A−2,E+A−1). Exact U_d equals the truncated divisor sum below d plus reserved seed coins at least d.",
+      "attribution": "Director; Team Nonexistence independently audited.",
+      "source": "../hundredfortyseventh/first-cut-certificate.md",
+      "depends_on": [
+        "row-sorted-prefix-mass",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Focuses a possible gap proof on cuts preceding exact E, irrespective of later holes.",
+      "open_obligation": "Prove the necessary cut incompatible with weirdness or find an actual candidate.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "primitive-full-center-countercontrol",
+      "status": "disproved hypothesis by exact counterexample",
+      "statement_and_hypotheses": "There need not be a full proper-divisor center anchored at or below the true excess in strictly primitive abundant odd N: 8925 has actual E=6 represented by 1+5 and misses 14.",
+      "attribution": "Director found with exploratory census; independently checked by Team Nonexistence.",
+      "source": "../hundredfortyseventh/no-universal-center.md",
+      "depends_on": [
+        "cut-before-actual-excess",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Rules out a natural overly strong goal and redirects work to target-specific interval or exact repairs.",
+      "open_obligation": "Does not disprove that true E is always representable.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

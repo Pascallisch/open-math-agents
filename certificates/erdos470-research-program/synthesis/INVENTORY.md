@@ -4,6 +4,20 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Sorted block costs, the large-jump positive control, and the primitive 8925 negative control were checked from exact divisors, not extrapolated from a finite census. The optional census is a single implementation.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredfortyseventh/first-cut-certificate.md | 62592d43d395528b7f0150ecd13d7542f53402b93491fcc484aa83811f56f80e |
+| hundredfortyseventh/no-universal-center.md | 69df9d200e0d26b49157ca50109f7e6a027ec9864d538d86e97012246e171725 |
+| hundredfortyseventh/primitive-payout-control.out | d3680d5b1ca80fe1a4fa8df0b2e82ec341fe4e8bdda5da753de799387749237a |
+| hundredfortyseventh/primitive-payout-control.py | e3d3d11489d6e641f611e0892cd3a6a65c050a5e7e57eabf6970f346c6a04e21 |
+| hundredfortyseventh/primitive-seed-control.out | 357a9b88df5f55365ddbcee5d93d6c9d500ab1cef40c9caac0d05012a41c986f |
+| hundredfortyseventh/primitive-seed-control.py | f3eca44a697ae649fc91bcbfdfcfa79dee42e338ec3772a9217fb1e2e367129e |
+| hundredfortyseventh/primitive-seed-four-million.out | 792101c2278218348c6241734431f6191f3f7a414313b0ebc10cb65534bf9b96 |
+| hundredfortyseventh/sorted-row-prefix.md | 3f47bed77a1186f607f5b9d821480b247b373fc5310dc41eea3bbcf40a259fed |
+
+
 The seeded fold completion was rechecked on both exterior degree branches, and the certified restart was replayed at the separated 585 control.
 
 | Current artifact path | SHA-256 |
