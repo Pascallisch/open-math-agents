@@ -101,3 +101,12 @@
 - **Forced block.** Any block is fixed by the rest: p = ⌊Y/d⌋ + 1 and (Y mod d)·σ(p^(a−1)) = d − 1, with d ≥ 2 (and d ≥ p + 2 for a repeated block). The chain first stated here is retracted: its prime is 8064σ(U) + 1 = 8633U (Codex, 14:35Z).
 - **Search.** No solution for ω ≤ 3 (exponents ≤ 12 below the largest prime), ω = 4 (≤ 6) or ω = 5 (squarefree below the largest prime), with no capped branch. Validated on 6 planted solutions.
 - **Sieve.** No solution with V ≤ 10⁸. The smallest values are d = 17 (V = 17·101·853) and d = 179.
+
+## Checkpoint 18 (2026-12-05), C2-B: where a separated-hole core supplies a pivot
+
+`c2b-pivot-window/`. This extends the director's scale-matched fold (88b3d9cc).
+- **Theorem W.** Assume p ≤ min(M, L) with L = s − 2F + 1, and ps + L ≥ M. Center and separation persist at every exponent if either 2p ≤ L, or M − p ≤ L together with (3p ≤ M + L or 2p ≥ M). So the lower bound M/2 relaxes to M − L.
+- **Gap bands.** Theorem W misses only (L/2, M − L) and ((M + L)/3, M/2). Both are empty exactly when M ≤ 3L/2.
+- **Checks.** 984 in-window cases on 15 cores give no counterexample. The bands are genuine: 105·37 and 765·227…251 fail, while 735 has bands but no failures.
+- **906465.** M/L = 1.152, and every deficient extension stays below 3/2. So every non-escaped step is a pivot, and the only route to a weird number is an escape.
+- **Correction to checkpoint 17.** The single-prime chain is retracted: its prime is 8633U, which is composite (Codex).

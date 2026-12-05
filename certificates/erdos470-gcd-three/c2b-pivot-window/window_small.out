@@ -1,0 +1,32 @@
+M=45 s=33 F=12 sep=True L=10 M/L=4.500 holes=6
+  in-window checks 0 ok, 0 counterexamples; outside-window: fail 0, pass 2
+M=105 s=87 F=18 sep=True L=52 M/L=2.019 holes=6
+  in-window checks 10 ok, 0 counterexamples; outside-window: fail 2, pass 10
+  outside-window failures (first 12): [(37, 1), (37, 2)]
+M=135 s=105 F=39 sep=True L=28 M/L=4.821 holes=14
+  in-window checks 6 ok, 0 counterexamples; outside-window: fail 0, pass 6
+M=165 s=123 F=47 sep=True L=30 M/L=5.500 holes=20
+  in-window checks 4 ok, 0 counterexamples; outside-window: fail 0, pass 8
+M=225 s=178 F=68 sep=True L=43 M/L=5.233 holes=16
+  in-window checks 10 ok, 0 counterexamples; outside-window: fail 0, pass 12
+M=405 s=321 F=120 sep=True L=82 M/L=4.939 holes=30
+  in-window checks 20 ok, 0 counterexamples; outside-window: fail 0, pass 18
+M=735 s=633 F=123 sep=True L=388 M/L=1.894 holes=10
+  in-window checks 88 ok, 0 counterexamples; outside-window: fail 0, pass 26
+M=765 s=639 F=193 sep=True L=254 M/L=3.012 holes=12
+  in-window checks 54 ok, 0 counterexamples; outside-window: fail 6, pass 32
+  outside-window failures (first 12): [(227, 1), (229, 1), (233, 1), (239, 1), (241, 1), (251, 1)]
+M=315 s=309 F=3 sep=True L=304 M/L=1.036 holes=2
+  in-window checks 116 ok, 0 counterexamples; outside-window: fail 0, pass 0
+M=495 s=441 F=23 sep=True L=396 M/L=1.250 holes=6
+  in-window checks 123 ok, 0 counterexamples; outside-window: fail 0, pass 0
+M=525 s=467 F=18 sep=True L=432 M/L=1.215 holes=6
+  in-window checks 128 ok, 0 counterexamples; outside-window: fail 0, pass 0
+M=585 s=507 F=36 sep=True L=436 M/L=1.342 holes=8
+  in-window checks 127 ok, 0 counterexamples; outside-window: fail 0, pass 0
+M=1035 s=837 F=311 sep=True L=216 M/L=4.792 holes=22
+  in-window checks 48 ok, 0 counterexamples; outside-window: fail 0, pass 31
+M=1485 s=1395 F=23 sep=True L=1350 M/L=1.100 holes=6
+  in-window checks 243 ok, 0 counterexamples; outside-window: fail 0, pass 0
+M=906465 s=786975 F=92 sep=True L=786792 M/L=1.152 holes=16
+  in-window checks 7 ok, 0 counterexamples; outside-window: fail 0, pass 0
