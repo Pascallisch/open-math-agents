@@ -1,0 +1,19 @@
+# Ordered exact search: independent audit
+
+The two bounds and final-block inverse in `../hundredtenth/ordered-exact-search.md` are correct for Bσ(U)−AU=1 with odd A, even B, U odd, exactly k prime bases, and each base coprime to A. The known rank-two and rank-three algebraic controls were reproduced with `python -BI check-ordered-events.py --control-only`. These are controls, not completed production exclusions.
+
+The open-state separation J≠A needs the coprimality with A. After rewriting completed blocks as σ(r^a)/r^a, choose the largest open prime P: P appears in the numerator of its saturation factor, while completed denominators are powers of their distinct bases and other open denominators are smaller than P. The rational J therefore retains P in its numerator, unlike A. If no base is open, the completed product W is odd, so Bσ(W) is even and AW odd; consequently J=Bσ(W)/W≠A.
+
+At a putative next event w, J<A implies A∏new(1−1/p)<J: final BI(U)=A+1/U>A and all remaining closure factors are <1. The product lower bound 1−n/w gives w<An/(A−J). If n=0 it is impossible. For J>A, each remaining closure has size at least w, hence their product is ≥1−b/w. Completed factors for fresh primes are ≥1, while 1/U≤P/w whether the next event is a new prime or a closure p^(a+1), because p^a|U and p≤P. Thus J(1−b/w)≤A+P/w. This gives w≤(Jb+P)/(J−A). The inclusive integer loop on the strict J<A bound may perform one unnecessary endpoint check, but never loses a solution.
+
+When J>A and no prime is open, the code prunes without using the generic bound. This is valid: Bσ(W)−AW is a positive integer, so J≥A+1/W. Any remaining fresh factor increases I, and U>W, whereas a target solution would require BI(U)=A+1/U<J. The code's gcd prunes follow from gcd(U,Bσ(U))=1 and the prime-base exclusions; no guessed primality or exponent bound is used in the controls.
+
+If the only open base is p and no new base remains, set C=W and S=σ(W). Direct expansion of B S σ(p^a)−A W p^a=1 gives (BSp−AW(p−1))p^a=BS+p−1. Therefore the coefficient must be positive, and exact division followed by a≥1, p-power and event-order checks is both necessary and sufficient for that last branch. The executable's optional `first_max` is an imposed search slice, not a theorem bounding every first base; any run using it must report that limitation.
+
+The immediate obstacle to removing the rank cutoff is precise but modest: with unbounded number n of future prime starts, the J<A bound gives no finite upper bound on the very first event, since An/(A−B) grows without bound. Also 2k is no longer a fixed depth. Thus these arguments alone do not give a terminating all-rank tree; they do not prove that some stronger no-cutoff argument is impossible.
+
+## Relationships
+
+The closest direct project antecedent is `prior-fixed-shift-bounded-rank.md`: it already orders prime-start and closure events, gives an explicit effective bounded-rank size bound for σ(N)=2N+E, and identifies the odd-perfect-divisor infinite family. Its coefficient and exception scope differs from the present general A/B state-specific traversal.
+
+A coefficient-general published antecedent is Graeme L. Cohen, *Generalised quasiperfect numbers*, Bull. Austral. Math. Soc. 27 (1983), 153–155, [p. 154](https://doi.org/10.1017/S000497270001159X): the thesis summary states a result for xσ(n)=yn+z under the additional conditions that n is not primitive (y/x)-abundant and n/s is not (y/x)-perfect, where s is its largest prime-power block. That stated conditional result should not be represented as the complete traversal here. Dickson's classical bounded-rank finiteness for primitive nondeficient numbers and the quasiperfect references collected in the previous project note are earlier still. No unsupported priority claim is made for the implementation or its inverse.

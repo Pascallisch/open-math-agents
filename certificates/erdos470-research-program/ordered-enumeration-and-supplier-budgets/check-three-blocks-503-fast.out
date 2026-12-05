@@ -1,0 +1,32 @@
+Omitted 41 cumulative first prime cases 8
+Omitted 83 cumulative first prime cases 27
+Omitted 89 cumulative first prime cases 50
+Omitted 97 cumulative first prime cases 74
+Omitted 103 cumulative first prime cases 99
+Omitted 131 cumulative first prime cases 131
+Omitted 157 cumulative first prime cases 170
+Omitted 167 cumulative first prime cases 209
+Omitted 197 cumulative first prime cases 243
+Omitted 199 cumulative first prime cases 277
+Omitted 223 cumulative first prime cases 308
+Omitted 227 cumulative first prime cases 339
+Omitted 239 cumulative first prime cases 368
+Omitted 281 cumulative first prime cases 393
+Omitted 283 cumulative first prime cases 417
+Omitted 293 cumulative first prime cases 440
+Omitted 311 cumulative first prime cases 460
+Omitted 353 cumulative first prime cases 474
+Omitted 383 cumulative first prime cases 482
+Fixed deficient deletion prefixes: 61
+allowed_middle_primes_before_deficiency 252703
+bounded_divisibility_tests 9849169
+deficient_double_saturations 127214
+deficient_minimum_pairs 174422
+double_saturation_crossings 47208
+first_saturation_crossings 1
+max_crossing_cutoff 4
+max_terminal_exponent_bound 3
+maximum_plateau_start 9
+smallest_base_cases 482
+two_block_prefix_exponents 355534
+Exact matches with smallest fresh base at most 503 : []

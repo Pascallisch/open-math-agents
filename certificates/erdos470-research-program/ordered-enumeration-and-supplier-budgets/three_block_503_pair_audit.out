@@ -1,0 +1,3 @@
+first 482 first crossings [(131, 137)] cross branch (u,p,a,qbound,eligible q) [(131, 137, 1, 70443, 3223)]
+middle before deficiency 252703 qualified 174422 joint deficient 127214 crossing 47208 max crossing k 4
+max plateau m 8836921701 all plateau m < A: PASS

@@ -1204,6 +1204,63 @@
       "open_obligation": "Handle longer tails, repeated-block additive coverage and sparse distance failures.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "ordered-event-exact-enumerator",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For fixed odd A>B, even positive B and rank k, with allowed odd primes coprime to A, the integral equation Bσ(U)−AU=1 has a finite exact search tree. With running event index J, the next event is below An/(A−J) if J<A, and at most (Jb+P)/(J−A) if J>A, in the stated state notation.",
+      "attribution": "Earlier project proof for the ordering and separation; director for the explicit statewise bounds and traversal; literature scout independently verified proof, code scope and published antecedents.",
+      "source": "../ordered-enumeration-and-supplier-budgets/ordered-exact-search.md",
+      "depends_on": [
+        "all-exponents-two-fresh-blocks"
+      ],
+      "candidate_scope_and_significance": "Gives a complete bounded-rank search recipe without prebounding exponents. Positive controls only for the generic implementation.",
+      "open_obligation": "The initial next-prime bound and event depth do not remain finite when rank is unbounded.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "three-fresh-block-plateau-503",
+      "status": "exact computation with independent coverage audit",
+      "statement_and_hypotheses": "For the 61 fixed C231 deletion cores, three fresh prime-power blocks outside the old support with first base at most 503 cannot have exact residual 1. All three exponents and both larger primes are covered by exact bounds.",
+      "attribution": "Director for plateau method, two implementations and exact arithmetic receipts; Team Existence independently reproduced coverage counts, verified plateau boundaries and independently reran the smaller range.",
+      "source": "../ordered-enumeration-and-supplier-budgets/three-block-plateau.md",
+      "depends_on": [
+        "all-exponents-two-fresh-blocks"
+      ],
+      "candidate_scope_and_significance": "Closed an all-exponent but bounded-first-base construction lane, with no hit.",
+      "open_obligation": "The full divisor loop above 79 was run by the director; larger first primes, arbitrary cores and unbounded rank remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exceptional-output-supply",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "In a high-gap square-tail exceptional negative quadratic conductor v with sf(Am)=v, the squarefree factor sf(A)/gcd(sf(A),v) divides σ(U). At ℓ|A, ℓ∤U, exact output valuation is min(νℓ(A),νℓ(m)) if the two differ, or their common value when (−sf(Am)/ℓ)=−1. For ℓ−1 a power of two, this governs the exact supplier count and multiplicity.",
+      "attribution": "Director and Team Nonexistence; Team Nonexistence independently audited the cancellation criterion, LTE and the 40005 cases.",
+      "source": "../ordered-enumeration-and-supplier-budgets/exceptional-output-budgets.md",
+      "depends_on": [
+        "growing-cyclotomic-sieve",
+        "40005-exact-gap-congruences"
+      ],
+      "candidate_scope_and_significance": "Pure exceptional powers fail whenever a forced prime cannot be supplied, including X=40005. Mixed tails can force a unique supplier of 3 or 5.",
+      "open_obligation": "The exceptional unsupplied blocks can still carry essential reciprocal mass.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "forced-supplier-local-barrier",
+      "status": "internally independently checked obstruction",
+      "statement_and_hypotheses": "At X=40005 in the v=23 exceptional class, arbitrarily small reciprocal mass for a single prescribed supplier can discharge all forced outputs, keep the prefix deficient, preserve a compatible elementary mod-23 residual, and evade any prescribed finite set of extra output primes coprime to 13335·23. A concrete prefix fails the full character test at 43.",
+      "attribution": "Team Nonexistence supplied the normalization countermodel and finite-screen family; the director independently verified the concrete arithmetic and inert failure.",
+      "source": "../ordered-enumeration-and-supplier-budgets/forcing-supplier-countercontrol.md",
+      "depends_on": [
+        "exceptional-output-supply"
+      ],
+      "candidate_scope_and_significance": "Shows finite extra-output checks and restarting from a normalized supplier prefix cannot by themselves furnish a full proof.",
+      "open_obligation": "Control all output primes simultaneously or exploit the exact equality of deficiency and excess.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

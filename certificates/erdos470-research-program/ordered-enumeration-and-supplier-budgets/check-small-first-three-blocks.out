@@ -1,0 +1,11 @@
+Fixed deficient deletion prefixes: 61
+allowed_middle_primes_before_deficiency 195
+bounded_divisibility_tests 15086
+deficient_double_saturations 112
+deficient_minimum_pairs 121
+double_saturation_crossings 9
+max_terminal_exponent_bound 2
+maximum_plateau_start 6
+smallest_base_cases 5
+two_block_prefix_exponents 337
+Exact matches with smallest fresh base at most 79: []
