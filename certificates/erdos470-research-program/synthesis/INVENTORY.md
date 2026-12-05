@@ -262,3 +262,5 @@ Reviewed Team Existence’s sparse-231 equation, both infinite-exponent support 
 2026-12-05T13:18Z — Verified the large-offset three-row center, exact single-row lower-grid margins for all higher boxes, absolute gap accessibility, polynomial derivative and deletion of (2,3). Team Nonexistence independently audited. Replayed Team Existence’s two actual old-gap controls, neither a recovered extension nor a witness.
 
 2026-12-05T13:29Z — Inspected signed Duet checkpoint 16 and matched reported hashes, retained general normalization and audited carry corrections. Derived transfer to other gap-certified odd seeds and arbitrary comparable-layer prefixes, closed the D=1050 band with three/four remaining blocks. Both leads independently checked controls or proofs.
+
+2026-12-05T13:33Z — Derived exact low-exception divisibility for arbitrary odd K and checked surviving even-numerator truncation costs. Team Nonexistence independently audited. Team Existence ran the disjoint K≡3 residue class and confirmed the actual seed 84825.

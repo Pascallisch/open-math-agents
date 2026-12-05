@@ -1798,6 +1798,21 @@
       "open_obligation": "Other normalized-deficiency bands, irregular comparable-prefix restoration and arbitrary original inputs.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rough-suffix-replaces-seed-parity",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For any odd W=hK of exact deficiency 2h, the exceptional actual excess W−h forces (K−1)/2 to divide the odd unitary suffix. A missing factor of this integer substitutes for K≡1 mod 4 in the rank-free transfer. The even saturation numerator still suffices for (3,2) truncation.",
+      "attribution": "Director derived the arithmetic substitution; Team Nonexistence audited the parity and truncation; Team Existence independently found and checked the disjoint K≡3 seed example 84825.",
+      "source": "../seed-transfer/rough-suffix-transfer.md",
+      "depends_on": [
+        "odd-seed-terminal-transfer",
+        "arbitrary-comparable-terminal-blocks"
+      ],
+      "candidate_scope_and_significance": "Removes the mod-4 seed selection where the suffix is sufficiently rough, and isolates a one-value arithmetic obstruction otherwise.",
+      "open_obligation": "Meet the center/spacing hypotheses on real extensions and resolve possible exact low excess when the needed divisor is in the suffix.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
