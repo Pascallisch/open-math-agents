@@ -1065,6 +1065,40 @@
       "open_obligation": "Global absence of inert factors of r+1 and actual equality remain unresolved.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "persistent-mixed-shells",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For nested unitary dense shells, if the stated boost and mixed-row tests pass at each transition, all transition coins belong to the next proper-shell coin set. Complementing there preserves the original [g,W−g] interval at every step. At a terminal primitive abundant stage the actual excess is represented whenever E≥g, with smaller E removed by the inherited gcd or its low representations.",
+      "attribution": "Team Nonexistence supplied the old-row boost, independent support audit and deficient control; director supplied the generalized shift conditions and reflection composition.",
+      "source": "../persistent-shell-and-cyclotomic-sieve/persistent-bridge.md",
+      "depends_on": [
+        "mixed-dense-shell-bridge",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Propagates the initial low cutoff through any number of successful shell transitions without any exponent bound.",
+      "open_obligation": "Show a sufficiently strong boost at arbitrarily distant shells, or isolate an arithmetic reason the gap is avoided.",
+      "combine_with": [
+        "propagated-window-tail"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "c231-cyclotomic-reciprocal",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For the exact C231 equation with fixed odd squarefree kernel K and any fixed odd prime v, admissible input bases q for blocks whose exponent plus one is divisible by v number O_{K,v}(X/log^(3/2)X) up to X. They have convergent reciprocal sum. A fixed prefix of index below 77/64 cannot be completed exclusively by sufficiently large eligible bases if every exponent plus one is divisible by some v in a fixed finite set. At an initially unknown common v with all successors pure v-powers, the equation reduces v to a fixed finite divisor list.",
+      "attribution": "Team Existence supplied the inert-output obstruction and Jacobi countercontrol; director adapted the earlier excess-22 sieve and exponent stripping to C231, and the literature scout and Team Existence independently verified the sieve and scope.",
+      "source": "../persistent-shell-and-cyclotomic-sieve/thin-cyclotomic-inputs.md",
+      "depends_on": [
+        "input-exponent-divisors",
+        "sparse-231-witness"
+      ],
+      "candidate_scope_and_significance": "Excludes all sufficiently rough completions of the prescribed deficient prefixes, with no rank cap.",
+      "open_obligation": "Control incompatible indices when v varies with each input or the smallest eligible primes remain.",
+      "combine_with": [
+        "arbitrary-three-adic-compatibility"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
