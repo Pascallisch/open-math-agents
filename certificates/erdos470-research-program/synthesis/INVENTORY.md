@@ -260,3 +260,5 @@ Reviewed Team Existence’s sparse-231 equation, both infinite-exponent support 
 2026-12-05T13:14Z — Combined the exact square excess and deficit inequalities with the five-window geometry. Team Nonexistence checked the minimal-abundant qualifier; Team Existence furnished exact nonintegral-endpoint and odd-inverse parity checks.
 
 2026-12-05T13:18Z — Verified the large-offset three-row center, exact single-row lower-grid margins for all higher boxes, absolute gap accessibility, polynomial derivative and deletion of (2,3). Team Nonexistence independently audited. Replayed Team Existence’s two actual old-gap controls, neither a recovered extension nor a witness.
+
+2026-12-05T13:29Z — Inspected signed Duet checkpoint 16 and matched reported hashes, retained general normalization and audited carry corrections. Derived transfer to other gap-certified odd seeds and arbitrary comparable-layer prefixes, closed the D=1050 band with three/four remaining blocks. Both leads independently checked controls or proofs.

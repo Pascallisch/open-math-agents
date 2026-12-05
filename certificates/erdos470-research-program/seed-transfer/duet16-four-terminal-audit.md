@@ -1,0 +1,14 @@
+# Audit of Duet checkpoint 16 and the four-terminal k=5 reduction
+
+Duet checkpoint 16 develops a general gcd-seed matched-deficiency lemma and half-deficiency carry. The following corrections are needed to the source as supplied.
+
+* In Lemma MD, explicitly require 0<f<1; the displayed ratio inequality alone does not exclude f>=1. The universal counting conclusion is k<=2t. The sharper k<=2t-1 requires k odd, for example 2 in Pi. Consequently the stated sufficient test 2t-1<kappa is valid in the odd-k case; without it use 2t<kappa. This matters when Pi is empty and kappa=2.
+* In Theorem HC, the high-digit bound T<M+G+2F-1 uses the additional failed-fold hypothesis GP>s(M)-2F+1, which is not implied by the displayed prime window alone. With that hypothesis added, the high-digit carry bounds check.
+* For odd a in the T=T0 carry, T0-G need not lie in W's stated center unless g<=G/2. It is nevertheless in A(M): the low case gives 0<=T0-G<F, it is a multiple of G, and it differs from the sole possible exception T0.
+* At T=T0+G, the congruence proves B=(K-1)/2 divides P, but B<P needs U>1. If U=1 and P=B, then E(MP)=GP. The size condition forces K>5, so G differs from T0; the low-multiple hypothesis therefore gives G in A(W)=A(M). Its P-scaled representation makes MP semiperfect, and higher powers inherit that property.
+
+These fixes retain Duet's credit for the general formulation. The nonfailed-fold branch can alternatively be handled by a separate proper-row and low-excess proof; it is not proved by the high-case assertion as written.
+
+For the recovered 906465 core, d0=210 and k=5, three remaining primes lie in the previously checked maximal-band theorem. With four remaining primes p1<=p2<=p3<=p4, saturation and p1>A0/d0 yield p1/p3>5/[4(1+2/(3d0))]-1>11/64, while p1<8M/(5d0). The first three are therefore comparable enough for the rank-free row grouping. Let Z be their prime-power product and w its top monomial. Its lower full rows yield S*lower-d0*w = w[S(I(Z)-1)-d0] >= w(S/p1-d0). Since M>=W>100d0, S/p1-d0>d0/5; also w>=p1>A0/d0>=3(F+D), so this margin exceeds 2F-1 and the top proper-M row folds whether or not MZ is abundant. Proper sums inherited from M below F and reflection preserve maximum gap <=d0; the low-multiple and v2 certificates persist.
+
+If MZ is abundant it is semiperfect by the center or low certificate, and if perfect its extension is semiperfect. Otherwise put D1=D(MZ). Monotonicity gives D1<=D w. The original A0>=3d0(F+D) is equivalent to M+1>=(3d0+1)D+(3d0+2)F. Multiplying by w and using F>=1 gives MZ+1>=(3d0+1)D1+(3d0+2)F, so the previously audited one-terminal criterion applies to p4. This closes k=5 for three or four remaining primes only under the recovered prefix, center, gap, and low-excess hypotheses; it is not an unrestricted rank result.

@@ -1738,6 +1738,66 @@
       "open_obligation": "Establish whether a valid recovered predecessor and first prime can pass one of the five inverse tests. General odd candidates outside this recovered shape remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "odd-seed-terminal-transfer",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For odd W=hK of deficiency 2h with K≡1 mod4, explicit old fringe and size conditions, the one-terminal exclusion, comparable two-terminal coverage and the at-most-five lopsided inverse tests transfer beyond 906465. The normalized k=3 two-block branch folds directly.",
+      "attribution": "Director checked the symbolic transfer and eliminated k=3 by comparable grouping; Team Nonexistence audited; Team Existence furnished and replayed actual seed controls.",
+      "source": "../seed-transfer/seed-transfer-and-comparable-blocks.md",
+      "depends_on": [
+        "recovered-rank-free-last-prime",
+        "recovered-lopsided-five-inverses"
+      ],
+      "candidate_scope_and_significance": "Replaces the special 906465 modulus by explicit gap, valuation and width conditions at other odd seeds.",
+      "open_obligation": "Obtain the strong predecessor center and low bridge for actual extensions of these seeds or arbitrary odd candidates.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "arbitrary-comparable-terminal-blocks",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For an additive-certified centered predecessor, any number of fresh comparable prime bases at unrestricted exponents can be folded by bounded degree-slice connectivity. A deficient intermediate also regains its center when S(I(B)−1)≥d0+(2F−1)/B. The maximal normalized-deficiency band with 2≤r≤d0/4 is excluded under the seed hypotheses.",
+      "attribution": "Director formulated the arbitrary-block grouping and deficient-prefix repair; Team Nonexistence independently audited sorted degree gaps, parent widths and maximal-band constants.",
+      "source": "../seed-transfer/seed-transfer-and-comparable-blocks.md",
+      "depends_on": [
+        "recovered-two-terminal-wide-ratio",
+        "odd-seed-terminal-transfer"
+      ],
+      "candidate_scope_and_significance": "Allows propagation without an assumption that a repaired prefix is already abundant.",
+      "open_obligation": "Handle lower deficit bands with several lopsided prime bases and guarantee coverage outside alternate seed shapes.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-matched-deficiency-corrected",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For an odd unitary seed extension, forbidden normalized-deficiency prime factors follow from gcd(2C,σ(C)), and a parity-qualified saturation count forces the matched band. The general half-deficiency carry works with the failed-fold and endpoint corrections recorded in the audit.",
+      "attribution": "Claude Duet checkpoint 16 introduced the general forbidden-factor normalization and carry transfer. Director and Team Nonexistence independently checked and corrected parity, failed-fold and U=1 details.",
+      "source": "../seed-transfer/duet16-corrections-and-four-block.md",
+      "depends_on": [
+        "recovered-rank107-digit-repair",
+        "strict-terminal-inverse"
+      ],
+      "candidate_scope_and_significance": "Generalizes the arithmetic part of terminal carries beyond one seed while keeping additive assumptions explicit.",
+      "open_obligation": "Transfer coverage to arbitrary prefixes and handle non-matched bands.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "recovered-four-block-k5",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For the recovered seed with normalized deficiency k=5, both three and four irregular remaining prime powers are excluded at arbitrary exponents. In the four-block case comparable first three restore their proper center while still deficient and the last uses the one-terminal theorem.",
+      "attribution": "Director combined the rank-free layer fold with Duet’s checkpoint 16 open D=1050 band; Team Nonexistence independently audited both comparisons and inherited width.",
+      "source": "../seed-transfer/duet16-corrections-and-four-block.md",
+      "depends_on": [
+        "arbitrary-comparable-terminal-blocks",
+        "duet-matched-deficiency-corrected"
+      ],
+      "candidate_scope_and_significance": "Eliminates the D=1050 band singled out in the incoming checkpoint without assuming a bounded predecessor rank.",
+      "open_obligation": "Other normalized-deficiency bands, irregular comparable-prefix restoration and arbitrary original inputs.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
