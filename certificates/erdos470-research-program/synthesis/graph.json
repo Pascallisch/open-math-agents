@@ -3487,6 +3487,36 @@
       "open_obligation": "Need actual-target repair after the refreshed jump; saturation is not existence.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "ordinary-cap-deficiency-dichotomy",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "At the first failure of the stronger ordinary cap on a unitary 906465 extension, fewer than 525 remaining prime bases forces the exact normalized deficiency equation 8633V−8064σ(V)=1, regardless of prefix rank. If ≤3 bases have been consumed, this equation is independently excluded.",
+      "attribution": "Director synthesis from the earlier center-cap theorem and Duet-derived coprime normalized deficit; Team Nonexistence independent audit.",
+      "source": "../hundredfortyninth/prior-cap-synthesis.md",
+      "depends_on": [
+        "duet17-exact-precursor-three-bases",
+        "seed906465-direct-111-fresh",
+        "duet21-full-mass-refresh"
+      ],
+      "candidate_scope_and_significance": "Isolates one exact predecessor equation over a broad remaining-rank range rather than growing a total-rank census.",
+      "open_obligation": "Prove an unrestricted obstruction or exhibit an actual exact-deficiency prefix.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "ordinary-cap-initial-saturation-minimum",
+      "status": "independently checked exact computation",
+      "statement_and_hypotheses": "If the very first prime lies beyond the actual 906465 ordinary cap 786792, saturated abundance requires ≥89,488 distinct fresh bases; the first eligible and crossing primes are 786803,2050987.",
+      "attribution": "Director exact sieve and product; separate arithmetic replay.",
+      "source": "../hundredfortyninth/prior-cap-synthesis.md",
+      "depends_on": [
+        "ordinary-cap-deficiency-dichotomy"
+      ],
+      "candidate_scope_and_significance": "Closes the initial rough branch up to the exact saturation threshold at all exponents and without any input size cap.",
+      "open_obligation": "Larger rank at the initial jump and the actual-excess question beyond saturation remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

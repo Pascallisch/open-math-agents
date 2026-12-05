@@ -4,6 +4,22 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Director checked the stronger older ordinary-cap conditions, the exact normalized coprimality bound and the actual smallest eligible prime saturation comparison.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredfortyninth/RESUME.md | 6301b77da174160c80e9643778080708e7c382bac91b8603724ee9a0c3425aca |
+| hundredfortyninth/check-prior-cap-synthesis.out | e33b3e0866e473440c0d8319b93a6389a1c52f7ccdd8dcf0eb3f9bc603f1f12a |
+| hundredfortyninth/check-prior-cap-synthesis.py | bd0d81f55d79b386a603ebf6be2257e5d2afe3412a825d9677658864693b66f9 |
+| hundredfortyninth/prior-cap-synthesis.md | 6019095dc919a22524c812b7ec96e88d63518e97b9700713c52dd17b7e505013 |
+
+
+| hundredfortyninth/strong-cap-525-audit.md | 2b933eb6cfed5ef34c00d99a6712e62606e6db7ad43f06a1c58ff35aab2e245f |
+
+| hundredfortyninth/check-initial-strong-cap.py | 7d655fb1d20e56196891b964e8299dabf4245750681bfa1ea9f04581ea55b7d3 |
+
+| hundredfortyninth/check-initial-strong-cap.out | 70c048157cbd29e4eb34c008d7681986ec2328ffca9f41e7849359597f7674ff |
+
 Director examined the actual Claude Duet 21 proof and signed delivery, verified the artifact hashes, replayed the exact bounds and checked the novel cut exchange and small-target seam. Team Nonexistence independently audited all new analytical steps.
 
 | Current artifact path | SHA-256 |
