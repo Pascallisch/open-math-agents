@@ -8,6 +8,16 @@ December 5 whole-cap, exact seed and rough-45 tranche. Director personally revie
 
 | Current artifact path | SHA-256 |
 |---|---|
+| hundredthirtyfirst/seed-boundary-105-106.md | 54e707b7fbf404d85a096f10097400eb5566d1080ec0aa0b6567eaf7d6eb74bb |
+| hundredthirtyfirst/seed105-boundary-bridge-audit.md | fe50b5730b2cf03eb45dd138607bb86293db1c6131858c4ba3944511412a17d0 |
+| hundredthirtyfirst/boundary-replay.py | 2e386d87a0257f17d087cda7b93f58b9a754a52203c01279b26aa2cf3897646b |
+| hundredthirtyfirst/boundary-replay.out | ed17837739093cd1ab04dc842b1f715307943c16496defb21266284f884d42f0 |
+| hundredthirtyfirst/gap42-mixed-global-screen.md | 55c1a4494af353bc975b339980d9d63f156048982f0f4491ae68e6ed52c518b3 |
+| hundredthirtyfirst/gap42_mixed_global_screen.py | c0a2401578adbc6b206b8790ba0079585a72e2d1ab05c65ed074dbea1d61d9b9 |
+| hundredthirtyfirst/constructive-independent.py | 5d31ca313733738c243cda4c0f7326687bf6ad33e40138842b4462400dbf9004 |
+| hundredthirtyfirst/constructive-independent.out | 6ad37c56f9e02a36abf9b8d0f021dd33042b025457185e58fa012166de588115 |
+| hundredthirtyfirst/duet-correction-review.md | 0341fe981c12119a0148caedc53ee7e4aa283e3e9672caa8187671d76a78837c |
+| hundredthirtyfirst/duet-updated-readme.md | 4f40302592dc74d51d5ebdf782c19fe872e401bf7fca07840a750f73c8680c89 |
 | hundredthirtieth/center-cap.md | c6e5f90449ad2589d5ca1927627f71c9fc51ac4534cc005b438e554ff310d70c |
 | hundredthirtieth/center-cap-replay.py | 566f2a401b29bf0a3dce19a0c62dc22273c0d8c5cebe689ac3addb844b8de789 |
 | hundredthirtieth/center-cap-replay.out | 6b3db2438c3e40ac09db8b973cd267f1f33c2ae5487208bdbc8d00c214364678 |

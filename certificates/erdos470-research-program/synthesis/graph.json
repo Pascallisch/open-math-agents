@@ -2371,6 +2371,51 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "seed906465-105-106-boundary",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For an actual deficient odd unitary 906465 prefix retaining its isolated-hole ordinary center [92,s−92] and D=210, an over-cap first prime with exactly 105 or 106 fresh bases remaining cannot give a weird completion, at any exponent.",
+      "attribution": "Director constructed the one- and two-companion bridges and last-prime normalized fold. Team Nonexistence independently audited each step.",
+      "source": "../hundredthirtyfirst/seed-boundary-105-106.md",
+      "depends_on": [
+        "whole-cap-center-retention",
+        "reciprocal-cap-semiperfection"
+      ],
+      "candidate_scope_and_significance": "Recovers actual interval coverage after an over-cap event, even with arbitrarily many previously folded blocks.",
+      "open_obligation": "Treat two large unresolved terminal primes at the 107-suffix boundary.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "seed906465-direct-110-fresh",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Every abundant odd unitary extension of 906465 by at most 110 fresh distinct primes is semiperfect at all prime sizes and exponents.",
+      "attribution": "Director combined the new boundary bridge and the Duet-derived uncapped exact precursor proof. Team Nonexistence independently audited the new proof.",
+      "source": "../hundredthirtyfirst/seed-boundary-105-106.md",
+      "depends_on": [
+        "seed906465-direct-108-fresh",
+        "seed906465-105-106-boundary",
+        "duet17-exact-precursor-three-bases"
+      ],
+      "candidate_scope_and_significance": "Direct seed theorem without rank cutoffs for its exponent or prime sizes.",
+      "open_obligation": "Remove the number of new bases or replace the fixed seed with a sufficiently general class.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rough45-odd-block-terminal-filter",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For 13σ(V)−15V=7 with every prime dividing V greater than 42, rank 10 permits at most seven odd exponents and every squarefree solution needs at least 22 primes. Explicit mod-7 constraints screen a final square block at unrestricted rank.",
+      "attribution": "Team Existence proved the filters and sharpens the director’s squarefree ≥20 bound using the input-output conflict 157|σ(313). The director gave an independent arithmetic replay and checked the arguments.",
+      "source": "../hundredthirtyfirst/gap42-mixed-global-screen.md",
+      "depends_on": [
+        "rough45-low-excess-first-ranks"
+      ],
+      "candidate_scope_and_significance": "Proves uniform structural exclusions for a genuine odd-weird witness lane and independently tests a real deficient prefix.",
+      "open_obligation": "Mixed rank10 with a power at least cubic and squarefree rank≥22 remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "deficit-twelve-three-base-seed-exclusion",
       "status": "internally independently checked theorem",
       "statement_and_hypotheses": "M=45 is the only odd core divisible by 3 and having at most two distinct prime factors with deficiency 12. Its G=3 lattice is complete. No core of shape 3^a5^b p^e with all exponents positive and fresh p≥7 has deficiency 12.",
