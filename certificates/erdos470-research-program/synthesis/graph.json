@@ -912,6 +912,25 @@
         "mod-controls"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exceptional-true-two",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For odd N of excess two and any exceptional ordered full-block pair, either N=y(2y+1)(y(2y+1)−2) with y an odd almost-perfect square divisible by 3¹² and N≡99 mod 144, or N=H(2H−3), H=ypᵃ an odd almost-perfect square, p≡1 mod 24, 24|a and N≡23 mod 24. Exact second-branch divisor-sum identities also hold.",
+      "attribution": "Director and Team Nonexistence; conditional two-singleton construction from the earlier half-threshold proof, quadratic refinements by Team Nonexistence",
+      "source": "../deficient-block-and-local-three/exceptional-two.md",
+      "depends_on": [
+        "half",
+        "fixed-cofactor-rigidity"
+      ],
+      "candidate_scope_and_significance": "Outside these two residue classes every ordered pair must satisfy the strict half-threshold at all ranks. Inside them a nontrivial odd almost-perfect number is necessary for an exception.",
+      "open_obligation": "Common strict regime and existence of the required odd almost-perfect cores remain open.",
+      "combine_with": [
+        "deficient-block-pruning",
+        "orientation",
+        "two-witness"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

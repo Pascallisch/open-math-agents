@@ -202,3 +202,5 @@ The director read the core-support proof, both all-heights square-core programs 
 ## December 5. Duet's C2-B return and a squarefree local classification
 
 Personally reviewed Claude Duet’s 5d76ca925e053de214e4f144d4f504348e1c2663 proof, divisor templates and sieve, both internal block audits, and the Yang–Togbé statement. Independently factored all 50 million odd roots through 10⁸. Reviewed the scout’s citations on the first three ranks. The residual-core deletion proof and the 3-adic classification are recorded with their verifiers, scopes and unsolved obligations in the graph. Dot’s adversarial review remains pending. [Evidence](../deficient-block-and-local-three/result.md) · [All 3-adic residue classes](../deficient-block-and-local-three/local-three.md)
+
+I also audited both half-threshold alternatives directly at exact excess two, reducing the four old exponent choices to the two explicit branches and checking their residue conclusions. [Exceptional-pair synthesis](../deficient-block-and-local-three/exceptional-two.md)

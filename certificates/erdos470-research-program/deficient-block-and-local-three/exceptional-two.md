@@ -1,0 +1,22 @@
+# Only two almost-perfect constructions survive the exceptional-pair test at excess two
+
+Let N be odd with σ(N)=2N+2. Write N=y pᵃqᵇ using the entire blocks of two distinct prime bases. Put g=gcd(y,σ(y)), v=y/g and α=2pᵃ/σ(pᵃ). Call the ordered pair exceptional if q≥αv². Every such pair satisfies one of these descriptions.
+
+* **Two single prime factors.** The number y>1 is an odd almost-perfect square, meaning σ(y)=2y−1. Here p=2y+1, a=b=1, q=yp−2, and 3|y. Consequently N≡99 mod 144.
+* **One single prime factor.** Put H=ypᵃ. Both H and y are odd squares, H is almost perfect, b=1, q=2H−3 and 3∤H. Here p≡1 mod 24, 24|a, 2y=σ(pᵃ)+p and σ(y)=pᵃ+p−1. Every prime dividing σ(pᵃ), and every prime dividing a+1, is ±1 mod 8. In particular N≡23 mod 24.
+
+Thus at true excess two, outside those two residue classes **every** ordered pair of complete prime blocks satisfies q<αv², at arbitrary rank and prime multiplicity. Inside the classes an exceptional pair still requires the corresponding almost-perfect square and exact primes. The common case, where every ordered pair satisfies the strict bound, remains open even at excess two.
+
+## Proof
+
+Li, Ma and Zhang proved strict primitive abundance for every excess-two solution. The previously audited half-threshold theorem therefore applies. It gives b=1 and two alternatives. Here g=1, since g|y and g|σ(y) imply g|N and g|σ(N), hence g|2 and y is odd. [Primitive abundance, Proposition 2.1](https://publi.math.unideb.hu/paper/1759/download/#page=2) · [Half-threshold theorem](https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/half-threshold-prime-blocks/result.md)
+
+In the first alternative p=2y+1, σ(y)=2y−1, y>1 is square, and a is 1, 2 or 3. Write Hₐ=ypᵃ and dₐ=2Hₐ−σ(Hₐ). Multiplication gives dₐ=1+σ(p^(a−1)) (use σ(1)=1). Since dₐ(q+1)=2(Hₐ−1) and q+1 is even, dₐ divides Hₐ−1. Also pᵃ=(p−1)dₐ−p+2, so dₐ divides f=2y²−y+1. If a=2, dₐ=p+2=2y+3 and f=(2y+3)(y−2)+7, impossible since y≥9. If a=3, dₐ=p²+p+2>f>0, another impossibility. Thus a=1, d₁=2 and q=yp−2. If 3∤y then y≡1 mod 3 and p>3 is a multiple of 3. Thus 9|y. Since y is an odd square it is 1 or 9 mod 16, making p≡3 mod 16 and yq≡1 mod 16. This proves N≡99 mod 144. Conversely any such odd almost-perfect y with both displayed primes yields exact excess two, as observed in the original construction. The exclusion of a=2 and a=3 is the new synthesis.
+
+In the second alternative p≡1 mod 4, 4|a, σ(H)=2H−1, and the half-threshold theorem supplies the two identities for σ(y) and 2y. The singleton equation gives q=2H−3. If 3|H this fresh prime would be divisible by 3, which is impossible. If p≡−1 mod 3 then σ(pᵃ)≡1 mod 3 since a is even, giving 3|y. Hence p≡1 mod 3. Now y≡1 mod 3 forces 3|a. Reducing 2y=σ(pᵃ)+p modulo p shows that 2 is a quadratic residue modulo p. The supplement to quadratic reciprocity and p≡1 mod 4 give p≡1 mod 8. Reducing the same identity modulo 8, using y≡1 mod 8, gives 8|a. For every prime ℓ|σ(pᵃ), ℓ is odd, and p has odd multiplicative order modulo ℓ since a+1 is odd. Thus p is a quadratic residue modulo ℓ. Since 2y≡p mod ℓ and y is a square, (2/ℓ)=1. For each prime r|a+1 the sum 1+p+⋯+p^(r−1) divides σ(pᵃ); its residue mod 8 is r, and its prime factors are ±1 mod 8. This gives the claimed restriction on r. Finally H≡1 mod 8 and H≡1 mod 3 imply q≡23 mod 24 and N≡23 mod 24.
+
+The director combined the earlier half-threshold alternatives and fixed-cofactor singleton identity. Team Nonexistence independently checked the two branches and identified the stronger restrictions modulo 8 in the second. See the accompanying sources for the construction and half-threshold statements already known within the project. The table of E=2 residue classes does not change the original victory condition.
+
+Team Nonexistence also observed that the first alternative requires **3¹²|y**. Every odd prime ℓ dividing σ(y)=2y−1 has (2/ℓ)=1 since y is square. Write h=v₃(y), which is positive and even. If h≡2 mod 4, σ(3ʰ)≡5 mod 8, impossible for a product of primes all ±1 mod 8. The value h=4 supplies the forbidden factor 11 of σ(3⁴)=121. The value h=8 supplies 13=σ(3²), which divides σ(3⁸). Thus 4|h and h≥12. This is a necessary condition on the surviving construction. It yields no odd almost-perfect square.
+
+[Independent audit and scope](excess-two-exception-synthesis-audit.md)
