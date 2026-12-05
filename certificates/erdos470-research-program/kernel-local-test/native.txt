@@ -1,0 +1,1 @@
+Kernels 101317 admitted 8269 rows 8341 exact solutions 0 classes 1:1716 3:850 5:545 7:5158

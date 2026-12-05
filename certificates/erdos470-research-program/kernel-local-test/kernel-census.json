@@ -1,0 +1,22 @@
+{
+  "accepted_rows_sha256": "09ec8129aa1590e3d7eac67ea8971420e281fd63d8fbd713c6ceb5e691246f04",
+  "by_residue": {
+    "1": 1716,
+    "3": 850,
+    "5": 545,
+    "7": 5158
+  },
+  "counts": {
+    "kernels": 101317,
+    "locally_admissible": 8269,
+    "rows": 8341
+  },
+  "exact_hits": [],
+  "first_by_residue": {
+    "1": 89,
+    "3": 219,
+    "5": 629,
+    "7": 31
+  },
+  "limit": 250000
+}
