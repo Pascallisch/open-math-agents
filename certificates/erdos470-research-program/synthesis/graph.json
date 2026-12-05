@@ -1131,6 +1131,34 @@
       "open_obligation": "Control the actual excess rather than assuming coverage of every lower target.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-fresh-block-inversion",
+      "status": "internally independently checked theorem and finite result",
+      "statement_and_hypotheses": "For a fixed deficient C231 cofactor, two fresh prime powers have an exact bounded-base divisor-factorization characterization. With the smaller prime squared, at most one larger repeated prime completion is possible. For the 61 specified deletion cores, all 29336 smaller-prime cases were excluded for a first square and any larger exponent.",
+      "attribution": "Team Existence gave the bounded bases, product identity and independent square-square discriminator; director gave the exact all-larger-exponents inverse and zero-factor obstruction.",
+      "source": "../tuned-control-and-distant-gap/follow-on.md",
+      "depends_on": [
+        "tuned-c231-semiperfect-control"
+      ],
+      "candidate_scope_and_significance": "Removes these complete first-square lanes without bounding the larger exponent.",
+      "open_obligation": "Test the other smaller exponents and other cores, or derive stronger structural constraints.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "40005-exact-gap-congruences",
+      "status": "internally checked theorem",
+      "statement_and_hypotheses": "For N=40005 U with true excess 79872<E<P⁻(U), gcd(E,79872)=6, gcd(U,σ(U))=1, and E=6m with 13312σ(U)−13335U=m, m odd and m≡3U mod 13. At least 139 fresh primes are required.",
+      "attribution": "Team Nonexistence supplied exact congruences and prime count; director independently checked the product and arithmetic.",
+      "source": "../tuned-control-and-distant-gap/follow-on.md",
+      "depends_on": [
+        "actual-distant-divisor-gap"
+      ],
+      "candidate_scope_and_significance": "A genuine equality in this range gives a witness, with an exact reduced target equation.",
+      "open_obligation": "Exclude the remaining arithmetic targets or construct a true equality.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
