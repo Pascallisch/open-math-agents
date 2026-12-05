@@ -1,0 +1,1486 @@
+[
+  {
+    "repeated": false,
+    "prefix": [
+      {
+        "r": 73,
+        "upper_i": "69314357/46252800",
+        "upper_q": "69379200/64843",
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4
+            ],
+            "free": 15,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4
+            ],
+            "free": 14,
+            "decision": "deficient-box"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4
+            ],
+            "free": 15,
+            "decision": "overshoots-index"
+          }
+        ]
+      },
+      {
+        "r": 103,
+        "upper_i": "24353693/16315200",
+        "upper_q": "24472800/119107",
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4
+            ],
+            "free": 15,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4
+            ],
+            "free": 14,
+            "decision": "deficient-box"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4
+            ],
+            "free": 15,
+            "decision": "overshoots-index"
+          }
+        ]
+      },
+      {
+        "r": 127,
+        "upper_i": "1873361/1257300",
+        "upper_q": "1885950/12589",
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4
+            ],
+            "free": 15,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4
+            ],
+            "free": 14,
+            "decision": "deficient-box"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4
+            ],
+            "free": 15,
+            "decision": "overshoots-index"
+          }
+        ]
+      },
+      {
+        "r": 151,
+        "upper_i": "81521419/54360000",
+        "upper_q": "81540000/18581",
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4
+            ],
+            "free": 15,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4
+            ],
+            "free": 14,
+            "decision": "deficient-box"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4
+            ],
+            "free": 15,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4
+            ],
+            "free": 14,
+            "decision": "deficient-box"
+          },
+          {
+            "exponents": [
+              6,
+              4,
+              2,
+              4
+            ],
+            "free": 15,
+            "decision": "overshoots-index"
+          }
+        ]
+      },
+      {
+        "r": 157,
+        "upper_i": "23870245/15916032",
+        "upper_q": "23874048/3803",
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4
+            ],
+            "free": 15,
+            "decision": "deficient-box"
+          }
+        ]
+      },
+      {
+        "r": 163,
+        "upper_i": "12388355/8262144",
+        "upper_q": "12393216/4861",
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4
+            ],
+            "free": 15,
+            "decision": "deficient-box"
+          }
+        ]
+      }
+    ],
+    "terminal": [
+      {
+        "r": 73,
+        "q": 811,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 151,
+        "q": 811,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 151,
+        "q": 3331,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 157,
+        "q": 811,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 157,
+        "q": 3331,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              6,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 157,
+        "q": 5011,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              6,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 1
+          },
+          {
+            "exponents": [
+              6,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 29,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              6,
+              6,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 157,
+        "q": 5851,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              6,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 1
+          },
+          {
+            "exponents": [
+              6,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 29,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              6,
+              6,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              6,
+              6,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              8,
+              6,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 163,
+        "q": 811,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "excess-too-large"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repeated": true,
+    "prefix": [
+      {
+        "r": 73,
+        "upper_i": "136755353/91238400",
+        "upper_q": "136857600/102247",
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "deficient-box"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "overshoots-index"
+          }
+        ]
+      },
+      {
+        "r": 103,
+        "upper_i": "192956183/129254400",
+        "upper_q": "193881600/925417",
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "deficient-box"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "overshoots-index"
+          }
+        ]
+      },
+      {
+        "r": 127,
+        "upper_i": "33988121/22809600",
+        "upper_q": "34214400/226279",
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "deficient-box"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "overshoots-index"
+          }
+        ]
+      },
+      {
+        "r": 151,
+        "upper_i": "647880751/432000000",
+        "upper_q": "648000000/119249",
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "deficient-box"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 30,
+            "decision": "deficient-box"
+          },
+          {
+            "exponents": [
+              6,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "overshoots-index"
+          }
+        ]
+      },
+      {
+        "r": 157,
+        "upper_i": "47438335/31629312",
+        "upper_q": "47443968/5633",
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "deficient-box"
+          }
+        ]
+      },
+      {
+        "r": 163,
+        "upper_i": "49251265/32845824",
+        "upper_q": "49268736/17471",
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3
+            ],
+            "free": 31,
+            "decision": "deficient-box"
+          }
+        ]
+      }
+    ],
+    "terminal": [
+      {
+        "r": 73,
+        "q": 811,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 151,
+        "q": 811,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 62,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 151,
+        "q": 3331,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 62,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 151,
+        "q": 5011,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 62,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 62,
+            "decision": "split",
+            "axis": 1
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 60,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              6,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 62,
+            "decision": "excess-too-large"
+          },
+          {
+            "exponents": [
+              6,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 157,
+        "q": 811,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 62,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 157,
+        "q": 3331,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 62,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 62,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              6,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 157,
+        "q": 5011,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 62,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 62,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              6,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 157,
+        "q": 5851,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 62,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 62,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              6,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 1
+          },
+          {
+            "exponents": [
+              6,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 61,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              6,
+              6,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 157,
+        "q": 6691,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 62,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 62,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              6,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 1
+          },
+          {
+            "exponents": [
+              6,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 61,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              6,
+              6,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "excess-too-large"
+          }
+        ]
+      },
+      {
+        "r": 163,
+        "q": 811,
+        "trace": [
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "split",
+            "axis": 0
+          },
+          {
+            "exponents": [
+              2,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 62,
+            "decision": "no-abundance"
+          },
+          {
+            "exponents": [
+              4,
+              4,
+              2,
+              4,
+              3,
+              3
+            ],
+            "free": 63,
+            "decision": "excess-too-large"
+          }
+        ]
+      }
+    ]
+  }
+]

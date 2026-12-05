@@ -1,0 +1,32 @@
+repeated False r 73 prefix nodes 3 q < 69379200/64843
+terminal 73 811 1 {'excess-too-large': 1}
+repeated False r 103 prefix nodes 3 q < 24472800/119107
+repeated False r 127 prefix nodes 3 q < 1885950/12589
+repeated False r 151 prefix nodes 5 q < 81540000/18581
+terminal 151 811 3 {'split': 1, 'no-abundance': 1, 'excess-too-large': 1}
+terminal 151 3331 3 {'split': 1, 'no-abundance': 1, 'excess-too-large': 1}
+repeated False r 157 prefix nodes 1 q < 23874048/3803
+terminal 157 811 3 {'split': 1, 'no-abundance': 1, 'excess-too-large': 1}
+terminal 157 3331 5 {'split': 2, 'no-abundance': 2, 'excess-too-large': 1}
+terminal 157 5011 7 {'split': 3, 'no-abundance': 3, 'excess-too-large': 1}
+terminal 157 5851 9 {'split': 4, 'no-abundance': 4, 'excess-too-large': 1}
+repeated False r 163 prefix nodes 1 q < 12393216/4861
+terminal 163 811 3 {'split': 1, 'no-abundance': 1, 'excess-too-large': 1}
+Complete 6 r primes, 16 prefix nodes, 8 pairs, 34 terminal nodes.
+repeated True r 73 prefix nodes 3 q < 136857600/102247
+terminal 73 811 1 {'excess-too-large': 1}
+repeated True r 103 prefix nodes 3 q < 193881600/925417
+repeated True r 127 prefix nodes 3 q < 34214400/226279
+repeated True r 151 prefix nodes 5 q < 648000000/119249
+terminal 151 811 3 {'split': 1, 'no-abundance': 1, 'excess-too-large': 1}
+terminal 151 3331 3 {'split': 1, 'no-abundance': 1, 'excess-too-large': 1}
+terminal 151 5011 7 {'split': 3, 'no-abundance': 2, 'excess-too-large': 2}
+repeated True r 157 prefix nodes 1 q < 47443968/5633
+terminal 157 811 3 {'split': 1, 'no-abundance': 1, 'excess-too-large': 1}
+terminal 157 3331 5 {'split': 2, 'no-abundance': 2, 'excess-too-large': 1}
+terminal 157 5011 5 {'split': 2, 'no-abundance': 2, 'excess-too-large': 1}
+terminal 157 5851 7 {'split': 3, 'no-abundance': 3, 'excess-too-large': 1}
+terminal 157 6691 7 {'split': 3, 'no-abundance': 3, 'excess-too-large': 1}
+repeated True r 163 prefix nodes 1 q < 49268736/17471
+terminal 163 811 3 {'split': 1, 'no-abundance': 1, 'excess-too-large': 1}
+Complete 6 r primes, 16 prefix nodes, 10 pairs, 44 terminal nodes.
