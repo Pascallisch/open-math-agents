@@ -1,0 +1,4 @@
+exact synthetic five-gap normalized tests 177000
+attainable correlated q-row shifts 8844 higher-row joins 168
+independent exact stationary saturation identities 1764
+u=3,5 parity obstruction checked across square fixtures

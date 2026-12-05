@@ -1,0 +1,1 @@
+{"primes_tested":61022,"eligible":4193,"distinct_rows":44,"windows":8792721,"counts":{"quotient_below_minimum":1710509,"too_abundant":7078246,"possible_supports":3966,"covered_integers":5369,"prime_pairs_tested":271},"relevant_ranks":[411,451],"largest_integer":43000420290,"widest_interval":876,"survivors":[],"planted":[8,419,12236993,39,[2]]}

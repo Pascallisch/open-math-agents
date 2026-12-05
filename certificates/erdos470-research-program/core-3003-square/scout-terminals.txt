@@ -1,0 +1,3 @@
+13 5 123 251 5 5003 two-row normalized holes 25 lambda interval 1255 61740 initial width 365669 exponents checked 1..5
+17 5 181 367 5 7331 two-row normalized holes 25 lambda interval 1835 132848 initial width 790804 exponents checked 1..5
+13 7 163 331 5 7013 two-row normalized holes 25 lambda interval 2317 107900 initial width 673637 exponents checked 1..5
