@@ -2475,6 +2475,63 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "general-matched-reciprocal",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For X=GK, D(X)=D(XU)=2G, fresh unitary U>1, single-block U is impossible and Σ_{p|U}1/p>G/X without rank or scale restrictions. If proper-X gap is at most two, any fresh p<X splits the old seam; with a qualifying central interval the full recovered prefix then has one possible 2G seam.",
+      "attribution": "Director sharpened the reciprocal obstruction using exact reciprocal index and a two-event union bound; Team Nonexistence independently checked arithmetic and supplied the roughness-free seam argument building on prior work.",
+      "source": "../hundredthirtythird/rank-free-seam-transfer.md",
+      "depends_on": [
+        "seed906465-terminal-seam-split"
+      ],
+      "candidate_scope_and_significance": "A seed-independent multiplicative-additive trigger. Rough matched supports with insufficient reciprocal mass cannot occur at any rank.",
+      "open_obligation": "Force at least one fresh p<X beyond the current mass/rank restrictions or handle a true old seam directly.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "general-two-terminal-seam",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a certified alternate odd seed and an actually recovered deficient unitary prefix satisfying the stated additive and explicit width assumptions, every abundant completion by two distinct fresh odd prime powers is semiperfect if the deficiency is unmatched or, when matched, a grouped prime is below the anchor. No bounds on grouped rank, terminal ratio or exponents.",
+      "attribution": "Director transported the one-window proof; Team Nonexistence independently checked the connector simplification, single Q shift, arbitrary-power cases and row disjointness.",
+      "source": "../hundredthirtythird/rank-free-seam-transfer.md",
+      "depends_on": [
+        "general-matched-reciprocal",
+        "seed906465-terminal-seam-split"
+      ],
+      "candidate_scope_and_significance": "Closes the old nominal five-inverse lopsided lane whenever the seam has genuinely split, across actual rather than synthetic odd cores.",
+      "open_obligation": "Unrestricted ordinary-center recovery and any true old seam remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-matched-lopsided-controls",
+      "status": "independently reproduced computation",
+      "statement_and_hypotheses": "Of 16 fixed old certified anchors, exactly two yield a matched unitary extension by two distinct singleton primes, from 9405 and 532455. On actual Y=29169504045 the lopsided P=648211693, Q=852288057370489 yields exact excess inside the old nominal gap yet has an explicit 30-coin proper divisor certificate.",
+      "attribution": "Director found the two exact inverse prefixes and stress control; Team Nonexistence independently verified primality, size, subset and all arithmetic, and found a second actual lopsided low-excess control.",
+      "source": "../hundredthirtythird/actual-matched-controls.md",
+      "depends_on": [
+        "general-two-terminal-seam"
+      ],
+      "candidate_scope_and_significance": "Shows the recovered hypotheses and the old-window obstruction are genuinely realizable, not merely formal arithmetic.",
+      "open_obligation": "Realize and analyze true old-seam lopsided candidates; none of these controls is weird.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rough45-k1-fixed-cofactor-inversion",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For fixed B=H² in the exact one-odd-block rough excess-42 lane, A=13σ(B)−7, Δ=15B−13σ(B) must be positive, and only q=A/Δ can occur at exponent one. At a>1, q|A, v_q(A)=1, q<15B/Δ and the unique possible exponent is v_q(A+7q); test exact equality.",
+      "attribution": "Team Existence derived cofactor inversion and congruence; director independently checked identity and forced exponent and reproduced its fixed-cofactor control.",
+      "source": "../hundredthirtythird/k1-exact-inversion-review.md",
+      "depends_on": [
+        "rough45-k1-output-split"
+      ],
+      "candidate_scope_and_significance": "The exact witness equation is finitely decidable at each square cofactor without enumerating exponents or q heights.",
+      "open_obligation": "Choose unbounded square cofactors for which the same prime meets the arithmetic and output restrictions.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "deficit-twelve-three-base-seed-exclusion",
       "status": "internally independently checked theorem",
       "statement_and_hypotheses": "M=45 is the only odd core divisible by 3 and having at most two distinct prime factors with deficiency 12. Its G=3 lattice is complete. No core of shape 3^a5^b p^e with all exponents positive and fresh p≥7 has deficiency 12.",

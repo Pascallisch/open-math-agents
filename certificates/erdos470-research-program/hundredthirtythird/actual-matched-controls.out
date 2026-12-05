@@ -1,0 +1,5 @@
+Complete 16 fixed-anchor singleton-pair inverses: [(9405, 45, 211, 14699, 29169504045), (532455, 231, 4561, 4657, 11309651426535)]
+Both actual matched prefixes: exact root bitsets, fold certificates, size and deficiency.
+Actual lopsided control N= 16115074180713856542359180994762465 E= 6096430955070 distinct proper-divisor excess certificate= 30 coins
+Former nominal window offset E-PX= -17595 ; scaled seam and base remainder sum exactly.
+Independent low-target lopsided control: E= 18810 distinct proper coins= 22

@@ -8,6 +8,16 @@ December 5 whole-cap, exact seed and rough-45 tranche. Director personally revie
 
 | Current artifact path | SHA-256 |
 |---|---|
+| hundredthirtythird/rank-free-seam-transfer.md | f2583e23ddc104f6cf4b8b82b57f0854fba2411e13d34882eb64e7260e60ddb5 |
+| hundredthirtythird/rank-free-seam-transfer-section3-audit.md | 09be32a50c8b96e773c28f584cea12a54db169e734c33233ca5ccc966ab98244 |
+| hundredthirtythird/matched-old-seam-general-audit.md | de897a089a9caff63b5fdf18dd0ff12343ab2e952e44ec7f0a6df15c069e920a |
+| hundredthirtythird/actual-matched-controls.md | f230b7f64844e62d2cf228d576acb0a4c994df5e6248f719ddbc74934d3749b2 |
+| hundredthirtythird/actual-matched-controls.py | 0602d57fd59225bebdf7d2e4ce1865575ff430c6548f088aa6289fbf769aa4e8 |
+| hundredthirtythird/actual-matched-controls.out | f3021059926362b5e60ee5310582712e3fe08df7e280e252407ea04a4f97d7c7 |
+| hundredthirtythird/k1-exact-inversion-review.md | 3a743f84d6fb35d769acf96fe0c2983167db0a626dc48b26e6a981a9a3414183 |
+| hundredthirtythird/k1-cofactor-divisibility.md | 6beaa0031de07f45496ba8478e2808bf1f589bf5dfdf6ff56ea802289550aa7d |
+| hundredthirtythird/k1-cofactor-divisibility.py | 628f927482018e55d1ce9cf7a70c431639b4354b3be545ea58f8c6f66f58981b |
+| hundredthirtythird/k1-cofactor-divisibility.out | 0932283bcf3f75e2fb4c4c90bb0dd2a1ed66333643986aaafe31249447fa7ee2 |
 | hundredthirtysecond/two-terminal-seam.md | 2deca61365fc47ffcf4d97e325c3ef0ff623839559166771ff55ce53457057e9 |
 | hundredthirtysecond/seed107-two-terminal-audit.md | eda0f5f2af60624d8e826470d6472e8a061eaad24b890be4c5879cd714bd4a46 |
 | hundredthirtysecond/seam-replay.py | d6031e24fd65fae21153ac0b7774d20c586b4ea1c29c087d598b86ec1946bdd0 |
