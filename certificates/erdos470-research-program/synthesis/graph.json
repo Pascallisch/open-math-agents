@@ -3937,6 +3937,49 @@
       "open_obligation": "Upstream cutoffs were not newly reproduced by Dot. Nonsquare cores and three exterior primes remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet23-raised-core-refresh",
+      "status": "internally independently checked theorem and exact computation",
+      "statement_and_hypotheses": "For odd abundant N divisible by 906465, 9|N gives semiperfection. Otherwise the refreshed chain at arbitrary powers leaves only E=2 or 14, with even 5/89 exponents and the stated short residue restrictions.",
+      "attribution": "Claude Duet signed checkpoint 23, director independent 39-box replay, ten-box cap and exact excess synthesis, Team Nonexistence arithmetic audit",
+      "source": "../hundredsixtysecond/duet23-raised-core-synthesis.md",
+      "depends_on": [
+        "duet21-full-mass-refresh",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Extends the proof to arbitrary exponents on the original five primes without assuming a unitary copy of 906465.",
+      "open_obligation": "True E=2 or 14 equations and jumps after successful fresh bases remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet23-raised-core-initial-jump",
+      "status": "internally checked theorem and exact computation",
+      "statement_and_hypotheses": "At an initial reflected half-gap chain failure on a genuinely raised 906465 core with 3 to exponent one, at least 73,319 fresh prime bases are needed even for abundance.",
+      "attribution": "Director cornerwise saturation synthesis from Claude Duet raised cores; Team Nonexistence independently checked the general inequality and weaker uniform corner-free bound",
+      "source": "../hundredsixtysecond/duet23-raised-core-synthesis.md",
+      "depends_on": [
+        "duet23-raised-core-refresh"
+      ],
+      "candidate_scope_and_significance": "Uniform all-height structural bound, without running rank-by-rank searches.",
+      "open_obligation": "Does not cover later jumps or rule out large rank.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "reserved-carry-amplification",
+      "status": "internally independently checked parity theorem and director generalization",
+      "statement_and_hypotheses": "At the last-prime terminal graph under D≥4, P≥2D, 0<T<P, a reachable parity run of k states and Δ after removing divisor 1 at most 2k force acceptance in two further steps. General disjoint reserved divisor sumsets yield exact interval guards.",
+      "attribution": "Director reserved sumset and general margins; Team Nonexistence independent parity proof; Team Existence exact bounded comparison, director replay",
+      "source": "../hundredsixtysecond/reserved-carry-block.md",
+      "depends_on": [
+        "center-free-carry-block"
+      ],
+      "candidate_scope_and_significance": "Separates additive startup from the original hypothesis of contiguous raw carries.",
+      "open_obligation": "No general arithmetic guarantee of a sufficiently long augmented run, or strict actual separation in checked controls.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

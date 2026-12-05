@@ -919,3 +919,5 @@ Reviewed Team Existence’s sparse-231 equation, both infinite-exponent support 
 2026-12-05T13:29Z — Inspected signed Duet checkpoint 16 and matched reported hashes, retained general normalization and audited carry corrections. Derived transfer to other gap-certified odd seeds and arbitrary comparable-layer prefixes, closed the D=1050 band with three/four remaining blocks. Both leads independently checked controls or proofs.
 
 2026-12-05T13:33Z — Derived exact low-exception divisibility for arbitrary odd K and checked surviving even-numerator truncation costs. Team Nonexistence independently audited. Team Existence ran the disjoint K≡3 residue class and confirmed the actual seed 84825.
+
+Personally reviewed Duet’s actual signed checkpoint 23 source, all 39 boxes by independent replay, raising seam and cap argument, and the two-excess and cornerwise initial-jump deductions. Reviewed the exact carry band and both separate team returns. The finite parity comparison is not a general theorem. [Review packet](../hundredsixtysecond/RESUME.md)
