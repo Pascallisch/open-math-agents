@@ -4,6 +4,17 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+December 5 aligned-core tranche. Director reviewed the exact seed proof, both independent exponent and progression audits, and the verified residue alignment. The director and Team Existence replayed independent arithmetic for the six-base exclusion.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredtwentythird/excess42.md | c5e06621185f0d9cccd15925725e2c9fef145881e206102785126d091cf082a4 |
+| hundredtwentythird/infinite-aligned-cores.md | f5b317cd2291683dc7927d2253930d4151b73c77cdec772f3fcf474fb0ff89d1 |
+| hundredtwentythird/output-alignment.md | 024806f4a7e6d28ca0264a921d62aad9ca18b38bb65e1e39b35b8c9317bd1c4f |
+| hundredtwentythird/excess42-independent-audit.md | de72fafe2612e17ca9ec037f6a3deea4d2fbb51a508acba5a22da49164d9a142 |
+| hundredtwentythird/aligned-core-audit.md | acfbff40da827d56b7b12ed5ada55c43f7c56c743d9c9b8c48d4e8583ab746ee |
+| hundredtwentythird/output-alignment-audit.md | b0b293ca4ac01749cfd4aad8da9246f319f1ef7c9ac96f94a8a0e5111aa4ac2e |
+
 December 5 next tranche. Director read both new mathematical audits and the source scope, independently reran the primitive-abundance control certificates, and incorporated the corrected parity endpoint in the carry proof.
 
 | Current artifact path | SHA-256 |

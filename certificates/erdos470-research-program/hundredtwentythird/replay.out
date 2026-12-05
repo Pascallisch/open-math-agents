@@ -1,0 +1,10 @@
+$ python -BI rank_six.py
+support (43, 47, 53, 59, 61, 67) nodes 4 stats [0, 0, 0, 2] hits 0
+support (43, 47, 53, 59, 61, 71) nodes 5 stats [3, 0, 0, 4] hits 0
+support (43, 47, 53, 59, 61, 73) nodes 3 stats [2, 0, 0, 2] hits 0
+squarefree tail rank at least 15; rank-six tails have one or two odd exponents before exact exclusion
+$ python -BI existence-exact-audit.py
+seed hole count, first seven holes, gcd: 62 [2, 7, 11, 22, 26, 38, 42] 6
+rank-six supports only: {43,47,53,59,61,67} or {43,47,53,59,61,73}; both excluded
+squarefree support ≥15; odd prime count required
+deficient split-output control q, normalized residual, actual excess: 2246281 -110067360 -660404118

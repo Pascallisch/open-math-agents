@@ -1893,6 +1893,52 @@
         "bounded-gap-unbounded-deep-holes"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "core-5-times-3-power-output-alignment",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For W=5·3^a, all multiples of 3 up to the proper sum are proper subset sums, and no two holes differ by 2. The actual excess of every odd unitary extension also belongs to 3Z. Therefore when that excess is at most the proper sum of W the extension is semiperfect.",
+      "attribution": "Director proved the simultaneous digit induction; Literature Scout independently checked all cases and boundaries.",
+      "source": "../hundredtwentythird/output-alignment.md",
+      "depends_on": [
+        "bounded-gap-unbounded-deep-holes",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Explains why the deep holes alone do not yield a low-excess witness.",
+      "open_obligation": "Extend arithmetic-compatibility arguments to more general cores, or avoid them constructively.",
+      "combine_with": [
+        "aligned-frozen-holes"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "aligned-frozen-holes",
+      "status": "internally independently checked construction",
+      "statement_and_hypotheses": "For every sufficiently large even a, t=3^a admits a prime q≡31 mod60 in ((5t−1)/2,(7t+5)/2). W=5tq is deficient, has proper-sum gap two, and the missing h=q+(3t−5)/2 persists in extensions by bases>h. The target lies in the core gcd and parity classes. Exact excess h in such an extension would give an odd weird witness.",
+      "attribution": "Director generalized the gap-two core found independently with Literature Scout and the first aligned core found by Team Existence. Team Nonexistence independently verified the infinite proof; Literature Scout checked the rough tail estimate.",
+      "source": "../hundredtwentythird/infinite-aligned-cores.md",
+      "depends_on": [
+        "bounded-gap-unbounded-deep-holes",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Gives infinitely many structurally valid witness targets, unlike a generic hole which may lie in an impossible output class.",
+      "open_obligation": "Solve an exact excess equation or prove an arithmetic obstruction for the constructed targets. Increasing the core size also increases the necessary rough tail rank.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "excess42-rank-and-power-exclusions",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For W=1395 and fresh V with all bases>42, excess 42 is equivalent to 416σ(V)−465V=7 and suffices for odd weirdness. Any such V has at least seven distinct primes, at least fifteen if squarefree, and is not a perfect kth power for k divisible by 2 or 3.",
+      "attribution": "Team Existence found the seed and support reductions. Director derived the modular and monotone obstructions and a separate cap-free tail-error computation. Both teams independently checked exact exclusions.",
+      "source": "../hundredtwentythird/excess42.md",
+      "depends_on": [
+        "aligned-frozen-holes"
+      ],
+      "candidate_scope_and_significance": "Rules out every exponent tuple at the first feasible support and restricts entire perfect-power classes at every rank.",
+      "open_obligation": "Decide the exact affine divisor-sum equation at unrestricted rank. No candidate yet.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

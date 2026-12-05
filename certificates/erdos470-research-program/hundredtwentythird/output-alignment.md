@@ -1,0 +1,11 @@
+# Why the frozen holes do not yield a low-excess witness for the constructed cores
+
+Director, 5 December 2026, independently checked by Literature Scout. This is a follow-up to the published gap-two counterfamily. It is an exact obstruction to the straightforward witness use of that family, not an assertion about every excess in its completions.
+
+For `W=5·3^a`, `a≥1`, all multiples of 3 in `[0,s(W)]` are sums of distinct proper divisors of `W`, despite the arbitrarily deep holes in the other residue classes. Moreover the missing values within `[0,s(W)]` never differ by 2.
+
+Prove both assertions simultaneously with the recurrence `X_a={0,1,5,6}+3X_{a−1}`, starting from `X_0={0,1}` (its internal hole set is empty). Write `A=X_{a−1}` and `s=max A`. If two omissions in `[0,s]` never differ by 2, `A∪(A+2)=[0,s+2]`: for `2≤j≤s` one of `j,j−2` is in `A`, and the four boundary values follow from `0,1,s−1,s∈A`. This yields every multiple of 3 in the new hull `[0,3s+6]`. The possible other omissions have forms `1+3u` and `5+3v`, with `0≤u≤s+1`, `−1≤v≤s`, respectively. Two holes of the same type cannot differ by 2. For a cross pair to differ by 2 one must have `u=v+2`. At `v=−1` the corresponding `u=1` is represented; at `u=s+1` the corresponding `v=s−1` is represented. Otherwise `u,v` are in the old hull and cannot both be missing. This closes induction.
+
+Literature Scout observed that this partitions the holes exactly: each of the two nonzero residue classes contains an affine image of every old hole plus one boundary hole. Hence there are exactly `2^(a+1)−2` holes in the new proper-sum hull. The scout independently checked the counts through `a=8` with bitsets.
+
+For an odd unitary extension `N=WV`, both `N` and `σ(N)` are multiples of 3 because `3|W` and `σ(W)=3(3^{a+1}−1)`. Consequently its actual excess is a multiple of 3. If that excess satisfies `0<E≤s(W)`, it is represented by the old proper divisors and `N` is semiperfect. In the consecutive-prime construction the first fresh prime `q<3·3^a−5<s(W)`; hence any stubborn excess below `q`, where only the old coins can contribute, is automatically represented. A useful constructive replacement needs a frozen hole in the arithmetic output range actually occupied by `E`, not merely an interior missing sum.
