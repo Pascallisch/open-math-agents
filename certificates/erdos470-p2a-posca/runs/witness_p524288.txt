@@ -1,0 +1,1 @@
+DONE y=6864928560158761802717678770130889 E=[6, 18] P0=524287 p in [524288,539999] stats={'pairs': 12253043, 'Cneg_break': 83, 'M0': 0, 'unbounded_p': 0} solutions=0

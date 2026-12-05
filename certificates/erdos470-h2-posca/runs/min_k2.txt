@@ -1,0 +1,1 @@
+DONE k=2 AMAX=12 RCAP=100000000 [] counts={'representable_greedy': 6864, 'representable_dfs': 2310, 'nonminimal': 96} truncated=0

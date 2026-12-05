@@ -1,0 +1,6 @@
+control N=3^2*7^2*11^2*13*181^2=22726076373 excess=687960 status=representable_greedy subset(6 distinct proper divisors)=[543543, 125433, 17919, 1001, 63, 1]
+detector control 70 excess 4 WEIRD
+detector control 836 excess 8 WEIRD
+detector control 12 excess 4 representable_greedy
+detector control 945 excess 30 representable_greedy
+CONTROL OK

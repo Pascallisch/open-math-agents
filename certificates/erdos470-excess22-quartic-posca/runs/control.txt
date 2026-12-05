@@ -1,0 +1,10 @@
+control qs=(23,) exps=[4] K=279819 L=292538 found=[(23,)] untested=0 OK
+control qs=(23, 29) exps=[4, 2] K=195964845 L=212180474 found=[(23, 29)] untested=0 OK
+control qs=(23, 29) exps=[2, 4] K=122117884 L=132217419 found=[(23, 29)] untested=0 OK
+control qs=(23, 29, 31) exps=[4, 2, 2] K=96041388441 L=107451266222 found=[(23, 29, 31)] untested=0 OK
+control qs=(23, 29, 31) exps=[2, 4, 2] K=56752108248 L=63491745239 found=[(23, 29, 31)] untested=0 OK
+control qs=(23, 29, 31) exps=[2, 2, 4] K=391557265742 L=438053676441 found=[(23, 29, 31)] untested=0 OK
+control qs=(23, 29, 31, 37) exps=[2, 2, 2, 4] K=153528377492002 L=176524648994333 found=[(23, 29, 31, 37)] untested=0 OK
+control qs=(29, 41, 43, 59, 61) exps=[2, 2, 4, 2, 2] K=52198273410066252172 L=58669663596681870587 found=[(29, 41, 43, 59, 61)] untested=0 OK
+control qs=(23, 29, 31) exps=[2, 2, 2] K=335303566 L=375107417 found=[(23, 29, 31)] untested=0 OK
+CONTROL OK

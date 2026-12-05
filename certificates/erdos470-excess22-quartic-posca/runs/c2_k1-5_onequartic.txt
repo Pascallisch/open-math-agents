@@ -1,0 +1,15 @@
+c=2 k=1 quartic_index=0 exps=[4] K=18886 L=20625 cap=10000000 penultimate_primes_tested=0 last_solves=1 solutions=0 untested_intervals=0
+c=2 k=2 quartic_index=0 exps=[4, 2] K=18886 L=20625 cap=10000000 penultimate_primes_tested=1 last_solves=1 solutions=0 untested_intervals=0
+c=2 k=2 quartic_index=1 exps=[2, 4] K=18886 L=20625 cap=10000000 penultimate_primes_tested=1 last_solves=1 solutions=0 untested_intervals=0
+c=2 k=3 quartic_index=0 exps=[4, 2, 2] K=18886 L=20625 cap=10000000 penultimate_primes_tested=7 last_solves=7 solutions=0 untested_intervals=0
+c=2 k=3 quartic_index=1 exps=[2, 4, 2] K=18886 L=20625 cap=10000000 penultimate_primes_tested=7 last_solves=7 solutions=0 untested_intervals=0
+c=2 k=3 quartic_index=2 exps=[2, 2, 4] K=18886 L=20625 cap=10000000 penultimate_primes_tested=7 last_solves=7 solutions=0 untested_intervals=0
+c=2 k=4 quartic_index=0 exps=[4, 2, 2, 2] K=18886 L=20625 cap=10000000 penultimate_primes_tested=154 last_solves=154 solutions=0 untested_intervals=0
+c=2 k=4 quartic_index=1 exps=[2, 4, 2, 2] K=18886 L=20625 cap=10000000 penultimate_primes_tested=153 last_solves=153 solutions=0 untested_intervals=0
+c=2 k=4 quartic_index=2 exps=[2, 2, 4, 2] K=18886 L=20625 cap=10000000 penultimate_primes_tested=153 last_solves=153 solutions=0 untested_intervals=0
+c=2 k=4 quartic_index=3 exps=[2, 2, 2, 4] K=18886 L=20625 cap=10000000 penultimate_primes_tested=153 last_solves=153 solutions=0 untested_intervals=0
+c=2 k=5 quartic_index=0 exps=[4, 2, 2, 2, 2] K=18886 L=20625 cap=10000000 penultimate_primes_tested=7824 last_solves=7824 solutions=0 untested_intervals=0
+c=2 k=5 quartic_index=1 exps=[2, 4, 2, 2, 2] K=18886 L=20625 cap=10000000 penultimate_primes_tested=7662 last_solves=7662 solutions=0 untested_intervals=0
+c=2 k=5 quartic_index=2 exps=[2, 2, 4, 2, 2] K=18886 L=20625 cap=10000000 penultimate_primes_tested=7571 last_solves=7571 solutions=0 untested_intervals=0
+c=2 k=5 quartic_index=3 exps=[2, 2, 2, 4, 2] K=18886 L=20625 cap=10000000 penultimate_primes_tested=7561 last_solves=7561 solutions=0 untested_intervals=0
+c=2 k=5 quartic_index=4 exps=[2, 2, 2, 2, 4] K=18886 L=20625 cap=10000000 penultimate_primes_tested=7561 last_solves=7561 solutions=0 untested_intervals=0
