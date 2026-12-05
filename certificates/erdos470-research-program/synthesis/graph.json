@@ -4169,6 +4169,83 @@
       "open_obligation": "Too large for a straightforward census; no bound on r.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "even-excess-fixed-kernel-tail-budget",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For 3∥N at excess 2 or 14, fix the squarefree kernel K of H=N/3 and a bound t on rank of a proper unitary anchor U containing every odd block. If V=H/U and Q is its least prime, log V is at least a constant times Q^γ√(log Q log log Q) for large Q, with γ=3/(2I(U))≥1+η_t. Almost all of the index budget comes from successor labels exceeding the growing menu. The bounds are uniform over U, not K.",
+      "attribution": "Director transfer and uniformity, Team Nonexistence independent reconstruction, Literature Scout conductor and quantitative source check; prior averaged-menu argument credited",
+      "source": "../hundredsixtyninth/fixed-kernel-tail-height.md",
+      "depends_on": [
+        "shifted-even-denominator-stop-marker",
+        "fixed-odd-excess-growing-tail-mass"
+      ],
+      "candidate_scope_and_significance": "Controls arbitrary ranks and exponent heights of the square tail from a bounded-rank moving anchor.",
+      "open_obligation": "No contradiction at fixed K, no uniform claim when K grows, no global rank bound.",
+      "combine_with": [
+        "e14-square-four-core-three-fresh",
+        "e14-singleton-split-denominator"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e14-singleton-split-denominator",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "At exact excess 2w, w=1 or 7, let N=3Bq with 3∥N, B square, q∤B prime and 7²|B if w=7. Then D=3B−2σ(B)>0 is 1 mod12, D(q+1)=3B−w and every prime ℓ of D not dividing 3w splits for 3w. For w=7, v7(D)≤1 and (q+1)/7^(1−v7(D)) is a nonresidue mod7. A deficit-one B yields two conditional prime tests for actual weirdness.",
+      "attribution": "Director split-denominator and deficit-one construction; Team Nonexistence independent audit and unified 7-adic refinement; Team Existence fixed-core inversion",
+      "source": "../hundredsixtyninth/singleton-denominator.md",
+      "depends_on": [
+        "e14-lean-exact-whitelist",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Dual filter on missing index mass rather than on the divisor-sum output. Applies at unrestricted square rank.",
+      "open_obligation": "Repeated odd supplier and existence of a deficit-one square remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e14-fixed-three-fresh-square-pairs",
+      "status": "internally independently reproduced exact computation",
+      "statement_and_hypotheses": "For A=5²7⁴89²97⁴, N=3Ar²s²q^a, with distinct fresh primes, q the sole odd block and unique 7 supplier, a=1 mod4 and q in the prescribed lane, E14 is impossible. The inverse covers 48 square prefixes and arbitrary q exponent.",
+      "attribution": "Team Existence derivation and implementation; director exact replay and check of strict index windows",
+      "source": "../hundredsixtyninth/e14-three-fresh-square-pairs.md",
+      "depends_on": [
+        "e14-square-four-core-three-fresh",
+        "e14-nonsquare-odd-supplier"
+      ],
+      "candidate_scope_and_significance": "Eliminates an actual three-fresh family for unrestricted supplier exponent.",
+      "open_obligation": "Other fixed-core even heights, different core exponents or different suppliers remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e14-abundant-split-controls",
+      "status": "checked exact construction controls — semiperfect",
+      "statement_and_hypotheses": "Five constructed positive-E members of the three-fresh lane have exact coprimality, unique 7 supplier and the required quadratic character at every actual odd output prime other than 7. They are all semiperfect by explicit distinct proper divisors summing to their actual excess.",
+      "attribution": "Director controls and direct certificates; Team Nonexistence independent factorization and modular failures for the first",
+      "source": "../hundredsixtyninth/e14-three-fresh-controls.md",
+      "depends_on": [
+        "e14-fixed-three-fresh-square-pairs",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Abundance plus factorwise splitting cannot by themselves yield the target or block existence in this lane.",
+      "open_obligation": "The actual divisor-sum equality remains the constructive bottleneck.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e14-deficit-one-fixed-core-inverse",
+      "status": "internally independently reproduced exact computation",
+      "statement_and_hypotheses": "There is no square B=A p^(2e) with 3∤B and fresh p attaining 3B−2σ(B)=1 for A=5²7⁴89²97⁴. For the same A, testing the necessary split denominators through 1000 closes the requested one-fresh square precursor to E2/E14.",
+      "attribution": "Team Existence congruence and factorization certificate; director independent congruence and factor enumeration",
+      "source": "../hundredsixtyninth/deficit-one-square-inverse.md",
+      "depends_on": [
+        "e14-singleton-split-denominator"
+      ],
+      "candidate_scope_and_significance": "Replaces unbounded prime/exponent testing in a fixed-anchor shape with finite factors of 2σ(A)+D.",
+      "open_obligation": "Other A, more than one new squared block and larger D remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

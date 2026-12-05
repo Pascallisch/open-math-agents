@@ -933,3 +933,5 @@ Personally checked full parity and both supplier orders, all input-output exclus
 Personally checked the a=1mod4 complementary proof (low q43/q127 and independent q>=181 endpoint cover) and both exponent classes. Read incoming Dot R2-B pinned artifact and replayed all 718 stages including reduced-denominator controls.
 
 Personally rederived mixed-prime and square-supplier tests, ten inert prime certificates and both independent arithmetic implementations. Verified one-fresh terminal q149 and all-parity scope. Proved and checked the shifted abundancy STOP-marker argument and exact signed controls.
+
+- Hundredsixtyninth: personally reviewed the fixed-character transfer and uniform STOP gap, the singleton denominator derivation, Team Existence's exact inverse window and fixed-anchor p² test, and independent Team Nonexistence reconstructions. Directly certified five actual positive-excess controls by explicit divisor lists. Prior proof sources and roles are preserved in the graph and in the packet. Neither unrestricted moving-kernel tails nor a witness are established.
