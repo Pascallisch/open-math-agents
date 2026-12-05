@@ -1,0 +1,4 @@
+verified n 9018009 omissions [819]
+verified n 1521 omissions [507, 117, 39]
+odd squares <20000, count of integers per omission count {5: 6, 3: 1, 7: 5}
+actual cofactor y 9018009 6g 4914 subset (1, 3, 7, 9, 11, 13, 21, 33, 39, 63, 77, 91, 99, 117, 121, 143, 147, 169, 231, 273, 429, 441, 507, 539, 637, 693) formal terminal 22023
