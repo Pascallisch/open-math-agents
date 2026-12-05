@@ -4333,6 +4333,65 @@
       "open_obligation": "Cannot by itself handle unbounded base or arbitrary core; not the terminal lemma under independent blind audit.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "analytic-near-cap-spacing",
+      "status": "internally independently checked theorem and exact controls",
+      "statement_and_hypotheses": "For deficient H with proper subset sums P covering [F,s−F] and [0,d−1], old holes separated by more than d, 2≤d≤F, each fresh prime q in [(σ(H)+2F)/3,min(s,H−2F)] preserves that spacing at every height. With δ=s−q and low old holes Z the precise fringe is unchanged iff δ≥max Z and δ is not in Z+Z.",
+      "attribution": "Director analytic digit sets and induction; independently checked by Team Nonexistence; Duet near-cap measurements and former repeated carry graph credited",
+      "source": "../hundredseventysecond/analytic-three-spacing.md",
+      "depends_on": [
+        "repeated-layers-finite-carry",
+        "repeated-layers-fixed-anchor"
+      ],
+      "candidate_scope_and_significance": "Works for arbitrary moving core and arbitrary heights, with no enumerated prime family or rank bound.",
+      "open_obligation": "Handle smaller margins, low deficiency and beyond-s jumps.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "analytic-exact-replacement-anchor",
+      "status": "internally independently checked theorem and exact controls",
+      "statement_and_hypotheses": "In the same band, if the fringe changes put h=max Z and b=max{z∈Z:z>δ or δ−z∈Z}. The largest low hole at height k is precisely q^k h+(2q+b)(q^k−1)/(q−1). Hence a new exact center anchor requires no computation over the enlarged sumset.",
+      "attribution": "Director exact recurrence; Team Nonexistence independently reconstructed the upper/lower exclusion and confirmed an independent H=585 direct height-two example",
+      "source": "../hundredseventysecond/analytic-three-spacing.md",
+      "depends_on": [
+        "analytic-near-cap-spacing"
+      ],
+      "candidate_scope_and_significance": "Allows repaired Hq^k to serve as the next core with an explicit new anchor.",
+      "open_obligation": "Not a restriction on where the next prime will occur.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "analytic-906465-exact-prime-boundary",
+      "status": "internally checked corollary",
+      "statement_and_hypotheses": "For H=906465 and every fresh prime q, proper-divisor subset-sum holes of Hq^k are 3-separated for all positive k exactly on the prime side q≤786975. Above that boundary adjacent holes s+1 and s+2 occur at all heights.",
+      "attribution": "Director synthesis of prior whole-cap theorem and audited analytic band, with exact factor 786977=173·4549",
+      "source": "../hundredseventysecond/analytic-three-spacing.md",
+      "depends_on": [
+        "whole-cap-center-retention",
+        "analytic-near-cap-spacing"
+      ],
+      "candidate_scope_and_significance": "Turns a measured near-cap window into an exact first-step classification over all prime bases and exponents.",
+      "open_obligation": "Not a complete arbitrary-prefix analysis.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "analytic-repaired-margin-invariant",
+      "status": "director proof assembled from independently checked inputs",
+      "statement_and_hypotheses": "In the analytic band, D≥2F+6 survives all powers with the exact new anchor, and (s−2F)/H is nondecreasing. With initial s−2F≥2H/3, the union of established old and repaired regimes covers all fresh q≤s. Old-cap transitions can still drop out via low actual deficiency.",
+      "attribution": "Director proof combining audited replacement-anchor formula and prior whole cap",
+      "source": "../hundredseventysecond/analytic-three-spacing.md",
+      "depends_on": [
+        "analytic-exact-replacement-anchor",
+        "whole-cap-center-retention"
+      ],
+      "candidate_scope_and_significance": "Separates arbitrary-height near-cap jumps from genuinely large jumps and low-deficiency changes.",
+      "open_obligation": "Need to force good prefix order or handle precisely those escape regimes.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

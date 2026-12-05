@@ -254,3 +254,7 @@ Duet independently measured the near-cap low holes of 906465 and supplied a seam
 ### Repeated terminal layers
 
 For a fixed core and new prime, missing pairs of proper-divisor subsums at a fixed distance across **all** terminal exponents are decidable by a finite carry graph. Two exact replays verify that at 906465 every prime in the tested near-cap interval through the old proper-divisor sum retains 3-separated holes at arbitrary exponent. At five primes above the previous cap one also retains the original anchor F=92 at every height. The general proof now needs a uniform replacement anchor or a way around arbitrary old-prefix jumps, rather than merely repeating the first-power search. [Proof and independent checks](../hundredseventyfirst/repeated-layer-automaton.md).
+
+### Moving cores at the cap
+
+The carry-graph result now has an analytic proof for any deficient core with sufficiently separated holes and the stated upper-band inequalities. Within that band the precise test for preserving the old anchor is a twofold sumset test on the old low holes. If it fails, the largest new low hole at every height has an exact closed form, and the normalized center and high-deficiency margin persist. Together with the old whole-cap theorem this gives the exact first-step dividing prime for 906465, with all exponents. It focuses the unrestricted investigation on beyond-proper-sum jumps and low actual deficiency rather than another measured band.
