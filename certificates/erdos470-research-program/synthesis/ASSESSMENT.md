@@ -258,3 +258,7 @@ For a fixed core and new prime, missing pairs of proper-divisor subsums at a fix
 ### Moving cores at the cap
 
 The carry-graph result now has an analytic proof for any deficient core with sufficiently separated holes and the stated upper-band inequalities. Within that band the precise test for preserving the old anchor is a twofold sumset test on the old low holes. If it fails, the largest new low hole at every height has an exact closed form, and the normalized center and high-deficiency margin persist. Together with the old whole-cap theorem this gives the exact first-step dividing prime for 906465, with all exponents. It focuses the unrestricted investigation on beyond-proper-sum jumps and low actual deficiency rather than another measured band.
+
+### Only the holes in the excess lattice matter
+
+The exact lower holes after a repaired near-cap prime power form an affine recurrence. Modulo three there is a necessary and sufficient protection condition on the top of the old low fringe. This preserves representation of every possible excess in an arbitrary sequence of permitted repairs and ordinary steps until first abundance, without asking that every old hole remain unchanged. For core 906465 six previously unresolved fringe-changing primes are safe, while four genuinely lose a blanket lattice and must be checked at their actual excess. This is a new ordering obstruction rather than another bounded whole-number search.

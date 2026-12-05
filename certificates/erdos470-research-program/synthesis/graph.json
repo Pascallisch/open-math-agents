@@ -4392,6 +4392,52 @@
       "open_obligation": "Need to force good prefix order or handle precisely those escape regimes.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "near-cap-lower-hole-affine-orbit",
+      "status": "internally independently checked theorem and exact controls",
+      "statement_and_hypotheses": "In the analytic band with spacing >2, exact lower holes satisfy Z_k=A∪(qZ_(k−1)+T), where A consists of the quotient-zero and quotient-one sources, T the three sets of singleton digit shifts. This induces an exact finite graph modulo any g at all heights.",
+      "attribution": "Director exact affine formulation; Team Nonexistence independent proof and exact control cases",
+      "source": "../hundredseventythird/residue-safe-repair.md",
+      "depends_on": [
+        "analytic-exact-replacement-anchor",
+        "repeated-layers-finite-carry"
+      ],
+      "candidate_scope_and_significance": "Reduces what matters for true excess to much smaller residue state, independent of the number and scale of holes.",
+      "open_obligation": "Nonzero hole orbit alone does not force actual excess representability at a lost modulus.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "near-cap-exact-three-lattice",
+      "status": "internally independently checked theorem and two arithmetic checks",
+      "statement_and_hypotheses": "In this band if 3 divides H and σ(H) and old holes avoid 3, all multiples of 3 are represented in the new proper sumset at any positive height iff every old low hole z>s−q satisfies z=q mod3. The criterion is exact separately at each height. For H=906465 it preserves the full 105-lattice at 11 of 15 over-cap primes, including six whose fringe changes. The four exceptions lose the 105 and 210 lattices by heights one or two.",
+      "attribution": "Director residue criterion and exact classification; Team Nonexistence independent proof and true-coin examples; Duet near-cap experiments credited",
+      "source": "../hundredseventythird/residue-safe-repair.md",
+      "depends_on": [
+        "near-cap-lower-hole-affine-orbit",
+        "analytic-near-cap-spacing"
+      ],
+      "candidate_scope_and_significance": "Preserving complete fringe is unnecessary to preserve the full true-excess residue class, at unbounded height.",
+      "open_obligation": "Unsafe steps can still be semiperfect in a completed extension; full actual-excess classification is open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "ordered-safe-repair-semiperfection",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Start with a deficient odd core with the required proper center and spacing, 3 dividing both core and divisor sum, and full 3-lattice. Any finite chain of fresh prime powers through a first abundant crossing is semiperfect at and after crossing if each prior step and crossing meets old whole-cap retention or the analytic near-cap modulo-three protection criterion.",
+      "attribution": "Director arbitrary-rank combination, independently checked by Team Nonexistence",
+      "source": "../hundredseventythird/residue-safe-repair.md",
+      "depends_on": [
+        "near-cap-exact-three-lattice",
+        "whole-cap-center-retention",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Closes ordered classes with arbitrary rank and exponents even when the fringe changes and a replacement anchor grows.",
+      "open_obligation": "Cannot yet force an admissible ordering, a safe lattice at unsafe primes, or a representation at genuine beyond-s jumps.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
