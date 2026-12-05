@@ -8,6 +8,16 @@ December 5 whole-cap, exact seed and rough-45 tranche. Director personally revie
 
 | Current artifact path | SHA-256 |
 |---|---|
+| hundredthirtysixth/adjacent-prime-rows.md | 3ddefe417ba1df2edc90f567accc44bde854143a6ac7264364a11c44ada2aa2d |
+| hundredthirtysixth/proportional-cluster-adjacent-audit.md | e40f772acb7419d40bb508184ae775f3cd22bd7aff66e3870d64de60032d81ce |
+| hundredthirtysixth/six-terminal-adjacent-control.py | 8161fd444ccb2c0fb128df3a8458d06be113ada5effe065fbe7ec7a52c763691 |
+| hundredthirtysixth/six-terminal-adjacent-control.out | c452d7fc17bed7614ec43a7754fb782245ddcb9fd7bd0a50d90e03c1944d96ac |
+| hundredthirtysixth/e42-forced-cyclotomic.md | bdff20ede32f2525c0362354c811a38f208c0f13be526ef435edd5b33b070024 |
+| hundredthirtysixth/e42-forced-cyclotomic.py | 539144a4c02b37f8f91e4b302cbb51a62ece861ca50b156573e084e59023a0dc |
+| hundredthirtysixth/e42-forced-cyclotomic.out | 99df1d0594bdc49e5b42d8eadfe60240a644712027a4a85a39c1d5abf23abd82 |
+| hundredthirtysixth/e42-forced-cyclotomic-review.md | 6859847a785e77c5c875015aea32d8ef7b852c4d6417550ff3ad9439d764ca7c |
+| hundredthirtysixth/e42-euler-replay.py | 24da856e8d38948e1189eeba13ff21adb1f70c24c91f74d38a2be093e0f142a9 |
+| hundredthirtysixth/e42-euler-replay.out | ecf81f3d455645f0af5acf07707c7cefe1c4d4a0fa3d4a1adece8a4f6dc4c1d2 |
 | hundredthirtyfifth/four-terminal-closure.md | 717ea3a8a49313d6ab05f08e5cc8722a1005fed5cea36c2bab7ed6636511d973 |
 | hundredthirtyfifth/split-matched-three-tail-audit.md | 78fb464f23a7ee8267eb70eebf399a7222cd3064faca404acf11ab96cb5f0c8a |
 | hundredthirtyfifth/actual-four-control.py | 691fa298cd9a08063daf080cb935ad57adbed7602c57721d85c3a4c5cd97d8b7 |

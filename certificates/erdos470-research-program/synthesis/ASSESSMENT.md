@@ -1,5 +1,9 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+The comparable-row construction now uses only consecutive prime ratios. Adjacent moves connect every bounded-degree divisor grid, so the global largest-to-smallest ratio may grow without bound. An actual six-terminal example has every five-terminal product deficient and global spread beyond the old cap, yet its excess is represented exactly by 32 proper divisors. Audited proportional clusters can also fold, but actual normalized deficiency can fall from three to one, so this is not an unconditional recurrence. [Proof and independent audit](../hundredthirtysixth/adjacent-prime-rows.md) · [Exact control](../hundredthirtysixth/six-terminal-adjacent-control.py)
+
+Team Existence's singleton E42 lane now gives obligatory prime outputs from a specified cyclotomic factor, with an exact character on q and a moving-prefix example. The first square block requirement alone did not provide this output constraint. [Proof and replay](../hundredthirtysixth/e42-forced-cyclotomic.md)
+
 The recovered split argument no longer requires a matched starting deficiency for three or four arbitrary terminal prime powers. An exact comparable-cluster deficiency bound supplies the margin for the next proper row. The large first-prime cases at G=5 and G=7 use actual small-anchor offsets and the reserved companion. A genuine four-terminal lopsided control has every triple product deficient but explicit semiperfection at final abundance. [Proof and independent audit](../hundredthirtyfifth/four-terminal-closure.md) · [Exact positive control](../hundredthirtyfifth/actual-four-control.py)
 
 The singleton E42 lane now has an exact finite inverse over any one fresh square-cofactor block after a fixed prefix, even with unrestricted exponent. An actual rough near-threshold square cofactor misses the exact arithmetic. [Inversion and replay](../hundredthirtyfifth/e42-singleton-prefix.md)

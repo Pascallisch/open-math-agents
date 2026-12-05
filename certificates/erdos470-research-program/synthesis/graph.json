@@ -2636,6 +2636,65 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "adjacent-ratio-terminal-grid",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "In the established comparable-row theorem replace the global ratio pmax/pmin by max consecutive prime ratio, under unchanged actual center, anchor-span, starting-width and low-target conditions. An adjacent transfer connects every bounded-degree grid, giving the output row ratio bound at arbitrary rank and global prime spread.",
+      "attribution": "Director observed adjacent-degree connectivity and derived absolutely checkable controls; Team Nonexistence independently proved connectivity and checked row transfer.",
+      "source": "../hundredthirtysixth/adjacent-prime-rows.md",
+      "depends_on": [
+        "general-split-three-four-terminal"
+      ],
+      "candidate_scope_and_significance": "Removes a global prime-spread restriction at arbitrary terminal count and exponents.",
+      "open_obligation": "Recover usable initial center and handle truly large adjacent jumps or large first prime beyond the width.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "proportional-recovered-cluster",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "At a recovered split prefix with k=D/d≥3, r≤2k remaining over-cap bases and s_X≥D, a compatible initial cluster of at least two bases can fold under the exact actual-deficit width test; cluster boundaries use adjacent ratios. A concrete recovered ordinary step can lower normalized deficiency from three to one, so next proportionality is not ensured.",
+      "attribution": "Director developed quantitative transition and exact slack. Team Nonexistence audited and supplied the genuine 9405·211·14699 collapse warning.",
+      "source": "../hundredthirtysixth/adjacent-prime-rows.md",
+      "depends_on": [
+        "adjacent-ratio-terminal-grid",
+        "general-split-three-four-terminal"
+      ],
+      "candidate_scope_and_significance": "Reusable rank-independent transition, more permissive than a single global prime scale.",
+      "open_obligation": "Establish a strategy when relative deficiency collapses or large adjacent jumps persist.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-six-terminal-adjacent-control",
+      "status": "arithmetically checked computation",
+      "statement_and_hypotheses": "An actual 6-terminal unitary completion of a recovered split prefix has every five-terminal product deficient, a positive final excess with 32 distinct proper coins, and all adjacent prime ratios within C although global spread exceeds C.",
+      "attribution": "Director generated and arithmetically verified all factors, deficiencies, ratios and the explicit divisor-sum certificate.",
+      "source": "../hundredthirtysixth/six-terminal-adjacent-control.py",
+      "depends_on": [
+        "adjacent-ratio-terminal-grid",
+        "actual-four-terminal-positive-control"
+      ],
+      "candidate_scope_and_significance": "Shows an actual higher-rank completion covered by the new adjacent theorem but not by the old global-ratio criterion.",
+      "open_obligation": "It is semiperfect, not a witness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rough45-singleton-obligatory-output",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Any singleton E42 solution qH² contains an e≡2 mod3 exponent in H on p≡1 mod3. A prime v|2e+1, v≡2 mod3 gives an obligatory odd-valuation cyclotomic output ℓ≡2 mod3 in Φ_v(p), with (−105q/ℓ)=1. Unless ℓ=v, it satisfies ℓ≡2v+1 mod6v. A 43² block forces q a quadratic residue modulo 3500201 at any rank.",
+      "attribution": "Team Existence derived mandatory output channels and exact examples. Director independently checked the exponent, order and character logic and reproduced the two controls by trial division.",
+      "source": "../hundredthirtysixth/e42-forced-cyclotomic.md",
+      "depends_on": [
+        "rough45-singleton-fixed-square-prefix",
+        "rough45-k1-output-split"
+      ],
+      "candidate_scope_and_significance": "Constrains moving exact singleton families by forced prime outputs of an arbitrary-rank cofactor.",
+      "open_obligation": "No contradiction or witness in the full one-odd-block lane.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "deficit-twelve-three-base-seed-exclusion",
       "status": "internally independently checked theorem",
       "statement_and_hypotheses": "M=45 is the only odd core divisible by 3 and having at most two distinct prime factors with deficiency 12. Its G=3 lattice is complete. No core of shape 3^a5^b p^e with all exponents positive and fresh p≥7 has deficiency 12.",
