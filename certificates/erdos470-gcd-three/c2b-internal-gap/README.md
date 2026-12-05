@@ -43,7 +43,7 @@ The window F and the low holes are inherited; Lemma E says they cannot shrink be
 
 `recover2.py` covers c = 315 (s = 309) with escapes q ∈ {311, 313, 317, 331}, and every fresh prime r with q < r < 520 such that cqr is deficient: 126 cases.
 - Before r, P(cq) has 20 to 2,236 holes spread through the whole range.
-- After one more block r, every case satisfies W(F), with holes only in [0, F] and its mirror. Here F ≤ 3.01·q, and F = q + 2 for q = 311 (`r315.out`).
+- After one more block r, every case satisfies W(F), with holes only in [0, F] and its mirror. Here F ≤ 3.01·q. For q = 311 the window is F = 310 at r = 313 and F = q + 2 = 313 for every other r (`r315.out`; correction credited to the director, 09:40Z).
 
 `window.py` covers c = 105 (s = 87) with q ∈ {89, 97}, three recovering primes r each, and then six later primes p.
 - The window after r has F ≤ 3.9q.

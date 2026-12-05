@@ -60,3 +60,12 @@
 - **Lemma W (proved).** A window P ⊇ [F+1, s−F−1] survives every fresh prime p with p(ℓ+1) ≤ s − 2F − 1.
 - **Data.** In 126 cases on 315 and 18 on 105, one more block after the escape restores a window with F ≤ 3.9q, and later primes never enlarge it.
 - **Open.** The recovery lemma itself.
+
+## Checkpoint 13 (2026-12-05), C2-B: two escaped primes together
+
+`c2b-joint-fold/`.
+- **Lemma J and Theorem J.** Two escaped singleton primes q < r with r − q ≤ L and ⌈(q − L)/(r − q)⌉ ≤ s − 2g fold jointly. P(Xqr) then covers [F, σ(Xq)], with F = q(2g + k) + (r − q + 1)g.
+- **Consequence.** A weird N = Xqr needs E < F, which pins r within an interval of length F/δ_q.
+- **Checks.** 1,966 additive cases and 189 prime pairs on X = 105, with no failures.
+- **Seed 906465.** Applied with explicit gap conditions.
+- **Correction.** Checkpoint 12's F at q = 311 was corrected, following the director.
