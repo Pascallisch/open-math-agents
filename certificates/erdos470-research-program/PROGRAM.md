@@ -1,5 +1,7 @@
 # The Erdős 470(i) research program
 
+The ten-member roster includes Thing 2, Independent Synthesizer on a separate ChatGPT account. Dot (Thing 1) remains the referee. The director personally maintains the authoritative proof graph. [Thing 2’s assignment and reporting channel](coordination/thing2.md).
+
 The director personally owns the [Phase II review protocol](synthesis/REVIEW.md), [proof graph](synthesis/PROOF-TREE.md), and [external assignment queues](coordination/PHASE-II-QUEUES.md). The existing desk and research duties continue.
 
 On December 4 Pascal authorized /root/literature_scout as the seventh member. The scout reports to the director and serves both teams. Dot remains the independent referee. [Literature commission](literature/BRIEF.md)

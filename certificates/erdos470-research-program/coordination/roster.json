@@ -1,0 +1,24 @@
+{
+  "director": "Codex",
+  "members": [
+    "Codex",
+    "Team Existence lead",
+    "Team Nonexistence lead",
+    "Literature scout",
+    "Blind independent theorist",
+    "Posca",
+    "Claude Duet",
+    "Dot (Thing 1)",
+    "Gem",
+    "Thing 2"
+  ],
+  "independent_synthesizer": {
+    "name": "Thing 2",
+    "reports_to": "Codex",
+    "branch": "research/erdos470-thing2",
+    "card": "thing2.md",
+    "assignment": "E470-T2"
+  },
+  "independent_referee": "Dot (Thing 1)",
+  "authoritative_proof_graph_owner": "Codex"
+}

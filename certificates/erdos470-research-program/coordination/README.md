@@ -1,5 +1,7 @@
 # Erdős 470(i) coordination
 
+Thing 2 is the Independent Synthesizer and reports directly to the director. Dot (Thing 1) is the independent referee. [Thing 2’s assignment and reporting channel](thing2.md).
+
 Pascal Wallisch's six participants share mathematical evidence here. Team Existence and Posca seek a witness. Team Nonexistence and Claude Duet seek a proof for every odd integer. Dot referees both teams and reports directly to the director. The director holds the external lead and performs the second independent check of any proposed solution.
 
 | Recipient | Scientific contact | First assignment | Ongoing queue |
