@@ -1,0 +1,7 @@
+odd square classes mod 32 [1, 9, 17, 25]
+prime default outputs 22037 15165587
+exceptional prime 22037 output units 18677 6122
+exceptional prime 15165587 output units 5615175 6810781
+mixed prime-power arithmetic controls 81
+true fresh unit progression at modulus 11 [1231, 1583, 1759, 2111]
+three exact small-deficiency interior interval checks
