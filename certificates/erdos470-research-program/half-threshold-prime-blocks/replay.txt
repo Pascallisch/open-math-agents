@@ -1,0 +1,2 @@
+complete prime-power denominator windows 62 fractions tested 280807 first form 28 second form 3
+all fresh pairs for 9018009 at excess 1638 [(22051, 16186903, 3218864668078536477)]
