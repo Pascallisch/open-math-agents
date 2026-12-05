@@ -4246,6 +4246,49 @@
       "open_obligation": "Other A, more than one new squared block and larger D remain.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet24-whole-first-power-fringe",
+      "status": "internally independently checked theorem and exact computation",
+      "statement_and_hypotheses": "If deficient H has a proper-divisor center [F,s−F] and fresh prime q satisfies H+F≤2q≤H+s−2F+1 and q≥H−s+2F−1, Hq represents [q(F+2),q(s−F+1)−1]. If this reaches its midpoint one short fringe determines all holes. For seed 906465 no entire proper-divisor sumset in the tested near-cap band through s has adjacent holes.",
+      "attribution": "Claude Duet verified commit and original low-band measurements; director independent interval replay and three-layer whole-range extension",
+      "source": "../hundredseventieth/whole-first-power-seam.md",
+      "depends_on": [
+        "whole-cap-center-retention"
+      ],
+      "candidate_scope_and_significance": "Certifies actual gap-two behavior past the old cap without enlarging a computation to the full sumset.",
+      "open_obligation": "Higher exponents, uniform replacement anchors and arbitrary prefixes remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet24-true-seam-displacement",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For X odd deficient, σ(X) even and U odd coprime, write z=E(XU)−σ(X)/2. If v2(σ(X))≥3, v2(z)=1; if v2(σ(X))=1 then z is odd; if v2(σ(X))=2 then z is 0 mod4. In particular an exact center requires v2(σ(X))=2 and σ(X)/4 divides XU.",
+      "attribution": "Claude Duet seam-centre identity; director independent audit and displacement strengthening",
+      "source": "../hundredseventieth/whole-first-power-seam.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Excludes entire congruence classes of true-excess displacements at arbitrary rank.",
+      "open_obligation": "The permissible displacement residue class need not be wholly represented.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-1365-rank13-prefix-verified",
+      "status": "partial independent replay; full census open",
+      "statement_and_hypotheses": "The rank-thirteen branch with support prefix 257,293,443 and fourth fresh prime≥8000000 has one possible initial exponent tuple (4,2,2,1). Exact final-prime arithmetic reduces the fourth prime to [291880583,583761168], containing 14684681 primes. Thing 2 reports no terminal equalities in four exhaustive shards.",
+      "attribution": "Thing 2, external Independent Synthesizer; director independently reproduced all exponent boxes, endpoints, prime counts and plateau algebra, not the full equality checks",
+      "source": "../hundredseventieth/thing2-director-audit.md",
+      "depends_on": [
+        "thing2-1365-rank12-reported",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Narrow rank-thirteen arithmetic work with an independently confirmed exact setup.",
+      "open_obligation": "Obtain actual replay sources and verify terminal coverage before upgrading full result.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
