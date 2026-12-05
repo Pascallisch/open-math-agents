@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "odd primitive abundant": 557,
+    "one or both tests available": 557,
+    "some passing deletion": 556,
+    "direct semiperfection from a run or a center spanning the excess": 555,
+    "some initial residue run": 547,
+    "no passing deletion": 1
+  },
+  "examples": [
+    {
+      "n": 2205,
+      "E": 36,
+      "rows": [
+        [
+          3,
+          9,
+          97,
+          22,
+          47,
+          false
+        ],
+        [
+          5,
+          5,
+          300,
+          8,
+          140,
+          false
+        ],
+        [
+          7,
+          49,
+          33,
+          2,
+          12,
+          false
+        ]
+      ],
+      "residue_tests": [
+        false,
+        false,
+        true
+      ]
+    }
+  ]
+}

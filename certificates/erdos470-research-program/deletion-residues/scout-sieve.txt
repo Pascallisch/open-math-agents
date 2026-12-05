@@ -1,0 +1,11 @@
+quotient_only_failure 945
+quotient_only_failure 1575
+quotient_only_failure 6825
+quotient_only_failure 49875
+quotient_only_failure 266475
+quotient_only_failure 342225
+quotient_only_failure 351351
+quotient_only_failure 532875
+quotient_only_failure 587925
+quotient_only_failure 1073709
+{"limit": 3000000, "primitive_abundant_checked": 557, "center_fail": 1, "quotient_fail": 10, "both_fail": 0}
