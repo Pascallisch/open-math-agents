@@ -1,0 +1,5 @@
+normalized control: 43065 270 165 3 55 35 87 [165, 87, 3, 15]
+normalized control: 7245 486 345 3 115 47 483 [483, 3]
+supplier roots/signs: 17 [(4, -1)]
+supplier roots/signs: 257 [(16, -1), (48, 1)]
+first supplier: 1543 exponent at least 256, and r>10^163 for a=5

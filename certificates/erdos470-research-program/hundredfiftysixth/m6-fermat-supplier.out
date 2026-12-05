@@ -1,0 +1,5 @@
+modulus 5 roots [2] Euler characters [(2, 1)]
+modulus 17 roots [4] Euler characters [(4, 16)]
+modulus 257 roots [16, 48] Euler characters [(16, 256), (48, 1)]
+modulus 65537 roots [] Euler characters []
+first odd prime supplier at 257: 1543 certified bound r > 10^163

@@ -3633,6 +3633,20 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "precursor-exact-k-identity",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For exact precursor AV−Bσ(V)=1 and any prime-power block r^a||V with U=V/r^a, k=(A U−Bσ(U)−1)/R_(a−1) is a positive integer, A U=r+kR_a, Bσ(U)=r−1+kr^a and r does not divide k.",
+      "attribution": "Director and Team Nonexistence auxiliary identity and audit",
+      "source": "../hundredfiftyfifth/effective-slices.md",
+      "depends_on": [
+        "ordinary-cap-deficiency-dichotomy"
+      ],
+      "candidate_scope_and_significance": "The quotient identity applies even when the cofactor has multiple odd-exponent primes.",
+      "open_obligation": "Recover the actual divisor sum, not just its residue.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "precursor-dominant-odd-exponent-progression",
       "status": "internally independently checked theorem and exact computation",
       "statement_and_hypotheses": "Let V=r^a Z² be odd and coprime to 906465 with r prime, r∤Z and a≡5 mod 7657816320. If 8633V−8064σ(V)=1 then r^a<(8633/14632)Z².",
@@ -3697,8 +3711,7 @@
       "attribution": "Director proof, Team Nonexistence algebra audit, literature scout primary source",
       "source": "../hundredfiftyfifth/effective-slices.md",
       "depends_on": [
-        "ordinary-cap-deficiency-dichotomy",
-        "precursor-dominant-odd-exponent-progression"
+        "precursor-exact-k-identity"
       ],
       "candidate_scope_and_significance": "Unbounded rank/exponents in the square cofactor, arbitrary specified companion kernel; fixed-prime quartic bounds a polynomially in r for fixed ratio/kernel.",
       "open_obligation": "No joint finiteness in r and a or control of unbounded ratios/kernels.",
@@ -3746,6 +3759,50 @@
       ],
       "candidate_scope_and_significance": "Moves from a congruence-only example to an exact Diophantine identity with a precise remaining sigma gap.",
       "open_obligation": "Combine square identity with individual output primes and exact sigma equality.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-even-target-normalized-reservoir",
+      "status": "internally independently checked theorem with exact controls",
+      "statement_and_hypotheses": "For odd N at positive even excess E, proper d|N with d≤E<2d, and g|gcd(d,E), the reservoirs of scaled proper divisors of d/g, normalized exterior exchanges and proper anchors in [d,E] give an exact restricted subset-sum test for the actual target.",
+      "attribution": "Team Nonexistence normalized gap and exterior repair; director multi-anchor reservoir, normalized exchange filter and second control",
+      "source": "../hundredfiftysixth/normalized-exchange-reservoir.md",
+      "depends_on": [
+        "excess",
+        "exchange-budget-first-cut"
+      ],
+      "candidate_scope_and_significance": "Works also at a nonunitary cut. More anchors than normalized odd holes force actual semiperfection without full central interval coverage.",
+      "open_obligation": "No general guarantee of enough anchors, small enough holes or successful discrete exchange at every possible cut.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "square-supplier-fermat-budget",
+      "status": "internally independently checked theorem and exact computation",
+      "statement_and_hypotheses": "For odd square U and Fermat primes ℓ with t_ℓ=v_ℓ(σ(U)), U≥product L_ℓ^((ℓ−1)t_ℓ), where L_ℓ is the least odd prime 1 mod ℓ. Both the product budget and its proof permit shared suppliers and unrestricted rank.",
+      "attribution": "Director joint supplier bound; Team Existence independent fixed-k checks and 65537 exclusion",
+      "source": "../hundredfiftysixth/fermat-supplier-budget.md",
+      "depends_on": [
+        "precursor-exact-k-identity",
+        "exact-deficit-squarefree-output-character"
+      ],
+      "candidate_scope_and_significance": "In selected a≡5,k=14632 residue classes forces high input exponents, forbids specified r classes and rules out certain 65537 suppliers.",
+      "open_obligation": "Full equation has other k and r classes; no overall lower bound on an odd weird number is inferred.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-1365-rank12-reported",
+      "status": "computational result awaiting full independent coverage",
+      "statement_and_hypotheses": "Thing 2 reports a completed GMP census excluding four-fresh-prime exact deficiency-six cores and hence rank twelve for odd weird multiples of 1365 under the earlier verified reductions.",
+      "attribution": "Thing 2 main computation; earlier MartinRubenNilsson reductions; director source audit",
+      "source": "../hundredfiftysixth/thing2-rank12-review.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Could raise the verified floor on that specific family once independent coverage is established.",
+      "open_obligation": "Independent JavaScript traversals for 101 and 107 pending in incoming report; author code smoke test does not suffice.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
     }

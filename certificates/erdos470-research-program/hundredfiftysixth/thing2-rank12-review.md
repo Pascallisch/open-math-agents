@@ -1,0 +1,13 @@
+# Incoming Thing 2 return on the 1365 branch
+
+Thing 2's [actual return](https://github.com/Pascallisch/open-math-agents/blob/a2e379e645196b6c01313ecc92e4b7bf1715da84/certificates/erdos470-research-program/coordination/returns/thing2-20261205T185000Z-result.md) claims rank twelve is excluded for odd weird multiples of 1365. It includes sharding details, exact counts and complete GMP code. The provider's first commit response returned an empty diff, but the local Git objects provide one changed path and the actual result blob. The branch, self-attribution and echoed receipt support the attribution. The transport commit uses Pascal's GitHub login and is unsigned, rather than an independently verified Git signature.
+
+**Status: new computational return, independent coverage replay pending.** Thing 2 reports a completed GMP census on the five remaining first primes 101, 103, 107, 109 and 113. The separately written JavaScript check finished 103, 109 and 113, with 101 and 107 still running in the received report. Do not mark either outstanding branch independently reproduced from the first implementation alone. The director reviewed the exact last-prime inversion and the ceiling design and compiled the supplied program. Count this as source/logic review, not full census replay. A small run using the author's code is only a smoke test.
+
+The algebra agrees with the previously checked analytic setup. Let \(T\) be the last deficient predecessor, \(S=\sigma(T)\) and \(D=2T-S\). If a new prime \(q\) at exponent \(b\) gives deficiency six, then
+\[
+ D+(qD-2T)(1+q+\cdots+q^{b-1})=6.
+\]
+For \(D>6\) this gives the stated open unit interval \(2T/D-1<q<2T/D\), and the positive integer \(2T-qD\) must divide \(D-6\) with actual repunit quotient. In the intended predecessor family \(D\) is a positive multiple of 6. When \(D=6\), the only possible integer \(q=T/3\) is composite. Thus omitting that boundary in the inverter is justified. For an unfinished exponent box with some saturated fresh prime, the largest saturated prime survives in the limiting abundancy's reduced numerator, hence that limit is not 2. If the exponent of 13 alone is saturated then 13 survives instead. This justifies the termination mechanism, not the reported numerical totals.
+
+Keep the source, coverage receipts and attribution to Thing 2 and the earlier MartinRubenNilsson reductions distinct. Next obtain the independently implemented finishing receipts for 101 and 107 or an independently reproduced equivalent exhaustive certificate. The reported conclusion has not been submitted as an exact 470(i) resolution.

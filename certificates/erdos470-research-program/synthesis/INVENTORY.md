@@ -4,6 +4,24 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Re-derived the normalized anchor/exchange criteria and Fermat supplier bounds, replayed both actual abundance controls, independently checked the full 65537 root map in the specialized quotient, and read Thing 2’s actual GMP source and scope. Independent census coverage remains pending.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredfiftysixth/RESUME.md | e809bdf773d9bc392ea2e62294d9c41645a9493121fe87d1e10d3d4844651ecd |
+| hundredfiftysixth/check-anchors-and-suppliers.out | 4e00601f90c4be59709125460ad503e5d4fdf7092ffa54e3e5cd54346bb38772 |
+| hundredfiftysixth/check-anchors-and-suppliers.py | 2ab3387a859fd93653319a3406a245a50e848f02539d998173a7e6b2b43f39d4 |
+| hundredfiftysixth/fermat-supplier-budget.md | 284304f913d0d8211c70ca438647f2127230e59fa27ffa3e4ac90ec807921b07 |
+| hundredfiftysixth/first-cut-unitary-actual-target.md | 1341196501f3e9407539e8cf1b8c3ff286172b398c4af1d241023f8c43687660 |
+| hundredfiftysixth/incoming/thing2-census.cc | fd01666d0d9e2708aed37e3f6b7302d34f9ad3832ea2f57d91ed1803e5b8cda9 |
+| hundredfiftysixth/incoming/thing2-result.md | b604b42bb5b591e1cef3ae77dacb041fbb4255642e6f28b4e72c2a06628488d7 |
+| hundredfiftysixth/m6-fermat-supplier.md | 9d5bd2bb5670cc60228b0fc2bbf67f3fb7b36b445606bd6c5886bf1d141f842a |
+| hundredfiftysixth/m6-fermat-supplier.out | 2609ce9610261a6553751880716af43e752af08e65f27e216eb17fd598fa9972 |
+| hundredfiftysixth/m6-fermat-supplier.py | 50e3a6057631ad072d3cc7ba7dce7f541f7a744caf9cba8cbc7d269d540da94f |
+| hundredfiftysixth/normalized-exchange-reservoir.md | 99277cfee4315f258c0e4d934525c7a64da4b603add0c5392308fc8001dc9390 |
+| hundredfiftysixth/thing2-census-smoke.out | aa0cbf7c7c91172f727729850fd2b429d4f0f4e0ba6767d3708de2eeeccfc750 |
+| hundredfiftysixth/thing2-rank12-review.md | f769c285084bbae674b3cf9be9f8d3cae0bffeac81b93f6051d96654a1badfa8 |
+
 Personally derived both hyperelliptic reductions and read the primary effective theorem. Independently reproduced Duet’s full largest-block cofactor range, replayed the two local exponent class checks, and verified the movable-k construction and prime certificates. The claimed two-singleton factorization scan is not independently reproduced.
 
 | Current artifact path | SHA-256 |
