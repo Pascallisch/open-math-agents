@@ -69,3 +69,12 @@
 - **Checks.** 1,966 additive cases and 189 prime pairs on X = 105, with no failures.
 - **Seed 906465.** Applied with explicit gap conditions.
 - **Correction.** Checkpoint 12's F at q = 311 was corrected, following the director.
+
+## Checkpoint 14 (2026-12-05), C2-B: several escaped blocks
+
+`c2b-escaped-tail/`.
+- **Theorem J2.** A close escaped singleton pair gives a full window P(Xq₁q₂) ⊇ [F, S−F], including the product row.
+- **Lemma W*.** Window persistence extends to prime powers.
+- **Theorem T.** For the whole tail, a weird N has E < F.
+- **Checks.** 67 prime pairs on 105 with no failure. Tail windows on 105 shrink as primes are added (4446, then 605, then 305).
+- **Seed 906465.** J2 holds on a grid of 5.7M points with q₁ ≤ 1.3·10^6. So weird unitary extensions with a close first pair are confined to E < 3.2·10^8.
