@@ -1,0 +1,11 @@
+# Independent rough 45V rank checks
+
+For odd V with all prime bases >42, E(45V)=6(13 sigma(V)-15V). The exact saturation product of the first eight eligible primes is 133869006807307/116295840460800<15/13, excluding rank <=8 for either target 13 sigma(V)-15V=6 or 7. At rank 9, removing the largest prime and bounding the remaining eight by that product gives the strict cap q<134187508224000/318501416693<422.
+
+The independent verifier `check-rough45-rank9-independent.py` enumerates all prime supports under the cap by rational saturation pruning. For each support it recursively covers the unbounded exponent orthant: at a node, choose the least uniform exponent level at which all unassigned coordinates at that level are abundant. Every minimal abundant vector is either that uniform-level vector or has at least one unassigned exponent below that level, and all such possibilities are recursively explored. Exact index checks then retain only componentwise-minimal abundant vectors. The run lists 750 saturation-eligible supports, 197587 covering vectors, 26553 support-minimal abundant vectors and no normalized excess 6 or 7. Its reproducible output and digest are in `check-rough45-rank9-independent.out`.
+
+Every exact solution of normalized excess d in {6,7} must be among these vectors: decrementing one positive prime exponent changes the normalized excess to (d-13 sigma(other blocks))/q<0. Thus no exact solution is lost by retaining support-minimal abundant vectors. This is an exact rank-nine exclusion, not a rank-unrestricted exclusion or a numerical exponent cutoff.
+
+For target 7, a squarefree V has all bases 1 mod3, avoids -1 mod5 and mod7, and its rank is even because sigma(V)=1 mod3. The first 19 eligible singleton index factors have product <15/13, so its rank is at least 20.
+
+For excess 36 with all bases >36, the analogous equation is 13 sigma(V)-15V=6. Six-base saturation is below 15/13, and the exact rank-seven largest-base cap is 9681638400/94703561<103. The independent `check-rough45-rank7-independent.py` finds 26 saturation-eligible supports, 1313 cover vectors and 265 support-minimal abundant vectors, with no normalized excess 6; see its `.out` file. The 45-divisors at most 36 sum to only 33, so any exact solution in either witness family would be odd weird. No solution is asserted here.

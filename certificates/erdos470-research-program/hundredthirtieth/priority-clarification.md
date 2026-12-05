@@ -1,0 +1,7 @@
+# Priority and scope clarification for the radius-three branch
+
+The previous wake presented the normalized-deficiency-two, radius-three three-base exclusion as a newly closed case. The mathematical conclusion is valid, but that case was already covered by Team Nonexistence's earlier stronger [three-G-extension theorem](prior-three-g-extensions.md), for every odd core whose proper sums miss only 2 and its reflection. The earlier reciprocal-suffix result from that theorem is also prior project work. The new radius-three proof is an alternate route, not the first exclusion of that family.
+
+Likewise the p=s−2 positive endpoint of the deficient radius-three fold was already proved in the [review of Duet's earlier return](../nonexistence/duet-0920-review.md), following earlier work by Yi Yu and Claude Duet. Its independent derivation in the latest notes and the newer short composite-endpoint observation should be read in that context. The older note's own scope and attribution are unchanged. [Yi Yu, pp. 2–3](https://zenodo.org/records/24701743)
+
+The genuinely broader advances are the proper-lattice recovery conditions at certified cores with larger fringes, the arbitrary-F scale-matched whole-band fold, its sharper reciprocal threshold through an evolving deficient prefix, and the new actual excess-36/42 witness-template exclusions with no exponent cutoff at their first possible support ranks. None settles the exact original Erdős question.

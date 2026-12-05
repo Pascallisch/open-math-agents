@@ -2258,7 +2258,7 @@
       "id": "narrow-center-three-base-complete",
       "status": "internally independently checked theorem",
       "statement_and_hypotheses": "For an odd normalized-d=2 3-lattice core of ordinary radius at most three with m≥9, exactly three distinct fresh bases at first failed soft fold cannot yield a weird abundant extension, at any positive exponents. If p≤3m−6, recover radius three and soft-fold q; otherwise all three lie in the exterior packet exclusion.",
-      "attribution": "Director combined one-block recovery, the sharp two-tail q bound and previous exterior packets. Team Nonexistence independently checked the entire branch, and Team Existence verified the exceptional radius endpoint.",
+      "attribution": "An alternate proof of a case of the prior stronger three-G-extension theorem of Team Nonexistence. Director combined one-block recovery with exterior packets, Team Nonexistence independently checked it, and Team Existence independently verified the endpoint. Prior lift priority is credited to Yu and Duet.",
       "source": "../hundredtwentyninth/radius-three-closure.md",
       "depends_on": [
         "ordinary-radius-three-prime-power-retention",
@@ -2296,6 +2296,77 @@
       ],
       "candidate_scope_and_significance": "Uncapped structural exclusion in the exact-deficiency multiplier problem, plus an independently checked bounded slice.",
       "open_obligation": "Obtain Duet’s full artifacts for reported ranks 3–5 and seek a general obstruction.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "whole-cap-center-retention",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For an ordinary proper-divisor center [F,s−F] with holes separated by at least three, put W=s−2F+1. Both p≤min(M,W), M−p≤W and the separate small-scale 2p≤W,M≤sp+W yield retention at all exponents. At a deficient core with W≥2M/3 this covers every fresh p≤W, and the ratio threshold propagates.",
+      "attribution": "Director combined earlier small-scale overlaps and the new single-shift bridge in the missing interval; Team Nonexistence independently audited both regimes and retention.",
+      "source": "../hundredthirtieth/center-cap.md",
+      "depends_on": [
+        "scale-matched-center-invariant"
+      ],
+      "candidate_scope_and_significance": "Provides an evolving actual prime cap without lower-scale gaps, at unrestricted rank.",
+      "open_obligation": "Repair pivot primes larger than the current cap or force a suitable alternative ordering.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "reciprocal-cap-semiperfection",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a deficient core with the stable center and g=gcd(2M,σ(M)) and old representability of positive g-multiples below F, any suffix reciprocal sums bounded by κ/p at each first prime p, κ=g(M−g−2F+1)/(2M), guarantee semiperfection at all exponents. For the actual 906465 seed κ=906072/8633, covering ≤104 fresh bases or any rank with successive ratio at least 906072/897439.",
+      "attribution": "Director derived cap saturation and sharpened dependence on actual deficiency; Team Nonexistence audited the bound. The older reciprocal argument for ordinary radius three is kept as prior work.",
+      "source": "../hundredthirtieth/reciprocal-cap.md",
+      "depends_on": [
+        "whole-cap-center-retention"
+      ],
+      "candidate_scope_and_significance": "Converts sparse reciprocal tails into a direct all-exponent proof even for even g and without an output lattice reaching the high fringe.",
+      "open_obligation": "Deal with dense tail support exceeding the reciprocal bound, and relate its first failure to exact deficiency.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet17-exact-precursor-three-bases",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "The odd 906465 exact-deficiency equation 8633V−8064σ(V)=1, V coprime to 906465, has no solution on at most three fresh distinct primes, with every exponent unrestricted. At rank three exact pair envelopes cap the largest prime at 13105 and independent maximal-deficient branching sees no equality.",
+      "attribution": "Duet for the original exact inversion and capped rank-three result; director derived the uncapped pair envelopes and maximal-deficient argument. Team Nonexistence independently checked and implemented a distinct pair-envelope search.",
+      "source": "../hundredthirtieth/duet-rank3-uncapped.md",
+      "depends_on": [
+        "duet17-exact-precursor-two-bases"
+      ],
+      "candidate_scope_and_significance": "Removes all exponent caps from the first nontrivial claimed rank of the exact precursor.",
+      "open_obligation": "Handle rank-four exact precursor or derive an obstruction that grows no rank list.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "seed906465-direct-108-fresh",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Every abundant odd unitary extension of actual seed 906465 by at most 108 distinct fresh primes, with arbitrary prime sizes and exponents, is semiperfect. First cap failure leaves at least 105 bases and forces exact deficiency 210, contradicting its now uncapped precursor exclusion on ≤3 consumed blocks.",
+      "attribution": "Director connected stable-center saturation to the independent Duet-derived exact precursor proof; Team Nonexistence audited the transfer and independently replayed the uncapped precursor.",
+      "source": "../hundredthirtieth/reciprocal-cap.md",
+      "depends_on": [
+        "reciprocal-cap-semiperfection",
+        "duet17-exact-precursor-three-bases"
+      ],
+      "candidate_scope_and_significance": "A direct original-seed theorem without recovered-pair or ordering hypotheses beyond choosing an increasing proof order.",
+      "open_obligation": "Extend beyond 108 unrestricted bases or treat dense large-rank tails.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rough45-low-excess-first-ranks",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For N=45V with all V primes>E and E in {36,42}, the exact equation 13σ(V)−15V=E/6 would certify odd weirdness. For E=36 no solution has ≤7 tail primes (and ≤9 when all exceed 42); E=42 has none with ≤9 tail primes. Squarefree E=42 tails need ≥20 bases. Rank10 exponents all 1 or 2 are also excluded for E42.",
+      "attribution": "Team Existence developed the moving seed and exact rank10 character proof; director absorbed the marked singleton, bounded and counted the exact first-rank supports and independently checked rank10. Team Nonexistence independently reproduced the full first-rank exponent covers.",
+      "source": "../hundredthirtieth/fortyfive-rough-family.md",
+      "depends_on": [
+        "excess-lattice-completeness-fold"
+      ],
+      "candidate_scope_and_significance": "Adds an actual witness lane and removes its first allowed rank at arbitrary exponents rather than imposing an arbitrary power cutoff.",
+      "open_obligation": "Find an exact solution or a general obstruction; rank10 at least one exponent ≥3 remains for E42.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
     },

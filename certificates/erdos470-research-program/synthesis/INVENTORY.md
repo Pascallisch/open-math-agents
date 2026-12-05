@@ -4,6 +4,40 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+December 5 whole-cap, exact seed and rough-45 tranche. Director personally reviewed the earlier three-G prior proof, reran its symbolic verifier, checked the exact scale and cap bounds, and replayed the distinct rank-seven/rank-nine and normalized-deficiency-one rank-three routines against independent controls. The rank-ten character table was checked using individual prime outputs.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredthirtieth/center-cap.md | c6e5f90449ad2589d5ca1927627f71c9fc51ac4534cc005b438e554ff310d70c |
+| hundredthirtieth/center-cap-replay.py | 566f2a401b29bf0a3dce19a0c62dc22273c0d8c5cebe689ac3addb844b8de789 |
+| hundredthirtieth/center-cap-replay.out | 6b3db2438c3e40ac09db8b973cd267f1f33c2ae5487208bdbc8d00c214364678 |
+| hundredthirtieth/reciprocal-cap.md | d123e001ce8644cca86a48ab690b11c769ffe5aa2f28d1270f7c9a482edaa1b4 |
+| hundredthirtieth/reciprocal-cap-replay.py | 20c7b566f189d3fb53aa681dc02602f2f6b3b469b98ada3393ce7940efd3851c |
+| hundredthirtieth/reciprocal-cap-replay.out | 24fd1f97d542008a1db9413fcd526eb6bc5da6e70e4a113fcd82e6202ecba4bc |
+| hundredthirtieth/fortyfive-rough-family.md | 2d2c5999d8d9384e07427e0f9649eb698782dc9a7964edbb2a66e5f6c5ec62bf |
+| hundredthirtieth/fortyfive-rough-replay.py | 4d95544cb15f164e6098815a8fc2bd3c600ac35d9df1282032c2452c7ed47be3 |
+| hundredthirtieth/fortyfive-rough-replay.out | 456f81c1455c4ad7cca95c437d25da3d2fac721f6325e297cb71a1c29e940375 |
+| hundredthirtieth/rough42-rank10-audit.py | 32b3231eb1fcd342498792bd9202730d476c8036b5d5529642ebdc863c7add7c |
+| hundredthirtieth/rough42-rank10-audit.out | ae9da8464bf7b85a4a2ddfb51bbbf5953711762d3c57bb9cb95c28ac18390746 |
+| hundredthirtieth/duet-rank3-uncapped.md | 4b6594d3097d52396a02849e0f0589823230f76e981edb3a009c0c9eed51f2cf |
+| hundredthirtieth/duet-rank3-uncapped.py | d88d8581b53ff70c9b450978701415ba28615976399af4d6aca466081e7eb8b2 |
+| hundredthirtieth/duet-rank3-uncapped.out | 63f297eccd71947a2106dd0085db830a568436fbaed63b74b715b9c14a231508 |
+| hundredthirtieth/priority-clarification.md | 963ff740fcfae45fecefa92531c3fc8613519ad54cf3b1e486a25d595fbdceb0 |
+| hundredthirtieth/prior-three-g-extensions.md | 5b82cae32986cfe5c724482e9665e80a3a19db752ab36539c488ccf9755a63a7 |
+| hundredthirtieth/prior-three-g-replay.out | 7bf749aeea1a7d3e3fe50a8be9b9174a47130bd788ed881d8e40a2b0a8b85f15 |
+| hundredthirtieth/isolated-hole-shift-bridge-audit.md | 385b84cd6344313c7fe9fc6d20f80f390436a3887873e81536e26949eaa2e2c8 |
+| hundredthirtieth/reciprocal-cap-audit.md | d238b616905ad684717090b239ec0730458715e55f03bcb3c6d4eabf4d3c8bac |
+| hundredthirtieth/rough45-rank9-independent-audit.md | d0d17925f1ae55b8e82a4b1fdaefb4070668dc3cc3345f5e9306b8263ecc10ca |
+| hundredthirtieth/check-rough45-rank7-independent.py | 16d8a28e222b36bea5beaf932224d44679b59943635dd9c505b0f1096030419a |
+| hundredthirtieth/check-rough45-rank7-independent.out | 1050fd5f0f764f0f1fdf9debeb6184e578071c5c2ec3a70caeeff14d6abef66d |
+| hundredthirtieth/check-rough45-rank9-independent.py | 00303ede5ef43e05360879ab3de9059722b434d665e2e232dedc359465001ac7 |
+| hundredthirtieth/check-rough45-rank9-independent.out | 58051516a247d6163e8ed0ed923f78e105c4a2a03d5cee1908341aa52fdf5494 |
+| hundredthirtieth/check-duet17-rank3-independent.py | 6b18268b3bef21f484f6ed76134c2eda77c0b81fe5b97229de6cc84a83e8dfbe |
+| hundredthirtieth/check-duet17-rank3-independent.out | 99c7500411771cc8c7f645f22aab7af7d128e206e2027cb337e02c78d77c6931 |
+| hundredthirtieth/gap42-45p43-template.md | 1e9c4c00c8579c0c3c66ca69f9d6cf176209552c982d1e5e28ff62f0276fb717 |
+| hundredthirtieth/gap42-unmarked-rank10-12.md | 50e3a5c493a1fcca4bbb0fbf64dfc17570b43b173be421a5c72b08df0b98a651 |
+| hundredthirtieth/gap42_unmarked_rank10_12.py | 7ee074c2398c3a7b4d025457765245ea55e27dae33744b4364dcaa09f9fc4792 |
+
 December 5 general shift-bridge tranche. Director read both role audits, reproduced a realized larger-radius control, and personally reviewed the full signed Duet return and exact local identities, keeping larger-rank computations explicitly unverified.
 
 | Current artifact path | SHA-256 |

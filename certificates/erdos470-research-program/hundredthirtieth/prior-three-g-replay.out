@@ -1,0 +1,13 @@
+all small composite G starters (h,s,deficiency) [(9, 4, 5), (15, 9, 6)]
+four fresh primes, all >315 (317, 331, 337, 347) N 3865068412695 E 18864543186
+four deletion excesses in prime order [-17360838, -13522122, -12051918, -9806058]
+distinct proper divisors representing E [12270058453, 4064214945, 2438528967, 38706809, 37069663, 12278595, 3672445, 2219, 1735, 1685, 1655, 1585, 1011, 993, 951, 337, 331, 317, 315, 63, 45, 35, 15, 9, 5, 3]
+d 4 lower holes in affine p-coordinates [(0, 2), (1, -4), (1, -1), (1, 2), (2, 0), (2, 3), (2, 6), (4, -4), (4, -1), (4, 2)]
+d 8 lower holes in affine p-coordinates [(0, 2)]
+saturated index deficiency numerator (-2, 2, 4) 14*h**2 - 10*h - 96
+saturated index deficiency numerator (-4, 2, 4) 10*h**2 - 62*h - 192
+saturated index deficiency numerator (-4, -2, 4) 2*h**2 - 70*h + 192
+one-repeater deficiency numerator 2*h**2 - 50*h + 72
+(1, 2, 2) exact excess 20*h**3 - 8*h**2 - 232*h + 378
+(2, 1, 2) exact excess 28*h**3 - 36*h**2 - 376*h + 546
+(2, 2, 1) exact excess 44*h**3 - 332*h**2 + 824*h - 702
