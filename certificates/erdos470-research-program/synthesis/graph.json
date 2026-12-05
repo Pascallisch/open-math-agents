@@ -1336,6 +1336,50 @@
       "open_obligation": "Need global absolute excess or height control, strict exponent-primitivity or exact witness construction.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "strict-all-moduli-semiperfect-control",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "At X=40005 and the target 1840230, for every finite modulus and fixed k≥22 there are strictly primitive abundant semiperfect controls with the target congruence, all nonexempt outputs split, exact old valuations and log(I/2) between 1/(4R^k) and 1/(2R^k). The target is missing as a proper-divisor sum, but the actual excess is represented and grows.",
+      "attribution": "Director transferred the literature scout’s existing finite-difference selection to the fixed all-modulus seed and verified the dense-shell row fold; literature scout independently audited the transfer, decrement and semiperfection.",
+      "source": "../strict-controls-and-block-balance/strict-all-moduli-semiperfect.md",
+      "depends_on": [
+        "all-modulus-split-tail-control"
+      ],
+      "candidate_scope_and_significance": "Rules out contradictions based only on any fixed-modulus precision, split outputs, very small relative excess, and full strict primitivity in this family.",
+      "open_obligation": "Bind relative precision to actual height, or target exact excess directly.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exact-gcd-block-balance",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For Bσ(U)=AU+m with gcd(A,B)=gcd(U,B)=1 and U=p^a V, G=gcd(A,m), h=gcd(G,σ(p^a)), the exact scaled block quotient has gcd with B equal to c=gcd(B,p−1). For a≥3,p>m, c p^(2a)<h(A/G)U. In the pure-23 target this becomes c p^(2a)<U, without assuming primitivity.",
+      "attribution": "Team Nonexistence derived the B-gcd ratio; director divided out the available old common target factor and generalized the exact balance; Team Nonexistence independently audited the normalization.",
+      "source": "../strict-controls-and-block-balance/exact-block-balance.md",
+      "depends_on": [
+        "exceptional-output-supply",
+        "joint-output-order-signatures"
+      ],
+      "candidate_scope_and_significance": "Constrains every pure tail block and turns its output divisor sum into an exact cofactor divisibility condition.",
+      "open_obligation": "Large collections of comparable blocks are still allowed.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "strict-terminal-inverse",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a strictly deficient H with S=σ(H) and d=2H−S, a fresh repeated terminal p^a giving abundance but a deficient N/p must have p=floor(S/d)+1, R=S mod d>0 and Rp^(a−1)<S<Rp^a; prescribed absolute excess E imposes Rp^a=S+(p−1)E. When the terminal block sum is maximal this decrement is the only check needed.",
+      "attribution": "Team Existence reconciled project inverse and deletion formulas, director caught the perfect-predecessor endpoint, Team Existence corrected and checked exact controls.",
+      "source": "../strict-controls-and-block-balance/terminal-strict-inverse.md",
+      "depends_on": [
+        "ordered-event-exact-enumerator",
+        "strict-all-moduli-semiperfect-control"
+      ],
+      "candidate_scope_and_significance": "Exact terminal candidate test, including a precise distinction between strict and weak primitivity.",
+      "open_obligation": "Find a prefix realizing the additional absolute inequality or equality, not simply a strict crossing.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,0 +1,5 @@
+H,S,d,p,R,a,N,E: 35 48 22 3 4 3 945 30 block sums {3: 40, 5: 6, 7: 8}
+H,S,d,p,R,a,N,E: 45 78 12 7 6 2 2205 36 block sums {3: 13, 5: 6, 7: 57}
+H,S,d,p,R,a,N,E: 325 434 216 3 2 5 78975 26 block sums {3: 364, 5: 31, 13: 14}
+Semiperfect excess certificates: 30=3+27; 36=1+35; 26=1+25.
+Weak endpoint: 18 has excess 3 and perfect predecessor 6.
