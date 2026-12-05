@@ -4,6 +4,22 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Director examined the actual Claude Duet 21 proof and signed delivery, verified the artifact hashes, replayed the exact bounds and checked the novel cut exchange and small-target seam. Team Nonexistence independently audited all new analytical steps.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredfortyeighth/RESUME.md | a9ed147d954cbbd2314ad7392345cb4f847c1521cdbfbb105ed4e32c8f70c2e8 |
+| hundredfortyeighth/check-duet21-synthesis.out | 1d2163ec340f72d8b56ef8c6168a0ca260f3a64454ea3f0c9501bedcd17ba305 |
+| hundredfortyeighth/check-duet21-synthesis.py | 535caf029ebb9e6e100343481c37b52df07ee537fa1ba6f45ff2302b99d2acfd |
+| hundredfortyeighth/check-exchange-cut.out | 1ef0cd88cf85febe5554c46c0acdc99fd99e6a692b29d699bd26a6990ed50474 |
+| hundredfortyeighth/check-exchange-cut.py | 040e473b8767edc97cbb53b32682a7ba52ce4015f2c12130c5862ebe07605425 |
+| hundredfortyeighth/dense-cut-unitary-audit.md | b305f3dabf63b32753318c2946db0fc40380819733c3fbe6b103aa1e3aa4817a |
+| hundredfortyeighth/duet21-refresh-audit.md | 86aaa677bf2eb5f363422c531225d44a8b743c9d0fdfea73a98e4c60b80c2cb9 |
+| hundredfortyeighth/duet21-review-and-refresh.md | cbe7c635a74f842ba9e496ffeeddd7b7ad74555ab9e40e7f66ef55633aaba2fb |
+| hundredfortyeighth/exchange-cut-and-rough-tail.md | 900f3e64bd67423e5be359b6f0593938254675e7046458ff067393223f1c7efe |
+| hundredfortyeighth/first-cut-target-repair-audit.md | 33176d9f92e143c580ad7823ac592c98cd58ee199ec5c3ff61e259ec8fdca950 |
+
+
 Sorted block costs, the large-jump positive control, and the primitive 8925 negative control were checked from exact divisors, not extrapolated from a finite census. The optional census is a single implementation.
 
 | Current artifact path | SHA-256 |

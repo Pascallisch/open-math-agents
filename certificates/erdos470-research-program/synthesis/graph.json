@@ -3429,6 +3429,64 @@
       "open_obligation": "Does not disprove that true E is always representable.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exchange-budget-first-cut",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For any first proper divisor cut d of N, each divisor v<d not dividing d is uniquely d·w/u with coprime u|d and 1<w<u, w|(N/d). Its total scaled sum fits both the actual width and actual excess budgets. Local divisor density or explicit sums of prime-power exchanges force suitable cuts to be unitary with rough residual primes.",
+      "attribution": "Director synthesis; Team Nonexistence audited the bijection, two bounds and local conditions.",
+      "source": "../hundredfortyeighth/exchange-cut-and-rough-tail.md",
+      "depends_on": [
+        "cut-before-actual-excess"
+      ],
+      "candidate_scope_and_significance": "Turns first additive failure into quantitative restrictions on the actual prime exponents of a cut.",
+      "open_obligation": "Show that an arbitrary least candidate yields a dense cut or another complementary certificate.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rough-aligned-excess-seam",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "A rough unitary cut with odd d=hL, D=2h, L>3 and proper center of completed radius F≤h cannot produce a weird completion at actual E<2d. The sole unaligned central seam forces a factor (L−1)/2 below the rough tail. Three named exact cuts also force rank at least 40, 4 and 106.",
+      "attribution": "Director synthesis and Team Nonexistence independent review, especially the unaligned modular seam.",
+      "source": "../hundredfortyeighth/exchange-cut-and-rough-tail.md",
+      "depends_on": [
+        "exchange-budget-first-cut",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Combines arithmetic excess with a formerly generic additive obstruction at all heights.",
+      "open_obligation": "Does not force this form of near-abundant cut for all N.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet21-proper-chain",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For Y=906465, proper-row Minkowski decomposition separates full Y coins. With exact gap 2 and cumulative chain condition 2q≤s(Y)σ(B_j)−183, abundant unitary completions are semiperfect; later first failure needs ≥49 tail bases.",
+      "attribution": "Claude Duet signed 21; director independently reviewed and checked center and rank bounds.",
+      "source": "../hundredfortyeighth/duet21-review-and-refresh.md",
+      "depends_on": [
+        "proper-layer-seeded-wide-fold"
+      ],
+      "candidate_scope_and_significance": "Removes adjacent-prime comparison and grows the threshold with completed divisor mass.",
+      "open_obligation": "Raised old exponents and a true jump beyond the threshold remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet21-full-mass-refresh",
+      "status": "internally independently checked theorem and exact computation",
+      "statement_and_hypotheses": "Refreshing all proper coins after each stage at 906465 preserves radius 92 and gap 2; larger next ceiling uses the total proper divisor sum of the completed stage. Later refreshed failure needs ≥53 further bases; an initial failure exactly needs ≥43533 saturated distinct bases.",
+      "attribution": "Duet original chain; director full-stage synthesis and exact sieve/product; Team Nonexistence separate proof and scope audit.",
+      "source": "../hundredfortyeighth/duet21-review-and-refresh.md",
+      "depends_on": [
+        "duet21-proper-chain",
+        "layer-restart-full-center"
+      ],
+      "candidate_scope_and_significance": "Narrows unitary 906465 tails without bounding prime spread or multiplicity.",
+      "open_obligation": "Need actual-target repair after the refreshed jump; saturation is not existence.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
