@@ -1,0 +1,11 @@
+# Fixed-prime-power semiperfection automaton
+
+Let M be a fixed odd deficient integer, S=sigma(M), D=2M-S>0; let P be a fresh odd prime with T=2M-DP>0. Put Y for all subset sums of all divisors of M and A for all subset sums of proper divisors of M. For a>=1,
+E(MP^a)=T sum_{i=0}^{a-1} P^i-D.
+To represent this excess using proper divisors of MP^a, choose lower row sums y_i in Y for i<a and a top row sum y_a in A. Define a carry starting at c_0=D by
+P^j c_j=D+sum_{i<j}(y_i-T)P^i.
+The single transition condition is y_j=T-c_j+P c_{j+1} in Y, and acceptance after a edges requires -c_a in A. Necessity follows by reducing a representation modulo successive powers of P; sufficiency follows by telescoping. Distinct rows consist of distinct divisors; only the top row must omit M.
+
+Set L=floor(T/(P-1)). Since S=T+D(P-1), all integer carries lie in [-L,D]. For an edge, 0<=y<=S and -L<=c<=D give c' >= (c-T)/P > -L-1, so integrality gives c'>=-L, and c' <= (S-T+c)/P <=D. Thus there are n=D+L+1=1+floor(S/(P-1)) states. The initial state D has a self-loop, using y=S. If any accepting state is reachable, a shortest path is simple and has length ell<=n-1; the self-loop pads it to every length a>=ell. Conversely no shorter length accepts. The case ell=0 cannot occur because D>0 and A has no negative elements. Therefore the accepted positive exponents are either empty or exactly {ell,ell+1,...}, with ell<=floor(S/(P-1)). In particular a single reachability test in the finite graph decides if any P-power has represented excess; only the first floor(S/(P-1)) exponents can be needed. T>0 makes E_a strictly increasing and eventually positive, so a first abundant exponent a0 exists. If the graph has no accepting path, every exponent a>=a0 is weird; otherwise its weird exponents are exactly a0<=a<ell. This is exact for each fixed M and P; no practical complexity or uniform rank bound is claimed.
+
+Separately, for M=906465 V with gcd(906465,V)=1 and D(M)=210k, the identity k=8633V-8064 sigma(V) gives k=8633V mod 8064. If V is coprime to 8064, then so is k, because 8633 is coprime to 8064; in particular 3 and 7 do not divide k. This divisibility restriction alone supplies no claimed new rank conclusion.

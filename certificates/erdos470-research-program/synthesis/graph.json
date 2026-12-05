@@ -1528,6 +1528,49 @@
       "open_obligation": "Find general sufficient conditions forcing predecessor deficiency to match the recovered core, without a bound on the number of primes.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-terminal-actual-excess-reachability",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For fixed deficient M and fresh P with T=2M−DP>0, exact semiperfection of MP^a is reachability in a fixed graph of 1+floor(σ(M)/(P−1)) integer carries. If any exponent is semiperfect, the first is at most floor(σ(M)/(P−1)); otherwise all abundant powers are weird.",
+      "attribution": "Director specialized the project’s prior arbitrary-digit automaton to actual excess and derived the start-state self-loop bound. Team Nonexistence independently audited. Director replayed against direct divisor DP.",
+      "source": "../fixed-terminal-reachability/fixed-terminal-reachability.md",
+      "depends_on": [
+        "single-terminal-deficiency-radius",
+        "recovered-rank107-digit-repair"
+      ],
+      "candidate_scope_and_significance": "Removes the terminal exponent from an exact decision for each fixed predecessor and fresh prime, without assuming interval completeness.",
+      "open_obligation": "Control candidate pairs (M,P) uniformly or find a certified odd pair with no accepting path.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "terminal-unequal-deficit-two-edge",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a last-block geometric surplus T, if T−c is a proper-M divisor sum and T−D+Pc is a full-M divisor sum, then the square and every higher P power are semiperfect. The center gives an explicit local predecessor window below T. Exponent one still requires its own positive excess representation.",
+      "attribution": "Team Existence initiated the unequal-deficit carry using M/h; director generalized and reduced to two edges; Team Nonexistence audited the pair/triple and general graph.",
+      "source": "../fixed-terminal-reachability/fixed-terminal-reachability.md",
+      "depends_on": [
+        "fixed-terminal-actual-excess-reachability"
+      ],
+      "candidate_scope_and_significance": "Pushes the exact digit repair beyond matching deficits and uses the local missing interval instead of a global gap bound.",
+      "open_obligation": "Cover more predecessor shapes and certify whether the required local interval always contains a viable sum.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "terminal-zero-sum-trap",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "If a fixed deficient M and fresh prime P satisfy 2M−DP>0 and no nonempty subset of all divisors of M sums to a multiple of P, all abundant MP^a are weird.",
+      "attribution": "Director read the first-edge criterion by complement; it is an immediate consequence of the audited graph.",
+      "source": "../fixed-terminal-reachability/fixed-terminal-reachability.md",
+      "depends_on": [
+        "fixed-terminal-actual-excess-reachability"
+      ],
+      "candidate_scope_and_significance": "Constructive exact target. An odd pair passing both tests would yield an odd weird number.",
+      "open_obligation": "Build a zero-sum-free divisor multiset in the strict abundance range, or prove it impossible for odd M.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
