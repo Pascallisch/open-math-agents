@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+Duet checkpoint 19 supplies independently verified positive exact-deficiency controls on five seeds and a simple arbitrary-deficiency pair-step inverse. Three named orbit endpoints have no further distinct-singleton pair step. This is evidence against a uniform exact-precursor obstruction, not evidence that the controlling 906465 precursor exists. [Signed return review and replay](../hundredthirtysixth/duet19-review.md)
+
 The comparable-row construction now uses only consecutive prime ratios. Adjacent moves connect every bounded-degree divisor grid, so the global largest-to-smallest ratio may grow without bound. An actual six-terminal example has every five-terminal product deficient and global spread beyond the old cap, yet its excess is represented exactly by 32 proper divisors. Audited proportional clusters can also fold, but actual normalized deficiency can fall from three to one, so this is not an unconditional recurrence. [Proof and independent audit](../hundredthirtysixth/adjacent-prime-rows.md) · [Exact control](../hundredthirtysixth/six-terminal-adjacent-control.py)
 
 Team Existence's singleton E42 lane now gives obligatory prime outputs from a specified cyclotomic factor, with an exact character on q and a moving-prefix example. The first square block requirement alone did not provide this output constraint. [Proof and replay](../hundredthirtysixth/e42-forced-cyclotomic.md)

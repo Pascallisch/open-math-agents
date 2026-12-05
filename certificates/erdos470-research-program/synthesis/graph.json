@@ -2695,6 +2695,20 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "duet19-nonuniform-precursors",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Actual exact-deficiency precursors occur on each of five named seeds. For any X of positive deficiency D with output S, a fresh singleton pair preserves D exactly iff (Dp−S)(Dq−S)=S²+SD+D²; only positive factor pairs matter. Three named actual endpoints have no next distinct-prime singleton pair step.",
+      "attribution": "Duet checkpoint 19 supplied the general pair-step formulation and actual orbit checks, with the first 105→1155 control credited to Team Existence. Director independently verified the seven entries, exact identity, and three orbit endpoints.",
+      "source": "../hundredthirtysixth/duet19-review.md",
+      "depends_on": [
+        "actual-matched-lopsided-controls"
+      ],
+      "candidate_scope_and_significance": "Rejects a uniform impossibility claim for exact-deficiency precursors and supplies additional true controls.",
+      "open_obligation": "No unrestricted inference for seed 906465, and Duet’s capped census was not independently replayed.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "deficit-twelve-three-base-seed-exclusion",
       "status": "internally independently checked theorem",
       "statement_and_hypotheses": "M=45 is the only odd core divisible by 3 and having at most two distinct prime factors with deficiency 12. Its G=3 lattice is complete. No core of shape 3^a5^b p^e with all exponents positive and fresh p≥7 has deficiency 12.",

@@ -8,6 +8,10 @@ December 5 whole-cap, exact seed and rough-45 tranche. Director personally revie
 
 | Current artifact path | SHA-256 |
 |---|---|
+| hundredthirtysixth/duet19-review.md | 41dc36a6def3847694d7353ae23b5874271cb5bf4bca25c26a0a7e22631ce5d4 |
+| hundredthirtysixth/duet-next-README.md | 78543ab5236c3cdb7f9ec1278ac5a5df01f63c1b726ab67cc5e1f4e81db379c6 |
+| hundredthirtysixth/duet19-independent.py | 3be2ac79128dda4f06b96a30c494bed675faa0e77083cd0487a1d576d12bcc1b |
+| hundredthirtysixth/duet19-independent.out | 231f69291df753b3b822fe83869855fe3a7bb588bbabd47a8e9a8e8d6b62d78d |
 | hundredthirtysixth/adjacent-prime-rows.md | 3ddefe417ba1df2edc90f567accc44bde854143a6ac7264364a11c44ada2aa2d |
 | hundredthirtysixth/proportional-cluster-adjacent-audit.md | e40f772acb7419d40bb508184ae775f3cd22bd7aff66e3870d64de60032d81ce |
 | hundredthirtysixth/six-terminal-adjacent-control.py | 8161fd444ccb2c0fb128df3a8458d06be113ada5effe065fbe7ec7a52c763691 |
