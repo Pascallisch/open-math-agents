@@ -1677,6 +1677,21 @@
       "open_obligation": "The extreme lopsided range Q/P>s(W)/2 still needs its own local or arithmetic proof.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "recovered-lopsided-singleton-inverse",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Under the strong recovered fringe, a singleton lopsided weird pair must have genuine old gap at (W−210,W), actual excess PW−210(t+1)<E<PW, and the unique inverse prime Q=floor((σ(M)(P+1)−PW)/(210(t+1)))+1. The endpoint, low Q-coin and freshness tests are necessary and sufficient. With added primes above 92 the old gap is equivalent to all added prime bases exceeding W.",
+      "attribution": "Director derived reserved-coin intervals, five-endpoint localization, inverse and 2-adic sieve; Team Nonexistence independently audited the complete singleton criterion.",
+      "source": "../lopsided-singleton-inverse/lopsided-singleton-inverse.md",
+      "depends_on": [
+        "recovered-two-terminal-wide-ratio",
+        "recovered-rank-free-last-prime"
+      ],
+      "candidate_scope_and_significance": "Replaces an unbounded second-prime scan by one exact candidate test per predecessor and first prime in the lopsided singleton box.",
+      "open_obligation": "Existence or impossibility of an actual recovered predecessor meeting the inverse and prime tests; other lopsided exponent boxes remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -252,3 +252,5 @@ Reviewed Team Existence’s sparse-231 equation, both infinite-exponent support 
 2026-12-05T12:49Z — Recomputed the seed σ(906465)=1693440 and exact 256 divisibility. Combined the valuation-one actual excess with the ranked low fringe and rank-free terminal lemma. Team Nonexistence independently audited the single terminal proof at unrestricted rank, conditional on explicit additive hypotheses.
 
 2026-12-05T12:58Z — Linked exact normalized seed deficiency to two-block saturation, extracted all-ratio exponent caps, and independently checked the sorted residual-row argument across all seven boxes with synthetic width replays. Team Nonexistence independently audited both stages and the exact ratio limitation.
+
+2026-12-05T13:07Z — Checked the maximum-gap loss by deleting 1, localized all 210 gaps by the reflected fringe, independently derived the two Q-coin localization, trimmed to the genuine gap by exact parity, and inverted its open endpoints. Team Nonexistence audited both necessity and sufficiency. Added synthetic inverse controls identified as not actual seeds.
