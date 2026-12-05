@@ -10,7 +10,7 @@ lastblock(U,sU,last,fac,needhi)={
   if(d<=0,return);
   p=Y\d+1; r=Y%d;
   if(p<=last||bad(p),return);
-  if(d==1, if(needhi||!ispseudoprime(p),return); listput(sols,[U*p,concat(fac,[[p,1]])]); print("SOLUTION ",U*p," ",concat(fac,[[p,1]]),"  (chain: any exponent)"); return);
+  if(d==1, if(needhi||!ispseudoprime(p),return); listput(sols,[U*p,concat(fac,[[p,1]])]); print("SOLUTION ",U*p," ",concat(fac,[[p,1]]),"  (d=1: p = A U, never prime; kept as a check)"); return);
   if(r==0||(d-1)%r,return);
   S=(d-1)/r; if(needhi&&S==1,return);
   if(!ispseudoprime(p),return);

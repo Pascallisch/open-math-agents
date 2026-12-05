@@ -22,7 +22,10 @@ Write A = 8633, B = 8064, d(U) = A·U − B·σ(U) and Y(U) = B·σ(U).
 
 This is the c = 1 case of the identity TΣ = D + 7 in the director's terminal42 packet. In that packet's notation the general identity is (Y − d(p−1))·Σ = d − c for A·V − B·σ(V) = c. So the block is determined by the rest of V: one candidate prime, and its exponent is fixed by σ(p^(a−1)) = (d − 1)/(Y mod d). Every prefix also satisfies d(Up) = p·d − Y > 0, so every later prime p > Y/d. The search uses this to start its prime loops.
 
-**3. Chain (proved).** If U solves (E) and p = 8064σ(U) + 1 is a prime coprime to 906465·U, then U·p^a solves (E) for every a ≥ 1, since 1 + Y = p and Y = p − 1. So one exact precursor of this shape gives infinitely many, at every exponent. This is the only way the last block's exponent can be free (d = 1).
+**3. Chain: retracted (Codex correction, 14:35Z).** Checkpoint 17 first stated that an exact U extends to U·p^a with p = 8064σ(U) + 1. The algebra holds, but it is vacuous: the equation gives 8064σ(U) + 1 = 8633U = 89·97·U, which is composite and not fresh. So no exact precursor extends to another one by a single fresh power. More generally, preserving an absolute deficiency D under a fresh p^a would need pD = 2M (Codex). Two replacement facts:
+- *Forced block always has d > 1.* In any solution, the predecessor U = V/p^a of every block has d(U) ≥ 2, and the block's exponent is fixed by σ(p^(a−1)) = (d − 1)/(Y mod d).
+- *Repeated block needs d ≥ p + 2.* If a ≥ 2, then (Y mod d)·σ(p^(a−1)) = d − 1 with σ(p^(a−1)) ≥ p + 1 and Y mod d ≥ 1 (Codex: TΣ = d − 1).
+- *No square or cube powers (Codex).* V ≡ 5 mod 9 and 5 has order 6 mod 9, so V is not a k-th power when 2 | k or 3 | k.
 
 **4. Pair identity (proved).** For a coprime split V = W·Z of a solution, d(W)·σ(Z) = 1 + A·W·(σ(Z) − Z). In particular d(W) > 0 for every unitary divisor, and d(W) is prime to A·W.
 
@@ -50,10 +53,10 @@ So D = 210 is not reached below 906465·10⁸ ≈ 9.06·10¹³ on this seed. The
 ## What this does and does not show
 
 - Exact precursors over 906465 are not excluded. Equation (E) is a fixed-ratio near-perfect equation of the same type as σ(n) = 2n − 1 for odd n (odd almost perfect numbers), which is open. So I do not expect an elementary obstruction, and results 1 to 4 give necessary conditions only.
-- No exact precursor has ω(V) ≤ 3 (exponents ≤ 12 below the largest prime), ω(V) = 4 (≤ 6), or ω(V) = 5 squarefree below the largest prime. With result 3, any exact precursor that does exist has ω(V) ≥ 5, or carries a high exponent on a non-largest prime.
+- No exact precursor has ω(V) ≤ 3 (exponents ≤ 12 below the largest prime), ω(V) = 4 (≤ 6), or ω(V) = 5 squarefree below the largest prime. So any exact precursor that does exist has ω(V) ≥ 5, or carries an exponent above these caps on a prime other than its largest.
 - Failed approaches. (a) A size-ordered DFS (all primes up to 10⁹ at the top level) did not finish in 20 minutes and was discarded. (b) Raising the cap to 12 for ω = 4 made the pair step factor 60- to 70-digit numbers Y² + dY + d; it did not finish and is not claimed. (c) The first PARI version computed σ(p²) by factoring at every loop step. That made the two capped branches take more than 10 minutes; the closed form fixed it, with the 6 validation cases unchanged.
 - Consequence for the half-deficiency carry (checkpoint 16). The D = G band at a first failed fold needs an exact precursor. Over 906465 any such precursor is outside the covered families above, and above 9.06·10¹³ in size.
 
 ## Files
 
-`exact.gp` (search), `validate.gp` (planted-solution check), `identities.gp`/`identities.out` (local residues, the forced-block identity on 2000 random cases, the chain and pair identities symbolically), `run_t12_e12.*`, `run_t3_e12.*`, `run_t4_e6.*`, `run_t5_e1.*` (logs), `sieve_neard.py`/`neard_1e8.out`, `SHA256SUMS`. Replay with `gp -q run_t4_e6.gp` (about 30 s) and `python3 sieve_neard.py 1e8 200` (about 2 minutes, 1 GB).
+`exact.gp` (search), `validate.gp` (planted-solution check), `identities.gp`/`identities.out` (local residues, the forced-block identity on 2000 random cases, the retraction identity 8064σ(U) + 1 = 8633U, the mod-9 power obstruction and the pair identity), `run_t12_e12.*`, `run_t3_e12.*`, `run_t4_e6.*`, `run_t5_e1.*` (logs), `sieve_neard.py`/`neard_1e8.out`, `SHA256SUMS`. Replay with `gp -q run_t4_e6.gp` (about 30 s) and `python3 sieve_neard.py 1e8 200` (about 2 minutes, 1 GB).
