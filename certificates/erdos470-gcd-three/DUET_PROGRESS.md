@@ -116,3 +116,9 @@
 `c2b-precursor-seeds/`.
 - **No seed-uniform obstruction.** Exact precursors (D(cV) = G) exist for the seeds 105 (V = 11 and 11·547·1291), 1155, 1365, 8715 and 13965. Five of the 56 deficient seeds c ≡ 105 mod 210 below 20000 have one of rank ≤ 2. So any obstruction for 906465 must use its own (8633, 8064) arithmetic.
 - **Lemma PS (pair step).** D(Xpq) = D(X) if and only if (Dp − S)(Dq − S) = S² + SD + D² with S = σ(X). This gives every two-singleton next precursor, each with p > S/D. Example: 1155 → 1155·547·1291. The orbits found here end after one step.
+
+## Checkpoint 20 (2026-12-05), C2-B: exact first-row pivot failure
+
+`c2b-pivot-criterion/`.
+- **Theorem R.** For a deficient separated-hole core, n = p + s − h is a center hole of P(Mp) if, for some low hole h, 2p > s − h and either 0 < p − h < M − s or p − h − (M − s) is a low hole.
+- **Exactness.** On all 40 cores below 3000 (6,477 primes, a = 1), the condition holds exactly when the center fails. It explains 105·37 and 765·227…251, and why 735 never fails. 906465 can never satisfy it.
