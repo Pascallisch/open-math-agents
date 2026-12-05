@@ -3879,6 +3879,20 @@
       "open_obligation": "Mixed successors and remaining progression still open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "finite-output-input-label-cap",
+      "status": "internally independently checked theorem with exact controls",
+      "statement_and_hypotheses": "For odd U and fixed output set E, beyond an explicit effective input-prime cutoff, each p^e block has at most t divisors d>2 of e+1 when t outside output primes divide σ(U). The sum is bounded by total outside valuation mass. If t=0, every nonsingleton block is in an effective finite menu.",
+      "attribution": "Director count, even extension and explicit cutoff; Team Nonexistence independent odd-square audit; Team Existence even-index audit; literature scout theorem source",
+      "source": "../hundredsixtieth/fixed-output-flexible-input.md",
+      "depends_on": [
+        "joint-odd-cyclotomic-output-budget"
+      ],
+      "candidate_scope_and_significance": "Controls all large input exponent shapes regardless of input rank and outside prime sizes. For a fixed square cofactor output set, exact precursor is effectively finite with odd block unrestricted.",
+      "open_obligation": "No general constraint forcing fixed or low-count outside outputs. Singleton exponent 1 remains outside the smooth-output cutoff.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

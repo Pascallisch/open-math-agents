@@ -4,6 +4,16 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Re-derived the even-index strip and fixed-support superelliptic cutoff from the primary bound, proved the distinct-order and total-valuation inequalities, and independently checked the exact ordinary even and odd label controls and singleton limitation.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredsixtieth/RESUME.md | 25bfd39f69fce2f0ae54fb60db5230ee883f804c6df169cb3ff8cf05f75a5086 |
+| hundredsixtieth/check-fixed-output-labels.out | 793f2a984466b05dfb8b25e95003f9c15ff63929b95bc6928df6c039fe345310 |
+| hundredsixtieth/check-fixed-output-labels.py | cf56b487797eb445ce16592008a674786ec7bcb06689661e2ce5d8155be6d2ca |
+| hundredsixtieth/finite-output-successor-audit.md | 4ee053993e4ab8028b15f54bef3c3e5a8c63190840eecd5f397677f62076dcc1 |
+| hundredsixtieth/fixed-output-flexible-input.md | 9a5827049f2fc86d1c098a25f6eea466a0f9c017cf44bf75adacc7a46204d7e7 |
+
 Derived arbitrary odd-label valuation budgets and ternary input residue identities, checked exact mixed-index and shared-prime controls, and independently replayed both team audits.
 
 | Current artifact path | SHA-256 |

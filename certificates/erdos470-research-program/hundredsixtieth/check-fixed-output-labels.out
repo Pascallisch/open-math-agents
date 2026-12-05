@@ -1,0 +1,10 @@
+p,index 3 4 stripped exception [2] primitive outputs [5]
+p,index 3 6 stripped exception [] primitive outputs [7]
+p,index 3 8 stripped exception [2] primitive outputs [41]
+p,index 11 12 stripped exception [] primitive outputs [13, 1117]
+p,index 23 14 stripped exception [] primitive outputs [71, 673, 2969]
+p,index 23 18 stripped exception [3] primitive outputs [163, 271, 1117]
+p,index 23 3 stripped exception [] primitive outputs [7, 79]
+p,index 23 7 stripped exception [] primitive outputs [29, 5336717]
+p,index 23 21 stripped exception [7] primitive outputs [43, 170689, 408030421]
+singleton exception checked: 7,31,127,8191 with divisor sums powers of 2
