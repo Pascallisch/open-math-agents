@@ -8,6 +8,19 @@ December 5 whole-cap, exact seed and rough-45 tranche. Director personally revie
 
 | Current artifact path | SHA-256 |
 |---|---|
+| hundredthirtyfourth/three-terminal-closure.md | 5deefc09f20a4f107ce8710c96ebd0b0e7c8aeeb6dff4f938e9c834d0ef8b115 |
+| hundredthirtyfourth/split-matched-three-tail-audit.md | 9bed630fae3a5fffad99edc8d24a88981431967e39296690eb11009ecb257725 |
+| hundredthirtyfourth/actual-lopsided-three.py | a9e2f8268a37081d2205941fc5854be64f0f4229a403577abdb051eb177a2590 |
+| hundredthirtyfourth/actual-lopsided-three.out | 42ca61109037122512497308a61a9c5500b96eabd28ee7f25795421a8cf9435b |
+| hundredthirtyfourth/e42-exact-deficiency-inverse.md | 1a344d1a302b477aff02414bf429f7cf2f18ea4a2b05707f433fabc0d74f38d4 |
+| hundredthirtyfourth/e42-deficiency-inverse.py | d02ddde0828f118ba0bc7d20ba5f9792e64ca7152b4dde48aaebfcb4013848ad |
+| hundredthirtyfourth/e42-deficiency-inverse.out | a0fec0453e1e8016fd25b4317d7067acd11ae97bf5ca738d274e24cddfe64cea |
+| hundredthirtyfourth/e42-independent-roots.py | e8185ab73a19fdfc914070b86229693c3bba98df9cd813f2be2620678b20ebc1 |
+| hundredthirtyfourth/e42-independent-roots.md | 7edbb8b20c47cb14e0af4119ccb53f54caf76e4b435c18ba77814b4ba80fdf2e |
+| hundredthirtyfourth/e42-independent-roots.out | fa3cd8f47595927ab119b10101b5f83fd0fec406d32c006dd399791a7aa2d3df |
+| hundredthirtyfourth/k1-small-deficiency.md | 70e21723eb58d26d49383db8288948722d53dfc6570fdc90e9cabce2ea41a8eb |
+| hundredthirtyfourth/k1-small-deficiency.py | fc34260e2c1ce626e389e929481064ad4c0621a0a48a935e5e0a680cfa96dc8a |
+| hundredthirtyfourth/k1-small-deficiency.out | c0d0f13ab891f73c6d0be3ccb70792d36f8e284775481bbc3f489d7b43c4a500 |
 | hundredthirtythird/rank-free-seam-transfer.md | f2583e23ddc104f6cf4b8b82b57f0854fba2411e13d34882eb64e7260e60ddb5 |
 | hundredthirtythird/rank-free-seam-transfer-section3-audit.md | 09be32a50c8b96e773c28f584cea12a54db169e734c33233ca5ccc966ab98244 |
 | hundredthirtythird/matched-old-seam-general-audit.md | de897a089a9caff63b5fdf18dd0ff12343ab2e952e44ec7f0a6df15c069e920a |
