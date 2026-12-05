@@ -706,6 +706,96 @@
         "even-q"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "primitive-row-control",
+      "status": "disproved hypothesis",
+      "statement_and_hypotheses": "A strictly primitive odd abundant N always has its excess representable with the two lowest rows of a specified repeated prime. N=3²·5·7·127·577 refutes this even for its sole repeated prime.",
+      "attribution": "Director constructed the control; Team Nonexistence independently checked every divisor deletion and both representations",
+      "source": "../primitive-row-obstruction/result.md",
+      "depends_on": [
+        "two-row-test",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Eliminates a potential universal proof at the least repeated prime.",
+      "open_obligation": "A noncircular rule for a different prime or more rows remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "primitive-interval",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For strictly primitive odd abundant Hqᵇ with q fresh, [3,L] among the full divisor subset sums of H and qΔ≤L−2, where Δ is their maximum gap, E>2 implies semiperfection.",
+      "attribution": "Team Nonexistence using the earlier translated-gap lemma, director proof check and replay",
+      "source": "../primitive-row-obstruction/primitive-two-row-interval.md",
+      "depends_on": [
+        "primitive",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Sufficient condition for all ranks and all exponents.",
+      "open_obligation": "Show when at least one deletion meets the interval hypotheses.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-row-base-five",
+      "status": "internally checked computational theorem",
+      "statement_and_hypotheses": "For k≥1 and any odd prime r outside {3,5,11}, abundance of 3²·5ᵏ·11·r implies its excess has a representation in the first two rows at 3.",
+      "attribution": "Team Existence; director checked proof and replay",
+      "source": "../primitive-row-obstruction/two-row-base5-barrier.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Illustrates an infinite family satisfying the hypothesis that fails in general.",
+      "open_obligation": "Find a criterion independent of the fixed bases.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "terminal-proper-center",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For odd deficient H with d≥2, if the proper divisor sums contain nonempty [g,s(H)−g], g≥1, H≥64g², then a strictly primitive abundant Hqᵇ with q fresh and E≥g is semiperfect.",
+      "attribution": "Team Nonexistence and director; earlier work of Claude Duet and Team Existence detailed in the proof",
+      "source": "../primitive-row-obstruction/terminal-prime-power.md",
+      "depends_on": [
+        "primitive",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "All ranks, primes, and positive terminal exponents.",
+      "open_obligation": "Bound a genuine proper-sum fringe in the necessary range.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "ordered-fringes",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a strictly primitive odd weird N with k≥2 bases and at least two odd exponents and 2≤t≤k, at least k−t+1 whole-block deletions H satisfy g(H)>min(E,N^((t−1)/(2t))/8). g is the smallest nonempty symmetric interval threshold for proper sums, or infinity.",
+      "attribution": "Director and Team Nonexistence, which supplied the full ordered hierarchy",
+      "source": "../primitive-row-obstruction/primitive-deletion-gap-hierarchy.md",
+      "depends_on": [
+        "terminal-proper-center"
+      ],
+      "candidate_scope_and_significance": "Applies simultaneously to the deletions and, by the exterior parity theorem, to the two-exterior branch.",
+      "open_obligation": "May be automatic at small E since E is itself a missing sum.",
+      "combine_with": [
+        "exterior-odd"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exterior-valuation",
+      "status": "internally independently checked coarse restrictions",
+      "statement_and_hypotheses": "With exactly two exterior primes above 31 and N=y pⁱqʲ, if vℓ(y)>vℓ(E), then all σ blocks together have budget vℓ(E). At E=6 this forces every odd exterior base to be 1 mod 3 on nine specified core boxes; at E=10 the listed row-7 cancellation instead forces a sole odd exterior to be 2 or 3 mod 5.",
+      "attribution": "Thing 2 derived the cross-block application; director independently checked the stated coarse consequences",
+      "source": "https://github.com/Pascallisch/open-math-agents/blob/0df0206b46dc5dabf4c74da6d16e159647494136/certificates/erdos470-research-program/coordination/returns/thing2-20261205T073929Z-result.md",
+      "depends_on": [
+        "two-palette",
+        "exterior-odd"
+      ],
+      "candidate_scope_and_significance": "Addresses mixed parity and both-odd exterior powers on surviving smooth supports.",
+      "open_obligation": "Intersect with two-adic parity and prime intervals; surviving congruences need an exact solution.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

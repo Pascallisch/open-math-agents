@@ -167,3 +167,16 @@ Each link opens the actual proofs, certificates or coordination records. A dossi
 ## December 5 · Entire two-exterior families
 
 The director read the core-support proof, both all-heights square-core programs including the corrected control, and Team Existence’s independent rank-six inequalities and three exact replays. Commits 8175418e2be240c5e57ec2be7270b32206045f2d and 31a0959e680a10d1ea692b91219b4a7d8df9a0db preserve the evidence. These checks use the earlier one-exterior semiperfection theorem and the independently enumerated all-parity smooth supports. External referee review is pending.
+
+## Director’s review, 2026-12-05 07:53 UTC
+
+- hundredfirst/result.md · d5eeaf9f34c2016714e896d4992c95a3d1a7f5340a852941a1e408405394a664
+- nonexistence/primitive-three-row-obstruction.md · 3dcd7f4cae33ccf3cd8676565b357e75647daf5b4d3b039c399652b41fbcc5a7
+- nonexistence/terminal-prime-power.md · 6f0f01ff1167c037fa83f7dccb5ccc81f67a4d09a72b311c3caab23856e299eb
+- nonexistence/central-fringe-classification.md · 1d82daa74b5ff99068b0cbf9dc33e2f10f11a11bc92cec18e1c9bfdeff2fcf36
+- nonexistence/primitive-deletion-gap-hierarchy.md · a84e1d47f0aa4621685b8bc27a690bba41c97c352cee7cf75916ab4dec573da0
+- nonexistence/primitive-two-row-interval.md · 85eff5fe976a74c25424a23e0c71d24b1a03f975a5b08ab146caa2825041f2eb
+- existence/two-row-base5-barrier.md · 201efab43af3f5e0c49091ad0484ac1bc6b6f370e47d15ddcbfd6249e0b57d8f
+- literature/largest-prime-square-bridge.md · b49c6a91b4c4c5b68b74d300c7e21f363c4b75a6ec813010c0a553f7f23d6755
+- hundredfirst/thing2-return.md · ab93863ca456ad23adb11b6536b4a3a9081ce90190386cbcf897e4a7a376a559
+- hundredfirst/audit_thing2.py · 791a83254adf7b4ce5e676bb400e5f3fc6aef2a40e8e7197e72882cf779dd83a
