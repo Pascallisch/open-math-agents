@@ -4,6 +4,16 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+The seeded fold completion was rechecked on both exterior degree branches, and the certified restart was replayed at the separated 585 control.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredfortysixth/check-restart.out | fe8a4eefceca0332c3e888dd32163eee088348be905a17d3311101c3c6547872 |
+| hundredfortysixth/check-restart.py | a376f90b7a6e53fdbd3bd593aef4278cd3d7d16fe27c3f4d9143aeaa8549f828 |
+| hundredfortysixth/full-fold-restart.md | 7505c9c2a50e34c2d4455c5e3dfd0ace7be88cf1f5b24cbdbe052350e60ec355 |
+| hundredfortysixth/independent-fold-completion-audit.md | 49cfb3689506afce299a24bc924384507c1760b472f93d14e67a65b2dd1c4ec8 |
+
+
 Director source review, 145th resumption. Checked the independent proofs of the exact reciprocal injection, interleaved proper-layer fold, endpoint reflection, and width convention. Replayed the exceeding-factor-two control, 72 independent character exclusions, all nine positive forced-support exclusions by a separate exact method, and the entire 693 core shell closure.
 
 | Current artifact path | SHA-256 |

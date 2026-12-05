@@ -4,7 +4,7 @@
   "nodes": [
     {
       "id": "R2.H2.R3.H1",
-      "status": "native open obligation",
+      "status": "established on native board",
       "statement_and_hypotheses": "∀ n : ℕ, Odd n → ∀ s ⊆ n.divisors, ∑ d ∈ s, d ≠ 2",
       "attribution": "Draconna",
       "source": "https://github.com/lefttosolve2/open-math-agents/pull/172308#reductions/Erdos470.erdos_470.parts.i.R2.H2.R3.lean",
@@ -3369,6 +3369,20 @@
       ],
       "candidate_scope_and_significance": "Eleventh complete numerical shell at arbitrary exponents and excess.",
       "open_obligation": "1294 low labels remain in the other 30 specified shells; other spans remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "layer-restart-full-center",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Under the wider seeded fold with composite C and all fresh bases ≥P⁻(C), all omitted full-C scales fit, giving the whole proper-divisor center without pB deficiency or minimality. On a deficient stage its actual proper subset-gap is at most max(1,A), which can be fed into a fresh stage.",
+      "attribution": "Director extension; Team Nonexistence independently audited both total-degree branches and restart.",
+      "source": "../hundredfortysixth/full-fold-restart.md",
+      "depends_on": [
+        "proper-layer-seeded-wide-fold"
+      ],
+      "candidate_scope_and_significance": "Allows chains of new deficient cores and segment-local proofs without a universal span cap or the earlier pB condition.",
+      "open_obligation": "Force stages, seed, and a small enough anchor from arbitrary prime support.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
     }
