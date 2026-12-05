@@ -2955,6 +2955,96 @@
       "open_obligation": "Other cores, exponents and mixed orders remain.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "high-gap-global-primitivity",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Every odd weird N with actual E≤P⁺(N) is strictly primitive abundant. An odd abundant nonstrict exception has N=HP with H perfect and E=2H<P; this exception is semiperfect.",
+      "attribution": "Director derived from exact one-copy excess recurrence; Team Nonexistence independently verified the boundary case E=P.",
+      "source": "../hundredfortyfirst/pure-orders-and-stripping.md",
+      "depends_on": [
+        "excess",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Supplies primitivity automatically throughout the high-gap region without assuming minimality.",
+      "open_obligation": "General excess above the largest input prime still lacks this criterion.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-odd-excess-common-order-seam",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For fixed deficient Z>1 and fixed positive odd E, sufficiently rough exact completions with all tail successors powers of one common prime ℓ are impossible. High gap rules out E=σZ, a four-factor congruence fixes a finite menu, and no order in that menu is exceptional for the fixed odd-E sieve.",
+      "attribution": "Team Nonexistence prior exponent stripping and fixed-menu theorem; director combined the E=σZ removal with exact odd-E characters; Team Nonexistence audited.",
+      "source": "../hundredfortyfirst/pure-orders-and-stripping.md",
+      "depends_on": [
+        "low-excess-unit-seam",
+        "fixed-odd-excess-growing-tail-mass"
+      ],
+      "candidate_scope_and_significance": "Disposes of one common pure moving order at unrestricted rank, exponent and prime span once the tail is sufficiently rough.",
+      "open_obligation": "Mixed moving successor orders remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "stripped-residual-power-class",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "At fixed high gap, stripping ℓ from successors of all tail bases other than ℓ leaves B′, and (−e/x)/B′ lies in the subgroup of (ℓ−1)-th powers modulo σ(Z)/g. For inert ℓ not dividing 2E, a genuine strip also forces ℓ|E+D(ZB′), where the residual is deficient.",
+      "attribution": "Director derived the new combination of power subgroup, old-output unit equation and primitivity with Team Nonexistence stripping. Team Nonexistence independently verified.",
+      "source": "../hundredfortyfirst/pure-orders-and-stripping.md",
+      "depends_on": [
+        "low-excess-unit-seam",
+        "high-gap-global-primitivity",
+        "fixed-odd-excess-common-order-seam"
+      ],
+      "candidate_scope_and_significance": "Links an actual residual scale to both its order and a core-output power budget.",
+      "open_obligation": "Force a small actual stripped residual for at least one large relevant order.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "E5-pure-orders-and-trigger",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "At Z=21609 exact E=5, fresh primes>7, and one pure common order, only ℓ=3,227,43223 survive. The 43223 trigger requires p≥605123 and hence at least 249908 digits in that one branch.",
+      "attribution": "Director computed exact subgroup and mandatory-output character tests; Team Nonexistence independently reproduced the cases, small triggers and digit bound.",
+      "source": "../hundredfortyfirst/pure-orders-and-stripping.md",
+      "depends_on": [
+        "stripped-residual-power-class",
+        "e5-core-order3-bounded-span"
+      ],
+      "candidate_scope_and_significance": "Narrows the exact E5 pure family to three specific branches.",
+      "open_obligation": "None of the three branches is excluded in full.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "arbitrary-depth-high-successor-control",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Fixed Z=21609 with target 5 admits abundant normalized controls matching every finite depth at 2,3,5,7,13,2801, with every successor equal to a single prime ℓ above every input base, and every tail output above ℓ. Actual E is not 5.",
+      "attribution": "Director proved the local lifts and ordered choice of finite stocks. Literature scout independently audited the roots, derivatives and quantified stock choice.",
+      "source": "../hundredfortyfirst/high-successor-controls.md",
+      "depends_on": [
+        "rough-square-deep-local-control"
+      ],
+      "candidate_scope_and_significance": "Demonstrates why fixed-depth local tests and no small outputs do not by themselves force bounded orders or small absolute excess.",
+      "open_obligation": "Use the moving exact order modulus or actual factorwise output restrictions.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "mixed-E5-last-block-4096",
+      "status": "independently reproduced computation",
+      "statement_and_hypotheses": "At Z=21609, exact E=5, each subset of 12 specified screened order-3/order-5 blocks gives a deficient core T. None of these 4096 cores has an exact completion by a single fresh prime to any positive even exponent.",
+      "attribution": "Team Existence derived the inverse and ran the exact subset scan. Director reproduced via closed quotient power test, without scanning exponents.",
+      "source": "../hundredfortyfirst/e5-mixed-last-block.md",
+      "depends_on": [
+        "e5-core-order3-bounded-span",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Tests mixed orders and arbitrary terminal even exponent on explicit actual input cores.",
+      "open_obligation": "New cores and at least two unrestricted terminal blocks are open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

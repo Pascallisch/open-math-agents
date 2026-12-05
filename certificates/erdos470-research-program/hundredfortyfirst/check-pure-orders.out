@@ -1,0 +1,7 @@
+3 pass [(0, 1), (1, 1)]
+5 fail [(0, 0), (1, 1)]
+37 fail [(0, 1)]
+41 fail [(0, 1)]
+227 pass [(1, 1)]
+43223 pass [(1, 0)]
+43223 trigger first possible base >=605123 by elementary character; >249907 digits exponent threshold

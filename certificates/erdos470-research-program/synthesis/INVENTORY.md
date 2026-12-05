@@ -8,6 +8,18 @@ December 5 whole-cap, exact seed and rough-45 tranche. Director personally revie
 
 | Current artifact path | SHA-256 |
 |---|---|
+| hundredfortyfirst/OPEN-WORK.md | a5d8578224d94e120b57143eaeeb23d58f8446f6e31a4e86f748677dc5c96cd2 |
+| hundredfortyfirst/audit-high-successor.md | 9376bd027dd8364b7c1ef8f47a9df89fb554893f66a91e800cd8c2a727fd86cb |
+| hundredfortyfirst/check-pure-orders.out | 9a796a57a6d1330c243b210dabd607193cc2e8b23eda4cd9d9bef42f70c09018 |
+| hundredfortyfirst/check-pure-orders.py | 4a826f99407a590f5da05493d9466cf195ef7964e9b018016574a8c357cc25f1 |
+| hundredfortyfirst/e5-mixed-independent.out | 173035488554a991e64928728725a7ba75280da7f495653b6113cea10e7381d9 |
+| hundredfortyfirst/e5-mixed-independent.py | 363b00dd986275e1524b499647fd0492b1adfeb575ae3c59ca9ec3d77acd7fe6 |
+| hundredfortyfirst/e5-mixed-last-block.md | d84a2a9784af09defee84cb40fbaee456d03a57f44a6f78e1e26091fc0414d59 |
+| hundredfortyfirst/e5-mixed-last-block.py | c3537b8f2525ddf09b010cfd95172a832a7193b04ebad85dfe2dbc9aa332cd99 |
+| hundredfortyfirst/high-successor-controls.md | d79261303ad0d764ef183e27311ac48a14b05f677c6e5ab489b2089a98f79e8c |
+| hundredfortyfirst/pure-order-power-class-audit.md | 46709bdf614d229e07ee887a57370692a8bffe6d670b5efab655cc52218356e6 |
+| hundredfortyfirst/pure-orders-and-stripping.md | 182c5dd5a1e46a82f5cbe2b31bbb28a5985bf204934d2b6ba67af2fd9882187f |
+| hundredfortyfirst/self-modulus-excess-audit.md | 87568e7104c57183317ab0c00de885cab884191e16e03735180265a18cf5d320 |
 | hundredfortieth/fixed-excess-growing-mass-audit.md | 2b1b21b4c1ec92e2e201cb7a5b5b748a0b36046523350c55f3a5e18d9ec987cf |
 | hundredfortieth/check-low-excess-seam.py | b82833eb9bef62d4abe19497f0065f961630182b6851d358a158cdf7e82db250 |
 | hundredfortieth/e42-two-singleton-core.md | aa19ef172949ab157d0f63a7323080771ca4ca10c84c62ba77e4f29295b5a4af |
