@@ -3545,6 +3545,34 @@
       "open_obligation": "Analyze high-depth partner cycles or address arbitrary low-2 successor lengths and exact equality.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "persistent-high2-periodic-partner",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For exact precursor and an odd-exponent r with sufficient dyadic depth s≥J+L+3 relative to other kernel prime periods, r not 1 mod89 forces some partner order d with projective squaring period divisible by five. Thus 25|d or a prime 1 mod5 divides d, and d does not divide a+1.",
+      "attribution": "Director proof; Team Nonexistence separately checked endpoint and inversion symmetry.",
+      "source": "../hundredfiftyfirst/five-period-partners.md",
+      "depends_on": [
+        "high-dyadic-successor-partner"
+      ],
+      "candidate_scope_and_significance": "Turns an arbitrary-rank compatibility problem into a divisibility condition on actual multiplicative orders.",
+      "open_obligation": "Rule out all matching partner cycles, or resolve low dyadic successors.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-kernel-small-partner-pattern",
+      "status": "exact finite sign comparison supporting theorem",
+      "statement_and_hypotheses": "With only one other odd-exponent prime t≤47, the sign cycles cannot match the nontrivial 89 pattern under the fixed global sign once v2(a+1)≥14, so the selected r is 1 mod89. At t=23 depth 10 already suffices.",
+      "attribution": "Director exact script and Team Nonexistence independent t=23 cycle comparison.",
+      "source": "../hundredfiftyfirst/five-period-partners.md",
+      "depends_on": [
+        "persistent-high2-periodic-partner"
+      ],
+      "candidate_scope_and_significance": "Even a compatible period-five partner can fail the actual pattern.",
+      "open_obligation": "Larger or multiple partners and low valuations remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

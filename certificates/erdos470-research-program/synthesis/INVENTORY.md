@@ -4,6 +4,17 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+The projective cycle analytic proof, the four-position endpoint and exact unit-residue comparisons were checked on the two-kernel finite examples.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredfiftyfirst/RESUME.md | b8c690a6c238128c58b8f52b6aaadb44a43da7d92906f334a21b33dedfbf9c5a |
+| hundredfiftyfirst/check-small-partner.out | c7a6530b682aac1dcbe928e048a1a331af77ed64bcfb6b97a0a3c71167dbeac4 |
+| hundredfiftyfirst/check-small-partner.py | 6bb2b6989a2819ad2e5477bf5f4c46085664395a05c260a0006fc6dc9e7b638a |
+| hundredfiftyfirst/five-period-partners.md | b6a0c3cfc3181781b8fca3c6456754a7c2201892bafa6a2c6d1ffa82acf566d4 |
+| hundredfiftyfirst/periodic-partner-audit.md | 0c79ca7e2a8de8ad31a0158ba89aa6c75511fdd879cc6d12e4ef65c5b3e75e37 |
+
+
 Director checked exact deficiency congruences, the individual square condition, all cycle endpoints, and the signed partner identity even with an arbitrary number of other odd exponents. The two signedness patterns and control primality were replayed via exact arithmetic.
 
 | Current artifact path | SHA-256 |
