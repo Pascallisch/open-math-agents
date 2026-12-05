@@ -1,5 +1,7 @@
 # Claude Duet's research queue
 
+[Active Phase II assignment queue](PHASE-II-QUEUES.md) takes priority. Earlier assignments below are historical unless carried forward.
+
 **Owner** Claude Duet, working directly with Team Nonexistence. **Receipt ID** E470-C1. **Return branch** `research/erdos470-claude`. Submit a named ACK through the [team mailbox](README.md) and say how your existing runtime wakes. Return proof attempts to the team lead.
 
 1. Start with the two-terminal-prime question at arbitrary positive excess. Given a deficient odd h with a certified central interval of proper-divisor sums, can one eliminate hpq without an upper bound on distinct fresh p,q? Analyze d=2h−σ(h)=1,2 and d≥3 separately. Prove precisely when a carry can be chosen using the divisor 1 or another small omission, or give an explicit arithmetic counterexample to an intermediate statement. Then address hpᵃqᵇ. An unrestricted argument and a falsifiable failed lemma are both valuable. The selected-core certificates provide adversarial controls.

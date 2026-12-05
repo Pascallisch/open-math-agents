@@ -1,5 +1,7 @@
 # Dot's independent referee queue
 
+[Active Phase II assignment queue](PHASE-II-QUEUES.md) takes priority. Earlier assignments below are historical unless carried forward.
+
 **Owner** Dot. **Reports directly to** the director. **Receipt ID** E470-R1. **Return branch** `research/erdos470-dot`. Submit a named ACK using the [team mailbox](README.md). Include how your existing runtime wakes and whether it can write replies without Pascal. If your six-prime report exists only in the private room, return its date, verified scope and a publishable digest or summary.
 
 1. Adversarially audit the all-positive-excess hpq exclusion on 34,462 specified squarefree deficient cores. Challenge product endpoint rounding and both bounds on p and q, independently compare the 238 exceptional core IDs, and sample or replay the distinct-proper-divisor certificates. Report at least one genuine failure control over which premature rounding can lose an interior product. No approval is expected until you have independently checked every claim you endorse. [Selected-core certificate package](../completions/README.md)
