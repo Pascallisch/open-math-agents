@@ -3980,6 +3980,35 @@
       "open_obligation": "No general arithmetic guarantee of a sufficiently long augmented run, or strict actual separation in checked controls.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e14-inverse-witness",
+      "status": "internally independently checked exact theorem and controls",
+      "statement_and_hypotheses": "For N=3H odd, 3∤H and 5·7|H, 2σ(H)=3H+7 is an odd weird example exactly when both 11 and 13 are absent. In the raised-core case with 7²|H, the valuation-one 7 supplier has a unique possible repeated terminal base from any fixed remaining prefix.",
+      "attribution": "Director witness and supplier conditions; Team Nonexistence independent audit; Team Existence terminal inverse and control, director independently verified",
+      "source": "../hundredsixtythird/e14-terminal-synthesis.md",
+      "depends_on": [
+        "duet23-raised-core-refresh",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "An exact constructive target independent of the additive chain.",
+      "open_obligation": "An actual equality is still missing.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e14-square-factorwise-menus",
+      "status": "internally independently checked theorem with exact local controls",
+      "statement_and_hypotheses": "For N=3H with H square, 3∤H, 5·7·89·97|H and E=14, the fixed exponent successors obey all-label splitting filters for −21. Individual bad outputs strengthen the 7 and 97 exponent floors to 12 and 36, and a 7 supplier congruent to 1 modulo 7 must be 1 modulo 28.",
+      "attribution": "Director; Team Nonexistence and Literature Scout independent menu checks; predecessor fixed-kernel character method credited",
+      "source": "../hundredsixtythird/e14-factorwise.md",
+      "depends_on": [
+        "e14-inverse-witness"
+      ],
+      "candidate_scope_and_significance": "Rules out infinite exponent-lattice classes at arbitrary rank and makes aggregate character limitations explicit.",
+      "open_obligation": "Square survivors and all nonsquare H remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

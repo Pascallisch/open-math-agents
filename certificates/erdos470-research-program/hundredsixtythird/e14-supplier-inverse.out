@@ -1,0 +1,5 @@
+supplier control p,a,p mod7,v7: 17 5 3 1
+supplier control p,a,p mod7,v7: 23 2 2 1
+supplier control p,a,p mod7,v7: 29 6 1 1
+supplier control p,a,p mod7,v7: 41 1 6 1
+prefix A,S,d: 42091957098930025 62222717238639001 1830436819512073 repeated base: 68 singleton quotient/remainder: (67, 1806167569969104)
