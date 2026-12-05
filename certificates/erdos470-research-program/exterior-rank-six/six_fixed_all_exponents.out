@@ -1,0 +1,3 @@
+fixed y,S,D,pmax: 146952546135759 293904846080000 246191518 2387612
+counters: {'primes': 132063, 'a1_predecessor_nondef': 49110, 'a2_predecessor_nondef': 49110, 'tail_predecessor_nondef': 49110, 'a1_predecessor_def': 82953, 'a1_q2_over_18': 82953, 'a2_predecessor_def': 82953, 'a2_q2_over_18': 82953, 'tail_one_q': 82953, 'tail_odd_checked': 41598, 'tail_even_q': 41355}
+failures: []

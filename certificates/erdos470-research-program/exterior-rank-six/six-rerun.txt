@@ -1,0 +1,12 @@
+cell 0 p_upper 2387613 q_upper_seen 99907715149 nonempty p classes,odd q,retained,boxes [165906, 89080, 12476, 37428] hits 0
+cell 4 p_upper 575280 q_upper_seen 637229 nonempty p classes,odd q,retained,boxes [7674, 3819, 0, 0] hits 0
+cell 6 p_upper 2502471 q_upper_seen 139119874886 nonempty p classes,odd q,retained,boxes [173378, 93740, 14209, 42627] hits 0
+8 fixed core gcd excludes 27
+cell 10 p_upper 2553385 q_upper_seen 89090855216 nonempty p classes,odd q,retained,boxes [176628, 92337, 8647, 25941] hits 0
+cell 12 p_upper 2553387 q_upper_seen 93722359199 nonempty p classes,odd q,retained,boxes [176628, 92785, 9253, 27759] hits 0
+cell 14 p_upper 2553387 q_upper_seen 93751198122 nonempty p classes,odd q,retained,boxes [176628, 92563, 9252, 27756] hits 0
+cell 16 p_upper 2553387 q_upper_seen 93751368819 nonempty p classes,odd q,retained,boxes [176628, 92510, 9246, 27738] hits 0
+cell 18 p_upper 2553387 q_upper_seen 93751369829 nonempty p classes,odd q,retained,boxes [176628, 92514, 9250, 27750] hits 0
+cell 20 p_upper 2553387 q_upper_seen 93751369835 nonempty p classes,odd q,retained,boxes [176628, 92508, 9248, 27744] hits 0
+cell -1 p_upper 2553387 q_upper_seen 93751369835 nonempty p classes,odd q,retained,boxes [176628, 92508, 9248, 27744] hits 0
+all geometric-equation hits []

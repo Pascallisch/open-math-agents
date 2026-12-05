@@ -1,0 +1,1 @@
+tail {'primes': 143298, 'a1_floor_nondef': 54984, 'a2_floor_nondef': 54984, 'a3_floor_nondef': 54984, 'a1_rows': 88314, 'a1_integers': 88314, 'a1_filtered': 15998, 'a2_rows': 88314, 'a2_integers': 88314, 'a2_filtered': 15923, 'a3_rows': 88314, 'a3_integers': 88314, 'a3_filtered': 15922} failure_count 0 first []

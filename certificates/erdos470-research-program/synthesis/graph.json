@@ -332,6 +332,23 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "rank-six-exteriors",
+      "status": "independently reproduced computation",
+      "statement_and_hypotheses": "Any odd weird number with at most six distinct prime divisors has at least three above 31, without restrictions on size or exponents.",
+      "attribution": "Director, independent Team Existence replay, Team Nonexistence support and parity audit",
+      "source": "../exterior-rank-six/rank-six.md",
+      "depends_on": [
+        "two-palette",
+        "two"
+      ],
+      "candidate_scope_and_significance": "Rules out the fixed six-prime core and its entire unbounded companion family.",
+      "open_obligation": "The six-prime case with at least three exteriors and the two-exterior case with seven or more bases remain open.",
+      "combine_with": [
+        "two-square-closed"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "two-witness",
       "status": "Lean-checked implication",
       "statement_and_hypotheses": "Odd n>0 with σ(n)=2n+2 has n.Weird ∧ Odd n in Mathlib.",
