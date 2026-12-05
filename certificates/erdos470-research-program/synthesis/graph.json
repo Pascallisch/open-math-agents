@@ -494,6 +494,36 @@
       "open_obligation": "E=6,10,18 still possible in the full branch.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "mod-controls",
+      "status": "internally checked theorem",
+      "statement_and_hypotheses": "For each fixed even T>0, M≥1 and prime floor L, arbitrarily high-rank strictly primitive semiperfect odd N have gcd(N,σ(N))=1, one singleton and all other exponents 2, all primes >L, and E>T congruent to T mod M.",
+      "attribution": "Director, Team Nonexistence, literature scout and analytic antecedents in source",
+      "source": "../fixed-modulus-controls/fixed-moduli.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Source of arithmetic controls with the wrong exact excess.",
+      "open_obligation": "What exact information distinguishes them?",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "common-controls",
+      "status": "director proof; independent review open",
+      "statement_and_hypotheses": "Every control family in mod-controls can additionally satisfy q<αv² for every ordered pair at once. For 3-free coprime-index primitive abundant N, any exceptional pair must have b=1, p=1 mod 12, 12|a and almost-perfect H.",
+      "attribution": "Director, combining fixed-modulus and half-threshold results",
+      "source": "common-controls.md",
+      "depends_on": [
+        "mod-controls",
+        "half"
+      ],
+      "candidate_scope_and_significance": "Eliminates the entire class of finite-residue plus all-pair bounds as a means of distinguishing exact excess from a larger congruent value on these controls.",
+      "open_obligation": "Requires an exact shift or a full-row argument; obtain independent review.",
+      "combine_with": [
+        "common",
+        "even-q"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
