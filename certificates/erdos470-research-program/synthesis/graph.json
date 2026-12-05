@@ -1394,6 +1394,20 @@
       "open_obligation": "One or both pair exponents, isolated escapes and actual low excess remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "escaped-pair-low-fringe-closure",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For X=906465 within the checked singleton-pair rectangle, if q≤786792 and either r≤786792 or r−q≥2q−786792, then proper-divisor sums recover [92,s−92] with maximum spacing two. Any weird completion must at its first failed fold have at least 53 remaining distinct primes, all >60898145508610371. In particular later consecutive primes or prime ratios at most two are semiperfect at arbitrary exponents once abundant.",
+      "attribution": "Director used the exact no-distance-two fringe and shifted singleton row; Team Nonexistence independently audited the row closure and ratio propagation; Duet supplied the pair centre. The rank deduction uses the earlier project’s first-failure theorem.",
+      "source": "../duet-low-fringe-closure/duet-low-fringe.md",
+      "depends_on": [
+        "escaped-pair-analytic-rectangle"
+      ],
+      "candidate_scope_and_significance": "Excludes actual weirdness across an entire close-pair/folding subfamily, including all qualifying short late tails by rank rather than exponent limit.",
+      "open_obligation": "Long far tails, other close-pair geometry, one or both initial exponents and isolated escapes remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
