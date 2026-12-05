@@ -23,3 +23,15 @@ Thus the actual-deficit repair-order condition holds automatically. Consequently
 For a G=3 lattice-complete deficient precursor with normalized deficiency d>=1, proper center radius F and band [3(d-1)+F,3(m-d+1)-F], every banded repair prime z has T(z)+1>=z. Indeed the upper band gives 2z+F<=6m-6d+6-F<=3(2m-d)+3, which is equivalent to the floor inequality for T(z)=2m-d+floor((z-F)/3). Thus every smaller prime-power row folds over the same extended repaired digits, at any rank. In an abundant extension with every added base in the band, take the first nondeficient prefix in ascending base order and designate its largest base z. A perfect prefix is semiperfect; otherwise the exact first-crossing excess is at most the divisor sum of the preceding deficient prefix, and the repaired rows represent it.
 
 If the least prime of M is 3 and F<=m-4d+5, any fresh base below the original band's lower endpoint satisfies p<=m-d+1=b+1. The soft lattice fold applies because s(M)>=M/3, and b increases after each block. Consequently, if all added bases are at most the original band upper endpoint, an earliest crossing below the original band is handled by lattice completeness, while a crossing in the band is handled by using the original M's repaired row and designating that crossing prime. One need not assume a moving repair band remains valid after the smaller blocks. This is conditional on the original lattice, proper-center and size hypotheses.
+
+## Three bases all above the repair band, F<=3
+
+Assume additionally F<=3, m>=9 odd, and exactly three fresh bases p<q<r all exceed the original G=3,d=2 repair-band upper endpoint. For m>=11 their smallest possible odd values are 3m-4,3m-2,3m+2, because 3m is composite. Every alternative triple is componentwise at least (3m-4,3m-2,3m+4); its saturated numerator is -(m-1)(3m-32)<0. Thus only p=3m-4,q=3m-2,r=3m+2 can remain.
+
+If two of their exponents are 1, the maximal possible index is obtained by saturating the smallest prime p while q,r remain singletons. Its cleared numerator is -3m²+25m-12<0. Any abundant completion therefore contains one of the corners (1,2,2),(2,1,2),(2,2,1). Exact symbolic expansion gives the respective normalized excess packets
+
+m r²+(m+3)q+6q²r+(2m-3)p+(m+9)pq;
+(2m-3)r+(m+6)qr+(m+3)p+2pr²+7pqr+9p²;
+(m-4)+(2m-3)r+(m+5)qr+(m-11)q²+6pqr+8p²q.
+
+Every coefficient is nonnegative and belongs to Y0=[0,m-2] union [m,2m-2], and every monomial is a distinct row below its corner's top monomial. Thus each positive excess is represented by disjoint full-M packets on proper divisor rows, so every such corner and its multiples are semiperfect. For m=9 the componentwise minimum prime triple is (23,29,31), whose saturated numerator is -904. This is conditional on the original lattice and band hypotheses; it does not cover primes outside the band on both sides or F>3.

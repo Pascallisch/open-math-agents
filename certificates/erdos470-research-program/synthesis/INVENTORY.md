@@ -4,6 +4,15 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+December 5 exterior narrow-center tranche. The director verified the forced support, the maximal singleton-pair saturation and all three corner packets. Team Nonexistence independently expanded each symbolic identity and checked the endpoint.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredtwentyeighth/three-above-band.md | eeb0f41495c811222344f06068f9fafdee57f4ce895214c897c69d08b5728f63 |
+| hundredtwentyeighth/three-above-band-replay.py | f0c0b2544903471af777de4e216e23bceb40866cd8f2fada85eb5fafef99618f |
+| hundredtwentyeighth/three-above-band-replay.out | d1cbae7fce22fb7a122c17c3a97e7f6aa74fa52820d9b4d6551c06fc30e765da |
+| hundredtwentyeighth/lattice-three-base-d2-reorder-audit.md | c0eb0945db8494e4a5bd767319aaefea0b746e2edf2cfbe2321b07d53c625020 |
+
 December 5 extended row and arbitrary-rank fixed-band tranche. The director reviewed the independent band and finite-deficit audit, reran Team Existence's actual inverse and checked a separately reconstructed divisor certificate with the larger initial row. Both small and large exponent cases are treated by exact crossing, not a finite cap.
 
 | Current artifact path | SHA-256 |

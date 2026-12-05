@@ -2207,6 +2207,23 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "three-bases-beyond-narrow-repair-band",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "If odd deficient M is complete on the 3-lattice with m≥9 and d=2, then every abundant completion on three fresh odd bases exceeding 3m−6 is semiperfect at all exponents. Thus for F≤3 no certified three-base completion with all bases above the band can be weird.",
+      "attribution": "Director derived saturation/unique support and three linear-coefficient packet identities; Team Nonexistence independently reproduced all symbolic identities, coefficient ranges and the m=9 saturation control.",
+      "source": "../hundredtwentyeighth/three-above-band.md",
+      "depends_on": [
+        "excess-lattice-completeness-fold"
+      ],
+      "candidate_scope_and_significance": "Handles a uniformly high-prime branch not available to the banded repair-coin proof; normalized row coefficients may grow with m instead of remaining constant.",
+      "open_obligation": "Handle mixed band membership or broaden both the allowable F and the remaining support size.",
+      "combine_with": [
+        "bounded-prime-ratio-unbounded-rank",
+        "lattice-three-base-d2-extended-reorder"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "deficit-twelve-three-base-seed-exclusion",
       "status": "internally independently checked theorem",
       "statement_and_hypotheses": "M=45 is the only odd core divisible by 3 and having at most two distinct prime factors with deficiency 12. Its G=3 lattice is complete. No core of shape 3^a5^b p^e with all exponents positive and fresh p≥7 has deficiency 12.",
