@@ -2068,6 +2068,21 @@
       "open_obligation": "Remove the first-multiplier condition, and extend from two singletons to arbitrary terminal prime powers.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "lattice-larger-prime-repeat-closed",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "In the normalized-deficit-two lattice-complete branch, if m<p<q, p is singleton, Mpq is strictly deficient and Mpq^b is abundant for b≥2, then Mpq² is semiperfect. A width-one q interval fixes τ; its excess and one q-row-shifted value avoid the broad seam and cannot both be isolated holes.",
+      "attribution": "Director derived the width-one crossing and independent scaled q-row repair; Team Nonexistence independently checked exact endpoints.",
+      "source": "../hundredtwentysixth/repeated-larger.md",
+      "depends_on": [
+        "lattice-high-seams-closed",
+        "certified-3-lattice-two-singleton-closure"
+      ],
+      "candidate_scope_and_significance": "Closes an entire repeated exponent orientation at arbitrary rank. Opposite orientation needs larger singleton >2m−1 if the singleton pair is deficient.",
+      "open_obligation": "Handle both-repeated powers or smaller repetition with a much larger singleton.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

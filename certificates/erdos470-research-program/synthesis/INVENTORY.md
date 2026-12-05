@@ -11,6 +11,9 @@ December 5 high- and low-seam tranche. Director and Team Nonexistence checked th
 | hundredtwentysixth/lattice-seam-repair.md | e38a7cd055ddd04b4c78cb35115ffc8c171265548933e7178ea87c1cfd89df9e |
 | hundredtwentysixth/independent-audit.md | b055a57191507a37382bd16f2b279408c195f9a0e02c39880353ddc2f2eef16e |
 | hundredtwentysixth/replay.py | 66e3080ae4bbfa30605c25d179589bf45174af75ec08b3a527a76bd171fcd922 |
+| hundredtwentysixth/repeated-larger.md | 1b4651b225dbf0e172e12a783fb8a3c47bcdf6733e3d3406e254f4187f31f597 |
+| hundredtwentysixth/repeated-independent-audit.md | 65ab56e8986f26cc2f764554a9c0881d46374a8b23dd2216218913e6cf849786 |
+| hundredtwentysixth/repeated-replay.py | 61444ffebe297a4520c6c1b264641f4a78c8c549d0bf067675018f41a6e2bc2f |
 
 December 5 lattice transfer tranche. Director reviewed the independent fold and seam audit and the latest signed external acknowledgment; no planned computation is counted as a research result. The exact replay covered formal seam cells and verified explicit certificates for the only two surviving low cases in the M=315 control.
 
