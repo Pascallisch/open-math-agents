@@ -1,0 +1,25 @@
+# Fixed deficient core, progression, and prime-count residue
+
+## Source proximity
+
+Yi Yu, [*Odd weird numbers (Erdős Problem #470): A prime-power block criterion and prescribed multiplicities*](https://doi.org/10.5281/zenodo.24701743), dated 30 November 2026, Theorem 1 and proof pp. 4–5, proves arbitrarily high rank for strictly primitive abundant semiperfect multiples of 1155, with any prescribed finite multiset of repeated exponents. The empty multiset gives singleton fresh primes. The proof uses 1155·389, then Bertrand intervals and a consecutive-prime crossing; it does not state an arbitrary fixed deficient core, a specified reduced prime progression, or a prescribed residue of the number of fresh primes. The deposit reports AI review and no human peer review. This is a substantive primary antecedent, not evidence of the full combined statement.
+
+The project’s `../nonexistence/deletion-depth.md`, “Primitive abundant and semiperfect controls,” already proves the fixed-core statement for **every** odd deficient h, including h=1, with arbitrarily rough singleton fresh primes, exact old exponents, unbounded rank and much stronger quantitative constraints on representations. That construction selects alternating primes and does not state a prescribed progression. `../nonexistence/semiperfect-prime-progression.md` proves the prescribed reduced progression and arbitrary roughness at h=1, with squarefree strictly primitive abundant semiperfect examples, but does not itself state arbitrary h. Thus the three ingredients are already present in overlapping specializations; the present short source check found no primary statement combining all of them. Avoid a priority or novelty claim without a broader literature check.
+
+## An elementary count-residue modification: proof sketch
+
+The following follows the earlier project dense-shell construction and uses the prime number theorem in fixed reduced progressions, not a simultaneous-primes conjecture. It appears to give, for fixed h, progression c mod L, modulus m and residue a, the desired control on the number of fresh prime factors modulo m. It is a proposed synthesis; the earlier underlying dense-shell fold remains a dependency.
+
+Choose two disjoint reduced subprogressions of c mod L by adjoining an auxiliary prime modulus. Starting at a floor X>max prime(h), multiply h by all primes of the first subprogression in increasing order until the first abundant value, with terminal p. The reciprocal divergence and fixed-progression PNT ensure the crossing and p/X→∞; many selected primes lie in [0.9p,p]. Equality cannot occur after two fresh primes since σ(hQ) is divisible by 4 while 2hQ has 2-adic valuation one.
+
+Remove the last two selected primes p and p₀. If w(r)=log(1+1/r) and η is the original positive crossing overshoot, the new log deficit δ satisfies
+
+    δ = w(p)+w(p₀)−η,   0<η<w(p),
+
+so δp lies between 1−o(1) and 2+o(1). Pick a prime q in the second subprogression with w(q) between δ+0.1/p and δ+0.2/p. The required q interval has positive relative width and lies between fixed positive multiples of p; fixed-progression PNT provides q for large p. All fresh primes remain in the originally prescribed class. The new positive overshoot lies in (0.1/p,0.2/p). Deleting q loses w(q)>δ+0.1/p; deleting any old bulk prime loses at least w(p)∼1/p; deleting a prime occurrence of h loses a fixed positive log amount. Thus the result is strictly primitive abundant for large p.
+
+To alter the number of new primes by j, choose j distinct remaining bulk primes r near p, and replace each r by two distinct primes in the second subprogression lying in [2r(1−ε),2r(1+ε)]. For any fixed m, take 0≤j<m and choose ε>0 sufficiently small depending on m. Each replacement changes the log index by O(ε/p+1/p²), so the new overshoot stays, for example, in (0.05/p,0.25/p). The largest fresh prime is at most (2+o(1))p, so deleting any fresh prime loses at least (1/2−o(1))/p; old h deletions still lose a fixed amount. Each replacement raises the fresh-prime count by one, so a suitable j realizes any prescribed count modulo m. PNT guarantees enough distinct choices in the target intervals even when some intervals overlap.
+
+Retain as H the untouched first-progression primes in [p/2,p]. Only O(m) were removed. Their number is ≫p/log p, and the existing dense-shell lemma gives a proper-divisor interval with fringe g=O(p³) while σ(H)−H is exponentially large in p. All other fresh primes are O(p), and the cofactor N/H is a proper deficient divisor by primitivity. The existing mixed-row fold therefore places the excess in the attainable interval: the positive overshoot is ≫1/p, so E≫N/p≫g, and the deficient-complement upper margin also exceeds g. Consequently N is semiperfect. Raising X gives arbitrarily high fresh rank and disjoint new supports.
+
+This argument is a proof sketch pending independent checking of the cited dense-shell constants and all strict interval endpoints. It does not supply a representation by an odd weird integer or control the exact integer excess.

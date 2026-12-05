@@ -796,6 +796,53 @@
       "open_obligation": "Intersect with two-adic parity and prime intervals; surviving congruences need an exact solution.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "proper-shell-fold",
+      "status": "internally checked theorem",
+      "statement_and_hypotheses": "For Y≥10 the proper-divisor subset sums of any product H of arbitrary positive powers of at least 100Y^(3/4) distinct primes in [Y,2Y] contain [g,s(H)−g] with g=5Y³. The cited coprime-row fold reaches [g,σ(C)s(H)−g] whenever s(H)+1≥g(P⁺(C)+2) and H≥g.",
+      "attribution": "Team Nonexistence dense-shell argument, building on divisor-row methods including Claude Duet; director checked the use here",
+      "source": "../prescribed-count-controls/dense-dyadic-divisors.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "A semiperfection certificate when the actual excess lands in the folded interval.",
+      "open_obligation": "True small excesses can fall below its lower end.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "every-count-controls",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For any fixed odd deficient h, prime floor, reduced class c modulo L and θ∈[0,1], every sufficiently large K admits odd strictly primitive abundant semiperfect N=hQ with exactly K new singleton primes in the class above the floor. The N_K can have P⁺(N)·E/(2N) tending to θ.",
+      "attribution": "Director count-preserving exchange proof; independent Team Nonexistence audit; Team Existence finite controls; literature scout primary-source check",
+      "source": "../prescribed-count-controls/result.md",
+      "depends_on": [
+        "proper-shell-fold",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Classifies finite prescribed valuations admitting arbitrarily large strict semiperfect completions, and realizes each large count even with an excess-two congruence when the old core is a unit modulo the fixed modulus.",
+      "open_obligation": "Growth of actual E leaves the original small-excess equations unresolved.",
+      "combine_with": [
+        "two-witness",
+        "mod-controls"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "finite-excess-obstructions",
+      "status": "Lean-checked theorem",
+      "statement_and_hypotheses": "For odd N with σ(N)=2N+E and 0<E<N, N is weird iff none of the least common multiples of the distinct positive odd parts in a partition of E divides N.",
+      "attribution": "Classical subset-sum and divisibility facts; earlier concrete classifiers by Team Existence; general Mathlib implementation by director",
+      "source": "FixedExcess.lean",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Verifies the weirdness decision at a proven exact excess, for arbitrary rank.",
+      "open_obligation": "An actual abundance equality and odd input still have to be produced.",
+      "combine_with": [
+        "two-witness",
+        "e22"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -180,3 +180,16 @@ The director read the core-support proof, both all-heights square-core programs 
 - literature/largest-prime-square-bridge.md · b49c6a91b4c4c5b68b74d300c7e21f363c4b75a6ec813010c0a553f7f23d6755
 - hundredfirst/thing2-return.md · ab93863ca456ad23adb11b6536b4a3a9081ce90190386cbcf897e4a7a376a559
 - hundredfirst/audit_thing2.py · 791a83254adf7b4ce5e676bb400e5f3fc6aef2a40e8e7197e72882cf779dd83a
+
+## Director’s primary source review, December 5, every-count construction
+
+- hundredsecond/result.md · cfc9da4f31e15a3410edba70b9cf0fcda069b50a8443c6e6585b5da8f67e7aa3
+- nonexistence/forced-deficient-core-controls.md · c3b8954ae80f283510cca286da69c63802669a7ab9944d3e38ad7e7937393794
+- nonexistence/every-rank-normalized-excess-audit.md · 4d8161d9fbfac41c85731e4e78f08702c8e4350b9aad2de088ed130204abb02b
+- nonexistence/dense-dyadic-divisors.md · e407f8ec9e3943005fa93d04d61f4b42a5b397d62436d997b75aa6b48e4a94fe
+- nonexistence/semiperfect-prime-progression.md · 8f963d077f366bdc9b103d2c3c3e786b197828fea085b1c58eae45181859fb03
+- nonexistence/polynomial-spread-frontier.md · cbe132127632769dbc8b6e40625f2296be582a301bcfbadfd047f24e0fa83dcd
+- literature/two-shell-distribution.md · 64085dac3a12ce79d41f9209067c1420c220e0d5e5bc6e3c4b438d818d068084
+- literature/fixed-core-progression-priority.md · 25511d7819d16e3520ff3b2c5b25c478e7d95ca8e561a09d165802b53760a455
+- existence/singleton-progression-controls.md · a019c513705c260343842692e9e70a75b397ee588ccd489e1e2c5111d5ad5441
+- existence/singleton_progression_controls.py · 707fe2e0a3e42bb216c64c2307370faed4d884d039ecd01c3cbfabc724d9aee1
