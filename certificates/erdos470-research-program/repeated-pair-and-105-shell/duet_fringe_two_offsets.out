@@ -1,0 +1,5 @@
+unresolved-geometry example 700001 786803 offset gaps (86802, 700001, 613199)
+countercontrol q,r, unattainable sum: 787091 787099 787080 seed proper total 786975
+transition-gap countercontrol q,r,h: 786959 786971 786961
+transition-gap countercontrol q,r,h: 786971 786979 786973
+Seed holes: [2, 14, 17, 70, 73, 85, 88, 91, 786884, 786887, 786890, 786902, 786905, 786958, 786961, 786973]

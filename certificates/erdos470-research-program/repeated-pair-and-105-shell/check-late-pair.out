@@ -1,0 +1,4 @@
+formal sign control; fixed exponent=3: 0 A2 0 A3 289380 sign 1
+formal sign control; fixed exponent=3: 2 A2 -2 A3 289590 sign -1
+formal sign control; fixed exponent=3: -2 A2 2 A3 290010 sign 1
+all exact shell and overlap constants pass; t<=105 cases return to represented actual excess
