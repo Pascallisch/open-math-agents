@@ -1,0 +1,354 @@
+[
+  {
+    "window": 1,
+    "upper": "20000000",
+    "radius": 13,
+    "denominator_floor": 2183333333333333,
+    "cumulative_ceil": 28355699640815,
+    "tail_bases": 8898072
+  },
+  {
+    "window": 2,
+    "upper": "40000000",
+    "radius": 19,
+    "denominator_floor": 2301388888888888,
+    "cumulative_ceil": 55390654278933,
+    "tail_bases": 16714745
+  },
+  {
+    "window": 3,
+    "upper": "80000000",
+    "radius": 37,
+    "denominator_floor": 2691626347508698,
+    "cumulative_ceil": 80186051410319,
+    "tail_bases": 31445858
+  },
+  {
+    "window": 4,
+    "upper": "160000000",
+    "radius": 37,
+    "denominator_floor": 2691626347508698,
+    "cumulative_ceil": 103199997708294,
+    "tail_bases": 59209484
+  },
+  {
+    "window": 5,
+    "upper": "320000000",
+    "radius": 43,
+    "denominator_floor": 2740435871318221,
+    "cumulative_ceil": 125235705548716,
+    "tail_bases": 111367542
+  },
+  {
+    "window": 6,
+    "upper": "640000000",
+    "radius": 91,
+    "denominator_floor": 3093977539755598,
+    "cumulative_ceil": 146049267828443,
+    "tail_bases": 209414404
+  },
+  {
+    "window": 7,
+    "upper": "1280000000",
+    "radius": 128,
+    "denominator_floor": 3287379700547057,
+    "cumulative_ceil": 165614510536816,
+    "tail_bases": 393785296
+  },
+  {
+    "window": 8,
+    "upper": "2560000000",
+    "radius": 128,
+    "denominator_floor": 3287379700547057,
+    "cumulative_ceil": 184089456693986,
+    "tail_bases": 740274731
+  },
+  {
+    "window": 9,
+    "upper": "5120000000",
+    "radius": 256,
+    "denominator_floor": 3707098239747985,
+    "cumulative_ceil": 201439429484336,
+    "tail_bases": 1391717600
+  },
+  {
+    "window": 10,
+    "upper": "10240000000",
+    "radius": 256,
+    "denominator_floor": 3707098239747985,
+    "cumulative_ceil": 217822593613110,
+    "tail_bases": 2615671600
+  },
+  {
+    "window": 11,
+    "upper": "20480000000",
+    "radius": 512,
+    "denominator_floor": 4185040198641158,
+    "cumulative_ceil": 233191136926126,
+    "tail_bases": 4916595433
+  },
+  {
+    "window": 12,
+    "upper": "40960000000",
+    "radius": 512,
+    "denominator_floor": 4185040198641158,
+    "cumulative_ceil": 247703293322467,
+    "tail_bases": 9238772939
+  },
+  {
+    "window": 13,
+    "upper": "81920000000",
+    "radius": 1000,
+    "denominator_floor": 4629187490395869,
+    "cumulative_ceil": 261525565305287,
+    "tail_bases": 17345225357
+  },
+  {
+    "window": 14,
+    "upper": "163840000000",
+    "radius": 1024,
+    "denominator_floor": 4650189360111599,
+    "cumulative_ceil": 274586097453658,
+    "tail_bases": 32550613126
+  },
+  {
+    "window": 15,
+    "upper": "327680000000",
+    "radius": 2000,
+    "denominator_floor": 5154439622801869,
+    "cumulative_ceil": 286999839413445,
+    "tail_bases": 61033491287
+  },
+  {
+    "window": 16,
+    "upper": "655360000000",
+    "radius": 2000,
+    "denominator_floor": 5154439622801869,
+    "cumulative_ceil": 298750469598798,
+    "tail_bases": 114366089575
+  },
+  {
+    "window": 17,
+    "upper": "1310720000000",
+    "radius": 3000,
+    "denominator_floor": 5438318113094061,
+    "cumulative_ceil": 309966282689966,
+    "tail_bases": 214031388614
+  },
+  {
+    "window": 18,
+    "upper": "2621440000000",
+    "radius": 4000,
+    "denominator_floor": 5661523207065280,
+    "cumulative_ceil": 320664448353902,
+    "tail_bases": 400018177830
+  },
+  {
+    "window": 19,
+    "upper": "5242880000000",
+    "radius": 6000,
+    "denominator_floor": 5959706977411810,
+    "cumulative_ceil": 330899038644586,
+    "tail_bases": 746377626917
+  },
+  {
+    "window": 20,
+    "upper": "10485760000000",
+    "radius": 8192,
+    "denominator_floor": 6195705757784284,
+    "cumulative_ceil": 340701625572295,
+    "tail_bases": 1389967679931
+  },
+  {
+    "window": 21,
+    "upper": "20971520000000",
+    "radius": 12000,
+    "denominator_floor": 6486614420882640,
+    "cumulative_ceil": 350104860469358,
+    "tail_bases": 2582735231153
+  },
+  {
+    "window": 22,
+    "upper": "41943040000000",
+    "radius": 16000,
+    "denominator_floor": 6710197920612112,
+    "cumulative_ceil": 359131108829795,
+    "tail_bases": 4786882166273
+  },
+  {
+    "window": 23,
+    "upper": "83886080000000",
+    "radius": 23000,
+    "denominator_floor": 7002692114335875,
+    "cumulative_ceil": 367796547667508,
+    "tail_bases": 8846854636970
+  },
+  {
+    "window": 24,
+    "upper": "167772160000000",
+    "radius": 31000,
+    "denominator_floor": 7243631843831463,
+    "cumulative_ceil": 376129056702151,
+    "tail_bases": 16295746234978
+  },
+  {
+    "window": 25,
+    "upper": "335544320000000",
+    "radius": 44000,
+    "denominator_floor": 7525581676525900,
+    "cumulative_ceil": 384152488696754,
+    "tail_bases": 29899275437261
+  },
+  {
+    "window": 26,
+    "upper": "671088640000000",
+    "radius": 62000,
+    "denominator_floor": 7805686679732313,
+    "cumulative_ceil": 391885008621820,
+    "tail_bases": 54609344594236
+  },
+  {
+    "window": 27,
+    "upper": "1342177280000000",
+    "radius": 84000,
+    "denominator_floor": 8056762846211108,
+    "cumulative_ceil": 399343827750300,
+    "tail_bases": 99207631618596
+  },
+  {
+    "window": 28,
+    "upper": "2684354560000000",
+    "radius": 119000,
+    "denominator_floor": 8347226455424397,
+    "cumulative_ceil": 406544322351505,
+    "tail_bases": 179086582720192
+  },
+  {
+    "window": 29,
+    "upper": "5368709120000000",
+    "radius": 167000,
+    "denominator_floor": 8634679087991956,
+    "cumulative_ceil": 413499878313180,
+    "tail_bases": 320830808714268
+  },
+  {
+    "window": 30,
+    "upper": "10737418240000000",
+    "radius": 235000,
+    "denominator_floor": 8925979554857429,
+    "cumulative_ceil": 420225207678003,
+    "tail_bases": 569448943236677
+  },
+  {
+    "window": 31,
+    "upper": "21474836480000000",
+    "radius": 331000,
+    "denominator_floor": 9221999107472881,
+    "cumulative_ceil": 426732144973184,
+    "tail_bases": 999162472073728
+  },
+  {
+    "window": 32,
+    "upper": "42949672960000000",
+    "radius": 465000,
+    "denominator_floor": 9519322441036043,
+    "cumulative_ceil": 433031878774513,
+    "tail_bases": 1727753437645317
+  },
+  {
+    "window": 33,
+    "upper": "85899345920000000",
+    "radius": 641000,
+    "denominator_floor": 9801849075222257,
+    "cumulative_ceil": 439135684598507,
+    "tail_bases": 2931193947386863
+  },
+  {
+    "window": 34,
+    "upper": "171798691840000000",
+    "radius": 893000,
+    "denominator_floor": 10097737920859436,
+    "cumulative_ceil": 445052785297632,
+    "tail_bases": 4845837735178501
+  },
+  {
+    "window": 35,
+    "upper": "343597383680000000",
+    "radius": 1275000,
+    "denominator_floor": 10417480197761238,
+    "cumulative_ceil": 450793080482860,
+    "tail_bases": 7719325063161759
+  },
+  {
+    "window": 36,
+    "upper": "687194767360000000",
+    "radius": 1759000,
+    "denominator_floor": 10709200421516151,
+    "cumulative_ceil": 456365049529542,
+    "tail_bases": 11609622153551761
+  },
+  {
+    "window": 37,
+    "upper": "1374389534720000000",
+    "radius": 2466000,
+    "denominator_floor": 11019122414715724,
+    "cumulative_ceil": 461776345550813,
+    "tail_bases": 15782015686196684
+  },
+  {
+    "window": 38,
+    "upper": "2748779069440000000",
+    "radius": 3447000,
+    "denominator_floor": 11329023350609230,
+    "cumulative_ceil": 467034573506991,
+    "tail_bases": 17110324424107011
+  },
+  {
+    "window": 39,
+    "upper": "5497558138880000000",
+    "radius": 4867000,
+    "denominator_floor": 11651203077983894,
+    "cumulative_ceil": 472146736818634,
+    "tail_bases": 6116233827007313
+  },
+  {
+    "window": 40,
+    "upper": "10995116277760000000",
+    "radius": 6813000,
+    "denominator_floor": 11968040144019057,
+    "cumulative_ceil": 477119484135051,
+    "tail_bases": -42443467309909288
+  },
+  {
+    "window": 41,
+    "upper": "21990232555520000000",
+    "radius": 9505000,
+    "denominator_floor": 12284110027397702,
+    "cumulative_ceil": 481959123074064,
+    "tail_bases": -191311720373464522
+  },
+  {
+    "window": 42,
+    "upper": "43980465111040000000",
+    "radius": 10000000,
+    "denominator_floor": 12332606061955354,
+    "cumulative_ceil": 486696421622705,
+    "tail_bases": -590972034286014973
+  },
+  {
+    "window": 43,
+    "upper": "87960930222080000000",
+    "radius": 10000000,
+    "denominator_floor": 12332606061955354,
+    "cumulative_ceil": 491382097157683,
+    "tail_bases": -1594100447347537179
+  },
+  {
+    "window": 44,
+    "upper": "175921860444160000000",
+    "radius": 10000000,
+    "denominator_floor": 12332606061955354,
+    "cumulative_ceil": 496041961185829,
+    "tail_bases": -4007972843943336236
+  }
+]

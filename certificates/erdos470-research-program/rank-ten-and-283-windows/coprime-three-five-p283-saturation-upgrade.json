@@ -1,0 +1,359 @@
+{
+  "conditional_dependencies": [
+    "finite regular square-index <1245937/1000000 through 10^7",
+    "dyadic window upper bounds and exact denominator table"
+  ],
+  "regular_saturation_penalty": "23/15960",
+  "singleton_saturation_penalty": "1/80088",
+  "four_exception_product_upper": "17017/11520",
+  "four_exception_log_upper_decimal": 0.39012818912155445,
+  "first_window_gap_lower_decimal": 0.4434499846079119,
+  "first_window_four_exception_margin_after_million_tail_decimal": 0.003321795486357458,
+  "last_window_X": 2748779069440000000,
+  "last_window_gap_lower_decimal": 0.004771110741735891,
+  "forced_regular_bases_after_X": 13114729344863971,
+  "window_replay": [
+    {
+      "window": 1,
+      "start": 10000000,
+      "end": 20000000,
+      "radius": 13,
+      "denominator_floor": 2183333333333333,
+      "cumulative_ceil": 28355699640815,
+      "remaining_log_gap_lower_decimal": 0.4434499846079119
+    },
+    {
+      "window": 2,
+      "start": 20000000,
+      "end": 40000000,
+      "radius": 19,
+      "denominator_floor": 2301388888888888,
+      "cumulative_ceil": 55390654278933,
+      "remaining_log_gap_lower_decimal": 0.4164150299697939
+    },
+    {
+      "window": 3,
+      "start": 40000000,
+      "end": 80000000,
+      "radius": 37,
+      "denominator_floor": 2691626347508698,
+      "cumulative_ceil": 80186051410319,
+      "remaining_log_gap_lower_decimal": 0.3916196328384079
+    },
+    {
+      "window": 4,
+      "start": 80000000,
+      "end": 160000000,
+      "radius": 37,
+      "denominator_floor": 2691626347508698,
+      "cumulative_ceil": 103199997708294,
+      "remaining_log_gap_lower_decimal": 0.3686056865404329
+    },
+    {
+      "window": 5,
+      "start": 160000000,
+      "end": 320000000,
+      "radius": 43,
+      "denominator_floor": 2740435871318221,
+      "cumulative_ceil": 125235705548716,
+      "remaining_log_gap_lower_decimal": 0.3465699787000109
+    },
+    {
+      "window": 6,
+      "start": 320000000,
+      "end": 640000000,
+      "radius": 91,
+      "denominator_floor": 3093977539755598,
+      "cumulative_ceil": 146049267828443,
+      "remaining_log_gap_lower_decimal": 0.3257564164202839
+    },
+    {
+      "window": 7,
+      "start": 640000000,
+      "end": 1280000000,
+      "radius": 128,
+      "denominator_floor": 3287379700547057,
+      "cumulative_ceil": 165614510536816,
+      "remaining_log_gap_lower_decimal": 0.3061911737119109
+    },
+    {
+      "window": 8,
+      "start": 1280000000,
+      "end": 2560000000,
+      "radius": 128,
+      "denominator_floor": 3287379700547057,
+      "cumulative_ceil": 184089456693986,
+      "remaining_log_gap_lower_decimal": 0.2877162275547409
+    },
+    {
+      "window": 9,
+      "start": 2560000000,
+      "end": 5120000000,
+      "radius": 256,
+      "denominator_floor": 3707098239747985,
+      "cumulative_ceil": 201439429484336,
+      "remaining_log_gap_lower_decimal": 0.2703662547643909
+    },
+    {
+      "window": 10,
+      "start": 5120000000,
+      "end": 10240000000,
+      "radius": 256,
+      "denominator_floor": 3707098239747985,
+      "cumulative_ceil": 217822593613110,
+      "remaining_log_gap_lower_decimal": 0.2539830906356169
+    },
+    {
+      "window": 11,
+      "start": 10240000000,
+      "end": 20480000000,
+      "radius": 512,
+      "denominator_floor": 4185040198641158,
+      "cumulative_ceil": 233191136926126,
+      "remaining_log_gap_lower_decimal": 0.2386145473226009
+    },
+    {
+      "window": 12,
+      "start": 20480000000,
+      "end": 40960000000,
+      "radius": 512,
+      "denominator_floor": 4185040198641158,
+      "cumulative_ceil": 247703293322467,
+      "remaining_log_gap_lower_decimal": 0.2241023909262599
+    },
+    {
+      "window": 13,
+      "start": 40960000000,
+      "end": 81920000000,
+      "radius": 1000,
+      "denominator_floor": 4629187490395869,
+      "cumulative_ceil": 261525565305287,
+      "remaining_log_gap_lower_decimal": 0.2102801189434399
+    },
+    {
+      "window": 14,
+      "start": 81920000000,
+      "end": 163840000000,
+      "radius": 1024,
+      "denominator_floor": 4650189360111599,
+      "cumulative_ceil": 274586097453658,
+      "remaining_log_gap_lower_decimal": 0.1972195867950689
+    },
+    {
+      "window": 15,
+      "start": 163840000000,
+      "end": 327680000000,
+      "radius": 2000,
+      "denominator_floor": 5154439622801869,
+      "cumulative_ceil": 286999839413445,
+      "remaining_log_gap_lower_decimal": 0.1848058448352819
+    },
+    {
+      "window": 16,
+      "start": 327680000000,
+      "end": 655360000000,
+      "radius": 2000,
+      "denominator_floor": 5154439622801869,
+      "cumulative_ceil": 298750469598798,
+      "remaining_log_gap_lower_decimal": 0.1730552146499289
+    },
+    {
+      "window": 17,
+      "start": 655360000000,
+      "end": 1310720000000,
+      "radius": 3000,
+      "denominator_floor": 5438318113094061,
+      "cumulative_ceil": 309966282689966,
+      "remaining_log_gap_lower_decimal": 0.1618394015587609
+    },
+    {
+      "window": 18,
+      "start": 1310720000000,
+      "end": 2621440000000,
+      "radius": 4000,
+      "denominator_floor": 5661523207065280,
+      "cumulative_ceil": 320664448353902,
+      "remaining_log_gap_lower_decimal": 0.1511412358948249
+    },
+    {
+      "window": 19,
+      "start": 2621440000000,
+      "end": 5242880000000,
+      "radius": 6000,
+      "denominator_floor": 5959706977411810,
+      "cumulative_ceil": 330899038644586,
+      "remaining_log_gap_lower_decimal": 0.1409066456041409
+    },
+    {
+      "window": 20,
+      "start": 5242880000000,
+      "end": 10485760000000,
+      "radius": 8192,
+      "denominator_floor": 6195705757784284,
+      "cumulative_ceil": 340701625572295,
+      "remaining_log_gap_lower_decimal": 0.13110405867643188
+    },
+    {
+      "window": 21,
+      "start": 10485760000000,
+      "end": 20971520000000,
+      "radius": 12000,
+      "denominator_floor": 6486614420882640,
+      "cumulative_ceil": 350104860469358,
+      "remaining_log_gap_lower_decimal": 0.12170082377936889
+    },
+    {
+      "window": 22,
+      "start": 20971520000000,
+      "end": 41943040000000,
+      "radius": 16000,
+      "denominator_floor": 6710197920612112,
+      "cumulative_ceil": 359131108829795,
+      "remaining_log_gap_lower_decimal": 0.11267457541893189
+    },
+    {
+      "window": 23,
+      "start": 41943040000000,
+      "end": 83886080000000,
+      "radius": 23000,
+      "denominator_floor": 7002692114335875,
+      "cumulative_ceil": 367796547667508,
+      "remaining_log_gap_lower_decimal": 0.1040091365812189
+    },
+    {
+      "window": 24,
+      "start": 83886080000000,
+      "end": 167772160000000,
+      "radius": 31000,
+      "denominator_floor": 7243631843831463,
+      "cumulative_ceil": 376129056702151,
+      "remaining_log_gap_lower_decimal": 0.0956766275465759
+    },
+    {
+      "window": 25,
+      "start": 167772160000000,
+      "end": 335544320000000,
+      "radius": 44000,
+      "denominator_floor": 7525581676525900,
+      "cumulative_ceil": 384152488696754,
+      "remaining_log_gap_lower_decimal": 0.08765319555197289
+    },
+    {
+      "window": 26,
+      "start": 335544320000000,
+      "end": 671088640000000,
+      "radius": 62000,
+      "denominator_floor": 7805686679732313,
+      "cumulative_ceil": 391885008621820,
+      "remaining_log_gap_lower_decimal": 0.07992067562690688
+    },
+    {
+      "window": 27,
+      "start": 671088640000000,
+      "end": 1342177280000000,
+      "radius": 84000,
+      "denominator_floor": 8056762846211108,
+      "cumulative_ceil": 399343827750300,
+      "remaining_log_gap_lower_decimal": 0.07246185649842689
+    },
+    {
+      "window": 28,
+      "start": 1342177280000000,
+      "end": 2684354560000000,
+      "radius": 119000,
+      "denominator_floor": 8347226455424397,
+      "cumulative_ceil": 406544322351505,
+      "remaining_log_gap_lower_decimal": 0.06526136189722188
+    },
+    {
+      "window": 29,
+      "start": 2684354560000000,
+      "end": 5368709120000000,
+      "radius": 167000,
+      "denominator_floor": 8634679087991956,
+      "cumulative_ceil": 413499878313180,
+      "remaining_log_gap_lower_decimal": 0.05830580593554689
+    },
+    {
+      "window": 30,
+      "start": 5368709120000000,
+      "end": 10737418240000000,
+      "radius": 235000,
+      "denominator_floor": 8925979554857429,
+      "cumulative_ceil": 420225207678003,
+      "remaining_log_gap_lower_decimal": 0.05158047657072389
+    },
+    {
+      "window": 31,
+      "start": 10737418240000000,
+      "end": 21474836480000000,
+      "radius": 331000,
+      "denominator_floor": 9221999107472881,
+      "cumulative_ceil": 426732144973184,
+      "remaining_log_gap_lower_decimal": 0.04507353927554289
+    },
+    {
+      "window": 32,
+      "start": 21474836480000000,
+      "end": 42949672960000000,
+      "radius": 465000,
+      "denominator_floor": 9519322441036043,
+      "cumulative_ceil": 433031878774513,
+      "remaining_log_gap_lower_decimal": 0.03877380547421389
+    },
+    {
+      "window": 33,
+      "start": 42949672960000000,
+      "end": 85899345920000000,
+      "radius": 641000,
+      "denominator_floor": 9801849075222257,
+      "cumulative_ceil": 439135684598507,
+      "remaining_log_gap_lower_decimal": 0.03266999965021989
+    },
+    {
+      "window": 34,
+      "start": 85899345920000000,
+      "end": 171798691840000000,
+      "radius": 893000,
+      "denominator_floor": 10097737920859436,
+      "cumulative_ceil": 445052785297632,
+      "remaining_log_gap_lower_decimal": 0.02675289895109489
+    },
+    {
+      "window": 35,
+      "start": 171798691840000000,
+      "end": 343597383680000000,
+      "radius": 1275000,
+      "denominator_floor": 10417480197761238,
+      "cumulative_ceil": 450793080482860,
+      "remaining_log_gap_lower_decimal": 0.021012603765866892
+    },
+    {
+      "window": 36,
+      "start": 343597383680000000,
+      "end": 687194767360000000,
+      "radius": 1759000,
+      "denominator_floor": 10709200421516151,
+      "cumulative_ceil": 456365049529542,
+      "remaining_log_gap_lower_decimal": 0.01544063471918489
+    },
+    {
+      "window": 37,
+      "start": 687194767360000000,
+      "end": 1374389534720000000,
+      "radius": 2466000,
+      "denominator_floor": 11019122414715724,
+      "cumulative_ceil": 461776345550813,
+      "remaining_log_gap_lower_decimal": 0.01002933869791389
+    },
+    {
+      "window": 38,
+      "start": 1374389534720000000,
+      "end": 2748779069440000000,
+      "radius": 3447000,
+      "denominator_floor": 11329023350609230,
+      "cumulative_ceil": 467034573506991,
+      "remaining_log_gap_lower_decimal": 0.004771110741735891
+    }
+  ]
+}

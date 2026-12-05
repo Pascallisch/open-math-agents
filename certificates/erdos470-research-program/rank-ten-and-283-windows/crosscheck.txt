@@ -1,0 +1,1 @@
+verified 10116 denominator lower bounds; final unrecurred floor sum 12332606062039400

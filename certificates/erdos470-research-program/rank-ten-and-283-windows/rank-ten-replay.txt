@@ -1,0 +1,6 @@
+small-support histogram by extra small primes: [0, 0, 0, 0, 0, 1, 23]
+exterior nodes 10787 last-pair tasks 10761 max exterior bound 316984
+positive inversion: 105 11 383 resultant 40212 N 442365
+divisors checked 558423 integer pairs 0 largest factor bits 85
+large-prime certificates available 3712 certificate cache CacheInfo(hits=67998, misses=27106, maxsize=None, currsize=27106)
+Rank-ten branch excluded; all factor components certified.

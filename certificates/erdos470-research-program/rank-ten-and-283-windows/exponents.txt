@@ -1,0 +1,3 @@
+all regular classes, > 13114729344863970 bases above 2748779069440000000
+at rank <= 1000000 exceptional index logarithm must exceed 0.39344998210791177 but 4 bases give at most 0.39012818912155445
+at rank <= 1000 exceptional index logarithm must exceed 0.4717056842387269 but 5 bases give at most 0.4441954103918302
