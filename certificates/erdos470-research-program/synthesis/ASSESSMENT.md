@@ -1,5 +1,11 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+With exactly two prime factors greater than 31, the squarefree kernel of a hypothetical odd weird N must have a prime factor on both sides of 31. In particular every odd weird number of the form r·x² with r prime has at least three prime divisors above 31. Two implementations cover every exterior exponent. The general open obligation concerns attainable divisor sums without a bound on the number of prime factors. The proof team now uses Duet’s terminal-prime digit criterion as an entry point to that obligation. [Evidence and scope](../exterior-parity/even-exteriors.md)
+
+
+The two seven-prime construction cores assigned to Posca yield restrictions for extensions by *any* number of primes. For the first core, the product of new prime bases occurring to odd powers must have Legendre symbol −1 modulo 43. For the second it must have Kronecker symbol −1 for the numerator −122. This rules out every extension by a square in these two construction families at the specified excesses and gives a residue test for a nonsquare extension. The proof requires neither the 31-smooth census nor an exhaustive search. [Elementary proof](../exterior-parity/seed-signs.md)
+
+
 The complete arbitrary-exponent two-exterior reductions now also give **three distinct primes above 31 in every odd weird number with at most six prime factors counted without multiplicity**. Two independent calculations eliminate the final fixed core and the entire remaining one-parameter core family. For construction the nearest two-exterior case has at least seven distinct primes, and the smooth part contains some odd exponent. Posca has two seven-prime families. No general minimum of seven is asserted. [Proof and independent replays](../exterior-rank-six/rank-six.md)
 
 

@@ -349,6 +349,68 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "five-even-exterior-kernels",
+      "status": "independently reproduced computation",
+      "statement_and_hypotheses": "If both of the only two exterior primes above 31 in an odd weird N have even exponents, the squarefree kernel of N is 3 or 93 at E=6, 32395 at E=10, or 31 or 62031 at E=18.",
+      "attribution": "Director binary cover and literature scout four-way modular-square replay",
+      "source": "../exterior-parity/even-exteriors.md",
+      "depends_on": [
+        "two-palette"
+      ],
+      "candidate_scope_and_significance": "Only five square classes require the exact terminal test.",
+      "open_obligation": "A congruence allowing a kernel does not give an actual solution.",
+      "combine_with": [
+        "two-square-closed"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exterior-odd",
+      "status": "independently reproduced computation",
+      "statement_and_hypotheses": "If an odd weird N has exactly two distinct primes above 31 then both its smooth part and its exterior part contain some prime of odd exponent. In particular an odd weird number of the form r x² with r prime requires at least three primes above 31.",
+      "attribution": "Director, independent Team Existence E=10 and literature scout E=6,18 terminal replays; Team Nonexistence earlier support cover",
+      "source": "../exterior-parity/even-exteriors.md",
+      "depends_on": [
+        "five-even-exterior-kernels",
+        "two-square-closed"
+      ],
+      "candidate_scope_and_significance": "Eliminates both-even exterior powers simultaneously for all surviving excesses; the kernel must meet both sides of 31.",
+      "open_obligation": "Mixed and both-odd exterior powers remain. Dot retains referee review.",
+      "combine_with": [
+        "two-core-characters",
+        "rank-six-exteriors"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-core-characters",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For N=yTz² odd, gcd(y,Tz)=1 and arbitrary c,d≥0: y=3⁴7⁵17²23^c31^d, E=6 implies (T/43)=−1 and (T/11)=+1; y=3⁹7⁴23³19^c29^d, E=6 or 18 implies Kronecker (−122/T)=−1.",
+      "attribution": "Director, independent literature scout proof and exact local controls",
+      "source": "../exterior-parity/seed-signs.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Forces an odd-exponent tail prime with a specified character at arbitrary tail rank.",
+      "open_obligation": "The necessary signs are compatible with many primes.",
+      "combine_with": [
+        "two-palette"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "repeated-interval",
+      "status": "formally verified arithmetic lemma",
+      "statement_and_hypotheses": "If s>0, q>1, s(q+1)<2hq, and s(1+q+⋯+q^j)>2hq^j, then s<(2h−s)q<2h. When 2h>s, the open interval contains at most one integer q.",
+      "attribution": "Team Existence exploited the interval, director supplied checked Lean proof",
+      "source": "LastPrime.lean",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Handles arbitrarily repeated last primes through strict integer bounds.",
+      "open_obligation": "Geometric identification, predecessor hypotheses and numerical exclusions are separate proof obligations.",
+      "combine_with": [
+        "rank-six-exteriors"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "two-witness",
       "status": "Lean-checked implication",
       "statement_and_hypotheses": "Odd n>0 with σ(n)=2n+2 has n.Weird ∧ Odd n in Mathlib.",

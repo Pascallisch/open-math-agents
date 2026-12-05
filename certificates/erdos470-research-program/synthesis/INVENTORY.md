@@ -163,3 +163,7 @@ Each link opens the actual proofs, certificates or coordination records. A dossi
 - [two-large-primes-524287](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/two-large-primes-524287)
 - [two-prime-square-rational-levels](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/two-prime-square-rational-levels)
 - [uniform-exponent-sieve](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/uniform-exponent-sieve)
+
+## December 5 · Entire two-exterior families
+
+The director read the core-support proof, both all-heights square-core programs including the corrected control, and Team Existence’s independent rank-six inequalities and three exact replays. Commits 8175418e2be240c5e57ec2be7270b32206045f2d and 31a0959e680a10d1ea692b91219b4a7d8df9a0db preserve the evidence. These checks use the earlier one-exterior semiperfection theorem and the independently enumerated all-parity smooth supports. External referee review is pending.

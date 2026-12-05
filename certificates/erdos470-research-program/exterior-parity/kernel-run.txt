@@ -1,0 +1,12 @@
+E 6 all support/kernel pairs 94 survivors 2 low-level rejections {'odd': 17, 'gcd': 77, 'two-reduced': 58, 'two-exact': 1}
+possible kernels by surviving support
+(3, 11, 13, 23, 29, 31) [3, 93]
+removed supports [(3, 7, 11, 19, 23, 29, 31), (3, 7, 13, 17, 19, 23, 29), (3, 7, 13, 17, 19, 23, 31), (3, 7, 13, 17, 23, 29, 31), (3, 7, 13, 19), (3, 7, 17, 23, 31), (3, 7, 19, 23, 29), (3, 11, 13, 19, 23, 29), (3, 11, 17, 19, 23, 29)]
+E 10 all support/kernel pairs 56 survivors 1 low-level rejections {'two-reduced': 49, 'gcd': 42, 'two-exact': 1, 'odd': 17}
+possible kernels by surviving support
+(5, 7, 11, 13, 17, 19, 29, 31) [32395]
+removed supports [(3, 5, 17, 19, 29, 31), (5, 7, 11, 13, 17, 19, 29), (5, 7, 11, 17, 19, 23, 29, 31)]
+E 18 all support/kernel pairs 63 survivors 2 low-level rejections {'two-reduced': 74, 'gcd': 45, 'odd': 30, 'two-exact': 2}
+possible kernels by surviving support
+(3, 11, 13, 23, 29, 31) [31, 62031]
+removed supports [(3, 7, 13, 19), (3, 7, 19, 23, 29), (3, 11, 13, 19, 23, 29)]

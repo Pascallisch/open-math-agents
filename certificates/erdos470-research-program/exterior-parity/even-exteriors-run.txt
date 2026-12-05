@@ -1,0 +1,25 @@
+E 6 d 3 visited 559 pruned {'index': 14, 'local': 250} surviving cells 16
+No-pole cells 16 pole cells 0
+sample fixed ((11, 4), (23, 4), (29, 4), (31, 6), (3, 25)) free [(13, 18)]
+sample fixed ((11, 4), (23, 4), (29, 4), (31, 6)) free [(13, 18), (3, 45)]
+full 6 3 q cap seen 1719019 ordinary intervals, odd q, retained, recursion nodes, split-wide cells [296586, 147931, 1, 3, 0] unresolved 0 hits []
+E 6 d 93 visited 401 pruned {'index': 13, 'local': 172} surviving cells 16
+No-pole cells 16 pole cells 0
+sample fixed ((11, 4), (3, 13), (23, 4), (13, 6), (31, 13)) free [(29, 14)]
+sample fixed ((11, 4), (3, 13), (23, 4), (13, 6)) free [(29, 14), (31, 15)]
+full 6 93 q cap seen 1719019 ordinary intervals, odd q, retained, recursion nodes, split-wide cells [267756, 133938, 2, 6, 0] unresolved 0 hits []
+E 10 d 32395 visited 279 pruned {'index': 12, 'local': 116} surviving cells 12
+No-pole cells 0 pole cells 12
+sample fixed ((5, 1), (31, 1), (17, 2), (19, 3), (13, 6), (7, 12)) free [(29, 14), (11, 21)]
+sample fixed ((5, 1), (31, 1), (17, 2), (19, 3), (13, 6), (7, 18)) free [(29, 14), (11, 21)]
+full 10 32395 q cap seen 105631447992 ordinary intervals, odd q, retained, recursion nodes, split-wide cells [604212, 398832, 97091, 291844, 8] unresolved 0 hits []
+E 18 d 31 visited 419 pruned {'index': 12, 'local': 174} surviving cells 24
+No-pole cells 24 pole cells 0
+sample fixed ((11, 4), (23, 4), (13, 6), (3, 22), (31, 13)) free [(29, 14)]
+sample fixed ((11, 4), (23, 4), (13, 6), (3, 22)) free [(29, 14), (31, 15)]
+full 18 31 q cap seen 1719019 ordinary intervals, odd q, retained, recursion nodes, split-wide cells [453472, 227240, 2, 6, 0] unresolved 0 hits []
+E 18 d 62031 visited 355 pruned {'index': 15, 'local': 155} surviving cells 8
+No-pole cells 8 pole cells 0
+sample fixed ((11, 4), (3, 13), (13, 6), (29, 7)) free [(23, 15), (31, 15)]
+sample fixed ((11, 4), (3, 13), (13, 6)) free [(23, 15), (29, 15), (31, 15)]
+full 18 62031 q cap seen 1719019 ordinary intervals, odd q, retained, recursion nodes, split-wide cells [146816, 73591, 2, 8, 0] unresolved 0 hits []
