@@ -1692,6 +1692,21 @@
       "open_obligation": "Existence or impossibility of an actual recovered predecessor meeting the inverse and prime tests; other lopsided exponent boxes remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-first-above-threshold-slice",
+      "status": "independently reproduced computation and proof",
+      "statement_and_hypotheses": "For C=906465 and first fresh singleton prime 786792<q≤787123, all actual-excess-admissible values through Fmax(q) are represented in proper sums of Cqr for every prime q<r≤q+786792. There are 27 first primes and 1,521,302 pairs. This excludes weird completions when the subsequent folds pass.",
+      "attribution": "Claude Duet returned the signed Theorem S, residual files and critical-block localization. Director independently reimplemented all coverage checks with three possible q digits. Team Nonexistence audited code and the sharp first-band obstruction.",
+      "source": "../duet-first-above-threshold/director-recheck.md",
+      "depends_on": [
+        "escaped-pair-analytic-rectangle",
+        "escaped-pair-low-fringe-closure"
+      ],
+      "candidate_scope_and_significance": "Adds a verified singleton slice just beyond the old first-prime threshold and distinguishes target holes from actual excess.",
+      "open_obligation": "Handle the surviving admissible first band and later exponents or failed folds.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
