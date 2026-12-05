@@ -270,3 +270,7 @@ For odd coprime descendants of 906465 the quotient E/210 is coprime to 42, not j
 ### Descendants need a covered prefix, not the whole lattice
 
 A sufficiently long covered initial lattice interval propagates by ordinary divisor rows even when the full old lattice has genuine holes. Removing one occurrence of a large prime power bounds the actual excess below that propagated interval for primitive weird candidates. For all fifteen 906465 over-cap primes through the old proper sum, this yields a rank-independent exclusion of all ordered foldable descendants and a descent statement without primitivity. The sharply different case of a failure at the very first following prime requires at least 201035502 remaining distinct bases; this numerical result does not apply after several folded blocks. Later first failures with small actual deficiency remain.
+
+### Keep only the low holes that an actual excess can hit
+
+After the exact unit filter, a moving ordinary/near-cap order needs to preserve only the eligibility of low holes, not every multiple of three. The normalized center remains tiny, so even after arbitrarily many successful repairs a genuine first escape still leaves at least 105 fresh bases. A unit restriction on the normalized deficiency sharpens the previous small-suffix branch to D=210 whenever at most 524 bases remain. At the minimum size, a true jump beyond the old proper sum leaves ten possible offsets for the first prime and an explicit first-band repair. Larger excess and high old holes remain open.

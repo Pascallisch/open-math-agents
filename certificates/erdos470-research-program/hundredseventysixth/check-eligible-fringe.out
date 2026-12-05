@@ -1,0 +1,8 @@
+D≥ 210 forces tail rank at least 105 exact rational lower bound 713059888615/6792470299
+D≥ 1050 forces tail rank at least 525 exact rational lower bound 3565299438875/6792470299
+normalized center margin ≥ 157357/181293
+minimal escape cluster is inside (0.99979 C, 1.023 C)
+beyond-s first base at minimal escape has one of 27 even offsets 156 208
+prime offsets after mandatory seed gcd filter: [158, 164, 166, 172, 176, 184, 188, 202, 206, 208]
+only exception in the first beyond-s repair: [(208, 786973)]
+exception has normalized excess divisible by 3, hence ineligible

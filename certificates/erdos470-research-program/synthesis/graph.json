@@ -4529,6 +4529,38 @@
       "open_obligation": "No native source bytes beyond the relay; no follow-on task or schedule change authorized here.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "eligible-low-fringe-moving-order",
+      "status": "internally independently checked theorem and exact controls",
+      "statement_and_hypotheses": "For descendants of H=906465, it suffices to preserve the center plus absence of actual-admissible low holes modulo 8820. Starts are all 15 over-cap q at k=1 and the 11 lattice-protected q at arbitrary k. Any number of ordinary or certified safe repairs keeps F/C<95/H. At later first escape on increasing order ≥105 distinct bases remain, and ≤524 remaining forces D=210. With exactly 105 all primes lie in (0.99979 C,1.023 C).",
+      "attribution": "Director moving-anchor and genuine-excess synthesis; Team Nonexistence independently checked proof, minimal cluster, and the strengthened unit-deficiency alternative",
+      "source": "../hundredseventysixth/eligible-fringe-moving-order.md",
+      "depends_on": [
+        "near-cap-lower-hole-affine-orbit",
+        "analytic-exact-replacement-anchor",
+        "whole-cap-center-retention",
+        "coprime-suffix-excess-unit-filter"
+      ],
+      "candidate_scope_and_significance": "Retains the earlier tail-rank structure after actual-excess-safe, fringe-changing repairs and covers unsafe singleton starts as well.",
+      "open_obligation": "Actual high old gaps at a later jump, large E, and an unrestricted acceptable ordering.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "minimal-beyond-s-offset-repair",
+      "status": "internally independently checked theorem and direct exact controls",
+      "statement_and_hypotheses": "At the genuine beyond-s first escape with 105 bases in the moving order class, the least fresh r=C−a has a∈{158,164,166,172,176,184,188,202,206,208}. All possible actual excesses in (S_C,r+s(H)] are represented by r and proper-H subsets. The only remainder failure has normalized excess divisible by 3, which cannot occur.",
+      "attribution": "Director integral distinct-base spacing bound, seed gcd reduction and exact residue repair; Team Nonexistence independent proof and arithmetic audit",
+      "source": "../hundredseventysixth/eligible-fringe-moving-order.md",
+      "depends_on": [
+        "eligible-low-fringe-moving-order",
+        "coprime-suffix-excess-unit-filter"
+      ],
+      "candidate_scope_and_significance": "Reduces a minimal escape from an unrestricted beyond-s gap to ten offsets and erases the first post-s actual-excess interval.",
+      "open_obligation": "Higher excesses, high holes below S_C, and other tail ranks still possible.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
