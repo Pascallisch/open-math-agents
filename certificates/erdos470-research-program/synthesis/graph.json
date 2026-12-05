@@ -3689,6 +3689,65 @@
       "open_obligation": "Independently regenerate the exterior-pair list and challenge upstream support and prime bounds.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "precursor-effective-two-slices",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Fix squarefree companion K0 and rational C>0 in the exact precursor V=r^a K0 Z² with odd a and K0 Z²≤C r^a. At each fixed prime r there are effectively finitely many (a,Z); at each fixed odd a≥3 there are effectively finitely many (r,Z).",
+      "attribution": "Director proof, Team Nonexistence algebra audit, literature scout primary source",
+      "source": "../hundredfiftyfifth/effective-slices.md",
+      "depends_on": [
+        "ordinary-cap-deficiency-dichotomy",
+        "precursor-dominant-odd-exponent-progression"
+      ],
+      "candidate_scope_and_significance": "Unbounded rank/exponents in the square cofactor, arbitrary specified companion kernel; fixed-prime quartic bounds a polynomially in r for fixed ratio/kernel.",
+      "open_obligation": "No joint finiteness in r and a or control of unbounded ratios/kernels.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "precursor-twelve-dominance-classes",
+      "status": "internally independently checked theorem and exact computation",
+      "statement_and_hypotheses": "For the exact precursor V=r^a Z² with one odd block, each of twelve specified exponent classes modulo 7657816320 implies r^a<Z².",
+      "attribution": "Director finite quotient and polynomial computation; Team Nonexistence independent prior-menu replay",
+      "source": "../hundredfiftyfifth/twelve-dominance-classes.md",
+      "depends_on": [
+        "precursor-dominant-odd-exponent-progression",
+        "all-factor-cyclotomic-successor-screen"
+      ],
+      "candidate_scope_and_significance": "Eliminates dominant odd blocks on twelve full progressions without a rank or size cap.",
+      "open_obligation": "Other classes and square-dominant cases are open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet22-largest-block-cofactor",
+      "status": "independently reproduced computation",
+      "statement_and_hypotheses": "For the exact precursor, removing the block at the largest prime leaves a cofactor >10^10 at arbitrary rank and exponents.",
+      "attribution": "Claude Duet signed result; director independent segmented C++ replay",
+      "source": "../hundredfiftyfifth/cofactor-checkpoint22.md",
+      "depends_on": [
+        "ordinary-cap-deficiency-dichotomy"
+      ],
+      "candidate_scope_and_significance": "Excludes the whole bounded cofactor region even if the omitted prime power is arbitrarily large.",
+      "open_obligation": "Larger cofactors; a separate two-singleton computation remains to be reproduced.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "precursor-movable-k-sigma-control",
+      "status": "independently reproduced computation, not an exact solution",
+      "statement_and_hypotheses": "For fixed r,a, an exact square-root progression makes k a quadratic parameter and forces the precursor residual to be a multiple of B R_a. A certified square-dominant m=6 control passes the square identity, sigma mod 30 and coprimality, but fails mod 7 and has an inert output prime.",
+      "attribution": "Team Existence identity and fully factored control; director integer and primality replay",
+      "source": "../hundredfiftyfifth/m6-square-k-control.md",
+      "depends_on": [
+        "precursor-dominant-odd-exponent-progression",
+        "precursor-m6-factorwise-local-control"
+      ],
+      "candidate_scope_and_significance": "Moves from a congruence-only example to an exact Diophantine identity with a precise remaining sigma gap.",
+      "open_obligation": "Combine square identity with individual output primes and exact sigma equality.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

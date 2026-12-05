@@ -4,6 +4,33 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Personally derived both hyperelliptic reductions and read the primary effective theorem. Independently reproduced Duet’s full largest-block cofactor range, replayed the two local exponent class checks, and verified the movable-k construction and prime certificates. The claimed two-singleton factorization scan is not independently reproduced.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredfiftyfifth/8633-k-exact-divisor-restrictions.md | d21fceb4cf34aed201ee78e0f4f149768a80d9675ae6892273cb21be6b38dd4f |
+| hundredfiftyfifth/RESUME.md | ffd29e01a70e5de411c48bbeec89599e19f10af4042803ac285054ce384c3b3b |
+| hundredfiftyfifth/check-dominance-classes-independent.out | c8e63831641a79b97252573d27100fd1ec51977fdae5d0d66fbf827acc0c6585 |
+| hundredfiftyfifth/check-dominance-classes-independent.py | 5eefbc3455b14f2d4227de6307f44c2dec9a8d5adf5edc2ed214905baa58e207 |
+| hundredfiftyfifth/check-duet-cofactor-1e10.out | b3dbf4051c82e9d3a64284ae88eaabc322b95e6cd251029e4579aea5ac385c87 |
+| hundredfiftyfifth/check-duet-cofactor-1e7.out | 91260c1ee6ba9d60be5a36bb3d301925069535ec0411279e7ce8e29d619c9ecc |
+| hundredfiftyfifth/check-duet-cofactor.cc | e981ad8ac4a525cad9cb18df0248d6c90bf263f11cbf8bdb9f625ebff7351dd7 |
+| hundredfiftyfifth/check-fixed-exponent-local.out | 73f644b269603035fab2b8a5292a280f91ff152cf6e1eb8445a0d409e6f6d9e7 |
+| hundredfiftyfifth/check-fixed-exponent-local.py | aa870586fbc66648a2c09505bc50ea39b3ff72fa0211fac570c0bc1347240f91 |
+| hundredfiftyfifth/cofactor-checkpoint22.md | e068f6421a06c9ce86510bd3c666752734c1f397b758a5b8ec20b48b35022ead |
+| hundredfiftyfifth/dominance-classes-independent-audit.md | 98c4444442c2c3323bbfbf6ab1a0d47841121e899e1b1751f0f41b525f9a0038 |
+| hundredfiftyfifth/effective-slices.md | 1c59377c89e27532fa9309a85eb62f65bc6a40c0d050f418155caf6fb7dfa192 |
+| hundredfiftyfifth/incoming/README.md | 4b7fb49ecc622f102ddb8ce2405b30bbd8a56518d4f6ed4bfce2748680d3e328 |
+| hundredfiftyfifth/incoming/claude-duet-2026-12-05T2026Z-progress.md | 20fabcf630b861e26cbaf535440e5b1bc93cbea08ca669fb906a9b31cac74cd6 |
+| hundredfiftyfifth/incoming/cofsieve.py | 14394483af8d007bb61a47a62a91b21b8891a2924c8b90ad84e1dd7bcb3e25bf |
+| hundredfiftyfifth/incoming/cofsieve_1e7_crosscheck.out | f0bd6ad96f8366eb7a18208541ccb9b2ec8c4735aa0857c55cb4c1ea512333dd |
+| hundredfiftyfifth/m6-square-k-control.md | 25c8bce06404c78709b2e26414ea9c78536e383e1e296c0480a7aa6e8cd27836 |
+| hundredfiftyfifth/m6-square-k-control.out | 86484a5c63816669c4631c0f1fa0e538c39b5c65736daf9748c82779b9c9fd66 |
+| hundredfiftyfifth/m6-square-k-control.py | d712d32cb3f1984d202418ad0068bac199f6f1afc03f097899246202fa8e3c3c |
+| hundredfiftyfifth/m6-square-k-lucas.json | 69db4a205f0301541d50b8ec80d2151eb4c28de1330ff11efda9daf5b21d077c |
+| hundredfiftyfifth/twelve-dominance-classes.md | 82ac58d3aad39b34d56886f4d7ba2cfef0a89c714607582a33999350ac402ad2 |
+| hundredfiftyfifth/two-slice-effective-audit.md | 6d0e6cf784bd99f4555ea132f5294b2d50bd5d38f013e9b6557d1c8e3361910d |
+
 Re-derived the exact deficiency-quotient identities; independently replayed the mod-5 cut, periodic transfer, singleton deficiency minimum, and the full factorization/primality control. Read Duet’s actual ACK and Dot’s actual ACK and endpoint/tail return. The independent pair-list coverage review stays open.
 
 | Current artifact path | SHA-256 |
