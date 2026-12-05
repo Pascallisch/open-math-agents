@@ -1,0 +1,17 @@
+$ python -BI replay.py
+3465 excess 558 proper gap 2 center radius 3
+38115 excess 6762 proper gap 2 center radius 3
+419265 excess 75006 proper gap 2 center radius 3
+49455 excess -318 proper gap 2 center radius 3
+7764435 excess -49302 proper gap 2 center radius 3
+8061165 excess 46758 proper gap 2 center radius 3
+81081 strictly primitive abundant, excess 462 proper gap 3
+
+$ python -BI rough_precursor_33705.py
+first positive compatible singleton/square count: (24,36), total 60
+rough output-coprime prefix primes: [33713, 33721, 33751, 33757, 33773, 33791, 33797, 33827, 33857]
+exact delta: 129220291078182113250052853139063431143
+gcd of terminal numerator and delta: 1
+terminal numerator remainder: 65781156350561010502108781901284387574
+floor of formal terminal prime: 1658173
+No terminal prime exists for this prefix: the inverse is nonintegral.

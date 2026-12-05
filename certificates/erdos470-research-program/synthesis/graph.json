@@ -1813,6 +1813,52 @@
       "open_obligation": "Meet the center/spacing hypotheses on real extensions and resolve possible exact low excess when the needed divisor is in the suffix.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "strict-gap-prime-power-transfer",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Two explicit local inequalities propagate an existing proper-divisor interval of radius F over every exponent of a fresh prime without increasing the maximum gap δ. If D≥3, δ<D and M≥D(D+2F), every single-prime-power abundant extension of M has that interval, hence is semiperfect at actual E≥F.",
+      "attribution": "Director; Team Nonexistence independently checked both fold constructions and offset endpoints.",
+      "source": "../hundredtwentyfirst/strict-gap-terminal.md",
+      "depends_on": [
+        "single-terminal-deficiency-radius",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Removes any fixed-rank or exponent ceiling from the one-block transfer; neighboring transfers can be iterated with fixed F and δ.",
+      "open_obligation": "Prove a relative center for general minimal candidates and handle E<F.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "reserved-coin-first-failure",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a deficient predecessor M with radius F and gap≤g, g≥2, put T=D+2F. With r ordered fresh bases left, M≥(g+1)T and 2M≥gT(rg+1), abundance and failure of both new local fold tests imply D≤rg.",
+      "attribution": "Director; Team Nonexistence independently verified the ranges and saturation count. Claude Duet supplied the complementary forbidden-deficiency normalization.",
+      "source": "../hundredtwentyfirst/strict-gap-terminal.md",
+      "depends_on": [
+        "strict-gap-prime-power-transfer",
+        "duet-matched-deficiency-corrected"
+      ],
+      "candidate_scope_and_significance": "Replaces 2r−1 by r in normalized lattice families under the added size hypotheses. For the 906465 seed and up to four bases, only D=210 can be a first failure of these tests under the stated hypotheses.",
+      "open_obligation": "Prove an unconditional way to enter the interval regime and handle the still-possible low-deficiency bands.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "primitive-abundance-absolute-center-obstruction",
+      "status": "internally independently checked counterexample",
+      "statement_and_hypotheses": "Squarefree odd strictly primitive abundant integers exist with arbitrarily large least prime, hence unbounded maximum proper-divisor subset-sum gaps and no universal fixed radius. Also 81081 has least prime 3 and gap 3.",
+      "attribution": "Literature scout gave the elementary rough squarefree construction and checked the finite example found in the director sweep; exact arithmetic replay independently checks that example.",
+      "source": "../hundredtwentyfirst/primitive-divisor-gaps.md",
+      "depends_on": [
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Disproves the universal absolute-radius route even before trying to control the exact excess.",
+      "open_obligation": "Find a relative radius or target-only statement that survives the rough primitive class.",
+      "combine_with": [
+        "strict-gap-prime-power-transfer"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -4,6 +4,16 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Latest follow-through, December 5. Directly examined the interval transfer and its independent proof, the rough squarefree countercontrol and published-scope checks, and the alternate-seed exact inverse. Replayed the tested centers and the mixed-exponent congruence independently. This does not audit all predecessor research files.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredtwentyfirst/strict-gap-terminal.md | 05b95a20c166496a9c59e69bb71cd70214c56de1b94afbba76810ee1f4030573 |
+| hundredtwentyfirst/primitive-divisor-gaps.md | f10643d4d7dd34854290bc135d87307ceaee066c6abf214692fef43e0b1558de |
+| hundredtwentyfirst/prime-power-fold-audit.md | c312cd4e0c6e757cba6ed01927342489f46e1a0401c56aa6f369e4ca3bafc80e |
+| hundredtwentyfirst/replay.py | 6356b1bf5b02e126378fb06dfc9a9f970e6e49da513f5f3ae47a2eef6c30a589 |
+| hundredtwentyfirst/rough-precursor-33705.md | 8f330d5bbec4661082e5601954b01c4e03e0c77a1d95a514120b477942c5aa0e |
+
 These are specific sources inspected for the statements in the graph. Reading a reported computation or an excerpt of a primary proof does not certify every line or rerun its search. The three Lean sources and the new square-core scripts were run locally. The director also inspected the public broad/narrow shell proof, deletion bound, primitive relative-excess proof, hyperperfect construction, Mordell statement, earlier native reductions and attributable receipt records.
 
 | Workspace source relative to research-race | SHA-256 of version examined |

@@ -1,0 +1,9 @@
+# Prime-power folding audit
+
+Let m be odd deficient, D=2m-sigma(m)>=3, s=m-D. Suppose proper-divisor subset sums X have maximum spacing delta<D and contain [F,s-F], with F>=1 and m>=D(D+2F). Let p be a fresh odd prime with pD<2m. Put B=s-2F+1. The size and prime bounds imply p<=B and p delta<=sigma(m)-2F+1: use delta<=D-1, p<2m/D and 2m/D>=2(D+2F)>D+2F-1. Also D(mp^j)=D-(2m-pD) sum_{i=0}^{j-1}p^i<=D, even after it becomes negative.
+
+For p<=D+2F-1, start with the proper-m subset-sum rows p^i X, 0<=i<=a. They join since p delta<=(D+2F-1)(D-1)<=B and their growing intervals are wide; then add the unused coins m p^j for 0<=j<a. Each is at most the current interval width under m>=D(D+2F) and p>=3. The final upper endpoint is s(mp^a)-F.
+
+For p>=D+2F-1, induct on a. Let H=mp^(a-1); its proper sums already contain [F,s(H)-F] and s(H)-2F+1>=p^(a-1)B. Add the unused coins p^a and H. Their shifts 0,p^a,H,H+p^a join because p<=B and m-p<=B. Now add the p^a-scaled proper-m subset sums with divisor 1 removed. Their maximum gap is at most delta+1, since X is the union of that set and its translate by 1. The preexisting interval length is s(H)-2F+1+H+p^a, which is at least p^a(delta+1) by p delta<=sigma(m)-2F+1. The endpoint becomes sigma(H)+p^a s-F=s(mp^a)-F. All added coins are distinct: p is fresh, the scaled set omits 1, and H is a full predecessor coin. This proves the claimed centered interval for every a>=1, independent of whether later prefixes are deficient.
+
+One conditional extension to several distinct prime-power blocks follows by iteration. The new proper sums preserve the old maximum-gap bound delta: the old sums remain below the new center and reflection covers the upper fringe. The argument may be repeated while each current prefix is deficient with D_i>=3, delta<D_i, m_i>=D_i(D_i+2F), and the next fresh prime satisfies p_i D_i<2m_i. The theorem itself does not guarantee those hypotheses persist or dispose of excesses below F.
