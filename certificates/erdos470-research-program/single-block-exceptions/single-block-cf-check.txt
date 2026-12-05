@@ -1,0 +1,9 @@
+exact CF patterns checked: 288
+primitive control 945 E 30 smallest-or-singleton comparisons 6
+primitive control 1575 E 74 smallest-or-singleton comparisons 4
+primitive control 6825 E 238 smallest-or-singleton comparisons 9
+primitive control 49875 E 90 smallest-or-singleton comparisons 9
+primitive control 22365 E 198 smallest-or-singleton comparisons 12
+primitive control 342225 E 1983 smallest-or-singleton comparisons 2
+primitive control 442365 E 6 smallest-or-singleton comparisons 20
+All symbolic-pattern and actual-input checks passed.

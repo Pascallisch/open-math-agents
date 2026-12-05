@@ -1,0 +1,4 @@
+prime/exponent rational-window checks: 1232 a=2 prime pairs found: 37 first: [(7, 31), (19, 307), (23, 463), (43, 1723), (59, 3307), (71, 4831), (79, 6007), (103, 10303)]
+E=6 a=2 candidates eliminated: (g,p,y)=(1,7,3),(3,5,6)
+square/3 compatibility verified on sample roots
+All finite algebra checks passed; no actual almost-perfect input asserted.
