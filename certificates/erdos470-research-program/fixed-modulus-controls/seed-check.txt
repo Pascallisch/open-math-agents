@@ -1,0 +1,7 @@
+target 2 modulus 1 seed primes 10909 101
+target 6 modulus 144 seed primes 309811 449
+target 8 modulus 35 seed primes 104683 239
+target 2 modulus 360 seed primes 3886559 1801
+target 30 modulus 675 seed primes 929527 701
+target 66 modulus 96 seed primes 81727 257
+target 108 modulus 385 seed primes 661183 419

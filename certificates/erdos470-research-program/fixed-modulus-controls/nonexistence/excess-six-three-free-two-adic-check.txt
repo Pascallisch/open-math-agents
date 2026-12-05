@@ -1,0 +1,7 @@
+unique-odd-block mod-16 table: {(3, 1): 1, (3, 5): 3, (11, 1): 3, (11, 5): 1}
+deficient seed: 15979 17420 -14538 E mod 144 6
+seed precision m, q, modulus: 1 761 48
+seed precision m, q, modulus: 2 1217 144
+seed precision m, q, modulus: 3 1901 432
+seed precision m, q, modulus: 4 12161 1296
+All checks passed; large-rank semiperfect controls depend on the cited extension theorem.

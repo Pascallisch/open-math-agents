@@ -1,0 +1,8 @@
+local unit choices checked: even targets -20..20, moduli 1..100
+seed (2, 72, 73, 20879, 111264191, -109713742)
+seed (6, 144, 449, 309811, 62458207411, -62318590410)
+seed (8, 35, 239, 104683, 5979597643, -5954416362)
+seed (12, 210, 281, 80929, 6390234769, -6367333548)
+seed (0, 45, 71, 21727, 109525807, -107956350)
+seed (-2, 64, 193, 122363, 4557899387, -4534123522)
+All finite seed checks passed; extension theorem is a separate dependency.
