@@ -1,0 +1,7 @@
+actual C,S,F,U,W,Delta: 585 1092 36 471 436 2
+arbitrary-exponent shell floor rank 30 uniform excess cutoff 12258
+actual abundant singleton shell: rank 38 first/last 439 673 excess decimal digits 104
+exact merging cardinality for control 1 start 475 semiperfect by theorem
+sharper exact pool 66 rank floor 38, worst D(1) 373 radius ceiling 653
+all small excesses represented or impossible: [78, 156, 234, 312, 390, 468, 546, 624] E=546 requires 7|B
+full shell: every abundant completion of 585 is semiperfect

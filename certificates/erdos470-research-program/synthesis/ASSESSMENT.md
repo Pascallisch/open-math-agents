@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+The cardinality-band startup now yields full proper-divisor intervals through comparable prime shells at arbitrary exponents. In ten concrete shells the abundance-conditioned start and exact low-excess tests close the entire family, including every exponent and actual excess. The method does not force similar clusters in arbitrary spans. [All-excess closures](../hundredfortyfourth/ten-shell-closures.md) · [Exact full fold](../hundredfortyfourth/cardinality-full-fold.md)
+
 The low-band converse now distinguishes only two exact obstructions: an oriented Duet alignment or a real overlap of the central gaps. An arbitrary residual tail can only preserve a low target through specific old hole remainders. A separate interval-stopping criterion gives exact one-prime tests past the original first band. [Low-band theorem](../hundredfortythird/lowband-classification.md) · [General late-tail method](../hundredfortythird/late-tail-interval.md)
 
 The exact two-block inversion closes the tested 4,096-core mixed E5 lane at arbitrary exponents. Duet’s checkpoint 20 makes the complementary distinction: genuine first-row holes can persist at every pivot power yet be forbidden as actual excesses by the unitary-core gcd. [Two-block inversion](../hundredfortysecond/e5-two-powers-plateau.md) · [Duet review](../hundredfortysecond/duet20-review.md)

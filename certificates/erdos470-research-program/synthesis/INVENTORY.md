@@ -8,6 +8,31 @@ December 5 whole-cap, exact seed and rough-45 tranche. Director personally revie
 
 | Current artifact path | SHA-256 |
 |---|---|
+| hundredfortyfourth/c585-shell-all-excess-audit.md | cbbf63677dd670c6f4e9fc40767ce02ef868e5caf6e8f29a1f39425f84ea3f24 |
+| hundredfortyfourth/cardinality-all-rows-audit.md | c11877c87e720532a064cd752362146f2dd62a8fe6336791301489c186074193 |
+| hundredfortyfourth/cardinality-band-control.out | 548598cce6c42ca55e91a2ca96719eb0fbb058c9766ad593ceadcc30755ab07b |
+| hundredfortyfourth/cardinality-band-control.py | ec3f759cdd3852746a38406d78cbff779e420bb743d6d99053e9086693b396ba |
+| hundredfortyfourth/cardinality-band-start.md | 8795e473ade63c47aa31924821ea86a169992088876507adf3b1118cdbf309fd |
+| hundredfortyfourth/cardinality-full-fold-control.out | b0b96b0b2920da91374a19994181aa9114edb36027eef89865c92c98fb17adab |
+| hundredfortyfourth/cardinality-full-fold-control.py | 61979367c8de62eb4ba63352b1b817c5efca05da36525a5e5805015df555febe |
+| hundredfortyfourth/cardinality-full-fold.md | 0c3aaf62ac31318ee572cedc7760bd581e1a19b0b12fa1771699ec5397fe0527 |
+| hundredfortyfourth/check-585-shell.py | 059d7f25bc076da74ca7e04b478887ed448720916040ad6d1104ad3eb2226391 |
+| hundredfortyfourth/check-ten-shells-independent.out | 744cbc574ef883f99451ed3b226281422cd571749f9570d46a8ad10c6081d604 |
+| hundredfortyfourth/check-ten-shells-independent.py | 29bf331b3ed73dd73c4e2cf9c7109b8acfed26c319a76b0164cc6c98ae8f1ae7 |
+| hundredfortyfourth/fixed-cardinality-interval-audit.md | cd0a5831955d51f4698ff47fbac1de6154ef57c17a821daf7683e8a883283610 |
+| hundredfortyfourth/late-pair-interval-audit.md | fa896c204d1940e5bd467e1804c87b573c086928536f1608999bf1b6fbbf10dc |
+| hundredfortyfourth/prior-small-lowband-replay.py | f5afc34e13541732e9d6dc2d6653a3db788c87a495820911c9c41f02a35d082e |
+| hundredfortyfourth/restricted-light-sums.md | d19c3ebed6ea666744bd1485dac84a9d7c066fd3dab99732db592f5a525f4d33 |
+| hundredfortyfourth/ten-shell-closures.md | 72c6012ae710cde6eb2e3938bda195ef37c5365beee8fd0435f40cadc9917b86 |
+| hundredfortyfourth/ten-shell-closures.out | cf9395497b0b9998d1c515d302747dd97fe3d5d8a5b4f33826abb7674aba0fdb |
+| hundredfortyfourth/ten-shell-closures.py | 1a343d0e4efee4cd35b95fcf5e99f93ea67b5183f4211a241fea7916617b7a3d |
+| hundredfortyfourth/ten-shells-independent-audit.md | f8211aa950bc237131c21f6f43f4158a53141a4c89a50d32cc09fb331f01012c |
+| hundredfortyfourth/two-late-rows-controls.md | 5aa213da9da06cec4e08eb0de0a386f7809605758041e82d2af5f190200de516 |
+| hundredfortyfourth/two-late-rows-controls.out | 06468704d82b1dd608c745a3e1cfc9f9053a185fdb1da18f254bd85110fd93f6 |
+| hundredfortyfourth/two-late-rows-controls.py | ff9c6a1b84643a2d470927159c4ded91b7cd97d8a6d3bccffb8c0565aaab9896 |
+| hundredfortyfourth/two-prime-actual-controls.out | e2e53e14e7736a6b018cf03f55d057da3c1d16d939b2fa27c6685177563986fb |
+| hundredfortyfourth/two-prime-actual-controls.py | d38af6976235292dd53786f62d0eb96024b7cdb661c5f3362cc9710ac2941f49 |
+| hundredfortyfourth/two-prime-and-light-sums.md | 880cb3d6673937e8baa5a29e5b9357a086f986f4c46cbb3cd1feaee84b589f2d |
 | hundredfortythird/arbitrary-tail-lowband-audit.md | 29a6b7638269e218b8fe0a08eaf349d50ac27b2a425e8b5e31ac9609380b5d7c |
 | hundredfortythird/check-late-tail-control.out | 61c31397ceca160cd27b9db358dc05bb24dc8ce09187afcf81f7eb87f80eee1d |
 | hundredfortythird/check-late-tail-control.py | 0ffa987d852d8a5a0b46020b805884273cd8c9a1e872940a9d1ebf1d7f206b9a |

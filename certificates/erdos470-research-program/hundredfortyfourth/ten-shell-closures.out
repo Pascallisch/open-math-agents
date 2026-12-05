@@ -1,0 +1,13 @@
+saturation-capable shells / row-ratio candidates / full-fold parameters: [83, 41, 41]
+closed at all excess, format C,Q,R,m_floor,k0,A_max:
+405 83 165 12 1 223
+585 437 873 38 1 653
+735 389 777 36 1 680
+855 593 1185 74 1 718
+1125 209 417 30 1 581
+1215 245 489 37 1 632
+2295 2003 4005 156 1 2731
+3105 2587 5173 267 1 2962
+3375 2821 5641 315 1 2986
+5145 2741 5481 258 1 4177
+other full-fold shells with unclosed low targets: 31

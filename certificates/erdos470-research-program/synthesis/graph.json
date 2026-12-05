@@ -3222,6 +3222,95 @@
       "open_obligation": "No exact excess equality or contradiction across unlimited later primes.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-cardinality-prime-band",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Given an old represented interval of width W and a fresh ordered prime run with gaps ≤W, exactly k bare coins yield [F+L_k,U+H_k]. One overlap D(k0)≤W merges every central cardinality k0 through m−k0. A count in an actual shell forces a long enough connected run under explicit inequalities.",
+      "attribution": "Director generalized and gave an actual 200-prime control. Literature scout independently verified all endpoints and credited prior three-coin overlap work.",
+      "source": "../hundredfortyfourth/cardinality-band-start.md",
+      "depends_on": [
+        "late-tail-interval-exact",
+        "paired-offset-far-tail"
+      ],
+      "candidate_scope_and_significance": "Starts broad intervals even when every bare prime exceeds the old greedy width.",
+      "open_obligation": "Abundance at arbitrary span does not yet force this startup nor ensure small actual E exceeds its left anchor.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "cardinality-band-all-rows",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "A symmetric cardinality startup for a comparable fresh shell with specified width and row-mass margins fills [A,σN−N−A] at arbitrary exponents. Each internal cofactor degree has at least m−1 distinct exchange-neighbors near its largest divisor scale.",
+      "attribution": "Director derived the exact all-degree numerator and reserve bookkeeping. Team Nonexistence independently audited all rows and the proper top.",
+      "source": "../hundredfortyfourth/cardinality-full-fold.md",
+      "depends_on": [
+        "fixed-cardinality-prime-band",
+        "recursive-full-row-replay"
+      ],
+      "candidate_scope_and_significance": "Extends an initial band using actual comparable-shell divisors while leaving only a small-excess seam.",
+      "open_obligation": "Large shell jumps and starts not meeting the hypotheses still open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "585-shell-all-excess",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Every abundant unitary completion of 585 by fresh prime bases in [437,873] at arbitrary positive exponents is semiperfect. Exact pool saturation forces at least 38 bases, radius ≤653; E546 is the only old-hole issue and exact equation forces 7|B, impossible.",
+      "attribution": "Director found full closure; Team Nonexistence independently checked the same pool products, consecutive block maximum and exact low seam.",
+      "source": "../hundredfortyfourth/cardinality-full-fold.md",
+      "depends_on": [
+        "cardinality-band-all-rows",
+        "low-excess-unit-seam"
+      ],
+      "candidate_scope_and_significance": "Closes an actual infinite exponent family at all excesses, with no greedy bare start initially available.",
+      "open_obligation": "No claim for different old cores or bases outside this shell.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "ten-shell-all-excess",
+      "status": "independently reproduced computation and proof",
+      "statement_and_hypotheses": "Ten specified odd deficient cores and their actual numerical shells have complete semiperfection at every abundant completion, with no cap on exponents or excess.",
+      "attribution": "Director produced integer scan, first known 585 closure and exact cutoff arithmetic. Team Nonexistence independently reproduced all ten successful shell proofs.",
+      "source": "../hundredfortyfourth/ten-shell-closures.md",
+      "depends_on": [
+        "585-shell-all-excess",
+        "cardinality-band-all-rows"
+      ],
+      "candidate_scope_and_significance": "Transfers full shell closures across concrete cores, not just a single parameter choice.",
+      "open_obligation": "31 additional row-fold-certified shells have remaining lower exact-excess obligations in this scan.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "late-tail-two-prime-exact",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "After a greedy bare-prime stop at q0>W, n≤3W+2 is represented precisely by old sums or adding one or two bare fresh prime coins. For a surviving target the pair sums ≤n leave old low holes; a short forbidden-interval argument bounds number of small fresh primes.",
+      "attribution": "Director derived; Team Nonexistence independently audited exact iff and prime-count bound, Team Existence supplied four actual controls.",
+      "source": "../hundredfortyfourth/two-prime-and-light-sums.md",
+      "depends_on": [
+        "late-tail-interval-exact"
+      ],
+      "candidate_scope_and_significance": "Extends the exact post-stop target test across the extra two-coin range.",
+      "open_obligation": "Does not bind primes above n or not excluded higher divisor layers in larger bands.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "light-prime-restricted-sums",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "At an omitted target n and kq0≥n−U, with m light primes q≤n/k, either m<k or k(m−k)+1 old holes of a required parity and size are necessary. If F≤k(k−1), no k light primes suffice for omission; applies even beyond the low band.",
+      "attribution": "Director and Team Nonexistence merged restricted-sum chain, odd spacing and parity; the independent audit supplied a sharp small additive boundary control.",
+      "source": "../hundredfortyfourth/two-prime-and-light-sums.md",
+      "depends_on": [
+        "late-tail-two-prime-exact",
+        "fixed-cardinality-prime-band"
+      ],
+      "candidate_scope_and_significance": "An arbitrary-rank necessary restriction in any cardinality layer with a genuine old interval.",
+      "open_obligation": "Does not show a high-mass tail supplies enough light primes in the right layer.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,0 +1,10 @@
+405 Q,R,m,F,W,D1,Amax 83 165 12 120 82 47 223 filters {'old': 37}
+585 Q,R,m,F,W,D1,Amax 437 873 38 36 436 373 653 filters {'old': 7, 'forced base': 1}
+735 Q,R,m,F,W,D1,Amax 389 777 36 123 388 347 680 filters {'old': 105, 'mod4': 4, 'singleton': 3, 'forced base': 1}
+855 Q,R,m,F,W,D1,Amax 593 1185 74 57 592 155 718 filters {'old': 23}
+1125 Q,R,m,F,W,D1,Amax 209 417 30 348 208 63 581 filters {'old': 93, 'mod4': 3}
+1215 Q,R,m,F,W,D1,Amax 245 489 37 363 244 53 632 filters {'old': 105}
+2295 Q,R,m,F,W,D1,Amax 2003 4005 156 12 2002 1459 2731 filters {'old': 9, 'mod4': 1}
+3105 Q,R,m,F,W,D1,Amax 2587 5173 267 35 2586 695 2962 filters {'old': 29, 'mod4': 2, 'singleton': 1}
+3375 Q,R,m,F,W,D1,Amax 2821 5641 315 23 2820 301 2986 filters {'old': 95, 'mod4': 2, 'singleton': 2}
+5145 Q,R,m,F,W,D1,Amax 2741 5481 258 858 2740 1163 4177 filters {'old': 139}
