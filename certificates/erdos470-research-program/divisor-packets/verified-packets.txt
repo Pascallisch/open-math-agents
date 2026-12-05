@@ -1,0 +1,2 @@
+Strict primitive inputs through 100000 by parity {0: 353, 1: 88} weird 13 prime coordinates 43 semiperfect successors 41 weird successors [(7192, 31), (83312, 127)]
+Odd direct scan {'primitive': 324, 'pairs': 1513, 'raw': 1292, 'zero_or_singleton': 1191, 'fail_both_for_this_coordinate': 32} valid certificate coordinates 6 inputs 5

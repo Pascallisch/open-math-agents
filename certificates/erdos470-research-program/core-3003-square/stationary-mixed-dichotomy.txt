@@ -1,0 +1,8 @@
+certified terminal prime digits 211 independent elliptic nodes 31
+certified terminal prime digits 351 independent elliptic nodes 46
+squared inputs above 3003^2 5 largest-input certificate nodes 7
+actual parameters satisfy h=0, p mod u=2, u|(w−1), and p<u^3; floor(1000p/u^3) 486
+promised integer outputs, original low gap, and positive formal excess verified
+exact stationarity fails; discrepancy decimal digits 207 actual integer deficient True
+second-division true prime controls 2696969386157376411315000440435243 80150548156986985594262024079021059837887 ECPP nodes [2, 3]
+h 5454 k 0 z prime above old gap 349952920235333 exact stationary discrepancy 122467046373531027843599330874 actual integer deficient True

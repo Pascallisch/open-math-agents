@@ -1,0 +1,4 @@
+Direct searches at exponents 1 to 4 compared with exhaustive inversions: 1679 returned solutions: 1
+Planted even-exponent exact inversions and cubic tests: 181
+Uniform one-sided errors below 6.3e-37 and 1.4e-32; at most 818 cofactor primes.
+True support control for X=5,K=4: [77]

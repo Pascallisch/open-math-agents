@@ -1,0 +1,1 @@
+Complete arithmetic restriction rows 148331 over all 3969 retained consecutive supports, direct trial divisions and prefix-square checks.

@@ -1,0 +1,1 @@
+finite prime ceiling 18034354, possible new primes 549830, windows with prime pairs 3967, pairs 25665893, consistent linear systems 0

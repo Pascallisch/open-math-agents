@@ -13,6 +13,8 @@ Fix a positive integer modulus m, an arbitrary lower bound for the primes, an ar
 
 The actual gap (s(V),V) in the full VB divisor sums persists, and XB−Kσ(B) can be made different from one. The statement asserts primality-admissibility at every tested prime. It makes no primality assertion for these particular integer outputs.
 
+The two terminal primes in this theorem are selected after forming W=VB. Other prime bases in B may grow without bound. The stricter family with exactly two fresh primes above 18,034,354 forces every earlier absorbed prime into the fixed palette (V,18,034,354]. That restriction changes the real approximation problem. No index limit of this palette can equal X/K: at a limit with a saturated exponent the largest saturated prime divides the cleared numerator on the left but divides neither X nor the denominators on the right. With all exponents finite, equality would force K|B, although K=19²·61 is coprime to this palette. Compactness therefore gives a positive separation in the stricter family. Its true stationary equation I(B)=X/K−1/(KB) has only bounded candidates, for which the director is developing an effective search.
+
 At B=1 the two outputs are the genuine primes 22037 and 15165587. Choose one fresh prime r by CRT and Dirichlet's theorem. At the prime powers of 16m above these two exceptional primes, impose r≡X. At all the other prime powers of 16m impose r≡−1. Each chosen residue is a unit. For B=r² the stationary discrepancy factors as
 
     XB−Kσ(B)−1=(r+1)(r−X).

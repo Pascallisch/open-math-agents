@@ -1,0 +1,5 @@
+exceptional prime output pairs 6
+nonsingular lift 349 through power 8
+nonsingular lift 42577 through power 8
+simultaneous high prime-power CRT and exact terminal controls 18
+explicit true prime anchor outputs (2696969386157376411315000440435243, 80150548156986985594262024079021059837887)

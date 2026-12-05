@@ -1,0 +1,1 @@
+Endpoint and second division identities, six exceptional primes, and two denominator lifts through power 32 passed.

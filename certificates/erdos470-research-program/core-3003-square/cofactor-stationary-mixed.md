@@ -6,7 +6,7 @@ Put $c=u+1$, $D=up+c$, $g=p-c$, $r=c-j$ and $t=gp-uq$. The exact old endpoint gi
 
 $$Dt=p^2+(uv-2u-1)p+ur.$$
 
-Consequently $L=(ct-ur)/p$ is integral, $p\equiv1+L\pmod u$ and $t\equiv L(L+1)\pmod u$. At $u^2<p$, $L>-1$ since $r\le u$. The case $L=0$ would give $u\mid t$ and $r\ge c$. From $t<p/u+v$ and $p>u(V-819)$, one also has $L<1+1/u+cv/p<2$. Thus $L=1$, giving $t=uh+2$, $r=h+v-2$ and $p=hu^2+(4-v)u+2$. Taking $h=2H$ gives the exact squareclass and prime formulas
+Consequently $L=(ct-ur)/p$ is integral, $p\equiv1+L\pmod u$ and $t\equiv L(L+1)\pmod u$. Direct comparison in the displayed identity gives $p/u<t<p/u+v$. This and $p>u(V-819)$ give $1-u^2/p<L<1+1/u+cv/p<2$. The excess of $Wp^2q$ is even, so $j,r$ and $L$ are odd. The case $L=-1$ would force $u\mid p$, impossible for a prime $p>u\ge3$. Thus throughout $u^2\le4p$ one has $L=1$, giving $t=uh+2$, $r=h+v-2$ and $p=hu^2+(4-v)u+2$. Taking $h=2H$ gives the exact squareclass and prime formulas
 
 $$vz^2=Hu^2-Au+1,\qquad m=2Hu+4-v,\qquad p=um+2,\qquad q=um(m-1)+3m-2-2H.$$
 
@@ -34,10 +34,10 @@ The progression also forces $z^2\equiv1\pmod{22021}$, since $n\equiv96\pmod{361}
     318086502364730633
     307338763447522918892271676329767041124851763026795238081
 
-All are greater than $V$, so the full divisors of $W$ really do miss every integer between $V-819$ and $V$. At the formal stationary excess $pV-819j$, the actual four divisor layers that could conceivably enter reduce to the first two since $q,p^2$ exceed the target. Those two cannot represent this amount.
+All are greater than $V$, so the full divisors of $W$ really do miss every integer between $V-819$ and $V$. Of the six divisor layers for $Wp^2q$, only the unscaled and $p$-scaled ones can enter the formal target $pV-819j$, since both $q$ and $p^2$ exceed it. Whether those two rows miss the formal target depends on the actual value of $\sigma(W)$. Here the true deficiency exceeds 819, which makes their available unscaled sum smaller than under stationarity. They therefore miss the formal target as well.
 
 Computing $\sigma(z^2)$ from its five prime factors gives the nonzero positive discrepancy $K=z^2-22021(\sigma(z^2)-z^2)-1$. The true full excess is therefore
 
 $$pV-819j-819K(p^2+p+1)(q+1)<0.$$
 
-This square has only five new prime factors and also lacks the long normalized grid. Two earlier terminal-prime examples at $i=198,58424$ have inputs 1723 and 29167, respectively, which fill the original gap. All large integers and the exact signed discrepancy are in the arithmetic receipt. [Integer and polynomial replay](cofactor_stationary_mixed.py) · [Full arithmetic receipt](cofactor-stationary-mixed.json) · [Independent PARI replay](cofactor_stationary_mixed.gp) · [Prime certificates](cofactor-stationary-mixed-primecards.gp.dat) · [Prime and sign receipt](cofactor-stationary-mixed-pari.txt)
+This square has only five new prime factors and also lacks the long normalized grid. Two earlier terminal-prime examples at $i=198,58424$ have inputs 1723 and 29167, respectively, which fill the original gap. All large integers and the exact signed discrepancy are in the arithmetic receipt. [Integer and polynomial replay](cofactor_stationary_mixed.py) · [Full arithmetic receipt](cofactor-stationary-mixed.json) · [Independent PARI replay](cofactor_stationary_mixed.gp) · [Prime certificates](cofactor-stationary-mixed-primecards.gp.dat) · [Rejected prime-pair certificates](cofactor-stationary-mixed-rejected-primecards.gp.dat) · [Prime and sign receipt](cofactor-stationary-mixed-pari.txt)

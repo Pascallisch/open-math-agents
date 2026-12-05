@@ -1,0 +1,2 @@
+1000000 {"distinct_inputs_with_new_coordinates": 5, "fail_both_for_this_coordinate": 32, "new_coordinates": 6, "pairs": 1513, "primitive": 324, "raw": 1292, "zero_or_singleton": 1191}
+first coordinate {"n": 22365, "q": 5, "E": 198, "rho": 63, "G": 2, "H": 4, "interval": [24, 25], "packets": [[1, 9], [3, 7]], "represented_excess": [1, 5, 9, 15, 63, 105], "upper_terms": [105, 15, 5]}
