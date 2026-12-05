@@ -1,0 +1,3 @@
+certified distinct output primes: 33
+target 7 root choices 65536 digits of V*least^2 3892 continued fractions 252 below 126 integer pairs in range 0 odd pairs 0
+target 11 root choices 262144 digits of V*least^2 4727 continued fractions 336 below 168 integer pairs in range 1 odd pairs 0

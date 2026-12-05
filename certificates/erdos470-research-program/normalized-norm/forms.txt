@@ -1,0 +1,1 @@
+Coprime ordered inputs through 100 in the three dyadic cases: [4080, 1001, 1006]

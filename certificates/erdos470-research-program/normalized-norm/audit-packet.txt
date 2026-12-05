@@ -1,0 +1,9 @@
+checked square, digits 28, strict 0, primitive signed classes [Qfb(1, 0, 14)]
+checked square, digits 54, strict 0, primitive signed classes [Qfb(1, 0, 14)]
+checked square, digits 72, strict 1, primitive signed classes [Qfb(1, 0, 14)]
+201 divisors certified at 28 digits
+267 divisors certified at 54 digits
+119 divisors certified at 72 digits
+302 divisors certified at 170 digits
+oriented sample, N=288441413567621167681, class Qfb(1, 0, 14)
+oriented sample, N=52986054969, class Qfb(2, 0, 7)

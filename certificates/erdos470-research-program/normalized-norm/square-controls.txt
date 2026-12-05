@@ -1,0 +1,4 @@
+four-base digits 28 sigma classes [0] strict primitivity False twelfth power congruence False
+twelfth-power digits 54 sigma classes [0] strict primitivity False twelfth power congruence True
+strict digits 72 sigma classes [0] strict primitivity True twelfth power congruence False
+distinct proper divisors giving each actual excess [201, 267, 119]
