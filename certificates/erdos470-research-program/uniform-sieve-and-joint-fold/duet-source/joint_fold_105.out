@@ -1,0 +1,2 @@
+n 105 W 87 g 18 holes [2, 14, 17]
+ tested,bad,min_slack_below_lo = (1966, 0, 3348)

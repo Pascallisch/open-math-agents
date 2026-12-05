@@ -1159,6 +1159,51 @@
       "open_obligation": "Exclude the remaining arithmetic targets or construct a true equality.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "all-exponents-two-fresh-blocks",
+      "status": "independently reproduced finite result",
+      "statement_and_hypotheses": "Across the 61 specified deficient C231 deletion prefixes no two distinct fresh prime powers of any positive exponents meet the exact cofactor equation. The monotone terminal inverse stabilizes in each remaining first-prime case, and the divisor-factor bound limits exponent checks.",
+      "attribution": "Team Existence provided factorization and parity-separated replays; director added both exact terminal inverses, the zero-factor argument and unified all-exponent replay.",
+      "source": "../uniform-sieve-and-joint-fold/all-exponents-two-blocks.md",
+      "depends_on": [
+        "two-fresh-block-inversion",
+        "tuned-c231-semiperfect-control"
+      ],
+      "candidate_scope_and_significance": "Closes both exponents on specified fixed-prefix two-block cases.",
+      "open_obligation": "Other deficient prefixes and three or more fresh primes remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "growing-cyclotomic-sieve",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Fix a primitive quadratic character. With nonexceptional odd cyclotomic indices v≤(log p)^η for any fixed η<1/2, the union of eligible prime bases has a convergent reciprocal sum. At a high gap E<P⁻(U), the character is fixed by sf(2EK) and only finitely many outputs dividing the old prefix are exempt.",
+      "attribution": "Director proved the uniform scope and high-gap application from prior project sieve methods; literature scout and Team Nonexistence audited the analytic and algebraic steps.",
+      "source": "../uniform-sieve-and-joint-fold/growing-successor-sieve.md",
+      "depends_on": [
+        "c231-cyclotomic-reciprocal",
+        "actual-distant-divisor-gap"
+      ],
+      "candidate_scope_and_significance": "Allows the indices and the absolute excess to vary in stated fixed squareclass families.",
+      "open_obligation": "Varying squareclasses, exceptional conductors and larger unrelated indices remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-joint-fold",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Duet’s joint three-row interval for two nearby escaped singleton primes admits a third singleton translate and, when qrΔ fits, the full qr proper row. With a small fringe and s≥X/2, any abundant completion by exactly two escaped prime blocks forces X deficiency at most four, even at arbitrary exponents.",
+      "attribution": "Claude Duet supplied Theorem J; director checked it and gave row and terminal extensions; Team Nonexistence independently audited.",
+      "source": "../uniform-sieve-and-joint-fold/duet-four-rows.md",
+      "depends_on": [
+        "mixed-dense-shell-bridge",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Gives exact excess coverage in the stated singleton pair case and forces a near-perfect prefix for a terminal escaped pair.",
+      "open_obligation": "Handle longer tails, repeated-block additive coverage and sparse distance failures.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

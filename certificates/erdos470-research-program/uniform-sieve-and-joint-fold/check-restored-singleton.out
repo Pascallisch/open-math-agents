@@ -1,0 +1,9 @@
+Deficient prefixes: 1
+admissible_repeated_tails 45
+admissible_singleton_tails 47
+max_stabilization_exponent 5
+max_tail_exponent_tested 97
+prefix_exponents_tested 3091
+smaller_prime_cases 1063
+tail_divisibility_checks 3972
+Exact solutions over all positive exponents: 0
