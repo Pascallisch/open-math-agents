@@ -1,0 +1,10 @@
+rows 31 labels 1303 distinct allowed supports 580 closed 9
+core,target,pool,allowed,forced,zero-output primes,odd target,margin digits: (693, 6, 66, 66, 66, (7, 11), 0, 236)
+core,target,pool,allowed,forced,zero-output primes,odd target,margin digits: (2025, 1824, 211, 193, 193, (5,), 0, 829)
+core,target,pool,allowed,forced,zero-output primes,odd target,margin digits: (2025, 1827, 211, 193, 193, (5,), 1, 1315)
+core,target,pool,allowed,forced,zero-output primes,odd target,margin digits: (2025, 1828, 211, 193, 193, (3, 5), 0, 1210)
+core,target,pool,allowed,forced,zero-output primes,odd target,margin digits: (2025, 1834, 211, 193, 193, (3, 5), 0, 1213)
+core,target,pool,allowed,forced,zero-output primes,odd target,margin digits: (2025, 1838, 211, 193, 193, (3, 5), 0, 1210)
+core,target,pool,allowed,forced,zero-output primes,odd target,margin digits: (2025, 1842, 211, 193, 193, (5,), 0, 829)
+core,target,pool,allowed,forced,zero-output primes,odd target,margin digits: (2475, 7614, 280, 60, 60, (5, 11), 0, 266)
+core,target,pool,allowed,forced,zero-output primes,odd target,margin digits: (2805, 2442, 286, 273, 273, (5, 17), 0, 1255)

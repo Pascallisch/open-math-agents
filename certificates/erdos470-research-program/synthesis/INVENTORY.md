@@ -4,6 +4,34 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Director source review, 145th resumption. Checked the independent proofs of the exact reciprocal injection, interleaved proper-layer fold, endpoint reflection, and width convention. Replayed the exceeding-factor-two control, 72 independent character exclusions, all nine positive forced-support exclusions by a separate exact method, and the entire 693 core shell closure.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredfortyfifth/RESUME.md | a8cab6b5c59eebbd7d99345a732f98997fac5a623df0def846a7b83ce09cf720 |
+| hundredfortyfifth/check-overshoot-and-693.out | 7758870ca2b7b39359e6fe1d0324fd41ff12ea38dfad6240a8e64df6c8e2d40b |
+| hundredfortyfifth/check-overshoot-and-693.py | 186a9ca1086ce91274d184b2e4475659c7ff479698741532833093d94762d35c |
+| hundredfortyfifth/cross-degree-reciprocal.md | 6bfc32d3290578e8f21345bff0ab2faefa0088ea7d9c0e3c29802a0623b8849e |
+| hundredfortyfifth/exact-low-shell-filters.out | 40e112db4e808ac45ad22fd51aa4c8f27ab9b099eb9d4f2edb3fe8646c50dd2e |
+| hundredfortyfifth/exact-low-shell-filters.py | 566984b4dd2c3e975fdfbafb5ad3c222254d19c67003c4d5d289f5aeecf467ee |
+| hundredfortyfifth/forced-shell-input-1303.json | 70e8f2010c10f6f7c02c2252cac0417ff08ace76b6a150a99baffd757bd4a3bc |
+| hundredfortyfifth/forced-shell-overshoot.md | 532b172bf806112904cc31efa88d82ea459c36fb7a51c9ad4cd853d2ec0ac3ea |
+| hundredfortyfifth/forced-shell-overshoot.out | 030b3434ca28f8e5401e01149fafb04f20b5a67ae4e0b1e927e13690dbe3608e |
+| hundredfortyfifth/forced-shell-overshoot.py | 7e05de4afaabccbb65f96a536f3a6854a5c0616591f1e38b421c70376b47c497 |
+| hundredfortyfifth/independent-low-label-audit.md | 6d88a7a0e0dba28bc480a179d78dddef50a7bf4fa200b8529a22e3d08ff2523c |
+| hundredfortyfifth/independent-low-label-audit.out | 845a45d57d91b1e43893fe02f39c53a3bea01d8c16c68097d88fa98af72152ca |
+| hundredfortyfifth/independent-low-label-audit.py | 8ba97de94afd7f50f22d5781808ad79d667c1cfa8ed56fe42bf66ee3572e4ad4 |
+| hundredfortyfifth/input-low-targets.json | 3ba344e7f79795b0ffcea3864d3881d375ece43cdc6044d905efcf5349b560a5 |
+| hundredfortyfifth/low-shell-results.md | 6ac8811dfc9333bc93f56c9ab3ab768a6fc4a3163e8ebe4f496021a29d811a27 |
+| hundredfortyfifth/proper-core-row-fold-audit.md | b0f9cae56dabf5e4da4ce2a90ddb23489892fdabd7665581e7118225783a9cf8 |
+| hundredfortyfifth/proper-layer-control.out | 3b82940b8b5e532cbd0554e3c3d1847d1b537f94b637674d599b76e24211496f |
+| hundredfortyfifth/proper-layer-control.py | becbcd04415ac8548cdf728902881ad11fd25bf4908e7f40da9ef8ebb9950996 |
+| hundredfortyfifth/proper-layer-seeded-fold.md | 9585ec66da8fbf697aafa72f208ed341ccaaa3ab054e716d97b68b8dc720c149 |
+| hundredfortyfifth/remaining-after-exact-filters.json | 70e8f2010c10f6f7c02c2252cac0417ff08ace76b6a150a99baffd757bd4a3bc |
+| hundredfortyfifth/remaining-low-targets.json | 11c617845b728904e7bd81d4f85a5a12906a5255bc0c09ea20431a960ffed099 |
+| hundredfortyfifth/wide-span-row-mass.md | b4fc0753134fd2a591c2b270d78a124382cbc6703ef92b8892317d31805915eb |
+
+
 December 5 whole-cap, exact seed and rough-45 tranche. Director personally reviewed the earlier three-G prior proof, reran its symbolic verifier, checked the exact scale and cap bounds, and replayed the distinct rank-seven/rank-nine and normalized-deficiency-one rank-three routines against independent controls. The rank-ten character table was checked using individual prime outputs.
 
 | Current artifact path | SHA-256 |

@@ -3311,6 +3311,66 @@
       "open_obligation": "Does not show a high-mass tail supplies enough light primes in the right layer.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "degree-reciprocal-transfer",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For B with arbitrary exhausted capacities and each j≥2, the total degree-(j−1) divisor mass is at least the least degree-j scale times Σ(q|B)1/q.",
+      "attribution": "Director injection; Team Nonexistence independent audit and preceding exact degree mass criterion.",
+      "source": "../hundredfortyfifth/cross-degree-reciprocal.md",
+      "depends_on": [
+        "cardinality-band-all-rows"
+      ],
+      "candidate_scope_and_significance": "One reciprocal-mass requirement covers every degree transition.",
+      "open_obligation": "Does not alone give the initial or within-degree interval.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "proper-layer-seeded-wide-fold",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a composite deficient unitary core C, symmetric interval from a subset of bare primes, initial width ≥(Δ+1)qmin, adjacent base ratios ≤1+(s−1)/(Δ+1), and (s−1)Σ1/q≥Δ, proper-C rows cover [A,sσ(B)−A]. If all fresh bases ≥p=P⁻(C), pB deficient and actual E≥A, the number is semiperfect.",
+      "attribution": "Director, independently proved by Team Nonexistence.",
+      "source": "../hundredfortyfifth/proper-layer-seeded-fold.md",
+      "depends_on": [
+        "degree-reciprocal-transfer",
+        "fixed-cardinality-prime-band",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Allows sparse separated prime scales and arbitrary rank and exponents, and excludes the explicitly separated 585 family.",
+      "open_obligation": "Find forced seeds and bridges or new covers beyond the stated ratios and for E<A.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exact-output-shell-72",
+      "status": "independently reproduced computation",
+      "statement_and_hypotheses": "In the 1375 fixed unitary shell labels, old divisor-sum output square characters exclude 71 and the unique moving odd-kernel propagation excludes another.",
+      "attribution": "Director calculation; literature scout independent direct residue replay and shorter moving-kernel certificate.",
+      "source": "../hundredfortyfifth/low-shell-results.md",
+      "depends_on": [
+        "ten-shell-all-excess",
+        "moving-odd-block-fixed-real-character"
+      ],
+      "candidate_scope_and_significance": "Four-arithmetic-seam tools can operate at arbitrary exponents, even at very low excess.",
+      "open_obligation": "Finite specified cores and excesses only.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "forced-support-shell-693",
+      "status": "independently reproduced computation and proof",
+      "statement_and_hypotheses": "Saturation-forced supports and modular exponent floors eliminate nine further labels; their combination with the comparable-shell fold gives all-excess semiperfection for unitary 693 completions in [437,873].",
+      "attribution": "Team Existence method and replay; director exact independent verification and closure.",
+      "source": "../hundredfortyfifth/low-shell-results.md",
+      "depends_on": [
+        "exact-output-shell-72",
+        "cardinality-band-all-rows"
+      ],
+      "candidate_scope_and_significance": "Eleventh complete numerical shell at arbitrary exponents and excess.",
+      "open_obligation": "1294 low labels remain in the other 30 specified shells; other spans remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

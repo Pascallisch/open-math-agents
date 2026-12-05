@@ -1,0 +1,33 @@
+495 before 2 after 2 filters {}
+525 before 18 after 18 filters {}
+675 before 2 after 2 filters {}
+693 before 1 after 1 filters {}
+1485 before 14 after 14 filters {}
+1755 before 2 after 2 filters {}
+1785 before 155 after 155 filters {}
+1995 before 2 after 2 filters {}
+2025 before 101 after 62 filters {'odd excess character': 38, 'moving odd input filter': 1}
+2079 before 4 after 4 filters {}
+2145 before 12 after 12 filters {}
+2415 before 12 after 12 filters {}
+2475 before 668 after 668 filters {}
+2565 before 4 after 4 filters {}
+2625 before 20 after 20 filters {}
+2805 before 5 after 5 filters {}
+2925 before 6 after 5 filters {'known odd input character': 1}
+3045 before 4 after 4 filters {}
+3255 before 30 after 30 filters {}
+3675 before 22 after 22 filters {}
+3825 before 20 after 13 filters {'known odd input character': 7}
+3885 before 28 after 28 filters {}
+4275 before 24 after 24 filters {}
+4305 before 3 after 3 filters {}
+4455 before 37 after 37 filters {}
+4515 before 31 after 31 filters {}
+4935 before 20 after 20 filters {}
+5175 before 31 after 31 filters {}
+5265 before 24 after 24 filters {}
+5445 before 64 after 39 filters {'known odd input character': 25}
+5565 before 9 after 9 filters {}
+new closures: [] total removed 72 by reason {'odd excess character': 38, 'moving odd input filter': 1, 'known odd input character': 33}
+remaining cores/targets 31 1303
