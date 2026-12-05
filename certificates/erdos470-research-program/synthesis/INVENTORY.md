@@ -4,6 +4,18 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+December 5 general shift-bridge tranche. Director read both role audits, reproduced a realized larger-radius control, and personally reviewed the full signed Duet return and exact local identities, keeping larger-rank computations explicitly unverified.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredtwentyninth/scale-matched-center.md | 91016e66efc2c06cee3c4a87495da8b832c9f81f3f0c172dd51b097c1d2d2251 |
+| hundredtwentyninth/scale-matched-replay.py | fd748a107fc295d8bea6abe319534d3592036e830272a071e7a224956331bf4e |
+| hundredtwentyninth/scale-matched-replay.out | fca036207a5d5619fd97474adf347a162af26ccd680f2b5f301965c70bb1e032 |
+| hundredtwentyninth/isolated-hole-shift-bridge-audit.md | 623e2c93d6017c7011539b11d0341a0f1224e2c3b285fab470180737a2cc6b93 |
+| hundredtwentyninth/d2-radius3-endpoints.md | fc16c1f166b9965e901d4062dcc707510741dfa8d1165e0a30c1bed2f7475419 |
+| hundredtwentyninth/d2_radius3_endpoint_control.py | 346177dc80a849ed9c97dab0059e4f405dbb19490e267b294b6060edc5504d08 |
+| hundredtwentyninth/duet17-full-review.md | 77c82f0a970c24caeb9859b4921fa594fa72ea647c03f4aa4eb7e14f7c7ff994 |
+
 December 5 radius-three tranche. Director personally verified the ordinary center induction and endpoint using actual M=315, p=307 at exponents one and two. Team Existence identified the composite endpoint and independently supplied another p=s−2 induction; Team Nonexistence audited both the fold proof and the final q threshold.
 
 | Current artifact path | SHA-256 |

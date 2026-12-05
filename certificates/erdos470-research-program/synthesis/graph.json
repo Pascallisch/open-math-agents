@@ -2271,6 +2271,21 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "scale-matched-center-invariant",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For an odd M with proper-sum center [F,s−F] and holes separated by at least three, any fresh prime M/2≤p≤min(M,s−2F+1) preserves that same radius and spacing at all positive exponents. The construction iterates whenever the scale interval is met. On a certified normalized d=2 core it closes three remaining bases whenever the first p lies in its admissible interval.",
+      "attribution": "Team Existence discovered the shift sequence for an endpoint; director generalized it to arbitrary F and derived the follow-on q bound. Team Nonexistence independently audited the offsets and the iterative spacing.",
+      "source": "../hundredtwentyninth/scale-matched-center.md",
+      "depends_on": [
+        "ordinary-radius-three-prime-power-retention",
+        "excess-lattice-completeness-fold"
+      ],
+      "candidate_scope_and_significance": "A conditional ordinary-center invariant at unrestricted rank and exponents, not dependent on the excess lattice or on fixed deficiency.",
+      "open_obligation": "Find admissible scales or alternative shifts when the interval is empty; transfer to genuine low-center initial cores.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "duet17-exact-precursor-two-bases",
       "status": "internally checked theorem",
       "statement_and_hypotheses": "The normalized 906465 exact-deficiency equation 8633V−8064σ(V)=1 has no coprime odd solution through 10^8 or with at most two distinct prime bases at any exponents. Other claimed higher-rank caps in the incoming checkpoint have not been proved here.",
