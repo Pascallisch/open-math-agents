@@ -4,6 +4,17 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+December 5 lattice transfer tranche. Director reviewed the independent fold and seam audit and the latest signed external acknowledgment; no planned computation is counted as a research result. The exact replay covered formal seam cells and verified explicit certificates for the only two surviving low cases in the M=315 control.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredtwentyfifth/lattice-fold.md | c7d2032149139543652eaf02081e042ae3511187193e13e78fac7288e8eec511 |
+| hundredtwentyfifth/two-singleton-seams.md | c088d865b68700dd87fdd8b392ac97dbe055ff76471dd29145feb285e27ee551 |
+| hundredtwentyfifth/lattice-independent-audit.md | 17049970c57ed441c4ed716b042cd48082207d348e08b26a401480b1e3a932c8 |
+| hundredtwentyfifth/duet1426-review.md | 5cff85870ca6ed08eb269be51633911a02ef576bcde8c56644a2b91981914f6f |
+| hundredtwentyfifth/deficiency-pair-audit.md | 34abc4a1d051e091253a23d4c6f000225705b30cb139fe83ca2910d27ec689d6 |
+| hundredtwentyfifth/replay.py | 2977a964b402aaa90c2d462cd4653effdfcbe43ddd00d81902f12d038f1b2fde |
+
 December 5 terminal-dynamics tranche. Director reviewed the independent modular audit and the carry growth proofs, reproduced the deficit endpoints and the exact positive carry controls.
 
 | Current artifact path | SHA-256 |

@@ -1,0 +1,3 @@
+nine actual lattice-complete controls checked
+formal normalized test cells checked: 1441
+actual M=315: 1410 abundant pairs; 2 low and 0 high filters survive; all semiperfect
