@@ -357,3 +357,5 @@ Every odd solution of σ(n)=2n+2 requires at least seven distinct primes. Two co
 For each odd squarefree excess E>1, every odd weird N requires a nonprincipal ramified ideal class in the same field of discriminant −8E, including when N and E have a common factor. The director, Team Nonexistence and the literature scout checked the ideal argument. Team Existence also excluded all two-prime-power completions of two fixed deficient squares. [Norm obstruction and controls](normalized-norm/norm-target.md) · [Two-prime proof](normalized-norm/two-prime-return.md).
 
 All three-prime completions of the two named deficient squares fit finite boxes at E=7 and E=11. The boxes have not been exhausted. Both replays and the latest specialist settings are recorded. [Complete bounds](three-power-completions/three-power.md).
+
+Four exceptional excess-eleven inputs have no two-fresh-prime completion at any positive even exponents. The director independently enumerated every possible smaller odd base. Dot’s audit is pending. [Proof and reproducible computation](four-exceptional-inputs/four-slices.md).

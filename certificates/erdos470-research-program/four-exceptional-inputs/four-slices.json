@@ -1,0 +1,70 @@
+[
+  {
+    "pool": [
+      656741,
+      850679,
+      973277,
+      975217
+    ],
+    "composite": 544747,
+    "factor": 7,
+    "lower": 544749,
+    "upper_p": 1089494,
+    "upper_q": 148374946188,
+    "certified_crt_primes": 4,
+    "odd_bases_tested": 272373,
+    "coarse_pairs": 0,
+    "survivors": []
+  },
+  {
+    "pool": [
+      686353,
+      793493,
+      965519,
+      971561
+    ],
+    "composite": 554147,
+    "factor": 11,
+    "lower": 554149,
+    "upper_p": 1108294,
+    "upper_q": 153539767620,
+    "certified_crt_primes": 4,
+    "odd_bases_tested": 277073,
+    "coarse_pairs": 0,
+    "survivors": []
+  },
+  {
+    "pool": [
+      705919,
+      706201,
+      808307,
+      897329
+    ],
+    "composite": 712965,
+    "factor": 3,
+    "lower": 712967,
+    "upper_p": 1425930,
+    "upper_q": 254159948349,
+    "certified_crt_primes": 4,
+    "odd_bases_tested": 356482,
+    "coarse_pairs": 0,
+    "survivors": []
+  },
+  {
+    "pool": [
+      601297,
+      632557,
+      662539,
+      850679
+    ],
+    "composite": 1519867,
+    "factor": 19,
+    "lower": 1519869,
+    "upper_p": 3039734,
+    "upper_q": 1154998845891,
+    "certified_crt_primes": 4,
+    "odd_bases_tested": 759933,
+    "coarse_pairs": 0,
+    "survivors": []
+  }
+]

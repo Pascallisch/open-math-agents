@@ -5,8 +5,8 @@
     "reasoning_effort": "ultra",
     "lead_lease": "same existing exact lease",
     "requested_reasoning_effort": "high",
-    "settings_evidence": "Native scheduler readback reports gpt-6.2-astra at ultra; current thread has no in-place model/effort switch. Do not infer the requested setting from instructions.",
-    "requested_model": "gpt-6.1-terra"
+    "settings_evidence": "Hourly task readback shows gpt-6.2-astra at ultra. Its model and reasoning configuration is separate from the live director. Live High has no exposed readback or in-place control.",
+    "requested_model": "gpt-6.2-astra"
   },
   "leads": [
     {
@@ -62,7 +62,7 @@
     "protocol": "independent-theorist/PROTOCOL.md",
     "state": "independent-theorist/rounds.json"
   },
-  "settings_revision": "2026-12-05T03:25:07.374745+00:00 Pascal selected GPT-6.1 Terra High for every controllable role. Three standing specialists were launched explicitly on this setting. Next blind round uses the same setting.",
+  "settings_revision": "2026-12-05T03:34:58+00:00 Pascal selected GPT-6.2 Astra High for the director only. All four specialist roles retain GPT-6.1 Terra High.",
   "external_counterexample_hunter": {
     "name": "Gem",
     "provider": "Google Gemini",
