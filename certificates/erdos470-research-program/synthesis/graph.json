@@ -1497,6 +1497,21 @@
       "open_obligation": "Exact solvability of the folded-cofactor equation. Finite-modulus sign tests alone cannot force separate suppliers.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "single-terminal-deficiency-radius",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a deficient odd predecessor M whose proper sums contain [F,s(M)−F], a weird fresh prime-power completion with actual E≥F requires PF>s(M)−2F+1 and PD_M<2M. In the recovered rank-107 survivor the low band removes the E<F case, forcing absolute D_M≤2F<W²/50. Its penultimate prime is below the prior inverse threshold and at most one exponent lies in the required relative window W^−102/900.",
+      "attribution": "Director derived the proper-row comparison and exact penultimate inverse; Team Nonexistence independently audited both, including the integrality step.",
+      "source": "../recovered-low-band-chain/last-block-deficiency.md",
+      "depends_on": [
+        "recovered-rank107-near-perfect-prefix",
+        "recovered-low-band-bridge"
+      ],
+      "candidate_scope_and_significance": "Converts extreme relative nearness to a small absolute deficiency, independent of M and the exterior exponents. The proper-row comparison is rank-independent.",
+      "open_obligation": "A global lower bound on exact deficiency within these centered families, and extending the low band beyond the current prefix hypotheses.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
