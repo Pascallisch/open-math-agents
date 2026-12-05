@@ -1,0 +1,3 @@
+direct polynomial cross-check over both fields on w=2..140 and transfer samples passed
+48 six masks: 4138,2024,896,256,128,0; 24 leaves 48; all of 48,60,84,132,140 fail
+Gaussian order-four universal pair and base 140 signatures agree

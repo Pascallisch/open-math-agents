@@ -4,6 +4,31 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Director checked all-factor signatures, the Gaussian unit identity, the finite-field cloning rule at zeros, and exact successor prime classes. Team Nonexistence independently verified the density and supplied direct integer polynomial replays.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredfiftysecond/largest-partner-density-audit.md | 820f1c284b20cf9b3b75f9c860a2ebbbce7479f40be4d568abdb432ff1e33503 |
+| hundredfiftysecond/RESUME.md | de961be29f45f0fc05b6b717dce5ec83e126bdfd332da03ae7f75ae79500a2a0 |
+| hundredfiftysecond/all-factor-signature-density.md | efe9a3cda49f2abc60d683dd8d073303f81c9e2928ec1f5b8bdfc6e83e518daf |
+| hundredfiftysecond/check-140-successor-independent.out | 7c23dbc43821762d2eed1a5583b4a7e204ef37744dc99b98df69bd3b2438a67f |
+| hundredfiftysecond/check-140-successor-independent.py | 6b70fd6ee191c184e4c2efd1fa925cb96281a75a44bca344e606ac6fb8bb9584 |
+| hundredfiftysecond/check-48-successor.py | 67af969cb55387746d34deaf187351de5c79d2159935ba2dea0d1d95574de8fc |
+| hundredfiftysecond/check-cyclotomic-core.out | 1f9a7732d52e5ec017c7f4fbf1d0f4689e92b6e6bd4532c5bfff7d2a34134f54 |
+| hundredfiftysecond/check-cyclotomic-core.py | 16b11364e7f9b6d2f035ed88437ac2da9680ce4fa0235f4f3ab4aa50bd9539fd |
+| hundredfiftysecond/check-prime-successor-classes-independent.out | 8f78ad3d70f181878891b243a675bf244764c96a06af5647cc9ffb99953896f3 |
+| hundredfiftysecond/check-prime-successor-classes-independent.py | 26e66612b13f784f901ef7ef9c5cb4f9db78e356bd709fe0c7b08e8562e3241f |
+| hundredfiftysecond/cyclotomic-48-obstruction.md | 66f8d995a94f6e4d71d87dc0ef7a4b1b6507d13e95625c5c1b8bef636a81f45a |
+| hundredfiftysecond/cyclotomic-universal-pair-audit.md | 36414f5f53ca8a4b03ed49e984b4e46aad1354cf5108d7198e1fede8b5b32cc1 |
+| hundredfiftysecond/fixed-partner-density-audit.md | 1b9642e83f194a50a762f286648ee1df4637dfad00447ada45db5f71389246d6 |
+| hundredfiftysecond/odd-cyclotomic-screen.out | 25bf4640da48343aab5d8686cf38dbe620904274cf3b947d4ae977850355fff6 |
+| hundredfiftysecond/odd-cyclotomic-screen.py | 12acca8981e90998260a45d96a1a5cd5ad5018d8a9183eb0212fb6ed0c73124e |
+| hundredfiftysecond/prime-class-density-audit.md | f739be79d9faf06e67baa269da0711a485a5e611bb53881376717a08800f4297 |
+| hundredfiftysecond/successor-prime-classes.json | 86eb6ce00e9411fba523ca626e093fd77299ea43124f802d6a5d5b382d534637 |
+| hundredfiftysecond/successor-prime-classifier.out | 3232a174e534a9ae2eec4c7ceb77c7ceb5cd4d96bc449c52ce3d0bac6e2bd4e9 |
+| hundredfiftysecond/successor-prime-classifier.py | d34b60b2fb241dfbbd780acad9baba952f4b59026959f11c80d243a25eeb9cbf |
+
+
 The projective cycle analytic proof, the four-position endpoint and exact unit-residue comparisons were checked on the two-kernel finite examples.
 
 | Current artifact path | SHA-256 |
