@@ -1571,6 +1571,65 @@
       "open_obligation": "Build a zero-sum-free divisor multiset in the strict abundance range, or prove it impossible for odd M.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "terminal-last-edge-gap",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For D≥2 and 0<T=2M−DP<P, an actual missing proper-sum interval [T−D,T−1] forces every abundant MP^a to be weird. For example, D+2≤T≤the least prime of M is sufficient.",
+      "attribution": "Director extracted the last-edge criterion; Team Nonexistence independently audited the complement state bounds and final edge.",
+      "source": "../terminal-local-window/terminal-local-window.md",
+      "depends_on": [
+        "fixed-terminal-actual-excess-reachability",
+        "terminal-zero-sum-trap"
+      ],
+      "candidate_scope_and_significance": "Gives a second constructive condition based only on the short interval of actual excesses, not the absence of all starting transitions.",
+      "open_obligation": "Find an odd arithmetic pair satisfying the gap, or exclude sufficiently long local gaps in every abundant-admissible pair.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "centered-terminal-two-exponent",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a centered deficient predecessor D≥3 and the stated prime margins, the first semiperfect exponent is 1 if the actual singleton surplus is represented, otherwise 2 if its local D-window is met, otherwise none. For P≥3(F+D) the classification needs no separate near-saturation assumption, and F≤D then excludes every weird repeated power in the family.",
+      "attribution": "Director proved the two center bands, the divisor-1 toggle and large-prime extension; Team Nonexistence independently audited the graph and margins.",
+      "source": "../terminal-local-window/terminal-local-window.md",
+      "depends_on": [
+        "terminal-last-edge-gap",
+        "recovered-low-band-bridge",
+        "terminal-unequal-deficit-two-edge"
+      ],
+      "candidate_scope_and_significance": "Cuts exact exponent decisions to at most two for all ranks under explicit additive and arithmetic conditions.",
+      "open_obligation": "Establish comparable center radii for more odd deficient prefixes or exploit failures constructively.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "terminal-deficiency-two-table",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For D=2 and M/2<P<M, an exact table of five low divisor-sum checks gives first semiperfect exponent 1, 2 or never, without a center hypothesis.",
+      "attribution": "Director derived the two-region complement table; Team Nonexistence independently audited its endpoints. Exact controls include weird 70 and semiperfect 350.",
+      "source": "../terminal-local-window/terminal-local-window.md",
+      "depends_on": [
+        "fixed-terminal-actual-excess-reachability"
+      ],
+      "candidate_scope_and_significance": "Unifies and sharpens conditional deficiency-two carry certificates without asserting existence of an odd deficiency-two core.",
+      "open_obligation": "Arithmetic existence of a suitable odd deficient core and last prime.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "isolated-terminal-trap-low-rank",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "No odd deficient core with at most two prime bases can have a zero-sum-free divisor set at an abundance-admissible fresh prime. The even family 2^k p with p−(2^(k+1)−1) dividing 2^(k+1) also cannot have an isolated start.",
+      "attribution": "Team Existence developed both structural obstructions and the finite pattern replay; director independently checked the abundance and counting inequalities.",
+      "source": "../terminal-local-window/terminal-zero-sum-obstructions.md",
+      "depends_on": [
+        "terminal-zero-sum-trap"
+      ],
+      "candidate_scope_and_significance": "Removes the simplest constructive trap on these entire families at every exponent.",
+      "open_obligation": "Higher odd rank and non-isolated closed components remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

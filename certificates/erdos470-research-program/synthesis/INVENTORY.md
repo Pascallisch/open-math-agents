@@ -246,3 +246,5 @@ Reviewed Team Existence’s sparse-231 equation, both infinite-exponent support 
 2026-12-05T12:29Z — Combined the low gap with global reflection to sharpen absolute deficiency to 210, then independently derived the exact geometric-string formula, near-top unit carry and low gap half-deficiency carry. The nonexistence lead audited all cases independently.
 
 2026-12-05T12:38Z — Read the earlier divisor-interval automaton and distinguished arbitrary words from the geometric actual excess. Integrated the unequal-deficit carry and its exact controls. Independently checked graph recurrence, state bound, start loop and 648 direct tests, including an even fourth-power threshold. Team Nonexistence separately checked the linear path proof.
+
+2026-12-05T12:45Z — Audited complement transition and deficiency-two endpoints, derived a two-exponent centered decision through the unused-or-used divisor 1, then extended to the full large-prime window. Independently checked Team Existence’s two-base zero-sum obstructions and replayed the actual odd centered controls and 15 deficiency-two pairs.
