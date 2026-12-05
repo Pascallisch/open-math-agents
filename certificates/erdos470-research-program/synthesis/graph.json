@@ -1438,6 +1438,21 @@
       "open_obligation": "Moderate-size terminal primes, ranks above 106, other seed geometries and the general question remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "seed-906465-squareclass-rank",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For recovered prefix W=906465 V with V coprime to the seed and every added base ≥393401, exact normalized deficiency k=(2W−σ(W))/210 satisfies k≡8633V mod8064. Square V gives k≥65 and at least 3413 far primes after a failed fold. Odd k rules out deficiency 420; deficiency 210 forces V≡5513 mod8064 and a nonsquare V. Full residue and higher-power tables are exact.",
+      "attribution": "Director derived the normalized squareclass and rank table; Team Existence independently checked the exact moduli, square residues and monotonic bound.",
+      "source": "../prefix-squareclass-late-rank/prefix-squareclasses.md",
+      "depends_on": [
+        "escaped-pair-low-fringe-closure",
+        "repeated-pair-and-105-prime-shell"
+      ],
+      "candidate_scope_and_significance": "Much larger rank bounds for specified recovered-prefix classes; identifies nonsquare input requirement for the first open rank.",
+      "open_obligation": "Exact seed deficiency 210 in nonsquare classes and arbitrary original families remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

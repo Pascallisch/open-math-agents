@@ -1,0 +1,5 @@
+V mod168, k mod168, minimum D, minimum t: 1 65 13650 3413
+V mod168, k mod168, minimum D, minimum t: 25 113 23730 5933
+V mod168, k mod168, minimum D, minimum t: 121 137 28770 7193
+k is odd; k=1 forces V=5513 mod8064; square V is impossible.
+least failed prime > 60898145508610371
