@@ -36,3 +36,11 @@
 - **Controls.** In 12 cores a single small prime q = ⌈s/d⌉ < E reaches the gap, and every one of them is semiperfect.
 - **Obstruction.** What remains is a near-multiperfect equation in Q.
 - **Corrections to checkpoint 9, from the director's review.** Item 5 of Lemma CG needs E > s, as the counterexample h = 315, Q = 103 with E = 6 shows. The approximation strip is |I(Q) − 2h/σ(h) − 1/(2Q)| < d/(2Qσ(h)), not "less than 1/(2Q)". The director's refined ranks run from 28 to 628.
+
+## Checkpoint 10 (2026-12-05), Task C2-A: base-q digit certificate
+
+`c2a-digit-certificate/`.
+- **Theorem Q.** If r = σ(H) − dq (or a borrowed form of it) lies in Y(H), then Hq^b is semiperfect for every b. No threshold is needed.
+- **G cores with d ≥ 3.** A terminal prime cannot escape the chain (q < 2H/d ≤ s − 5), so every such terminal power is semiperfect unless E = 2.
+- **G cores with d ≤ 2.** The leftover cases are pinned down exactly: d = 1 gives q ∈ {H+2, 2H−3}, and d = 2 gives q = H − 2.
+- **Checks.** On 784 small cases the certificate never fails. On the 46 G cores, 3,366 terminal primes produce 0 escapes. The 945 control passes, and 2205 is a countercontrol showing the certificate is not necessary.
