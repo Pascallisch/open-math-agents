@@ -2796,6 +2796,65 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "first-simultaneous-replay-failure",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "A recovered replayable C with failed top and q>W_C/M requires n>A_C(q−1)/(2Y−A_C) for any abundant remaining tail. No additive start follows from abundance or reciprocal mass alone, since arbitrarily high fresh primes with enough harmonic mass can exceed all bare widths.",
+      "attribution": "Director derived quantitative bound, Team Nonexistence independently audited it and supplied the distinct no-bare-start family.",
+      "source": "../hundredthirtyninth/many-prime-obstruction-audit.md",
+      "depends_on": [
+        "recursive-full-row-replay",
+        "arbitrary-last-two-after-replay"
+      ],
+      "candidate_scope_and_significance": "Clarifies the unbounded tail obstacle and rules out a shortcut that ignores positions of prime coins.",
+      "open_obligation": "Find a structural bridge for all high-mass supports, including unusually small actual excess.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "paired-offset-far-tail",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "From a deficient replayable prefix Z=YC with D(Z)=H≥D(Y), disjoint paired fresh prime offsets can open a grouped-row interval even if each bare prime exceeds initial width. Under explicit pair-width, adjacent-ratio, parent width and exact upper/lower excess criteria, abundant completion is semiperfect at all ranks/exponents.",
+      "attribution": "Director derived entire paired-tail grid and Minkowski gap controls. Team Nonexistence independently audited bound, start, rows and the necessary restoration of unreserved bare-scale coins.",
+      "source": "../hundredthirtyninth/paired-offset-tail.md",
+      "depends_on": [
+        "recursive-full-row-replay",
+        "adjacent-ratio-terminal-grid",
+        "first-simultaneous-replay-failure"
+      ],
+      "candidate_scope_and_significance": "A genuinely different start for high-rank far tails where an initial bare prime cannot fit.",
+      "open_obligation": "Force sufficient concentration and coverage of actual E without a positive offset assumption.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-6000-prime-paired-control",
+      "status": "arithmetically checked computation",
+      "statement_and_hypotheses": "Y=315, C=109·2293 yield deficient Z=78730155. Six thousand actual fresh primes all exceed twice the initial width 1499467, yet paired differences generate sufficient startup width, and the exact high-excess and row conditions verify semiperfection.",
+      "attribution": "Director independently chose actual primes and checked all margins with exact arithmetic; Team Nonexistence supplied a separate small 400-prime additive startup control.",
+      "source": "../hundredthirtyninth/paired-tail-control.py",
+      "depends_on": [
+        "paired-offset-far-tail"
+      ],
+      "candidate_scope_and_significance": "Tests arbitrary-rank mechanism on an actual deficient prefix without enumerating final divisors.",
+      "open_obligation": "This is not a simultaneous top-failure example or a witness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rough45-sixth-power-moving-output",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "In singleton E42 with H=43²Y⁶ and rough Y having no prime 1 mod7 and gcd(Y,43)=1, q≡1699 mod2184 and the mandatory output enforces a quartic condition. q189523 satisfies the stated congruence and quadratic tests but fails quartic, whereas q134923 passes the latter prefilter.",
+      "attribution": "Team Existence derived the coupled local constraints and controls; director independently replayed Euler tests, CRT and exact residual, with Pocklington proof of the large output factor.",
+      "source": "../hundredthirtyninth/e42-sixth-moving.md",
+      "depends_on": [
+        "rough45-quartic-strong-controls"
+      ],
+      "candidate_scope_and_significance": "Constrains a truly moving cofactor at arbitrary rank without fixing Y.",
+      "open_obligation": "Does not eliminate moving q or produce an exact witness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "deficit-twelve-three-base-seed-exclusion",
       "status": "internally independently checked theorem",
       "statement_and_hypotheses": "M=45 is the only odd core divisible by 3 and having at most two distinct prime factors with deficiency 12. Its G=3 lattice is complete. No core of shape 3^a5^b p^e with all exponents positive and fresh p≥7 has deficiency 12.",

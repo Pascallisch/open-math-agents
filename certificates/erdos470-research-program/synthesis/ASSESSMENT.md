@@ -1,5 +1,9 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+Paired prime offsets now give a second kind of initial interval even when every fresh bare prime exceeds the old width. Using the deficient prefix's exact seam as a bound on full divisor gaps, we can feed that interval into the full row grid with all reserved coins accounted for. The result has no rank cap under explicit concentration, row and actual-excess conditions; an actual deficient-prefix control uses 6,000 fresh primes. The positive starting offset remains the fundamental restriction on small excesses. [Theorem, audit and control](../hundredthirtyninth/paired-offset-tail.md)
+
+A moving sixth-power E42 subfamily now has a single coupled congruence for q and a conditional quartic exclusion. The checked controls remain deficient or merely local. [Proof and exact tests](../hundredthirtyninth/e42-sixth-moving.md)
+
 Withholding a full top row gives a recursive replay construction. It allows additional primes at arbitrary powers after the old internal divisor-density condition has failed. With enough accumulated cofactor, the certified split family now handles two final fresh prime powers at any heights, using top recovery or a saturation cap that fits replay. Actual examples check a failure of density and a separate jump that even exceeds the ordinary replay budget and thus uses top recovery. [Proof, independent audit and controls](../hundredthirtyeighth/recursive-row-replay.md)
 
 The E42 quartic controls have been strengthened and corrected. Earlier q=103,757 examples were already rejected by a simpler 2-adic criterion for square H. New q=5443 passes those tests and the quadratic screens but fails the quartic condition. [Exact corrected controls](../hundredthirtyeighth/quartic-correction-review.md)

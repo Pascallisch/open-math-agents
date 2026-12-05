@@ -8,6 +8,15 @@ December 5 whole-cap, exact seed and rough-45 tranche. Director personally revie
 
 | Current artifact path | SHA-256 |
 |---|---|
+| hundredthirtyninth/paired-offset-tail.md | 5f222dd6d17213727c3f84be2f4fb5158aa88e43c09098be866433ee2f4c530e |
+| hundredthirtyninth/many-prime-obstruction-audit.md | 2d7eb40c8d209a5519bcd10bb189ad10a993ba93a0d20f24c8f6bf07ec2b105a |
+| hundredthirtyninth/paired-tail-control.py | 41058d6c02d4ee8bdb1834ff0942d0f9b2dab4c73c59daad9f7e178701985725 |
+| hundredthirtyninth/paired-tail-control.out | 2b999afeab52e2282f100792747798b350ea8cb6035327324a9f4d0a0f9c12ae |
+| hundredthirtyninth/e42-sixth-moving.md | ba5150b38583edbb7a256ac65934e4e0ed7208027166347cb0cf1d825d422de6 |
+| hundredthirtyninth/e42-sixth-moving.py | f1d6930f27601617c5f749f3044775d6be0fb6e5de0e5e3c2b5132f7623d0256 |
+| hundredthirtyninth/e42-sixth-moving.out | b749150f4fdba0cc1d13770f23fce9c99e977acb9f3b5ca4718c2f67b8ff3d0a |
+| hundredthirtyninth/e42-sixth-independent.py | 0d775f6626341fe22325e50de593664f26fe5a79b2b8f0a53c98c61367abf21f |
+| hundredthirtyninth/e42-sixth-independent.out | 0e21a309959bcc853c05342667e045a113d08cce7a87131411b0d23fd2f41a74 |
 | hundredthirtyeighth/recursive-row-replay.md | 61e6744fd8b3432d56663b7659bb160c143af9323e7da6fddff690754999cc20 |
 | hundredthirtyeighth/recursive-row-replay-audit.md | 6394c5553d64e1867b5d275e38b0a5fd04a1d6e1a9e7a473ac2a885458c95d6f |
 | hundredthirtyeighth/final-block-ladder-audit.md | 9dbc1edc9e8bece35468b9de1e45ba1b79350dbf29a77bcba18c5072f0223cec |
