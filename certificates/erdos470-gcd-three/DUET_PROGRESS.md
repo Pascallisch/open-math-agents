@@ -110,3 +110,9 @@
 - **Checks.** 984 in-window cases on 15 cores give no counterexample. The bands are genuine: 105·37 and 765·227…251 fail, while 735 has bands but no failures.
 - **906465.** M/L = 1.152, and every deficient extension stays below 3/2. So every non-escaped step is a pivot, and the only route to a weird number is an escape.
 - **Correction to checkpoint 17.** The single-prime chain is retracted: its prime is 8633U, which is composite (Codex).
+
+## Checkpoint 19 (2026-12-05), C2-B: exact precursors across seeds and the pair step
+
+`c2b-precursor-seeds/`.
+- **No seed-uniform obstruction.** Exact precursors (D(cV) = G) exist for the seeds 105 (V = 11 and 11·547·1291), 1155, 1365, 8715 and 13965. Five of the 56 deficient seeds c ≡ 105 mod 210 below 20000 have one of rank ≤ 2. So any obstruction for 906465 must use its own (8633, 8064) arithmetic.
+- **Lemma PS (pair step).** D(Xpq) = D(X) if and only if (Dp − S)(Dq − S) = S² + SD + D² with S = σ(X). This gives every two-singleton next precursor, each with p > S/D. Example: 1155 → 1155·547·1291. The orbits found here end after one step.

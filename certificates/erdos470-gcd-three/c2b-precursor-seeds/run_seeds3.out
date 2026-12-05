@@ -1,0 +1,43 @@
+seed 105 = [3, 5, 7; 1, 1, 1] G=6 eq: 35V - 32sigma(V) = 1   I(c)=1.8285714285714285714285714285714285714
+  t=1 EMAX=6 nodes=1 sols=1 unc=0 ms=1
+  t=2 EMAX=6 nodes=21 sols=1 unc=0 ms=0
+  t=3 EMAX=6 nodes=1624 sols=2 unc=0 ms=7
+   SOL [11, [[11, 1]]]
+   SOL [7767947, [[11, 1], [547, 1], [1291, 1]]]
+seed 315 = [3, 5, 7; 2, 1, 1] G=6 eq: 105V - 104sigma(V) = 1   I(c)=1.9809523809523809523809523809523809524
+  t=1 EMAX=6 nodes=1 sols=0 unc=0 ms=0
+  t=2 EMAX=6 nodes=161 sols=0 unc=0 ms=0
+  t=3 EMAX=6 nodes=66410 sols=0 unc=0 ms=227
+seed 945 = [3, 5, 7; 3, 1, 1] G=30 eq: 63V - 64sigma(V) = 1   I(c)=2.0317460317460317460317460317460317460
+  A<=B: no deficient precursor
+seed 1155 = [3, 5, 7, 11; 1, 1, 1, 1] G=6 eq: 385V - 384sigma(V) = 1   I(c)=1.9948051948051948051948051948051948052
+  t=1 EMAX=6 nodes=1 sols=0 unc=0 ms=0
+  t=2 EMAX=6 nodes=481 sols=1 unc=0 ms=1
+  t=3 EMAX=6 nodes=582427 sols=1 unc=0 ms=2771
+   SOL [706177, [[547, 1], [1291, 1]]]
+seed 1365 = [3, 5, 7, 13; 1, 1, 1, 1] G=42 eq: 65V - 64sigma(V) = 1   I(c)=1.9692307692307692307692307692307692308
+  t=1 EMAX=6 nodes=1 sols=0 unc=0 ms=0
+  t=2 EMAX=6 nodes=111 sols=2 unc=0 ms=0
+  t=3 EMAX=6 nodes=27753 sols=2 unc=0 ms=107
+   SOL [97217, [[67, 1], [1451, 1]]]
+   SOL [23489, [[83, 1], [283, 1]]]
+seed 1785 = [3, 5, 7, 17; 1, 1, 1, 1] G=6 eq: 595V - 576sigma(V) = 1   I(c)=1.9361344537815126050420168067226890756
+  t=1 EMAX=6 nodes=1 sols=0 unc=0 ms=0
+  t=2 EMAX=6 nodes=36 sols=0 unc=0 ms=1
+  t=3 EMAX=6 nodes=6100 sols=0 unc=0 ms=25
+seed 1995 = [3, 5, 7, 19; 1, 1, 1, 1] G=30 eq: 133V - 128sigma(V) = 1   I(c)=1.9248120300751879699248120300751879699
+  t=1 EMAX=6 nodes=1 sols=0 unc=0 ms=0
+  t=2 EMAX=6 nodes=36 sols=0 unc=0 ms=0
+  t=3 EMAX=6 nodes=5170 sols=0 unc=0 ms=20
+seed 40005 = [3, 5, 7, 127; 2, 1, 1, 1] G=6 eq: 13335V - 13312sigma(V) = 1   I(c)=1.9965504311961004874390701162354705662
+  t=1 EMAX=6 nodes=1 sols=0 unc=0 ms=0
+  t=2 EMAX=6 nodes=436 sols=0 unc=0 ms=0
+  t=3 EMAX=6 nodes=1202539 sols=0 unc=0 ms=6708
+seed 665813 = [665813; 1] G=2 eq: 665813V - 332907sigma(V) = 1   I(c)=1.0000015019232126738288378268372651180
+  t=1 EMAX=6 nodes=1 sols=0 unc=0 ms=0
+  t=2 EMAX=6 nodes=11 sols=0 unc=0 ms=0
+  t=3 EMAX=6 nodes=79 sols=0 unc=0 ms=1
+seed 906465 = [3, 5, 7, 89, 97; 1, 1, 1, 1, 1] G=210 eq: 8633V - 8064sigma(V) = 1   I(c)=1.8681802386192517085601760685740762192
+  t=1 EMAX=6 nodes=1 sols=0 unc=0 ms=0
+  t=2 EMAX=6 nodes=26 sols=0 unc=0 ms=0
+  t=3 EMAX=6 nodes=1929 sols=0 unc=0 ms=11

@@ -1,0 +1,6 @@
+seed 105 lane, D=6:
+  level 0 X=1155 D=6 omega=4 successors (p,q): [[547, 1291]]
+  level 1 X=815634435 D=6 omega=6 successors (p,q): []
+seed 1365 lane, D=42:
+  level 0 X=132701205 D=42 omega=6 successors (p,q): []
+  level 0 X=32062485 D=42 omega=6 successors (p,q): []
