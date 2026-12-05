@@ -923,3 +923,5 @@ Reviewed Team Existence’s sparse-231 equation, both infinite-exponent support 
 Personally reviewed Duet’s actual signed checkpoint 23 source, all 39 boxes by independent replay, raising seam and cap argument, and the two-excess and cornerwise initial-jump deductions. Reviewed the exact carry band and both separate team returns. The finite parity comparison is not a general theorem. [Review packet](../hundredsixtysecond/RESUME.md)
 
 Personally audited both E14 terminal identities and scoped weirdness equivalence, reviewed the independent team returns, and reproduced each explicit prime divisor and character. Separately compared the fixed-kernel predecessor and did not claim novelty of the general method. [Packet](../hundredsixtythird/RESUME.md)
+
+Personally checked the nonsquare dyadic and both output-character identities, compared the independent audit and replayed the local first prime and saturation. [Proof and replay](../hundredsixtyfourth/e14-nonsquare-supplier.md)
