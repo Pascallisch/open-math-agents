@@ -52,3 +52,11 @@
 - **Theorem T.** The last prime-power block of a deficient-perfect y = Hq^b obeys d·q < σ(H) + H/q^(b−1) + σ(H)/(q−1), and the cases d = 1 and d = 2 are impossible. So for a G-prefix chain, the last step can never escape, G(y) holds, and 2g is a sum of old divisors whenever g > 1.
 - **Templates.** A one-term template family, m | g with m a sum of smaller divisors of m·v, covers 3003², which has no G-prefix.
 - **Open.** Escapes at a non-final block, and g = 1.
+
+## Checkpoint 12 (2026-12-05), C2-B internal gap, progress
+
+`c2b-internal-gap/`.
+- **Lemma E (proved control).** After a greedy escape at q, the holes [0, q) ∖ Y(c) are permanent, so G can never return.
+- **Lemma W (proved).** A window P ⊇ [F+1, s−F−1] survives every fresh prime p with p(ℓ+1) ≤ s − 2F − 1.
+- **Data.** In 126 cases on 315 and 18 on 105, one more block after the escape restores a window with F ≤ 3.9q, and later primes never enlarge it.
+- **Open.** The recovery lemma itself.
