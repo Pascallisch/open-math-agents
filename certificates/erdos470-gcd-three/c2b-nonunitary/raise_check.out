@@ -1,0 +1,4 @@
+raise 5: R*=6, exponent caps {7: 1, 89: 1, 97: 1}, 1 patterns, C(p,m) holds: True, min margin 1.5936*m at (1, 1, 1)
+raise 7: R*=9, exponent caps {5: 2, 89: 1, 97: 1}, 2 patterns, C(p,m) holds: True, min margin 1.2407*m at (1, 1, 1)
+raise 89: R*=103, exponent caps {5: 3, 7: 3, 97: 2}, 18 patterns, C(p,m) holds: True, min margin 69.4730*m at (1, 1, 1)
+raise 97: R*=112, exponent caps {5: 3, 7: 3, 89: 2}, 18 patterns, C(p,m) holds: True, min margin 82.1802*m at (1, 1, 1)

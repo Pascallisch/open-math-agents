@@ -141,3 +141,12 @@
 - **Result.** No m ≤ 10¹⁰ gives even a consistent forced block. With two singleton top primes, the pair step finds no solution for m ≤ 10⁷. The controls (seed 105, a planted a = 2 case, d = 1) pass.
 - **Not found.** No structural obstruction and no precursor.
 - **Failed approach.** An ω = 6 DFS was infeasible: more than 1.1·10⁸ prefixes on one branch.
+
+## Checkpoint 23 (2026-12-05), C2-B: raised exponents on 906465's own primes
+
+`c2b-nonunitary/`. This is the nonunitary lane.
+- **9 | N.** These N are closed, because 2719395 = 3²·5·7·89·97 is semiperfect (E = 64890).
+- **Lemma 7.** P(np) = Σ(n) + p^(k+1)P(m), so raising a prime keeps a core good when p^(k+1)Δ(P(m)) ≤ s_n − 2F + 1.
+- **a = 1 cores.** A finite certificate over 39 exponent patterns makes every a = 1 core good, with F' ≤ 92.
+- **Theorem 21.** It holds for every exponent pattern, up to the residual E ∈ {2, 14, 70, 88} when 3 ∤ σ(Y').
+- **Not redone.** The tail counts for g' < 210 were not recomputed.

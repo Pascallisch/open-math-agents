@@ -1,0 +1,4 @@
+raise 5 : max Delta(P(m)) over m=3*others^(1..6) = 11257547111036760642428498209 at (0, 6, 6, 6)  condition holds for all: True
+raise 7 : max Delta(P(m)) over m=3*others^(1..6) = 585847491483821218240547382 at (6, 0, 6, 6)  condition holds for all: True
+raise 89 : max Delta(P(m)) over m=3*others^(1..6) = 68698722058 at (1, 1, 0, 6)  condition holds for all: True
+raise 97 : max Delta(P(m)) over m=3*others^(1..6) = 2 at (1, 1, 1, 0)  condition holds for all: True
