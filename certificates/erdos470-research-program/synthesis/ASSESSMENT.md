@@ -266,3 +266,7 @@ The exact lower holes after a repaired near-cap prime power form an affine recur
 ### An actual excess must pass more than divisibility
 
 For odd coprime descendants of 906465 the quotient E/210 is coprime to 42, not just an integer. That removes every coarse first gap in the current tables except one. The first admissible gaps can now be computed exactly across the seed boundary at all exponent heights, by bounded quotient intervals and literal stability of denominations below the reported gaps. Sharp-looking omissions at inadmissible residues are not obstructions. The next arithmetic step is to relate the actual excess of a multi-block descendant to the remaining admissible holes.
+
+### Descendants need a covered prefix, not the whole lattice
+
+A sufficiently long covered initial lattice interval propagates by ordinary divisor rows even when the full old lattice has genuine holes. Removing one occurrence of a large prime power bounds the actual excess below that propagated interval for primitive weird candidates. For all fifteen 906465 over-cap primes through the old proper sum, this yields a rank-independent exclusion of all ordered foldable descendants and a descent statement without primitivity. The sharply different case of a failure at the very first following prime requires at least 201035502 remaining distinct bases; this numerical result does not apply after several folded blocks. Later first failures with small actual deficiency remain.

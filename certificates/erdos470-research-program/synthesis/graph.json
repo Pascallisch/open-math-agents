@@ -4483,6 +4483,52 @@
       "open_obligation": "Audit does not certify the full search and is not Nestor’s separate blind terminal-prime review.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "scaled-covered-excess-prefix",
+      "status": "internally independently checked theorem and exact controls",
+      "statement_and_hypotheses": "If the proper sums of C contain every g multiple through L=gℓ and g|σ(C),2C, then adjoining coprime blocks r_i^a_i with r_i≤1+ℓ∏previous σ(r_j^a_j) covers all g multiples through Lσ(U). Existence of such an order is equivalent to increasing-prime success. An abundant N=CU is semiperfect if N/p is deficient and L≥2C/p^b for a complete p^b block of N.",
+      "attribution": "Director synthesis of Stewart-type interval joins with a deleted-prime upper bound on E, Team Nonexistence independent proof",
+      "source": "../hundredseventyfifth/scaled-excess-coverage.md",
+      "depends_on": [
+        "primitive",
+        "excess",
+        "seed906465-exact-admissible-excess-floors"
+      ],
+      "candidate_scope_and_significance": "Closes an arbitrary-rank and arbitrary-height class without a full lattice or unchanged gaps in C.",
+      "open_obligation": "Actual first failed tail after other folds, and other initial core families.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "seed906465-overcap-prefix-descent",
+      "status": "internally independently checked theorem and rational replay",
+      "statement_and_hypotheses": "Take H=906465 and any of the 15 over-cap q≤786975. Every Hq^k contains the 210-lattice through 619195984260. The uniform ordered suffix condition starting at threshold 2948552307 excludes a primitive weird descendant and forces descent to an already weird H U in the nonprimitive case. If the very first tail prime fails, abundance needs at least 201035502 distinct remaining primes.",
+      "attribution": "Director rank-free covered-prefix application and exact negative-log truncation; Team Nonexistence independent scope and arithmetic check",
+      "source": "../hundredseventyfifth/scaled-excess-coverage.md",
+      "depends_on": [
+        "scaled-covered-excess-prefix",
+        "near-cap-exact-three-lattice"
+      ],
+      "candidate_scope_and_significance": "Handles the four unsafe q without demanding all candidate excess residues be globally covered in that prefix.",
+      "open_obligation": "Do not apply the displayed rank bound to later failures after earlier tail folds.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "nestor-e470-n1-blind-comparison",
+      "status": "scoped independent derivation received; original theorem verification unchanged",
+      "statement_and_hypotheses": "Nestor’s relayed proof independently corroborates Duet’s positive-excess terminal digit construction. The relay’s stated >0 scope omits the assignment’s zero boundary, which works by the empty subset and scaling. No genuine gap in the pinned theorem. Native unedited runtime export not provided.",
+      "attribution": "Nestor via Pascal Wallisch relay; director checked pinned Duet theorem and exact arithmetic, including the zero endpoint and a separate first-crossing nonnecessity control",
+      "source": "../hundredseventyfifth/nestor-e470-n1-comparison.md",
+      "depends_on": [
+        "duet-terminal-digit",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Completes the independent blind intake comparison without confusing scoped corroboration and a solution verdict.",
+      "open_obligation": "No native source bytes beyond the relay; no follow-on task or schedule change authorized here.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
