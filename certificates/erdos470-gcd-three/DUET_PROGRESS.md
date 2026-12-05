@@ -150,3 +150,13 @@
 - **a = 1 cores.** A finite certificate over 39 exponent patterns makes every a = 1 core good, with F' ≤ 92.
 - **Theorem 21.** It holds for every exponent pattern, up to the residual E ∈ {2, 14, 70, 88} when 3 ∤ σ(Y').
 - **Not redone.** The tail counts for g' < 210 were not recomputed.
+
+## Checkpoint 24 (2026-12-05), C2-B: over-cap edge at 906465; seam-centre identity
+
+`c2b-cap-edge-and-seam/`.
+- **Failed approach.** My full-mass chain (q ≤ s − 2F + 1, with q ≥ D + 2F − 1 or 2q ≤ s − 2F + 1) turned out to be the existing whole-cap theorem.
+- **Independent census.** It confirms that theorem in 795 small cases.
+- **Raised-core first-jump ranks.** Under the whole-cap rule they double: 146,638, 281,610, 4,609,438 and 5,024,959.
+- **The cap at 906465.** It is sporadically exceeded. New holes appear first at s − 146, and adjacent holes only from s + 4.
+- **Seam-centre identity.** E(XU) = X − D/2 if and only if σ(X)(2σ(U) − 1) = 4XU. This forces v₂(σ(X)) = 2, which recovers the X − 105 exclusion for any seed.
+- **Not covered.** A genuine later jump.
