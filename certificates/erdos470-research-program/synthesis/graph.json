@@ -1033,6 +1033,38 @@
       "open_obligation": "The remaining classes support local examples; an exact equality or global incompatibility remains open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "mixed-dense-shell-bridge",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "From a first certified proper-divisor coin interval [g,W−g], a disjoint shell at scale Z with at least 4(g+1) bases and least prime at most W−2g+1 supplies all targets from g through 5Z³ via singleton and pair rows. A terminal dense second shell then makes any primitive abundant N with E≥g semiperfect. Inherited gcd ≥g removes the low alternative as well.",
+      "attribution": "Team Nonexistence identified separation of the plain certificates; director derived the mixed rows and relaxed threshold; Team Nonexistence independently checked and built a relaxed-cutoff control.",
+      "source": "../mixed-shell-and-local-lifts/mixed-rows.md",
+      "depends_on": [
+        "reciprocal-mass-shell",
+        "propagated-window-tail"
+      ],
+      "candidate_scope_and_significance": "Repairs genuine fold failures with sufficiently close later dense shells at arbitrary exponents.",
+      "open_obligation": "Prove a shell is close enough in general, find a bridge for farther shells, or control the exact excess separately.",
+      "combine_with": [
+        "last-outlier-exponent"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "arbitrary-three-adic-compatibility",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For singleton-kernel C231 controls, every positive exact 3-adic target valuation, every sufficiently precise congruence modulo powers of 3, and arbitrarily many square bases coexist with coprime index and all square-block output primes splitting. One can also avoid any prescribed finite set of inert odd factors of r+1.",
+      "attribution": "Team Existence supplied all-j CRT construction; literature scout independently audited it and proved finite inert avoidance; director independently replayed both concrete controls.",
+      "source": "../mixed-shell-and-local-lifts/c231-three-adic-audit.md",
+      "depends_on": [
+        "sparse-231-witness",
+        "input-exponent-divisors"
+      ],
+      "candidate_scope_and_significance": "Rules out contradicting the singleton lane using only these local checks at a fixed precision and finitely many inert outputs.",
+      "open_obligation": "Global absence of inert factors of r+1 and actual equality remain unresolved.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
