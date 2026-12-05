@@ -8,6 +8,21 @@ December 5 whole-cap, exact seed and rough-45 tranche. Director personally revie
 
 | Current artifact path | SHA-256 |
 |---|---|
+| hundredthirtysecond/two-terminal-seam.md | 2deca61365fc47ffcf4d97e325c3ef0ff623839559166771ff55ce53457057e9 |
+| hundredthirtysecond/seed107-two-terminal-audit.md | eda0f5f2af60624d8e826470d6472e8a061eaad24b890be4c5879cd714bd4a46 |
+| hundredthirtysecond/seam-replay.py | d6031e24fd65fae21153ac0b7774d20c586b4ea1c29c087d598b86ec1946bdd0 |
+| hundredthirtysecond/seam-replay.out | 596e9707a44cb6900223f0530188618df3681126cae946717fe196aafb664b95 |
+| hundredthirtysecond/k1-forced-output-control.md | 585b02a264d5fbc56c45bc37be3141db9b71475c7e29e732611bb10e4cad39d1 |
+| hundredthirtysecond/k1-forced-output-control.py | 552b5b3d46aa4a0d124531a560ef7b8fc9e77702cdd477a85304a2ee53c4fc36 |
+| hundredthirtysecond/k1-forced-output-control.out | 5080061fb3df0a4063899073a9c482093cb2cca57073393f965e729deb295b28 |
+| hundredthirtysecond/k1-independent.py | 91ca425250d04486e736ac38af376c0f1d4bf75806df817afed9f4b06b8e27c7 |
+| hundredthirtysecond/k1-independent.out | c02ba8c96770ca640c007b09fa463a2e79bb0bef4a993e2fa97c465f3e315b99 |
+| hundredthirtysecond/duet-1629.md | 7b7847fc04569d9df05fa8690b3412e80e2f0d65d0afb736311c836de52f826d |
+| hundredthirtysecond/duet-pivot-readme.md | 1a5a0fd3ab3b43c1700ac46626f14a8ee4478eddeb5377d7d2e56832c26379e8 |
+| hundredthirtysecond/duet-window.py | c67f6a36c0ef9951715a1669fc59343f9d4677bfc9dfddd7f0a36596b22d1721 |
+| hundredthirtysecond/duet-pivot-review.md | d4cdc2f427a832a7ec915c53708d3300ee50a4a57fca749a1478340486b2d2fd |
+| hundredthirtysecond/duet-pivot-independent.py | 1b0145bb2dd76fecdc9f2e5737d5a4b2a2f8c1ba59f15a796a9a6584626a0030 |
+| hundredthirtysecond/duet-pivot-independent.out | 4bcc98e03221b8862ce2c684ad025611372386f329c8f0d940836d0d6b119866 |
 | hundredthirtyfirst/seed-boundary-105-106.md | 54e707b7fbf404d85a096f10097400eb5566d1080ec0aa0b6567eaf7d6eb74bb |
 | hundredthirtyfirst/seed105-boundary-bridge-audit.md | fe50b5730b2cf03eb45dd138607bb86293db1c6131858c4ba3944511412a17d0 |
 | hundredthirtyfirst/boundary-replay.py | 2e386d87a0257f17d087cda7b93f58b9a754a52203c01279b26aa2cf3897646b |
