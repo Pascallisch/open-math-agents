@@ -1,0 +1,4 @@
+small q [43, 127] q127 candidate partners [73, 103, 151] q127 eliminated by r mod8
+r list [73, 103, 127, 151, 157, 163, 211, 241, 271, 277, 283, 313, 331, 337, 367, 373, 397, 421, 457, 463, 487, 523, 541, 547, 571, 577, 607, 613, 631, 661, 673, 691, 733, 751, 757, 787, 823, 877, 883, 907, 967, 991, 997, 1033]
+r bases 44 prefix covers/nodes 88 108 max q bound 47443968/5633
+global q pool 116 endpoint cases/nodes 648 2808 unresolved 0; exact matches 0

@@ -4109,6 +4109,35 @@
       "open_obligation": "Supplier exponent 1 mod4 in the same shape remains; other support profiles not excluded.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e14-square-core-two-odd-closed",
+      "status": "internally independently reproduced exact theorem",
+      "statement_and_hypotheses": "No N=3×5^b7^c89^d97^e×q^a r^t with the four fixed exponents positive even, exactly two distinct fresh odd-exponent blocks, and 11,13 absent has E=14.",
+      "attribution": "Team Existence complementary a=1mod4 calculation; director independent smaller cover and synthesis; Team Nonexistence scope and boundary checks",
+      "source": "../hundredsixtyseventh/e14-complete-two-odd.md",
+      "depends_on": [
+        "e14-two-odd-all-dyadic-suppliers",
+        "e14-lean-exact-whitelist"
+      ],
+      "candidate_scope_and_significance": "Closes this whole exponent profile including any heights and both possible supplier prime orders.",
+      "open_obligation": "Mixed and even exterior exponents, changed core, or further fresh bases remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-r2b-fixed-odd-omissions",
+      "status": "independent external referee proof and replay",
+      "statement_and_hypotheses": "Dot independently checked the odd-count fixed-rank bound, including ties and t=1, and sharpened its event constant to t+(5/2)r(3/2)^r.",
+      "attribution": "Dot, with authenticated branch/account contrast recorded; director exact replay and source/lower-bound check",
+      "source": "../hundredsixtyseventh/dot-r2b-review.md",
+      "depends_on": [
+        "odd-omissions"
+      ],
+      "candidate_scope_and_significance": "Confirms arithmetic height control without assuming distinct omissions or general odd weirdness.",
+      "open_obligation": "Rank is not bounded; remaining primitive branches not covered.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

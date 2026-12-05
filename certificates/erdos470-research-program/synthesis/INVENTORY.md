@@ -929,3 +929,5 @@ Personally checked the nonsquare dyadic and both output-character identities, co
 Personally read Team Existence’s CRT source, its exact factor list and Lucas verifier, and replayed all certificates. Derived the all-height two-prime cover and verified it with a separate rectangle proof, checked by Team Existence independently. Integrated Team Nonexistence’s moving-kernel cycle audit and the local Lean implication and converse.
 
 Personally checked full parity and both supplier orders, all input-output exclusions, generated 410 boxes and wrote an independent integer cross-multiplication checker. Team Nonexistence rederived the residue lists and separately verified coverage.
+
+Personally checked the a=1mod4 complementary proof (low q43/q127 and independent q>=181 endpoint cover) and both exponent classes. Read incoming Dot R2-B pinned artifact and replayed all 718 stages including reduced-denominator controls.

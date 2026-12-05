@@ -1,0 +1,2 @@
+q=43 overshoots at the lowest core. For q=127 relaxed r values [73, 103, 151] all fail q*r=3 mod 8.
+q>=181 all exact branches closed: 44 108 163 715 64
