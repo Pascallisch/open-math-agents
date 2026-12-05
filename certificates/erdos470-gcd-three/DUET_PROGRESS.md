@@ -133,3 +133,11 @@
   - Every abundant unitary extension satisfying the chain is semiperfect. The first prime only needs p₁ ≤ 393396.
   - A first chain failure over a deficient prefix forces at least 49 more distinct primes above the jump, or at least 26,779 if it is the first prime.
 - **Census.** On 75 cores and 16,891 cofactors, the chain never fails to give a center. On chain failures, A_B loses its center 887 times out of 1,743, yet all 41 abundant ones are still represented.
+
+## Checkpoint 22 (2026-12-05), C2-B: deficit-one precursors sorted by cofactor
+
+`c2b-precursor-cofactor/`. This covers the director's first priority, 8633V − 8064σ(V) = 1.
+- **Method.** Write V = m·q^a with q the largest prime. The block q^a is forced by m (for a = 1, d(q + 1) = 8633m + 1), so a σ-sieve over m covers every rank and exponent, with q unbounded.
+- **Result.** No m ≤ 10¹⁰ gives even a consistent forced block. With two singleton top primes, the pair step finds no solution for m ≤ 10⁷. The controls (seed 105, a planted a = 2 case, d = 1) pass.
+- **Not found.** No structural obstruction and no precursor.
+- **Failed approach.** An ω = 6 DFS was infeasible: more than 1.1·10⁸ prefixes on one branch.
