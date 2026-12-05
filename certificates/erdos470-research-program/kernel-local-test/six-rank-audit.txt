@@ -1,0 +1,6 @@
+all 12 small supports [(3, 5), (3, 5, 7), (3, 5, 11), (3, 5, 13), (3, 5, 17), (3, 5, 19), (3, 5, 23), (3, 5, 29), (3, 5, 31), (3, 7, 11), (3, 7, 13), (3, 7, 17)]
+support, five-base prefixes, binary visits, hits (3, 7, 11) 112 7706 0
+support, five-base prefixes, binary visits, hits (3, 7, 13) 21 1204 0
+support, five-base prefixes, binary visits, hits (3, 7, 17) 1 33 0
+positive control 302022 1 378 [((3, 3), (7, 2), (11, 1), (37, 1), (41, 1), (89, 1))]
+positive control 37978206 1 648 [((3, 3), (7, 1), (11, 2), (37, 1), (41, 1), (47, 2))]

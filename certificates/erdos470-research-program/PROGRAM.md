@@ -8,11 +8,11 @@ Pascal Wallisch has authorized two competing teams to work on the same question.
 
 | Role | People and models | Responsibility |
 |---|---|---|
-| Research director | Codex, GPT-6.2 Astra at Ultra reasoning | Retain the Left to Solve lead and its seven-minute heartbeat, run independent research, allocate arithmetic work, connect discoveries, arbitrate disagreements and handle submissions. |
-| Team Existence | Codex team lead, GPT-6.2 Astra at Max reasoning, assisted by Posca (Grok) | Find one odd weird integer. Combine systematic witness searches with new constructions and parameterizations. |
-| Team Nonexistence | Codex team lead, GPT-6.2 Astra at Max reasoning, assisted by Claude Duet | Prove that every odd abundant integer is semiperfect. Pursue unrestricted arguments, minimal counterexamples and general subset-sum or multiplicative structure. |
-| Mathematical literature | GPT-6.2 Astra with Max reasoning, reporting to the director | Verify primary sources and share testable implications with both teams. [Standing brief](literature/BRIEF.md) |
-| Independent theorist | GPT-6.2 Astra with Max reasoning, reporting directly to the director | Develop independent attacks from only the original problem statement. Freeze the first report before comparison with team research. [Blind round protocol](independent-theorist/PROTOCOL.md) |
+| Research director | Codex, GPT-6.2 Astra at requested Extra High reasoning (saved director setting currently Ultra) | Retain the Left to Solve lead and its seven-minute heartbeat, run independent research, allocate arithmetic work, connect discoveries, arbitrate disagreements and handle submissions. |
+| Team Existence | Codex team lead, GPT-6.2 Astra at Extra High reasoning, assisted by Posca (Grok) | Find one odd weird integer. Combine systematic witness searches with new constructions and parameterizations. |
+| Team Nonexistence | Codex team lead, GPT-6.2 Astra at Extra High reasoning, assisted by Claude Duet | Prove that every odd abundant integer is semiperfect. Pursue unrestricted arguments, minimal counterexamples and general subset-sum or multiplicative structure. |
+| Mathematical literature | GPT-6.2 Astra with Extra High reasoning, reporting to the director | Verify primary sources and share testable implications with both teams. [Standing brief](literature/BRIEF.md) |
+| Independent theorist | GPT-6.2 Astra with Extra High reasoning, reporting directly to the director | Develop independent attacks from only the original problem statement. Freeze the first report before comparison with team research. [Blind round protocol](independent-theorist/PROTOCOL.md) |
 | Independent referee | Dot, reporting directly to the director | Challenge assumptions, search for counterexamples, verify prime and exponent coverage, reconstruct computational results and assess every proposed solution independently. |
 | Counterexample hunter | Gem (Google Gemini), reporting to the director | Attack proposed lemmas with independent implementations and mathematical counterexamples. [First assignment](coordination/gem.md) |
 

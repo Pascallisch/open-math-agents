@@ -3,24 +3,26 @@
     "role": "director",
     "model": "gpt-6.2-astra",
     "reasoning_effort": "ultra",
-    "lead_lease": "same existing exact lease"
+    "lead_lease": "same existing exact lease",
+    "requested_reasoning_effort": "xhigh",
+    "settings_evidence": "Original scheduled director reads Ultra. Live turn provides no in-place effort control. Extra High is requested for future director runs."
   },
   "leads": [
     {
-      "task": "/root/team_existence_max",
+      "task": "/root/team_existence_xhigh",
       "model": "gpt-6.2-astra",
-      "reasoning_effort": "max",
+      "reasoning_effort": "xhigh",
       "collaborator": "Posca",
       "ledger": "existence/LEDGER.md",
-      "previous_session": "/root/team_existence"
+      "previous_session": "/root/team_existence_max"
     },
     {
-      "task": "/root/team_nonexistence_max",
+      "task": "/root/team_nonexistence_xhigh",
       "model": "gpt-6.2-astra",
-      "reasoning_effort": "max",
+      "reasoning_effort": "xhigh",
       "collaborator": "Claude Duet",
       "ledger": "nonexistence/LEDGER.md",
-      "previous_session": "/root/team_nonexistence"
+      "previous_session": "/root/team_nonexistence_max"
     }
   ],
   "referee": {
@@ -37,21 +39,21 @@
   "active": true,
   "team_size": 9,
   "literature_scout": {
-    "task": "/root/literature_scout_max",
+    "task": "/root/literature_scout_xhigh",
     "model": "gpt-6.2-astra",
-    "reasoning_effort": "max",
+    "reasoning_effort": "xhigh",
     "reports_to": "director",
     "can_spawn": false,
     "brief": "literature/BRIEF.md",
     "ledger": "literature/LEDGER.md",
     "acknowledged": true,
-    "previous_session": "/root/literature_scout"
+    "previous_session": "/root/literature_scout_max"
   },
   "independent_theorist": {
     "task": "fresh round-specific path per protocol",
     "reports_to": "director",
     "model": "gpt-6.2-astra",
-    "reasoning_effort": "max",
+    "reasoning_effort": "xhigh",
     "fork_turns": "none",
     "can_spawn": false,
     "maximum_active_sessions": 1,
@@ -59,7 +61,7 @@
     "protocol": "independent-theorist/PROTOCOL.md",
     "state": "independent-theorist/rounds.json"
   },
-  "settings_revision": "2026-12-04 17:47 UTC; Pascal retained Ultra for the director and selected Max for the four Astra specialists.",
+  "settings_revision": "2026-12-05T02:48:30.177753+00:00. Pascal temporarily selected Extra High for all controllable roles, until his next instruction.",
   "external_counterexample_hunter": {
     "name": "Gem",
     "provider": "Google Gemini",
