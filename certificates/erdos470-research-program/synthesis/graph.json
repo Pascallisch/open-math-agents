@@ -2083,6 +2083,37 @@
       "open_obligation": "Handle both-repeated powers or smaller repetition with a much larger singleton.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "certified-two-prime-power-closure",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "In the certified G=3 lattice branch with m=M/3≥9, even σ(M), ordinary proper-sum holes at least three apart, and the stated center residual when d=2, any abundant extension by two distinct fresh odd prime powers is semiperfect for arbitrary exponents.",
+      "attribution": "Director proof and 12 actual reconstructed certificates; Team Nonexistence independently audited the full interval, corner bounds and mixed-cap correction.",
+      "source": "../hundredtwentyseventh/two-base-closure.md",
+      "depends_on": [
+        "certified-3-lattice-two-singleton-closure",
+        "lattice-larger-prime-repeat-closed"
+      ],
+      "candidate_scope_and_significance": "Closes the certified first failure with two fresh bases at all exponents. Offset overlap of two hole residues and nonreused scaled divisor rows cover the abundant corners.",
+      "open_obligation": "Broaden ordinary-center hypotheses and analyze first failures with more bases remaining.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "lattice-three-base-d6-excluded",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Let M be deficient, odd and complete on its G-lattice, with least prime 3, m=M/G≥9 and even σ(M). If the first soft fold fails with exactly three fresh bases remaining and an abundant completion is possible, then d=(2M−σ(M))/G is either 2 or 4.",
+      "attribution": "Director and Team Nonexistence each checked the saturation inequalities, symbolic certificates in the unique large-m branch and all 19 small-m minimal corners by two exact enumerations.",
+      "source": "../hundredtwentyseventh/three-base-d6.md",
+      "depends_on": [
+        "excess-lattice-completeness-fold"
+      ],
+      "candidate_scope_and_significance": "Eliminates the entire normalized-deficit-six slice at arbitrary exponents, and all larger deficits for three bases. Does not require G=3.",
+      "open_obligation": "Close normalized deficits two and four and seek a first-failure repair independent of the number of remaining bases.",
+      "combine_with": [
+        "certified-two-prime-power-closure"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

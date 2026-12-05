@@ -4,6 +4,21 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+December 5 arbitrary-power and three-base tranche. The director reviewed the original corner arguments and both team audits, reproduced twelve explicit divisor certificates and ran the exact 19-corner census. Team Nonexistence matched the census using a different all-exponent infinity-box partition. The side-by-side proofs distinguish realized controls from formal index relaxations.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredtwentyseventh/two-base-closure.md | 4bc5e4e990c1019af710eeb8f4b3d5d81305766b6a300a459afb08ede89bab1c |
+| hundredtwentyseventh/replay.py | 09330511cde1776d0bb2e76b7fa479e55b1360a66bb02ac705bd6eb01db801bd |
+| hundredtwentyseventh/replay.out | bf59ab643585bf39c9b81747667fdd6cfa118d8b09a2f8303c20fcb93f56209a |
+| hundredtwentyseventh/three-base-d6.md | 4a2d5c4d963355e2a34f84b98d887d734eeac67c2b856df3e6bc390df7d016bc |
+| hundredtwentyseventh/three-base-replay.py | 68ad9cecd9c28fda521300667107474494ffda824d2ab4252550bee7efafe91e |
+| hundredtwentyseventh/three-base-replay.out | 844b94644099a79a77badbea34a9d6ca5c1f24fba517ff6471e880669bbc4011 |
+| hundredtwentyseventh/lattice-both-repeat-corners-audit.md | 33b12fc0e3fd444253a4b0112208f27e213e59aa91817bc49d46c971b38a4af2 |
+| hundredtwentyseventh/lattice-complete-prime-fold-audit.md | 6ba6bf90cf08496d64ce7cf50a56922c2208534db89a34d3b22c28abd7fa62ba |
+| hundredtwentyseventh/check-lattice-d6-three-independent.py | aabf017bd3178775f4ec1ccf5a77ea03506fab4ecb91f9ffc466a3d1beefcafb |
+| hundredtwentyseventh/check-lattice-d6-three-independent.out | d35427d8f4470b9213bf4dd83fc8620584a27b993983323b31f7ad88293d8fce |
+
 December 5 high- and low-seam tranche. Director and Team Nonexistence checked the endpoint algebra, independent row repair, exact target identities and ordinary-center propagation. Director replayed actual and formal controls; the latter are not realized precursors.
 
 | Current artifact path | SHA-256 |
