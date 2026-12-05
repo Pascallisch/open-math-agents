@@ -1,0 +1,1 @@
+{'cores': 75, 'cases': 16891, 'chain': 15148, 'chain_center_fail': 0, 'abund_chain': 7121, 'abund_chain_fail': 0, 'nochain': 1743, 'nochain_center_lost': 887, 'nochain_abund': 41, 'nochain_E_in_AB': 41, 'nochain_E_rep': 41}

@@ -1,0 +1,8 @@
+core: S s D = 1693440 786975 119490  gcd(2Y,S)=210  H= [2, 14, 17, 70, 73, 85, 88, 91]  F= 92  L= 786792
+chain bound for the first prime: p1 <= 393396
+B=17: P(N)=Y*P(B)+A_B exact; A_B center full; E=-337890 (deficient)
+B=19: P(N)=Y*P(B)+A_B exact; A_B center full; E=-576870 (deficient)
+B=289: P(N)=Y*P(B)+A_B exact; A_B center full; E=-4050690 (deficient)
+B=323: P(N)=Y*P(B)+A_B exact; A_B center full; E=24062010 in A_B
+j>=1: abundance after a chain failure needs r>=49 more primes; limit 105 s/S = 48.795572916666664
+j=0: needs r > 26778.907375021405 -> r >= 26779

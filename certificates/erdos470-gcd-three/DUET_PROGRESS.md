@@ -122,3 +122,14 @@
 `c2b-pivot-criterion/`.
 - **Theorem R.** For a deficient separated-hole core, n = p + s − h is a center hole of P(Mp) if, for some low hole h, 2p > s − h and either 0 < p − h < M − s or p − h − (M − s) is a low hole.
 - **Exactness.** On all 40 cores below 3000 (6,477 primes, a = 1), the condition holds exactly when the center fails. It explains 105·37 and 765·227…251, and why 735 never fails. 906465 can never satisfy it.
+
+## Checkpoint 21 (2026-12-05), C2-B: proper rows and the large adjacent jump on 906465
+
+`c2b-proper-rows/`. This answers the director's named continuation.
+- **Lemma 1 (exact).** For coprime Y and B, P(YB) = Y·P(B) + Σ_{e|B} e·P(Y). The second term, A_B, uses proper Y rows only.
+- **Lemma 2.** E = sσ(B) − Y·D_B. For deficient B, E itself lies in the range of A_B, so the full Y coin is never needed.
+- **Lemma 3 (chain).** If P(Y) has no two adjacent holes and center [F, s − F], then 2p_{j+1} ≤ sσ(B_j) − 2F + 1 for every prime (any exponents) keeps A_B center-full. There is no ratio test against t = S/D.
+- **906465.**
+  - Every abundant unitary extension satisfying the chain is semiperfect. The first prime only needs p₁ ≤ 393396.
+  - A first chain failure over a deficient prefix forces at least 49 more distinct primes above the jump, or at least 26,779 if it is the first prime.
+- **Census.** On 75 cores and 16,891 cofactors, the chain never fails to give a center. On chain failures, A_B loses its center 887 times out of 1,743, yet all 41 abundant ones are still represented.
