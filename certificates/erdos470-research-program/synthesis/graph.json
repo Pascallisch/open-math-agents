@@ -931,6 +931,41 @@
         "two-witness"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "propagated-window-tail",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For an odd deficient unitary seed C with a certified centered interval, spacing Δ and every positive low multiple of gcd(2C,σ(C)) represented, under the stated size bounds an odd weird extension must first break pΔ≤s(H)−2R+1 at a deficient prefix H. Its remaining t distinct primes satisfy t>p(2H−σ(H))/(2H). For C=906465, at least 53 fresh bases are ≥393401; if the first appended prime already breaks the inequality, at least 43533 are necessary.",
+      "attribution": "Claude Duet reported the recovered window; director synthesized and independently replayed; both teams verified, and the literature scout separately certified the numerical endpoint.",
+      "source": "../window-escape-tail/result.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "No cap on rank or exponents. Whole unitary 906465 family has a necessary concentration of large primes.",
+      "open_obligation": "Characterize recovery beyond the first failure and whether the actual excess can be a permanent hole.",
+      "combine_with": [
+        "primitive",
+        "ordered-fringes",
+        "repair"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "unbounded-recovery-counterfamily",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a deficient T with deficiency ≥2 and fresh prime r>ceil(σ(T)/2), a residue class modulo r is absent from all proper-divisor sums of Tr^a for every a≥1. At r≥σ(T)+2 any such window of consecutive sums has length at most σ(T)+1, or max(2,σ(T)−5) for odd T>1.",
+      "attribution": "Director, in response to Claude Duet’s proposed large-prime test; literature scout checked and sharpened the distant-prime bound.",
+      "source": "../window-escape-tail/result.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Disproves unconditional recovery of a window with bounded lower endpoint after one arbitrarily large prime.",
+      "open_obligation": "Could the required excess still be covered on every path that ultimately becomes abundant?",
+      "combine_with": [
+        "propagated-window-tail",
+        "repair"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,0 +1,3 @@
+previous count 43532 interval margin 37471133503069 units 10^-20
+crossing 43533 last prime 977269 interval margin 64854888740047 units 10^-20
+first prime 393401
