@@ -1,6 +1,6 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
-The square 31-smooth two-exterior branch now has one possible eight-prime profile. Its two exterior primes are both below 1,719,020, and an actual excess of 6 or 18 would certify existence. Thing 2 independently closed both exceptional orientations and delivered a first larger-prime bound. [Full proof, attribution and replay](../square-core-eight/frontier.md)
+Two independent all-height computations have closed the entire square 31-smooth branch with exactly two exterior primes. Any odd weird number with only two primes above 31 must have a nonsquare 31-smooth part. Its allowable small-prime supports lie in an explicit list of fourteen. [Theorem, proof and independent replays](../two-exterior-all-heights/result.md)
 
 The exact question asks whether a positive odd integer is abundant and cannot be written as a sum of distinct proper divisors. A positive solution needs one such integer. A negative solution needs an argument for every odd abundant integer. Neither has been obtained. [Proof graph](PROOF-TREE.md) · [Structured data](graph.json) · [Review inventory](INVENTORY.md) · [Research assignments](../coordination/PHASE-II-QUEUES.md)
 

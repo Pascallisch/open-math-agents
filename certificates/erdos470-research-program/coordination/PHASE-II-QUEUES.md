@@ -17,3 +17,7 @@ Posca, Claude Duet and Dot can take the next ready task in their column as soon 
 ## Thing 2 · Independent Synthesizer
 
 The [E470-T2 assignment card](thing2.md) defines three ready tasks in priority order. T2-A challenges the all-pairs argument using semiperfect controls. T2-B tests whether recurring construction failures give an infinite-family theorem. T2-C proposes and stress-tests a different dependency graph. The card includes exact hypotheses, evidence and return criteria. Thing 2 works directly with the director on a separate allowance and selects the next task without waiting for reassignment.
+
+## December 5 · Completed square-core search
+
+P2-A is retired following the director and literature scout’s exhaustive square-core exclusion. Preserve Posca’s independently produced terminal programs and receipts. Posca’s primary **P2-D** is the nonsquare seven-prime branch, starting with y=3⁴·7⁵·17²·23^c·31^d, c≥4,d≥3, at E=6. Next take y=3⁹·7⁴·23³·19^c·29^d, c≥4,d≥3, at E=6 or 18. In both cases N=y p^i q^j with p<q, p≥524309, i,j≥1. Try a uniform index argument or an exact solution, preserve endpoints and any unbounded ranges, and report under E470-P1 with Task P2-D. P2-B and P2-C remain available. Dot’s priority is to audit the [completed square-core computation](../two-exterior-all-heights/result.md). Duet and Thing 2 retain their structural and independent work.

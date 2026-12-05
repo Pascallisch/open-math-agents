@@ -290,9 +290,44 @@
         "smooth"
       ],
       "candidate_scope_and_significance": "Reduces an unrestricted-exponent square branch to one eight-prime form.",
-      "open_obligation": "Settle the exact excess equations.",
+      "open_obligation": "Both equations were excluded in the completed all-heights replay.",
       "combine_with": [
-        "square-envelope"
+        "square-envelope",
+        "two-square-closed"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-square-closed",
+      "status": "independently reproduced computation",
+      "statement_and_hypotheses": "Any odd weird N whose complete 31-smooth part is square has at least three distinct primes greater than 31, at all heights.",
+      "attribution": "Director and independent literature scout; Team Nonexistence, Posca and Thing 2 supplied prior reductions and controls",
+      "source": "../two-exterior-all-heights/result.md",
+      "depends_on": [
+        "square-eight",
+        "smooth"
+      ],
+      "candidate_scope_and_significance": "Discharges the full square-core two-exterior branch.",
+      "open_obligation": "Nonsquare cores and three-or-more exteriors remain open.",
+      "combine_with": [
+        "two-palette"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-palette",
+      "status": "independently reproduced computation",
+      "statement_and_hypotheses": "With exactly two prime bases above 31, the smooth part of an odd weird N has one of 14 possible prime supports. At total rank six there are two explicit core forms at E=6 or 18.",
+      "attribution": "Director and independent Team Nonexistence",
+      "source": "../two-exterior-all-heights/result.md",
+      "depends_on": [
+        "two",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Separates 10,4,4 admissible support sets at E=6,10,18.",
+      "open_obligation": "The support and index restrictions do not imply the exact abundance equation.",
+      "combine_with": [
+        "two-square-closed"
       ],
       "target": "Erdos470.erdos_470.parts.i"
     },
