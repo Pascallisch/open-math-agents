@@ -1,0 +1,3 @@
+q: 103 quartic target: 194833 power: 1
+q: 757 quartic target: 2324528 power: 3500200
+control H: 3300111857641 sigma factors: {2: 1, 11: 1, 379: 1, 3500201: 1, 48037081: 1, 6114099671: 1} exact residual: -12232993555911452239984918668

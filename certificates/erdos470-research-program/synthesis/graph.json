@@ -2709,6 +2709,50 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "internal-divisor-ratio-bridge",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a certified recovered prefix Y, let t=S/D. After a checked two-row start, internal divisors of the fresh cofactor can be t-dense even when p1>t. An initial split-threshold degree grid gives internal density via the largest preceding row. Any later largest prime q≤t Bprev/p1², at arbitrary exponent, preserves it. Actual sorted divisor scales then fold and the exact excess/deficit determines the top row.",
+      "attribution": "Director derived largest-parent thresholds, multiplicative internal density, and exact distant control. Team Nonexistence independently checked endpoint, cap, same-degree width, skipped initial rows and a separate exact control.",
+      "source": "../hundredthirtyseventh/internal-divisor-ratio-bridge.md",
+      "depends_on": [
+        "adjacent-ratio-terminal-grid",
+        "proportional-recovered-cluster"
+      ],
+      "candidate_scope_and_significance": "Permits actual adjacent prime jumps above S/D at unrestricted rank using a product budget, not a comparable-pair bound across the jump.",
+      "open_obligation": "Handle a prime beyond the accumulated product budget or lack of a suitable initial recovered center.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-super-threshold-prime-jump",
+      "status": "arithmetically checked computation",
+      "statement_and_hypotheses": "Actual certified Y=29169504045 followed by four named singleton primes is deficient after any triple, abundant after all four; the last jump exceeds 5/4 times S/D yet the cofactor is internally dense and a 30-coin proper subset sums to final excess.",
+      "attribution": "Director selected an exact near-deficient triple, constructed and checked the 30-coin certificate, and verified exact scales and primes.",
+      "source": "../hundredthirtyseventh/large-jump-control.py",
+      "depends_on": [
+        "internal-divisor-ratio-bridge",
+        "actual-four-terminal-positive-control"
+      ],
+      "candidate_scope_and_significance": "The previously prohibited adjacent jump is real on a deficient-prefix chain.",
+      "open_obligation": "Semiperfect positive control, not an odd weird witness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rough45-singleton-higher-output-powers",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For E42 singleton q and H=43²Z^b, 43∤Z, the exact mandatory prime output 3500201 forces −7/(15q·43⁴) to be a (2b)-th power modulo that output prime. For b=2 this excludes q=757 at arbitrary remaining rank even though it meets the stated local quadratic filters.",
+      "attribution": "Team Existence derived the higher-power moving-family condition and quadratic-passing controls. Director independently checked Euler powers, scope and the exact failed equation.",
+      "source": "../hundredthirtyseventh/e42-quartic-moving.md",
+      "depends_on": [
+        "rough45-singleton-obligatory-output"
+      ],
+      "candidate_scope_and_significance": "A useful prefilter strictly stronger than the quadratic character screen on the specified subsequence.",
+      "open_obligation": "It is implied by the full integer equality and gives no general exclusion or witness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "deficit-twelve-three-base-seed-exclusion",
       "status": "internally independently checked theorem",
       "statement_and_hypotheses": "M=45 is the only odd core divisible by 3 and having at most two distinct prime factors with deficiency 12. Its G=3 lattice is complete. No core of shape 3^a5^b p^e with all exponents positive and fresh p≥7 has deficiency 12.",

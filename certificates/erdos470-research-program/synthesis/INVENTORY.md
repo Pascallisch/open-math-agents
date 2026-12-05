@@ -8,6 +8,15 @@ December 5 whole-cap, exact seed and rough-45 tranche. Director personally revie
 
 | Current artifact path | SHA-256 |
 |---|---|
+| hundredthirtyseventh/internal-divisor-ratio-bridge.md | 27ad962987f2cae96cea2f0621aa9f8e9f46c0e78e5b53c2ce7bc11394e2ae8f |
+| hundredthirtyseventh/two-stage-row-threshold-audit.md | d21e4cd22f635e5961661a98b17c0cae8013a15622191381bef0e33aa94b8489 |
+| hundredthirtyseventh/large-jump-control.py | 39092452dfbf16e045f2fcb9da7c78d5d0c97ef0c05f69eefff09da8ea1b6ff0 |
+| hundredthirtyseventh/large-jump-control.out | 789283c5c7d4e588911c70055c0f3f16d00237aaf9798731af1910570497b6b8 |
+| hundredthirtyseventh/e42-quartic-moving.md | 86e951e3df5cd3177b756cc9517916488e84e592a202562da031b9c74341f82c |
+| hundredthirtyseventh/e42-quartic-moving.py | b2f791432f9860e8dee2b47f755b40672933dddb85fa78bdce30394e5d1fd110 |
+| hundredthirtyseventh/e42-quartic-moving.out | 91b9b521f20a2a9ed0fc8b08f7e747dfa99d885757499355beea05b3a082ca76 |
+| hundredthirtyseventh/e42-independent-power-check.py | 40bd34e5c80bd731625b356108c3c0671a642187c0875a1a9c205cd5d165a8c9 |
+| hundredthirtyseventh/e42-independent-power-check.out | 38b1ae52239336bc5eb200a8a378eabff4ffb0ca984bcf25f232c58fe9bf785d |
 | hundredthirtysixth/duet19-review.md | 41dc36a6def3847694d7353ae23b5874271cb5bf4bca25c26a0a7e22631ce5d4 |
 | hundredthirtysixth/duet-next-README.md | 78543ab5236c3cdb7f9ec1278ac5a5df01f63c1b726ab67cc5e1f4e81db379c6 |
 | hundredthirtysixth/duet19-independent.py | 3be2ac79128dda4f06b96a30c494bed675faa0e77083cd0487a1d576d12bcc1b |
