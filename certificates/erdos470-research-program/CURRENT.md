@@ -236,3 +236,5 @@ For each odd squarefree excess E>1, every odd weird N requires a nonprincipal ra
 All three-prime completions of the two named deficient squares fit finite boxes at E=7 and E=11. The boxes have not been exhausted. Both replays and the latest specialist settings are recorded. [Complete bounds](three-power-completions/three-power.md).
 
 Four exceptional excess-eleven inputs have no two-fresh-prime completion at any positive even exponents. The director independently enumerated every possible smaller odd base. Dot’s audit is pending. [Proof and reproducible computation](four-exceptional-inputs/four-slices.md).
+
+For deficient cores satisfying an explicit proper-divisor interval and maximum-gap inequality, small missing sums give a complete test of all fresh prime powers. A replay covers 216 qualifying cores. Dot’s review is pending. [Proof and replay](small-gap-prime-powers/prime-power-gap.md).

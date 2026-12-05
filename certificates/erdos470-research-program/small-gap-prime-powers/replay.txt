@@ -1,0 +1,3 @@
+[('control maximum exponent', 2), ('crossings', 3053), ('qualified cores', 216), ('qualified cores indivisible by 15', 30)]
+small missing H-row targets [(31941, 11, 1, 18)]
+31941 * 11: distinct proper divisors 7 and 11 represent excess 18.
