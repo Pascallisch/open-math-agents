@@ -1,0 +1,4 @@
+ambient bases 4 residual ((3, 2), (7, 2), (11, 2), (13, 2)) cores [1, 9018009]
+ambient bases 7 residual ((3, 2), (7, 2), (11, 2), (13, 2)) cores [1, 9018009]
+ambient bases 4 residual ((3, 2), (7, 4), (97, 2)) cores [1]
+ambient bases 2 residual () cores [1]

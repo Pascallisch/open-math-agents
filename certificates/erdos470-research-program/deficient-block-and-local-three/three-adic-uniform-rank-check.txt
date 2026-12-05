@@ -1,0 +1,7 @@
+s digit k precision p1 1 1 8 9 3523
+s digit k precision p1 1 2 8 9 4696
+s digit k precision p1 2 1 56 11 115111
+s digit k precision p1 2 2 56 11 156619
+s digit k precision p1 3 1 488 13 387370
+s digit k precision p1 3 2 488 13 373384
+uniform-rank obstruction and first lift confirmed

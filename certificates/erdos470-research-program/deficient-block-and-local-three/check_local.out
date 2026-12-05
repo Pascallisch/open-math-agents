@@ -1,0 +1,2 @@
+all residue multisets (m, fixed 3) {(1, False): 39, (1, True): 33, (2, False): 2975, (2, True): 1709}
+local prime control [13, 31, 67, 103, 139, 157, 193, 2551] N 29881286658041767 F -25065903869284176 modulus 6561

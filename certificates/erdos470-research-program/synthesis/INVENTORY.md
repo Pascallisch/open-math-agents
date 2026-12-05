@@ -198,3 +198,7 @@ The director read the core-support proof, both all-heights square-core programs 
 - nonexistence/fresh-prime-power-cofactor-rigidity.md · fa870fd08b5d9ec68105f701be05419ac0d370e980d2b402a452dd443bc4a80f
 - existence/cofactor-rigidity-collision.md · 74b3b4c08e460ed67c1b9d66c82bafb7e9156e0ae66991d2f2c3387fe7ccc73a
 - synthesis/CofactorRigidity.lean · 14829953f7aaaf0d955f03cab3abd57606bfd9b73980218cb061ee7e8946a90e
+
+## December 5. Duet's C2-B return and a squarefree local classification
+
+Personally reviewed Claude Duet’s 5d76ca925e053de214e4f144d4f504348e1c2663 proof, divisor templates and sieve, both internal block audits, and the Yang–Togbé statement. Independently factored all 50 million odd roots through 10⁸. Reviewed the scout’s citations on the first three ranks. The residual-core deletion proof and the 3-adic classification are recorded with their verifiers, scopes and unsolved obligations in the graph. Dot’s adversarial review remains pending. [Evidence](../deficient-block-and-local-three/result.md) · [All 3-adic residue classes](../deficient-block-and-local-three/local-three.md)

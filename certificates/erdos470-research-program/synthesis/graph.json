@@ -879,6 +879,39 @@
         "fixed-cofactor-rigidity"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficient-block-pruning",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For odd deficient-perfect y>1 and each full prime block qᵇ, (3q+1)qᵇ≤2y. Iterative deletion of violating even-exponent blocks from an ambient candidate preserves every deficient-perfect unitary divisor. At residual rank ≤4 or residual product ≤10¹⁶, only 1 and potentially 3003² remain.",
+      "attribution": "Claude Duet for the initial terminal inequality and original census; director for the general bound, deletion test and separate segmented census; checks by both teams; published low-rank classifications audited by the literature scout",
+      "source": "../deficient-block-and-local-three/result.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Constrains both deficient-perfect exceptions to ordered-pair reduction. Small terminal products cannot yield a nontrivial deficient-perfect unitary core at excess two.",
+      "open_obligation": "Larger residual cores and the common ordered-pair case survive.",
+      "combine_with": [
+        "half",
+        "inverse",
+        "two-witness"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "squarefree-three-adic-completion",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For squarefree odd inputs at excess two, every prescribed prime residue box modulo 3ᵐ admits an exact decision on lifting the product equation to all powers of three, at any k≥3. Same nonzero next digits above 1 mod 3ˢ require k≡2+2·3^(2s−1) mod 2·3^(2s).",
+      "attribution": "Director; Team Nonexistence independently audited all cases; literature scout independently proved uniform-digit sharpness",
+      "source": "../deficient-block-and-local-three/local-three.md",
+      "depends_on": [
+        "two-witness"
+      ],
+      "candidate_scope_and_significance": "Excludes incompatible classes and retires higher-power local searches on surviving boxes. Distinct actual primes realize each finite precision.",
+      "open_obligation": "Need a global integral equality or an obstruction involving other prime factors.",
+      "combine_with": [
+        "fixed-cofactor-rigidity",
+        "mod-controls"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,0 +1,10 @@
+# Three-adic completion for squarefree input classes
+
+Let k≥3 and F(x)=∏(x_i+1)−2∏x_i−2. For unit classes c_i mod 3^m, the director's finite-class criterion for lifts to arbitrarily high 3-adic precision is correct:
+
+* If at least one c_i≡−1 mod3, completion holds exactly when F(c)≡0 mod3^m. At any mod-3 zero a partial derivative is a unit: if at least two entries are −1, choose any such index; if exactly one is −1, choose another index. Multilinearity then corrects a coordinate at every depth.
+* If all c_i≡1 mod3 and s=min_i ν₃(c_i−1)<m, completion holds exactly when F(c)≡0 mod3^(m+s). This congruence is independent of representatives mod3^m: all partial derivatives have valuation at least s and higher Taylor terms are divisible by 3^(2m). The condition forces 3^(2s)|2^k−4 and k≡2 mod3. Write a_i=(c_i−1)/3^s mod3. The scaled partials modulo 3 are −Σ_{j≠i}a_j; they cannot all vanish because k−1≡1 mod3 and some a_i is nonzero. One derivative therefore has exact valuation s, and correcting that coordinate suffices at all depths.
+* If all c_i≡1 mod3^m, completion holds exactly when 3^(2m)|2^k−4. Necessity follows from expansion at (1,…,1). For sufficiency, take x₁=1+3^m, x₂=1+t3^m and all others 1. After division by 3^(2m), the coefficient of t is a 3-adic unit; choose t to solve at any desired depth.
+* If one fixed input is the prime 3, mod3 solvability forces all remaining inputs to be +1 mod3. Each derivative in a nonfixed variable is then a unit, so completion is exactly F(c)≡0 mod3^m.
+
+The extra m+s precision is genuinely needed: for k=8, m=2 and c=(1,1,1,1,1,1,1,4), one has s=1 and F(c)=630≡0 mod9 but F(c)≢0 mod27, so there is no lift keeping these classes. Dirichlet's theorem realizes any finite compatible unit classes by distinct rational primes, chosen arbitrarily large and odd. Such realizations are congruence controls at each finite level, not an exact integer solution of F=0. The director supplied the criterion; this file records the independent proof check.
