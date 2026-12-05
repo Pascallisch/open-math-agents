@@ -2591,6 +2591,51 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "general-split-three-four-terminal",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "At a recovered split prefix from a certified odd seed with G≥5, any abundant completion by three or four distinct fresh prime powers is semiperfect, without matching starting deficiency or bounding prior grouped rank, exponents, terminal ratios or sizes. The open precursor conditions remain essential.",
+      "attribution": "Director developed unmatched and matched cluster analysis and the G=5/7 reserved-Q start. Team Nonexistence independently audited bounds and distinguished exact scope from the older maximal-band corollary.",
+      "source": "../hundredthirtyfifth/four-terminal-closure.md",
+      "depends_on": [
+        "general-split-matched-three-terminal",
+        "general-two-terminal-seam"
+      ],
+      "candidate_scope_and_significance": "Recovered split prefixes now handle both matched and unmatched deficiency and up to four arbitrary terminal blocks.",
+      "open_obligation": "Force recovery for general prefixes, particularly unbounded separated tails or unsplit states.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-four-terminal-positive-control",
+      "status": "arithmetically checked computation",
+      "statement_and_hypotheses": "A certified split prefix Y=29169504045 gives a genuine lopsided four-singleton example where all triple products are deficient, final excess is positive, and an exact 28-coin proper-divisor sum attains it.",
+      "attribution": "Director selected the exact near-deficient triple and generated and checked the explicit certificate.",
+      "source": "../hundredthirtyfifth/actual-four-control.py",
+      "depends_on": [
+        "general-split-three-four-terminal",
+        "actual-matched-lopsided-controls"
+      ],
+      "candidate_scope_and_significance": "Shows a genuinely four-terminal regime, not just a degenerate earlier abundant prefix.",
+      "open_obligation": "This is a positive semiperfect control, not a witness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rough45-singleton-fixed-square-prefix",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "With one marked singleton q at excess 42, fixing square prefix H0² and adjoining H=H0 p^b allows only finitely many candidate fresh p and b, with explicit exact bounds. For b=1 a resultant gives a finite divisor inverse. A genuine near-threshold rough cofactor fails its exact q inverse.",
+      "attribution": "Team Existence proved the fixed singleton-square resultant, modular constraint and actual control. Director extended to arbitrary final p powers; Team Existence independently audited the sharp exceptional case.",
+      "source": "../hundredthirtyfifth/e42-singleton-prefix.md",
+      "depends_on": [
+        "rough45-k1-fixed-cofactor-inversion",
+        "rough45-k1-repeated-deficiency-inverse"
+      ],
+      "candidate_scope_and_significance": "Both exact one-odd-block lanes now admit non-height-capped fixed-prefix inversions.",
+      "open_obligation": "The varying square prefix is unbounded; fixed-prefix factorization and height bounds may be impractical.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "deficit-twelve-three-base-seed-exclusion",
       "status": "internally independently checked theorem",
       "statement_and_hypotheses": "M=45 is the only odd core divisible by 3 and having at most two distinct prime factors with deficiency 12. Its G=3 lattice is complete. No core of shape 3^a5^b p^e with all exponents positive and fresh p≥7 has deficiency 12.",

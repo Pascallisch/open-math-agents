@@ -8,6 +8,13 @@ December 5 whole-cap, exact seed and rough-45 tranche. Director personally revie
 
 | Current artifact path | SHA-256 |
 |---|---|
+| hundredthirtyfifth/four-terminal-closure.md | 717ea3a8a49313d6ab05f08e5cc8722a1005fed5cea36c2bab7ed6636511d973 |
+| hundredthirtyfifth/split-matched-three-tail-audit.md | 78fb464f23a7ee8267eb70eebf399a7222cd3064faca404acf11ab96cb5f0c8a |
+| hundredthirtyfifth/actual-four-control.py | 691fa298cd9a08063daf080cb935ad57adbed7602c57721d85c3a4c5cd97d8b7 |
+| hundredthirtyfifth/actual-four-control.out | b2493208918744df46384bec993a9b52f97313cb6a568a6ac50da8e9026227e6 |
+| hundredthirtyfifth/e42-singleton-prefix.md | a621019c6cfffbf6fff70c5962b065c458812af095b2d26e140c9248cbce0cbd |
+| hundredthirtyfifth/e42-singleton-prefix.py | 4528734ba124936e83277ecf3a48913b46a549c561eaedb7692bedcdd5c41678 |
+| hundredthirtyfifth/e42-singleton-prefix.out | 32b1456e597977930b884c55f5edc28f25b3cac9bf63341f2177fea0cd6eee88 |
 | hundredthirtyfourth/three-terminal-closure.md | 5deefc09f20a4f107ce8710c96ebd0b0e7c8aeeb6dff4f938e9c834d0ef8b115 |
 | hundredthirtyfourth/split-matched-three-tail-audit.md | 9bed630fae3a5fffad99edc8d24a88981431967e39296690eb11009ecb257725 |
 | hundredthirtyfourth/actual-lopsided-three.py | a9e2f8268a37081d2205941fc5854be64f0f4229a403577abdb051eb177a2590 |
