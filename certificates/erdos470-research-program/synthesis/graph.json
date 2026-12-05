@@ -1276,6 +1276,52 @@
       "open_obligation": "Multiple suppliers, other orders and the genuine unrestricted mixed residual remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dyadic-squareclass-conductor",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For normalized Bσ(U)=AU+m with odd square U, gcd(A,B)=1 and b=ν₂(B)≥1, d=sf(Am) is 1 mod4 if b=1, 3 mod8 if b=2, and 7 mod8 if b≥3. X=40005 has b=10, excluding the entire exceptional-3 square-tail case at every excess. In the high gap, the exceptional prime is in six unit classes modulo 104.",
+      "attribution": "Team Existence found and proved the full conductor-3 exclusion over 40005, and independently audited the director’s general table and exact residue.",
+      "source": "../dyadic-and-split-tail-controls/dyadic-squareclass.md",
+      "depends_on": [
+        "growing-cyclotomic-sieve",
+        "exceptional-output-supply"
+      ],
+      "candidate_scope_and_significance": "Rules out arbitrary-rank entire conductor families, and separates genuine exact excess from factorwise split mixed-supplier controls.",
+      "open_obligation": "Conductor 23 and other allowed conductors are not eliminated.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exceptional-prime-index-collisions",
+      "status": "internally checked theorem",
+      "statement_and_hypotheses": "For X=40005 and E=2X·23, the exact 5/7 output budgets require opposite signs from certain pairs of prime indices congruent modulo 22, forbidding stated large-index collisions on a supplier block even with arbitrary other tail blocks.",
+      "attribution": "Team Nonexistence; director reviewed the orders and exact valuations.",
+      "source": "../dyadic-and-split-tail-controls/exceptional-23-prime-index-collisions.md",
+      "depends_on": [
+        "exceptional-output-supply",
+        "joint-output-order-signatures"
+      ],
+      "candidate_scope_and_significance": "Applies whether the necessary inert-output suppliers occur together or separately.",
+      "open_obligation": "Does not bound the remaining exceptional-index reciprocal mass.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "simultaneous-split-tail-control",
+      "status": "internally independently checked obstruction",
+      "statement_and_hypotheses": "At X=40005 and target 1840230, three fixed square suppliers plus pure-23 blocks produce abundant controls arbitrarily close to index 2, with complete nonexempt output splitting, exact old valuations and target congruence to arbitrary simultaneous precision at 2,3,5,7,13,23,127. No proper unitary divisor is abundant.",
+      "attribution": "Director constructed the prime controls, simultaneous lifts and ordered crossing; literature scout independently audited primality, all residues, dyadic chart and first-crossing proof.",
+      "source": "../dyadic-and-split-tail-controls/split-tail-control.md",
+      "depends_on": [
+        "exceptional-output-supply",
+        "joint-output-order-signatures",
+        "dyadic-squareclass-conductor"
+      ],
+      "candidate_scope_and_significance": "Shows why scheduled growth of fixed-prime precision, even combined with full output tests and unitary primitivity, cannot alone settle the exact high-gap target.",
+      "open_obligation": "Need exact absolute excess or strict exponent-primitivity; no exhibited odd weird number.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

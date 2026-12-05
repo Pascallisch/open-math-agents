@@ -1,0 +1,11 @@
+b 1 allowed ratio class 1 mod 4
+b 2 allowed ratio class 3 mod 8
+b 3 allowed ratio class 7 mod 8
+b 4 allowed ratio class 7 mod 8
+b 5 allowed ratio class 7 mod 8
+b 6 allowed ratio class 7 mod 8
+b 7 allowed ratio class 7 mod 8
+b 8 allowed ratio class 7 mod 8
+b 9 allowed ratio class 7 mod 8
+b 10 allowed ratio class 7 mod 8
+Conductor 3 already contradicts the exact target modulo 16.

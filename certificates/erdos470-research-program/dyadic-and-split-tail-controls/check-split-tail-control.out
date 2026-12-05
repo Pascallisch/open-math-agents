@@ -1,0 +1,12 @@
+Certified distinct supplier inputs: (1974361, 1855171, 1847221)
+Certified new split output primes: (1461606049, 2369005216117379957623141, 1137409090021)
+Two-supplier topology fails: exact ν3 σ(U)>=2, provided 1.
+Extended seed deficient; old valuations: [(3, 2), (5, 1), (7, 1), (127, 1)]
+p, seed, derivative, lifted root mod p^8: 2 -1 0 87
+p, seed, derivative, lifted root mod p^8: 3 2 1 1604
+p, seed, derivative, lifted root mod p^8: 5 4 3 114919
+p, seed, derivative, lifted root mod p^8: 7 6 1 2957569
+p, seed, derivative, lifted root mod p^8: 13 4 3 132285352
+p, seed, derivative, lifted root mod p^8: 23 2 17 1490982155
+p, seed, derivative, lifted root mod p^8: 127 14 2 60203701996035801
+CRT class mod (2·3·5·7·13·23·127)^8: 12480362021645785356236269127241859903836684038743864919

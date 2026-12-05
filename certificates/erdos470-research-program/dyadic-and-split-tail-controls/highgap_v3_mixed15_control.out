@@ -1,0 +1,6 @@
+conductor 3 target impossible: true excess must be 6 mod16, conductor-3 form has residues 0,8,14
+minimum tail bases >=415; after this supplier at least 414 more
+q, target excess, genuine excess: 343261 240030 -43439885942218179183995166198322210248963365098996368203389526880253124146892730
+Phi3: {3: 1, 7: 1, 13: 2, 19: 1, 127: 1, 13759: 1} Phi5: {5: 1, 2776700984645101869721: 1} Phi15: {151: 1, 25120801021: 1, 104307291691: 1, 487157442221805597481: 1}
+normalized target residual mod 3,5,7,127,13,23,512: [0, 0, 0, 0, 5, 20, 284]
+factor primality recursively certified via Lucas; one mixed supplier is deficient
