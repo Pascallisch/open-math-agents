@@ -1,0 +1,126 @@
+[
+  {
+    "row": [
+      0,
+      410,
+      2,
+      1,
+      410
+    ],
+    "power_classes": [
+      2,
+      4,
+      6
+    ],
+    "shift": 0,
+    "B": "c043d90da28fa5a4091df5ac72662eecf91aedb8788e884261f07731a864f7d4",
+    "sigma": "4841ba6be12e97e03630c99477e14da5a8c08960f689878980210d9452b8c134",
+    "X": "dbde027cc1742ff5aac9e14ec3e918efa6b0b85991490569d2e86844e3c7a5ef",
+    "K": "9871dd59fe460d38233b424c53acfbd3333ca3fe236d104a20a9b034982f0d31",
+    "original_discrepancy_sign": -1,
+    "forward_target": 1758205478188098992692,
+    "reverse_target": 454485463888037707325,
+    "recovered_both": true,
+    "full_envelope_returns": [
+      [
+        0,
+        410,
+        2,
+        1,
+        410
+      ]
+    ]
+  },
+  {
+    "row": [
+      549226,
+      601,
+      3,
+      1,
+      300,
+      602
+    ],
+    "power_classes": [
+      2,
+      4,
+      6
+    ],
+    "shift": 0,
+    "B": "471fe2ad88841e087c523f54364498126198cb87c9ea71539e142742a2a94309",
+    "sigma": "e64ba4818779a6ee21a5e412568084f4da5825b364d3c4bb264066277ebc3a87",
+    "X": "fb6f52ee59e1b6dace6b66779e6e20508ca29c8e2adbf31b3d98914736ed3cb1",
+    "K": "6caabc07f206a65e4a94fb0dfc044b6ffe386223283a9cbcd7893a418b250626",
+    "original_discrepancy_sign": 1,
+    "forward_target": 1289575624558359939082,
+    "reverse_target": 333347485954886691670,
+    "recovered_both": true,
+    "full_envelope_returns": [
+      [
+        549226,
+        601,
+        3,
+        1,
+        300,
+        602
+      ]
+    ]
+  },
+  {
+    "row": [
+      175533,
+      517,
+      3,
+      40,
+      41,
+      169
+    ],
+    "power_classes": [
+      2,
+      4,
+      6
+    ],
+    "shift": 0,
+    "B": "cfe57af5e9a8c5a55dbff9dac5bcf9a9bc3002c51e40d647d1e72f5364f93d73",
+    "sigma": "7acf3d16304ceaa6fcc1e9ce02a095d69c54950a287a4a4906dc151b63fc7a71",
+    "X": "56d490e98768f5be0a10f6a00ada7c9c67622d382086b1a70aff94938af17d6e",
+    "K": "0afd5f2ec9226fc9cfbf7ec4d78585ec57499f00b960fb19bc995db51add792b",
+    "original_discrepancy_sign": 1,
+    "forward_target": 1686559206046453687105,
+    "reverse_target": 435965336613891742994,
+    "recovered_both": true,
+    "full_envelope_returns": [
+      [
+        175533,
+        517,
+        3,
+        3,
+        116,
+        132
+      ],
+      [
+        175533,
+        517,
+        3,
+        40,
+        41,
+        169
+      ],
+      [
+        175534,
+        517,
+        3,
+        209,
+        292,
+        298
+      ],
+      [
+        175534,
+        517,
+        3,
+        227,
+        243,
+        324
+      ]
+    ]
+  }
+]

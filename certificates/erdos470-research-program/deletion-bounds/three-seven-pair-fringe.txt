@@ -1,0 +1,5 @@
+Exact 3,7 properly represented profiles: [(4, 2), (4, 3), (5, 2), (6, 3)] low holes [2, 5, 6, 14, 15, 18, 23, 26, 42, 45, 54, 126, 135]
+Independent sorted-coin certificates for 12 true two-large-prime and arbitrary-power examples.
+Exact input j, a, b, G, count, prime floor digits: 1 41 8 441 440 27
+Exact input j, a, b, G, count, prime floor digits: 2 293 26 9261 9260 162
+Exact input j, a, b, G, count, prime floor digits: 3 2057 80 194481 194480 1049

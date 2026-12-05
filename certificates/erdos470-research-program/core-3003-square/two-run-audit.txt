@@ -1,0 +1,4 @@
+Maximum adjacent prime gap: 180
+One run: 224629753 exactly two runs: 37809853392439512 sum: 37809853617069265
+Two runs each length >=3 with >=2 skipped in between: 37562976078620260
+Residual rows excluded by direct defect and two independent squared-count ranges: 30

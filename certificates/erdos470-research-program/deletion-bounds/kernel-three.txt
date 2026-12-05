@@ -1,0 +1,4 @@
+5 4 common divisor 1 local minimum deficiency 314 exterior prime count 157 threshold 132364 vetoes [7, 11, 13] prime powers {7: 1, 11: 1, 13: 1, 71: 1}
+9 2 common divisor 1 local minimum deficiency 274 exterior prime count 137 threshold 423124 vetoes [11] prime powers {11: 2, 31: 1, 61: 1}
+29 4 common divisor 1 local minimum deficiency 1594 exterior prime count 797 threshold 37506501229908124 vetoes [7, 11, 13] prime powers {7: 1, 11: 3, 13: 1, 31: 1, 61: 1, 71: 1, 271: 1}
+89 8 common divisor 1 local minimum deficiency 20506 exterior prime count 10253 threshold 994395799899963933392063012864655745426825463524 vetoes [7, 11, 13] prime powers {7: 1, 11: 2, 13: 1, 19: 2, 31: 2, 37: 1, 61: 1, 181: 1, 271: 1, 757: 1, 829: 1}

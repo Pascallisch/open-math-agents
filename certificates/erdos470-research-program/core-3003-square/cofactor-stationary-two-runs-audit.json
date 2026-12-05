@@ -1,0 +1,22 @@
+{
+  "supports": 37562976078620260,
+  "length_pairs": 249081,
+  "forward_wide": 1059,
+  "reverse_wide": 334,
+  "exact_square": 334,
+  "exact_square_sha256": "01ea55cd08e30a792307b074ecbaa2ccea6336404db14a4a90b20da4c6e7fe3f",
+  "pari_classes": [
+    725,
+    306,
+    28,
+    0
+  ],
+  "distinct_cubic_inputs": 166005,
+  "largest_prime_gap": 180,
+  "attained": [
+    [
+      17051707,
+      17051887
+    ]
+  ]
+}

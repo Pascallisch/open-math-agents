@@ -1,6 +1,7 @@
 """Exact true-core and abstract last-prime checks for three-five-full-fringe.md."""
 
-from itertools import combinations, product
+from bisect import bisect_right
+from itertools import accumulate, combinations, product
 from math import gcd, isqrt
 
 
@@ -72,15 +73,27 @@ for a, b in product(range(3, 48), range(2, 26)):
     H = 3**a * 5**b
     S = (3**(a + 1) - 1) // 2 * ((5**(b + 1) - 1) // 4)
     G = gcd(H, S)
-    assert H > G * (G + 45)
+    assert H > G * (2 * G + 45)
+    if G > 1:
+        assert S % 2 == 0
     assert G <= 15 * (a + 1) * (b + 1) // 8
 for j in (1, 2, 3):
     a, b = 4 * 5**j - 1, 2 * 3**j - 1
     H = 3**a * 5**b
     S = (3**(a + 1) - 1) // 2 * ((5**(b + 1) - 1) // 4)
     G = gcd(H, S)
-    assert G == 15**(j + 1)
-    print('Exact core j, a, b, gcd, required prime count, floor:', j, a, b, G, (G + 1) // 2, S - H - 45)
+    assert G == 15**(j + 1) and H > 1000 * G * (2 * G + 45)
+    print('Exact core j, a, b, gcd, required prime count, floor:', j, a, b, G, G + 1, S - H - 45)
+
+eligible = [r for r in range(1, 4621) if gcd(r, 2310) == 1]
+sums = [0, *accumulate(eligible)]
+smallest_total, largest_last = 10**20, 0
+for start in range(2310):
+    first = bisect_right(eligible, start)
+    smallest_total = min(smallest_total, sums[first + 225] - sums[first] - 225 * start)
+    largest_last = max(largest_last, eligible[first + 224] - start)
+assert (smallest_total, largest_last) == (119543, 1100)
+print('All 2310 starting residues: minimum total offset, maximum final offset:', smallest_total, largest_last)
 
 # Exact arithmetic model for ALL unscaled proper sums under the proved fringe.
 # W in this model has a prescribed deficiency. It is not an alleged odd

@@ -1,0 +1,40 @@
+{
+  "2": {
+    "runs_counts": {
+      "2": 137691835695,
+      "3": 43697617902130
+    },
+    "total": 43835309737825,
+    "forward_parents": 812,
+    "reverse_parents": 812,
+    "forward_near": 2,
+    "reverse_near": 2,
+    "true_square": 0,
+    "raw_support_sha256": "92d422c0bdcadb5710818fe208fa0ea8b60821a09dfff1678bf650b1dc931c80",
+    "minimum_above": 0,
+    "empty_square_counts": 0
+  },
+  "3": {
+    "runs_counts": {
+      "2": 137691584978,
+      "3": 87395076663996,
+      "4": 9538663144853128
+    },
+    "total": 9626195913102102,
+    "forward_parents": 1220,
+    "reverse_parents": 1220,
+    "forward_near": 344,
+    "reverse_near": 344,
+    "true_square": 77,
+    "raw_support_sha256": "669481522c10b2aeb8faeba995916cafb74c66f8e6d84cbbfb760b737284f8f0",
+    "minimum_above": 70,
+    "empty_square_counts": 7
+  },
+  "pari_classes": [
+    269,
+    70,
+    7,
+    0
+  ],
+  "distinct_cubic": 45269
+}

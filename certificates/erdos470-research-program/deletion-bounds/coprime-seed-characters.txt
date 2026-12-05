@@ -1,0 +1,18 @@
+fringe excluded 2025 7 witness moduli [121, 31]
+fringe excluded 2025 11 witness moduli [121]
+kernel 1 seed 2025 sigma 3751 first modular d 7 abundance-barred primes [11] first surviving d 7 root modulo 3751 1807 rank 4 strict prime threshold 1681
+fringe excluded 6075 2 witness moduli [8]
+fringe excluded 6075 22 witness moduli [13, 31]
+kernel 3 seed 6075 sigma 11284 first modular d 26 abundance-barred primes [7, 13] first surviving d 34 root modulo 2821 97 rank 17 strict prime threshold 5164
+fringe excluded 151875 2 witness moduli [11, 71, 8]
+fringe excluded 151875 22 witness moduli [13]
+kernel 3 seed 151875 sigma 284284 first modular d 98 abundance-barred primes [7, 11, 13] first surviving d 314 root modulo 71071 3851 rank 157 strict prime threshold 132364
+wheel at deficiency 314, rank rejected 157 offset lower sum 45131 exact minimum 45823 greatest last offset 592 second-order coefficients 11546 24649/2 forced rank at least 158
+square CRT 3 odd modulus 3 ell 11 order 5 a b 4 2 minimum large primes 3
+square CRT 5 odd modulus 15 ell 59 order 29 a b 144 2 minimum large primes 4
+square CRT 7 odd modulus 105 ell 419 order 209 a b 1044 2 minimum large primes 5
+square CRT 9 odd modulus 105 ell 419 order 209 a b 1044 2 minimum large primes 6
+unrestricted kernel CRT 3 v2 sigma 2 ell 631 deficiencies [2]
+unrestricted kernel CRT 7 v2 sigma 3 ell 1367 deficiencies [6]
+unrestricted kernel CRT 15 v2 sigma 3 ell 1367 deficiencies [6]
+u=3 two auxiliaries 1847 79 orders 923 78 a b 5537 2 u=5 incorrect/corrected symbols 1 -1

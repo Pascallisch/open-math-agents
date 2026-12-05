@@ -1,0 +1,31 @@
+# A two-prime fold on the 3,7 exponent classes
+
+Let the exact 3- and 7-part of an odd integer be `H=3ᵃ7ᵇ`, where `6·7ʲ | a+1`, `3^(j+1) | b+1`, `j≥1`, and set `G=21^(j+1)`, `B=271`. Every weird completion has at least **`G−1` distinct primes greater than `s(H)−271`**, where `s(H)=σ(H)−H`. This gives 440 primes at `j=1`, and 9260 at `j=2`. The total rank, the two prescribed exponents above their indicated minima, and all exterior exponents are unrestricted.
+
+The director's general full-row fold and valuation ladder already give `ceil(G/6)` primes above `(s(H)−271)/3`. The change in threshold uses the special 3,7 fringe and the previously proved repair by a pair of fresh primes. [Earlier full pair fold](../core-3003-square/core-pair-repair.md) · [Related one-prime 3,5 fold](three-five-full-fringe.md)
+
+## Proper sums and the core divisor
+
+The proper divisors of `3⁴7²=3969` have sum 2928. Exact subset sums miss the following integers below 136 and only their reflections in the upper part:
+
+    2, 5, 6, 14, 15, 18, 23, 26, 42, 45, 54, 126, 135.
+
+The maximum spacing is three and no two holes are at distance two. The same proper center `[136,s(H)−136]` holds for all `a≥4,b≥2`. Indeed the old width plus one is at least `(2657/3969)H` by monotonicity of `s(H)/H` and `H≥3969`. Raising the 3-exponent adds every `3H/7ᵏ` for `1≤k≤b`, each smaller than the initial width, followed by `H`, which fits because the `k=1` term has already been added. On raising the 7-exponent, add every `7H/3ᵏ` for `3≤k≤a`, followed by `7H/9,H,7H/3`. The available width fractions are at least `2657/3969`, `2657/3969+7/27`, then that plus `7/9`, then that plus one. These exceed the respective next fractions `7/27,7/9,1,7/3`. Each operation accounts for every new proper divisor. Previously represented low values persist, and reflection gives the upper fringe.
+
+LTE gives `v₇σ(3ᵃ)≥j+1` from `ord₇(3)=6`, `v₇(3⁶−1)=1`. Also `v₃σ(7ᵇ)=v₃(b+1)≥j+1`. Thus `G|gcd(H,σ(H))`. Since `a` is odd, `σ(H)` is even. The deficiency at any coprime extension of `H` is therefore a multiple of `2G`. The minima give `H≥3^41·7⁸>2⁸⁷`. Moreover `H>1000G(G+271)`: this is direct at `j=1`, and even the growth of `3ᵃ` alone between consecutive minima exceeds a factor `21²`. Since `G>136`, an accepted nondeficient prefix would be perfect or have a positive excess in its represented center. It would make every multiple semiperfect. Therefore every accepted prefix of a weird completion is deficient.
+
+## Which primes can be joined
+
+Let the current prefix be `W`, with `s=s(W)`, `d=W−s`, `K=s−B`. Write `A=P(W)` for the proper subset sums. Maintain the same possible low holes, their reflections, and the center. Thus `K>0.73W`, `W≥H`, `s<W`, and `A∪(2+A)=[0,s+2]` because no two holes differ by two and `1,s−1` are present. All joining steps use the actual full proper list.
+
+Every fresh prime `p≤K/3` joins: `pA` has spacing at most `3p`, and its real span overlaps the translate by `W` since `ps>W`. At larger `p`, each coefficient `k=x+2ε` with `x∈A,ε∈{0,1}` gives the offset `pk+ε(W−2p)`. This route from zero to `ps+W` shows that the gaps of `pA+{0,W}` are at most `p+|W−2p|`. Consequently `3p≤W+K` and `p≥d+B` also suffice. These one-prime joins hold at every exponent: when introducing the ith power, all added offsets are `p^(i−1)(pA+{0,W})` and the previous width plus one is at least `p^(i−1)K`.
+
+If both of these tests fail and `p≤d+B`, then `p>K/3` and `d>W/4−B>0.249W`. If `t` primes remain, abundance gives `t>dp/(2W)>0.029W`. Fewer than `0.024H` primes in total are at most `s(H)`: indeed `s(H)<3H/4`; set `x=3H/4>2⁸⁶`. The elementary Chebyshev bound `θ(x)≤2x log2` gives `π(x)≤x^0.9+2x log2/(0.9 log x)<0.032x=0.024H`, using `x^(−1/10)<1/256`, `log x>59`, `log 2<0.7`. For completeness, `∏_(p≤n)p≤4ⁿ` follows by induction; at odd `n=2m+1` use `∏_(m+1<p≤2m+1)p≤binom(2m+1,m)≤4ᵐ` and the bound at `m+1`, and at even `n>2` use `n−1`. This early obstruction already has more than `0.005W>G` primes above the required floor.
+
+In every other stall the least remaining prime satisfies `p>(W+K)/3>W/2`. As long as two remaining primes `p<r≤K` exist, they can both be adjoined, including all their powers. Here are the inequalities needed from the pair repair. Write `U=Wp`. Reserve the coin `r` and add it initially to the proper `W` bag. The width plus one increases to `K+r`. The offsets `pA+{0,W}` have spacing at most `3p−W≤K+r`. Thus the proper `U` bag, together with `r`, has the prescribed center. Without `r` its spacing is at most `max(3,3p−W−s)`. Deleting the coin 1 increases the spacing by at most one, so the reduced bag has spacing at most `p` (use `p≤s−B`). Add `r` times this reduced proper `U` list, and finally `U` itself. The shifts have spacing at most `rp≤s(U)+r−B` since `s(U)≥ps` and `r≤K`. The last coin fits since `(1+r)s(U)−B≥U`. The resulting list is exactly the proper divisors of `Wpr`. The spacing assertion after deletion follows from the sorted-coin formula `max_i(c_i−Σ_{j<i}c_j)`.
+
+For every i≥1 the proper `Wpⁱ` bag has spacing at most `pⁱ`: the overlaps of translates preserve the old spacing, and any separated pair of spans has gap at most `p^(i−1)(3p−W−s)≤pⁱ`. The same bound holds for `Wr` with `r`. Raise the p-exponent first over `Wr`. The offsets for degree one have spacing at most `pr` since the spans of `pP(Wr)` and its translate by `Wr` overlap, and `pr≤s(Wr)−B`. Higher powers scale the offsets and the available width by the same lower factor. Then raise the r-exponent over `Wpⁱ`, using offsets of spacing at most `rpⁱ≤s(Wpⁱ)−B`. Both span overlaps follow from `s(Z)/Z≥2928/3969` and primes at least three. Restore the invariant by reflection and low-sum divisibility and resume the single-prime process. This argument comes from the 3003² result; its weaker abundance-ratio hypotheses here are checked separately.
+
+## Counting at the final obstruction
+
+At most one remaining prime is at most `K`, and all exceed `2K/3`. For `n` primes above `K`, abundance gives `d/(2W)<(n+3/2)/K`. Since `d≥2G` and `d≤(1−2928/3969)W`, the quadratic `d(W−d−B)` is increasing up to this value. Hence `n>G−3/2−G(2G+B)/H>G−2`, which gives `n≥G−1`. All these primes exceed `K≥s(H)−271`. [Arithmetic, seed and pair controls](check-three-seven-pair-fringe.py) · [Receipt](three-seven-pair-fringe.txt)
