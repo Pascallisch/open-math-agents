@@ -1,0 +1,8 @@
+deficient/nondeficient cores [36, 4] cases [5346, 1131] mismatches 0
+105 37 17 107 3 core gcd [9, 9, 9]
+765 227 192 674 9 core gcd [12, 12, 12]
+765 229 192 676 9 core gcd [12, 12, 12]
+765 233 192 680 9 core gcd [12, 12, 12]
+765 239 192 686 9 core gcd [12, 12, 12]
+765 241 192 688 9 core gcd [12, 12, 12]
+765 251 192 698 9 core gcd [12, 12, 12]

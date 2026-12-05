@@ -1,0 +1,3 @@
+cores 4096 largest first-prime ceiling 7371 first-support SHA256 d98bdc8d76ed307c9fe3553b8ad87d9dce62883ce15c19ee2f07ebc4a95e143a
+counts {'early exponents': 6500, 'early first divisibility': 14, 'early integer second bases': 1653, 'first fresh primes': 21098, 'plateau exponents': 60283, 'plateau p cases': 14182}
+exact prime-or-composite second-base hits []

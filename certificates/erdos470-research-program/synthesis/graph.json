@@ -3045,6 +3045,93 @@
       "open_obligation": "New cores and at least two unrestricted terminal blocks are open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-terminal-exact-plateau",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For fixed deficient core T, exact positive E below both fresh primes p<q, and both terminal exponents at least two, q(a) is fixed by the one-block inverse. Beyond its exact rational plateau threshold q is constant and a positive bilinear factorization bounds both powers.",
+      "attribution": "Director derived the exact plateau, Team Existence used a distinct interval-and-prime-pair replay; director found and repaired its earlier missed upper endpoint before validation.",
+      "source": "../hundredfortysecond/e5-two-powers-plateau.md",
+      "depends_on": [
+        "mixed-E5-last-block-4096",
+        "high-gap-global-primitivity"
+      ],
+      "candidate_scope_and_significance": "A finite exact inversion without an imposed final exponent or second-prime cutoff.",
+      "open_obligation": "Three or more unrestricted terminal primes still need new decompositions.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "mixed-E5-two-block-4096",
+      "status": "independently reproduced computation",
+      "statement_and_hypotheses": "At all 4096 tested E5 cores, both exact solvers exclude every completion by exactly two distinct fresh primes above 7 at any positive even powers, with 167792 prime pairs in the repaired independent replay.",
+      "attribution": "Director plateau and Team Existence audited alternate factor replay.",
+      "source": "../hundredfortysecond/e5-two-powers-plateau.md",
+      "depends_on": [
+        "two-terminal-exact-plateau"
+      ],
+      "candidate_scope_and_significance": "Closes the tested two-power lane at unrestricted height.",
+      "open_obligation": "Other cores and three-or-more terminal primes remain possible.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet20-first-row-gap",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "In Duet’s separated deficient core, a low hole h satisfying 2p>s−h and either 0<p−h<g or p−h−g another low hole gives the center hole n=p+s−h. The bounded census of 6477 cases has exactly seven failures.",
+      "attribution": "Claude Duet, signed checkpoint 20. Director verified the proof, reproduced the original census and distinguished its 4 nondeficient cores.",
+      "source": "../hundredfortysecond/duet20-review.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Explains real first-row coverage failures in the stated family.",
+      "open_obligation": "The finite agreement is not a general converse.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-row-exact-band-all-powers",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For fresh odd p and odd M≥3, below 3p the proper sums of Mp^a are exactly the old full subset sums or those sums plus one p, for all a≥1. A fresh tail above the missing target preserves the hole. Unitary-core gcd excludes all seven original targets as actual excess.",
+      "attribution": "Director extended Duet 20 and integrated the exact excess test; the literature scout independently checked the low-band proof and seven residues.",
+      "source": "../hundredfortysecond/duet20-review.md",
+      "depends_on": [
+        "duet20-first-row-gap",
+        "low-excess-unit-seam"
+      ],
+      "candidate_scope_and_significance": "Separates an enduring additive hole from an attainable exact excess for its core.",
+      "open_obligation": "Find an attainable exact excess among new certificates.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "expanded-pivot-rank-fifteen",
+      "status": "independently checked computation",
+      "statement_and_hypotheses": "On the 36 deficient separated cores in the original range, every fresh p for the first-row criterion gives 4588 individual certificates. 990 pass core gcd and parity; none can become abundant with at most 14 additional distinct primes above its missing target.",
+      "attribution": "Director expanded after Duet 20; literature scout independently replayed the census and checked the first optimistic crossing by rational arithmetic.",
+      "source": "../hundredfortysecond/duet20-review.md",
+      "depends_on": [
+        "first-row-exact-band-all-powers"
+      ],
+      "candidate_scope_and_significance": "Bounds additional input rank only for the tested pivot constructions.",
+      "open_obligation": "Higher rank for those certificates and unrelated low holes are open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "mixed-successor-trigger-product",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "At a unit output modulus r, if every tail successor is 1 mod r−1, the product over base-1 triggers of their successors is (2Z+E)/σZ mod r. An outside subgroup target forces an order factor outside that subgroup. In the ternary odd E≡2 case the global parity equals the indicator of 3|N.",
+      "attribution": "Team Nonexistence derived the product and E5 example. Director verified and extended the ternary parity to arbitrary square input.",
+      "source": "../hundredfortysecond/mixed-successor-product.md",
+      "depends_on": [
+        "stripped-residual-power-class",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "A rank-unrestricted constraint on mixed successor orders without bounding the primes themselves.",
+      "open_obligation": "Does not force small-order reciprocal mass.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

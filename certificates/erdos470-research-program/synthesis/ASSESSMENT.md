@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+The exact two-block inversion closes the tested 4,096-core mixed E5 lane at arbitrary exponents. Duet’s checkpoint 20 makes the complementary distinction: genuine first-row holes can persist at every pivot power yet be forbidden as actual excesses by the unitary-core gcd. [Two-block inversion](../hundredfortysecond/e5-two-powers-plateau.md) · [Duet review](../hundredfortysecond/duet20-review.md)
+
 The exact excess equation now links order stripping to a power subgroup at each old output prime power. In the high gap an odd weird number is automatically strictly primitive, and a fixed deficient core cannot be completed at fixed odd excess by sufficiently rough powers of one unknown common successor. Controls with all tail outputs above that common order demonstrate why the moving order modulus matters. [Proof, limits and exact E5 checks](../hundredfortyfirst/pure-orders-and-stripping.md)
 
 Exact fixed odd excess gives a stronger arithmetic counterpart to paired-offset replay. Up to the successor threshold √log p/(loglog p)^(1/2+η), the entire admissible prime set has convergent reciprocals. Any sufficiently rough completion of a fixed deficient core must obtain nearly all its missing abundancy from outside that menu, even at unbounded prime span. Deep congruence controls show why aggregate residues are not substitutes for inspecting individual cyclotomic output primes. [Proof and independently reproduced controls](../hundredfortieth/fixed-excess-growing-mass.md)

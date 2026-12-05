@@ -8,6 +8,21 @@ December 5 whole-cap, exact seed and rough-45 tranche. Director personally revie
 
 | Current artifact path | SHA-256 |
 |---|---|
+| hundredfortysecond/OPEN-WORK.md | 6bef50e20ba5405579e3fa354b5a7ccad9584fc17c8b07190dd19299ab99674f |
+| hundredfortysecond/duet-1814-return.md | 7d3f3dee7a6490b022b1681045eef1c655f40dd3a9b51ff01dfa3a5bfdac74b1 |
+| hundredfortysecond/duet-pivot-source.md | 2ee4999f8bb5cde6fd971c3676ffb8d68f3ebaec88b5a6471a7a0b152f9f6193 |
+| hundredfortysecond/duet20-all-pivots.out | 44350da3f63e30fff0193c6247857a94570af129eee87fb18eb6227e7b2aa6ff |
+| hundredfortysecond/duet20-all-pivots.py | 8aebe705e939fcb0572f6fa7980c79611083c1805a29d6e76d901317f9d67224 |
+| hundredfortysecond/duet20-independent.out | f5c192cb83305ddc6c7a7ab94f33c820ba6a98dab3a336c10bf10ade0bf14e7d |
+| hundredfortysecond/duet20-independent.py | 688e7d93b1dc6a5d6397629155d5c63e49c55f154462e19691e64c496505c48d |
+| hundredfortysecond/duet20-review.md | fe9de3eb8c7b89f0599b71cc7393392bcafb3e30255d6304f683846af62a1cac |
+| hundredfortysecond/e5-two-block-full-independent.md | de69ed09e9549a81173307b0bf446bebffc20147c6c31d2c8c53e2f9d4174c4a |
+| hundredfortysecond/e5-two-block-full-independent.out | 1e472f28efe9352274b99b4bcdf008a14cc9f5c9198468574be45d1ae6474c16 |
+| hundredfortysecond/e5-two-block-full-independent.py | e433dd362752b8d024d53b2df49a95501fc50f2df3e48ca3faaad52e9050086b |
+| hundredfortysecond/e5-two-powers-plateau.md | 5325ce8e7c348b0feee2fbaa7d895cfc2dda61b86d47b3f940e66edcd680e758 |
+| hundredfortysecond/e5-two-powers-plateau.out | 0acc0c63aa250bfac77f0edea45d10e63cf8e93a497c861ce6b74125709b55ba |
+| hundredfortysecond/e5-two-powers-plateau.py | c09e1b7b25676a5a8fcf4afeeb5acc616455b568db5dd08af9f29ce91e463107 |
+| hundredfortysecond/mixed-successor-product.md | b16374be2a8754805b923ade6722f6a6023dde387772095ee7d1d8cfa5884cc1 |
 | hundredfortyfirst/OPEN-WORK.md | a5d8578224d94e120b57143eaeeb23d58f8446f6e31a4e86f748677dc5c96cd2 |
 | hundredfortyfirst/audit-high-successor.md | 9376bd027dd8364b7c1ef8f47a9df89fb554893f66a91e800cd8c2a727fd86cb |
 | hundredfortyfirst/check-pure-orders.out | 9a796a57a6d1330c243b210dabd607193cc2e8b23eda4cd9d9bef42f70c09018 |
