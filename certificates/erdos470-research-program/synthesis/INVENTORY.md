@@ -4,6 +4,15 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+December 5 radius-three tranche. Director personally verified the ordinary center induction and endpoint using actual M=315, p=307 at exponents one and two. Team Existence identified the composite endpoint and independently supplied another p=s−2 induction; Team Nonexistence audited both the fold proof and the final q threshold.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredtwentyninth/radius-three-closure.md | 1accd20692289a19c3a473876d94b9896c822a65889dfeedc9c177691321b19b |
+| hundredtwentyninth/radius-three-replay.py | 6f6286bbea874f714357eb364950c22a01bd2e20679afbd103eb0d2928ba5df1 |
+| hundredtwentyninth/radius-three-replay.out | 9fc2f88b4cb68f24dd88e39bbfd66406987d8f60fe98ee191d905f189dacf3fd |
+| hundredtwentyninth/lattice-three-base-d2-reorder-audit.md | c51093f3189e361d24d9a7d8078a8bfb51f63b83b16d11d39e79e980ec086129 |
+
 December 5 recovered-lattice tranche. Director read the independent parity-free hole repair and all exponent induction margins, reproduced the concrete deficient interval by an exact bitset, and reconstructed an abundant strict control certificate. Director also independently read and audited Duet's latest available checkpoint title. Only its 10^8 claim was reproduced; the uncapped two-base proof is separate.
 
 | Current artifact path | SHA-256 |

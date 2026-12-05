@@ -2240,6 +2240,37 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "ordinary-radius-three-prime-power-retention",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For deficient odd M with proper divisor sum s, deficiency D and ordinary proper-sum radius 3, a fresh odd prime p with D+5≤p≤s−5 preserves radius three at any positive exponent. For G=3,d=2,m≥9, every fresh odd prime 11≤p≤s=3m−6 preserves it, including the actual p=s−2 endpoint.",
+      "attribution": "Director obtained the center-joining induction and endpoint; Team Existence proved the same endpoint independently and noticed radius three forces 5|M, making the other endpoint composite. Team Nonexistence audited the inequalities and endpoint.",
+      "source": "../hundredtwentyninth/radius-three-closure.md",
+      "depends_on": [
+        "excess-lattice-completeness-fold",
+        "extended-terminal-repair-digits"
+      ],
+      "candidate_scope_and_significance": "A genuine radius invariant under arbitrary prime-power folds, using ordinary old divisor sums rather than one exact residue.",
+      "open_obligation": "Prove comparably stable radius control for larger inherited ordinary centers.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "narrow-center-three-base-complete",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For an odd normalized-d=2 3-lattice core of ordinary radius at most three with m≥9, exactly three distinct fresh bases at first failed soft fold cannot yield a weird abundant extension, at any positive exponents. If p≤3m−6, recover radius three and soft-fold q; otherwise all three lie in the exterior packet exclusion.",
+      "attribution": "Director combined one-block recovery, the sharp two-tail q bound and previous exterior packets. Team Nonexistence independently checked the entire branch, and Team Existence verified the exceptional radius endpoint.",
+      "source": "../hundredtwentyninth/radius-three-closure.md",
+      "depends_on": [
+        "ordinary-radius-three-prime-power-retention",
+        "three-bases-beyond-narrow-repair-band",
+        "two-fresh-base-lattice-recovery"
+      ],
+      "candidate_scope_and_significance": "Closes both mixed and unmixed three-base first failures in the radius-three branch; no limit on exponents or precursor size.",
+      "open_obligation": "Establish ordinary-radius control or comparable recovery for all precursors and arbitrary remaining base count.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "duet17-exact-precursor-two-bases",
       "status": "internally checked theorem",
       "statement_and_hypotheses": "The normalized 906465 exact-deficiency equation 8633V−8064σ(V)=1 has no coprime odd solution through 10^8 or with at most two distinct prime bases at any exponents. Other claimed higher-rank caps in the incoming checkpoint have not been proved here.",
