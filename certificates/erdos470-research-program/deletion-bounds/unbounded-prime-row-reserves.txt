@@ -1,0 +1,6 @@
+17807175 primitive; E 573810 M 659525 least 3-row reserve 109544 residual 245178
+95229675 primitive; E 1111722 M 1175675 least 3-row reserve 234722 residual 407556
+fixed packets verified for every designated odd prime by the four cases
+simultaneous primitive control 263925 q 3 least reserve 1406 unscaled remainder 3612
+simultaneous primitive control 263925 q 5 least reserve 222 unscaled remainder 6720
+3,5 truncated seed and next three rows checked; after 125 four 5-columns supply ≥4d/3

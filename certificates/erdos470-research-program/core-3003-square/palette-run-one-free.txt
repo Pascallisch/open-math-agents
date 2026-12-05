@@ -1,0 +1,12 @@
+full primes 549830 endpoints 9018011 18034351
+inclusive run lengths 409 817 consecutive runs 224630162
+run/fresh-prime placements before filters 123370709384614
+unique bare supports in fresh log screen 5
+counters [('all log hits', 5), ('fresh log hits', 5), ('window enclosures', 410704)]
+card [10345957, 10353533, 469, 10490213] global defect fails; floor(1e9*D/dmax) 1368225532
+card [15064037, 15075457, 683, 11434529] global defect fails; floor(1e9*D/dmax) 1509009272
+card [15582563, 15593803, 707, 18029303] global defect fails; floor(1e9*D/dmax) 1357230178
+card [15678167, 15689911, 711, 12864407] global defect fails; floor(1e9*D/dmax) 1202871369
+card [15805409, 15817337, 717, 15904069] global defect fails; floor(1e9*D/dmax) 1830939284
+planted exact return 9018011 9024403 409 recovered outside prime 18034351 actual squared count 164 permitted [164]
+planted exact return 18020389 18034351 817 recovered outside prime 9018011 actual squared count 328 permitted [328, 329, 330, 331, 332, 333, 334, 335]

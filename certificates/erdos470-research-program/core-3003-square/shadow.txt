@@ -1,0 +1,2 @@
+Constants pass inclusion, imbalance, one-swap and both prime recovery inequalities.
+Finite cluster: 8 supports at ranks [3, 4, 5] and 32 incomparable one-deletions.

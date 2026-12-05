@@ -1,0 +1,13 @@
+full primes 549830 endpoints 9018011 18034351
+inclusive full run lengths 411 819 consecutive runs 224629344
+run/member-removal placements before filters 138141345100
+counters [('all log hits', 7), ('outside full run', 7), ('window enclosures', 409934)]
+card (10918343, 10926067, 497, 10733209) outside
+card (11360561, 11369089, 517, 12356173) outside
+card (12311851, 12320863, 560, 17227697) outside
+card (12872701, 12882607, 586, 10533587) outside
+card (15224789, 15236041, 693, 11024267) outside
+card (16678171, 16690691, 759, 12334603) outside
+card (17217367, 17230249, 784, 9252953) outside
+planted exact return 9018011 9024413 411 recovered removed prime 9021137 actual squared count 164 permitted [164]
+planted exact return 18020351 18034351 819 recovered removed prime 18034351 actual squared count 328 permitted [328]
