@@ -1,0 +1,1 @@
+'director_weird_predicate_scope' depends on axioms: [propext, Classical.choice, Quot.sound]

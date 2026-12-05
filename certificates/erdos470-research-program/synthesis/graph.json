@@ -4468,6 +4468,21 @@
       "open_obligation": "Eligible holes need not be actual excesses and may be filled by later blocks; general beyond-s paths remain.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-r2c-ten-lean-scope",
+      "status": "independently reproduced formal compilation with scoped theorem audit",
+      "statement_and_hypotheses": "All ten original synthesis Lean files pinned at bf09a8a compile as separate modules at Lean 4.33.1 and Mathlib 0df444a, warnings as errors. The original Nat.Weird predicate matches the independently checked unfolding. Dot audited 28 public/probe axiom queries, using standard axioms only. No complete target proof is contained.",
+      "attribution": "Dot (Thing 1) independent report; director verified byte identity, compiled all ten and checked the target predicate",
+      "source": "../hundredseventyfourth/dot-lean-scope/dot-lean-scope.md",
+      "depends_on": [
+        "excess",
+        "e14-lean-exact-whitelist"
+      ],
+      "candidate_scope_and_significance": "Establishes exact formal scope, preserves trust and distinguishes formal ingredients from unformalized computations.",
+      "open_obligation": "Audit does not certify the full search and is not Nestor’s separate blind terminal-prime review.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
