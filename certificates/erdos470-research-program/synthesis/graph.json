@@ -1939,6 +1939,34 @@
       "open_obligation": "Decide the exact affine divisor-sum equation at unrestricted rank. No candidate yet.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "excess42-repeated-terminal-deficit",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a rough solution V=Up^a of 416σ(V)−465V=7, the normalized precursor deficit D=465U−416σ(U) is at least 591127529 when a=2 and at least 4210224079 when a≥3. Smaller deficits force the singleton inverse, at arbitrary total rank.",
+      "attribution": "Director derived the integer identities, refined precursor minima and deficit bounds; Team Existence independently replayed the complete modular and integer audit.",
+      "source": "../hundredtwentyfourth/terminal42.md",
+      "depends_on": [
+        "excess42-rank-and-power-exclusions"
+      ],
+      "candidate_scope_and_significance": "Separates the singleton inverse from all repeated terminal completions in an explicit normalized-deficit range, without enumerating ranks.",
+      "open_obligation": "Construct or exclude exact low-deficit precursors in the singleton equation; handle larger deficit repeated blocks.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "carry-hole-budget",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "In the terminal 0<T<P, P≥2D, D≥4 regime, let g≤D bound the proper-sum gap and C count holes with multiplicities in the nonexceptional carry query windows. Then reachable sets obey r_(j+1)≥D−1−floor(C/r_j). C<floor(D/g)−1 yields a semiperfect exponent at most 3. When g=2, C<D−2 gives at most 4 in the even-D case or 5 in the odd-D case.",
+      "attribution": "Director derived the localized accounting and propagation; Team Nonexistence independently audited the endpoints, growth and exact controls.",
+      "source": "../hundredtwentyfourth/carry-hole-budget.md",
+      "depends_on": [
+        "center-free-carry-block"
+      ],
+      "candidate_scope_and_significance": "Forces actual excess reachability without an interval or an initial reachable block, using sparsity only in specific windows.",
+      "open_obligation": "Prove a useful window-count bound for large general deficient precursors or exhibit precise exceptions.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

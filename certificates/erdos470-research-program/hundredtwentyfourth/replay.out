@@ -1,0 +1,15 @@
+$ python -BI terminal42.py
+first T occurring in every local modulus: 104
+T rejected at first obstructing modulus: {3: [4, 16, 22, 34, 46, 52, 58, 64, 76, 82, 88, 94], 5: [26, 86], 31: [8, 38, 44, 68, 92], 32: [], 13: [2, 32, 74]}
+a=2: 591127529 signed endpoints -2055367934 309141984
+a>=3: 4210224079 signed endpoints -3709269034 501046805
+
+$ python -BI terminal42-independent.py
+T<104 qualifying cases: 22 all fail; first passing T: 104
+formal T=104 local p,U,S: 1270361 360939996857 403454246204 actual σ(U): 416978150400
+a=2 D bounds basic, refined: 141737677 591127529
+a>=3 D bound: 4210224079
+
+$ python -BI carry-controls.py
+315 97 D,T,B,C: 6 48 2 0 first semiperfect exponent: 1
+41265 509 D,T,B,C: 162 72 2 0 first semiperfect exponent: 2

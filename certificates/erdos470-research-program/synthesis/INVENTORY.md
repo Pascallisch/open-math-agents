@@ -4,6 +4,15 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+December 5 terminal-dynamics tranche. Director reviewed the independent modular audit and the carry growth proofs, reproduced the deficit endpoints and the exact positive carry controls.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredtwentyfourth/terminal42.md | 39008bd613f36789d6b6059b788323973f474242acefbd2d0916c6d65e720844 |
+| hundredtwentyfourth/terminal42-audit.md | 75fd8d1dfc0d5a3825bec1207a71a5ca6ea35186f93985b10c92042727b8b10d |
+| hundredtwentyfourth/carry-hole-budget.md | 14391d20dd3392a3777569dd85b8842d0b0919868966efb71962d031a6d73d4f |
+| hundredtwentyfourth/carry-hole-budget-audit.md | 6db275d507d0c74664010e68426ad193a9faa26d239f45bd2d5bc1fdc6c93d4f |
+
 December 5 aligned-core tranche. Director reviewed the exact seed proof, both independent exponent and progression audits, and the verified residue alignment. The director and Team Existence replayed independent arithmetic for the six-base exclusion.
 
 | Current artifact path | SHA-256 |
