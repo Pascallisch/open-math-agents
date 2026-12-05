@@ -1261,6 +1261,21 @@
       "open_obligation": "Control all output primes simultaneously or exploit the exact equality of deficiency and excess.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "joint-output-order-signatures",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "At X=40005 and E=2X·23, if one square supplier has base r≡1 mod13335 and odd successor L divisible by 13335, the four necessary cyclotomic signs at 3,5,7,127 force r≡1 mod23. With a pure-23 residual of any rank, L≡1 mod23, so L=13335 is impossible. The stated compatible mixed residuals satisfy an exact product congruence.",
+      "attribution": "Director combined Team Nonexistence’s countercontrol, exact output budgets and per-order signs; Team Nonexistence independently checked the residue table, extension and control.",
+      "source": "../order-signature-exact-closure/order-signatures.md",
+      "depends_on": [
+        "exceptional-output-supply",
+        "forced-supplier-local-barrier"
+      ],
+      "candidate_scope_and_significance": "Separates full per-output character information from finite extra-prime screens and closes an infinite-height one-supplier construction subtype.",
+      "open_obligation": "Multiple suppliers, other orders and the genuine unrestricted mixed residual remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
