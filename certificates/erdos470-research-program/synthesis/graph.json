@@ -411,6 +411,39 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "duet-terminal-digit",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For odd deficient H, a fresh prime q and first nonnegative excess e at Hq^j, if e is a subset sum of divisors of H, then every Hq^b for b≥j is semiperfect.",
+      "attribution": "Claude Duet; director and Team Nonexistence checked the proof and its strictly primitive scope",
+      "source": "https://github.com/Pascallisch/open-math-agents/blob/fa135b2d89054bd814924429535737141f6fe271/certificates/erdos470-gcd-three/c2a-digit-certificate/README.md",
+      "depends_on": [
+        "excess",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "A certificate for arbitrarily many prime factors of H.",
+      "open_obligation": "For a least example the first nonnegative excess is the final excess. Prove a structural reason a representation exists in at least one deletion.",
+      "combine_with": [
+        "two-row-test"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-row-test",
+      "status": "disproved unrestricted hypothesis",
+      "statement_and_hypotheses": "Two lowest divisor rows always represent the first nonnegative excess after attaching an odd prime power to an odd deficient H. Counterexample H=3745,q=3,j=3,E=5130.",
+      "attribution": "Director counterexample and direct finite certificate; based on Claude Duet’s criterion",
+      "source": "../terminal-row-strategy/row-strategy.md",
+      "depends_on": [
+        "duet-terminal-digit"
+      ],
+      "candidate_scope_and_significance": "The weakness occurs already at four prime factors, and this control has a proper abundant divisor.",
+      "open_obligation": "Determine whether strict primitivity and the choice of the deleted prime force a usable representation.",
+      "combine_with": [
+        "primitive"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "two-witness",
       "status": "Lean-checked implication",
       "statement_and_hypotheses": "Odd n>0 with σ(n)=2n+2 has n.Weird ∧ Odd n in Mathlib.",

@@ -1,0 +1,3 @@
+{'inputs': 784, 'second_row_subset': 30, 'one_extra': 76, 'duet': 678}
+first nonnegative level, final level, certificate [((1, 1, 'duet'), 207), ((1, 1, 'one_extra'), 13), ((1, 2, 'duet'), 207), ((1, 2, 'one_extra'), 13), ((1, 3, 'duet'), 207), ((1, 3, 'one_extra'), 13), ((2, 2, 'duet'), 27), ((2, 2, 'one_extra'), 17), ((2, 2, 'second_row_subset'), 12), ((2, 3, 'duet'), 27), ((2, 3, 'one_extra'), 17), ((2, 3, 'second_row_subset'), 12), ((3, 3, 'duet'), 3), ((3, 3, 'one_extra'), 3), ((3, 3, 'second_row_subset'), 6)]
+unresolved sample []

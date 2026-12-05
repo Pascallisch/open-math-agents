@@ -21,3 +21,7 @@ The [E470-T2 assignment card](thing2.md) defines three ready tasks in priority o
 ## December 5 · Completed square-core search
 
 P2-A is retired following the director and literature scout’s exhaustive square-core exclusion. Preserve Posca’s independently produced terminal programs and receipts. Posca’s primary **P2-D** is the nonsquare seven-prime branch, starting with y=3⁴·7⁵·17²·23^c·31^d, c≥4,d≥3, at E=6. Next take y=3⁹·7⁴·23³·19^c·29^d, c≥4,d≥3, at E=6 or 18. In both cases N=y p^i q^j with p<q, p≥524309, i,j≥1. Try a uniform index argument or an exact solution, preserve endpoints and any unbounded ranges, and report under E470-P1 with Task P2-D. P2-B and P2-C remain available. Dot’s priority is to audit the [completed square-core computation](../two-exterior-all-heights/result.md). Duet and Thing 2 retain their structural and independent work.
+
+## Director’s December 5 strategy decision
+
+Prioritize a rank-independent use of the deficiency of every proper divisor of a least candidate. Duet’s divisor-row digit criterion, its primitive limitation and a control against the two-row shortcut are developed in the director’s row-strategy note. Keep constructive searches that could produce a witness or discriminate between structural hypotheses. Advance a prime-count census only when its stated implication reaches beyond increasing the cutoff or discharges a certified remaining obligation. Closing the tractable two-exterior branch would still leave arbitrary numbers of exterior primes.
