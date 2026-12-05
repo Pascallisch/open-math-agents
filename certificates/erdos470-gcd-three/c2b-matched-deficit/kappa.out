@@ -1,0 +1,6 @@
+C=105 sigma=192 G=6 sigma/G=32={2: 5} excluded primes=[2] kappa=3 max remaining blocks forcing k=1: 1
+C=40005 sigma=79872 G=6 sigma/G=13312={2: 10, 13: 1} excluded primes=[2] kappa=3 max remaining blocks forcing k=1: 1
+C=665813 sigma=665814 G=2 sigma/G=332907={3: 1, 110969: 1} excluded primes=[] kappa=2 max remaining blocks forcing k=1: 0
+C=906465 sigma=1693440 G=210 sigma/G=8064={2: 7, 3: 2, 7: 1} excluded primes=[2, 3, 7] kappa=5 max remaining blocks forcing k=1: 2
+check 105 random multiples violating claim: 0
+check 906465 random multiples violating claim: 0

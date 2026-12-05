@@ -86,3 +86,10 @@
 - **Proof, L < q ≤ 846628.** Holes below F sit only in the first band (s, q+92) and 16 critical q-blocks.
 - **Theorem S (exact check).** Covers all 25 primes q ∈ (L, 787123] against all about 1.4M prime pairs: no weird singleton-pair completion. This is sharp at 787290.
 - **Exceptions, 787123 < q ≤ 787290.** 14 cells, plus one first-band value.
+
+## Checkpoint 16 (2026-12-05), C2-B: matched deficiency for any seed
+
+`c2b-matched-deficit/`.
+- **Lemma Π.** D(M)/G is coprime to Π = {primes of σ(C)/G dividing 2C}.
+- **Lemma MD.** A failed fold with t remaining primes forces D/G ≤ 2t − 1 at any rank. So D = G whenever 2t − 1 < κ; for 906465, κ = 5 and t ≤ 2.
+- **Theorem HC(G).** The director's half-deficiency carry holds with a general G, under a size window instead of a rank cap.
