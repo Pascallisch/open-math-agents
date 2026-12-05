@@ -1,0 +1,4 @@
+V residue modulo 8064: 5513 values checked coprime to seed: 9709 ceiling inclusive: 100000000 hits: []
+last-block inversion at rank one V=p^a forces composite base: 15
+Unrestricted two-prime terminal q rows (last value then stable): {17: [91, 129, 132], 19: [59, 70, 71], 23: [39, 42], 29: [29, 30]}
+Both prime q residuals (p=19,q=59 or 71) fail the exact inverse.

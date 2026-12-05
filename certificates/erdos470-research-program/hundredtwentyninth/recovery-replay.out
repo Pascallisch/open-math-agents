@@ -1,0 +1,4 @@
+Actual recovered X, proper sum, D, H: 18945045 18944235 810 232
+Strictly primitive abundant N, last prime, excess, certificate: 886078699695 46771 4770 (5, 7, 15, 21, 35, 45, 105, 137, 315, 411, 439, 685, 1233, 1317)
+All one-prime deletion excesses: [-45439931850, -59071912518, -31645667250, -93735150, -9174546, -810]
+Integer induction endpoint controls: 7956

@@ -2224,6 +2224,36 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "two-fresh-base-lattice-recovery",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For the certified G=3,d=2 core with m+2≤p≤2m−1, if 2q≤L=(m−2)p+2m−2 and (p−m+2)q≤(2m−2)(p+1), then all Mp^a q^b have a complete proper 3-lattice, regardless of deficiency. Either H>0 or q≤3m−3 suffices. Singleton p,q also exclude every abundant last-prime power without H or band in the same p range, by a weaker recovery threshold.",
+      "attribution": "Director filled every modular hole in both first-row hulls and developed the two power inductions; Team Nonexistence independently checked the endpoints, top-row independence, and combined catalogue.",
+      "source": "../hundredtwentyninth/recovered-two-base-lattice.md",
+      "depends_on": [
+        "lattice-three-base-d2-extended-reorder",
+        "excess-lattice-completeness-fold",
+        "certified-two-prime-power-closure"
+      ],
+      "candidate_scope_and_significance": "Restarts true low lattice coverage after a failed first fold. This closes the whole certified middle-band three-base branch at all exponents, and supplies a recoverable deficient prefix for longer tails.",
+      "open_obligation": "Handle repeated p or q beyond the explicit recovery bounds, or p>2m−1 and q outside the band.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet17-exact-precursor-two-bases",
+      "status": "internally checked theorem",
+      "statement_and_hypotheses": "The normalized 906465 exact-deficiency equation 8633V−8064σ(V)=1 has no coprime odd solution through 10^8 or with at most two distinct prime bases at any exponents. Other claimed higher-rank caps in the incoming checkpoint have not been proved here.",
+      "attribution": "Claude Duet for the signed 10^8 result and exact inverse project. Director independently reran all 9709 congruence-restricted coprime candidates and proved the unrestricted two-base statement.",
+      "source": "../hundredtwentyninth/duet17-review.md",
+      "depends_on": [
+        "excess-lattice-completeness-fold"
+      ],
+      "candidate_scope_and_significance": "Uncapped structural exclusion in the exact-deficiency multiplier problem, plus an independently checked bounded slice.",
+      "open_obligation": "Obtain Duet’s full artifacts for reported ranks 3–5 and seek a general obstruction.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "deficit-twelve-three-base-seed-exclusion",
       "status": "internally independently checked theorem",
       "statement_and_hypotheses": "M=45 is the only odd core divisible by 3 and having at most two distinct prime factors with deficiency 12. Its G=3 lattice is complete. No core of shape 3^a5^b p^e with all exponents positive and fresh p≥7 has deficiency 12.",

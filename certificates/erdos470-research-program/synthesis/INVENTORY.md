@@ -4,6 +4,18 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+December 5 recovered-lattice tranche. Director read the independent parity-free hole repair and all exponent induction margins, reproduced the concrete deficient interval by an exact bitset, and reconstructed an abundant strict control certificate. Director also independently read and audited Duet's latest available checkpoint title. Only its 10^8 claim was reproduced; the uncapped two-base proof is separate.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredtwentyninth/recovered-two-base-lattice.md | 14589d9f11f19309de9363ef60c1c73324990fda4f19a39647b39b593ea893a0 |
+| hundredtwentyninth/recovery-replay.py | e890656d531da2b1dce9b6b662118b679504f9e4bbe958dd496081cc3f11b72c |
+| hundredtwentyninth/recovery-replay.out | 3e01ecfd104de8d6cd4ccf2871d186f16fb1bd3c06d056c7c7b290cd05f60579 |
+| hundredtwentyninth/lattice-three-base-d2-reorder-audit.md | e5d08e464efb4a4e17fb65f3c5a5a4bbd21f4882bfa4a79c1a899fce1b3f2802 |
+| hundredtwentyninth/duet17-review.md | 7dd0165180dccbe700913979632d2e8dce5a48cf22e4ecabb41b8a1fd4011349 |
+| hundredtwentyninth/replay-duet17-interval.py | 97f96ae8d8a1a816a8550dc22ff0d6cebf8374742f99e54b99bfa9cdab746552 |
+| hundredtwentyninth/replay-duet17-interval.out | 279ddf86510bc344114422a1754cef673c0fc257c93f6d3edc742dd7d7390018 |
+
 December 5 exterior narrow-center tranche. The director verified the forced support, the maximal singleton-pair saturation and all three corner packets. Team Nonexistence independently expanded each symbolic identity and checked the endpoint.
 
 | Current artifact path | SHA-256 |
