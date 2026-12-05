@@ -44,3 +44,11 @@
 - **G cores with d ≥ 3.** A terminal prime cannot escape the chain (q < 2H/d ≤ s − 5), so every such terminal power is semiperfect unless E = 2.
 - **G cores with d ≤ 2.** The leftover cases are pinned down exactly: d = 1 gives q ∈ {H+2, 2H−3}, and d = 2 gives q = H − 2.
 - **Checks.** On 784 small cases the certificate never fails. On the 46 G cores, 3,366 terminal primes produce 0 escapes. The 945 control passes, and 2205 is a countercontrol showing the certificate is not necessary.
+
+## Checkpoint 11 (2026-12-05), Task C2-B, progress
+
+`c2b-deficient-perfect/`.
+- **Census.** Up to 10^16, the only odd deficient-perfect numbers are 1 and 3003².
+- **Theorem T.** The last prime-power block of a deficient-perfect y = Hq^b obeys d·q < σ(H) + H/q^(b−1) + σ(H)/(q−1), and the cases d = 1 and d = 2 are impossible. So for a G-prefix chain, the last step can never escape, G(y) holds, and 2g is a sum of old divisors whenever g > 1.
+- **Templates.** A one-term template family, m | g with m a sum of smaller divisors of m·v, covers 3003², which has no G-prefix.
+- **Open.** Escapes at a non-final block, and g = 1.
