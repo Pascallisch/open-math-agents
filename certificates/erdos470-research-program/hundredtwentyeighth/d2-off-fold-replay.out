@@ -1,0 +1,6 @@
+lattice complete M, normalized deficiency: 15 2
+lattice complete M, normalized deficiency: 105 6
+lattice complete M, normalized deficiency: 1155 2
+inverse template hits (M,a,b,r,e,q): [(1155, 1, 1, 7, 1, 11)]
+strict abundant semiperfect N,E: 1890052761135 3410850
+exact excess proper-divisor certificate: [1170015, 1165395, 233079, 168105, 167145, 166485, 106365, 52833, 33621, 33429, 33297, 21273, 21189, 15195, 15135, 4803, 3039, 231, 165, 33, 15, 3]

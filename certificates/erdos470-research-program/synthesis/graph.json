@@ -2147,6 +2147,66 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "extended-terminal-repair-digits",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a fresh repair prime z in the seam band [G(d−1)+F,G(m−d+1)−F], full old M divisors plus the single z coin supply every normalized digit through T=σ(M)/G+floor((z−F)/G), instead of only σ(M)/G. Independent scaled copies transfer this extra span to the exact first abundant crossing of z, at arbitrary rank and exponent.",
+      "attribution": "Director discovered extension via the upper ordinary full-M center; Team Nonexistence independently audited all intervals and row disjointness.",
+      "source": "../hundredtwentyeighth/extended-repair-digits.md",
+      "depends_on": [
+        "center-repaired-terminal-crossing"
+      ],
+      "candidate_scope_and_significance": "Extends digit length past the old divisor-sum limit without spending an additional divisor in a row.",
+      "open_obligation": "Find an admissible repair band and row order in the uncovered prime-size ranges.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "bounded-prime-ratio-unbounded-rank",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Let deficient odd M be 3-lattice complete with proper center radius F and normalized d>0. Every abundant extension by any number of fresh odd prime powers whose bases lie in [3(d−1)+F,3(m−d+1)−F] is semiperfect. With least prime 3 and F≤m−4d+5, only the upper prime bound is needed.",
+      "attribution": "Director derived the first-crossing application; Team Nonexistence audited both the band endpoint and the mixed below-band soft-fold argument.",
+      "source": "../hundredtwentyeighth/extended-repair-digits.md",
+      "depends_on": [
+        "extended-terminal-repair-digits",
+        "excess-lattice-completeness-fold"
+      ],
+      "candidate_scope_and_significance": "Removes all restrictions on rank and exponents within the explicit prime-size band, with a fixed initial center.",
+      "open_obligation": "Control primes outside the upper band or construct a suitable recovered precursor during the crossing.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "lattice-three-base-d2-extended-reorder",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a certified d=2 three-base first failure, a banded largest r is impossible for a weird extension. If the middle q is banded, a weird extension must have p≤2m−3, H=m(p−1)−(p−m)q>0, and true normalized pair deficiency D<n/(T(q)σ(p^a)+1), n=2mp^a q^b.",
+      "attribution": "Team Nonexistence proposed actual finite deficit criterion; director developed automatic satisfaction in the nonabundant saturated pair and over-threshold p branch. Team Nonexistence independently checked the exact endpoints.",
+      "source": "../hundredtwentyeighth/extended-repair-digits.md",
+      "depends_on": [
+        "extended-terminal-repair-digits",
+        "certified-two-prime-power-closure"
+      ],
+      "candidate_scope_and_significance": "Reduces the banded three-base obstruction to thin finite deficiency despite abundant saturation; not a finite exponent census.",
+      "open_obligation": "Handle the very small positive D when H>0, or the middle prime outside the band.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-recovered-1155-control",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "The first soft fold can fail yet the actual extension be 3-lattice complete: 15→105 first uses p=7 beyond the sufficient threshold. The next actual M=1155 has normalized d=2 and ordinary center radius three. Its strictly abundant extension by 1009,1013,1601 is semiperfect.",
+      "attribution": "Team Existence found the actual cores, exact inverse and first certificate; director constructed an independent certificate using the extended repaired-row proof.",
+      "source": "../hundredtwentyeighth/d2-off-fold-1155.md",
+      "depends_on": [
+        "excess-lattice-completeness-fold"
+      ],
+      "candidate_scope_and_significance": "Separates failed sufficient conditions from true absence of lattice coverage on actual integers, and supplies a realized control with first new row p>S+1.",
+      "open_obligation": "Find and characterize further actual recovered precursors that allow a higher-scale continuation.",
+      "combine_with": [
+        "extended-terminal-repair-digits"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "deficit-twelve-three-base-seed-exclusion",
       "status": "internally independently checked theorem",
       "statement_and_hypotheses": "M=45 is the only odd core divisible by 3 and having at most two distinct prime factors with deficiency 12. Its G=3 lattice is complete. No core of shape 3^a5^b p^e with all exponents positive and fresh p≥7 has deficiency 12.",

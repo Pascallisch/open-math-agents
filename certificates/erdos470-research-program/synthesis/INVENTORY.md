@@ -4,6 +4,18 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+December 5 extended row and arbitrary-rank fixed-band tranche. The director reviewed the independent band and finite-deficit audit, reran Team Existence's actual inverse and checked a separately reconstructed divisor certificate with the larger initial row. Both small and large exponent cases are treated by exact crossing, not a finite cap.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredtwentyeighth/extended-repair-digits.md | afd819d4ae9bd257ed8052976ae968100aee5fbad19ee4928a81178ebddab591 |
+| hundredtwentyeighth/extended-repair-replay.py | 3e6a0af0817342f4235bdb74626a4853c151d269ecede2c53c4b9638e4a9e28d |
+| hundredtwentyeighth/extended-repair-replay.out | 0d654d7532473ad67c09bf9de79c870e30604e6882817b71a02e8205e70ae9b1 |
+| hundredtwentyeighth/lattice-three-base-d2-reorder-audit.md | 6f5009e23e875cb9abe8959459cf66eb2df03797b646c36949969172a027606c |
+| hundredtwentyeighth/d2-off-fold-1155.md | e83184738b44ec3e73620b27fa6ae281f732fc05b697fc917500c3eeca6d53e1 |
+| hundredtwentyeighth/d2_off_fold_control.py | b9c872e372a54ea03c906d39e9c8ea7abc81c6f4cb63b6d57ec9402ff1578c7b |
+| hundredtwentyeighth/d2-off-fold-replay.out | 618ee28ba5c09bb3adad289e5e58798fc834cbfa2a9287b88b75d15a6c4111f9 |
+
 December 5 repair-coin and reordered crossing tranche. Director read the independent argument including the simpler final-exponent recurrence and the exact reordering bounds. The actual control, two-base deficiency identity and three exponent intervals were separately checked.
 
 | Current artifact path | SHA-256 |
