@@ -1,0 +1,41 @@
+786887 S1 619262090265 height-one first (if any) None height >=2 exact first 8762768243460 all-height floor 619262090370
+786941 S1 619304586915 height-one first (if any) None height >=2 exact first 619345507830 all-height floor 619304587020
+786959 S1 619318752465 height-one first (if any) None height >=2 exact first 1332670209780 all-height floor 619318752570
+786971 S1 619328196165 height-one first (if any) 619261184220 height >=2 exact first 619261184220 all-height floor 619261184220
+all over-cap primes common floor: 619195984470
+beyond 786979 exact every-height first gap 67012680
+beyond 786983 exact every-height first gap 619334491860
+beyond 787021 exact every-height first gap 13498800
+beyond 787043 exact every-height first gap 3148110
+beyond 787051 exact every-height first gap 13499220
+beyond 787057 exact every-height first gap 11138190
+beyond 787067 exact every-height first gap 12593070
+beyond 787069 exact every-height first gap 12593070
+beyond 787079 exact every-height first gap 11138400
+Actual-admissible residue floors:
+unsafe 786887 None 54582987367650 every-height necessary E bound 619262090790
+unsafe 786941 None 619345507830 every-height necessary E bound 619304587230
+unsafe 786959 None 8764309656690 every-height necessary E bound 619318752990
+unsafe 786971 None 1332753488850 every-height necessary E bound 619328196690
+beyond-admissible 786979 None 619334492910
+beyond-admissible 786983 None 619337640390
+beyond-admissible 787021 55210890 55210890
+beyond-admissible 787043 12592650 12592650
+beyond-admissible 787051 619320319590 619320319590
+beyond-admissible 787057 67019190 67019190
+beyond-admissible 787067 59029950 59029950
+beyond-admissible 787069 68474910 68474910
+beyond-admissible 787079 619398235050 619398235050
+beyond-admissible 787091 11138610 11138610
+beyond-admissible 787099 619360451430 619360451430
+beyond-admissible 787123 12593910 12593910
+beyond-admissible 787139 3148530 3148530
+beyond-admissible 787153 3148530 3148530
+beyond-admissible 787181 3148530 3148530
+beyond-admissible 787187 1693650 1693650
+beyond-admissible 787207 1693650 1693650
+beyond-admissible 787217 787290 787290
+beyond-admissible 787243 1693650 1693650
+beyond-admissible 787261 1693650 1693650
+beyond-admissible 787277 1693650 1693650
+beyond-admissible 787289 1693650 1693650

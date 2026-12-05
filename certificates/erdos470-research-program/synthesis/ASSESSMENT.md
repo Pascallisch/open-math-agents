@@ -262,3 +262,7 @@ The carry-graph result now has an analytic proof for any deficient core with suf
 ### Only the holes in the excess lattice matter
 
 The exact lower holes after a repaired near-cap prime power form an affine recurrence. Modulo three there is a necessary and sufficient protection condition on the top of the old low fringe. This preserves representation of every possible excess in an arbitrary sequence of permitted repairs and ordinary steps until first abundance, without asking that every old hole remain unchanged. For core 906465 six previously unresolved fringe-changing primes are safe, while four genuinely lose a blanket lattice and must be checked at their actual excess. This is a new ordering obstruction rather than another bounded whole-number search.
+
+### An actual excess must pass more than divisibility
+
+For odd coprime descendants of 906465 the quotient E/210 is coprime to 42, not just an integer. That removes every coarse first gap in the current tables except one. The first admissible gaps can now be computed exactly across the seed boundary at all exponent heights, by bounded quotient intervals and literal stability of denominations below the reported gaps. Sharp-looking omissions at inadmissible residues are not obstructions. The next arithmetic step is to relate the actual excess of a multi-block descendant to the remaining admissible holes.

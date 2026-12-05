@@ -4438,6 +4438,36 @@
       "open_obligation": "Cannot yet force an admissible ordering, a safe lattice at unsafe primes, or a representation at genuine beyond-s jumps.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "coprime-suffix-excess-unit-filter",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For G=gcd(2H,σ(H)), a=2H/G and b=σ(H)/G, a coprime extension V has E(HV)/G≡−aV mod b. Thus any prime of b forbidden in V is forbidden in E/G. At H=906465, all odd coprime descendants must have gcd(E/210,42)=1.",
+      "attribution": "Director general and specialized congruence, Team Nonexistence independent check",
+      "source": "../hundredseventyfourth/true-excess-floors.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Eliminates numerically missing residues before invoking divisor-sum obstruction, at all ranks and exponents.",
+      "open_obligation": "No converse on arithmetic attainability.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "seed906465-exact-admissible-excess-floors",
+      "status": "internally checked theorem and exact computation, independent transition replay",
+      "statement_and_hypotheses": "For H=906465 and every fresh q above its old cutoff, exact first missing eligible excess up to proper-divisor capacity is given in the audited tables, or by unbounded q>787290 with first eligible gap 787290. The four formerly unsafe inside-band q imply actual excess ≥619262090790 for any odd weird coprime descendant at any exponent. Across all 15 over-cap q≤s the common bound is 619195984890.",
+      "attribution": "Director lower-hole queue and independent true-coin interval arithmetic; Team Nonexistence independent exact q786983 replay, congruence and stability check; Duet earlier near-cap measurements credited",
+      "source": "../hundredseventyfourth/true-excess-floors.md",
+      "depends_on": [
+        "near-cap-exact-three-lattice",
+        "near-cap-lower-hole-affine-orbit",
+        "coprime-suffix-excess-unit-filter"
+      ],
+      "candidate_scope_and_significance": "Replaces early spurious holes with arithmetic-compatible bounds, at arbitrary height and no prime ceiling in q>s.",
+      "open_obligation": "Eligible holes need not be actual excesses and may be filled by later blocks; general beyond-s paths remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
