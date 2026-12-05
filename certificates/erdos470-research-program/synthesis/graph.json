@@ -4094,6 +4094,21 @@
       "open_obligation": "Even fresh blocks can supplement q. The odd c=1 case was not excluded.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e14-two-odd-all-dyadic-suppliers",
+      "status": "internally independently reproduced exact certificate",
+      "statement_and_hypotheses": "With exactly two fresh odd-exponent bases on the fixed four-base square cofactor, a hypothetical E=14 equation whose odd block supplies 7 cannot have 4 dividing that block successor. All q mod 7 and 8 classes are covered at arbitrary heights.",
+      "attribution": "Director parity and explicit all-height cover; independent Team Nonexistence residue and endpoint audit, plus integer-only cross-check",
+      "source": "../hundredsixtysixth/e14-all-dyadic-supplier-orders.md",
+      "depends_on": [
+        "e14-two-odd-height-closure",
+        "e14-moving-dyadic-partner-cycles"
+      ],
+      "candidate_scope_and_significance": "Removes both supplier-order and dyadic input congruence restrictions from the previous result with a finite, fully checking certificate.",
+      "open_obligation": "Supplier exponent 1 mod4 in the same shape remains; other support profiles not excluded.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

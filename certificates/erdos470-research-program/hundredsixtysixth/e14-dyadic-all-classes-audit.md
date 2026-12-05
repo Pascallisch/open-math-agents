@@ -1,0 +1,11 @@
+# Independent audit of the two-exterior dyadic-supplier certificate
+
+Assume 2σ(H)=3H+7 and H=Aq^a r^t, where A is a square supported exactly on 5,7,89,97, a,t are odd, 4|a+1, and the q-block is the sole 7-supplier. There are no additional fresh bases in this statement. The fixed exponent floors are (2,4,2,4): nonzero σ(H) mod3 makes the 5/89 exponents even and excludes successor multiples of 3 at 7/97. Both q,r are 1 mod3. Since q+1 and q²+1 divide its block sigma and 5∤σ(H), q≡1 mod5. The 7-order dividing a+1 is 1 or 2, because 3∤a+1, so q≡1 or6 mod7. Finally H nonsquare gives H≡3 mod8, so r≡3q mod8.
+
+The first primes in q mod8 classes 1,3,5,7 are respectively 2521,211,421,631 for q≡1 mod7, and 601,811,181,1231 for q≡6 mod7. For each class let M=(302155/202752)q0/(q0−1), saturating the four core bases and the least possible q. Since I(H)>3/2, the second fresh base satisfies
+
+    r < (3/2)/(3/2−M) = 1+M/(3/2−M).
+
+Additionally r≡1 mod3, r≡3q mod8, r+1 is coprime to the four core bases (the q-block alone supplies 7), and the minimum square core times the r-singleton has index <3/2. The last condition is necessary because otherwise the exact target 2σ(H)−3H=7 is exceeded after adding q≥181. These filters give the r-list sizes 1,5,3,1 and 1,1,13,1 in the two 7-order cases.
+
+The independent verifier `check-e14-dyadic-certificate-independent.py` reads the director's locally generated certificate and recalculates all finite indices as sums of reciprocal powers. It verifies each recorded split has both children, so its exponent ranges partition exhaustively; checks every rational lower/upper decision and the strict target 7 endpoint; recomputes each prefix maximum and the prime bound q<3/(3−2I(prefix)); and checks that exactly all primes in the resulting progressions are included. It reproduces 26 r-list incidences, 72 (r,q,exponent-type) cases, 92 prefix and 318 terminal nodes. Allowing the order-one q supplier exponent to start at 3 and increase by 4 deliberately overincludes the extra 7|(a+1) requirement, so the closure remains valid. This verifier checks the certificate and all listed range boundaries; it is not a general exclusion of configurations with extra even-exponent exterior bases.

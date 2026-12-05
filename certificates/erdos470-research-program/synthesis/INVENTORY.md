@@ -927,3 +927,5 @@ Personally audited both E14 terminal identities and scoped weirdness equivalence
 Personally checked the nonsquare dyadic and both output-character identities, compared the independent audit and replayed the local first prime and saturation. [Proof and replay](../hundredsixtyfourth/e14-nonsquare-supplier.md)
 
 Personally read Team Existence’s CRT source, its exact factor list and Lucas verifier, and replayed all certificates. Derived the all-height two-prime cover and verified it with a separate rectangle proof, checked by Team Existence independently. Integrated Team Nonexistence’s moving-kernel cycle audit and the local Lean implication and converse.
+
+Personally checked full parity and both supplier orders, all input-output exclusions, generated 410 boxes and wrote an independent integer cross-multiplication checker. Team Nonexistence rederived the residue lists and separately verified coverage.
