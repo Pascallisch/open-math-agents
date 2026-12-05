@@ -4,6 +4,21 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+Director checked exact deficiency congruences, the individual square condition, all cycle endpoints, and the signed partner identity even with an arbitrary number of other odd exponents. The two signedness patterns and control primality were replayed via exact arithmetic.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredfiftieth/8633-kernel-output-audit.md | 930c2dfbfac73c8acf6994fabf138bf2de5cbd80964846279a27412aa7b17b21 |
+| hundredfiftieth/RESUME.md | 2102faff204a1e89af74f0b9839be120172f8439771fa630816bd2fdbe62e505 |
+| hundredfiftieth/check-high2.out | 8ac1af4a2a81f896151cc6597ecf6bea12cf87cb7860ff1d1134fe7c6f0f1663 |
+| hundredfiftieth/check-high2.py | 381f006321e21f066c92e40d1c36b763cd2126eb6d65cf2724dad27e7608d066 |
+| hundredfiftieth/check-local-control.out | 485730cc3765e963e4d8bf724ed3efb693919fee3d791dd1020ec5530d2449ff |
+| hundredfiftieth/check-local-control.py | 7265317e4c4cbffe49acda5c1bbc57dd6faf86f2085c99f7b04d02934d609e78 |
+| hundredfiftieth/dyadic-successor-signatures.md | b388a47db673abec11808d5891b62bdf7a49f18816383235c7537a1453262b58 |
+| hundredfiftieth/general-high2-signature.md | 0e5f4dca001c4c9ac9bd38a0c968b85c28c9c4ea782027c8a9ae2b35ea45ebf5 |
+| hundredfiftieth/high2-successor-audit.md | 9476f665ddccf5285ec8fddf78f7be1f6483b03fe806b361f0f9e1cfd7264f70 |
+
+
 Director checked the stronger older ordinary-cap conditions, the exact normalized coprimality bound and the actual smallest eligible prime saturation comparison.
 
 | Current artifact path | SHA-256 |
