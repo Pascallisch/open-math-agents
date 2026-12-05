@@ -2114,6 +2114,53 @@
         "certified-two-prime-power-closure"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "center-repaired-terminal-crossing",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For deficient G-lattice-complete M with proper center [F,G(m−d)−F], designate a fresh repair prime r between G(d−1)+F and G(m−d+1)−F. Repair each proper/full old row w using the single independent coin rw. If the other fresh rows fold by pᵢ≤hᵢ₋₁+1, h₀=σ(M)/G and hᵢ=hᵢ₋₁σ(pᵢ^aᵢ), their deficient precursor X has all G-multiples through σ(X) available among proper divisors of Xr. Every abundant Xr^c is semiperfect.",
+      "attribution": "Director synthesized the repaired-row construction and exact crossing with Team Nonexistence’s low-excess idea; Team Nonexistence independently audited disjointness, exponent transport and thresholds.",
+      "source": "../hundredtwentyseventh/center-crossing-bridge.md",
+      "depends_on": [
+        "excess-lattice-completeness-fold",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "At arbitrary rank and final exponent, an independent prime coin per row can recover an arithmetic lattice even when neither ingredient supplies it alone.",
+      "open_obligation": "Guarantee an admissible repair prime, suitable ordering, and fold chain for more general deficient prefixes.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "lattice-three-base-d4-reorder",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "In a normalized-deficit-four first failure with three fresh prime bases, add G=3, m≥17 and ordinary proper center radius F≤m−10. Reorder to make the middle prime the final crossing base and independent repair coin; all abundant completions are semiperfect at every exponent. In the certified 5·3^a family (a≥3) exactly-three-base first failure can thus have only d=2.",
+      "attribution": "Director derived the reordered bridge and the cubic endpoint; Team Nonexistence independently checked all arithmetic and the subclass transfer.",
+      "source": "../hundredtwentyseventh/center-crossing-bridge.md",
+      "depends_on": [
+        "center-repaired-terminal-crossing",
+        "lattice-three-base-d6-excluded",
+        "lattice-two-base-first-failure"
+      ],
+      "candidate_scope_and_significance": "Eliminates d=4 from the certified three-base problem even when the largest new prime is quadratic in normalized precursor size.",
+      "open_obligation": "Handle d=2 via better first-row coverage or controlled alternatives to the repair band.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficit-twelve-three-base-seed-exclusion",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "M=45 is the only odd core divisible by 3 and having at most two distinct prime factors with deficiency 12. Its G=3 lattice is complete. No core of shape 3^a5^b p^e with all exponents positive and fresh p≥7 has deficiency 12.",
+      "attribution": "Team Existence found and certified M=45 and the at-most-two-prime classification. Director derived the all-exponent three-base extension and fixed two singleton algebra coefficients; Team Existence independently checked and reproduced the corrected proof.",
+      "source": "../hundredtwentyseventh/d4-lattice-45-family.md",
+      "depends_on": [
+        "excess-lattice-completeness-fold"
+      ],
+      "candidate_scope_and_significance": "Limits actual supply of G=3,d=4 controls without treating relaxed normalized inputs as realized precursors.",
+      "open_obligation": "Classify actual higher-rank D=12 cores, or prove the needed center condition directly.",
+      "combine_with": [
+        "lattice-three-base-d4-reorder"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

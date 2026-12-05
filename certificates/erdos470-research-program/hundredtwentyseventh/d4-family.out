@@ -1,0 +1,7 @@
+M=45 sigma, deficiency, lattice 3-multiples: 78 12 [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33]
+proper-sum holes: [2, 7, 11, 22, 26, 31]
+M=45·p, p and exact deficiency: 7 6
+M=45·p, p and exact deficiency: 11 54
+M=45·p, p and exact deficiency: 13 78
+M=45·p, p and exact deficiency: 17 126
+all T endpoints and finite arithmetic controls: PASS

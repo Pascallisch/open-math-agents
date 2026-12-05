@@ -4,6 +4,18 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+December 5 repair-coin and reordered crossing tranche. Director read the independent argument including the simpler final-exponent recurrence and the exact reordering bounds. The actual control, two-base deficiency identity and three exponent intervals were separately checked.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredtwentyseventh/center-crossing-bridge.md | c26bc73c53df05c11c80bae83fe094e2ca21227f1afe04d1d1def72c679ae36f |
+| hundredtwentyseventh/bridge-replay.py | 779178a5b573097109dd6c824b7662f5079571f6c54b675c6430e72f11b19caa |
+| hundredtwentyseventh/bridge-replay.out | d224fde988988cacd337f79ce83e4716a01585f19040cc625c9eb535fa3c3de1 |
+| hundredtwentyseventh/lattice-three-base-d4-frontier.md | 2bf3b509644c22c9e1f71bd530bc8a6a4d0788867fd6fcb8165f656782d1d457 |
+| hundredtwentyseventh/d4-lattice-45-family.md | 1f2894263555a4a5e4b4cb121a95f364c2ac0397d8e9290be61eb111b49eaadb |
+| hundredtwentyseventh/d4_lattice_45_family.py | 792540204e1aef5b0e52dfa5cfdca3186213ece4b24cb114a17a089dfafc703f |
+| hundredtwentyseventh/d4-family.out | de7fdf5b846d1d84df96c0c55c1efe3e5a6335aae9bab8a2bdcbd74f05814fb4 |
+
 December 5 arbitrary-power and three-base tranche. The director reviewed the original corner arguments and both team audits, reproduced twelve explicit divisor certificates and ran the exact 19-corner census. Team Nonexistence matched the census using a different all-exponent infinity-box partition. The side-by-side proofs distinguish realized controls from formal index relaxations.
 
 | Current artifact path | SHA-256 |
