@@ -1001,6 +1001,38 @@
         "reciprocal-mass-shell"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "last-outlier-exponent",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For odd strictly primitive weird N=MBqᵃ with one unfolded prime q, a dense shell M, g=5Y³, and the partial interval [g,W−g], E≥g forces a≤2. The deletion deficiency δ is below 2gM/s(M) and is divisible by gcd(2MB,σ(MB)); at a=2 the only candidate q is floor(σ(MB)/D)+1 with D=2MB−σ(MB).",
+      "attribution": "Team Nonexistence supplied the initial near-perfect reduction; director supplied the exponent bound, exact inverse, sharper bound and gcd test; Team Nonexistence and literature scout independently audited the principal deductions.",
+      "source": "../outlier-exponent-and-kernel/last-prime.md",
+      "depends_on": [
+        "reciprocal-mass-shell",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Removes every cube and higher last outlier in the high-excess branch, and leaves one candidate at exponent 2 for any fixed folded prefix.",
+      "open_obligation": "Handle singleton outliers and multiple unfolded primes; exploit the near-perfect deficiency.",
+      "combine_with": [
+        "half",
+        "deficient-block-pruning"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "input-exponent-divisors",
+      "status": "internally independently checked conditional theorem",
+      "statement_and_hypotheses": "Assume 64σ(t)=77t+1, gcd(t,1155)=1, and fixed squarefree kernel K. For L|77K, if a full input block qᵃ has q≡1 mod L and q≡−1 mod 4(77K/L), then every odd prime v|a+1 is a nonzero square modulo L. At L=7 the unit-residue table refines the allowed 3-producing prime bases.",
+      "attribution": "Team Existence supplied the coupled character, first cyclotomic obstruction and full residue table; director generalized to all odd divisors of a+1 and combined with the mandatory factor 3; literature scout independently audited.",
+      "source": "../outlier-exponent-and-kernel/exponent-divisors.md",
+      "depends_on": [
+        "sparse-231-witness"
+      ],
+      "candidate_scope_and_significance": "Eliminates whole prescribed cofactor support and exponent classes at arbitrary ranks.",
+      "open_obligation": "The remaining classes support local examples; an exact equality or global incompatibility remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
