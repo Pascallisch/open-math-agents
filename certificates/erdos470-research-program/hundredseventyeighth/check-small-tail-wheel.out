@@ -1,0 +1,21 @@
+small tail residue comparison 4 4 12
+small tail residue comparison 5 2 14
+small tail residue comparison 6 1 12
+small tail residue comparison 7 3 14
+small tail residue comparison 8 8 15
+small tail residue comparison 9 14 18
+small tail residue comparison 10 19 20
+small tail residue comparison 11 25 22
+small tail residue comparison 12 30 24
+small tail residue comparison 13 36 26
+small tail residue comparison 14 45 27
+small tail residue comparison 15 53 29
+small tail residue comparison 16 64 31
+two singleton sign after shift 0 1 -z**2 - 563*z - 79218
+two singleton sign after shift 0 2 -z**2 - 555*z - 76950
+two singleton sign after shift 1 2 -z**2 - 551*z - 75780
+one singleton abundance (1, 2, 2) 20*z**3 + 17272*z**2 + 4971800*z + 477027450
+one singleton abundance (2, 1, 2) 28*z**3 + 24156*z**2 + 6946184*z + 665766690
+one singleton abundance (2, 2, 1) 44*z**3 + 37684*z**2 + 10758200*z + 1023765570
+21 exact polynomial omission certificates verified
+only possible atom-collision case with required primes: [315]

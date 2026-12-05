@@ -278,3 +278,7 @@ After the exact unit filter, a moving ordinary/near-cap order needs to preserve 
 ### What a beyond-s obstruction actually looks like
 
 Duet's verified clean/dead digit rules distinguish an empty radix class from a large but finite gap. In the moving minimal 105-tail class, an exact empty-digit test survives without the full clean-band margin: just one specified low-hole sum or difference can cause emptiness. After the original marked block and ordinary folds, the possible short differences come from the original two finite source/shift sets, not from the number of holes. The actual-excess band repair from the preceding packet applies even if a digit is empty. This is closer to the original obstruction, but much larger actual excess and additional repaired blocks remain open.
+
+### Some large jumps are ruled out before a divisor-sum argument
+
+At the sharp tail budget the distinct-prime offsets cannot satisfy both abundance and the small-prime residue exclusions. In the 906465 moving lane the 105-prime jump beyond the proper-divisor sum is impossible even at saturated exponents. This supersedes the need to bridge its ten putative offsets. The general minimum-deficiency large jump has one possible triple, with exact omission identities at seven divisor classes and a residual core of index just below 3/2. The remaining obstruction is not the next rank slice. It is either a larger moving anchor, the lower-deficiency regime D<2m, or a rigidity question for 2σ(M)=3(M−1) in the stated exceptional family.

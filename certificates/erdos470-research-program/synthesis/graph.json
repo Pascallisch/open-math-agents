@@ -4592,6 +4592,63 @@
       "open_obligation": "New repaired blocks after the marked start can alter short differences; complete representation of actual higher excess remains open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "residue-packed-minimum-tail",
+      "status": "internally independently checked theorem and exact replays",
+      "statement_and_hypotheses": "An odd deficient C with C≥16m² and D≥2m cannot become abundant using m≥35 fresh prime bases all above C−2m, at any exponents. Over multiples of 906465 with D≥210, m=105 requires q1≤C−338.",
+      "attribution": "Director residue-packing theorem and exact four-prime wheel; Team Nonexistence independent analytic and integer audit",
+      "source": "../hundredseventyeighth/minimum-tail-coprimality.md",
+      "depends_on": [
+        "minimal-beyond-s-offset-repair"
+      ],
+      "candidate_scope_and_significance": "Closes the genuine beyond-s branch at the minimum moving tail size, without a subset-sum anchor. At larger tail size bounds the residual reciprocal mass.",
+      "open_obligation": "For m=105 and enlarged F the shortened near-cap gap remains; no global rank bound.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "small-tail-exceptional-triple",
+      "status": "internally independently checked theorem and exact replays",
+      "statement_and_hypotheses": "If C odd deficient, C≥32m², s≥4m, D≥2m and all m fresh prime bases exceed s, no abundant completion exists except possibly m=3,D=6, bases C−4,C−2,C+2. Exactly one singleton and two squared powers are the three strictly primitive profiles.",
+      "attribution": "Director refinement and exact comparisons; independent Team Nonexistence proof audit",
+      "source": "../hundredseventyeighth/small-tail-wheel.md",
+      "depends_on": [
+        "residue-packed-minimum-tail"
+      ],
+      "candidate_scope_and_significance": "Cuts a minimum-deficiency sparse tail at arbitrary rank and exponents to one bounded-offset configuration.",
+      "open_obligation": "Cores with D<2m are untouched; resolve the three exceptional profiles in the unprotected congruence class.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "small-tail-symbolic-omissions",
+      "status": "internally checked theorem and two independent arithmetic implementations",
+      "statement_and_hypotheses": "For the exceptional three-prime completion, a divisor 5,7,9,11,13,17 or 19 of C suffices for semiperfection at all abundant exponent profiles. Otherwise C=3M, 2σ(M)=3(M−1), M≡17 mod20 nonsquare, and a residual completion has at least 27 distinct prime factors and exceeds 10^252.",
+      "attribution": "Director symbolic divisor-block identities and exact tests; Team Nonexistence independent illustrative d=15 identity, director second integer implementation for the entire table",
+      "source": "../hundredseventyeighth/small-tail-wheel.md",
+      "depends_on": [
+        "small-tail-exceptional-triple",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Closes the residual minimum-tail branch over these seven divisor classes, at arbitrary size.",
+      "open_obligation": "Need a flexible construction of omissions or an arithmetic obstruction for the remaining near-index 3/2 core.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-signed-resultant",
+      "status": "director independently checked lemma and 150 determinant controls; associated census not independently reproduced",
+      "statement_and_hypotheses": "For a normalized deficient T with integer α=T/3, s=σ(T)/6, δ=α−s, a deficiency-six extension Tp^e q with singleton q forces F_e(p) to divide the positive integer [α^(e+1)(s+1)^e+δ^e]/(α+1).",
+      "attribution": "Thing 2 separate-account Independent Synthesizer, actual return 719d3c04; director independent proof and replay",
+      "source": "../hundredseventyeighth/thing2-review.md",
+      "depends_on": [
+        "thing2-1365-rank13-prefix-verified"
+      ],
+      "candidate_scope_and_significance": "A reusable inverse for fixed exponent, singleton-last deficiency-six searches, sometimes replacing a prime scan.",
+      "open_obligation": "Producer reports new p1=257 and high 251-ray closures; the full numerical searches have not been independently replayed.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
