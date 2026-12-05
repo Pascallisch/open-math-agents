@@ -1630,6 +1630,22 @@
       "open_obligation": "Higher odd rank and non-isolated closed components remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "recovered-rank-free-last-prime",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For a recovered 906465 unitary precursor W of deficiency 210 and a deficient extension M with proper center radius F, spacing ≤210, low multiple-210 coverage except possibly W−105, and s(M)−2F+1≥630(F+D), every abundant fresh odd prime-power finish is semiperfect, at arbitrary predecessor rank.",
+      "attribution": "Director combined exact 2-adic seed arithmetic, local-window classification and the proper-row fold. Team Nonexistence independently checked overlap and all coverage hypotheses.",
+      "source": "../terminal-local-window/recovered-one-terminal.md",
+      "depends_on": [
+        "centered-terminal-two-exponent",
+        "recovered-low-band-bridge",
+        "single-terminal-deficiency-radius"
+      ],
+      "candidate_scope_and_significance": "Rules out an entire single-remaining-prime branch beyond a fixed-rank cutoff, even when predecessor and original core deficiencies differ.",
+      "open_obligation": "Obtain comparable coverage generally, or handle several irregular far blocks without assuming fold persistence.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
