@@ -160,3 +160,9 @@
 - **The cap at 906465.** It is sporadically exceeded. New holes appear first at s − 146, and adjacent holes only from s + 4.
 - **Seam-centre identity.** E(XU) = X − D/2 if and only if σ(X)(2σ(U) − 1) = 4XU. This forces v₂(σ(X)) = 2, which recovers the X − 105 exclusion for any seed.
 - **Not covered.** A genuine later jump.
+
+## Checkpoint 25 (2026-12-05), C2-B: first jump past the old proper-divisor sum
+[c2b-beyond-s](c2b-beyond-s/README.md). For a fresh prime q with s < q < H:
+- **Clean band (proved).** When μ = M − 2q ≥ 2F, α = H − q ≥ 2F and D ≤ s − 2F, every residue keeps an option in {0, 1, 2}. The singleton classes are K_0 = (μ − Z) ∪ (μ, α) ∪ (α + Z), K_1 = (s − Z) ∪ (s, q) and K_2 = Z. So the centre persists at every height, and the seam reappears as runs of length q − s − 1. This matches 917 cases.
+- **Dead band (proved).** When M/2 < q < H, every residue in (M − q, q) has no option, so P(Hq^k) has no centre at any height. This matches all 7,289 cases with H < 900.
+- **Deficiency 210.** The clean band is (H − 210, H − 197] and the dead band is (H − 105, H). The middle band is open, and so is any actual-excess test for the higher runs.

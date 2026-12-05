@@ -1,0 +1,4 @@
+outside band, empty digit classes: 45 37 mu 4 alpha 8 [2, 7, 34]
+outside band, empty digit classes: 45 41 mu -4 alpha 4 [2, 11, 26, 35, 38, 39, 40]
+outside band, empty digit classes: 45 43 mu -8 alpha 2 [36, 37, 38, 39, 40, 41, 42]
+cores 65 band tests 917 failures 0 outside-band primes with empty digit classes 1867
