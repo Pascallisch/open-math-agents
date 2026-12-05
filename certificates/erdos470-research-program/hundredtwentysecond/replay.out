@@ -1,0 +1,4 @@
+a 2 tail [13, 17, 19] M 9945 D(M) 234 N 188955 excess 15210 hole 11 gap 2
+exact excess certificate: [14535, 663, 9, 3]
+a 3 tail [41, 43, 47, 53, 59, 61] M 34979356845 D(M) 982483290 N 2133740767545 excess 9044749710 hole 38 gap 2
+exact excess certificate: [8051851953, 981933165, 8965109, 1988295, 10865, 305, 15, 3]

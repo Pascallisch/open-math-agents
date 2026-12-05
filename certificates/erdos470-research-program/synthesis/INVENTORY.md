@@ -4,6 +4,16 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 ## Personally examined in the first tranche
 
+December 5 next tranche. Director read both new mathematical audits and the source scope, independently reran the primitive-abundance control certificates, and incorporated the corrected parity endpoint in the carry proof.
+
+| Current artifact path | SHA-256 |
+|---|---|
+| hundredtwentysecond/no-center-from-gap-two.md | 88ccd02a7c6f509bdb846d9e0e7aa432aeb759c3acf21429ddd9800f504f9eb8 |
+| hundredtwentysecond/center-free-carry-block.md | 5e23102b7c20e18c9828efae2be02e3749ed91e626496bef07adfd38d900779b |
+| hundredtwentysecond/primitive-counterfamily-audit.md | 88552df1965d3b41d0745a8d59e986c7c16d8dad3b2305a16b18129f5da2be14 |
+| hundredtwentysecond/carry-block-audit.md | d17d6ccd9e88643f72bdd7db51a8895f429340d3e93f292d7caca80348e445bd |
+| hundredtwentysecond/bounded-gap-deep-hole.md | ae8cd5ec6d0bb61088d8ce8a7f57182be7da4d6677506e81bc43312406ab727b |
+
 Latest follow-through, December 5. Directly examined the interval transfer and its independent proof, the rough squarefree countercontrol and published-scope checks, and the alternate-seed exact inverse. Replayed the tested centers and the mixed-exponent congruence independently. This does not audit all predecessor research files.
 
 | Current artifact path | SHA-256 |

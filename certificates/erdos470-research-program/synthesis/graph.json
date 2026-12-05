@@ -1859,6 +1859,40 @@
         "strict-gap-prime-power-transfer"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "bounded-gap-unbounded-deep-holes",
+      "status": "internally independently checked counterfamily",
+      "statement_and_hypotheses": "There are strictly primitive odd abundant N and their deficient predecessors M, all with least prime 3 and maximum proper-subset spacing exactly 2, with proper-sum holes whose distance from both ends tends to infinity. Moreover D(M)/M→0.",
+      "attribution": "Director and Literature Scout independently derived the core; director gave exact center and Bertrand/primivity transfer; scout independently found an abundant transfer and checked primitivity; Team Nonexistence independently audited the whole strongest proof.",
+      "source": "../hundredtwentysecond/no-center-from-gap-two.md",
+      "depends_on": [
+        "primitive",
+        "strict-gap-prime-power-transfer",
+        "primitive-abundance-absolute-center-obstruction"
+      ],
+      "candidate_scope_and_significance": "Rules out any bound on additive center radius from bounded gap and least prime, even among strict primitive abundant numbers or near-perfect predecessors.",
+      "open_obligation": "Seek a genuinely relative bound or focus on the exact excess. The examples do not force missing excess.",
+      "combine_with": [
+        "center-free-carry-block"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "center-free-carry-block",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For the deficient terminal carry regime 0<T<P, D≥4 and P≥2D (or the weaker stated parity conditions), let g≤D bound the proper-sum gap. If g consecutive nonaccepting carry states are reached by depth a, then the first semiperfect exponent, if any, is at most a+2; existence is exactly whether the final band meets the proper sums. In particular g≤2 and P∈Y give cutoff 3.",
+      "attribution": "Director derived the consecutive-block test; Team Nonexistence audited it and the parity endpoints, including the corrected lower-band inequality for odd D.",
+      "source": "../hundredtwentysecond/center-free-carry-block.md",
+      "depends_on": [
+        "terminal-last-edge-gap"
+      ],
+      "candidate_scope_and_significance": "A representation criterion for exact excess that does not need any proper-divisor center.",
+      "open_obligation": "Force consecutive reachable states from arithmetic or construct a genuine odd exception.",
+      "combine_with": [
+        "bounded-gap-unbounded-deep-holes"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

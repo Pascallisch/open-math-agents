@@ -1,0 +1,11 @@
+# Near-perfect predecessors with gap two and unbounded central radius
+
+For a>=2 let t=3^a, m=5t, s(m)=4t-3, D(m)=t+3, and H=(3t-5)/2. The preceding exact-family audit proves that proper-m subset sums have maximum gap 2 and omit H. By Bertrand, choose a prime H<q<2H. It is fresh, q>=D(m)-2, q<=s(m)+2, and 2q<=sigma(m)+2. Also mq is deficient: sigma(m)/D(m)=(9t-3)/(t+3)<9<q.
+
+Let X be proper-m subset sums. Insert optional coins q and m in that order. The first union has gap <=2 because q<=s(m)+2; the second has gap <=2 because m<=s(m)+q+2. Its span is sigma(m)+q. Let X0 be the subset sums of proper m divisors except 1; it has gap <=3. The q-scaled X0 uses exactly the remaining q-row coins, so folding it gives gap <=max(2,3q-sigma(m)-q)=2. These coins are distinct, and together they are precisely the proper divisors of mq.
+
+Now append successive primes p after the current largest prime r. Bertrand gives p<2r. For the current prefix M, s(M)>=r s(m)>=5r, so 2p<=s(M)+2 and M<=(p+1)s(M)+2. Therefore the proper-divisor decomposition X(Mp)=X(M)+pX(M)+{0,M} preserves gap <=2. The lower gap is exactly 2 because 1,3 are represented and 2 is not. Since every appended prime exceeds H, no new divisor at most H can appear; H remains absent.
+
+The product of (1+1/p) over successive primes diverges, so a first abundant prefix N=MP exists. The starting mq is deficient. A noninitial prefix cannot be perfect: it has at least two distinct primes to odd exponent (5 and a fresh singleton), so sigma is divisible by 4 while twice an odd integer is not. Thus M is strictly deficient. Removing P returns M. Removing an earlier fresh singleton costs at least as much index as removing P; removing 5 costs factor 6/5>1+1/P. Removing one 3 costs factor 1+2/[3(t-1)]>=1+1/P because P>=q>(3t-5)/2. In each case the result is deficient because I(M)<2; hence N is strictly primitive abundant.
+
+Finally abundance of MP gives I(M)>2P/(P+1), so 0<D(M)/M<2/(P+1). As a tends to infinity, P>=q>H tends to infinity, while each M has gap exactly 2 and omits H. This refutes an absolute center-radius bound depending only on the maximum gap even for odd deficient predecessors with relative deficiency tending to zero, and provides strictly primitive abundant controls. It does not claim the controls are weird or that a radius normalized by M is unbounded.
