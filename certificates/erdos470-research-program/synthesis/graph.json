@@ -1512,6 +1512,22 @@
       "open_obligation": "A global lower bound on exact deficiency within these centered families, and extending the low band beyond the current prefix hypotheses.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "recovered-rank107-digit-repair",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "In the recovered 906465 first-late-escape family, no weird completion has exactly 107 remaining distinct primes, with every exponent unrestricted. The repaired predecessor has maximum proper-sum gap 210, forcing D_M=210. The exact geometric-string excess is represented after a half-deficiency carry at the only possible missing digit.",
+      "attribution": "Director found the global low/high gap comparison, exact digit identity and carry; Team Nonexistence independently checked endpoints, exceptional residue and proper-coin disjointness.",
+      "source": "../recovered-low-band-chain/rank107-digit-repair.md",
+      "depends_on": [
+        "single-terminal-deficiency-radius",
+        "recovered-rank107-near-perfect-prefix",
+        "folded-prefix-exact-output"
+      ],
+      "candidate_scope_and_significance": "Closes the entire isolated-terminal rank-107 exception and turns exact predecessor deficiency into an additive device.",
+      "open_obligation": "Find general sufficient conditions forcing predecessor deficiency to match the recovered core, without a bound on the number of primes.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

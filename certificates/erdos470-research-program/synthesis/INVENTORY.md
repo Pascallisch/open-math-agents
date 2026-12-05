@@ -242,3 +242,5 @@ Reviewed Team Existence’s sparse-231 equation, both infinite-exponent support 
 2026-12-05T12:22Z — Independently checked the previous actual-excess range and the two shifted proper rows plus the alternative singleton-pair bridge. The nonexistence and literature specialists separately replayed rank 106. Recombined it with the rank-107 center/terminal inequalities and old integer inverse; kept the last-predecessor near-perfect condition distinct from full exclusion. Replayed the nonexistence specialist’s seed-output integer and quadratic-character checks.
 
 2026-12-05T12:24Z — Derived the proper-only terminal row induction and combined its failure threshold with exact saturation. Reproduced the absolute-deficiency rounding and exact penultimate inverse; Team Nonexistence independently checked both and recorded the audit.
+
+2026-12-05T12:29Z — Combined the low gap with global reflection to sharpen absolute deficiency to 210, then independently derived the exact geometric-string formula, near-top unit carry and low gap half-deficiency carry. The nonexistence lead audited all cases independently.
