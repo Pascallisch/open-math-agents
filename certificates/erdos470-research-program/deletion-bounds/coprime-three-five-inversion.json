@@ -1,0 +1,821 @@
+{
+  "target_cases": [
+    [
+      "kernel3_314:exact:0",
+      1,
+      1
+    ],
+    [
+      "kernel3_314:exact:1",
+      1,
+      1
+    ],
+    [
+      "kernel3_314:exact:2",
+      8,
+      8
+    ],
+    [
+      "kernel3_314:exact:3",
+      204,
+      197
+    ],
+    [
+      "kernel3_314:exact:4",
+      395775,
+      392855
+    ],
+    [
+      "kernel3_314:planted_fixed:0",
+      1,
+      1
+    ],
+    [
+      "kernel3_314:planted_fixed:1",
+      1,
+      1
+    ],
+    [
+      "kernel3_314:planted_fixed:2",
+      5,
+      5
+    ],
+    [
+      "kernel3_314:planted_fixed:3",
+      200,
+      186
+    ],
+    [
+      "kernel3_314:planted_fixed:4",
+      901445,
+      893895
+    ],
+    [
+      "kernel3_2:exact:0",
+      1,
+      1
+    ],
+    [
+      "kernel3_2:exact:1",
+      1,
+      1
+    ],
+    [
+      "kernel3_2:exact:2",
+      6,
+      6
+    ],
+    [
+      "kernel3_2:exact:3",
+      119,
+      119
+    ],
+    [
+      "kernel3_2:exact:4",
+      30487,
+      29182
+    ],
+    [
+      "kernel3_2:planted_fixed:0",
+      1,
+      1
+    ],
+    [
+      "kernel3_2:planted_fixed:1",
+      1,
+      1
+    ],
+    [
+      "kernel3_2:planted_fixed:2",
+      5,
+      5
+    ],
+    [
+      "kernel3_2:planted_fixed:3",
+      105,
+      105
+    ],
+    [
+      "kernel3_2:planted_fixed:4",
+      29688,
+      29093
+    ],
+    [
+      "square_1:exact:0",
+      1,
+      1
+    ],
+    [
+      "square_1:exact:1",
+      1,
+      1
+    ],
+    [
+      "square_1:exact:2",
+      4,
+      4
+    ],
+    [
+      "square_1:exact:3",
+      66,
+      66
+    ],
+    [
+      "square_1:exact:4",
+      4274,
+      4123
+    ],
+    [
+      "square_1:planted_fixed:0",
+      1,
+      1
+    ],
+    [
+      "square_1:planted_fixed:1",
+      1,
+      1
+    ],
+    [
+      "square_1:planted_fixed:2",
+      7,
+      7
+    ],
+    [
+      "square_1:planted_fixed:3",
+      181,
+      181
+    ],
+    [
+      "square_1:planted_fixed:4",
+      87184,
+      85058
+    ],
+    [
+      "square_7:exact:0",
+      1,
+      1
+    ],
+    [
+      "square_7:exact:1",
+      1,
+      1
+    ],
+    [
+      "square_7:exact:2",
+      5,
+      5
+    ],
+    [
+      "square_7:exact:3",
+      48,
+      48
+    ],
+    [
+      "square_7:exact:4",
+      1866,
+      1830
+    ],
+    [
+      "square_7:exact:5",
+      668896,
+      656342
+    ]
+  ],
+  "minima": {
+    "kernel3_314:minimum:1": {
+      "true_deficiency": 508562,
+      "best": [
+        [
+          [
+            17,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        254281,
+        [
+          [
+            17,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        43891875
+      ],
+      "bounded_returns": 1,
+      "python_nodes": 1,
+      "pari_nodes": 1
+    },
+    "kernel3_314:minimum:2": {
+      "true_deficiency": 34869386,
+      "best": [
+        [
+          [
+            17,
+            2
+          ],
+          [
+            173,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        17434693,
+        [
+          [
+            17,
+            2
+          ],
+          [
+            173,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        1313639926875
+      ],
+      "bounded_returns": 1,
+      "python_nodes": 12,
+      "pari_nodes": 12
+    },
+    "kernel3_314:minimum:3": {
+      "true_deficiency": 4794818514,
+      "best": [
+        [
+          [
+            29,
+            2
+          ],
+          [
+            43,
+            2
+          ],
+          [
+            131,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        2397409257,
+        [
+          [
+            29,
+            2
+          ],
+          [
+            43,
+            2
+          ],
+          [
+            131,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        4052861747566875
+      ],
+      "bounded_returns": 1,
+      "python_nodes": 284,
+      "pari_nodes": 265
+    },
+    "kernel3_314:minimum:4": {
+      "true_deficiency": 260026338848946,
+      "best": [
+        [
+          [
+            29,
+            2
+          ],
+          [
+            43,
+            2
+          ],
+          [
+            197,
+            2
+          ],
+          [
+            389,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        237993376035141,
+        [
+          [
+            29,
+            2
+          ],
+          [
+            67,
+            2
+          ],
+          [
+            103,
+            2
+          ],
+          [
+            157,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        1386918217876052401875
+      ],
+      "bounded_returns": 3,
+      "python_nodes": 504892,
+      "pari_nodes": 497741
+    },
+    "kernel3_2:minimum:1": {
+      "true_deficiency": 31602842,
+      "best": [
+        [
+          [
+            17,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        15801421,
+        [
+          [
+            17,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        3555241875
+      ],
+      "bounded_returns": 1,
+      "python_nodes": 1,
+      "pari_nodes": 1
+    },
+    "kernel3_2:minimum:2": {
+      "true_deficiency": 14477998394,
+      "best": [
+        [
+          [
+            17,
+            2
+          ],
+          [
+            227,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        7238999197,
+        [
+          [
+            17,
+            2
+          ],
+          [
+            227,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        183198058576875
+      ],
+      "bounded_returns": 1,
+      "python_nodes": 12,
+      "pari_nodes": 12
+    },
+    "kernel3_2:minimum:3": {
+      "true_deficiency": 28078841722938,
+      "best": [
+        [
+          [
+            17,
+            2
+          ],
+          [
+            311,
+            2
+          ],
+          [
+            811,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        14341739806593,
+        [
+          [
+            37,
+            2
+          ],
+          [
+            41,
+            2
+          ],
+          [
+            79,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        226168250732573416875
+      ],
+      "bounded_returns": 2,
+      "python_nodes": 329,
+      "pari_nodes": 309
+    },
+    "kernel3_2:minimum:4": {
+      "true_deficiency": 3199454194149594,
+      "best": [
+        [
+          [
+            37,
+            2
+          ],
+          [
+            43,
+            2
+          ],
+          [
+            97,
+            2
+          ],
+          [
+            277,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        1599727097074797,
+        [
+          [
+            37,
+            2
+          ],
+          [
+            43,
+            2
+          ],
+          [
+            97,
+            2
+          ],
+          [
+            277,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        22480950832073887876875
+      ],
+      "bounded_returns": 1,
+      "python_nodes": 115806,
+      "pari_nodes": 110852
+    },
+    "square_1:minimum:1": {
+      "true_deficiency": 92741213,
+      "best": [
+        [
+          [
+            17,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        92741213,
+        [
+          [
+            17,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        3839661225
+      ],
+      "bounded_returns": 1,
+      "python_nodes": 1,
+      "pari_nodes": 1
+    },
+    "square_1:minimum:2": {
+      "true_deficiency": 1621392449,
+      "best": [
+        [
+          [
+            17,
+            2
+          ],
+          [
+            83,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        1621392449,
+        [
+          [
+            17,
+            2
+          ],
+          [
+            83,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        26451426179025
+      ],
+      "bounded_returns": 1,
+      "python_nodes": 6,
+      "pari_nodes": 6
+    },
+    "square_1:minimum:3": {
+      "true_deficiency": 8302361958441,
+      "best": [
+        [
+          [
+            19,
+            2
+          ],
+          [
+            103,
+            2
+          ],
+          [
+            113,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        8302361958441,
+        [
+          [
+            19,
+            2
+          ],
+          [
+            103,
+            2
+          ],
+          [
+            113,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        649731022814513025
+      ],
+      "bounded_returns": 1,
+      "python_nodes": 159,
+      "pari_nodes": 156
+    },
+    "square_1:minimum:4": {
+      "true_deficiency": 14525063059168953,
+      "best": [
+        [
+          [
+            23,
+            2
+          ],
+          [
+            73,
+            2
+          ],
+          [
+            109,
+            2
+          ],
+          [
+            193,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        33472181899014903,
+        [
+          [
+            29,
+            2
+          ],
+          [
+            67,
+            2
+          ],
+          [
+            83,
+            2
+          ],
+          [
+            97,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        16575402054072529422225
+      ],
+      "bounded_returns": 2,
+      "python_nodes": 30887,
+      "pari_nodes": 29221
+    },
+    "square_7:minimum:1": {
+      "true_deficiency": 18893,
+      "best": [
+        [
+          [
+            17,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        18893,
+        [
+          [
+            17,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        585225
+      ],
+      "bounded_returns": 1,
+      "python_nodes": 1,
+      "pari_nodes": 1
+    },
+    "square_7:minimum:2": {
+      "true_deficiency": 4119783,
+      "best": [
+        [
+          [
+            19,
+            2
+          ],
+          [
+            47,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        4119783,
+        [
+          [
+            19,
+            2
+          ],
+          [
+            47,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        1614834225
+      ],
+      "bounded_returns": 1,
+      "python_nodes": 9,
+      "pari_nodes": 9
+    },
+    "square_7:minimum:3": {
+      "true_deficiency": 674614467,
+      "best": [
+        [
+          [
+            31,
+            2
+          ],
+          [
+            37,
+            2
+          ],
+          [
+            61,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        674614467,
+        [
+          [
+            31,
+            2
+          ],
+          [
+            37,
+            2
+          ],
+          [
+            61,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        9913146705225
+      ],
+      "bounded_returns": 1,
+      "python_nodes": 115,
+      "pari_nodes": 116
+    },
+    "square_7:minimum:4": {
+      "true_deficiency": 355541915583,
+      "best": [
+        [
+          [
+            23,
+            2
+          ],
+          [
+            73,
+            2
+          ],
+          [
+            79,
+            2
+          ],
+          [
+            173,
+            2
+          ]
+        ]
+      ],
+      "proposal": [
+        355541915583,
+        [
+          [
+            23,
+            2
+          ],
+          [
+            73,
+            2
+          ],
+          [
+            79,
+            2
+          ],
+          [
+            173,
+            2
+          ]
+        ]
+      ],
+      "integers": [
+        1066283794165734225
+      ],
+      "bounded_returns": 1,
+      "python_nodes": 10616,
+      "pari_nodes": 9505
+    }
+  },
+  "shifted_controls": [
+    [
+      "shifted:0",
+      1
+    ],
+    [
+      "shifted:1",
+      1
+    ],
+    [
+      "shifted:2",
+      1
+    ],
+    [
+      "shifted:3",
+      1
+    ]
+  ],
+  "true_terminal_control": {
+    "W": 226168250732573416875,
+    "deficiency": 28078841722938,
+    "terminals": [
+      226168250732573416873,
+      226168250732573416877
+    ],
+    "excess_at_W_minus_2": -6350542515073233004835458735222062
+  }
+}

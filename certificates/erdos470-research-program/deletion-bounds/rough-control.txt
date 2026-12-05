@@ -1,0 +1,1 @@
+Verified 277 distinct omissions, gcd one and all 36 primitive-abundance inequalities on 149 digits.
