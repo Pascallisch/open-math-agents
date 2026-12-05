@@ -93,3 +93,11 @@
 - **Lemma Π.** D(M)/G is coprime to Π = {primes of σ(C)/G dividing 2C}.
 - **Lemma MD.** A failed fold with t remaining primes forces D/G ≤ 2t − 1 at any rank. So D = G whenever 2t − 1 < κ; for 906465, κ = 5 and t ≤ 2.
 - **Theorem HC(G).** The director's half-deficiency carry holds with a general G, under a size window instead of a rank cap.
+
+## Checkpoint 17 (2026-12-05), C2-B: exact-deficiency precursors over 906465
+
+`c2b-exact-precursor/`. The precursor equation is 8633V − 8064σ(V) = 1.
+- **Local.** V ≡ 5513 mod 16128, σ(V) ≡ 28 mod 89 and ≡ 82 mod 97, gcd(V, σ(V)) = 1, and every prime factor of V is at least 17.
+- **Forced block and chain.** Any block is fixed by the rest: p = ⌊Y/d⌋ + 1 and (Y mod d)·σ(p^(a−1)) = d − 1. When d = 1, p = 8064σ(U) + 1 works at every exponent.
+- **Search.** No solution for ω ≤ 3 (exponents ≤ 12 below the largest prime), ω = 4 (≤ 6) or ω = 5 (squarefree below the largest prime), with no capped branch. Validated on 6 planted solutions.
+- **Sieve.** No solution with V ≤ 10⁸. The smallest values are d = 17 (V = 17·101·853) and d = 179.

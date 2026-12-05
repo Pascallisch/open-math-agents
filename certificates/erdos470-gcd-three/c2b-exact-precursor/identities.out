@@ -1,0 +1,6 @@
+V mod 8064 = 5513 ; non-square V (V=2 mod 3) forces V mod 256 = 137
+sigma(V) mod 89 = 28 ; sigma(V) mod 97 = 82
+least admissible prime factor: 17
+identity (Y-d(p-1)) sigma(p^(a-1)) = d - c checked on 2000 random cases
+chain identity checked symbolically for a=1..8
+pair identity checked symbolically
