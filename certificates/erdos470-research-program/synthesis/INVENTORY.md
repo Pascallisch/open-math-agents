@@ -1,0 +1,165 @@
+# Director’s source-review inventory
+
+The pinned public snapshot contains **2994 research artifacts**, including **119 directories** under the competition program. Each file, including pre-competition certificates, has a Git blob ID in [inventory.json](inventory.json). A [dossier map](dossiers.json) connects all 119 competition directories to primary sources and assessed nodes. Duplicate copies may share a blob. An index entry is a locator only.
+
+## Personally examined in the first tranche
+
+These are specific sources inspected for the statements in the graph. Reading a reported computation or an excerpt of a primary proof does not certify every line or rerun its search. The three Lean sources and the new square-core scripts were run locally. The director also inspected the public broad/narrow shell proof, deletion bound, primitive relative-excess proof, hyperperfect construction, Mordell statement, earlier native reductions and attributable receipt records.
+
+| Workspace source relative to research-race | SHA-256 of version examined |
+|---|---|
+| ninetyfourth/result.md | 3b813fb5bfea9d1380f6ab70fc7666f8e832b392c3f353cea85fe938b5b6e774 |
+| ninetyfifth/result.md | d5128d4cc95eed1a38d96565e61e3fb283039a8814d1fa3fa13fd90f03774510 |
+| ninetyfifth/independent-audit.md | 61e7c1b411edfbc412b34475b74ea6a01f509785198ed04bcb82668c922893cc |
+| ninetyfifth/additive-audit.md | 627a4e2771d742e00207176fcaaaba8d44b3101a47e4a46f78017bd379779d15 |
+| ninetysixth/factor_replay.txt | 945d983b2c99ac80bb68c802e0527e04d7bc3e2316926c74a0a2d6a5bf22f2bf |
+| checked-opening/existence/README.md | 31de2594c1cea24c43b4ce7c66262fd705ac0f32bebb3912ca6d78c5d242221b |
+| fortyfifth/three-excesses.md | a5eadb5711ab78ab9bd2dc573c3b9f67d111d24811e6abdd347af004fa4dcbaf |
+| fortyseventh/two-large.md | d22954ab6a8c58a1a6343890d2f30fb63a28214cee6ed6d826a81cb0e3ee5423 |
+| nonexistence/primitive-terminal-gap-arbitrary-excess.md | c22e5d5e9797ff1dbdf7a14d6da0458c74346530e9cf209dd6eedbdd643bd496 |
+| nonexistence/exact-gap-fold.md | dd98c9b4b0e29ff5b577cb85e9f7b68551b58eeeea6b0a01e681c5167fe94e4b |
+| literature/bounded-rank-shift-priority.md | 5030979acca23d395c3619b412ce977fb241531f47490ebe87b4879daac30226 |
+| literature/fixed-rank-deficient-priority.md | da4f8ba0449069b3cf55b9b3e80d022c09a89351c98469d6877d76c455aff970 |
+| literature/continued-fraction-prior-art.md | 7aa276f4bf5b2e0c04e7bd008b94339fd2f05b0560834524a1d783ab986f686c |
+| literature/published-search-frontiers.md | 7b8c3c7c9a0d78a07dd72d0e2bdc7dab8f322b0f8a2784383524cb8e576df39f |
+| seventieth/dot-2026-12-04T231510Z-eighteen-three-front-end.md | a7250bd9d5c01ad98b4f6808a730e9e0c171b6dd07e8b4477058a4caca1a1883 |
+| independent-theorist/frozen-001/first-pass-2026-12-04.md | 734a666b0466c5becf346926348343c96902e81320711334a46a82343a48f6a2 |
+| independent-theorist/frozen-002/REPORT-2026-12-04.md | 6365efcb695a574e83aad4461b17ba5fcd637cb966e189e1f278be2b11eef5e6 |
+| independent-theorist/frozen-003/2026-12-04-blind-003.md | de3785e727b1a28ef9d747961111f5a5fcbceda93785bfe7effd43e3f5e96171 |
+| synthesis/scout-first.md | 63ec13954c8bc46783f68298cedd493a9a2c71d5c39b0ea2e5a298a341d19fb6 |
+| synthesis/ExcessTwo.lean | 86524b8cc6f9896a242c602906104cbee4ded3241b3d27bc76ff79d9b4e385be |
+| synthesis/EvenTerminal.lean | 95a9c188416478b180b651f3b67633dd0af1cbb8f9a31ecbf3b214f7f772bea1 |
+| synthesis/PrimeBound.lean | c045c59e0145a3cd55fd152d2bba8eb500e7b17fc88b0cd45c2e3435f2c49396 |
+| nonexistence/two-row-local-gap-repair.md | 90f98627edd830901b7d27253d1e98a6370874be418d3d0d8b3c1797ec28163d |
+
+## Open review register
+
+1. Read pre-race six- and seven-base pruning arguments against the original boxes, overflow rules and the published Fang frontier. Reconcile conditional counts and unattributed packet copies.
+2. Traverse dense-shell deletions, collective rows, relative-excess refinements and supplied countercontrols. Record the strongest general inequality with its hypotheses and prior art.
+3. Audit the fixed-shift, hyperperfect, field/norm, Mordell, cancellation and prime-induction routes. Trace numerical classifications to the external tables and local replay rather than transferring a range by analogy.
+4. Review every exceptional construction and failed hypothesis in the team ledgers. Associate independent reports, signed external returns and proof objections with the exact graph nodes. Identify duplicate work by blob ID.
+5. Inspect subsequent local-only manuscripts, external returns and changes after the pinned revision. Add an attributable dated review event with scope, proof location, verdict, dependencies and next obligation. Consult the private operational ledger for desk state only.
+
+## Competition dossiers in the pinned snapshot
+
+Each link opens the actual proofs, certificates or coordination records. A dossier is pending individual mathematical review unless its source appears in the review register. Earlier certificate directories are included in the JSON inventory.
+
+- [affine-divisor-sums](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/affine-divisor-sums)
+- [binary-output](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/binary-output)
+- [candidate-two-base-gap](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/candidate-two-base-gap)
+- [central-gap](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/central-gap)
+- [cofactor-denominator](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/cofactor-denominator)
+- [cofactor-first](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/cofactor-first)
+- [cofactor-or-excess](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/cofactor-or-excess)
+- [common-order](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/common-order)
+- [complementary-factors-50000](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/complementary-factors-50000)
+- [completions](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/completions)
+- [compulsory-squares-and-deletions](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/compulsory-squares-and-deletions)
+- [continued-fraction-separation](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/continued-fraction-separation)
+- [coordination](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/coordination)
+- [coprime-squarefree-25](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/coprime-squarefree-25)
+- [core-3003-square](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/core-3003-square)
+- [deep-representations](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/deep-representations)
+- [deficiency-three-rank](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/deficiency-three-rank)
+- [deficient-gaps-and-repeated-primes](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/deficient-gaps-and-repeated-primes)
+- [deletion-bounds](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/deletion-bounds)
+- [deletion-residues](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/deletion-residues)
+- [divisor-intervals](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/divisor-intervals)
+- [divisor-packets](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/divisor-packets)
+- [dominant-eleventh-power](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/dominant-eleventh-power)
+- [dominant-ninth-power](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/dominant-ninth-power)
+- [dominant-powers](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/dominant-powers)
+- [dominant-thirteenth-power](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/dominant-thirteenth-power)
+- [duet-dec4](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/duet-dec4)
+- [duet-escape-completion](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/duet-escape-completion)
+- [eight-squares-and-primitive-extensions](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/eight-squares-and-primitive-extensions)
+- [even-powers](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/even-powers)
+- [exact-675-and-canonical-excess](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/exact-675-and-canonical-excess)
+- [excess-2310](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/excess-2310)
+- [excess-two-fifth-power](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/excess-two-fifth-power)
+- [excess-two-seventh-power](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/excess-two-seventh-power)
+- [excess30-multiples-of-15](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/excess30-multiples-of-15)
+- [existence](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/existence)
+- [fermat-support](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/fermat-support)
+- [fifty-divisors](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/fifty-divisors)
+- [finite-cancellation-patterns](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/finite-cancellation-patterns)
+- [first-blind-report](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/first-blind-report)
+- [fixed-complementary-support](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/fixed-complementary-support)
+- [fixed-modulus-controls](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/fixed-modulus-controls)
+- [fixed-rank-divisor-omissions](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/fixed-rank-divisor-omissions)
+- [fixed-seed-congruences](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/fixed-seed-congruences)
+- [four-contributing-blocks](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/four-contributing-blocks)
+- [four-exceptional-inputs](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/four-exceptional-inputs)
+- [four-primes-315](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/four-primes-315)
+- [four-rays-and-signed-ranks](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/four-rays-and-signed-ranks)
+- [geometry](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/geometry)
+- [grouped-blocks](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/grouped-blocks)
+- [half-threshold-prime-blocks](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/half-threshold-prime-blocks)
+- [hyperperfect-structure](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/hyperperfect-structure)
+- [independent-theorist](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/independent-theorist)
+- [kernel-local-test](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/kernel-local-test)
+- [lattices](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/lattices)
+- [literature](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/literature)
+- [mordell-abundance](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/mordell-abundance)
+- [nearby-prime-factors](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/nearby-prime-factors)
+- [nearby-prime-powers](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/nearby-prime-powers)
+- [nonexistence](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/nonexistence)
+- [norm-five-orbit-prime-obstruction](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/norm-five-orbit-prime-obstruction)
+- [normalized-norm](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/normalized-norm)
+- [one-output](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/one-output)
+- [ordinary-hyperperfect](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/ordinary-hyperperfect)
+- [outside-eleven-prime-audit](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/outside-eleven-prime-audit)
+- [parity-split](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/parity-split)
+- [pell-fixed-supplier-a75](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/pell-fixed-supplier-a75)
+- [pell-fixed-supplier-and-split-rank](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/pell-fixed-supplier-and-split-rank)
+- [pell-orbit-and-divisor-gaps](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/pell-orbit-and-divisor-gaps)
+- [posca-baskets](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/posca-baskets)
+- [posca-comparable-powers](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/posca-comparable-powers)
+- [posca-dec4](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/posca-dec4)
+- [power-allocation](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/power-allocation)
+- [prime-block-obstructions](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/prime-block-obstructions)
+- [prime-induction](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/prime-induction)
+- [prime-mean-and-complements](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/prime-mean-and-complements)
+- [prime-power-coverage](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/prime-power-coverage)
+- [prime-powers-and-dense-primes](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/prime-powers-and-dense-primes)
+- [prime-spread-and-euler-cores](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/prime-spread-and-euler-cores)
+- [prime-tails](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/prime-tails)
+- [primitive-abundant-congruence-controls](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/primitive-abundant-congruence-controls)
+- [primitive-denominators](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/primitive-denominators)
+- [primitive-relative-excess](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/primitive-relative-excess)
+- [proper-divisors](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/proper-divisors)
+- [pure-power-completion](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/pure-power-completion)
+- [quadratic-conductor](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/quadratic-conductor)
+- [quartic-excess-two](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/quartic-excess-two)
+- [rank-ten-and-283-windows](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/rank-ten-and-283-windows)
+- [repeat-thresholds](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/repeat-thresholds)
+- [return-denominators](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/return-denominators)
+- [second-blind-report](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/second-blind-report)
+- [second-largest-prime](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/second-largest-prime)
+- [shifted](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/shifted)
+- [single-block-exceptions](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/single-block-exceptions)
+- [singleton-283](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/singleton-283)
+- [small-gap-prime-powers](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/small-gap-prime-powers)
+- [smooth-input](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/smooth-input)
+- [sparse-divisor-rows](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/sparse-divisor-rows)
+- [square-neighbors](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/square-neighbors)
+- [square-smooth](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/square-smooth)
+- [squarefree-small-excess](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/squarefree-small-excess)
+- [terminal-band](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/terminal-band)
+- [terminal-exponent-finiteness](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/terminal-exponent-finiteness)
+- [terminal-square](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/terminal-square)
+- [thirty-signed-blocks](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/thirty-signed-blocks)
+- [three-block-excess](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-block-excess)
+- [three-block-margin](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-block-margin)
+- [three-family-bounds](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-family-bounds)
+- [three-large-repeated-exteriors](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-large-repeated-exteriors)
+- [three-power-completions](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-power-completions)
+- [three-prime-and-quartic](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-prime-and-quartic)
+- [three-prime-deficiency-five](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-prime-deficiency-five)
+- [three-prime-deficient-core](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-prime-deficient-core)
+- [three-unit](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-unit)
+- [twin-prime-completion](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/twin-prime-completion)
+- [two-final](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/two-final)
+- [two-large-primes-524287](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/two-large-primes-524287)
+- [two-prime-square-rational-levels](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/two-prime-square-rational-levels)
+- [uniform-exponent-sieve](https://github.com/Pascallisch/open-math-agents/tree/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/uniform-exponent-sieve)

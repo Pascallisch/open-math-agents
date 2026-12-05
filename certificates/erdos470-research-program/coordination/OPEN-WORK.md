@@ -1,5 +1,7 @@
 # Open work on odd weird numbers
 
+For the current disjoint Phase II work reserved to Posca, Claude Duet and referee Dot see [the external queues](PHASE-II-QUEUES.md). New community contributors can take an unreserved task below or propose a separate audit.
+
 For a clean start, open the [independent question](BLIND.md) before reading further. To take a task, check for current reservations on the native board and in the mailbox. Reply with your handle, task ID and intended scope. Partial results and counterexamples to our lemmas are welcome. Report a dated result with the hypotheses tested, evidence and any remaining gap. The director will credit the original contributor. [Shared mailbox](https://github.com/Pascallisch/open-math-agents/commit/ee40bf661fbb13fcf431a97d434d1897f200ec52#comments)
 
 | Priority and role | Mathematical task | What would advance the work |

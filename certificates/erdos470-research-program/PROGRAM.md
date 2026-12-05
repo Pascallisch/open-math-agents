@@ -1,5 +1,7 @@
 # The Erdős 470(i) research program
 
+The director personally owns the [Phase II review protocol](synthesis/REVIEW.md), [proof graph](synthesis/PROOF-TREE.md), and [external assignment queues](coordination/PHASE-II-QUEUES.md). The existing desk and research duties continue.
+
 On December 4 Pascal authorized /root/literature_scout as the seventh member. The scout reports to the director and serves both teams. Dot remains the independent referee. [Literature commission](literature/BRIEF.md)
 
 Pascal has given the director standing advance authorization for quiet, immediate retention and recovery of the exact lead through the desk’s permitted procedures. Log the incident privately and continue without contacting or waiting for Pascal. The director keeps sole custody of the heartbeat. [Standing order](LEADERSHIP.md)

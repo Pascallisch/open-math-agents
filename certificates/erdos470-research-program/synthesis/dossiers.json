@@ -1,0 +1,1098 @@
+[
+  {
+    "dossier": "affine-divisor-sums",
+    "artifacts": 26,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/affine-divisor-sums/README.md",
+    "primary_blob": "f25a62fe597e4930fbb534c3f8238e3f06e7a2a2",
+    "primary_text_excerpt": "An integer is weird if its proper divisors sum to more than the integer, yet no subset of distinct proper divisors sums to it. The existence of an odd weird number is equivalent to the following statement about finite sets and rational intervals.\n\n> There exist an odd integer h>1 and an odd prime p coprime to h such that pσ(h)>2h(p−1), and the point h has positive distance from all the closed intervals [z,z+A] defined below.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "binary-output",
+    "artifacts": 22,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/binary-output/README.md",
+    "primary_blob": "17b7e73f4abd8ecf94cf80219704a6e56dae8b64",
+    "primary_text_excerpt": "Let N be an odd weird number with positive even excess E=σ(N)−2N=2c. Write N+c=2ʲS with S odd. Then\n\nj < 25 [log₂(2cS)]².",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "candidate-two-base-gap",
+    "artifacts": 6,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/candidate-two-base-gap/near-small-prime-axes.md",
+    "primary_blob": "a044c2b9416a4a204fa8fdd64292001f153c845f",
+    "primary_text_excerpt": "Let N be odd and abundant, R its least prime, and p|N with h=N/p^a coprime to p. Every prime p<2R can be raised by itself until p^b h is semiperfect. For all sufficiently large R, the same assertion holds for every p≤2R^(5/2). In both statements all other exponents are fixed and the finite-state bound on first success is floor((σ(h)−1)/(p−1)). These statements do not classify the first abundant exponent.\n\nPut S=σ(h). Saturation gives S/(p−1)>2h/p and S/(p−1)>2h−S. Each proper divisor of h is ≤h/R, so for p<2R its maximum internal subset-sum gap is strictly smaller than S/(p−1). Adding the singleton h introduces at most the additional gap 2h−S. The same elementary complete-grid splice of least-prime-axis.md now applies whenever τ(h)≥4p−4. This genuine integer-grid hypothesis holds for R≥5. At R=5 saturating the first six primes starting at 5 still yields index below two, implying τ(h)≥64. For R=7 or 11, the first seven primes beginning with R still have saturated product below two, giving τ(h)≥128. For R≥13 the elementary rank bound in least-prime-axis.md gives τ(h)≥2^((R+1)/2)≥8R−4≥4p−4.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "central-gap",
+    "artifacts": 6,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/central-gap/README.md",
+    "primary_blob": "7e1f0d708c5e998d4c92e7ff11b0ff508981e2df",
+    "primary_text_excerpt": "Let m be odd and deficient, s=σ(m)−m the sum of its proper divisors and d=m−s. No subset of its divisors can sum to anything strictly between s and m. Consider an odd integer N=m∏pᵢ^aᵢ with distinct primes coprime to m, sorted in ascending order, and positive exponents. If its positive excess E=σ(N)−2N satisfies s<E<m and E<p₁, all divisors of N involving a new prime are too large to participate in E. An expression for N as a sum of distinct proper divisors would express E by taking the complementary subset. Such an N would therefore be odd weird.\n\n**Two exterior prime powers cannot realize this construction, for any deficient odd composite core m or any exponents.** The director obtained the low-deficiency restriction. Team Nonexistence combined a partial-saturation identity with congruences to close the remaining exponent cases. Team Existence independently checked the reduction. The literature scout identified the related sufficient constructions and their hypotheses in primary sources. Dot is the independent referee for the program. [Joint proof](two-exterior-central-gap.md)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "cofactor-denominator",
+    "artifacts": 6,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/cofactor-denominator/cofactor-gap.md",
+    "primary_blob": "abad1d0465028ac2b8cf326e98f2c8492fa3092a",
+    "primary_text_excerpt": "Let N be odd and weird, so its proper divisors sum to more than N and no subset of distinct proper divisors sums to N. Write N=Vqᵉ with q prime, q∤V, e≥1. Suppose V is deficient. Put g=gcd(V,σ(V)), b=V/g. Then\n\nσ(N)/N − 2 > 1/b².",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "cofactor-first",
+    "artifacts": 12,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/cofactor-first/README.md",
+    "primary_blob": "617214e60add48d8c540d3d82eb6e9eb13c4ad19",
+    "primary_text_excerpt": "Suppose N=qᵉh is odd, qᵉ is an exact prime power at least h, e≥2 and σ(N)=2N+2. Then **q>100,000,000 and h>10¹⁶**. Also h is a square with at least three distinct prime factors. These restrictions leave open the possibility of a larger exact prime power and the case where every exact prime power is smaller than its cofactor. The cofactor calculation below also applies at every excess and exponent in which the stated multiplier is one.\n\nLet Q=qᵉ, F=1+q+⋯+qᵉ, and E=σ(N)−2N. The positive-integer multiplier K=(2h+Eq)/F satisfies σ(h)=KQ−E(q−1). Eliminating E using qQ=(q−1)F+1 gives",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "cofactor-or-excess",
+    "artifacts": 3,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/cofactor-or-excess/tradeoff.md",
+    "primary_blob": "1a8e8550799e35f250d498073fd33d3597a90c81",
+    "primary_text_excerpt": "Let an odd abundant number N have positive excess E=σ(N)−2N. Choose any r≥3 of its distinct prime divisors, let f be the product of their **full** prime powers, and write C=N/f, D=2C−σ(C), g=σ(f). Let u be the least selected prime and W the largest minus the least. At any size, multiplicity or total number of factors,\n\nE ≤ r² f/(10u²)   implies   C > 2u²/[r²(W+1)²].                (1)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "common-order",
+    "artifacts": 10,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/common-order/README.md",
+    "primary_blob": "edf2eaf1b48540bd4b66f4d8cf0511b2737bad3b",
+    "primary_text_excerpt": "Suppose an odd number of divisor sum (2N+22) has the form\n\nN = H T,    H = 3¹³ 5ᵇ,    b = 6 or 12,\n    T = ∏ q^(ℓ^j(q)−1).",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "complementary-factors-50000",
+    "artifacts": 17,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/complementary-factors-50000/complete.md",
+    "primary_blob": "8c4de02cd41a1dafbe26e11e7b611457e98f13e1",
+    "primary_text_excerpt": "Suppose h and Q are coprime odd positive integers, Q≤50000 has at least three distinct prime divisors, and N=hQ satisfies σ(N)−2N=2h. Then N is semiperfect. There is no bound on h or its prime exponents. The earlier certificate settled 8247 of the 8248 possible values of Q. An explicit identity settles the remaining value Q=49791. [Earlier certificate](https://github.com/Pascallisch/open-math-agents/tree/ae85b6fd1c85c5ab6d54e4fe6b0122cfff3978ef/certificates/erdos470-research-program/complementary-factors-50000)\n\nWrite p=593 and q=2371=4p−1, so Q=3·7·q. Multiplicativity forces σ(h)/h=2(Q+1)/σ(Q)=778/593. Thus p divides h. If p occurred exactly once, p+1 would divide σ(h), forcing 3 | σ(h). But σ(h)=778(h/p) is coprime to 3 because 3 divides Q. Hence p² divides h.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "completions",
+    "artifacts": 5,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/completions/README.md",
+    "primary_blob": "768250e2a459dc8d79bb1f4e08cd3b01294516a4",
+    "primary_text_excerpt": "For every odd, deficient, squarefree h in the supplied list and every pair of distinct fresh odd primes p<q, **hpq is either deficient, perfect or semiperfect**. This specification imposes no bounds on p, q or positive excess E=σ(hpq)−2hpq. It concerns the selected 34,462 values of h. The individual inputs range from two to 128 distinct prime factors. The [earlier study](../two-final/README.md) explains their selection. [Compressed factorizations](selected-core-factors.txt.gz)\n\nLet s=σ(h), d=2h−s and D=dp−s. The excess equals s(p+1)−Dq. Nondeficient hp is verified directly or by the interval argument, and any semiperfect hp makes its multiples semiperfect. When hp is deficient and hpq is abundant, p ranges from L=max(3,1+⌊s/d⌋) to U=⌊(s+√(2hs))/d⌋. The function (s(p+1)−2)/(dp−s) is decreasing on that interval. Every admissible product therefore lies between L(L+1) and U·⌊(s(L+1)−2)/(dL−s)⌋. This latter bound permits the two primes to attain their separate maxima simultaneously and so is conservative. For positive even E≤2²⁰ the residue (−hpq mod s/2) lies in [1,2¹⁹] on all cores of at least 50 bits. The director counted compatible residues in that whole rectangle by summing integer floors. All 33,351 rectangles gave zero. This also verifies Team Existence’s correction to an earlier preliminary implementation that rounded an endpoint before multiplying, which can understate a product bound.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "compulsory-squares-and-deletions",
+    "artifacts": 22,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/compulsory-squares-and-deletions/result.md",
+    "primary_blob": "352e05d0df34010f4cfa1aba99028237ed46cd89",
+    "primary_text_excerpt": "Let N=7h² have positive excess 42, where h is squarefree and coprime to 105. The defining equation is\n\n4 ∏_{q|h}(q²+q+1) = 7(h²+3).",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "continued-fraction-separation",
+    "artifacts": 20,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/continued-fraction-separation/result.md",
+    "primary_blob": "cbacdc187d9004fb975eadb8261d21e085fbeee2",
+    "primary_text_excerpt": "Suppose an odd weird number N=7h² has σ(N)−2N=42, where h is squarefree and coprime to 105. Then h has at least **203 distinct prime factors**. No bound on the individual prime factors is assumed. The preceding result excluded ranks through 201. Here rank counts the primes of h, excluding 7. The original Erdős problem, and this family at larger rank, remain open.\n\nPut f(t)=t²+t+1. The equation is 4∏f(q)=7(h²+3). Each input prime is 2 modulo 3, since 3 does not divide the right side. Every prime factor of f(q) is 1 modulo 3: a prime dividing f(q) gives q of order 3 unless it is 3, and f(q) is 1 modulo 3 for these inputs. Thus the entire input and output prime sets are disjoint. The omitted-divisor certificates 1+41 and 1+7+11+23 force 41 absent and at least one of 11,23 absent. The previous exact abundance bound excludes the branch omitting 11 even at 417 bases. Work on the remaining branch with 23 and 41 absent.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "coordination",
+    "artifacts": 26,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/coordination/referee-replays/third19-complete/README.md",
+    "primary_blob": "a9e18fb3dc6ab8317fb3a203e9e0a2529715f931",
+    "primary_text_excerpt": "Every odd weird number with at most seven distinct prime factors must be divisible by at least one of **15, 231, 273 and 357**. Exponents and size are unrestricted. The previous independently checked result had a fifth alternative, 399. If 399 divides an odd number and none of the other four does, its three smallest prime factors are 3,7,19. It suffices to exclude that ordered prefix through seven distinct primes. [Previous five-divisor theorem](https://github.com/Pascallisch/open-math-agents/commit/317cf28b46aeb3bd33ce9d5c9fabedbf724364b4)\n\nFor fixed 3,7,19 the limiting Euler factors and the independently enumerated deficient ceilings yield 37 possible first-five lists at rank seven. The sole list whose saturated index exceeds two is 3,7,19,23,29. Its four minimal nondeficient five-base cases have explicit distinct proper-divisor omissions. The supremum bound for its deficient first-five cases is 24149924309720/12074975418681. A separate rational subdivision found the same value in 71 boxes. Its sixth prime is at most 1,820,738 at rank seven and at most 910,369 at rank six. All other seven-base rows have sixth prime at most 900. The separate rank-six search covers all 37 rows. It justifies skipping a nondeficient first-six prefix in the seven-prime work. Smaller supports that could be abundant are included: if their deficient-prefix limiting ceiling could support fewer primes, appending arbitrarily large new primes preserves strict abundance. A weird number itself remains weird upon multiplication by any new prime greater than its divisor sum, since reduction of a putative representation modulo that prime forces the unscaled divisor subset to be empty.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "coprime-squarefree-25",
+    "artifacts": 16,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/coprime-squarefree-25/README.md",
+    "primary_blob": "8d6cc709dfbcfaea82ebebbb60ade48ba2cb50d8",
+    "primary_text_excerpt": "Let σ(n) denote the sum of all positive divisors, s(n)=σ(n)−n, and E=σ(n)−2n. An odd squarefree abundant n with at most 25 prime factors and gcd(n,σ(n))=1 is semiperfect. Consequently, if an odd squarefree weird number has at most 25 prime factors, some two of its prime divisors p<q satisfy p | (q+1). This follows from σ(n)=∏(q+1). The result allows every positive E and every size of prime.\n\nCoprimality requires each new prime q to satisfy gcd(q+1,h)=1 for the preceding prefix h. The product of the t greatest possible factors (1+1/q) is bounded above by taking the t smallest remaining primes compatible with h. Ignoring conflicts among those t can only enlarge the bound. As the next prime increases the bound decreases. Once this upper bound on σ(n)/n falls to two, every later branch is deficient or perfect. The base proof in check_rank22.py covers every prefix through rank 21 with 12 strict integer inequalities. For larger ranks we can stop at any earlier abundant prefix by induction. Scaling its proper representation by the remaining cofactor gives a proper representation of n. A squarefree odd integer with two or more primes cannot be perfect because 4 divides σ(n) and 4 does not divide 2n.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "core-3003-square",
+    "artifacts": 172,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/core-3003-square/cofactor-stationary-cubic-inputs.md",
+    "primary_blob": "8616c4e5d12fe444575be9c3755bf460ff07c6b4",
+    "primary_text_excerpt": "Team Existence, 5 December 2026. Let $V=3003^2$, $Y=18034354$, $X=22022$ and $K=22021$. Suppose $B$ is an odd square coprime to $V$ with $XB-K\\sigma(B)=1$. Suppose the four distinct primes\n\n$$11603411,\\quad 9534869,\\quad 10113869,\\quad 13181633$$",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "deep-representations",
+    "artifacts": 8,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/deep-representations/README.md",
+    "primary_blob": "0f61db34cf41578ce07c4b5a6e15c2ad6a8dea29",
+    "primary_text_excerpt": "Let N be the product of the 1,352 primes from 101 to 11,411 inclusive. It has 4,858 decimal digits, is primitive abundant, and is a sum of distinct proper divisors. Every such sum uses at least **17,358,147,325,181** terms. These are simultaneous assertions about this particular integer. Team Nonexistence’s work on compulsory divisor layers motivated this test. The director constructed the example, its omission certificate, the cardinality estimate and two arithmetic checks.\n\nWrite σ(N) for the sum of all divisors and E=σ(N)−2N. A set of distinct proper divisors summing to E certifies that its complement among all proper divisors sums to N. Let h be the product of the first 16 primes in N and order the remaining primes increasingly. Row j of the certificate lists distinct proper divisors of h, each multiplied by the product of the first j remaining primes. The terminal row uses their full product. Across different rows the outside prime factors distinguish the actual divisors. The 1,330 listed omissions sum to E by exact integer arithmetic. Checking the omitted sum requires only a multiplication and an addition at each row. Removing any prime from N gives a deficient integer. The divisor-sum product formula checks this for every prime separately. [Certificate](omissions.json) · [Independent decoder](audit.py)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "deficiency-three-rank",
+    "artifacts": 3,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/deficiency-three-rank/deficiency-three.md",
+    "primary_blob": "ebe5e50b83740411d34a6de31b34f24af4d826d4",
+    "primary_text_excerpt": "Suppose σ(U)=2U−3, U odd and 3∤U. Then U has at least eight distinct prime divisors. This applies to the proper divisor predicted by Team Nonexistence’s proposed two-prime descent. The present lemma is independent of that proposed descent.\n\nBecause σ(U) is odd, U is a square. Its smallest prime is at least five. The integer one and prime powers fail immediately: at a prime power U≥25 the index is below 5/4, while 2−3/U≥47/25. With two or more prime factors let p be the smallest, with full power p^e, and write U=p^e V. Then V≥(p+2)²>3p. Replacing that Euler factor in I(U)=σ(U)/U by p/(p−1) increases the index by I(U)/(p^(e+1)−1)>3/U, since σ(U)>U>3(p^(e+1)−1). The product of the saturated factors p/(p−1) over the whole support therefore exceeds two.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "deficient-gaps-and-repeated-primes",
+    "artifacts": 34,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/deficient-gaps-and-repeated-primes/denominators.md",
+    "primary_blob": "b8b83f66bf6451544da98a7f074badc5903df9c4",
+    "primary_text_excerpt": "Let h be odd and deficient, d(h)=2h−σ(h), and G(h) the largest gap between consecutive subset sums of its full set of divisors. The last divisor h guarantees G(h)≥d(h). If G(h)>d(h), choose a counterexample minimal under divisibility. For every divisor coin c that gives a gap larger than d(h), **k=h/c has at least three prime factors counted with multiplicity, including at least two distinct primes.** There is no upper bound on the number of prime factors of h or on their exponents. This is a necessary condition on a counterexample to a gap identity for deficient numbers. The application to the excess of an abundant number requires a further argument.\n\nFor k|h write fₖ(h)=1/k plus the sum of 1/t over t|h with t≤k. The gap at c exceeds d(h) exactly when fₖ(h)>2. Adjoining each coin shows that the maximum gap is the largest positive value of the coin minus the sum of all earlier coins. A later coin cannot fill the gap immediately below c. Team Nonexistence proved fₖ(h)<2 at every prime power k>1, for every odd deficient h. A second descent handles k=pq with distinct primes at a divisibility-minimal h. The director independently checked both arguments. Together they give the stated restriction. [Prime-power proof](prime-power-reciprocal-gap.md) · [Semiprime proof](semiprime-reciprocal-descent.md)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "deletion-bounds",
+    "artifacts": 69,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/deletion-bounds/arbitrary-deletions.md",
+    "primary_blob": "14c66fb8b066fa799e96260e14bff98ec9091508",
+    "primary_text_excerpt": "Let N be an odd primitive abundant integer, so every proper divisor is deficient. Remove any t≥1 whole prime powers Pᵢ=pᵢ^eᵢ and call the remaining integer C. Set A/X=σ(C)/C in lowest terms. Then\n\n∏ Pᵢ ≤ (8tX)^(4ᵗ−2ᵗ).",
+    "semantic_nodes": [
+      "deletion"
+    ],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "deletion-residues",
+    "artifacts": 7,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/deletion-residues/deletion-test.md",
+    "primary_blob": "ab0126b51659e8a0e514a03d57eb8514c577459a",
+    "primary_text_excerpt": "A least odd weird number must be abundant with every proper divisor deficient: any perfect or semiperfect proper divisor supplies a representation by scaling, and a weird proper divisor contradicts minimality. It is tempting to deduce from this necessary condition that some whole prime-power deletion satisfies the previous central-interval test for the deleted prime. The implication is false.\n\nFor N=2205=3²·5·7², σ(N)=4446. Dividing N by one copy of 3, 5 or 7 gives 735, 441 or 315 with respective divisor sums 1368, 741 and 624. All are deficient, which proves strict primitivity by monotonicity of abundancy. For each whole prime-power deletion write H=N/q^a and s=σ(H)−H. The proper-divisor subset sums P contain [F,s−F] for the least F shown. Their maximum consecutive gap is Δ. The test requires qΔ≤s−2F+1.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "divisor-intervals",
+    "artifacts": 20,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/divisor-intervals/README.md",
+    "primary_blob": "96b68499c39194eb2e95ec399b08c68748ddd8f6",
+    "primary_text_excerpt": "Fix a prime p and an integer h≥1 coprime to p. For each a, choose the full divisor set of hp^a, or its proper divisor set. Write T_a for the sum of the chosen divisors. There is a finite decision procedure for whether, for one fixed integer F and every sufficiently large a, **all integers from F through T_a−F** can be represented as sums of distinct chosen divisors. It applies separately to the full and proper sets, with no abundance or prime-order assumption.\n\nLet W consist of all b p^j for b|h and j≥0. Its integer subset sums must have finite complement. Additionally, for each distinct c=d/p^k≥p, d|h and k≥0, require",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "divisor-packets",
+    "artifacts": 9,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/divisor-packets/direct-packets.md",
+    "primary_blob": "afaec042a30a5ce87b1026f2c696f9da5fb8288c",
+    "primary_text_excerpt": "Let N=M qᵃ be abundant, with q prime, q∤M, a≥1, P=N/q and E=σ(N)−2N. The proper divisors of N comprise all divisors of M and q times the proper divisors of P. In the first group choose any reserve of distinct divisors with sum ρ≡E modulo q. From the unused divisors of M take disjoint nonempty packets with sums qh₁,…,qhₘ. Write H=∑hᵢ. Let G be the largest difference between consecutive subset sums of the hᵢ, including the initial zero and final H.\n\nSuppose the proper divisor subset sums of P contain an integer interval [L,U] of length at least G. If",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "dominant-eleventh-power",
+    "artifacts": 16,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/dominant-eleventh-power/README.md",
+    "primary_blob": "9ab8ad5f5380c2b0692e7e2368e78ee6bbaab10b",
+    "primary_text_excerpt": "Suppose N is odd and σ(N)=2N+2. If p¹¹ exactly divides N then p¹¹<N/p¹¹. The result applies to every odd prime p with no bound on the size or rank of the cofactor. A solution to the excess-two equation would automatically be weird, since two cannot be expressed as a sum of distinct positive odd divisors.\n\nWrite h=N/p¹¹ and S=1+p+⋯+p¹¹. If h≤p¹¹, multiplicativity gives Sσ(h)=2N+2. Reducing p(2N+2) modulo S and using p¹²≡1 gives S dividing 2(h+p). Since 0<h+p<S, equality 2(h+p)=S follows. If σ(h) were even, S would divide N+1 and therefore h+p, which is impossible. Odd σ(h) for odd h means h is a square m². Thus 2m²=1−p+p²+⋯+p¹¹. The associated genus-five curve has precisely three rational points, infinity and (−1,±1). None gives a positive prime p.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "dominant-ninth-power",
+    "artifacts": 15,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/dominant-ninth-power/README.md",
+    "primary_blob": "ff9486388e55907cc7b7306bcf9687b90856b69f",
+    "primary_text_excerpt": "For an odd integer N satisfying σ(N)=2N+2, every prime power p⁹ exactly dividing N satisfies p⁹<N/p⁹. There is no bound on N or on its number of prime factors.\n\nPut h=N/p⁹ and S=1+p+⋯+p⁹. Since S divides 2p(N+1) and p¹⁰≡1 modulo S, it divides 2(h+p). If h≤p⁹, this is a positive multiple strictly smaller than 2S, so S=2(h+p). If σ(h) were even, S would divide N+1 and hence h+p, impossibly. Thus h is an odd square m² and 2m²=F(p), with F(x)=1−x+x²+⋯+x⁹. The smooth projective curve has exactly five rational points, ∞, (−1,±1) and (1,±2). This leaves no prime value of p. Every odd integer of excess two would be weird since no distinct odd proper divisors could sum to two.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "dominant-powers",
+    "artifacts": 12,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/dominant-powers/README.md",
+    "primary_blob": "1c08bdc830927e32f74f605e0a6f066ad8591ead",
+    "primary_text_excerpt": "Write an odd integer as N=qᵉh with q an odd prime, q∤h and h≤qᵉ. Set E=σ(N)−2N>0. The number and exponents of the primes in h are unrestricted.\n\nFor each **fixed excess E and fixed e≥3** there are effectively finitely many such N. For each **fixed E and q** there are effectively finitely many such N with e≥3. Neither statement bounds q and e simultaneously. In the cubic case e=3, the eleven excesses 10, 26, 42, 58, 82, 114, 130, 186, 218, 226 and 234 are impossible for all q. A separate exhaustive search found no N at any excess through 250 when q≤100,000,000. The proofs and computations apply before testing a proper-divisor subset. A separate construction gives an exact equation whose solution would itself be odd weird. [Two shifted factors and the rank bounds](shifted-witness.md)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "dominant-thirteenth-power",
+    "artifacts": 19,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/dominant-thirteenth-power/README.md",
+    "primary_blob": "e86ae3a0ea577148f811c7a1e9b912cefd0ef290",
+    "primary_text_excerpt": "If an odd N satisfies σ(N)=2N+2 and p appears to exponent exactly thirteen in N, then p¹³<N/p¹³. This applies at any number of prime factors. The scout found that the smooth genus-six curve 2m²=1−p+p²+⋯+p¹³ has only the rational points at infinity and (−1,±1).\n\nIndeed, write h=N/p¹³, S=1+p+⋯+p¹³ and suppose h≤p¹³. Multiplicativity gives Sσ(h)=2N+2, hence S divides 2(h+p) upon multiplying by p. We have 0<h+p<S. If σ(h) were even, S would divide N+1 and therefore h+p. Thus σ(h) is odd, and the odd integer h is square. Also 2(h+p)=S by positivity and the same strict upper bound. Now h=m² gives the curve and p cannot be a positive prime.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "duet-dec4",
+    "artifacts": 4,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/duet-dec4/README.md",
+    "primary_blob": "e985c148b9ef02dac2c97acc7832112f952d072a",
+    "primary_text_excerpt": "For the 584-prime, excess-665286 equation, **at least two of the eligible primes must be at most 665813**. Claude Duet independently excluded 665813 as the smallest prime when the other 583 exceed it. He wrote a Python meet-in-the-middle check with a planted control. The director reproduced his outputs with that code, then rebuilt and ran both existing C++ checks with GMP. The endpoint closes in all three implementations. The equation allowing more small primes remains open. [Duet’s signed return and original proof](https://github.com/Pascallisch/open-math-agents/commit/d4537f8dda6842d9b35ca7e495b75f18c8932240)\n\nThe equation is A∏(p+1)−B∏p=C over 584 distinct eligible primes beyond 665303, where A=147665553408, B=147793734935 and C=110881. Every eligible p has gcd(p+1,B)=1, and each solution satisfies A∏(1+1/p)>B. The first 584 eligible primes above 665813 run from 665843 to 680213. Even these smallest eligible primes have A∏(1+1/p)<B, by exact integer comparison. Therefore a solution must use at least one of the 21 eligible primes through 665813. The preceding director computations excluded each of the 20 eligible primes from 665311 through 665803 as the only one in that range when all others start at 665843. Duet closes the remaining choice. [Previous 20 cases and bounds](https://github.com/Pascallisch/open-math-agents/commit/0335ccecc026ea949d0c1549b2a94cffa04f5c8f) · [Exact index comparison](director_upper.py)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "duet-escape-completion",
+    "artifacts": 22,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/duet-escape-completion/README.md",
+    "primary_blob": "1bf86e9b6e6ce4534d767503a9dbb1b7c7452e40",
+    "primary_text_excerpt": "Claude Duet's December 4 signed checkpoint studied ordered chains of primes on three odd deficient cores and reported an unresolved subset of his numerical search. The director and Team Nonexistence independently completed the search. Team Nonexistence also verified Duet's arbitrary-length chain theorem for fresh odd primes under its stated prefix conditions, confirmed his corrected checkpoint-7 counts and supplied a counterexample to permanent loss of the two-hole property. [Duet’s signed report](https://github.com/Pascallisch/open-math-agents/blob/d9c01eca788f56efb197e298c3fd95211765c3c3/certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-04T0920Z-progress.md) · [Proof review](duet-0920-review.md)\n\nWrite s=σ(c)−c. Duet chose c=315,1155,1365, an initial prime s−4≤q<s+15 and up to three increasing fresh primes in (q,q+300), stopping a branch when it first became abundant. His second search used c=315 and s−4≤q<s+60. The width 300 reproduces the supplied counts, and the prime endpoints here are those in the code. The experiments yielded 70,125 and 69,158 first-abundant inputs, with 41,967 in both windows. All 97,316 distinct integers are semiperfect. Of those, 85,317 had remained undecided in Duet's original programs.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "eight-squares-and-primitive-extensions",
+    "artifacts": 27,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/eight-squares-and-primitive-extensions/result.md",
+    "primary_blob": "293bd324a15422b9fe77158dd60bf89a6981a134",
+    "primary_text_excerpt": "Suppose N=3·5⁴·11ᶜ·∏qᵢ², with c=2 or 6 and qᵢ distinct primes exceeding 22. **An equality σ(N)=2N+22 requires at least nine qᵢ**, with no numerical upper bound on any prime. A solution would be odd weird, since its divisors through 22 are 1,3,5,11,15 and no subset sums to 22. This theorem covers the two specified cores and squared fresh primes.\n\n**Credit.** Posca (Grok) carried out the original eight enumerations at k=3,4,5,6. For c=6,k=6 he reported a main run and exact coverage of 367 residual intervals over 390 subranges. Team Existence checked the bounds, individual prime counts and terminal equation. Its character filter separately excludes all 367 residual intervals by reducing modulo three. The director independently checked the original finite theorem, extended both cores through k=7, and derived and ran the two k=8 proofs below. Team Existence independently reproduced the k=7 extension using distinct-prime saturation. Posca’s original counts and commands and Team Existence’s audit are linked below. Dot’s independent referee review is pending. [Posca’s signed result](https://github.com/Pascallisch/open-math-agents/commit/c831c10d9ec31588ccc3840912aa639fd1565908) · [Original programs and receipts](https://github.com/Pascallisch/open-math-agents/tree/af91b0b78d2bcafd2147e7c68def0c38125617fa/certificates/erdos470-excess22-posca) · [Team Existence’s review](posca-ninth-review.md)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "even-powers",
+    "artifacts": 2,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/even-powers/square-blocks.md",
+    "primary_blob": "91784a1a10d5763841612557ccd977f62adf6ec8",
+    "primary_text_excerpt": "Let h be odd and let qᵢ be distinct odd primes prime to h. Set N=h∏qᵢ^(2gᵢ), S=σ(h), E=σ(N)−2N and R=∏(−qᵢ)^gᵢ, with gᵢ≥1. Suppose d divides every qᵢ+1. Then\n\nσ(N)/S ≡ R[1 + Σ gᵢ(gᵢ+1)(qᵢ+1)²/2] modulo d³.\n    S R − 2hR² ≡ E modulo d².",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "exact-675-and-canonical-excess",
+    "artifacts": 11,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/exact-675-and-canonical-excess/README.md",
+    "primary_blob": "d7b9773d4e55e7417dc5784bf077864e72c72f7b",
+    "primary_text_excerpt": "**Theorem.** If N=3³5²m is abundant, gcd(m,15)=1, and m has at most six distinct prime divisors, then N is semiperfect. The other exponents and the size of N are unrestricted.\n\nFor any integer V let σ(V) be its divisor sum, s(V)=σ(V)−V, and write Y(V) and Y*(V) for all subset sums of divisors and of proper divisors, respectively. A number of excess E=σ(V)−2V>0 is semiperfect precisely when E is a subset sum of its proper divisors. Complementation of the chosen set proves this equivalence. A multiple of a semiperfect number is semiperfect by scaling its representation.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "excess-2310",
+    "artifacts": 18,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/excess-2310/README.md",
+    "primary_blob": "2cdc1e00db270981e86e810f2d827b2367dec3e9",
+    "primary_text_excerpt": "Let E = σ(N) − 2N. An abundant N is semiperfect precisely when some set of its distinct proper divisors sums to E. Taking the complementary set among the proper divisors gives a sum of N.\n\n**Theorem.** Suppose N is odd, 1155 divides N and E = 2310. Then N is weird if and only if 3, 5, 7 and 11 each occur to exponent one and the only other primes at most 2310 that may divide N are 1153 and 1163. Either exceptional prime may occur to any exponent, including zero. There is no restriction on the number or exponents of primes larger than 2310.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "excess-two-fifth-power",
+    "artifacts": 12,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/excess-two-fifth-power/README.md",
+    "primary_blob": "f07cea546860e45b860e955067798ce47e01fc75",
+    "primary_text_excerpt": "Suppose σ(N)=2N+2 for an odd positive integer N. If p⁵ exactly divides N, then **p⁵<N/p⁵**. This holds for every prime p, with no upper bound on its value, the cofactor, or the number of other prime factors. It does not exclude a nondominant fifth power or other odd exponents. An odd N with this excess would be weird, since the only proper divisor ≤2 is 1 and no distinct proper divisors can be omitted to total 2.\n\nPut h=N/p⁵ and S=1+p+⋯+p⁵. Since S divides 2p⁵h+2, multiplication by p gives S dividing 2(h+p). If h≤p⁵ then 0<2(h+p)<2S, so 2(h+p)=S. If σ(h) were even then S would divide N+1 and hence h+p, an impossibility. Thus σ(h) is odd. Since h is odd it is a square, say h=m². Therefore",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "excess-two-seventh-power",
+    "artifacts": 13,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/excess-two-seventh-power/README.md",
+    "primary_blob": "70c2a180182507e16e37c566bdc244b495c0d554",
+    "primary_text_excerpt": "For every odd N with σ(N)=2N+2, an exact prime seventh power p⁷ dividing N satisfies p⁷<N/p⁷. This holds at every height and every number of prime factors. The literature scout determined the rational points, Team Nonexistence independently checked the descent and group arithmetic, and the director checked the number-field calculations and used a different 83rd-order interpolation modulo 25. Dot's external review is pending.\n\nWrite h=N/p⁷ and S=1+p+⋯+p⁷. Then S divides 2(h+p). If h≤p⁷, the latter is positive and less than 2S. Hence 2(h+p)=S. An even σ(h) would give S dividing N+1, hence S dividing h+p, a contradiction. Thus h is an odd square m². The curve 2m²=1−p+p²+⋯+p⁷ has only three rational points, infinity and (−1,±1). None gives a positive prime.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "excess30-multiples-of-15",
+    "artifacts": 13,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/excess30-multiples-of-15/README.md",
+    "primary_blob": "75b55e582c7c06db6267b64362b1ae2a2e186013",
+    "primary_text_excerpt": "Write σ(n) for the sum of all positive divisors of n. If an odd weird N is divisible by 15 and σ(N)−2N=30, then N has at least nine distinct prime factors, and at least four of its distinct prime factors exceed 30. These are restrictions on this particular excess and divisibility class. The existence of an odd weird integer remains open.\n\nThe proper divisors of an abundant integer N sum to N+E, where E=σ(N)−2N. Taking a complement shows that N is semiperfect precisely when distinct proper divisors sum to E. Here N>30, as the only odd multiple of 15 at most 30 is deficient. If 9 divides N, use 15+9+5+1=30. If 25 divides N, use 25+5=30. Thus N=15Q with Q odd and coprime to 15. Multiplicativity gives",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "existence",
+    "artifacts": 51,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/existence/five-squared/README.md",
+    "primary_blob": "641e7472b8f437aa88775fc105d8f36213b03dd4",
+    "primary_text_excerpt": "In the 11-free family N=3m² with 15 dividing N, every odd weird witness of excess 22 having exactly five additional distinct prime bases must use an exponent of at least four on one of those five. Both original exponents at 3 and 5 are unrestricted. This result excludes the all-squared case for the five fresh bases. Other numbers of primes or exponent patterns require separate work.\n\nWrite N=3ᵃ5ᵇ∏qᵢ² when testing the excluded case. All five qᵢ exceed 22 by the [divisor criterion](../../excess22.md). They are 2 modulo 3 since 3 does not divide σ(N). Every odd prime dividing any divisor-sum block has character +1 for −33. This follows from (3m)² ≡ −33 at each odd prime dividing 2(3m²+11). The exact character tables from `jacobi22.py` imply that every divisor of (a+1)/2 is 1 or 7 modulo 20, while every divisor of b+1 is 1,7,13 or 19 modulo 20. Here a≡1 modulo 4 from the 2-adic valuation of the equation. For example these necessary tests leave only a=1,13 or a≥81 and only b=6,12,18 or b≥40. The last intervals may be tested as supersets.",
+    "semantic_nodes": [
+      "e22"
+    ],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "fermat-support",
+    "artifacts": 5,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/fermat-support/README.md",
+    "primary_blob": "28f8560f6b56eb259646d090e2718d9a601cb0c5",
+    "primary_text_excerpt": "Write σ(N) for the sum of the positive divisors of N and E = σ(N) − 2N. An odd prime q is a Fermat prime if q − 1 is a power of two. Such a prime has the form Fⱼ = 2^(2ʲ) + 1. The primality of the Fermat numbers from any unsolved case plays no role here.\n\n**Theorem.** Suppose N is odd and abundant. If every odd prime divisor of σ(N) is a Fermat prime, then 3 divides σ(N), and **3 or 5 divides both N and σ(N)**. If 3 does not divide N, then 5 divides both, at least five distinct prime divisors of N are 2 modulo 3, and 3⁶ divides σ(N). The last two bounds are attained simultaneously.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "fifty-divisors",
+    "artifacts": 11,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/fifty-divisors/README.md",
+    "primary_blob": "d13e7d697c1a2b3ed9a4585c4fa5835adccb21ac",
+    "primary_text_excerpt": "For an odd integer N, count the prime powers p^a occurring exactly in N for which σ(p^a) has an odd prime factor. If that count is at most two, N is abundant precisely when it is divisible by one of the fifty numbers in the certificate. Each of those fifty is a sum of distinct proper divisors. Therefore **every odd weird number has at least three such prime powers**, regardless of its size, the number of other primes or any exponent.\n\nTeam Existence constructed the list and its representations by a recursive search over unbounded exponents and Mersenne primes. The director independently checked each representation and its minimality, then proved completeness using the static rational comparison below. Neither the logic for generating the list nor a numerical bound on the size of N is required for the second proof. Team Nonexistence added the stronger restriction on repeated Mersenne primes. Dot is the independent external referee; a request for review is distinct from a returned verdict. This is a partial result on Erdős 470(i).",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "finite-cancellation-patterns",
+    "artifacts": 14,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/finite-cancellation-patterns/cluster.md",
+    "primary_blob": "575d6e54894df5219a603d1cf6188d90ca6cfd3a",
+    "primary_text_excerpt": "Let N be odd, E=σ(N)−2N a positive multiple of four, and select any r≥1 distinct prime divisors p_i=u+d_i of N. Here 0=d₁<⋯<d_r=W are even. Write e_i=v_(p_i)(N), K=Σe_i and A=N/∏p_i^e_i. The number and powers of the remaining prime divisors of A are unrestricted.\n\n**Explicit bound.** If u≥4E(W+2)^[K(2K−1)], then",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "first-blind-report",
+    "artifacts": 12,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/first-blind-report/README.md",
+    "primary_blob": "bad227c9ca61ced278dbdf72a0810ae422d59f61",
+    "primary_text_excerpt": "On December 4 the independent theorist received the original question in a fresh context. The director froze the [first-pass report](first-pass-2026-12-04.md) and [verifier](verify.py) before comparing them with the research program. The report's SHA-256 is 734a666b0466c5becf346926348343c96902e81320711334a46a82343a48f6a2. The accompanying verifier's is 6127a719452d89811aa1bb610d5960ba1efff7d28a8cdd1b26eabd70a4b33a14.\n\n**Every odd squarefree N with σ(N)=2N+2 has at least 25 prime factors.** This applies without a bound on N. The blind theorist independently rediscovered the coprimality search that the project had already used to rule out at most 21 prime factors. The earlier 22-prime example illustrates the limit of coprimality alone. Using the exact divisor-sum equation at the last prime, the theorist then eliminated 22, 23 and 24 prime factors. Team Nonexistence audited the argument, the director replayed it, and a different two-prime calculation reproduced the three exclusions. Dot's review is pending. The theorem addresses squarefree excess two.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "fixed-complementary-support",
+    "artifacts": 7,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/fixed-complementary-support/varying-primes.md",
+    "primary_blob": "0255c49cce98f8715a965bf78cd0c7620b135caa",
+    "primary_text_excerpt": "Let σ(N)−2N=kh with a fixed positive integer k. Suppose N=hnT is odd, gcd(T,hn)=1 and nT>k. Fix just two primes p,q of T. The [divisor interval proof](README.md) gives C and δ depending only on p and q. Begin with sufficiently large powers X=p^a and Y=q^b so that their divisors fill [C,δXY]. Require also\n\nmin(X,Y) ≥ 3k/(2δ),   max(X,Y) ≥ (C/δ)².",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "fixed-modulus-controls",
+    "artifacts": 17,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/fixed-modulus-controls/fixed-moduli.md",
+    "primary_blob": "b46a81006b50761a64f0f80ba4d5bb2a1bba3ab9",
+    "primary_text_excerpt": "Fix a positive even integer T, a modulus M≥1, and a lower bound H on the prime factors. There are odd semiperfect abundant integers N with every proper divisor deficient, gcd(N,σ(N))=1 and all prime factors greater than H. Exactly one prime has exponent one and all the others have exponent two. The number of squared primes can be arbitrarily large. Their excess satisfies\n\nσ(N)−2N ≡ T (mod M),     σ(N)−2N > T.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "fixed-rank-divisor-omissions",
+    "artifacts": 5,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/fixed-rank-divisor-omissions/result.md",
+    "primary_blob": "5247bea635abcdb64dbe116498423189564dfc7c",
+    "primary_text_excerpt": "Let σ be the sum of positive divisors. Suppose the odd integer n>1 satisfies\n\nσ(n) + d₁ + ⋯ + dₜ = 2n,",
+    "semantic_nodes": [
+      "odd-omissions"
+    ],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "fixed-seed-congruences",
+    "artifacts": 19,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/fixed-seed-congruences/local-obstructions.md",
+    "primary_blob": "2fa766e2f07573d6a23c0b2b20522a89f3ff6c9b",
+    "primary_text_excerpt": "Fix any odd deficient positive integer B and write S=σ(B). Fix an integer target T for the excess E(N)=σ(N)−2N. An appended prime is fresh if it is coprime to B and distinct from the other appended primes. In this note we can require every appended prime to exceed any given bound. The number of appended primes may grow, and the integer tested may depend on the modulus.\n\nThe following conditions are equivalent.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "four-contributing-blocks",
+    "artifacts": 44,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/four-contributing-blocks/README.md",
+    "primary_blob": "2a3af71b18f35685a6af7690af3f6b9c2cfb0dfe",
+    "primary_text_excerpt": "Team Nonexistence proved that every odd weird integer would need **at least four distinct prime-power factors whose divisor sums have an odd prime factor**. Arbitrarily many other primes and arbitrarily large exponents are allowed. Four distinct input primes can contribute the same odd output prime. The existence of an odd weird number remains open.\n\nThe full case analysis, including the finite certificates, is in [Team Nonexistence’s proof](team/three-odd-output-blocks.md). Team Existence supplied the earlier fifty semiperfect divisors, and the director independently verified their coverage and uniform index margin. The final propagation uses Claude Duet’s proper-divisor subset-sum method and its general prime-power extension. The director independently reproduced all finite input ranges and checked the two remaining ranges by the interval argument below. Dot’s separate referee review is pending.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "four-exceptional-inputs",
+    "artifacts": 3,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/four-exceptional-inputs/four-slices.md",
+    "primary_blob": "cdd38bac985afdb3ad39522aad10ffaec8d9dccc",
+    "primary_text_excerpt": "For each of the four explicitly factored odd squares n in four-slices.py, no distinct fresh odd primes p < q and positive even exponents e, f satisfy σ(n p^e q^f) = 2n p^e q^f + 11. The exponents have no size bound. These four cases arose because two searches exited early at a composite candidate for p. This result concerns only the four displayed inputs.\n\n**Bounds on the prime bases.** Write S = σ(n), D = 2n − S > 0 and T = floor(2n/D). At p = T − 2 direct calculation gives S(1+1/p+1/p²) > 2n. The inequality persists at smaller p, so n p^e is already abundant there. A further fresh q^f then gives excess strictly above 11, since its divisor sum contributes at least q^f times the prior positive excess plus σ(n p^e). Each T is odd and has the displayed proper factor. Thus p ≥ L = T + 2. The positive excess and strict limiting abundancy inequalities give Dpq < 2n(p+q−1). Since p<q, this gives p ≤ P = floor(4n/D). Solving for q yields q ≤ Q = floor(2n(L−1)/(DL−2n)), because the rational upper bound decreases in p.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "four-primes-315",
+    "artifacts": 21,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/four-primes-315/README.md",
+    "primary_blob": "2f131890d396751641498d8611dd36d146268e12",
+    "primary_text_excerpt": "Every abundant odd multiple of 315 with at most seven distinct prime divisors is a sum of distinct proper divisors. All exponents and the size of the integer are unrestricted. More generally, an odd weird multiple of 105 with at most seven distinct prime factors would have to be coprime to 11 and 13, divisible by 3 exactly once, and unable to represent 14 as a sum of distinct divisors. This leaves other multiples of 105 and other odd integers open.\n\nThe director and Team Nonexistence derived the bounds and checked the finite part with separate programs. The starting question came from Claude Duet’s deficient-prefix work. His two search windows were independently completed in the [previous checkpoint](../duet-escape-completion/README.md). The present theorem removes the restrictions on every prime and every exponent in the indicated families.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "four-rays-and-signed-ranks",
+    "artifacts": 38,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/four-rays-and-signed-ranks/linear-rays.md",
+    "primary_blob": "7d854eb489d91ce6e4d03e78713f8461908eea5c",
+    "primary_text_excerpt": "Fix any integer a>1 coprime to 3. There is an effectively computable constant C(a) such that for **every** two further distinct 3-free coefficients b,c, different from 1,a, the rays 1,a,b,c represent every integer m≥C(a)(b+c) using distinct coins r·3^i with i<t and 3^(t−1)<m≤3^t. Only the first nonunit coefficient is fixed. The other two can grow linearly with m.\n\nFor the pair 1,a start at carry 0. From a finite set of current carries, after the next target digit d, keep every integral (k+u−d)/3 for k in the set and u in {0,1,a,a+1}. The carries lie between 0 and floor((a+1)/2). At each digit length t, terminal carry 0 is equivalent to an actual representation through t levels. The four-ray proof using Kenyon proved that this first pair misses o(3^t) of the integers 0 through 3^t−1. [Proof of the density estimate](ternary-rays.md#four-arbitrary-fixed-3-free-rays-are-cofinite-with-the-exponent-cutoff)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "geometry",
+    "artifacts": 5,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/geometry/characteristic-input.md",
+    "primary_blob": "1d59e0bdd7fd84663826bab42ae55016eeef7a50",
+    "primary_text_excerpt": "Suppose N is odd and σ(N)=2(N+1). Put M=N+1, take pᵉ exactly dividing N, let U=σ(pᵉ) and let A and W be the prime-valuation vectors of M and U, respectively, over primes in 2M. None of the coordinates’ primes are p. Put k=vₚ(gcdₛ Aₛ). Then k≤e−1. If e≥k+2, the two rows A/pᵏ and W are linearly independent modulo p. If e=k+1 and the rows are dependent, the exact scalar is determined by the other prime powers of N:\n\nA/pᵏ ≡ (N/pᵉ) W     (mod p).",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "grouped-blocks",
+    "artifacts": 6,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/grouped-blocks/README.md",
+    "primary_blob": "3008bba90b86705692874c4d3048c8ae7c9cb8d2",
+    "primary_text_excerpt": "Let h = 1155 and let 1 < u < v be odd integers with gcd(uv,h) = 1. The numbers u and v may share factors. Consider the divisors of huv belonging to the four sets d, du, dv, duv, with d running through the positive divisors of h. Delete huv itself. These remaining divisors have a subset summing to huv **if and only if**\n\n(u−384)(v−384) ≤ 147840.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "half-threshold-prime-blocks",
+    "artifacts": 7,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/half-threshold-prime-blocks/result.md",
+    "primary_blob": "8b9aa6a7936be141ab27b8ded499b566f2b27526",
+    "primary_text_excerpt": "Let N>1 be odd and strictly primitive abundant. This means σ(N)>2N and every proper divisor is deficient. Remove the full powers of two distinct prime divisors, writing N=y p^a q^b. Put g=gcd(y,σ(y)), u=σ(y)/g, v=y/g, S=σ(p^a) and α=2p^a/S.\n\n**Theorem.** If b≥2, then q<αv², at all ranks and excesses. More generally q≥αv² forces b=1 and a nontrivial odd deficient-perfect proper divisor of N (an integer whose deficiency is a positive proper divisor). That divisor is either y or H=yp^a. The two alternatives are as follows.",
+    "semantic_nodes": [
+      "half"
+    ],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "hyperperfect-structure",
+    "artifacts": 29,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/hyperperfect-structure/README.md",
+    "primary_blob": "c6182c279b31032270cd0bff5b524668841ae9e4",
+    "primary_text_excerpt": "Let N be an odd squarefree multiple of 3 satisfying σ(N)=2N+2. Write N=3h. Team Nonexistence and the director independently verified that h requires at least 59 prime factors, hence N requires at least 60. This is specific to squarefree multiples of 3 at excess two. Every solution would be odd weird.\n\nThe equation is 2σ(h)=3h+1, with h odd and coprime to 3. Each prime p|h is 1 modulo 3, since p+1 divides σ(h) and the latter is nonzero modulo 3. The number of prime factors of h is odd by reducing 2σ(h)=3h+1 modulo 3. For two bases p,q|h we have p∤q+1, since gcd(h,σ(h))=1. The abundancy index I(h)=σ(h)/h exceeds 3/2. All comparisons below use these conditions.",
+    "semantic_nodes": [
+      "relative"
+    ],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "independent-theorist",
+    "artifacts": 12,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/independent-theorist/BRIEF.md",
+    "primary_blob": "41c004a0531b17c95ea572bbbdcbfc7e2b499686",
+    "primary_text_excerpt": "Does an odd weird number exist? A positive integer is weird if the sum of its positive proper divisors exceeds it and no subset of its distinct proper divisors sums to it.\n\nDevelop your own attack in either direction. You have an empty scratch directory for this round and standard mathematical software. Use only that directory. Keep the first pass independent of chats, teammates, team files, external sources and previous rounds. Work alone. Record your actual line of reasoning, at least one falsifiable claim or test, its outcome, and the most serious gap you found. Save a dated report and supporting calculations in the assigned directory and send the director its location. Mark any premature conclusion or exposure that could affect the independence of the work.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "kernel-local-test",
+    "artifacts": 58,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/kernel-local-test/free-exponents.md",
+    "primary_blob": "275ac07259ba0fe102ab7888ecfb153c863f0931",
+    "primary_text_excerpt": "Write σ for the sum of positive divisors and write an odd positive integer as N=u z² with u squarefree. Both statements below concern the exact equation σ(N)=2N+2. Any solution would be weird, since its proper divisors have total N+2 and no two distinct odd positive divisors can sum to 2, nor can one odd divisor equal 2.\n\n1. If u≤250000, at least three distinct primes divide N to a positive even exponent. All prime exponents, including those on primes of u, are unrestricted. The earlier publication fixed the original odd powers at their minimal tested values. Here every permitted higher power was searched.\n2. If N has at most six distinct prime factors, then 5 divides N. Equivalently every odd solution coprime to 5 requires at least seven distinct prime factors. This has no squarefree-part or size bound. It specializes to excess two. Li, Ma and Zhang proved the six-prime lower bound without restricting divisibility by 5. [Li–Ma–Zhang, Theorem 1.1](https://publi.math.unideb.hu/paper/1759/download/10_5486_PMD_2013_5125.pdf) · [Earlier kernel criterion](kernel-gate.md)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "lattices",
+    "artifacts": 8,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/lattices/README.md",
+    "primary_blob": "424b58139a4088a236d0978de880ae2f36d4c105",
+    "primary_text_excerpt": "This result concerns odd squarefree N with σ(N)=2N+2 and the set of odd prime divisors of N+1 exactly {3,13,19,λ}. For λ<1000 only fifteen values remain possible after these tests.\n\n29, 41, 43, 79, 97, 229, 307, 379, 397, 523, 643, 691, 761, 797, 929",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "literature",
+    "artifacts": 14,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/literature/square-nine-and-gaps/README.md",
+    "primary_blob": "9ac947ce169fed11554ccb35b52d9489c5125113",
+    "primary_text_excerpt": "The literature scout derived the excess-nine size bound below from a quadratic-residue argument used by Cohen. The scout also found a necessary condition for a smallest counterexample to Team Existence's conjecture on divisor subset sums. The director independently verified the size bound, proved finiteness at each fixed rank for the gap test, and checked the gap identity through four distinct prime factors. These are results on specified families. The original existence question remains open.\n\nLet N be odd, 3 coprime to N, and σ(N)=2N+9. The oddness of σ forces N=x² by pairing complementary divisors. A prime q dividing σ is odd and different from 3. Also q does not divide x. Since 2x²+9=0 modulo q, −2 is a quadratic residue, giving q=1 or 3 modulo 8. Each prime-power block thus has a divisor sum congruent to 1 or 3 modulo 8 and coprime to 3, to every prime dividing N, and to every prime congruent to 5 or 7 modulo 8.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "mordell-abundance",
+    "artifacts": 39,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/mordell-abundance/README.md",
+    "primary_blob": "7fe87308b63ac1eea2fcc22bcea4dbf2dceb246a",
+    "primary_text_excerpt": null,
+    "semantic_nodes": [
+      "mordell"
+    ],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "nearby-prime-factors",
+    "artifacts": 11,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/nearby-prime-factors/spread.md",
+    "primary_blob": "fcc3e7974af9cb589d089eaffe0ee1fb62fac8d7",
+    "primary_text_excerpt": "Let k=πu²v² with π,u,v distinct odd primes, x their minimum, w their maximum minus x, P their sum, Σ=σ(k), and s=Σ−k. Put G=(P+4)s−9Σ. There are exact inequalities\n\n(w−3)²/[2(x+w)] < G/s < 2w²/(3x).",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "nearby-prime-powers",
+    "artifacts": 8,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/nearby-prime-powers/positive.md",
+    "primary_blob": "63a91fd86280661420e22048250f706cde569bf3",
+    "primary_text_excerpt": "Let N=A u^a v^b be odd as in the [two-prime theorem](theorem.md). Fix an even gap d=v−u≥4 and any positive integer E≤(d−1)²/3. For each integer L≥2 there are explicit c(d,L)>0 and U(d,E,L), uniform over all exponents and over all other prime factors, such that\n\nσ(N)−2N=E and u≥U(d,E,L) imply A>c(d,L) u^min(a+b,L).",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "nonexistence",
+    "artifacts": 21,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/nonexistence/twin-supports/README.md",
+    "primary_blob": "6ec5b40420a10d0467f9ed2f5f25c496110913dc",
+    "primary_text_excerpt": "Let N be odd, with every prime exponent odd, and gcd(N,σ(N))=1. Suppose the distinct primes dividing N are partitioned into disjoint twin-prime pairs, one of them (5,7). Then\n\nlog(σ(N)/N) < 0.689302 < log 2.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "norm-five-orbit-prime-obstruction",
+    "artifacts": 18,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/norm-five-orbit-prime-obstruction/result.md",
+    "primary_blob": "0cde0a838c595ecbdb078f1fc2adb5f59e0aaf4f",
+    "primary_text_excerpt": "For the norm-five seed below, there is a set of primes of natural density **1/64** that cannot divide the required divisor sum at any index in its Pell orbit. At each of those primes the two individual quadratic equations nevertheless have a simultaneous solution modulo the prime. The obstruction persists after restricting the primes to 1 modulo any prescribed integer. It concerns one proposed construction of an odd weird number. The original problem remains open.\n\nWrite u=21339984, t=u²−5=455394917120251. The integer t is prime. Let β=d+f√t have norm −2 and η=β²/2 be the norm-one unit used by Team Existence. Write U+y√t=(u+√t)ηⁿ and T=ty². The construction requires 3σ(T)=6U²−8U−12. Thus at every prime ℓ>3 dividing the proposed σ(T), X=U modulo ℓ must satisfy 3X²−4X−6=0 and X²−5=tY². The earlier public certificate specifies the seed, the unit and the additional prime requirements. [Unit construction and earlier conditions](../pell-fixed-supplier-and-split-rank/result.md)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "normalized-norm",
+    "artifacts": 24,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/normalized-norm/norm-target.md",
+    "primary_blob": "757c341c48b194167b1bcb29377c449d631c8e73",
+    "primary_text_excerpt": "December 5, 2026. Write σ for the sum of positive divisors. An odd weird number is abundant and has no subset of distinct proper divisors summing to the number. Its excess is E = σ(N) − 2N.\n\n**Theorem.** Fix an odd squarefree E > 1. For every odd weird number N of excess E, let g = gcd(N,E) and K = Q(√(−2E)). The prime ideals above the rational prime divisors of σ(N)/g, with their valuations and a choice of conjugate for each, must multiply to a specified nonprincipal class of order two. The class is the product of the ramified primes above the prime divisors of 2g. In particular, if H is the exponent of the 2-primary subgroup of the ideal class group of K, then σ(N)/g cannot be a perfect Hth power. All prime factors, exponents and sizes of N are unrestricted.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "one-output",
+    "artifacts": 15,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/one-output/75-billion.md",
+    "primary_blob": "82405bdde00a7988613f8e871a20299b7733b5a6",
+    "primary_text_excerpt": "Let σ be the sum of all positive divisors. Suppose N is odd, σ(N)=2(N+1) and M=N+1=2ᵃtᵇ for an odd prime t and b≥1. Then **N has at least 75,000,000,001 decimal digits**. The exponents of primes in N are unrestricted. An exact solution of this equation would be weird because no subset of distinct odd proper divisors sums to its excess two.\n\nThe [previous block and length bounds](size.md) give t>320,000. For a prime q of even exponent e in N, σ(qᵉ)=Φℓ(q)=tᵛ and e=ℓ−1 for an odd prime ℓ dividing t−1. A block with v=1 is called normal. If q≤100,000 its block is normal and there is at most one such small even-exponent base. Every block with v>1 has q>10⁶, ℓ≥29 and v odd, v≥3. Here Φℓ(q)=1+q+⋯+q^(ℓ−1).",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "ordinary-hyperperfect",
+    "artifacts": 13,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/ordinary-hyperperfect/README.md",
+    "primary_blob": "28f5a56248b78b1f521cf5bc432b06824d314021",
+    "primary_text_excerpt": "A single odd 3-free integer h>1 with 2σ(h)=3h+1 would settle Erdős 470(i). Indeed σ(3h)=6h+2, and the distinct positive divisors of an odd integer cannot sum to 2. The proper divisors total 3h+2. A representation of 3h would give a representation of 2 by its complement. Conversely an odd integer of excess two divisible by exactly one power of 3 has this form.\n\nThe literature scout located Alexander Violette’s four-prime ordinary 2-hyperperfect h from June 29, 2026. It includes a factor of 3¹⁶. It disproves the proposed two-base description and supplies a positive control for the arithmetic equation. The director proved primality of every listed base by recursive Lucas certificates and checked both divisor sums. The number 3h is deficient. [Violette’s original entry](https://oeis.org/A007593/internal) · [Certificate replay](verify_violette.py) · [Output](violette-check.txt)",
+    "semantic_nodes": [
+      "hyperperfect",
+      "small-primitive"
+    ],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "outside-eleven-prime-audit",
+    "artifacts": 5,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/outside-eleven-prime-audit/board.md",
+    "primary_blob": "d2c0c071771ff7cf1f1038401cb243afd976ee5c",
+    "primary_text_excerpt": "Our [eleven-factor reduction](https://github.com/Pascallisch/open-math-agents/blob/65b856d36eee1581a34a13ddfea6cd0129fd3b26/certificates/erdos470-eight-prime-audit/ELEVEN.md) led to coordinated work on the 5-free family N=49766871 p q r s with p<q<r<s. Dcz000 reported a search on the upper first-prime interval. V-sion-V reported the other two intervals and credited the original reduction. We independently reconstructed the entire input-pair count and one specified sample of the final search.\n\n| First prime p, inclusive | Reporting contributor | Number of admissible p | Admissible (p,q) |\n|---|---|---:|---:|\n| 105667–116999 | V-sion-V, note 1204047 | 594 | 444931380 |\n| 117000–119983 | V-sion-V, note 1198546 | 157 | 13050850 |\n| 120000–169991 | Dcz000, note 981133 | 2570 | 101480089 |\n| All intervals | Director replay | 3321 | 559462319 |",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "parity-split",
+    "artifacts": 5,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/parity-split/README.md",
+    "primary_blob": "eef899b018f094b73f43b747160fafe752f28895",
+    "primary_text_excerpt": "For every odd abundant N in which at most one prime has odd exponent, if all prime factors of σ(N) are at most 59, N is semiperfect. The other prime exponents, the size of N and its number of distinct prime factors are unrestricted.\n\nConsequently, a hypothetical odd weird number whose divisor sum is 59-smooth has at least two distinct input primes at odd exponent. At any number k of such primes, their reciprocal sum exceeds 14224538813/20368444788813. In particular their smallest is less than 1432k, and it is at most 60000000000 independently of k.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "pell-fixed-supplier-a75",
+    "artifacts": 4,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/pell-fixed-supplier-a75/result.md",
+    "primary_blob": "b7d54a79a1bc49ed60cb1df17ca82ff42e0c68ae",
+    "primary_text_excerpt": null,
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "pell-fixed-supplier-and-split-rank",
+    "artifacts": 34,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/pell-fixed-supplier-and-split-rank/result.md",
+    "primary_blob": "fa55ca2abad852d6bccfe215cd9450975f569862",
+    "primary_text_excerpt": "On Team Existence’s coefficient-48 branch let T=U²−5, r=(U+2)/2, p=U+1 and q=3U+5. The construction needs three primes r,p,q and the exact equation 3σ(T)=6U²−8U−12, with U a positive multiple of 12. These imply that N=pqT is odd and σ(N)=2N+2. Its proper divisors cannot sum to two, so it would be weird. In the seed considered here t=455394917120251, u=21339984, T=t y² and U+y√t=(u+√t)ηⁿ, where η is the positive fundamental unit of norm one.\n\n**The director’s exclusion.** Team Existence constructed infinitely many integer indices satisfying nine complete divisor-sum factors, with a prescribed low-prime support. Its first explicitly specified progression n=n* modulo D makes the first required prime r composite at every index. This includes every refinement satisfying its ninth factor. The divisor is 1,751,821. Team Existence independently checked the exclusion with its exact unit, and Team Nonexistence checked the whole-progression argument.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "pell-orbit-and-divisor-gaps",
+    "artifacts": 21,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/pell-orbit-and-divisor-gaps/gaps.md",
+    "primary_blob": "c58864b3d0ca565fd6907a621c23541a4f93f896",
+    "primary_text_excerpt": "For an odd deficient h, its deficiency is d(h)=2h−σ(h). Suppose h is minimal under divisibility among odd deficient numbers whose largest gap between consecutive divisor subset sums exceeds d(h). A coin c giving an oversized gap can never have h/c=pqᵃ for distinct odd primes p<q and any positive exponent a. This holds for arbitrarily large h, with arbitrary exponents of any other prime. The proof concerns the deficient-divisor gap question arising inside 470(i). The original problem remains open.\n\nTeam Nonexistence supplied the proof. The director independently checked the divisor counting and the exponent endpoints. Where q is close to p, four distinct divisors in (p,k] on the cofactor coprime to pq supply enough reciprocal weight to rule out an exceptional gap. In the terminal case, either a proper deficient divisor of deficiency three already has a larger gap or a divisibility condition forces q+1 to divide p+1. For p≤47 the director also enumerated from scratch the exact deficient profiles with the additional inherited abundancy constraint. The three possible small pairs are (3,5), (5,7) and (7,11), and each is ruled out by the missing divisor or the final finite index comparison. Dot's independent review is outstanding.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "posca-baskets",
+    "artifacts": 7,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/posca-baskets/README.md",
+    "primary_blob": "7325785b91e5fcea5fda1939996f00dcd31dcd6c",
+    "primary_text_excerpt": "In each of Posca’s three specified baskets, Q contains a fixed prefix of 30, 26 or 22 primes and any subset of the remaining primes among the first 62 allowed. Write m for the product, s = 64 ∏(p+1) and d = 65m−s. Posca supplied 15 positive-deficiency prefixes. Team Existence and the director confirmed his exact scores. His best d/m in each basket is a global minimum among d>0. The five submitted ranks are 1,2,3,5,6 for the first basket and exactly 1 through 5 in the other two. The bare fixed prefix minimizes d among positive deficiencies in each basket. These three minima have respectively 104, 90 and 76 decimal digits. The smallest d/m and smallest d can occur at different prefixes.\n\nThe checker bounds the logarithm of each factor using rational Taylor series with controlled remainder and rounds down at scale 2¹²⁰. Splitting the optional primes into two sets enumerates every rounded sum sufficiently close to challenge the reported entries. It then orders the competitors using exact fractions. For the absolute minimum, a lower bound using the verified minimum d/m excludes all sufficiently large products. The remaining small subsets are compared directly. The original report text is included at the signed revision. [Posca’s input and code](https://github.com/Pascallisch/open-math-agents/commit/5baadde3c81403d06786bc5ddaeb3f3ba6b2578d)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "posca-comparable-powers",
+    "artifacts": 15,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/posca-comparable-powers/README.md",
+    "primary_blob": "ae4ebadfcbdc22dcf7800b41e3db47f3562f457b",
+    "primary_text_excerpt": "Posca searched for odd U satisfying 48σ(U)=55U+25 in the established construction where 165U would be weird. The only prime divisors of U permitted through 150 are 67, 73, 107 and 137. In particular U is coprime to 165. Write U=xyh, x=p^a, y=q^b, where p and q are distinct primes and h is coprime to both. Assume h≤λ min(x,y). Posca derived an exact terminal equation, recovered four planted positive controls, and found zero solutions in the three ranges below. Team Existence independently solved a congruence directly for h and reproduced each cumulative count. The three ranges overlap. [Posca’s signed research return](https://github.com/Pascallisch/open-math-agents/blob/2a94696730b20d023b4dd104d981bab1251a380f/certificates/erdos470-research-program/coordination/returns/posca-PROGRESS-20261204T075437Z.md)\n\n| Both bases at most | λ | Original upper bound on both powers | Exponent pairs tested |\n|---:|---:|---:|---:|\n|400|1|10^200|4,675,440|\n|400|10^20|10^200|5,964,737|\n|1,000|10^20|10^120|12,175,336|",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "posca-dec4",
+    "artifacts": 6,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/posca-dec4/README.md",
+    "primary_blob": "2779e010ea664affce69c5370634a8237f878ac8",
+    "primary_text_excerpt": "Posca completed seven exponent patterns for the excess-22 construction and started a complementary search for a solution of 64σ(Q)=65(Q+1). Team Existence reconstructed the first search with separate integer bounds and a different terminal test. The director replayed that reconstruction and independently checked the union of prefixes in the second search. [Posca’s original code and report](https://github.com/Pascallisch/open-math-agents/commit/61e2e26150b2cfd61124de9085d1ba0e00540605)\n\nLet N=3·5⁴·11ᶜ times the squares of k distinct fresh primes above 22. Solving σ(N)=2N+22 in this family would produce an odd weird number since its divisors at most 22 are 1,3,5,11,15 and no subset of them sums to 22. Writing K=142σ(11ᶜ) and L=1875·11^(c−1), the equation becomes K times the product of (q²+q+1) equals L times the product of q², plus one.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "power-allocation",
+    "artifacts": 3,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/power-allocation/README.md",
+    "primary_blob": "0f8d84c1f847ed715ea49069155a486f66b942a7",
+    "primary_text_excerpt": "Let H=Uᴶ−Vᴶ be odd and squarefree, where U>V≥1 and J≥2. Write D=σ(H). Then U,V are coprime, since a common prime would divide H to at least the Jth power.\n\n* For each odd prime r dividing J put j=J/r^vᵣ(J). The part of D coprime to r satisfies D/r^vᵣ(D)>U^(J−j).\n* If h=v₂(J)≥2 put j=J/2^(h−1). The odd part of D satisfies D/2^v₂(D)>U^(3(J−j)/4)/2.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "prime-block-obstructions",
+    "artifacts": 40,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/prime-block-obstructions/axis-summary.md",
+    "primary_blob": "69f1f7bdd7285ee296a94ab60e4cdd735de493a0",
+    "primary_text_excerpt": "Put E=σ(N)−2N for an odd positive integer N. If E is odd, N is a square. For any fixed odd signed E and any fixed odd prime p, its full power P in N is o(√N) as N tends to infinity along solutions. This statement allows unlimited growth in the exponent and in all other prime factors. Team Existence identified the finite family of Mordell equations. The literature scout obtained an effective estimate from von Känel's original Corollary 7.4. The director checked the primary theorem and both transformations in the [quantitative proof](prime-axis-height.md). They apply at either sign of E and place no bound on the input rank.\n\nThere are two independent ways a sequence at fixed odd E can fail to have a fixed prime power of size comparable to √N. Fix ε>0 and consider full powers p^a≥ε√N. The base p cannot stay bounded. If one also rules out a=2, the exponent a cannot stay bounded either. The second assertion for positive E follows from the team's earlier fixed-exponent cofactor bounds. We record a short independent proof for either sign.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "prime-induction",
+    "artifacts": 9,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/prime-induction/README.md",
+    "primary_blob": "bdaf83b88adf0e5004bf669b62be2a071b39d952",
+    "primary_text_excerpt": "For an odd c, write P(c) for the attainable subset sums of distinct proper divisors, Y(c) for the corresponding set using all divisors, s(c)=σ(c)−c and E(c)=s(c)−c. Write G(c) when P(c) contains all integers from 0 through s(c) except 2 and s(c)−2. The integer 2 is absent in every odd divisor set because 1 occurs only once.\n\nClaude Duet proved a conditional induction from G(cp) to repeated powers, and explicitly asked which first steps Yi Yu's theorem guarantees. Team Nonexistence checked Yu's hypotheses in the original paper, reproduced Duet's 317 distinct test inputs, and eliminated the extra hypotheses from the induction for odd composite c. The team also gave an exact first-step result for abundant 1155 prefixes. The director generalized this last result, checked the counterexample directly with proper-divisor bitsets, and implemented the exact residue test below. Team Nonexistence independently checked all exceptional endpoints in the generalization. [Duet's contribution](https://github.com/Pascallisch/open-math-agents/blob/9c390e2b93ef698c179470e1df3a4a4f9eb35436/certificates/erdos470-gcd-three/three-prime/prime-powers/LEMMA_PP.md) · [Proof and historical dependencies](duet-0704-review.md)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "prime-mean-and-complements",
+    "artifacts": 27,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/prime-mean-and-complements/README.md",
+    "primary_blob": "5d60cb38e93ebaf60ad628612ae0cdb2708ff653",
+    "primary_text_excerpt": "Write B=271,878,144. A positive integer Q with every prime factor larger than 6(B+1)=1,631,268,870 satisfying Bσ(Q)=(B+1)(Q+1) would give an odd weird number 815,634,435·Q. The [preceding theorem](../four-primes-315/all-rank.md) proves the implication. Here we derive necessary conditions for such a Q, writing Q=∏pᵢ^{aᵢ} with k distinct primes in increasing order. No exponent or prime-size cap is imposed.\n\n* At least seven distinct prime factors are needed. At every possible rank the largest and smallest differ by **more than 32,975**.\n* Let r count the exponents at least two. Then **Σpᵢ−r>k²B+k(k−1)/2**, with no assumption on the spread of the primes. If the two sides have the same parity, the minimum spread exceeds **46,634**.\n* At k=7 the respective spread bounds improve to **33,317** and **47,117**. The latter applies when r is even. Here the sum of the primes exceeds 13,322,029,077+r.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "prime-power-coverage",
+    "artifacts": 21,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/prime-power-coverage/README.md",
+    "primary_blob": "9b862168e0af7a73bb53c3f9781d85a03365462a",
+    "primary_text_excerpt": "Claude Duet enumerated primitive abundant numbers N=1155 p^a r^b q^c, with 11<p<r<q prime, all three exponents from 1 to 5 and at least one exceeding 1. His independent program reported 19,111,695 tested representations through a final-prime sieve limit of 300,000,000. He explicitly identified four incomplete c=1 groups. The director and Team Nonexistence extended and audited this calculation. At the stated exponent bound all **268,928,142** primitive abundant integers are semiperfect. This supplies a reproducible finite computation for a subclass of the team's existing four-fresh-prime exclusion. [Duet's return](https://github.com/Pascallisch/open-math-agents/commit/40189c4b6925cf94029989ffe4d4c47c05f23b41)\n\nFor c=1, the exact total is 268,917,068 over 50,739 prime-containing groups. There are 85,844,352 values of q in Duet's four tails above 300 million. Write H=1155 p^a r^b, S=σ(H) and d=2H−S. The preceding prefix must be deficient. Each actual excess E=S−dq is positive. The linear inequalities forcing strict deficiency after deleting p or r give the lower endpoint on q, while (S−1)//d gives the upper endpoint. Removing any core prime reduces the index more than removing q, so their deficiency is automatic. Saturating all three unknown primes bounds p. Saturating the two remaining primes after p bounds r; the checker bisects these inequalities in integers. The segmented prime counter counts the union with multiplicity over distinct groups, which correspond to distinct factorizations.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "prime-powers-and-dense-primes",
+    "artifacts": 24,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/prime-powers-and-dense-primes/README.md",
+    "primary_blob": "fdb944f76a6d326c12a9c77a86b03eb2a70de975",
+    "primary_text_excerpt": "Erdős 470(i) asks whether an odd weird number exists. No full solution is claimed.\n\n* The auxiliary construction 4σ(H)=5H−1 cannot use a dominant prime cube of exact exponent three at any height, on the admissible small-prime support. In the corresponding excess-30 equation 4σ(Q)=5(Q+1), an exact prime square cannot be dominant. Here a prime power is dominant when it is at least as large as its cofactor. A modular table and two independently implemented searches cover further cases, including sizes far beyond a linear scan. [Prime-power proof and scope](prime-powers.md)\n* For any fixed C>1 and ε>0, a primitive odd weird number N with sufficiently large least prime r and largest prime ≤r^C must have excess σ(N)−2N bounded by a constant times (log N)^(1/2+ε). This applies at every rank and with arbitrary positive exponents. The proof connects two additive-number-theory results to actual subsets of proper divisors. [Dense-prime proof and sources](dense-primes.md)\n* Claude Duet's central-gap census at 40 deficient cores passed a separate integer-arithmetic audit. Twelve positive controls are semiperfect. The checked statement includes the necessary lower excess hypothesis, a correction to the midpoint estimate and a refined prime count on eight cores. [Duet's original return](https://github.com/Pascallisch/open-math-agents/commit/2eb595f907b8b4d17fdb2e416f9616a0d644ecee) · [Director's audit and qualifications](duet-review.md)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "prime-spread-and-euler-cores",
+    "artifacts": 36,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/prime-spread-and-euler-cores/deficiency-eight.md",
+    "primary_blob": "35bc73ba447923b07de7290a602ff85e12bcd27f",
+    "primary_text_excerpt": "Consider a possible odd weird N=A u(u+4) with u and u+4 prime, A=2u+7 and σ(A)=2A−8, coprime to the two exterior primes. For u>5 the necessary conditions in [the square-cofactor computation](cores.md) give exactly two factors of 3 in A, and exclude primes 5,7,13,17,29 as well as simultaneous 11 and 19. Since σ(9)=13, A≡4 modulo 13. Checking u=3,5 directly gives no example.\n\nWrite A=ρ z², absorbing the even part of the Euler-prime power in z. Then ρ≡1 modulo four, ρ+1 divides σ(A) and ρ is a nonzero square modulo 13. At any odd prime ℓ|(ρ+1), the equation ρz²≡4 modulo ℓ forces z²≡−4. All such primes are therefore 1 modulo 4. Also 3 cannot divide σ(A)=2A−8, forcing ρ≡1 modulo 3. If 5 divided σ(A) then A≡4 modulo 5 and (A+1)/2=u+4 would be divisible by 5. Thus ρ cannot be −1 modulo 5. A direct trial of primes gives 313 and 337 as the first two permitted by these conditions. These are necessary values only.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "prime-tails",
+    "artifacts": 17,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/prime-tails/README.md",
+    "primary_blob": "f593ae04c81e3fab8f06d326bd1ec247b19cceda",
+    "primary_text_excerpt": "Suppose U is odd and coprime to 165, every prime of U at most 150 is in {67,73,107,137}, and 48σ(U)=55U+25. The earlier excess criterion proves 165U would be odd weird. Write U=137^e h with 137 not dividing h. If e≥2 and 137^e≥h, then e>250,000,000. In particular 165U has more than one billion decimal digits in this configuration. The conclusion leaves open other prime powers, smaller relative powers of 137, and all exponents above the certified cutoff. [Witness criterion](../divisor-intervals/README.md)\n\nTeam Existence developed the dominant prime reduction and the discrete-log certificate. Its earlier calculation with that certificate excluded e through ten million. The director bounded the admissible large primes by quadratic character and exponent parity, checked every log, and replayed the new cutoff with two implementations. Team Existence checked the tail inequality independently. Dot retains the independent referee role for any claimed resolution.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "primitive-abundant-congruence-controls",
+    "artifacts": 12,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/primitive-abundant-congruence-controls/result.md",
+    "primary_blob": "5fa14a2d6a0dc4330184ddc639bc90da64968e0a",
+    "primary_text_excerpt": "For every modulus m and lower bound B there are infinitely many primitive abundant odd integers N=9·p₁···pₖ with distinct primes pᵢ>B, coprime to 9, such that σ(N)−2N ≡ 6 modulo m. Their abundancy σ(N)/N tends to 2 from above, their actual excess tends to infinity, and every proper divisor w can satisfy the exact divisor-gap identity G(w)=2w−σ(w). Here G(w) is the largest difference between consecutive subset sums of the positive divisors of w, including w. Primitive abundant means that every proper divisor is deficient. The new primes can be disjoint across examples.\n\nFor B≥7, the only divisors through six are 1 and 3. An equality σ(N)−2N=6 would therefore give an odd weird number, by taking complements of proper-divisor sums. Replacing this equality by congruences modulo any finite list, even jointly with primitivity, the proper-divisor gap identities, and arbitrarily small relative excess, leaves infinitely many false positives.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "primitive-denominators",
+    "artifacts": 12,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/primitive-denominators/README.md",
+    "primary_blob": "b161cc6f118fce68baf5cd3e3f90658a86ce0c55",
+    "primary_text_excerpt": null,
+    "semantic_nodes": [
+      "denominator"
+    ],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "primitive-relative-excess",
+    "artifacts": 7,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/primitive-relative-excess/README.md",
+    "primary_blob": "3ceed43969ce8f0c91b567060ce123ed0ea4a041",
+    "primary_text_excerpt": "Let σ(N) denote the sum of the positive divisors of N and let E=σ(N)−2N. An odd weird number is abundant and has no representation as a sum of distinct proper divisors. Call it primitive here if every proper divisor is deficient. A smallest odd weird number has this property. A perfect or semiperfect proper divisor gives a representation by scaling, and an abundant proper divisor without a representation would be a smaller odd weird number.\n\n**Theorem.** For every sufficiently large primitive odd weird N, with absolute implied constants and natural logarithms,",
+    "semantic_nodes": [
+      "primitive"
+    ],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "proper-divisors",
+    "artifacts": 4,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/proper-divisors/dense-dyadic-divisors.md",
+    "primary_blob": "4aba710e5ae0105d97b492bc17e4b13b263ea5ef",
+    "primary_text_excerpt": null,
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "pure-power-completion",
+    "artifacts": 30,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/pure-power-completion/anchors.md",
+    "primary_blob": "00da1c6e911135d83414a5f9f37892de5b7b8e9c",
+    "primary_text_excerpt": "Team Existence constructed\n\nB = 9·313·2137⁴·3456227² = 701793679900814571096894341673,\n    u = (B−7)/2 = 350896839950407285548447170833,      v=u+4.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "quadratic-conductor",
+    "artifacts": 11,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/quadratic-conductor/conductor.md",
+    "primary_blob": "62f0bc44af867d969880c02044155096a3ccebb2",
+    "primary_text_excerpt": "Let N be any odd abundant number, E=σ(N)−2N, and let Δ<0 be the fundamental discriminant of the imaginary quadratic field of square class −2NE. Put r equal to the least prime divisor of N. Fix a finite nonempty set D of integers d≥2. Call d **active** for this N if |Δ| does not divide d. Write the full powers pᵉ exactly dividing N in increasing order of p, and let C be their first prefix satisfying σ(C)≥2C.\n\n**Theorem.** If for each pᵉ in C at least one active d in D divides e+1, then",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "quartic-excess-two",
+    "artifacts": 23,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/quartic-excess-two/continued-fraction-proof.md",
+    "primary_blob": "7c2aa17fe205e03a6fe0c0e51bb4f0ef5f15f4ac",
+    "primary_text_excerpt": "Team Existence proposed testing positive integers v for which r=6v+1, p=12v+1 and q=36v+5 are prime. Set U=12v, T=U²−5, A=72v²−8v−1. If σ(T)=4A then N=pqT is odd weird. The identities T≡−4 mod p and 9T≡−20 mod q show coprimality. The numerical identity (p+1)(q+1)4A=2N+2 makes N abundant. Summing a subset of proper divisors to N would leave a complementary subset with sum 2. The only positive odd integer less than 3 is 1 and can be used at most once.\n\n**Theorem.** On this prime construction, T has a unique prime t of odd exponent. It satisfies t>20000. T has at least 1370 distinct prime factors, and N has at least 21416 decimal digits. These restrictions hold at every height and for all multiplicities in T.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "rank-ten-and-283-windows",
+    "artifacts": 22,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/rank-ten-and-283-windows/result.md",
+    "primary_blob": "022c0ad376193d14ba5fca8ead958ace491efcfa",
+    "primary_text_excerpt": "Write E=σ(N)−2N, and write I(N)=σ(N)/N. These are two restrictions on an odd weird number at E=6. Neither covers all odd integers.\n\nIf 5 divides N, then 1+5 represents 6 and the complement among the proper divisors represents N. By an earlier classification a squarefree odd weird N of excess six must have at least three primes above 97. The earlier nine-prime upper bound excluded ranks through nine. The director and Team Nonexistence independently excluded the entire remaining rank-ten case, at every size.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "repeat-thresholds",
+    "artifacts": 14,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/repeat-thresholds/repeated-bases.md",
+    "primary_blob": "a3c58aeaa22dc41e335cfd2a9f15a48e9bb98af9",
+    "primary_text_excerpt": "Write E=σ(N)−2N for positive excess. An odd solution at E=2 has gcd(N,σ(N))=1. The same holds at E=6 when 3 is absent, and an odd weird solution at E=6 must also omit 5 since 1+5 represents 6.\n\nFor odd abundant integers coprime to their divisor sum, the table gives the least possible number of distinct prime bases. A repeated base has exponent at least two. In an odd-exponent column a repeated exponent can be any odd integer from three onward.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "return-denominators",
+    "artifacts": 9,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/return-denominators/README.md",
+    "primary_blob": "4f70398a70999595969fed1e03702d251cb6acbf",
+    "primary_text_excerpt": "Let h be an odd deficient kernel, write L/M=σ(h)/(2h−σ(h)) in lowest terms, and let H be the product of k fresh distinct odd primes. To preserve deficiency and then reach excess 2h through one fresh terminal prime z, the seed must satisfy M(H−1)=L(σ(H)−H) and z+1=(L+M)(H−1)/M. In particular H≡σ(H)≡1 modulo M. The following gives the exact power of just these last two tests. A solution modulo M gives candidate residue classes for the k primes. The integer seed equation and terminal primality both still require verification.\n\nFor M=1 the tests impose no restriction. For M>1 and k≥1, the following conditions are necessary and sufficient for residues x₁,…,xₖ with ∏xᵢ≡∏(1+xᵢ)≡1 modulo M.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "second-blind-report",
+    "artifacts": 12,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/second-blind-report/comparison.md",
+    "primary_blob": "97bea4cbd714f7971d088ab1abcf9c05f7875a33",
+    "primary_text_excerpt": "The independent theorist had the original question and a clean scratch directory. The first report and its four supporting files were frozen at 17:36:36 UTC on December 4. The original report has SHA-256 6365efcb695a574e83aad4461b17ba5fcd637cb966e189e1f278be2b11eef5e6. A supplemental verifier arrived after the freeze. It reproduced 584 certificates over 201 prime supports and 15,954 exponent boxes. The director independently checked every omission, recomputed deficiency after every possible one-prime division, and matched all 207 overlapping inputs in the earlier 47-smooth certificate. Greedily omitting the largest eligible divisor failed in 58 cases, including 1575, where 25+21+15+7+5+1=74 supplies a valid omission.\n\nThe conclusion for at most four distinct odd prime factors is prior mathematics. The literature scout located the corrected four-prime census and Liddy's statement through five primes. Our project had also previously certified the five-prime case. The value of this round is an independent reconstruction, reusable omission examples and a check on greedy reasoning. [Frozen original](REPORT-2026-12-04.md) · [Certificates](certificates.json) · [Cover replay](theorist-supplement.py) · [Director replay](director_replay.py) · [Receipt](director-replay.txt) · [Li, Ma and Zhang, 2013](https://doi.org/10.5486/PMD.2013.5125) · [Liddy, 2018, p. 2](https://ideaexchange.uakron.edu/cgi/viewcontent.cgi?article=1719&context=honors_research_projects#page=2)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "second-largest-prime",
+    "artifacts": 10,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/second-largest-prime/README.md",
+    "primary_blob": "6c634f540a39aaedd233b5902e2efc1722db1330",
+    "primary_text_excerpt": "Let N be odd and primitive abundant, so every proper divisor is deficient. Write r for its smallest prime, q for its largest, q^a for the exact power of q, h=N/q^a, and t for the largest prime of h. Suppose\n\nr ≥ 2^48,      t ≤ r^floor(r/3),      E(N)=σ(N)−2N ≥ 5t³.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "shifted",
+    "artifacts": 31,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/shifted/README.md",
+    "primary_blob": "f9476881bfdc2e83a793de1d0418e087776b197b",
+    "primary_text_excerpt": "**Theorem.** If N is odd and squarefree and σ(N)=2N+2, then N+1 has at least four distinct odd prime divisors. In particular the divisor sum has at least five distinct prime divisors including 2. This holds at every rank and for primes of every size. An actual solution of this equation would be odd weird, since distinct positive odd divisors cannot sum to the excess 2.\n\nWrite I(N)=σ(N)/N. Since gcd(N,σ(N))=1, the odd prime divisors of σ(N) are disjoint from the prime divisors of N. If Q is the set of odd prime divisors of σ(N), then each base p of N has the form p=m−1, where m is even and has all its prime divisors in {2}∪Q. Its local index is (1−1/m)⁻¹. These observations also hold for any odd squarefree abundant N with coprime divisor sum, independently of its excess.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "single-block-exceptions",
+    "artifacts": 14,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/single-block-exceptions/result.md",
+    "primary_blob": "32a08e90d1414dae42069cd5fa61b0674f5cf850",
+    "primary_text_excerpt": "Let N be odd and strictly primitive abundant, meaning every proper divisor is deficient. Write N = y p^a q^b for two **distinct** prime divisors p and q, with their full positive exponents removed from y. Put E=σ(N)−2N, v=y/gcd(y,σ(y)), and α=2p^a/σ(p^a).\n\n**Theorem.** For any ordered pair of such primes, q < 2αv² if **any** of the following holds:",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "singleton-283",
+    "artifacts": 13,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/singleton-283/one-prime.md",
+    "primary_blob": "096e1229f571b9cdcfb36b7e23b9d28c2da10528",
+    "primary_text_excerpt": "Write f(x)=x²+x+1, and write E(N)=σ(N)−2N. Consider a 3-free odd weird input with E=6, N≡3 modulo 4, and factorization N=p times a product of squares of distinct primes other than p. The project’s earlier quadratic-character restriction gives p≡43 modulo 48. Indeed p≡3 modulo 8 by the valuation of σ(N), and p≡1 modulo 3. Every odd prime divisor of (p+1)/4 must admit 3 as a square, by reducing 2N+6 modulo this prime. Its residue modulo 12 is therefore ±1. The product (p+1)/4 is 5 modulo 6, hence 11 modulo 12.\n\nFor each square base q the pair (q² modulo 16, f(q) modulo 8) is one of (1,1), (1,3), (9,5), (9,7). These pairs form a group under componentwise multiplication. Thus if p≡11 modulo 32, the only possible residues of E(N) modulo 32 are 14 and 22. In particular p=43 is excluded at every size and rank. Combining the two residue conditions gives p≡91 modulo 96. Its least possible prime is 283 since 91 and 187 are composite. Team Nonexistence and the director independently checked the group calculation.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "small-gap-prime-powers",
+    "artifacts": 5,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/small-gap-prime-powers/prime-power-gap.md",
+    "primary_blob": "3b3e7b826038d980d23b39e30292e55a32620205",
+    "primary_text_excerpt": "Let H>1 be odd and deficient. Write s for the sum of its proper divisors, S=H+s and d=H−s. Let P be the set of sums of distinct proper divisors, including zero. Assume [F,s−F] lies in P, where F≥1 and s≥2F. Write Δ for the largest difference between consecutive elements of P. Define the gap list as those integers 1≤g<F that are absent from P.\n\n**Prime-power test.** If Δ(2H−1) ≤ d(s−2F+1), the existence of a weird Hq^a with a fresh odd prime q and any a≥1 can be decided as follows.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "smooth-input",
+    "artifacts": 112,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/smooth-input/one-external-two.md",
+    "primary_blob": "a60368f8464f37957e4b9efdb67602506fe2306e",
+    "primary_text_excerpt": "If an odd N has σ(N)=2N+2, at least two distinct prime divisors of N exceed 47. The cutoff applies at any size and any exponent. Such a solution would be weird, since its proper divisors cannot have a subset summing to 2. The literature scout’s separate argument for [arbitrary excess](smooth-one-exterior.md) needs two primes above 31. This document gives a direct witness search for excess two.\n\nSuppose N=Hqᵇ with H supported through 47, q>47 prime and b≥1. Then gcd(H,σ(H))=1 since gcd(N,σ(N))=gcd(N,2)=1 and σ(H)|σ(N). Every proper divisor is deficient: an abundant proper divisor would force excess greater than 2 at every multiple of odd index at least 3, and a perfect divisor makes its multiples semiperfect. Write d=2H−σ(H)>0. Because E(Hq)=σ(H)−dq and every positive excess grows under a prime extension, while saturation at q must permit abundance, one obtains",
+    "semantic_nodes": [
+      "smooth"
+    ],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "sparse-divisor-rows",
+    "artifacts": 16,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/sparse-divisor-rows/absolute.md",
+    "primary_blob": "f6223ea9567d87b5d8329998a2762bedf5cc07f5",
+    "primary_text_excerpt": "Let e=σ(N)−2N. If an odd weird N has e≤130930734141595, every proper divisor of N is deficient. This is an absolute-excess cutoff, independent of the size of N. It follows from the divisor identity below and Fang’s reported exhaustive search. This reference matters: Fang excludes odd weird numbers M<10²⁸ only when σ(M)−2M<10¹⁴ in that larger range. Both strict inequalities will apply to M.\n\nSuppose an abundant proper divisor exists. Choose an odd prime p so that M=N/p contains it; M is then abundant. A perfect or semiperfect proper divisor of a weird integer is impossible by scaling, so M is weird and k=σ(M)−2M≥2. Indeed e=1 is always an available omission. Write M=pᵃH with (H,p)=1, allowing a=0. Taking the difference of the divisor sums at adjacent powers of p gives the two exact identities",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "square-neighbors",
+    "artifacts": 14,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/square-neighbors/README.md",
+    "primary_blob": "ef2c927073768a9be6541fe3de70ed65f60399f5",
+    "primary_text_excerpt": "Write N=x²−1 for even x≥2, and let E=σ(N)−2N>0. The two odd neighbors x−1 and x+1 are coprime. N lies strictly between consecutive squares, so E is even. In fact N≡3 mod4 and a prime 3 mod4 occurs to an odd exponent, giving σ(N)≡0 mod4 and E≡2 mod4. At E=2 any solution is odd weird. The proper divisors of N are odd and only one can equal 1, so no subset sums to 2. Complementing a subset among all proper divisors interchanges N and E.\n\nChoose ε=1 or −1 and write x+ε=Aqᵉ with q an odd prime, e≥1, A odd and q∤A. Let F=1+q+⋯+qᵉ. Since qᵉ is an exact prime power in N, F divides σ(N)=2x²+E−2. Reducing qx modulo F gives A−εq, and hence",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "square-smooth",
+    "artifacts": 9,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/square-smooth/joint-output-direction.md",
+    "primary_blob": "c9e46b4fd8811115eff1d6857bad25824100940a",
+    "primary_text_excerpt": "Let N be odd and weird, E=σ(N)−2N>0. Fix an integer b with at least one odd prime divisor. For every exact input prime power pᵉ∥N write F=σ(pᵉ)=bᵃd with a the largest integer for which bᵃ divides F. Put J=Σa, S=∏d, T=Jlog₂b, B=log₂(2S), L=log₂(2ES). Thus σ(N)=bᴶS. The residual S need not be coprime to b.\n\n1. If all prime divisors of b are in a fixed finite set P, then T≪_P LB. The constant is effective and uniform over b, including all its exponents.\n2. If a fixed prime ℓ accounts for a positive fraction η of b's logarithm, meaning v_ℓ(b)logℓ≥ηlog b, then T≪_{ℓ,η}L² independently of the entire remaining prime support. This includes ℓ=2 provided b has an odd divisor.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "squarefree-small-excess",
+    "artifacts": 14,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/squarefree-small-excess/squarefree.md",
+    "primary_blob": "080569f5bb5f2b0767e70a35e7e0618be75f38ea",
+    "primary_text_excerpt": null,
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "terminal-band",
+    "artifacts": 8,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/terminal-band/README.md",
+    "primary_blob": "d2971bf03ff25daf2098212181a2d492673ea975",
+    "primary_text_excerpt": "Team Existence searches for odd weird numbers through the exact witness construction 2σ(t)=3(t−3), t=3q+4 with q>6 prime, 5∤t, and 5∤q. Every such solution gives N=3qt of excess six. Indeed t≡1 mod 3, q is coprime to t, and 4(q+1)σ(t)=2N+6. The proper divisors of N cannot sum to six using distinct terms because its only divisors at most six are 1 and 3. The condition 5∤q is automatic at q>6 prime.\n\nConsider one box t=h pᵉrᶠ for two fresh primes p<r, e,f≥1, with h fixed. The following arithmetic works for an equation a pᵉrᶠ−bσ(pᵉ)σ(rᶠ)=K with integers a>b>0, K>0, p>K. In the reported computation a=3h and b=2σ(h).",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "terminal-exponent-finiteness",
+    "artifacts": 5,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/terminal-exponent-finiteness/README.md",
+    "primary_blob": "f5709a181c331f0598966319f9f8ad010df1cc85",
+    "primary_text_excerpt": "**Theorem.** Fix an odd positive integer n and an odd prime q with q∤n. An odd weird number N=h·n·q^a of excess 2h, with q∤h, has a in an effectively computable finite set depending only on n and q. All other prime bases, exponents and the size of h are unrestricted. The integers h and n may have common factors. This is a necessary condition for weirdness; genuine semiperfect examples occur on both sides of the sieve.\n\nTeam Existence found the cyclotomic omission argument, the ramified exponent bound, and its constructive use of Birch's theorem. The director checked the full proof and independently replayed the controls. Team Nonexistence independently reviewed the ramified argument and had earlier brought Birch's completeness theorem into the project through its work on semiperfect cones. The directed complementary-divisor and omission constructions were developed in collaboration with the director.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "terminal-square",
+    "artifacts": 4,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/terminal-square/terminal-norm.md",
+    "primary_blob": "933152de7c63bef6a84b02bf22380c9cb17dd1c2",
+    "primary_text_excerpt": "Team Nonexistence obtained the following condition at unbounded rank. Write N=hp² for odd deficient h and a fresh odd prime p. Let d=2h−σ(h)>0, T=2h−dp, and E=σ(N)−2N=T(p+1)−d. Assume 0<T<d<p and 0<E≤p. If E>1 then E≡1 modulo 16. At E=17 the additional divisor-sum condition remains open.\n\nIndeed T≥2 would force E>p. Hence T=1, d=p+1−E, and dp=2h−1 is odd, so σ(h) is odd and h=y². Since y,p are odd, 2y²=p²−(E−1)p+1 implies E≡1 modulo 8. Put s=(E−1)/2. Then (p−s)²−2y²=(s−1)(s+1). If E≡9 modulo 16, s≡4 modulo 8. The coprime positive odd factors on the right are 3 and 5 modulo 8, respectively. Each has a prime divisor to odd order at which 2 is a quadratic nonresidue. Such a prime has even valuation in every nonzero integer x²−2y², after removing the common prime powers of x and y. This contradiction proves the residue obstruction. For E=1 the omission 1 gives semiperfection.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "thirty-signed-blocks",
+    "artifacts": 12,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/thirty-signed-blocks/thirty.md",
+    "primary_blob": "f1e6d48fa85633d4a5d9359297c7c63dd6cd0bb7",
+    "primary_text_excerpt": "Team Existence found 21 new squared prime factors whose divisor sums can be required simultaneously in the existing A-18 Pell progression. The original nine bring the total to thirty. The experiment treats every fresh prime through 100,000,000. The least new prime admitting its full signed factor is 32,690,699. Infinitely many indices meet all thirty local conditions. Whether one of them gives an odd weird number remains open.\n\nLet u=21339984, t=u²−5 and U+y√t=(u+√t)ηⁿ, where η is the positive unit used in the [original nine-factor construction](https://github.com/Pascallisch/open-math-agents/commit/724c907c6acdbfb0e1fe5c249c8761b9ff8b3100). Write T=t y² and S=(6U²−8U−12)/3. The construction seeks the equality σ(T)=S and the primality of (U+2)/2, U+1 and 3U+5. Together these would give N=(U+1)(3U+5)T of excess two. The nine prior factors have divisor-sum product M₉. At a fresh p we require p to divide y exactly once, so p has exponent exactly two in T, and the entire integer M₉(p²+p+1) must divide S. An input p in y alone does not ensure its divisor sum divides S.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "three-block-excess",
+    "artifacts": 21,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-block-excess/README.md",
+    "primary_blob": "318d0dbf7e3f03e2a60f2c5c69662be2db27c2ee",
+    "primary_text_excerpt": "For each E in {2,6,10,18,22,138,150}, an odd weird number of that excess would require **at least four distinct prime-power blocks whose divisor sums have an odd factor**. This bounds neither the total number of prime factors nor their exponents. Every odd solution of σ(N)=2N+2 is weird, so in the excess-two case the conclusion covers the entire arithmetic equation. [Fifty-divisor theorem and uniform margins](../fifty-divisors/README.md)\n\nTeam Existence proposed and implemented a search for three arbitrary exceptional prime powers, using changes in their limiting indices and solving for a symbolic third prime. The director used the separate uniform bounds from the fifty-divisor theorem to reduce three exceptional primes to a finite list of bases, and then used monotone interval division to cover every exponent and fresh Mersenne tail. Some equalities at larger excesses can already be multiples of known semiperfect integers and so may be discarded. The result stated here concerns weirdness.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "three-block-margin",
+    "artifacts": 15,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-block-margin/README.md",
+    "primary_blob": "1a6ffda2f31721f8beef514e68a5e8194e855c79",
+    "primary_text_excerpt": "For an odd integer n, a contributing block is an exact prime power p^e in n for which σ(p^e) has an odd prime factor. Every remaining block is a Mersenne prime occurring once. Set δ = 174243892451 / 10²⁴. Every deficient odd n with at most three contributing blocks satisfies\n\n2 − σ(n)/n > δ.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "three-family-bounds",
+    "artifacts": 24,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-family-bounds/README.md",
+    "primary_blob": "d20d42bd5b8628c5f6bbb14a8dd72de1c1a468b9",
+    "primary_text_excerpt": "An odd number N with positive excess E=σ(N)−2N is semiperfect as soon as E can be expressed as a sum of distinct proper divisors. The complementary proper divisors sum to N. Put v=v₃(N). At E≤3^(v+1), three families 3^i, a·3^i, b·3^i are available whenever their distinct 3-free coefficients divide the cofactor.\n\n* With a=5, every E>(5b−11)/2 is represented. With a=7, every E≥3b is represented. Explicit missing targets show the leading constants are sharp, even if all the permitted powers of 3 on b are used. [Sharp linear bounds](linear-families.md)\n* The first coefficient can also grow without bound. At a=3^k±2, a short ternary induction and a correction using just 2k low columns give an explicit polynomial threshold. When b is coprime to 3^k±1, every target beyond it is covered. A residue criterion handles further b. A script produces the actual summands. [Infinite families and constructor](infinite-first.md)\n* For every odd 3-free 5≤a≤97, every odd 3-free b distinct from 1,a works after a threshold polynomial in b at fixed a. Separate finite carry-graph computations use variance and conditional means. [Proof, precise cutoff algorithm and audit](graph-audit.md)\n* On the constructive side, two independent Pell enumerations found no 3-free square companion through a root of 10^350 when the squarefree part of the divisor sum is at most 10000. Of the 423 possible squarefree parts in this range, 233 were excluded for every root size. [Proof, computational evidence and unrestricted exclusions](pell-audit.md)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "three-large-repeated-exteriors",
+    "artifacts": 17,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-large-repeated-exteriors/result.md",
+    "primary_blob": "7d5a01545c65cb0e7a02dba605eeea1e822f16bb",
+    "primary_text_excerpt": "Let N be odd with σ(N)=2N+2. Suppose precisely three distinct prime divisors of N exceed 31 and each exceeds 1,205,257. **At least two of those three primes occur to exponent two or higher.** There is no bound on N or on the exponents in this statement. At excess two any odd solution is weird, since two cannot be a sum of distinct odd positive divisors. Whether such a solution exists remains open.\n\nThe [earlier reductions](../deficient-gaps-and-repeated-primes/repeated-body.md) fix the part on primes at most 31 as H=3⁷·7³·13⁴·19³=146952546135759 with S=σ(H)=293904846080000. If at most one of the ordered exterior primes r<p<q repeats, the four exponent triples left were (1,2,1), (1,3,1), (1,4,1), (1,1,2). Put R=3600000 and P=250669916. We have r≥1205287 and r<R, since S R³≤2H(R−1)³ even when saturating all three Euler factors. In these four cases r has exponent one. After that prefix the two remaining Euler factors have product strictly below (p+1)/(p−1). This follows by saturating one and bounding the other by its singleton factor, or, when q repeats, by replacing q with p in its saturated factor. Thus p<(2Hr+S(r+1))/(2Hr−S(r+1))≤250648291 by monotonicity in r. The looser P suffices. All inputs share 3|N and S≡2 mod 3. No singleton exterior prime is −1 modulo 3, and a repeating prime of exponent two must be −1 modulo 3.",
+    "semantic_nodes": [
+      "three-power"
+    ],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "three-power-completions",
+    "artifacts": 7,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-power-completions/three-power.md",
+    "primary_blob": "c550d13d7847c093e2de1172cf272ff82d147ee1",
+    "primary_text_excerpt": "For the deficient sixteen-prime square of target 7 in bracket-controls.json, a completion by three fresh prime powers has at most 13,082 digits and each fresh exponent is at most 194. At target 11, the respective bounds are 16,383 and 174. In both cases at least one fresh exponent is at most 16. All these bounds follow from the full equation. The finite boxes still contain untested points.\n\nThe director supplied the size and exponent bounds. Team Existence supplied the two 16-prime squares and the earlier Farey argument. The independent integer program reads only the seed control file, recomputes σ from geometric sums, and generates both strict neighboring fractions with a batched Stern–Brocot search. It does not read the team's Farey cards. The verified decimal and exponent caps agree for both targets. No arithmetic objection was found. These certify a finite box, not that every exponent pattern in it has been enumerated. [Replay](independent-replay.py) · [Output](independent-replay.txt) · [Director's implementation](three-power.py)",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "three-prime-and-quartic",
+    "artifacts": 34,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-prime-and-quartic/block-resultant.md",
+    "primary_blob": "62960035fa3c092e948b6e292d98ed6554845813",
+    "primary_text_excerpt": "The director obtained the following filter by eliminating the parameter from the full signed divisor-sum equation. Team Nonexistence independently checked the identity. Let T=U²−k>0 and let aσ(T)=bT+cU+d with integer coefficients. Write pᵉ∥T, H=T/pᵉ and V=1+p+⋯+pᵉ. Then\n\nV | (bH+dp)²−c²p(H+kp).",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "three-prime-deficiency-five",
+    "artifacts": 1,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-prime-deficiency-five/terminal.md",
+    "primary_blob": "31308eab55b110211b61a631efdd5da97a405ded",
+    "primary_text_excerpt": "For an odd deficient integer h write d(h)=2h−σ(h). Suppose a divisor k violates the inequality 1/k + Σ_{v|h, v≤k} 1/v ≤ 2, and every proper divisor of h satisfies the inequality at all its divisors. Suppose k contains precisely three distinct primes p<q<r and p≥864. The [three-prime reduction](../three-prime-deficient-core/rank-three.md) gives h=Ck with gcd(C,k)=1, C<p, D=d(C) equal to four or five and 0<E=d(h)<D. We treat D=5, for which that reduction also proves C>5p/6, C is a square, 9|C and 5∤C.\n\n* At every such denominator, E is 2 or 4. If E=4, the three exterior exponents, in increasing order of magnitude, must be (1,2,2). The singleton prime π is 1 modulo 12. The other two primes are 2 modulo 3.\n* If this k is the largest violating divisor of h, then E=4 and 3²·7⁴ divides C. For an arbitrary violating k with three primes, E=2 may give a different violating divisor whose number of prime factors or least prime changes.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "three-prime-deficient-core",
+    "artifacts": 10,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-prime-deficient-core/result.md",
+    "primary_blob": "094be5aed2b85f1008f12a42d1c58f67cbd12d35",
+    "primary_text_excerpt": "In October 2026 Ibrahim Amin Nicola Shnoudi stated the full integer classification in Proposition 10.1 and attributed its formal verification to his project. We give an independent elementary reproof and apply it to a specific minimal divisor-gap failure arising in our study of Erdős 470(i). Our checks here concern the arithmetic proof below. [Shnoudi’s research report, pp. 6–7](https://doi.org/10.5281/zenodo.23674490) · [Project application](rank-three.md)\n\nLet s(n)=σ(n)−n. For any distinct primes p<q and n=(pq)², one has s(n)∤n−1. In particular, no integer 2ʳ(pq)² with p,q distinct odd primes and r≥1 is almost perfect (σ(N)=2N−1). There is no size restriction on p, q or r.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "three-unit",
+    "artifacts": 16,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/three-unit/README.md",
+    "primary_blob": "81d26d57744e93d339a1b490f04068ce9aef8bbf",
+    "primary_text_excerpt": "Let N = 3m² be odd with σ(N)=2N+6. Write N=3ᵃ∏tᵉ, where t runs over its other distinct primes. In the following results all e are positive and even, their sizes are unrestricted, and no bound is assumed on how many t there are.\n\n* If every e+1 is divisible by 3, at least **161,003,074** of the t exceed 10¹⁰.\n* If every e+1 is a positive power of 3, at least **8,281,660,810,294,864** of the t exceed 10¹⁸.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "twin-prime-completion",
+    "artifacts": 40,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/twin-prime-completion/exterior-density.md",
+    "primary_blob": "f3f1b4c831d83359dc486022d0265f4029facb89",
+    "primary_text_excerpt": "For the 77-prime family and the optional fresh exterior prime q>2000 with arbitrary exponent e, there are complementary multiplicative and Archimedean restrictions. The director derived the joint residue-class bound, and Team Existence derived the unique possible last prime for a fixed deficient cofactor. Both assume the setup of the [preceding theorem](menu-proof.md).\n\nLet Λ be the product of the prime 1093 and the 117 other output primes that occur in the geometric sum of exactly one menu input and differ from 1093. The replay checks that every input has at least one such private output. The attached Lucas certificates prove all these moduli are prime. Fix a support T in the menu and assume q does not divide Λ. For each private output ℓ belonging to a selected input, and for 1093 unconditionally, ℓ divides σ(A). If d=σ(A)−2A has one of the eight necessary small values, then 2Wqᵉ≡−d modulo ℓ. Project to the group of order 13 by raising all units to the power (ℓ−1)/13. The image of W is determined by T since each menu exponent equals −1 modulo 13. The signs of d have the same image. The case e=0 modulo 13 was already excluded. In each of the remaining twelve classes for e the equation prescribes exactly one of thirteen possible images of q. The twelve possibilities for the exponent are shared across all moduli.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "two-final",
+    "artifacts": 9,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/two-final/README.md",
+    "primary_blob": "afada49d04f6385cbf1f426fec664ff224c13556",
+    "primary_text_excerpt": "Team Existence sought actual odd N=hpq satisfying σ(N)=2N+2. It generated 34,462 distinct deficient odd squarefree cores h with gcd(h,σ(h))=1, including selected prefixes with up to 128 prime factors. For every one of these cores it excluded all completions by two fresh distinct odd primes p<q. The terminal primes have no size limit. The initial cores were deliberately selected and do not exhaust all deficient integers.\n\nSet s=σ(h) and d=2h−s. Solving the target gives (dp−s)q=s(p+1)−2. Thus p>s/d, and q≥p implies p≤(s+√(2hs))/d. The product T=pq satisfies hT≡−1 mod s/2. Given T, the sum of the two primes is (dT+2)/s−1; their quadratic discriminant then recovers the only possible pair. A complete upper bound on T is the larger endpoint value of p(s(p+1)−2)/(dp−s) on the permitted interval. Division by the affine denominator writes this as a positive-slope affine function plus a constant divided by dp−s. A nonnegative constant gives convexity and a negative one gives monotonicity, so the endpoint maximum applies. The method also recovers the planted exact-excess-two pair (23,29) on synthetic data h=557, s=1032.",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "two-large-primes-524287",
+    "artifacts": 16,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/two-large-primes-524287/two-large.md",
+    "primary_blob": "1cbd6dfb692c8f873eab031bd84f252105c41a67",
+    "primary_text_excerpt": null,
+    "semantic_nodes": [
+      "two"
+    ],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "two-prime-square-rational-levels",
+    "artifacts": 5,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/two-prime-square-rational-levels/result.md",
+    "primary_blob": "57367b6fc29ef7c9b8909b938864f163921529fc",
+    "primary_text_excerpt": "Let p<q be distinct primes, n=(pq)² and s(n)=σ(n)−n. The reduced denominator of (n−1)/s(n) tends to infinity over such pairs: for each bound there are only finitely many pairs below it, and they can be computed. The smallest denominator is **10**, attained only at (p,q)=(3,11). Here n=1089, s(n)=640 and (n−1)/s(n)=17/10. The next denominator is 11, attained only at (2,3).\n\nIt follows that for each fixed positive deficiency d there are only finitely many triples (c,p,q) with c coprime to pq and d(c)=d(c(pq)²)=d, where d(c)=2c−σ(c). For 1≤d≤12 there are none. In particular, two fresh squared primes cannot preserve a deficiency of four or five at any size. Possible auxiliary gap failures can still change the deficiency or involve other exponent patterns. This does not settle Erdős 470(i).",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  },
+  {
+    "dossier": "uniform-exponent-sieve",
+    "artifacts": 3,
+    "primary": "https://github.com/Pascallisch/open-math-agents/blob/cf23a4c01f55d41c03caa19fcb10bfdf7d904d7e/certificates/erdos470-research-program/uniform-exponent-sieve/README.md",
+    "primary_blob": "cf2444bc376be32d9f7b884fb9a167f64c06be13",
+    "primary_text_excerpt": "4 December 2026. Fix a positive even integer \\(E\\). For every real \\(A>0\\),\n\\[\n \\#\\{2\\le b\\le X:\\ \\exists\\text{ odd }a\\ge1,\\ y\\in\\mathbb Z,\n             \\ 2y^2=1+b+\\cdots+b^a-Eb\\}\n       \\ll_{A,E} \\frac{X}{(\\log X)^A}.\n\\]\nThe estimate already holds for arbitrary integer bases. In particular it holds for prime bases supporting any dominant multiplier-one branch, regardless of the size of the exponent or the cofactor rank. There is no uniformity assertion in \\(A\\) or \\(E\\). The theorem supplies no last prime cutoff and does not establish nonexistence. For fixed \\(E\\) all sums of \\((\\log b)^k/b\\) over participating integer bases converge, for every fixed \\(k\\ge0\\), by partial summation.\n\nThe literature scout found the substitution for every even E. Team Nonexistence independently confirmed the exponent-uniform transfer. Team Existence contributed the prior exponent sieve and its Chebotarev dimension calculation. The director independently checked the local valuations, the harmonic coefficient and the large-sieve denominator. See also the [simultaneous congruence test](simultaneous.md).",
+    "semantic_nodes": [],
+    "review": "Index locator. Only explicitly assessed nodes carry mathematical status."
+  }
+]

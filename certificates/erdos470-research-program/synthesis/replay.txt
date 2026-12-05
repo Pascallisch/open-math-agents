@@ -1,0 +1,5 @@
+boxes 547 hits [(1, 1), (9, 5)]
+floor 524287 excess filter 10 boxes 65 index witness None
+floor 1048576 excess filter None boxes 515 index witness None
+floor 524287 excess filter 6 boxes 70 index witness 6864928560158761802717678770130889
+floor 524287 excess filter 18 boxes 52 index witness 6864928560158761802717678770130889
