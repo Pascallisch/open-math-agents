@@ -1423,6 +1423,21 @@
       "open_obligation": "The 106-plus far tail, initial q>L, and arbitrary odd weird numbers remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank106-giant-terminal-exit",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "At a first late escape over the recovered 906465 family, exactly 106 remaining primes in a weird completion require D=210, q>s(W)−183, largest P<W²/20, and 2W−302<E<F<W²/200. A terminal at least W²/20 forces a bounded-offset 105-block shell with quadratic log-deficit coefficient k in 1..20, and its exact terminal threshold separates from integers.",
+      "attribution": "Director proved the geometry, integer inverse separation and exact terminal exclusion; Team Nonexistence audited coefficients and cutoff; Team Existence proved the exact primary low-excess exclusion; literature scout audited prior inverse and shell scope.",
+      "source": "../rank106-giant-terminal/rank106-giant-exit.md",
+      "depends_on": [
+        "repeated-pair-and-105-prime-shell",
+        "strict-terminal-inverse"
+      ],
+      "candidate_scope_and_significance": "Excludes the square-scale lone terminal branch at rank 106 while bounding the actual excess in the remaining band.",
+      "open_obligation": "Moderate-size terminal primes, ranks above 106, other seed geometries and the general question remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
