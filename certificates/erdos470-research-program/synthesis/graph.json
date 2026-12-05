@@ -1322,6 +1322,20 @@
       "open_obligation": "Need exact absolute excess or strict exponent-primitivity; no exhibited odd weird number.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "all-modulus-split-tail-control",
+      "status": "internally independently checked obstruction",
+      "statement_and_hypotheses": "For every finite modulus, the fixed conductor-23 three-supplier seed can be completed by fresh pure-23 blocks to an abundant cofactor with target congruence, correct old valuations, no nonexempt inert outputs, and no abundant proper unitary divisor. The modular tuning stage needs only a uniformly bounded number of slots, not the abundance crossing.",
+      "attribution": "Director specialized earlier project character-sum and generator theorems; literature scout checked the new large-prime coefficient cases; Team Nonexistence independently reproduced all 98 small-prime certificates and checked CRT and first crossing.",
+      "source": "../all-modulus-split-tail/all-moduli.md",
+      "depends_on": [
+        "simultaneous-split-tail-control"
+      ],
+      "candidate_scope_and_significance": "Eliminates any proof based solely on a fixed finite congruence modulus combined with full output splitting and unitary primitivity for this target family.",
+      "open_obligation": "Need global absolute excess or height control, strict exponent-primitivity or exact witness construction.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

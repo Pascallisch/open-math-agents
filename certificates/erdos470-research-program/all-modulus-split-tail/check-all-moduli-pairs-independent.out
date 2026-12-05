@@ -1,0 +1,8 @@
+3 word () tuner 2
+5 word () tuner 4
+7 word () tuner 6
+11 word () tuner 2
+13 word (4,) tuner 12
+23 word () tuner 22
+127 word (14,) tuner 126
+verified 98 odd primes block counts {1: 6, 2: 56, 3: 36}
