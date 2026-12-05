@@ -1,0 +1,3 @@
+floor 7 ceiling 100000, admissible prime bases: 881
+first bases: 83 89 101 131 173 197 239 293 461 467
+saturated product < 1136/1000 < 43218/36413; checked by integer cross-products

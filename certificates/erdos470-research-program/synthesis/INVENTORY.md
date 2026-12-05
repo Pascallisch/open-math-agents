@@ -8,6 +8,23 @@ December 5 whole-cap, exact seed and rough-45 tranche. Director personally revie
 
 | Current artifact path | SHA-256 |
 |---|---|
+| hundredfortieth/fixed-excess-growing-mass-audit.md | 2b1b21b4c1ec92e2e201cb7a5b5b748a0b36046523350c55f3a5e18d9ec987cf |
+| hundredfortieth/check-low-excess-seam.py | b82833eb9bef62d4abe19497f0065f961630182b6851d358a158cdf7e82db250 |
+| hundredfortieth/e42-two-singleton-core.md | aa19ef172949ab157d0f63a7323080771ca4ca10c84c62ba77e4f29295b5a4af |
+| hundredfortieth/e42-two-singleton-core.py | 5bdc08d449b544da1daed6fa601682ffcf76c702f53d77f6977b0a2e11f36b42 |
+| hundredfortieth/e5-order3-prefix-independent.out | 840a8c712812a73259533e949c3769f26fea597d05ac3415965d359de566f04e |
+| hundredfortieth/e5-order3-prefix-independent.py | f4b7bbd4f84555438f65836580d5103de84d8411bd93ecdc153f27bb1352161f |
+| hundredfortieth/e5-order3-prefix.out | 4f3a174c17aaf76c9b04bc3e65f7a0975ab21c3a94b2ba3bce151550b9c35dfa |
+| hundredfortieth/e5-order3-prefix.py | ae70427534c253ce46beb5eae923f64f5bb1ce374a6a6b042964d76b2276b3ef |
+| hundredfortieth/exact-lanes-independent.out | 3bec6edbeb23c0cbb8dee6ac179bf37379be64d14f9c40642b42cb0113ed3aed |
+| hundredfortieth/exact-lanes-independent.py | e5cec947186e48b510eebbc4de262efc50438c26c195892391a3c2a147710e99 |
+| hundredfortieth/fixed-excess-growing-mass.md | c52aa115ee48f320095105e596ea5fa9bdedcad897e8656100a7aab006e2bc0d |
+| hundredfortieth/fixed-successor-sieve-audit.md | 0eec3e18a2da91b99cdd4fd639ebba4f81dcb4123c439aaa94b1d63ee8d2a4b3 |
+| hundredfortieth/literature-sieve-audit.md | c1c65622c65174f078581f6fa4799a77d5ba5aa5ccddcbc9db166475521d5f99 |
+| hundredfortieth/low-excess-seam.md | 2abb4243a21a8005e764a94766252d93d19e9f82cfed80a476d474649d57c1c0 |
+| hundredfortieth/rough-square-lifts.out | 32d52aee0bbe9898910995b4cf15e5f76d7f00bd444d37346e65d16179bcbb13 |
+| hundredfortieth/rough-square-lifts.py | 4ad2cb0eab3a1aa1a5ca8174b5be6ad83fdabfcf42c320e754878fe5a7078101 |
+| hundredfortieth/rough-square-local-control.md | 4a533e6377e42de7ef7977d9443c4000fe10070f8e424194394cabafc5a1dd24 |
 | hundredthirtyninth/paired-offset-tail.md | 5f222dd6d17213727c3f84be2f4fb5158aa88e43c09098be866433ee2f4c530e |
 | hundredthirtyninth/many-prime-obstruction-audit.md | 2d7eb40c8d209a5519bcd10bb189ad10a993ba93a0d20f24c8f6bf07ec2b105a |
 | hundredthirtyninth/paired-tail-control.py | 41058d6c02d4ee8bdb1834ff0942d0f9b2dab4c73c59daad9f7e178701985725 |

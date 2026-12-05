@@ -2869,6 +2869,92 @@
         "lattice-three-base-d4-reorder"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-odd-excess-growing-tail-mass",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For fixed nonzero odd E, primes occurring with some successor least prime at most √log p/(loglog p)^(1/2+η) in an exact σ(N)=2N+E solution have reciprocal tail O((loglog Q)^−η). Every sufficiently rough completion of a fixed deficient unitary core at positive E requires nearly all missing log abundancy from larger successors.",
+      "attribution": "Director joined the prior growing-index sieve and Team Nonexistence averaged restart machinery. Team Nonexistence audited the new quantitative scope, and literature scout credited Yamada for the fixed-order precursor.",
+      "source": "../hundredfortieth/fixed-excess-growing-mass.md",
+      "depends_on": [
+        "growing-cyclotomic-sieve",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Works at arbitrary prime span, rank and exponent height, without assuming small E relative to the least input.",
+      "open_obligation": "Force necessary abundance from the larger-successor residual or treat varying and even E.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-core-odd-excess-height",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Fix positive odd E and deficient unitary core Z. In σ(ZB)=2ZB+E with q the least fresh prime, log B ≫_(E,Z) q^(2/I(Z))√(log q loglog q).",
+      "attribution": "Team Nonexistence supplied and previously noted the fixed-seed mechanism; director integrated and specialized it and Team Nonexistence audited the exact core-scale transfer.",
+      "source": "../hundredfortieth/fixed-excess-growing-mass.md",
+      "depends_on": [
+        "fixed-odd-excess-growing-tail-mass"
+      ],
+      "candidate_scope_and_significance": "Quantifies what the exact-excess candidate must spend in height beyond a fixed deficient core.",
+      "open_obligation": "Lower bound, no general upper bound or exclusion.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rough-square-deep-local-control",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "At Z=21609 and prospective E=5, coprime square outputs, full-tail-block minimality, arbitrarily small positive relative excess and exact-target congruences at every fixed depth at 2,3,5,7,13,2801 are simultaneously attainable; the controls deliberately have E≠5 modulo 11.",
+      "attribution": "Director constructed local lifts, progressed-abundance controls and exact replay; literature scout independently checked local derivatives, group, prime progression contribution and scope.",
+      "source": "../hundredfortieth/rough-square-local-control.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Prevents relying on those deep product congruences plus clean outputs as an exact-excess certificate.",
+      "open_obligation": "Try individual output factor constraints or the exact integer equation instead.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e5-core-order3-bounded-span",
+      "status": "independently reproduced computation",
+      "statement_and_hypotheses": "The fixed square Z=21609 and exact E=5 give an odd weird witness if all fresh primes exceed 7. If all their exponents are 2 mod3 and all their bases at most 100000, this equation is impossible: product of saturated indices of 881 eligible primes is below 1136/1000.",
+      "attribution": "Director, independent integer trial-division and SymPy factorization replays.",
+      "source": "../hundredfortieth/fixed-excess-growing-mass.md",
+      "depends_on": [
+        "rough-square-deep-local-control",
+        "fixed-odd-excess-growing-tail-mass"
+      ],
+      "candidate_scope_and_significance": "Checks the full bounded prime support without bounding the exponent or rank.",
+      "open_obligation": "Mixed spans and other successor orders still open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "low-excess-unit-seam",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For deficient unitary Z and actual 0<E<P⁻(B), g=gcd(2Z,σZ) equals gcd(E,σZ); B is a fixed unit class modulo σZ/g.",
+      "attribution": "Team Nonexistence derived the residue and two controls; director independently reproduced their arithmetic and considered the complementary deep-local square control.",
+      "source": "../hundredfortieth/low-excess-seam.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Excludes prescribed unit subgroups at all ranks, exponent multiplicities and heights.",
+      "open_obligation": "Correct classes can pass without meeting the exact equality or having an old sum.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e42-exact-two-singleton-test",
+      "status": "independently reproduced computation",
+      "statement_and_hypotheses": "A genuine 17-base square core for 13σ(V)−15V=7 has no two-singleton completion: all 12469 integer first coordinates fail even before primality. In general σ(T) modulo 3 forces parity of fresh singleton count.",
+      "attribution": "Team Existence produced exact inverse and the screened core; director reproduced via a separate factor-product and isqrt replay.",
+      "source": "../hundredfortieth/e42-two-singleton-core.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Rejects a real parity-passing core by exact arithmetic, not a failed modulo control.",
+      "open_obligation": "Other cores, exponents and mixed orders remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

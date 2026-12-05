@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+Exact fixed odd excess gives a stronger arithmetic counterpart to paired-offset replay. Up to the successor threshold √log p/(loglog p)^(1/2+η), the entire admissible prime set has convergent reciprocals. Any sufficiently rough completion of a fixed deficient core must obtain nearly all its missing abundancy from outside that menu, even at unbounded prime span. Deep congruence controls show why aggregate residues are not substitutes for inspecting individual cyclotomic output primes. [Proof and independently reproduced controls](../hundredfortieth/fixed-excess-growing-mass.md)
+
 Paired prime offsets now give a second kind of initial interval even when every fresh bare prime exceeds the old width. Using the deficient prefix's exact seam as a bound on full divisor gaps, we can feed that interval into the full row grid with all reserved coins accounted for. The result has no rank cap under explicit concentration, row and actual-excess conditions; an actual deficient-prefix control uses 6,000 fresh primes. The positive starting offset remains the fundamental restriction on small excesses. [Theorem, audit and control](../hundredthirtyninth/paired-offset-tail.md)
 
 A moving sixth-power E42 subfamily now has a single coupled congruence for q and a conditional quartic exclusion. The checked controls remain deficient or merely local. [Proof and exact tests](../hundredthirtyninth/e42-sixth-moving.md)
