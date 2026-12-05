@@ -1,0 +1,12 @@
+wheel rational constants verified; log 2 > 2/3
+least-block candidates checked: 181 max Q bound 2054
+saturation survivors: [(3, 3, 1, 11), (5, 5, 1, 14), (7, 7, 1, 18), (9, 3, 2, 46)]
+P 3 optional blocks 3 abundant 0 primitive 0 all deletion totals below E 0
+P 5 optional blocks 4 abundant 4 primitive 3 all deletion totals below E 1
+P 7 optional blocks 4 abundant 1 primitive 1 all deletion totals below E 0
+P 9 optional blocks 11 abundant 1057 primitive 111 all deletion totals below E 3
+semiperfect exception: 3465 excess 558 omitted [495, 63]
+semiperfect exception: 2107575 excess 137250 omitted [123975, 12325, 855, 95]
+semiperfect exception: 2252925 excess 136710 omitted [132525, 3825, 323, 31, 5, 1]
+semiperfect exception: 172136025 excess 8562510 omitted [7484175, 930465, 131905, 13485, 2325, 155]
+All four exceptions and the exact finite menu verified.

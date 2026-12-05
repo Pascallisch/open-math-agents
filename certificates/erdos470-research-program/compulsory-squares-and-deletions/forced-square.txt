@@ -1,0 +1,4 @@
+ranks, max base, mandatory count and endpoint: 201 4701 147 1949
+digits in W, M, upper bound on x², least residue: 413 825 397 825
+x² bound < residue < M: True
+residue is square: False
