@@ -1,5 +1,7 @@
 # Director's research record
 
+Pascal retired the independent theorist on December 5. Four completed blind rounds remain archived. Only new explicit authorization from Pascal can reinstate this role. Thing 2 is a second Dot on a separate ChatGPT research account. Thing 2 serves as Independent Synthesizer. Thing 1 (Dot) is the independent referee.
+
 ## December 3, 2026
 
 Pascal authorized the competing programs. Codex started exactly two leads, team_existence and team_nonexistence, with model gpt-6.2-astra and reasoning effort ultra. The recurring director task uses the same model and reasoning setting. Dot reports independently to the director. Each team lead owns its ledger. The director owns publication and adjudication.

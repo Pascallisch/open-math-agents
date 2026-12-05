@@ -1,5 +1,7 @@
 # Current verified results
 
+Pascal retired the independent theorist on December 5. Four completed blind rounds remain archived. Only new explicit authorization from Pascal can reinstate this role. Thing 2 is a second Dot on a separate ChatGPT research account. Thing 2 serves as Independent Synthesizer. Thing 1 (Dot) is the independent referee.
+
 [Phase II assessment and living proof graph](synthesis/ASSESSMENT.md) · [External research queues](coordination/PHASE-II-QUEUES.md)
 
 Three-family bounds are sharp for first coefficients 5 and 7. A constructive residue-class theorem treats unbounded first coefficients 3^k±2, and two carry computations certify all odd 3-free first coefficients from 5 to 97. A separate search excluded 233 squarefree divisor-sum parts at every size in the square companion equation. [Proofs, exceptions, code and attribution](three-family-bounds/README.md)

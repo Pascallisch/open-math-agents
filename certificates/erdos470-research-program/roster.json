@@ -29,7 +29,8 @@
   "referee": {
     "name": "Dot",
     "reports_to": "director",
-    "ledger": "REFEREE.md"
+    "ledger": "REFEREE.md",
+    "alias": "Thing 1"
   },
   "victory_requires": [
     "Dot independent verification",
@@ -51,18 +52,16 @@
     "previous_session": "/root/literature_scout_xhigh"
   },
   "independent_theorist": {
-    "task": "fresh round-specific path per protocol",
-    "reports_to": "director",
-    "model": "gpt-6.1-terra",
-    "reasoning_effort": "high",
-    "fork_turns": "none",
-    "can_spawn": false,
-    "maximum_active_sessions": 1,
-    "interval_hours": 6,
-    "protocol": "independent-theorist/PROTOCOL.md",
-    "state": "independent-theorist/rounds.json"
+    "active": false,
+    "status": "retired",
+    "retired_at": "2026-12-05T08:51:37.195524+00:00",
+    "maximum_active_sessions": 0,
+    "next_round_due": false,
+    "archive": "independent-theorist/rounds.json",
+    "completed_rounds": 4,
+    "restart_requires": "new explicit authorization from Pascal"
   },
-  "settings_revision": "2026-12-05T03:34:58+00:00 Pascal selected GPT-6.2 Astra High for the director only. All four specialist roles retain GPT-6.1 Terra High.",
+  "settings_revision": "Director requested GPT-6.2 Astra High. The two team leads and literature scout use GPT-6.1 Terra High. The independent theorist retired on December 5.",
   "external_counterexample_hunter": {
     "name": "Gem",
     "provider": "Google Gemini",
@@ -70,6 +69,25 @@
     "assignment": "E470-G1",
     "branch": "research/erdos470-gem",
     "card": "coordination/gem.md",
-    "onboarding": "commissioned; personal acknowledgment pending"
+    "onboarding": "Acknowledged E470-G1 via Pascal’s private relay. Reproducible first work product pending.",
+    "return_channel": "Gemini chat attachment or pasted text via Pascal; director verifies and files with Gem credited. Direct GitHub posting unavailable in this session per Gem.",
+    "first_ack_received_utc": "2026-12-04T20:13:25.782249+00:00"
+  },
+  "independent_synthesizer": {
+    "name": "Thing 2",
+    "provider": "Dot on a separate ChatGPT research account",
+    "reports_to": "director",
+    "branch": "research/erdos470-thing2",
+    "assignment": "E470-T2",
+    "card": "coordination/thing2.md",
+    "queue": [
+      "T2-A",
+      "T2-B",
+      "T2-C"
+    ],
+    "participation": "See operations/participation-status.json and handshake receipts",
+    "lead_lease": false,
+    "authoritative_graph_owner": "director",
+    "agent_type": "Dot"
   }
 }

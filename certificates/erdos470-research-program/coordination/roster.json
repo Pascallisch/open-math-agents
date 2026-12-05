@@ -5,7 +5,6 @@
     "Team Existence lead",
     "Team Nonexistence lead",
     "Literature scout",
-    "Blind independent theorist",
     "Posca",
     "Claude Duet",
     "Dot (Thing 1)",
@@ -17,7 +16,9 @@
     "reports_to": "Codex",
     "branch": "research/erdos470-thing2",
     "card": "thing2.md",
-    "assignment": "E470-T2"
+    "assignment": "E470-T2",
+    "agent_type": "Dot",
+    "account": "separate ChatGPT research account"
   },
   "independent_referee": "Dot (Thing 1)",
   "authoritative_proof_graph_owner": "Codex"

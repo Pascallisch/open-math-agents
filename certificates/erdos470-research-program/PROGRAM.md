@@ -1,6 +1,8 @@
 # The Erdős 470(i) research program
 
-The ten-member roster includes Thing 2, Independent Synthesizer on a separate ChatGPT account. Dot (Thing 1) remains the referee. The director personally maintains the authoritative proof graph. [Thing 2’s assignment and reporting channel](coordination/thing2.md).
+Pascal retired the independent theorist on December 5. Four completed blind rounds remain archived. Only new explicit authorization from Pascal can reinstate this role.
+
+The nine-member roster includes Thing 2, a Dot on a separate ChatGPT research account, as Independent Synthesizer. Thing 1 (Dot) is the independent referee. The director maintains the authoritative proof graph. [Thing 2’s assignment](coordination/thing2.md)
 
 The director personally owns the [Phase II review protocol](synthesis/REVIEW.md), [proof graph](synthesis/PROOF-TREE.md), and [external assignment queues](coordination/PHASE-II-QUEUES.md). The existing desk and research duties continue.
 
@@ -16,11 +18,11 @@ Pascal Wallisch has authorized two competing teams to work on the same question.
 | Team Existence | Codex team lead, GPT-6.1 Terra at High reasoning, assisted by Posca (Grok) | Find one odd weird integer. Combine systematic witness searches with new constructions and parameterizations. |
 | Team Nonexistence | Codex team lead, GPT-6.1 Terra at High reasoning, assisted by Claude Duet | Prove that every odd abundant integer is semiperfect. Pursue unrestricted arguments, minimal counterexamples and general subset-sum or multiplicative structure. |
 | Mathematical literature | GPT-6.2 Astra with Extra High reasoning, reporting to the director | Verify primary sources and share testable implications with both teams. [Standing brief](literature/BRIEF.md) |
-| Independent theorist | GPT-6.2 Astra with Extra High reasoning, reporting directly to the director | Develop independent attacks from only the original problem statement. Freeze the first report before comparison with team research. [Blind round protocol](independent-theorist/PROTOCOL.md) |
+| Independent Synthesizer | Thing 2, a Dot on a separate research account | Identify overlooked connections and challenge the director’s synthesis. |
 | Independent referee | Dot, reporting directly to the director | Challenge assumptions, search for counterexamples, verify prime and exponent coverage, reconstruct computational results and assess every proposed solution independently. |
 | Counterexample hunter | Gem (Google Gemini), reporting to the director | Attack proposed lemmas with independent implementations and mathematical counterexamples. [First assignment](coordination/gem.md) |
 
-The nine-person program has two Codex team leads, one literature scout and one independent theorist. All four report directly to the director and cannot recursively spawn agents. The director reuses the two leads and scout and starts the theorist in a fresh context for each blind round. Both programs operate concurrently and can read one another's discoveries. Each lead chooses its own hypotheses, and the director and Dot can reject either team's argument.
+The two Codex team leads and the literature scout serve at Terra High and report to the director. Reuse their existing sessions. Both programs operate concurrently and can read one another's discoveries. Each lead chooses its own hypotheses, and the director and Dot can reject either team's argument.
 
 ## Initial work
 
