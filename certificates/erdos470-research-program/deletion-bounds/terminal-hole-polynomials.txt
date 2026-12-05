@@ -1,0 +1,20 @@
+d 1 low [2, 7, 11, 22] all holes by leading coefficient [(0, 88), (1, 160), (2, 88)]
+  quadratics, 30-units, can miss both multiples, after factoring: [248, 75, 52, 49]
+  reducible excluded: [(1, 0, 0), (1, 20, 0), (2, -27, 0)]
+  doubled holes: [(1, -13, -1), (1, -13, 11)]
+  (prime, maximum simultaneously surviving, incompatible pairs at prime): [(7, 44, 14), (11, 41, 4), (13, 40, 0)] union of incompatible pairs 18
+d 1 low [2, 7, 11] all holes by leading coefficient [(0, 54), (1, 96), (2, 54)]
+  quadratics, 30-units, can miss both multiples, after factoring: [150, 42, 28, 27]
+  reducible excluded: [(1, 0, 0)]
+  doubled holes: []
+  (prime, maximum simultaneously surviving, incompatible pairs at prime): [(7, 25, 0), (11, 22, 2), (13, 22, 0)] union of incompatible pairs 2
+d 2 low [2, 7, 11, 22] all holes by leading coefficient [(0, 64), (1, 126), (2, 64)]
+  quadratics, 30-units, can miss both multiples, after factoring: [190, 44, 27, 27]
+  reducible excluded: []
+  doubled holes: [(1, -9, -11)]
+  (prime, maximum simultaneously surviving, incompatible pairs at prime): [(7, 24, 0), (11, 24, 0), (13, 23, 0)] union of incompatible pairs 0
+d 2 low [2, 7, 11] all holes by leading coefficient [(0, 36), (1, 70), (2, 36)]
+  quadratics, 30-units, can miss both multiples, after factoring: [106, 23, 15, 15]
+  reducible excluded: []
+  doubled holes: []
+  (prime, maximum simultaneously surviving, incompatible pairs at prime): [(7, 14, 0), (11, 14, 0), (13, 14, 0)] union of incompatible pairs 0

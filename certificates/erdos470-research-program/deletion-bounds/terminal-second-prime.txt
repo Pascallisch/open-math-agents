@@ -1,0 +1,5 @@
+Actual weird B 17272 base misses [16, 33, 50, 67, 84, 101, 118, 135, 152, 169, 186, 203, 220, 237, 254] ; all 101 primes in (127,745] give semiperfect products.
+Actual upper-half missing primes: [23833, 28151, 30259, 30293, 32503] ; semiperfect second prime 17291, weird second prime above total 34583.
+Abstract d 1 eight profile counts of full Wp omissions: [36, 104, 104, 104, 204, 204, 204, 336] bound 612
+Abstract d 2 eight profile counts of full Wp omissions: [14, 62, 62, 62, 142, 142, 142, 254] bound 649
+All 16 full-residue models distinguished from genuine even controls.

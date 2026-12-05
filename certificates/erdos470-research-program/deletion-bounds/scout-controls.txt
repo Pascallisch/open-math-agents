@@ -1,0 +1,3 @@
+character prime 19399379 donor order 9699689
+character prime 38798759 donor order 19399379
+nine primes above 32172410127316393847584874649556466175148711974007447283945387767028911 for the specified square completion

@@ -1,0 +1,6 @@
+All ten pairs of separately weird extensions admit checked divisor representations.
+Control N and certificate lengths: [(11588178307976, 24), (12455922966184, 33), (12469918847768, 28), (13379651150728, 25), (14712654194648, 33), (14729185813096, 35), (15803741012216, 25), (15832135040264, 24), (16987154960344, 26), (17006242282088, 27)]
+Direct row-union model: (675, 1, 677, 336)
+Direct row-union model: (675, 2, 673, 254)
+Direct row-union model: (2025, 1, 2027, 336)
+Direct row-union model: (2025, 2, 2023, 254)
