@@ -1,0 +1,2 @@
+Omitting 11, at most 201 bases: below gap.
+Omitting 23, at most 200 bases, or at most 201 with largest >=4702: below gap.

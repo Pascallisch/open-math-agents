@@ -1,0 +1,1 @@
+{'visited': 119, 'convergents': 57, 'abundant': 3} unresolved branches 0 []

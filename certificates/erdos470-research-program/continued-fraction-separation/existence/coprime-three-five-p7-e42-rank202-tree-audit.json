@@ -1,0 +1,12 @@
+{
+  "scope": "rank 202, conditional on first147, q201<=4701 and z>10^227",
+  "counts": {
+    "visited": 548,
+    "split": 59,
+    "cf_excluded": 60,
+    "forced_one": 429
+  },
+  "unresolved": [],
+  "closed": true,
+  "cf_leaf_count": 60
+}
