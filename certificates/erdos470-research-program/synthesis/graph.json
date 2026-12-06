@@ -7589,6 +7589,34 @@
       "open_obligation": "Does not match exact small excess, the stronger weird relative bound, or non-semiperfection.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-excess-shared-core-spacing",
+      "status": "established integer-spacing lemma",
+      "statement_and_hypotheses": "At fixed positive E, two distinct exact-excess integers sharing a unitary core H differ by a nonzero multiple of Hσ(H)/gcd(σ(H),2H), at least H²/E.",
+      "attribution": "Earlier Team Nonexistence same-excess spacing and director window deduction; independently rechecked",
+      "source": "../twohundredseventyeighth/prior-same-excess-spacing.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Allows exact reconstruction of at most one cofactor in a short enough window.",
+      "open_obligation": "No given large common core between arbitrary candidates.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-excess-balanced-core-packing",
+      "status": "independently audited theorem and direct-versus-inverse literal replay",
+      "statement_and_hypotheses": "At fixed E and full blocks at most Q, odd candidates in a width-W interval starting at X number at most B_Q(T)/binom(a+b,a) for T=1+floor(sqrt(EW))≤X and the derived block counts a,b. At Q=(log X)^A, A≥1, a dyadic interval contains at most X^((1−1/A)/2+o(1)) hits.",
+      "attribution": "Director random-permutation packing, smooth-number bound and literal replay; Team Nonexistence audited spacing, endpoints, Rankin and inverse test",
+      "source": "../twohundredseventyeighth/balanced-core-packing.md",
+      "depends_on": [
+        "fixed-excess-shared-core-spacing"
+      ],
+      "candidate_scope_and_significance": "Controls distributed cases without a fixed total rank; turns integer spacing into an exact inverse window search.",
+      "open_obligation": "Sparsity is not absence, and arbitrary block maxima or growing excess are not controlled by the asymptotic rate.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

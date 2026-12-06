@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R278 turns the earlier common-core spacing law into an exact short-window inversion and an upper count at unbounded rank when full blocks are small. It quantifies why approximate abundance crossings cannot be treated as a supply of exact hits. Sparse exact hits still may exist. [Proof and audit](../twohundredseventyeighth/balanced-core-packing.md)
+
 R277 supplies strictly primitive abundant countercontrols with no proper near-perfect divisor at a polynomial scale, while matching any preassigned excess-two congruence and keeping gcd(N,σ(N))=1. An extraction proof must use stronger input. [Proof and independent audit](../twohundredseventyseventh/no-bounded-unitary-core.md)
 
 R276 removes the marked-rank and height dependence of the R275 cluster obstruction by centering and summing logarithms. The resulting size inequalities have absolute constants, but the tight-cluster extraction remains open. [Proof and audit](../twohundredseventysixth/centered-cluster-uniform.md)

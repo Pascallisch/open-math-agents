@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R278 checked the earlier fixed-core spacing, derived the random-prefix charging bound, independently audited the smooth-number estimate and replayed 1,032 inverse windows against direct divisor sums. [Evidence](../twohundredseventyeighth/balanced-core-packing.md)
+
 R277 read the moving-support finite differences and cofactor fold, adapted their fixed-seed target, and checked the all-proper-divisor two-scale argument, e=3^j−1 variant and cubic residue control. [Evidence](../twohundredseventyseventh/no-bounded-unitary-core.md)
 
 R276 derived and personally checked the uniform geometric/log/exponential remainder, rank-uniform centered variance and divisibility bounds, with independent audit and rational controls. [Evidence](../twohundredseventysixth/centered-cluster-uniform.md)

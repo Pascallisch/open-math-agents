@@ -1,0 +1,7 @@
+# R278 — exact excess at unbounded rank with bounded full blocks
+
+Original Erdős 470(i) remains open. Preserve the authorized roster, existing native lead, single seven-minute sender, guard, offsite mirror, passive receivers and searches. No candidate alert was present. Original lead and offsite mirror confirmed through 15:21:01 UTC, 132 scheduled attempts today, next due 15:28:01. The last hourly review was 15:10; next around 16:10. Do not restart a healthy sender or schedule extra agents.
+
+The director and Team Nonexistence verified a new exact-excess packing theorem. One intermediate σ-compatible unitary core belongs to at most one fixed-excess candidate in the given interval. Each candidate supplies many distinct such cores by a random first-prefix argument. At Q=(log X)^A, A≥1, the dyadic bound X^((1−1/A)/2+o(1)) holds for the exact hits with all full powers bounded by Q. The inverse enumeration matched a direct sieve in 1,032 test windows with 63 distinct genuine positive controls. Neither counts nor controls settle existence. Avoid duplicating old spacing claims.
+
+Next: extent of replacing unitary cores by divisors H with σ(H)|σ(N). Same fixed-excess spacing then applies without the unitary restriction, including exponent choices a+1|e+1. Try using the extra allowed intermediate powers to reduce the search's effective jump width in concentrated height cases, without claiming a general guarantee. Keep genuine exact excess and the low-divisor representation problem central.
