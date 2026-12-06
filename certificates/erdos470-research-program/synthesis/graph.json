@@ -5416,6 +5416,51 @@
       "open_obligation": "Handle missing 1155 or all larger allowable primes.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-three-deficient-small-palette",
+      "status": "internally independently reproduced exact theorem and finite catalogue",
+      "statement_and_hypotheses": "For odd weird N with sole odd output 3, its squarefree part H on bases ≤5000 is strictly deficient, σ(H)/H>2400/1201, and belongs to a verified list of 1990 exact masks. All 1225 small first-abundant cores are semiperfect.",
+      "attribution": "Director exact prime-tail and interval replay; Team Existence separate enumeration/direct excess certificates; scout geometric methodology",
+      "source": "../hundredninetyninth/sole3-palette-and-first-gap.md",
+      "depends_on": [
+        "sole-odd-output-structural-restrictions",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Shrinks an unbounded-rank output family to specified deficient starting masks without limiting the tail number or size.",
+      "open_obligation": "Exclude actual large-tail abundance without an excess representation.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-three-1155-logarithmic-first-gap",
+      "status": "internally audited conditional theorem and exact starter profiles",
+      "statement_and_hypotheses": "If sole-output-3 odd weird N is divisible by 1155, its sorted chain has a later fresh q immediately following deficient K with at least two outside primes, q>12K/25, and positive deficiency divisible by six and <25/4(log₂(K+1)+2).",
+      "attribution": "Director refined first-failure argument; Duet and Team Nonexistence prior fold; Team Nonexistence separate analytic audit",
+      "source": "../hundredninetyninth/sole3-palette-and-first-gap.md",
+      "depends_on": [
+        "sole-three-1155-seeds",
+        "sole-three-deficient-small-palette"
+      ],
+      "candidate_scope_and_significance": "A rank-free necessary first-abundance obstruction for all 1155 descendants in this output class.",
+      "open_obligation": "Prove no such small-deficit failing prefix, or reach the actual eventual excess by a different fold.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-abundance-small-excess-exact-overlap",
+      "status": "internally checked exact floor theorem and bounded test",
+      "statement_and_hypotheses": "If odd abundant N has least prime divisor r and E<2r, then it is semiperfect precisely for E=1, E a prime divisor, or E−1 a prime divisor. Translated interval/progression tests yield concrete direct-overlap certificates.",
+      "attribution": "First Abundance specialist first return, director checked proof and replay",
+      "source": "../first-abundance/first-return.md",
+      "depends_on": [
+        "first-abundance-pigeonhole-proposal",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Makes the low-excess obstruction explicit without assuming positivity of any cardinality margin.",
+      "open_obligation": "Exclude nonrepresentable tiny positive E or find an actual example; the scan through 10^6 is not general.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

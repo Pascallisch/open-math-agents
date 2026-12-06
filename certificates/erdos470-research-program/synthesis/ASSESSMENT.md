@@ -348,3 +348,6 @@ The first-abundance p-layer split has a precise full-divisor truncation and an i
 
 
 The divisor-sum support now has a uniform weighted abundance obstruction. When all output primes exceed a quantity explicit in support cardinality and even-exponent range, some input even exponent must escape that range. Odd exponents and rank are unrestricted. [Proof and independently checked scope](../hundredninetyeighth/large-odd-output-envelope.md). Thing 2’s complementary-factor CRT under the exact deficiency-six hypothesis checked against a director implementation. The reported larger census completions remain independently unverified.
+
+
+Sole-output-3 progress now constrains every hypothetical weird example at unbounded rank: its ≤5000 prime part is one of 1,990 deficient masks and must have index exceeding 2400/1201, and among multiples of 1155 a failed first-abundance fold needs a logarithmically small preceding deficiency. The specialist launched for direct overlap gives the exact low-excess obstruction below twice the least prime. [Palette and gap](../hundredninetyninth/sole3-palette-and-first-gap.md) · [Specialist return](../first-abundance/first-return.md).

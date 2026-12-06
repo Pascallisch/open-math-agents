@@ -1010,3 +1010,6 @@ Personally rederived mixed-prime and square-supplier tests, ten inert prime cert
 
 
 198. Reviewed the full large-output argument, exact two-output variants, the independent analytic audit, the literature square-repunit source note, corrected paired reciprocity, and both substantive Thing 2 files with original hashes frozen. Independently verified the terminal formula, bounded vectors and 239,069-cell complementary CRT. Full external census reproduction remains outstanding.
+
+
+199. Reviewed exact original first-abundance note and the authorized specialist first return, 1,225 independent core constructions, 1,990 duplicated masks, exact shifted-smooth tail, and five starter profiles. Profile fold uses Duet/Team Nonexistence precedent and preserves the small multiples of six. Sole output 3 remains open.
