@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R310 removes the fixed-gap y>3/2 slice of the high-spread (2,4,2) exact-deficit-six regime. For a fixed actual core, all three marked bases now reconstruct from divisors of a short offset interval, with an exact floor that tests the first base alone. This is not an exclusion of the surviving profile and does not cover arbitrary cores or rank. [Theorem and audit](../threehundredtenth/first-prime-short-offset.md)
+
 R309 identifies the exact positive integer behind the shared last-block congruences. It yields a rank-independent bound on all other repeated blocks when one is very large and the excess is sufficiently small, and fixes both later primes from the actual core and first base in the (2,4,2) high-spread lane. [Proof](../threehundredninth/signed-positive-quotient-gate.md)
 
 R308 derives an exact modular eliminant for arbitrary even last height. It rules out the R306 (2,6,2) profile above fixed logarithmic spread four and improves the global three-block largest-prime exponent from 5 to 9/2 in that regime. Lower-spread cases remain. [Proof](../threehundredeighth/signed-last-square-eliminant.md)

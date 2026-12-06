@@ -1,0 +1,3 @@
+3 symbolic identities
+(21489, 179, 25, 21489) integer cases, exact floor fits, positive offsets, mod-eight checks respectively
+Synthetic M and d are not claimed to be actual divisor-sum data or exact deficit-six witnesses.

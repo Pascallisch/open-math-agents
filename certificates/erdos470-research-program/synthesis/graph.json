@@ -8260,6 +8260,21 @@
       "open_obligation": "No proof large repeated blocks or low excess are universal; smaller p and arbitrary low-spread survivors unresolved.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "signed-first-prime-short-offset-inverse",
+      "status": "internally independently audited asymptotic exclusion and exact integer inverse",
+      "statement_and_hypotheses": "For exact-deficit-six H=M p² q⁴ r², r≥p^(4+ε), log M/log p≤1+o(1), write d=2M−σ(M), x=2M/d. Then q≪d p^(3/2), and positive h=dp−2M and w give hw=2d(M−d)+ℓ with 1≤ℓ≪d^(5/2)x^(1/2−ε). An exact floor determines ℓ from M,p alone; divisor-offset pairs reconstruct p,q,r. At most x^(1/2−ε+o(1)) first-base candidates per actual core. If 4|σ(M), ℓ≡4 mod 8.",
+      "attribution": "Director residue identity, gap elimination and inverse; Team Nonexistence independent proof audit; director three symbolic and 21489 exact integer controls",
+      "source": "../threehundredtenth/first-prime-short-offset.md",
+      "depends_on": [
+        "signed-positive-quotient-repeated-blocks",
+        "signed-even-last-block-short-eliminant"
+      ],
+      "candidate_scope_and_significance": "Excludes the whole middle-base fixed-gap y>3/2 slice in this regime and makes the surviving first-prime choice a short exact inverse.",
+      "open_obligation": "Neither a factoring-time bound nor an exclusion of all actual cores, lower spread, general ranks or positive excess.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
