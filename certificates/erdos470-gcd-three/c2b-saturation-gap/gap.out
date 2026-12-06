@@ -1,0 +1,7 @@
+identity checks 300 failures 0
+log10 B = 45.0451, log10(sigma(B)/2) = 44.9052, sigma(B)/B = 1.449144
+required mass 0.322174, so k >= 23 fresh primes
+p1 >= 71: log10 P >= 532.080  =>  C = B*P^312 has more than 166054 decimal digits
+p1 = 101   : log10 P >= 579.99, digits of C > 181000
+p1 = 1000  : log10 P >= 891.62, digits of C > 278231
+p1 = 10000 : log10 P >= 1204.62, digits of C > 375885
