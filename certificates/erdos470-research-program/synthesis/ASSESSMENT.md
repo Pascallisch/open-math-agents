@@ -338,3 +338,10 @@ A prescribed D8 prefix at arbitrary multiples of 312 now has an exact finite-loc
 ### The independent output-block audit is complete
 
 Dot independently supports the four-contributing-block requirement at all sizes, ranks, exponents and excesses, distinct from four different output primes. On the much narrower single-output branch we now exclude every output prime from 5 through 313 and force at least two even exponents at larger outputs. Duet’s independent exact saturated-gap idea gives a branch-free D8 lower floor of 166,822 decimal digits after an exact distinct-input strengthening. No global resolution follows.
+
+
+### 6 December — strongest current sole-output theorem and first-abundance separation
+
+If the divisor sum of an odd weird number has exactly one distinct odd prime, that prime is either 3 or exceeds 313. At 3 the input is squarefree and includes 3. For the larger outputs, at least three input exponents are even and at least one has prime successor length at least seven. Two independent exact constructions close every mask of the former two-even branch. These conditions concern the number of distinct **odd outputs**, and cannot be applied when the divisor sum has several distinct odd factors. [Proof and reproducible coverage](../hundredninetyseventh/two-even-exclusion.md)
+
+The first-abundance p-layer split has a precise full-divisor truncation and an independent disjoint-block repair. Neither gives the strict margin by itself. One primitive odd control has a negative row margin and 60 intersections, while an even primitive weird control fails the strict margin at every prime, demonstrating real use of oddness in any proof of the conjecture. [Synthesis and tests](../hundredninetyseventh/first-abundance-synthesis.md)

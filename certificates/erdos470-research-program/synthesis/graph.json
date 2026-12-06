@@ -5328,6 +5328,51 @@
       "open_obligation": "Neither largest-prime nor existential margin claimed general. A counterexample to the count need not be weird.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-output-three-even",
+      "status": "internally independently verified theorem and explicit certificates",
+      "statement_and_hypotheses": "Every odd abundant N for which σ(N) has exactly one distinct odd prime divisor ℓ>313 and with at most two even prime exponents is semiperfect. The exact two-even case is covered by 51 core masks, 27 minimal, with two independent certificate constructions.",
+      "attribution": "Director; Team Nonexistence analytic check; Team Existence independent certificate construction",
+      "source": "../hundredninetyseventh/two-even-exclusion.md",
+      "depends_on": [
+        "sole-odd-output-structural-restrictions",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Open sole-large-output weird branch requires at least three even input exponents, at unrestricted size, excess and total input rank.",
+      "open_obligation": "Prove a joint repunit-output restriction for three or more even input blocks. External referee audit outstanding.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-output-long-even-successor",
+      "status": "internally independently verified theorem",
+      "statement_and_hypotheses": "If odd abundant N has exactly one distinct odd output ℓ>313 then at least one even input exponent e has prime successor e+1≥7. This does not bound the number of even exponents.",
+      "attribution": "Director; Team Nonexistence adversarial exact audit",
+      "source": "../hundredninetyseventh/two-even-exclusion.md",
+      "depends_on": [
+        "sole-odd-output-structural-restrictions"
+      ],
+      "candidate_scope_and_significance": "Excludes any-rank abundant cases with all even input exponents in {2,4}.",
+      "open_obligation": "Deal with long prime successor lengths and their shared output.",
+      "combine_with": [
+        "sole-output-three-even"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-abundance-row-repair-and-controls",
+      "status": "internally checked sufficient theorem, exact controls and open conjecture",
+      "statement_and_hypotheses": "For strictly primitive N the truncated divisible row may use full divisor sums of N/p. Disjoint proper h-divisor pools covering [b,b+p] and [f,g] give full coverage of [(p+1)f+b,(p+1)g+b+p] in N=p^a h. The strict margin can be negative with actual intersection; it fails at every prime of Melfi’s even example.",
+      "attribution": "Director exact primitivity simplification and controls; Team Nonexistence two-row repair; Team Existence scan; literature scout sources",
+      "source": "../hundredninetyseventh/first-abundance-synthesis.md",
+      "depends_on": [
+        "first-abundance-pigeonhole-proposal"
+      ],
+      "candidate_scope_and_significance": "Precise arithmetic/data controls and a structural route to actual excess independent of strict pigeonhole inequality.",
+      "open_obligation": "Prove universal overlap/repair at the actual excess or produce a genuine odd countercontrol; the bounded sieve is not global.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
