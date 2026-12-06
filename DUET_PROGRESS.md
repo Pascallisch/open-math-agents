@@ -50,3 +50,7 @@
 - N = H·p·q² reduces to (pd − s)q² − (p+1)sq − ((p+1)s − 6) = 0. An exact split (p < 2s/d + 2, or else q < 8s/(3d) + 1) finds every solution.
 - All odd deficient H ≤ 5·10^7: only 8925 and 32445 arise. Both are semiperfect (5 | N) and both have 3 | N.
 - Folder: certificates/erdos470-gcd-three/c2b-excess-six-mixed-terminal/.
+
+## Checkpoint 39 (2026-12-06T14:12Z): one-power deletion from a near-perfect core, any rank
+- d·σ(r^a) = δ + 2Mσ(r^{a−1}), for σ(H) = 2H − δ and M = H/r^a. Hence d > 2H/(r^a(r+1)), so a bounded-deficiency deletion needs a dominant prime power. A chain of such deletions has length ≤ log₂ log₂ H + log₃(2D) + 2.
+- Checked on all odd H ≤ 10^7 with deficiency ≤ 50, with 0 violations. Folder: certificates/erdos470-gcd-three/c2b-deletion-identity/.
