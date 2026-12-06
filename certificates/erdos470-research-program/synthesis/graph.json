@@ -9220,6 +9220,34 @@
       "open_obligation": "The general choice of attainable row intervals and auxiliary coins at first abundance remains unresolved.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "excess-three-square-output-and-full-size-floor",
+      "status": "two exact independent traversals, shell proof and separate static audit",
+      "statement_and_hypotheses": "Odd weird E3 implies a 3-free square, output primes in 1,5,7,11 mod24 and dominant full p^a only if p≡1,a≡4 mod24. No such N≤6·10^43, with no rank, height or prime cap. Exact weighted shell and independent C++/Python match at 259 nodes.",
+      "attribution": "Director output-character, normalized and exact terminal derivations, native and independent replay; Team Nonexistence independent local and shell audit",
+      "source": "../threehundredfortyfirst/excess-three-output-and-floor.md",
+      "depends_on": [
+        "dyadic-full-prime-power-block-floors"
+      ],
+      "candidate_scope_and_significance": "Eliminates the entire excess-three class below a large explicit bound, not just one rank or dominance lane.",
+      "open_obligation": "Odd weird E3 above the bound, and other excesses, remain unrestricted by the exact enumeration.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank13-q-six-support-at-conditional-high-floor",
+      "status": "conditional analytic proof and reproduced complete high-floor replay",
+      "statement_and_hypotheses": "In the rank13 1365-square13 p1=101 singleton lane, IF H>10^33 then second fresh prime q is one of 5801,5807,5813,5821,5827,5843. Independently regenerated 146,065 high-floor windows and reran original complete wheel. The weaker-height extension has 176,411 windows and is running.",
+      "attribution": "Thing 2 original 441d1a6 exact endpoint and factor/wheel certificates; Team Existence analytic and scope audit; director separate prefix regeneration and full original replay",
+      "source": "../threehundredfortyfirst/thing2-six-q-intake.md",
+      "depends_on": [
+        "rank13-1365-square13-singletons-only-first-crossing"
+      ],
+      "candidate_scope_and_significance": "Support restriction at the stated height only.",
+      "open_obligation": "The independent verified H floor is only H>3·10^32; complete the expanded replay or separately prove the stronger height. None of the six q values is closed by this result.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

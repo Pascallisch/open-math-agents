@@ -1,0 +1,22 @@
+{
+  "nonempty": 113154,
+  "empty": 32426,
+  "factored": 485,
+  "divisors": 3156,
+  "exact": "127586446",
+  "raw": "261075920550",
+  "savedByFactors": "259333199089",
+  "exactHits": [],
+  "p2Cap": 5843,
+  "windows": 146065,
+  "primePairs": 1021,
+  "verifiedPrimes": 3821,
+  "secondPrimes": [
+    5801,
+    5807,
+    5813,
+    5821,
+    5827,
+    5843
+  ]
+}

@@ -1,0 +1,5 @@
+two-large shell excluded 10000000000000000000000000000000000 1000 outside rank cap 5 max core 10000000000000000000000
+two-large shell excluded 100000000000000000000000000000000000000 5000 outside rank cap 5 max core 160000000000000000000000
+two-large shell excluded 60000000000000000000000000000000000000000000 100000 outside rank cap 4 max core 600000000000000000000000
+independent native-scale replay nodes / deficient / gcd / index / terminals: [259, 0, 36, 185, 0]
+positive general terminal-inversion control at exponent 2

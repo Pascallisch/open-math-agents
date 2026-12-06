@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R341 independently closes the full excess-three weird class through \(6\cdot10^{43}\) using weighted output-character blocks and exact terminal inverses. Thing 2’s six-q restriction is independently reproduced at the stated stronger height only, and the expanded replay is active. [R341](../threehundredfortyfirst/RESUME.md)
+
 R340 joins R226 circular overlap and R337 Dot threshold rows. A Euclidean floor sum decides and constructs a hit in a prescribed unequal-width rectangle, even at a target where the complete circular criterion fails. Suitable divisor intervals still have to be forced. [R340](../threehundredfortieth/RESUME.md)
 
 R339 independently verifies signed C48 in all 3-divisible excess-six cases through \(10^{18}\), then extends the result to \(10^{19}\) using exact endpoint inversions and a separate literal shell. Combined with R332, this covers all odd weird numbers of excess six through \(10^{19}\), not numbers at other excesses. [R339](../threehundredthirtyninth/RESUME.md)

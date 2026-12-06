@@ -1,0 +1,9 @@
+Even heights mod24 by input residue mod24: {1: [0, 4, 6, 10], 5: [0, 2, 8, 10, 16, 18], 7: [0, 6, 12, 18], 11: [0, 4, 8, 12, 16, 20], 13: [0, 4, 18, 22], 17: [0, 6, 8, 14, 16, 22], 19: [0, 10, 12, 22], 23: [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22]}
+rank floor 7 last optimistic base 23
+minimum marked control (28561, 13, 4)
+general lower floor N 798823835124856903530025 digits 24
+dominant cofactor needs 7 bases; last optimistic base 23
+dominant cofactor lower floor 620940722089805963211025 digits 24
+dominant N lower floor 385567380349409643280383714748359975728681550625 digits 48
+least ordinary costs height counts {2: 6, 4: 1} last scanned needed base 149
+bad primes 47 cost scan endpoint 10001
