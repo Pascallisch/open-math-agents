@@ -1,0 +1,4 @@
+actual signed controls counts [(('largest odd endpoint', 'negative'), 9), (('largest odd endpoint', 'positive'), 11), (('strict interior', 'positive'), 1)]
+('largest odd endpoint', 'negative') (2951, 3192, 3, 5, 3, 3, -1170)
+('largest odd endpoint', 'positive') (2899, 3136, 3, 5, 3, 3, 390)
+('strict interior', 'positive') (37265, 46440, 3, 13, 3, 3, 42930)

@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R325 completes all three two-powered orders, so in the excess-six three-odd-exponent lane with remaining square core m² and m≤10^8 every marked exponent must be at least three. An arbitrary-core freeze removes the need to scan the last prime before bounding one early exponent in the remaining three-powered lane. In a separate rank-thirteen all-singleton branch, Thing 2's verified exponent-13 cutoff is now six. [Proofs and exact scope](../threehundredtwentyfifth/RESUME.md)
+
 R324 closes both smaller-powered orderings through square core m≤10^8, so every excess-six odd weird input in the three-odd-exponent lane at that core size must repeat at least two marked primes. The unique negative-side base and the complementary last-singleton endpoint also apply at arbitrary core rank for a specified signed range. [Proof and replays](../threehundredtwentyfourth/smaller-powered-endpoints.md)
 
 R323 verifies two complete ordered excess-six exclusions through odd square core m≤10^8. The all-singleton case uses an independent filtered replay of C45 and six regenerated wider intervals. The second case permits any odd exponent on the largest prime provided the two smaller odd-exponent primes are singletons. The new terminal bound itself works over a deficient core with no rank restriction. [Exact scope and arithmetic](../threehundredtwentythird/ordered-excess-six.md)

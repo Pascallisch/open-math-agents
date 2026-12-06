@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R325 ran three exact complete bounded-core searches and independently rebuilt 48 wide windows. Both teams reviewed proof or implementation as credited. There are 37,877 actual arithmetic controls for the general three-power freeze. Thing 2's genuine b=4 return matched two source arithmetic partitions, with independent review of the stricter endpoint and periodic sieves. [Artifacts](../threehundredtwentyfifth/RESUME.md)
+
 R324 implements two exact height inverses with native arithmetic and guarded GMP, then checks both full bounded-core traversals. Team Existence independently reviewed the smallest-powered branch and wrote a GMP control, and Team Nonexistence independently audited the signed endpoint and middle-powered code. A literal small sieve, 307 actual signed controls and 27 independent interval endpoint checks are recorded. [Exact scope](../threehundredtwentyfourth/RESUME.md)
 
 R323 independently reconstructed the C45 weird-only search and extended the core bound, with separate positive controls and six independently reconstructed wider intervals. It introduced and audited the ordered largest-powered inverse and ran all 226,536,088 positions of its bounded-core application. [Proof and receipts](../threehundredtwentythird/RESUME.md)
