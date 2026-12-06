@@ -1054,3 +1054,10 @@ Resumption 205 includes the modular catalogue obstruction, pure Python packed-ro
 Resumption 206 adds the Fermat block theorem, exact Pell squareclasses and unramified order checks, the 151-smooth catalogue with literal vector/coin verification, two signed valuations, and the completed Thing 2 shard receipt.
 
 [Fermat blocks](../twohundredsixth/fermat-output-blocks.md) · [235 starter and signed filters](../twohundredsixth/support235-starter-theorem.md) · [Thing 2 completion](../twohundredsixth/thing2-233-completion.md)
+
+
+### Resumption 207
+
+Resumption 207 records the exact coprime output proof, finite mask rational saturation, eight independent divisor subcores, and the conditional many-large-block inequality.
+
+[Main proof and exact computations](../twohundredseventh/two-output-coprime-even.md) · [Internal independent audit](../twohundredseventh/independent-audit.md)

@@ -394,3 +394,10 @@ The new signed-shift projection restricts the first failed deficiency throughout
 The first multiple-output extension classifies every exponent for all five known Fermat-prime outputs and establishes a 151-smooth starter restriction plus sharp signed valuations for the smaller {2,3,5} support. The rank-thirteen first-233 shard also now has a completed, byte-identical director replay. Neither settles the original question.
 
 [Fermat blocks](../twohundredsixth/fermat-output-blocks.md) · [235 starter and signed filters](../twohundredsixth/support235-starter-theorem.md) · [Thing 2 completion](../twohundredsixth/thing2-233-completion.md)
+
+
+### Resumption 207
+
+Two large odd output primes with coprime odd lengths are now ruled out at at most two even exponents. For the no-small-mixed subfamily the semiperfect subcore obstruction raises the bound to at least 32 even exponents including 30 large bases. This is an arbitrary-rank structural-plus-exact result, not absolute nonexistence.
+
+[Main proof and exact computations](../twohundredseventh/two-output-coprime-even.md) · [Internal independent audit](../twohundredseventh/independent-audit.md)
