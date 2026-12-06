@@ -20,6 +20,9 @@ The director reviewed the prior growing-gap equal-exponent inverse and redid the
 
 The director used the [explicit twin cancellation equations](../hundredeightyeighth/mixed-exponent-near-pair.md) to derive an exact rank and exponent price for the first viable exception. Both finite prefixes, cutoff, independent prime classifiers, and exact integer floor conversions were verified. The direct pilot is finite evidence from two arithmetic implementations, superseded by the larger theorem window. [Evidence](../hundredeightyninth/first-twin-exception-height.md).
 
+
+The director reworked the [earlier first exception](../hundredeightyninth/first-twin-exception-height.md) as an exact block-quotient problem. Independent original-quadratic and completed-square sieves cover every exponent class in their periods. The sole surviving rational local class was compared with all integral positive-norm representatives, and the proof scope and asymptotic bound are separate. [Primary evidence](../hundredninetieth/seven-quotient-pell-obstruction.md).
+
 ## Personally examined in the first tranche
 
 Derived the elementary output menu and quadratic valuation argument, verified their exact boundary/countercontrols, and read and replayed the received Dot support and terminal source against the pinned original rows. Dot’s own full independent pair regeneration is recorded separately from the director second run.
