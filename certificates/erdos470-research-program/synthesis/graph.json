@@ -7181,6 +7181,20 @@
       "open_obligation": "No core satisfying the exact identity is known. Other boundaries and near-comparable cases remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "polynomial-core-forbidden-output-sieve",
+      "status": "independently audited algebraic and analytic core restrictions with exact finite field certificates",
+      "statement_and_hypotheses": "On the three R258 lattices, each fixed divisor λ of a+1 confines eligible exact input primes r^a to Oλ(R/log^(4/3)R), with summable reciprocals. Parameters ≤X with both prime outputs and exact core number Oε(X/log^(3−ε)X). No rank or fixed height assumption in the core family.",
+      "attribution": "Director field certificates and Selberg proof; Team Nonexistence independently checked finite factorizations, Chebotarev, prime projection and parameter sieve",
+      "source": "../twohundredfiftyninth/polynomial-core-output-sieve.md",
+      "depends_on": [
+        "reverse-mixed-first-boundary-witness-lattices"
+      ],
+      "candidate_scope_and_significance": "Shows fixed small prime divisors of height plus one cannot collectively supply abundance when the least core prime grows; rules out a prime-pair-only or bounded-height pipeline in that regime.",
+      "open_obligation": "No uniform sieve when λ grows, no exclusion for bounded least primes or for other core polynomials, and no witness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

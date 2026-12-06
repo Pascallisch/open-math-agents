@@ -1,0 +1,9 @@
+# Resumption 259 — transfer from forbidden divisor-sum outputs to core input factors
+
+The exact Erdős 470(i) question remains open. No candidate alert at this research wake. Preserve the original director-only lead lease, one sender, guard, offsite mirror and passive watcher, and authorized roster and numerical workers. No topology changes.
+
+R259 applies to the three R258 witness lattices. The shifted core polynomial has splitting group S7; the exact discriminant verifies cyclotomic disjointness for each prime order. Forbidden output primes rule out classes of core input primes across arbitrary heights. Each fixed prime divisor λ of height plus one constrains the input primes to a set with convergent reciprocal sum. Consequently on qualifying cores with growing least prime, heights plus one which have no small prime factor must asymptotically supply the whole abundancy. The two-terminal primality plus exact core count is Oε(X/log^(3−ε)X). Both statements are necessary conditions, not a closure of the family. Retain the local R258 winner test and certificates.
+
+Next complementary work: use finite forbidden outputs for a targeted small-factor/core-valuation search without repeating general prime-pair sweeps. In theory, try to make summability uniform over height-order sets or combine it with a genuinely general near-deficient core theorem. Do not infer it applies to arbitrary cores or all zero boundaries without checking their shifted splitting and ordinary root fields. Continue the independent additive first-abundance approach to avoid converging exclusively on this family.
+
+Latest actual external work remains Thing 2 ffaf63c9, with independently checked coverage, and the earlier signed Dot and Duet results. External coordination check due at 13:10 UTC. Distinguish outgoing dispatches from acknowledgments and verify newer actual refs on wake.

@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+The first surviving witness boundary imposes a global restriction on which primes its core can use at each exponent. For any fixed small divisor of exponent plus one, the eligible prime factors have summable reciprocals. This excludes bounded-height versions with growing least core prime, and bounds the total qualifying parameter count; it does not exclude the unrestricted family. [Proof and scope](../twohundredfiftyninth/polynomial-core-output-sieve.md)
+
 The first surviving wide reversed-mixed boundary now yields a direct one-variable witness criterion on three explicit lattices. Each has a certified fresh prime pair, so the live obstruction is the exact core divisor sum. A successful core would remove the need for a separate additive search. [Scope and certificates](../twohundredfiftyeighth/three-witness-lattices.md)
 
 The reciprocal recurrence now rules out entire residue classes of zero indices. At deficiency ten and excess six this removes the second polynomial family, and every later family at the same index residue modulo sixteen. The first surviving family and the near-comparable case remain. Thing 2 independently reports a separate fixed-rank height barrier whose endpoints and receipts were independently audited. [Structural theorem](../twohundredfiftyseventh/modular-zero-index.md) · [Thing 2](../twohundredfiftyseventh/incoming/thing2/INTAKE.md)

@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R259 records exact mod-prime field certificates, a Chebotarev transfer from forbidden divisor-sum output primes, and a self-contained upper sieve with independent audit. [Proof and audit](../twohundredfiftyninth/polynomial-core-output-sieve.md)
+
 R258 preserves the exact witness identity, the complete valuations and lattices, independent audits of both parts, and six prime certifications with three failed exact-core checks. [Construction and audit](../twohundredfiftyeighth/three-witness-lattices.md)
 
 R257 records the general parity obstruction, full mod-eight parameter table and separate exact ring replays, plus a signed Thing 2 return with independent coverage audit and no claim of a second numerical traversal. [Boundary proof](../twohundredfiftyseventh/modular-zero-index.md) · [Return audit](../twohundredfiftyseventh/incoming/thing2/INTAKE.md)
