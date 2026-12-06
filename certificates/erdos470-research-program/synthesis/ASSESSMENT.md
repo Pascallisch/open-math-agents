@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R330 independently replays genuine Dot referee work and extends the exact low-target reduction from full prime marks to partial prime-power cuts. This can lower the additive core even when a marked underlying prime is too small for full removal. The actual-target hit is still open. [R330](../threehundredthirtieth/RESUME.md)
+
 R329 closes the second early saturation crossing in the already narrowed rank-13/1365/five-singleton family. Only the 13-square, first crossing at 101 is possible there. The rank-free terminal prime-mask theorem gives exact local product-phase counts at each prime factor of the fixed core not dividing the difference. [R329](../threehundredtwentyninth/RESUME.md)
 
 R327 closes every 13 exponent except two in the scoped rank-13/1365 all-singleton deficiency-six family, and excludes late saturation at that square exponent. Duet’s exact residue floor extends to both mod-eight cases at unrestricted odd heights, whenever precisely three primes are marked and 3 is absent. The first-abundance team supplied a real two-anchor countercontrol and the director generalized its low-target criterion to arbitrary height and rank. [R327 synthesis](../threehundredtwentyseventh/RESUME.md)

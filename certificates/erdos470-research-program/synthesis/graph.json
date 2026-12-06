@@ -8916,6 +8916,34 @@
       "open_obligation": "A local-density restriction; not a proof of empty global lattice.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-second-coin-cutoff",
+      "status": "actual independently attributed referee result and director full target replay",
+      "statement_and_hypotheses": "For any odd N and 0<T<N, a prime p with T below p times the least prime of N/p is a solitary low coin. All eligible primes can be stripped at full exponent simultaneously if each is kept as an optional coin.",
+      "attribution": "Dot 4fd2e218 verified R327 and derived cutoff, director exact 250500-control replay",
+      "source": "../threehundredtwentyninth/incoming/dot/INTAKE.md",
+      "depends_on": [
+        "actual-low-target-arbitrary-prime-anchors"
+      ],
+      "candidate_scope_and_significance": "Strictly expands the uniform 3p low-target reduction without allowing a spurious cardinality-two bound.",
+      "open_obligation": "Does not force attainment at a true excess.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "low-target-partial-prime-power-cuts",
+      "status": "rank-free exact divisor-set lemma and finite controls",
+      "statement_and_hypotheses": "For 0<T<N, choose one j for each marked p with T<p^j minprime(N/p^j). Truncate its core exponent to j−1 and allow literal p^j once. All target subset sums are unchanged. If the least base is 3, at most two regular marked coins and possibly the full 3-block appear.",
+      "attribution": "Director simultaneous partial-height extension of Dot threshold, exact replay and 35564 sharper compression controls",
+      "source": "../threehundredthirtieth/partial-prime-power-coins.md",
+      "depends_on": [
+        "dot-second-coin-cutoff"
+      ],
+      "candidate_scope_and_significance": "Removes large heights even when their underlying primes are too small for a full prime cut.",
+      "open_obligation": "No universal hit after the compression is shown.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
