@@ -1,0 +1,5 @@
+# Independent Team Nonexistence review
+
+The audit independently confirmed the exact twisted divisibility, the square-kernel Legendre condition and that the sign on an exact-order class is constant. On the subgroup of residues 1 modulo d, the character on the right is trivial for odd d, equals χ(−4) at 2-adic order one, and χ(8) at order two. This gives exactly the three conductor tests. For higher 2-adic order one can vary the top stride while fixing the quadratic character, so the half-density is unavoidable. Fixed-parameter sieve exponents follow, not an estimate uniform in e or one joint count over all complementary kernels.
+
+For multiple odd blocks the complementary squarefree kernels are distinct and odd, and the square and twice-square exceptional kernels have opposite parity. At most one block can be exceptional. For odd exact excess the input and complementary core are squares, the character is χ(−2E) with conductor 2-part 8, and every available nontrivial odd order costs one-half dimension. These extensions were independently checked; the original integer existence problem remains open.
