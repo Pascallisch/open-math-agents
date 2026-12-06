@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R340 proves the exact interval membership and classical three-gap multiplicities, independently checks their endpoints and records 254,000 target decisions and 4,130 bands. [R340 artifacts](../threehundredfortieth/RESUME.md)
+
 R339 audits the native last-power solve and unitary gcd condition, runs 3,660,850 and 11,318,273 exact prefixes and proves the separate outside-table shell empty in both windows. The signed C48 script and receipts are preserved. [R339 artifacts](../threehundredthirtyninth/RESUME.md)
 
 R338 independently proves the dominant E4 polynomial characterization and replays the 183-base threshold and 182 weighted ordinary block minima with separate code. The split companion includes the finite height-three factor identities. [R338 artifacts](../threehundredthirtyeighth/RESUME.md)

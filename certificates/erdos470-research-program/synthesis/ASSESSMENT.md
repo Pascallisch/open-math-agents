@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R340 joins R226 circular overlap and R337 Dot threshold rows. A Euclidean floor sum decides and constructs a hit in a prescribed unequal-width rectangle, even at a target where the complete circular criterion fails. Suitable divisor intervals still have to be forced. [R340](../threehundredfortieth/RESUME.md)
+
 R339 independently verifies signed C48 in all 3-divisible excess-six cases through \(10^{18}\), then extends the result to \(10^{19}\) using exact endpoint inversions and a separate literal shell. Combined with R332, this covers all odd weird numbers of excess six through \(10^{19}\), not numbers at other excesses. [R339](../threehundredthirtyninth/RESUME.md)
 
 R338 identifies the exact E4 cyclotomic equation for a dominant square prime block, with an independent rank and weighted lower-size proof. It also rules out the split-diagonal case for odd repeated dominant powers at excesses 2, 4 and 6. [R338](../threehundredthirtyeighth/RESUME.md)

@@ -9204,6 +9204,22 @@
       "open_obligation": "The 3-divisible region above 10^19 and other excesses are not covered.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exact-two-selected-row-euclidean-target-and-gaps",
+      "status": "independent First Abundance audit plus literal exact comparisons",
+      "statement_and_hypotheses": "For a chosen rectangle [0,L]+b[0,B]+c[0,G], coprime b,c, a target has a unique bounded admissible j window. Euclidean floor sums count residual hits in the circular interval and recover a witness without scanning coefficients. The classical three-gap histogram follows from two signed extremal modular residues; controls include 254,000 literal targets and 4,130 guaranteed bands.",
+      "attribution": "Director exact local theorem, explicit gap proof and replay; First Abundance independent audit and 200,041 rotation cases; Dot threshold-row antecedent",
+      "source": "../threehundredfortieth/two-row-euclidean-reach.md",
+      "depends_on": [
+        "dot-arbitrary-threshold-multiple-coin-rows",
+        "first-abundance-circular-gap-rows",
+        "threshold-two-full-rows-unique-crt-inverse"
+      ],
+      "candidate_scope_and_significance": "Improves target-specific overlap on unequal widths and finds actual hits without requiring all residues to be filled.",
+      "open_obligation": "The general choice of attainable row intervals and auxiliary coins at first abundance remains unresolved.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

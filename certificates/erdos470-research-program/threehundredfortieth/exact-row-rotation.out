@@ -1,0 +1,6 @@
+37128 exact floor-sum comparisons
+14750 literal cyclic gap histograms
+254000 literal rectangular target decisions
+4130 literal guaranteed complete bands
+actual N=15015 target 2226 coefficients (4,4,4) on disjoint rows; whole-circle test fails
+128-bit rotation control with known exact gap lengths
