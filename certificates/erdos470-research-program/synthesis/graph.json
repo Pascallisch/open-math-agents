@@ -7992,6 +7992,34 @@
       "open_obligation": "Constants depend on the fixed excess, kernel and successor divisors; cannot multiply conditional counts or exclude all actual candidates.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet42-independent-all-odd-heights-e4-e8",
+      "status": "GitHub-verified collaborator return, independent height-unrestricted algebra and complete C++ replay",
+      "statement_and_hypotheses": "At exact E=4,8 the forced sole odd block N=p^a m² cannot have m≤10^7 at any height. Derived R P_{a−1}(p)=d+E with R=2m²−dp, hence for a≥5 the only base is floor(2m²/d); exact inverse decides all heights.",
+      "attribution": "Claude Duet signed 84e52c8a bounded-height checkpoint and structure; director unrestricted-height inversion and independent 4919918 deficient-square traversal; Team Nonexistence checked",
+      "source": "../twohundredninetysixth/duet-all-heights.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Completely closes a preexisting bounded-cofactor window at all heights and exposes an exact inverse that needs only two prime candidates per core.",
+      "open_obligation": "m>10^7 and other excesses not excluded; no odd weird witness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "adaptive-dyadic-marked-prefix-interior-strip",
+      "status": "attributable external referee theorem and independently audited interior extension",
+      "statement_and_hypotheses": "The adaptive minimum of the two exact dyadic valuations of a marked saturation difference admits exact opposed prefix orders in the anchored halves. On any free interval, every maximizer outside the strip |y−x|<max free increment is a prefix or eligible singleton under one of the two orders.",
+      "attribution": "Dot c0d0e9cb confirmed R283 and proved the anchored rules; director interior extension and exact replays; Team Nonexistence independent boundary audit",
+      "source": "../twohundredninetysixth/dot-adaptive-strip.md",
+      "depends_on": [
+        "dot-anisotropic-marked-block-gap"
+      ],
+      "candidate_scope_and_significance": "Limits the difficult portion of the full adaptive subset optimization to a well-defined integer boundary strip.",
+      "open_obligation": "The strip itself has no complete compression here; a necessary bound is not a semiperfection certificate.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

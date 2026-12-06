@@ -1,0 +1,3 @@
+odd m <= 20000 with m^2 deficient: 9844 (21s)
+E=36 N=2205 = 5^1 * 21^2  weird=n/a
+solutions: 1

@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R296 independently strengthens Duet’s E=4,8 search to every height with the same square-cofactor window, and uses Dot’s new adaptive valuation rule to isolate the only strip where sorted marked-prefix optimization can fail. Neither is a general exclusion. [Exact height replay](../twohundredninetysixth/duet-all-heights.md) · [Adaptive strip](../twohundredninetysixth/dot-adaptive-strip.md)
+
 R295 extends the actual output-prime sieve to arbitrary fixed positive excess and fixed complementary squarefree kernel. A primitive character conductor decides the cost of each order, and at most one odd-height block in an even-excess candidate can be exceptional for the order-2/4 pair. Conditional thinning still does not give a joint count or a proof. [Proof and audit](../twohundredninetyfifth/twisted-output-sieve.md)
 
 R293 closes the full dyadic decision for a frozen actual deficient square cofactor by a quadratic resultant. R294 uses the exact integer output to obtain a stronger, global order sieve for the sole odd-height base. The square-cofactor, 3-mod-4 height case has at most \(O(X/\log^{3/2}X)\) eligible primes through X, with unbounded cofactor rank. A sparse candidate pool is not a nonexistence proof. [Global sieve](../twohundredninetyfourth/cyclotomic-output-sieve.md) · [Local decision](../twohundredninetythird/frozen-cofactor-discriminant.md)
