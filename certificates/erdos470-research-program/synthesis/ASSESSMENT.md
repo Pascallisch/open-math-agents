@@ -359,3 +359,10 @@ The sole-output-3 class now requires ≥9 distinct input primes above 5000 (≥1
 Sole-output-3 excess six is closed at arbitrary rank and height. The quartic positivity and forced input prime 31 make forbidden prime 41 unavoidable when 5 is absent. This removes the previous low-excess exception to the large prime and size constraints in this output family. The five-free part now requires at least fourteen exterior factors and nineteen total. [Argument](../twohundredfirst/excess-six-closed-by-41.md)
 
 First-failure size refinement after closing E6: sole output 3 requires N>1.28e98. Without 5 it requires N>7.65e259. These are only for this output support.
+
+
+### Resumption 202
+
+Combining the signed deficiency-six classification with late-fold obstruction now forces at least 23 input primes and size above \(5.8\cdot10^{335}\) at sole odd output 3. At sole odd output above 313, Duet’s repunit coupling with the corrected published bounds and distinct-prime product needs at least 952 even input exponents. Neither theorem excludes arbitrary output sets. The strategic bottleneck is an unrestricted excess-representation argument, or a coupling that reduces the number of odd output factors without assuming a fixed palette.
+
+[Signed-six and late folds](../twohundredsecond/deficiency-six-and-late-fold.md) · [Duet output coupling](../twohundredsecond/duet-repunit-corrected.md)

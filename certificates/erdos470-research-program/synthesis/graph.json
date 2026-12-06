@@ -5552,6 +5552,52 @@
       "open_obligation": "Unbounded rank, deficiency six at 5-containing failed prefixes, and other output supports are open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-three-signed-deficiency-six",
+      "status": "independently reconstructed all-height classification",
+      "statement_and_hypotheses": "If K is odd squarefree, 3 divides K, σ(K) is supported on {2,3}, and 2K−σ(K)=6, then K=15 or 1155.",
+      "attribution": "Director exact classification and rational replay; independent Literature replay and Nonexistence short series; complementary Existence tail control",
+      "source": "../twohundredsecond/deficiency-six-and-late-fold.md",
+      "depends_on": [
+        "sole-three-five-free-dense-suffix"
+      ],
+      "candidate_scope_and_significance": "Closes the five-present signed-six escape without a rank or size restriction.",
+      "open_obligation": "Does not exclude other positive deficiencies.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-three-late-failure-rank-23",
+      "status": "internally checked combination and exact size certificate",
+      "statement_and_hypotheses": "Any odd weird N whose sole odd divisor-sum output is 3 has at least 23 distinct input primes and N>5.8·10^335. With 5 the bound is N>10^391 and at least 18 primes above 5000; without 5 at least 24 total and 14 above 5000.",
+      "attribution": "Director exact synthesis with previously audited scans and contributor classification checks",
+      "source": "../twohundredsecond/deficiency-six-and-late-fold.md",
+      "depends_on": [
+        "sole-three-signed-deficiency-six",
+        "sole-three-uniform-late-failure-size",
+        "sole-three-full-starter-profiles"
+      ],
+      "candidate_scope_and_significance": "Forces a dense tail of at least 11 or 7 primes at late first failure.",
+      "open_obligation": "Unbounded-length tails, other output supports, and the general direct overlap remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-large-output-952-even-exponents",
+      "status": "published-source consequence with two exact arithmetic comparisons; further independent referee review pending",
+      "statement_and_hypotheses": "If odd N is abundant and σ(N) has only one odd prime divisor ℓ>313, at least 952 exact input prime exponents are positive even. At most one even block has base ≤100000.",
+      "attribution": "Duet signed checkpoint 30 coupling; Literature and Team Nonexistence source/scope correction; director stronger source and distinct-prime envelope",
+      "source": "../twohundredsecond/duet-repunit-corrected.md",
+      "depends_on": [
+        "sole-odd-output-structural-restrictions",
+        "sole-output-three-even",
+        "sole-output-long-even-successor"
+      ],
+      "candidate_scope_and_significance": "Amplifies the previous rank lower bound at unrestricted height without assuming weirdness.",
+      "open_obligation": "No contradiction at unbounded input rank; supports of more than one odd prime are not addressed.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

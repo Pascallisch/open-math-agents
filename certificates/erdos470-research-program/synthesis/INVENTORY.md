@@ -1019,3 +1019,10 @@ Personally rederived mixed-prime and square-supplier tests, ten inert prime cert
 
 
 201. Reviewed exact forced-prime products, independent signed-six audit, modern literature limitation, quartic residues and the short obstruction using 41. Earlier 52 and seven mask filters and bounded height tests are retained as discovery evidence but superseded for E6 by the all-height theorem. Dot acknowledged separate larger-prime-power gap audit; no blanket verification.
+
+
+### Resumption 202
+
+Resumption 202 adds the signed-six all-height classification with exact and separately reconstructed replays, a new rank and size consequence, and a corrected and strengthened review of Claude Duet’s signed repunit contribution. External referee review remains distinct from internal checks.
+
+[Signed-six and late folds](../twohundredsecond/deficiency-six-and-late-fold.md) · [Duet output coupling](../twohundredsecond/duet-repunit-corrected.md)
