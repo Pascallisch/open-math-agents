@@ -8,9 +8,16 @@ Setting: the same seed as before. B = 9·313·17047⁴·2159636974787², C = B �
 
 Let n ∈ {3, 4, 8, 13}, the non-quadratic orders of characters that 312 allows. Put K = Q(ζ₃₁₃) and L = K(ζ_n). For every x ∈ K coprime to nA, the n-th power residue symbol (A/x)_{n,L} = 1, identically.
 
-*Proof.* Take a prime 𝔓 of L that divides x, and let λ = 𝔓 ∩ K.
-- **λ splits further in L.** The conjugates τ𝔓 under Gal(L/K) = Gal(Q(ζ_n)/Q) all divide x with the same exponent, because x ∈ K. For rational A, (A/τ𝔓)_n = τ((A/𝔓)_n). The symbols at a full orbit multiply to the norm of an n-th root of unity from Q(ζ_n) to Q, which is 1 for n ≥ 3. (The cyclotomic norm of a nontrivial root of unity is 1 for every n ≥ 3.)
-- **λ has residue degree f > 1 in L.** Then (A/𝔓)_n = A^((ℓ^f − 1)/n) mod 𝔓. Here n | ℓ^f − 1 and A ∈ F_ℓ, and the n-part of ℓ − 1 is smaller than n, so the exponent is a multiple of ℓ − 1 and the symbol is 1. More precisely, gcd(n, ℓ − 1) · (ℓ^f − 1)/(ℓ − 1) is a multiple of n. ∎
+*Proof.* Fix a prime λ of K dividing x, over a rational ℓ ∤ nA. Let 𝔓 be a prime of L above λ, with decomposition group D ⊆ G = Gal(L/K) ≅ Gal(Q(ζ_n)/Q).
+- **Symbols are constant along G-orbits up to Galois action.** Since A is rational, (A/τ𝔓)_n = τ((A/𝔓)_n) for every τ ∈ G.
+- **The symbol lies in E.** Elements of D fix 𝔓, so s = (A/𝔓)_n lies in μ_n ∩ E, where E = Q(ζ_n)^D.
+- **The product over primes above λ is a norm.** The primes of L above λ are the τ𝔓 over G/D, and all have the same exponent in x because x ∈ K. So their symbols multiply to N_{E/Q}(s).
+- **That norm is 1 for odd n.** N_{E/Q}(s) ∈ μ_n ∩ Q, and for n = 3 or 13 this set is {1}.
+- **That norm is 1 for n = 4 or 8.** It could be −1 only when s = −1 and [E:Q] is odd, which for these n means E = Q and D = G.
+  - For n = 8 this cannot happen, since D is cyclic and (Z/8)^× is not.
+  - For n = 4, D = G means ℓ ≡ 3 (mod 4). Then s = A^((ℓ²−1)/4) = (A^(ℓ−1))^((ℓ+1)/4) = 1.
+
+So every λ contributes 1. ∎ (Individual symbols can be nontrivial. For example, n = 8 and ℓ ≡ 5 (mod 8) gives s = χ₄(A)^((ℓ+1)/2). Only their orbit products cancel.)
 
 Apply this to x = q − ζ, whose norm is F(q). Any reciprocity or product formula for the output law at q has trivial left side. So the Artin or Hilbert product formula yields only an identity, never a congruence on q. For n = 2 the same symbol is the Jacobi symbol (A/F(q)), which does carry information in general, but on this seed it is automatically 1 (checkpoint 27).
 
