@@ -7516,6 +7516,35 @@
       "open_obligation": "Does not give a useful modulus for every candidate or prove a global terminal equation.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "scaled-normalized-terminal-lifting",
+      "status": "internally independently audited exact local theorem and controls",
+      "statement_and_hypotheses": "For normalized F=tR−sW−a, a scaled affine slab gives complete unit-local tests when vℓ(s)>=min vℓ(e_i)+u. A mod-8 but not mod-16 example distinguishes singularity from a lift.",
+      "attribution": "Director general slab and local analysis, Team Nonexistence independent audit",
+      "source": "../twohundredseventyfourth/scaled-terminal-lifting.md",
+      "depends_on": [
+        "normalized-terminal-parity-gate-refinement",
+        "odd-prime-terminal-exact-spectrum"
+      ],
+      "candidate_scope_and_significance": "Separates finite modular obstructions from locally soluble terminal patterns at arbitrary rank.",
+      "open_obligation": "No global integration; resonant singular cells may need separate arguments.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "singleton-terminal-local-solubility",
+      "status": "internally independently audited exact local theorem and controls",
+      "statement_and_hypotheses": "A singleton plus a second odd exponent has solutions modulo every finite modulus coprime to ta. A singleton plus exponent j works for odd ℓ>2j+1 away from ta. For a sole singleton and even other heights, t,a,s odd, exact dyadic criterion v2(t+a)>min(v2(t−s),min v2(other exponents)).",
+      "attribution": "Director linear singleton consequences and dyadic decision, Team Nonexistence audit",
+      "source": "../twohundredseventyfourth/scaled-terminal-lifting.md",
+      "depends_on": [
+        "scaled-normalized-terminal-lifting"
+      ],
+      "candidate_scope_and_significance": "Rules out relying on these local obstructions alone for broad mixed-height families.",
+      "open_obligation": "Neither tight prime ranges nor the global exact equation are satisfied by local prime approximations.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

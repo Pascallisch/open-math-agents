@@ -1,0 +1,3 @@
+1,000 scaled Taylor checks; 12 local-case controls; singular mod 8 passes and mod 16 fails.
+Singleton/odd finite-modulus identity and large-odd-prime root-count controls passed.
+3072 dyadic singleton cells: finite unit solvability matches the exact lifting condition.

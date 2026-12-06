@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R274 checked the scaled Taylor coefficients, exact high-coefficient power images, degree-root count and singleton dyadic decision, with independent audits and finite controls. [Evidence](../twohundredseventyfourth/scaled-terminal-lifting.md)
+
 R273 personally derived and checked the exact residue-preimage / valuation table, closed group-product minimum and abundance bound, with independent Team Nonexistence audit and exact controls. [Evidence](../twohundredseventythird/odd-prime-valuation-spectrum.md)
 
 R272 checked both Thing 2 body-signed research returns, all 489 height scopes, all-height primary/alternate windows and their exact endpoints, and the base and refined parity gates. [Proofs and checked scope](../twohundredseventysecond/RESUME.md)

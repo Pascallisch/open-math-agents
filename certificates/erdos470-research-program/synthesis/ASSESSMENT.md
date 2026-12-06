@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R274 gives exact finite-to-all-precision lifting conditions in the normalized equation and proves the absence of modular obstructions away from ta for singleton-plus-odd terminal patterns. Singular dyadic cases and global size are kept distinct. [Proof and audit](../twohundredseventyfourth/scaled-terminal-lifting.md)
+
 R273 completely classifies attainable odd-prime output valuations at a fixed terminal product residue, including the first-valuation gap and a conditional exponential rank cost. Pure local constraints do not prove the global equation. [Proof and audit](../twohundredseventythird/odd-prime-valuation-spectrum.md)
 
 R272 verifies the coverage and arithmetic of Thing 2’s rank-specific H>10^30 and cap 223 returns, without repeating the terminal traversals. Added a general modulo-4/8 refinement of the normalized terminal-product gate. [Intake](../twohundredseventysecond/incoming/thing2/INTAKE.md) · [Gate proof](../twohundredseventysecond/parity-terminal-gate.md)
