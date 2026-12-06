@@ -7313,6 +7313,49 @@
       "open_obligation": "Fixed odd E only, no exclusion for prime or larger composite successors, no uniformity in growing menu size.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "general-fixed-core-mersenne-tail",
+      "status": "internally independently audited exact finite classification with arithmetic controls",
+      "statement_and_hypotheses": "For any fixed odd H and fixed positive E, arbitrary fresh squarefree Mersenne tails satisfying the exact E equation have a finite exact menu, except H perfect and E=2H where all fresh singleton tails are semiperfect. Nonresonant Mersenne cap S(S+E/2) depends only on the actual odd part S.",
+      "attribution": "Director classical residue generalization and Zsigmondy classification; independent Team Nonexistence audit; earlier binary shift technique credited",
+      "source": "../twohundredsixtyfifth/general-mersenne-tail.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Closes an unbounded tail-rank exact equation for fixed H,E.",
+      "open_obligation": "Moving cores and non-Mersenne tails remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-odd-output-part-effective-rank",
+      "status": "internally independently audited arbitrary-rank effective enumeration with exact small controls",
+      "statement_and_hypotheses": "For fixed positive E and fixed odd part S of σ(N), all odd weird N can be effectively enumerated with no prior rank or height cap. In resonance E=2S, composite divisors of J in N=S(2^J−1) bound omega(J) via primitive outputs; off resonance binary inputs have a finite menu.",
+      "attribution": "Director effective mixed rank and height theorem; Team Nonexistence independent audit and exact controls",
+      "source": "../twohundredsixtyfifth/fixed-odd-output-part.md",
+      "depends_on": [
+        "finite-output-input-label-cap",
+        "general-fixed-core-mersenne-tail"
+      ],
+      "candidate_scope_and_significance": "Reduces the unresolved fixed-excess problem to genuinely unbounded odd output parts, and handles the arbitrary-length binary remainder.",
+      "open_obligation": "Does not bound the actual odd part S by E, or only with a fixed output support.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-rank13-core-height-3e29",
+      "status": "body-signed computation with independently checked finite coverage and receipts",
+      "statement_and_hypotheses": "Exact rank-thirteen odd weird multiples of 1365 have prescribed deficiency-six rank-nine cores H>3×10^29 according to the complete height traversal and hence N>4.85×10^147. Cap 227 unchanged.",
+      "attribution": "Thing 2 d70321f3; director independently regenerated 212 patterns and 360 endpoints and reconciled receipts, not a second traversal",
+      "source": "../twohundredsixtyfifth/incoming/thing2/INTAKE.md",
+      "depends_on": [
+        "thing2-rank13-core-height-1e29"
+      ],
+      "candidate_scope_and_significance": "Raises height in one stated rank family and independently validates the special mixed cell algebra.",
+      "open_obligation": "Other ranks and larger cores remain; no all-height alternate claim.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

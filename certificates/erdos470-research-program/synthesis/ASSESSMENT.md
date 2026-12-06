@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+Fixing the exact excess and the actual odd part of the divisor sum now gives an effective finite enumeration without a stipulated prime-count cutoff. The distinction from fixing only the output support is essential. Thing 2’s separate rank-thirteen improvement has an independent coverage audit. [Rank theorem](../twohundredsixtyfifth/fixed-odd-output-part.md) · [Thing 2](../twohundredsixtyfifth/incoming/thing2/INTAKE.md)
+
 For fixed odd excess, simultaneous exact orders show that small composite exponent successors contribute negligibly to abundance over sufficiently large primes. This applies at arbitrary rank, but leaves prime and larger composite successors unresolved. [Sieve and quantitative scope](../twohundredsixtyfourth/composite-successor-sieve.md)
 
 The additive interval machinery can now lift powers of primes already present in the seed, without duplicating divisors. Companion rows retain the lower endpoint and can bridge a one-height addition that does not fit a second full valuation strip. This does not remove low excess below the lower endpoint. [Proof and literal certificates](../twohundredsixtythird/overlapping-height-fold.md)

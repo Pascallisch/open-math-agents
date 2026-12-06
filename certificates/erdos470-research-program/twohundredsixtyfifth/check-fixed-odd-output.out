@@ -1,0 +1,8 @@
+S,E 1 2 rank cap 2 visited 2 exact hits outside perfect subtrees []
+S,E 3 6 rank cap 4 visited 8 exact hits outside perfect subtrees []
+S,E 5 10 rank cap 4 visited 6 exact hits outside perfect subtrees []
+S,E 7 14 rank cap 4 visited 4 exact hits outside perfect subtrees []
+S,E 15 30 rank cap 6 visited 26 exact hits outside perfect subtrees [945]
+S,E 27 18 rank cap 7 visited 43 exact hits outside perfect subtrees []
+S,E 279 6 rank cap 8 visited 82 exact hits outside perfect subtrees [8925]
+S,E 273 546 rank cap 9 visited 109 exact hits outside perfect subtrees [4095, 279279]

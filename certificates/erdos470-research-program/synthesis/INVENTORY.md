@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R265 audited the arbitrary fixed-excess Mersenne tail, the fixed odd output-part rank and height proof, and Thing 2’s stage-two height coverage. [Classification](../twohundredsixtyfifth/general-mersenne-tail.md) · [Audit](../twohundredsixtyfifth/incoming/thing2/INTAKE.md)
+
 R264 independently audited a uniform simultaneous-order sieve, a composite-successor union count and its fixed-core height transfer via shrinking windows. Dot’s fixed-menu theorem and the earlier fixed odd-excess restart were used with distinct provenance. [Proof and checks](../twohundredsixtyfourth/composite-successor-sieve.md)
 
 R263 checked both overlapping-height interval mechanisms, greedy and telescoping rules, and the at-most-one initial overlap obstruction from R262. The four integer controls include a literal excess representation. [Proof and audit](../twohundredsixtythird/overlapping-height-fold.md)

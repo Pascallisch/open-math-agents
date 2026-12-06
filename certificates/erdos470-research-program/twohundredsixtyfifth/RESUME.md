@@ -1,0 +1,9 @@
+# Resumption 265 — rank bound with a fixed odd divisor-sum part
+
+The exact problem remains open. Maintain the original lead and seven-minute sender, guard, offsite mirror and passive watcher, existing search jobs and current roster. No candidate alert this wake.
+
+R265 gives an effective decision procedure for a fixed odd core, fixed positive excess and an unrestricted singleton Mersenne tail, apart from the explicit semiperfect perfect-core resonance. Its nonresonant cutoff depends only on the odd part S and E/2, not on the core. The corollary goes further: with actual odd part S of sigma(N) and the exact excess fixed, all odd weird possibilities are effectively enumerable, with no prior rank or exponent cap. For E=2S, the number of primitive divisors attached to composite divisors of J in N=S(2^J−1) bounds omega(J), hence the number of binary singleton inputs. For the remaining cases use the finite Mersenne menu and the Ω(S) bound on nonbinary blocks. Keep separate the unresolved situation of only fixing the set of output primes, with their valuations unbounded. Team Nonexistence independently audited both proofs.
+
+New actual Thing 2 return d70321f3 reports the rank-thirteen 1365-family core above 3×10^29. Director independently regenerated 212 patterns and 360 windows, checked all receipts, the new convexity/cutoff algebra and exact size implication; not a second full arithmetic traversal. No published cap change and no new candidate. Give precise credit and continue general work, avoiding another fixed-rank height sweep unless it resolves a distinct strategic obstacle.
+
+Next prove an upper bound on the actual odd part of sigma for a fixed exact excess in a significant family, or show why no such route can hold by constructing relevant exact arithmetic controls. Also keep the small-excess additive problem independent. Verify new external replies before reassigning active scopes.

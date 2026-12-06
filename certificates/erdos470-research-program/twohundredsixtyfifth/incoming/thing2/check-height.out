@@ -1,0 +1,2 @@
+Independent ordered pool reconstruction: 212 patterns and all 360 exact window receipts; size implication checked.
+{'nodes': 18821970, 'pairPositions': 20532609888, 'pairIntegral': 0, 'productPrefixes': 3418483, 'productTests': 2771806, 'mixedProductPrefixes': 0, 'mixedProductTests': 0, 'forwardProductPrefixes': 639439, 'forwardProductTests': 1305235, 'forwardProductIntegral': 0, 'reversedPositions': 1019988926, 'reversedIntegral': 0}
