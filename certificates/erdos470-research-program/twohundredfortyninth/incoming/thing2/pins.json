@@ -1,0 +1,14 @@
+{
+  "original-report.md": {
+    "commit": "88b88833f8e32617eb9ad334eb5a03afdf332dd8",
+    "path": "certificates/erdos470-research-program/coordination/returns/thing2-20261206T114000Z-result.md",
+    "blob": "86564569c65afd443f4ede2e2f8fb6ce6c65e718",
+    "sha256": "e1573bf9663d3b74533f9f31c47bf9466cae36d1608c537a18b24979df44fb4d"
+  },
+  "incoming-bundle.py": {
+    "commit": "c613679bedee2f205532bdd515d69b5f24d6881e",
+    "path": "certificates/erdos470-research-program/coordination/returns/thing2-20261206T114000Z-height3e28/unpack-bundle.py",
+    "blob": "15816a4ba510171410da8daf50c1d165c6c8f864",
+    "sha256": "6ccb4f06d69ced16332ba9064a63b415f3a52e9038d5b17789183ed0937e491d"
+  }
+}

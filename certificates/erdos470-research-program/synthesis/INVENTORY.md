@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R249 independently checked the envelope, count reconciliation and exact size implication for Thing 2’s 280-window rank-13 1365 height continuation. Full numeral traversal not rerun; cap 227 remains. [Attribution and receipts](../twohundredfortyninth/incoming/thing2/INTAKE.md)
+
 R248 converted the local weighted omission count to a delayed differential inequality and proved a positive-operator comparison for its cumulative relaxation. A weighted high-neighbor split forced strictly positive slack for actual supports. Team Nonexistence audited both steps; a rational series and right-endpoint lower sum certify the spread floor. [Proof](../twohundredfortyeighth/coprime-profile-envelope.md) · [Audit](../twohundredfortyeighth/profile-audit.md)
 
 R247 reversed the weighted supplier argument, using bounded multiplicity of early neighbors to turn BV edge mass into a mandatory omission budget for the odd-height support. The proof, fixed class union, constants and arbitrary-height mass alternative were checked by Team Nonexistence; the numerical floor has a rational-series check. [Proof](../twohundredfortyseventh/coprime-spread-lower.md) · [Audit](../twohundredfortyseventh/spread-audit.md)
