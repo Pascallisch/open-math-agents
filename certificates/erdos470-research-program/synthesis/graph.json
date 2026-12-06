@@ -7788,6 +7788,36 @@
       "open_obligation": "Arbitrary fixed modulus is not a height-dependent modulus; actual excess grows and is represented. Need an integer equation, quantitative prime constraints or additive information.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "unsupported-output-exact-power-gate",
+      "status": "internally independently audited exact theorem and controls",
+      "statement_and_hypotheses": "If tR−sσ(R)=c, R=r∏q_i^b_i with one singleton r and positive even heights b_i, p with gcd(p−1,b_i+1)=1 for every i supplies w=max(0,v_p(σ(R))−Σv_p(b_i+1)) in r+1. If p∤tc then −c/t is a gcd(b_i)-th power modulo p^w. At c=1 and heights 3^j−1, odd primes p≡2 mod3 inert for −t are forbidden in σ(R).",
+      "attribution": "Director exact power and valuation transfer from Thing 2 paired output idea; Team Nonexistence independently checked theorem and prime-power caveats",
+      "source": "../twohundredeightyfifth/unsupported-output-power.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Turns an arbitrary rank order condition into an exact output support gate, including primes outside any precomputed modulus list.",
+      "open_obligation": "Singleton and order conditions are conditional, and eligible outputs may pass every gate.",
+      "combine_with": [
+        "normalized-terminal-parity-gate-refinement",
+        "first-crossing-complete-finite-local-pairs",
+        "thing2-rank13-core-height-1e31"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-rank13-core-height-1e31",
+      "status": "body-signed computation; independently reconstructed exact windows, source filter proof and receipts, no second traversal",
+      "statement_and_hypotheses": "At fixed rank thirteen and 1365|N, the scoped core height report H>10^31 implies N>1.99×10^155 for a hypothetical odd weird N. The independent replay reproduced 284 patterns and 552 receipts under the previously validated cap 223.",
+      "attribution": "Thing 2 body-signed report 09087855 and full archived run; director independent pattern/endpoint/receipt recheck, director and Team Nonexistence static pruning audit",
+      "source": "../twohundredeightyfifth/incoming/thing2/filter-audit.md",
+      "depends_on": [
+        "thing2-rank13-core-height-3e30"
+      ],
+      "candidate_scope_and_significance": "Tightens the verified computational checkpoint under the same cap. A general exact terminal output gate builds on the concrete paired filter.",
+      "open_obligation": "Separate cap-211 claim awaits independent all-height coverage audit; the archived run has not been repeated.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R285 reviewed the two Thing 2 originals and all thirteen inert archives, independently reconstructed 284 height patterns and 552 receipts and proved the final pruning rules safe. Team Nonexistence independently checked the new exact order-to-valuation theorem and the selected-window filters. No second traversal; the cap-211 all-height proof is still in intake. [Review](../twohundredeightyfifth/RESUME.md)
+
 R284 personally checked the full local classification, bounded seed count, independently reconstructed tuning, block-state closure and proper-divisor fold. R277 referee report and exact dyadic precision are credited to Dot; seed audit and replay to First Abundance. [Proof, raw return and checks](../twohundredeightyfourth/RESUME.md)
 
 R283 verified fresh Duet and Dot branch returns, replayed 98,666 deletion identities and the full corpus, and independently checked the two-product prefix extremum and positive low-deficiency bounds. [Evidence](../twohundredeightythird/marked-prefix-envelope.md)

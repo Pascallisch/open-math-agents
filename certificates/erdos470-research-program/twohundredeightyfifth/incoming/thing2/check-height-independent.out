@@ -1,0 +1,3 @@
+Independent ordered pool reconstruction: 284 patterns and all 552 exact window receipts; size implication checked.
+{'nodes': 25832135, 'pairPositions': 992951557, 'pairIntegral': 0, 'productPrefixes': 15668789, 'productTests': 4614851, 'mixedProductPrefixes': 543377, 'mixedProductTests': 122512, 'forwardProductPrefixes': 2012135, 'forwardProductTests': 12764824, 'forwardProductIntegral': 0, 'reversedPositions': 1537585711, 'reversedIntegral': 0, 'multiCalls': 126809, 'multiEmpty': 21305, 'multiFactorSettled': 0, 'multiProducts': 0, 'multiUnresolved': 0, 'multiRejectedScope': 0}
+All 32 planned last-window refinement boundaries independently checked against both monotone ceilings; split receipts not in the six pinned bundles.
