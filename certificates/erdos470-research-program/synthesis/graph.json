@@ -7559,6 +7559,20 @@
       "open_obligation": "Implicit constants currently depend on marked heights and rank; need cluster extraction and handle dispersed/additive regimes.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "centered-cluster-rank-uniform-size",
+      "status": "internally independently audited absolute-constant size theorem and exact controls",
+      "statement_and_hypotheses": "For k≥3 marked fresh odd prime powers, q≪max(dV,(k|E|/(dV))^(1/(B−2))) with absolute constants. At fixed E, N≫_E q^(B+2)/(kV). V is the centered shifted offset variance sum, B the marked total exponent.",
+      "attribution": "Director centered expansion and uniform proof; Team Nonexistence independent audit",
+      "source": "../twohundredseventysixth/centered-cluster-uniform.md",
+      "depends_on": [
+        "cluster-deficiency-shifted-variance"
+      ],
+      "candidate_scope_and_significance": "Extends growing-width size obstruction to unbounded marked rank and exponents rather than a finite-rank extrapolation.",
+      "open_obligation": "A sufficiently tight cluster with the right deficient complement is not known to exist in every candidate.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

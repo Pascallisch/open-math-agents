@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R276 removes the marked-rank and height dependence of the R275 cluster obstruction by centering and summing logarithms. The resulting size inequalities have absolute constants, but the tight-cluster extraction remains open. [Proof and audit](../twohundredseventysixth/centered-cluster-uniform.md)
+
 R275 proves a growing-width cluster obstruction by a nonzero shifted-offset variance in the full integer equation, uniform in cofactor rank. It gives conditional square-root gap growth at fixed d,E and fixed marked heights. [Proof and audit](../twohundredseventyfifth/cluster-deficiency-variance.md)
 
 R274 gives exact finite-to-all-precision lifting conditions in the normalized equation and proves the absence of modular obstructions away from ta for singleton-plus-odd terminal patterns. Singular dyadic cases and global size are kept distinct. [Proof and audit](../twohundredseventyfourth/scaled-terminal-lifting.md)
