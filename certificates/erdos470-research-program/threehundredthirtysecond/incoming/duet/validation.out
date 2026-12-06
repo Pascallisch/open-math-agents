@@ -1,0 +1,6 @@
+KAPPA 11/20, N <= 3000000, primes < 100000: candidates with index > 2*KAPPA and parity rule: 13425; also passing 2-adic and t-ledgers [5, 7, 11, 13]: 30
+brute 11/20 13425 30
+KAPPA 31/50, N <= 3000000, primes < 100000: candidates with index > 2*KAPPA and parity rule: 156; also passing 2-adic and t-ledgers [5, 7, 11, 13]: 0
+brute 31/50 156 0
+KAPPA 33/50, N <= 3000000, primes < 100000: candidates with index > 2*KAPPA and parity rule: 69; also passing 2-adic and t-ledgers [5, 7, 11, 13]: 0
+brute 33/50 69 0

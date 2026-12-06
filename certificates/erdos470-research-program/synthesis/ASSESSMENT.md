@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R332 establishes the unrestricted-prime/rank \(10^{60}\) floor for exact E6 with 3 and 5 absent, extending the genuine Duet C47 residue tree by unitary coprimality and a separately replayed deficient-shell computation. The constructive 3h² route has finite support obstruction and a precise analytic tail gap. [R332](../threehundredthirtysecond/RESUME.md)
+
 R331 proves exact first-abundance dominance and an obstruction to forcing two low-target cuts independently. The normalized predecessor deficiencies are coupled through the uncut core. Exact factor certificates close the next 256 wide p=101 states, but leave the first crossing open. [R331](../threehundredthirtyfirst/RESUME.md)
 
 R330 independently replays genuine Dot referee work and extends the exact low-target reduction from full prime marks to partial prime-power cuts. This can lower the additive core even when a marked underlying prime is too small for full removal. The actual-target hit is still open. [R330](../threehundredthirtieth/RESUME.md)
