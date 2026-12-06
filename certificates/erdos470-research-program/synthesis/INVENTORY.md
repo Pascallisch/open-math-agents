@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R214 personally derived and checked the global-on-domain derivative, explicit constants and exact rational bisection. The signed deficiency bound and prior variance theorem are retained. Independent audit and controls distinguish root recovery from verification of a candidate. [Proof](../twohundredfourteenth/all-width-core-inversion.md)
+
 R213 personally rechecked the earlier all-rank variance and exponent limits before proving the next-order inverse. The resulting candidate map is at arbitrary exponent height, with effective error. Independent audit and exact series controls are preserved. [Evidence](../twohundredthirteenth/critical-gap-inversion.md)
 
 R212 independently checked both normalizations and the exact counts, the pure partner reduction, and two distinct-prime saturation replays. This is a conditional arbitrary-rank finding on odd abundant numbers, not an unconditional digit bound on odd weird numbers. [Full evidence](../twohundredtwelfth/ramified-small-rank.md)

@@ -1,0 +1,2 @@
+exact derivative controls 2880 bisections with an integer rounding cell 432
+wide synthetic example {'status': 'candidate excluded because core must be square', 'M': '1349980/3', 'core_floor': 864, 'candidate': 160127}

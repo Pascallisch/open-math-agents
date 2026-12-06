@@ -5992,6 +5992,20 @@
       "open_obligation": "Wide packets and the actual abundance bridge remain open; bounded F comes from the prior variance result.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "all-width-monotone-core-inverse",
+      "status": "internally independently audited analytic theorem and exact derivative controls",
+      "statement_and_hypotheses": "For odd fixed-deficiency core C with R≥3 exterior prime bases above it, |d(Ck)|≤D, and no upper gap width, the gaps, exponent classes and variance integer F determine sufficiently large C as the nearest integer to a unique root on an effective half-line.",
+      "attribution": "Director derivative, explicit constants and rational search; Team Nonexistence independent audit and uniqueness scope",
+      "source": "../twohundredfourteenth/all-width-core-inversion.md",
+      "depends_on": [
+        "critical-gap-nearest-core-inversion"
+      ],
+      "candidate_scope_and_significance": "Removes the critical sqrt(C) width restriction without imposing an exterior exponent bound.",
+      "open_obligation": "Does not bound F in wide packets, reject every reconstructed candidate, or close the general abundance bridge.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
