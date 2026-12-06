@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+In the three-even family with two large outputs, two square successors would force a crossed pair of prime repunits. Exact valuations make the product of the output powers divisible by the product of the lengths, but the size forces it smaller than that product. Thus at most one square successor remains and a mixed prime successor is necessary. Distinct-length residuals remain open. [Cross-cycle and root exceptions](../twohundredtenth/square-successor-cycle.md)
+
 Both exact computations now exclude ramification in the three-even, two-large-output family. The initial quotient and its possible second mixed partner give a finite joint support test, with 65,827 identical comparisons and no survivors. The remaining even mixed blocks have two primitive output orders. [Joint ramified-lane certificate](../twohundredninth/ramified-mixed-exclusion.md)
 
 The two-large-output analysis now contains a strict gap below abundance that survives deleting all but two even blocks, even when an odd output disappears. This bounds the even bases themselves when exactly three exponents are even, at 15,991 in general and 9,973 without a small Mersenne elevation. The exponent heights remain open. Next isolate the mixed block forced by Goormaghtigh and test compatibility with the two other exact repunits rather than extending a height window. [Uniform gap and amended joint-order replay](../twohundredninth/large-output-deficiency-gap.md)

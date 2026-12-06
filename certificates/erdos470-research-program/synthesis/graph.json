@@ -5852,6 +5852,47 @@
       "open_obligation": "Both-primitive prime or square lengths remain open; external referee review pending.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-large-output-square-successor-cross-cycle",
+      "status": "independently checked theorem",
+      "statement_and_hypotheses": "Crossed prime short repunits and primitive long layers at two square successors force qr|αβ and αβ<qr. Thus an odd weird N with exactly three even exponents and exactly two odd outputs >313 has at most one square successor and must have a mixed prime successor.",
+      "attribution": "Director valuation and size comparison; Team Nonexistence independent proof check",
+      "source": "../twohundredtenth/square-successor-cycle.md",
+      "depends_on": [
+        "two-large-output-three-even-no-ramification",
+        "sole-large-output-952-even-exponents"
+      ],
+      "candidate_scope_and_significance": "Eliminates all two-square and three-square lanes without any exponent cutoff.",
+      "open_obligation": "At most one square successor and remaining prime lengths still unbounded.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-large-output-distinct-mixed-length",
+      "status": "independently reproduced exact finite exceptions and elementary root theorem",
+      "statement_and_hypotheses": "A mixed prime companion to a square-successor block in the three-even large-output family has length different from the short layer. If a prime mixed block uses outputs available as pure repunits at the other two bounded bases, its length differs from both pure representation lengths.",
+      "attribution": "Director prime-field argument and two independent finite arithmetic implementations",
+      "source": "../twohundredtenth/square-successor-cycle.md",
+      "depends_on": [
+        "two-large-output-square-successor-cross-cycle"
+      ],
+      "candidate_scope_and_significance": "An elementary root-of-unity argument reduces all shared-length exceptions to thirteen explicit cases.",
+      "open_obligation": "Does not exclude different mixed orders.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "native-r1-deficient-three-prime-core-dot",
+      "status": "independent referee verification at pinned scope",
+      "statement_and_hypotheses": "A divisibility-minimal odd deficient failure at three-prime k with smallest base at least 864 has h=Ck and 0<d(h)<d(C)∈{4,5}. When d(C)=4, h≡k≡1 modulo 4 and v₂(σ(k))≥2.",
+      "attribution": "Team Nonexistence and director prior proof; Dot independent scope verification and new D=4 parity screen; director exact replay",
+      "source": "../twohundredtenth/incoming/dot/INTAKE.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Pins the exact outstanding deficient-core residuals in a separate research route.",
+      "open_obligation": "D=4 and D=5 residuals and transfer to the original abundant set remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

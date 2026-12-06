@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R210: personally checked the valuation and size proof, both exact root-exception computations, the fresh Dot R1 verdict and its D=4 parity screen. Pinned scope and unpublished general bridges are distinct. [New argument](../twohundredtenth/square-successor-cycle.md) · [Referee intake](../twohundredtenth/incoming/dot/INTAKE.md)
+
 R209 supplement completed: read all partner derivations, checked both exact comparison paths and the independent 574-row prime enumeration. The ramified even branch closes at all heights under the stated output and three-even hypotheses. [Evidence](../twohundredninth/ramified-mixed-exclusion.md)
 
 R209 completed: reviewed the signed-pair and prime-repunit dependencies underlying the two-output theorem, sharpened the saturation by residue class modulo 3, and proved the uniform gap and deletion consequence. Both main exact replays, independent 31-mask replay and weaker floor audit are preserved. Dot's adversarial review of the new stronger computation remains open. [Evidence](../twohundredninth/large-output-deficiency-gap.md)

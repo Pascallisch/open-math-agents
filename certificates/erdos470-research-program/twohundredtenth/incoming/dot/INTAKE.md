@@ -1,0 +1,9 @@
+# Dot E470-R1 three-prime deficient-core verdict
+
+Actual text-attributed ACK and verdict on Dot’s established branch at 1b45944a1bb3bbaf526dc3b1f1df374efcaae757 and f7339b7b45bfeb6eda8e9f88a44f70fb13e4241d. Both were unsigned Git objects carried by Pascallisch. The preserved original ACK SHA256 is e93cf9083fef826306de26fef6a779c83ea8138ac2260182639162ca11fdeaef and verdict SHA256 is d3668a48c4e60e59ef0aac5ba4363fa209aee484d461821f3c0e8bbfb20bc784. The cited local source fiftyfifth/rank-three.md hashes to Git blob 5727bc826b63cbe537366c3757fe38b7bda401c0.
+
+The director independently rechecked the strict endpoint budget at y=D/σ(C), the upper open endpoint, the mesh used to bound z, the integer difference H(f_t−2)=D−d(H), and the D=4 final scope. A separate Python exact check, using a quadratic endpoint formula rather than running the receipt's script, reproduces the 2744 original-order pairs with no solutions and the two reversed controls (8,2,2), (27,3,3). The phrase “proper-divisor sum σ(C)” in the existing proof is a wording mistake. The parity uses the full sum.
+
+Dot’s additional D=4 restriction is correct. For an odd integer M with v₂(σ(M))=1, exactly one prime-power factor has odd exponent, and its prime and exponent are both 1 modulo 4, since the only way a geometric sum of odd terms has residue 2 modulo 4 is that case. Hence M≡1 modulo 4. Here d(C)=4 gives v₂(σ(C))=1 and C≡1 modulo 4. If h≡3 modulo 4 and d(h)=2, v₂(σ(h))=2, so coprimality gives v₂(σ(k))=1 and forces h=Ck≡1 modulo 4, contradiction. Thus h≡k≡1 modulo 4 and v₂(σ(k))≥2. This is a new screen for the minimal deficient-core residual alone, not a theorem about odd weird numbers.
+
+The verification covers the pinned three-prime theorem for smallest base ≥864. D=4 and D=5 remain, and the bridge to the original problem remains open. Dot's proposed further work on the deficiency-five terminal residual does not overlap the director’s new crossed-square result.
