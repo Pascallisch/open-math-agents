@@ -1,0 +1,11 @@
+# Audit: fixed tame classes and capped block valuations
+
+Fix exponent heights e_i and modulus p^M, with M≥3 at p=2, and require every input base to be a p-unit. For odd p, choose its Teichmüller class and write the base as ω_i(1+p)^{x_i} with x_i∈Z/p^{M−1}. At 2 choose its sign modulo 4 and write it as ±5^{x_i}, x_i∈Z/2^{M−2}. Let m_i=e_i+1 and k_i=v_p(m_i).
+
+For odd p, tame order 1 gives the fixed capped divisor-sum valuation min(M,k_i); tame order not dividing m_i gives zero. If tame order is greater than one and divides m_i, LTE gives the variable capped value min(M,1+k_i+v_p(x_i)). At 2 an even e_i gives zero, while odd e_i gives the fixed value min(M,k_i) in the positive sign class and the same variable expression in the negative sign class. The variable formula includes x_i=0 by the convention v_p(0)=∞.
+
+For an uncapped variable value f_i<M, the permitted x_i form an exact valuation shell v_p(x_i)=f_i−1−k_i, if that level is within the finite exponent ring. The capped value f_i=M gives the ball v_p(x_i)≥max(0,M−1−k_i). Fixed-valuation cases give the full additive exponent ball, or are inconsistent if the prescribed f_i differs. Multiplication by e_i maps each ball or shell to one ball or shell with level shifted by v_p(e_i); if that level reaches I=M−1 for odd p or I=M−2 for 2, it collapses to {0}, the I-ball. This collapse must not be mistaken for an empty preimage.
+
+To combine blocks, factor out the tame product and add the e_i x_i in Z/p^I. The minimal surviving level determines the Minkowski sum. A ball at that level yields the full ball. If only shells occur at that level, at odd p one shell gives a shell and two or more give the full ball; at p=2 an odd number gives the shell and an even number the next-level ball. Higher-level terms do not change the result. This includes level I, where the next ball is {0}. Thus the target product residue and all capped block valuations have an exact finite local membership test.
+
+For any finite set of prime-power moduli and any locally accepted choices, CRT combines the unit residue classes for each base; Dirichlet then supplies arbitrarily large distinct fresh primes in those classes. This realizes the specified product residues and capped valuations only. It does not determine the full residue of σ(R), enforce an exact equation involving it, or prove a global terminal solution.
