@@ -1,0 +1,9 @@
+All exact pair controls pass through 200,000
+('both saturation', 2) 267
+('both saturation', 3) 35
+('both saturation', 4) 7
+('both saturation', 5) 1
+('singleton deficient H', 'h<0') 524
+('singleton deficient H', 'h>0') 1077
+abundant A 3
+singleton abundant H 760

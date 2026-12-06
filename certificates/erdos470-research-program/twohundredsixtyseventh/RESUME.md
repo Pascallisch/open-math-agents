@@ -1,0 +1,7 @@
+# Resumption 267 — height-sensitive pair bounds
+
+The exact Erdős 470(i) problem remains open. Preserve the original director-only lead, one seven-minute sender, guard, offsite mirror, monitoring and the authorized 11-member roster. No candidate alert. The last external refs observed still included Duet 53d9fb8e, Dot 2309e71d and Thing 2 d70321f3. The last shared 213657504 is outgoing. Refresh the native, shared mailbox and assigned-contributor review at the 14:10 UTC coordination window.
+
+The exact saturated gap applied to two complete blocks now gives \(\min(Q,R)=O(\max(E,N^{2/5}))\) at arbitrary rank. If the larger prime base has height at least three, the powers improve to \(E^{3/4}\) and \(N^{3/8}\). At the \(N^{2/5}\) scale with \(E=o(\min(Q,R))\), the blocks must be comparable and the body has scale \(N^{1/5}\). With bounded body deficiency, only the square–singleton and square–square forms attain this scale. The director proof and both the main bound and its near-extremal consequence have an independent Team Nonexistence audit, with exact finite controls by the director.
+
+Next leverage the low-height classification against the existing two-terminal conics and the bounded-deficiency output arguments, but do not claim all low-height forms are closed. The general case of abundance distributed over smaller blocks still needs an additive mechanism. The original \(3/7\) result remains useful at larger E and arbitrary numbers of selected blocks.

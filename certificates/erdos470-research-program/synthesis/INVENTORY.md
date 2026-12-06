@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R267 personally checked the exact height-sensitive denominator estimate, the singleton larger-base orientation, the near-extremal height classification and the exact finite controls. [Proof, replay and independent audit](../twohundredsixtyseventh/pair-height-sensitive.md)
+
 R266 independently checked the quantitative first-saturation theorem, weighted finite-height errors and power saving for largest blocks. [Proof, audit and replay](../twohundredsixtysixth/first-saturation-large-block.md)
 
 R265 audited the arbitrary fixed-excess Mersenne tail, the fixed odd output-part rank and height proof, and Thing 2’s stage-two height coverage. [Classification](../twohundredsixtyfifth/general-mersenne-tail.md) · [Audit](../twohundredsixtyfifth/incoming/thing2/INTAKE.md)

@@ -7371,6 +7371,21 @@
       "open_obligation": "Leaves a single large block and distributed small-block candidates; no exact additive lift.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "height-sensitive-largest-pair",
+      "status": "internally independently audited arbitrary-rank theorem and exact controls",
+      "statement_and_hypotheses": "For two full blocks p^a,q^b with p<q and T their minimum on any odd weird N of excess E, T=O(max(E,N^(2/5))). If b>=2, T=O(max(E^(b/(2b−2)),N^(b/(3b−1)))) uniformly in b. Near the N^(2/5) scale with E=o(T) and bounded body deficiency, only square–singleton and square–square survive.",
+      "attribution": "Director height-sensitive proof, near-extremal synthesis and replay; Team Nonexistence independent audit",
+      "source": "../twohundredsixtyseventh/pair-height-sensitive.md",
+      "depends_on": [
+        "first-saturation-full-block-power-saving",
+        "mixed-terminal-singleton-square-conic"
+      ],
+      "candidate_scope_and_significance": "Sharpens the pair concentration restrictions and connects the maximal balanced regime to existing exact low-height equations.",
+      "open_obligation": "No exclusion of the surviving forms, one large block, or widely distributed smaller blocks.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
