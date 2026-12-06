@@ -1,0 +1,5 @@
+Six forms at seed: 1109532940324092761708280247634333708531635113 sigma: 1607873326905379712329945478310556484633947114 offsets: (-22, -20, -16, 14)
+Small prime limit inclusive: 97969 prime count: 9416
+Singular local precisions: {2: 16, 3: 3, 13: 169} ordinary successful prime certificates: {'one': 5432, 'vertical': 3968, 'coset': 11, 'fixed sigma': 2}
+Large divisor of sigma passes power test: 84453435623223761
+Large divisor of sigma passes power test: 48854911779665276071

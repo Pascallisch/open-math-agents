@@ -4879,6 +4879,64 @@
       "open_obligation": "No upper bound on core height; mixed odd and all-even models are not covered.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "arbitrary-fixed-offset-divisor-degree",
+      "status": "internally independently checked conditional theorem",
+      "statement_and_hypotheses": "If σ(C)=2(C−m), m distinct primes C+t_i are adjoined at any fixed exponents, and the exact excess polynomial has positive leading coefficient λ at degree d≥1, for explicit large C every representation needs n_d core digits ≤λ summing in [λ−2n_(d−1),λ]. In particular no representation exists if n_d S_λ(C)+2n_(d−1)<λ.",
+      "attribution": "Director generalization of Duet and the previous near triple; Team Nonexistence independently checked the second-cancellation coefficient and the exact bounds in form",
+      "source": "../hundredeightyfourth/general-divisor-degree.md",
+      "depends_on": [
+        "near-triple-witness-plane",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Runs at arbitrary prescribed rank and multiplicities without enumerating exponent profiles serially.",
+      "open_obligation": "Exact cores and simultaneous prime values remain unknown.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficiency-four-near-pair",
+      "status": "internally independently checked conditional theorem",
+      "statement_and_hypotheses": "Any odd C≥393 with σ(C)=2C−4, gcd(C,15)=1 and C−12,C+6 prime gives the odd weird number C(C−12)(C+6), of excess 6C+308.",
+      "attribution": "Director construction and exact replay; Team Existence checked both signs, freshness, wheel and the rejected original pair",
+      "source": "../hundredeightyfourth/general-divisor-degree.md",
+      "depends_on": [
+        "arbitrary-fixed-offset-divisor-degree"
+      ],
+      "candidate_scope_and_significance": "Two singleton prime forms at a different exact deficiency, with no new old-core factorization restriction beyond 3 and 5.",
+      "open_obligation": "The exact qualifying odd core is not known.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e30-312-power-local-approximation",
+      "status": "internally independently checked local theorem",
+      "statement_and_hypotheses": "For B=9·313·17047^4·2159636974787² and extensions C on fresh 312th powers, σ(C)≡2C−8 and avoidance of small primes by the two half-size exterior forms are simultaneously soluble at any fixed precision and finite cutoff, on both sides of abundancy two.",
+      "attribution": "Team Existence seed and independent finite groups; director local and approximation proofs; Team Nonexistence and scout audits",
+      "source": "../sixtythird/universal.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Primary source for fixed-precision constructions, not for exact integer solvability.",
+      "open_obligation": "Need exact σ equality and simultaneous prime values.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficiency-eight-four-form-transfer",
+      "status": "internally independently checked conditional theorem and two local replays",
+      "statement_and_hypotheses": "On the same 312-power seed extensions C with fresh bases >68, exact deficiency eight and prime C−22,C−20,C−16,C+14 imply an odd weird witness. All four of these and both original half-sized forms pass any prescribed simultaneous finite sieve together with the core equality modulo any prescribed modulus.",
+      "attribution": "Director synthesis and two differing exact local replays; independent Team Existence obstruction and sharper threshold; original local group credit retained",
+      "source": "../hundredeightyfourth/six-form-transfer.md",
+      "depends_on": [
+        "arbitrary-fixed-offset-divisor-degree",
+        "e30-312-power-local-approximation"
+      ],
+      "candidate_scope_and_significance": "Converts a single exact core into two alternative witness routes with different excess scales.",
+      "open_obligation": "No qualifying exact core or outer prime pattern is known.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
@@ -4901,6 +4959,14 @@
         [
           "two-witness",
           "an actual odd excess-two equality"
+        ],
+        [
+          "deficiency-four-near-pair",
+          "an exact qualifying core and both primes"
+        ],
+        [
+          "deficiency-eight-four-form-transfer",
+          "an exact 312-power seed extension and either prescribed prime tuple"
         ]
       ]
     },

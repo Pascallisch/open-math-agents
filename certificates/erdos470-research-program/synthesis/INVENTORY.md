@@ -2,6 +2,9 @@
 
 The pinned public snapshot contains **2994 research artifacts**, including **119 directories** under the competition program. Each file, including pre-competition certificates, has a Git blob ID in [inventory.json](inventory.json). A [dossier map](dossiers.json) connects all 119 competition directories to primary sources and assessed nodes. Duplicate copies may share a blob. An index entry is a locator only.
 
+
+The director re-read [Duet’s three-prime generalization](../hundredeightyfirst/conditional-witness-planes.md), the [primary 312-power local construction](../sixtythird/universal.md), its original direct local code and the [planted-prime theorem](../sixtyfifth/planting.md). Their assumptions are now reconciled in [the degree theorem](../hundredeightyfourth/general-divisor-degree.md) and [the six-form transfer](../hundredeightyfourth/six-form-transfer.md). Both updated fixed-precision replays were personally run. The exact inequality and local receipt from each team are distinct from new collaborator evidence.
+
 ## Personally examined in the first tranche
 
 Derived the elementary output menu and quadratic valuation argument, verified their exact boundary/countercontrols, and read and replayed the received Dot support and terminal source against the pinned original rows. Dot’s own full independent pair regeneration is recorded separately from the director second run.
