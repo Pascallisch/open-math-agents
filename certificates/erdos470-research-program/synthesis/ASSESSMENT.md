@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R277 supplies strictly primitive abundant countercontrols with no proper near-perfect divisor at a polynomial scale, while matching any preassigned excess-two congruence and keeping gcd(N,σ(N))=1. An extraction proof must use stronger input. [Proof and independent audit](../twohundredseventyseventh/no-bounded-unitary-core.md)
+
 R276 removes the marked-rank and height dependence of the R275 cluster obstruction by centering and summing logarithms. The resulting size inequalities have absolute constants, but the tight-cluster extraction remains open. [Proof and audit](../twohundredseventysixth/centered-cluster-uniform.md)
 
 R275 proves a growing-width cluster obstruction by a nonzero shifted-offset variance in the full integer equation, uniform in cofactor rank. It gives conditional square-root gap growth at fixed d,E and fixed marked heights. [Proof and audit](../twohundredseventyfifth/cluster-deficiency-variance.md)

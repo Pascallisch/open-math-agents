@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R277 read the moving-support finite differences and cofactor fold, adapted their fixed-seed target, and checked the all-proper-divisor two-scale argument, e=3^j−1 variant and cubic residue control. [Evidence](../twohundredseventyseventh/no-bounded-unitary-core.md)
+
 R276 derived and personally checked the uniform geometric/log/exponential remainder, rank-uniform centered variance and divisibility bounds, with independent audit and rational controls. [Evidence](../twohundredseventysixth/centered-cluster-uniform.md)
 
 R275 personally reviewed prior cluster inversion, then checked exact coefficient cancellation, variance positivity, variable-width bounds and pair exceptions. [Evidence](../twohundredseventyfifth/cluster-deficiency-variance.md)

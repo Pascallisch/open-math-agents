@@ -7573,6 +7573,22 @@
       "open_obligation": "A sufficiently tight cluster with the right deficient complement is not known to exist in every candidate.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-crossing-no-small-deficiency-divisor",
+      "status": "internally independently audited constructive countercontrol and exact arithmetic",
+      "statement_and_hypotheses": "For each K,D, actual odd strictly primitive abundant semiperfect N have E≡2 mod K, coprime divisor sum, arbitrarily large rank and every nontrivial proper divisor of deficiency>D. More strongly d(U)≫U/polylog U simultaneously and E/N≈(log N)^(-e) for any fixed e=3^j−1.",
+      "attribution": "Director fixed singleton and two-scale proof from scout tuning and established dense shell fold; First-Abundance independent audit",
+      "source": "../twohundredseventyseventh/no-bounded-unitary-core.md",
+      "depends_on": [
+        "large-unitary-core-tail-compression",
+        "coprime-finite-modulus-near-abundance-controls",
+        "centered-cluster-rank-uniform-size"
+      ],
+      "candidate_scope_and_significance": "Refutes generic small-deficiency extraction from first abundance, coprime divisor sum and any finite set of congruences, even beyond unitary cores.",
+      "open_obligation": "Does not match exact small excess, the stronger weird relative bound, or non-semiperfection.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
