@@ -1,0 +1,7 @@
+# Resumption 252 — terminal two-power height compression
+
+The exact question remains open. Maintain the original director-only lease, single heartbeat, guard, mirror and passive branch watcher, and retain the 11-person roster. No worker replacement follows from this proof. The latest scoped external returns are Thing 2 at 88b88833, Duet at 1e756b61 and Dot at 48614d24. Verify actual replies and candidate alerts on wake. The separate native subgoal board remains disabled at the last review. Keep all existing numerical jobs and refrain from counting outgoing mail as an acknowledgment.
+
+[R252](two-tail-height-compression.md) treats a deficient H, a deficient first extension Hp^a, and exact excess E after adding q^b, p<q fresh. The deficiency-sign switch gives a base cutoff, and when both heights repeat, the residual argument compresses large-base completions at fixed δ,E to five height pairs, irrespective of H's rank. In the coprime E=6 branch, 3∤δ leaves only height-two and height-four pairs. This excludes the entire double-odd-repeat subfamily there without a rank bound. Team Nonexistence audited the algebra and cutoff. A small bounded illustration does not close the larger base or cofactor domain.
+
+Main next obligation: address the surviving singleton/repeated and mixed pairs, or use the low-deficiency conditions to force earlier semiperfection; the two-power result does not treat arbitrary numbers of fresh bases. Combine R251–252 in the next useful outbound dispatch. Prior R250 inverse and R242 proper near-abundant core methods remain complementary.

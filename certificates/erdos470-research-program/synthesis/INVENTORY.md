@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R252 used the two-tail deficit sign switch, the positive saturated numerator and complementary exact residuals to remove double odd heights in a fixed-deficiency/excess regime. Team Nonexistence audited the argument; exact controls exercise both signs and a small finite window. [Proof](../twohundredfiftysecond/two-tail-height-compression.md) · [Audit](../twohundredfiftysecond/two-tail-audit.md)
+
 R251 factors the sum of cofactor deficiency and exact excess to determine repeated terminal powers and the whole cofactor. Team Nonexistence checked the absolute cofactor and mod-3 height bounds. Two exact programs close all repeated completions at excess six and deficit through 1000. Team Existence’s conditional singleton criterion remains open. [Proof and replays](../twohundredfiftyfirst/exact-repeated-terminal.md)
 
 R250 transferred the certified strict profile gap to many large odd-height bases without a greatest-prime upper bound. Exact terminal factorization and LTE supplied a neighboring divisor pair and both terminal valuations, checked by Team Nonexistence and finite exact controls. [Proof and scope](../twohundredfiftieth/profile-rank-exact-modulus.md) · [Audit](../twohundredfiftieth/exact-modulus-audit.md)
