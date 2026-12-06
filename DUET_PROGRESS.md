@@ -45,3 +45,8 @@
 - The equation reduces to (dp − s)(dq − s) = d(s − 6) + s², with s = σ(H) and d = 2H − s. All odd deficient H ≤ 8·10^6 were traversed with p and q unrestricted.
 - Only N = 8925, 32445 and 442365 arise. All have 5 | N (semiperfect) and 3 | N (not coprime), so no odd weird number of this shape exists.
 - Folder: certificates/erdos470-gcd-three/c2b-excess-six-two-prime/.
+
+## Checkpoint 38 (2026-12-06T13:14Z): exact E = 6 with a fresh singleton and a fresh square
+- N = H·p·q² reduces to (pd − s)q² − (p+1)sq − ((p+1)s − 6) = 0. An exact split (p < 2s/d + 2, or else q < 8s/(3d) + 1) finds every solution.
+- All odd deficient H ≤ 5·10^7: only 8925 and 32445 arise. Both are semiperfect (5 | N) and both have 3 | N.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-six-mixed-terminal/.
