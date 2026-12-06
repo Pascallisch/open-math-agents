@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R337 validates Dot’s multiple-coin row decomposition without the individual cutoff. At two threshold powers whose product exceeds the target, each prospective unmarked sum determines the two remaining coefficients by modular inversion. [R337](../threehundredthirtyseventh/RESUME.md)
+
 R336 extends the normalized height bound to any odd prime block and uses it with R326 to rule out a single dominating full block in any excess-six odd weird number through \(10^{32}\). The balanced configurations remain open. [R336](../threehundredthirtysixth/RESUME.md)
 
 R335 gives a rank-free bound on an exact excess-six 3-power, and stronger dyadic restrictions on its cofactor. The shell with two large input bases and the all-rank upper-height interval close independently through \(10^{24}\). The remaining lower-height tree is not yet closed. [R335](../threehundredthirtyfifth/RESUME.md)
