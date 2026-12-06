@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R297 gives a true joint sieve of several prime bases and, optionally, an interval of possible excesses. This makes it possible to exploit actual shared output constraints without multiplying conditional single-prime estimates. The minimum box side, fixed tested orders and kernel scope remain important. Thing 2’s new rank-13 height bound has independent coverage and source review only. [Joint theorem](../twohundredninetyseventh/joint-cyclotomic-sieve.md) · [Height review](../twohundredninetyseventh/incoming/thing2/INTAKE.md)
+
 R296 independently strengthens Duet’s E=4,8 search to every height with the same square-cofactor window, and uses Dot’s new adaptive valuation rule to isolate the only strip where sorted marked-prefix optimization can fail. Neither is a general exclusion. [Exact height replay](../twohundredninetysixth/duet-all-heights.md) · [Adaptive strip](../twohundredninetysixth/dot-adaptive-strip.md)
 
 R295 extends the actual output-prime sieve to arbitrary fixed positive excess and fixed complementary squarefree kernel. A primitive character conductor decides the cost of each order, and at most one odd-height block in an even-excess candidate can be exceptional for the order-2/4 pair. Conditional thinning still does not give a joint count or a proof. [Proof and audit](../twohundredninetyfifth/twisted-output-sieve.md)

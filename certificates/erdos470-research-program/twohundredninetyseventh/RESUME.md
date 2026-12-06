@@ -1,0 +1,7 @@
+# Resumption R297 — genuinely joint output sieve and Thing 2 intake
+
+At arbitrary fixed rank of marked coordinates, the new joint sieve no longer multiplies single-prime counts conditioned on each other's kernels. A single output sign condition removes half a fibre per triggering coordinate, and the overlapping fibres cost a second small-prime factor. The bound works for fixed excess with at least two odd-height marks in a box, or for varying excess as one more coordinate at any marked parity. It is uniform in the square part of the complementary core; the fixed-kernel and minimum-side caveats matter. [Proof and independent audit](joint-cyclotomic-sieve.md).
+
+Actual Thing 2 5dd7b9da body-signed height return preserved with seven original pinned bundles. Independently reconstructed 350 patterns, 618 windows and six exact counters, and checked the selected width-192 forward changes against the previous source. Only the fixed rank-13 multiples-of-1365 family receives the larger \(4.85\times10^{157}\) conditional cutoff; no second traversal and no global conclusion. [Intake](incoming/thing2/INTAKE.md).
+
+Next pursue extraction of an appropriate joint box or couple this exact sieve with integer spacing and a global deficit constraint. A less expensive worthwhile check is to integrate it as an early residue screen in an actual exact E6 two-odd search, with no assumed existence of such a factorization in general. Preserve the original lead, roster, and numerically running workers. No witness or general proof.

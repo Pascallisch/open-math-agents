@@ -8020,6 +8020,36 @@
       "open_obligation": "The strip itself has no complete compression here; a necessary bound is not a semiperfection certificate.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "joint-cyclotomic-prime-and-excess-box-sieve",
+      "status": "internally independently audited joint necessary sieve theorem and residue controls",
+      "statement_and_hypotheses": "For k marked prime-base intervals and fixed successor divisors L_i, the exact excess equation gives a joint Selberg dimension k+½Σ(τ(L_i)−1), with at least two odd-height marks at fixed E, or any marked parities when E varies as an extra interval coordinate. Minimum box side Y. Fixed E loses only a log-log E factor of exponent κ−k. Uniform for each fixed complementary squarefree kernel.",
+      "attribution": "Director common-sign identity, fibre overlaps and rectangular Selberg estimate; Team Nonexistence independently checked fixed and varying excess, mixed heights and uniformity; direct tuple controls",
+      "source": "../twohundredninetyseventh/joint-cyclotomic-sieve.md",
+      "depends_on": [
+        "arbitrary-fixed-excess-twisted-cyclotomic-sieve"
+      ],
+      "candidate_scope_and_significance": "Provides a true joint count instead of multiplying conditional prime-base estimates; rank of unselected even part unrestricted.",
+      "open_obligation": "Needs extraction of suitable boxes or coupling to an exact inverse, no bound on union over varying kernels.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-rank13-core-height-3e31",
+      "status": "actual body-signed computation; independent coverage and new forward source audit, no second traversal",
+      "statement_and_hypotheses": "For 1365|N at exact rank 13, scoped core H>3×10^31 implies N>4.85×10^157. Independent reconstruction reproduced 350 patterns and all 618 plan windows under its deliberately broader cap 223.",
+      "attribution": "Thing 2 body-attributed 5dd7b9da report; director ordered-pool, endpoint and counter reconstruction; director and Team Existence separately checked width-192 source and exact fallback",
+      "source": "../twohundredninetyseventh/incoming/thing2/INTAKE.md",
+      "depends_on": [
+        "thing2-rank13-core-height-1e31"
+      ],
+      "candidate_scope_and_significance": "Extends the exact fixed-family checkpoint and preserves the distinction between coverage and a rerun.",
+      "open_obligation": "No other rank or support covered, no global result.",
+      "combine_with": [
+        "thing2-rank13-cap211"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
