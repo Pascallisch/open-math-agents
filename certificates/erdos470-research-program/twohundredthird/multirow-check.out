@@ -1,0 +1,5 @@
+Δ3 triple worst normalized pair cost at m=17: 393179441/127744000
+without 5 size exceeds 61 * 10^ 795
+with 5 size exceeds 87 * 10^ 683
+literal control 105 bundle [29, 31] g 18 gap 2 proper total 89925 interval components 7
+literal control 3003 bundle [1171, 1181, 1187] g 31 gap 3 proper total 3917891233641 interval components 11

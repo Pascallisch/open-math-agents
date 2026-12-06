@@ -366,3 +366,10 @@ First-failure size refinement after closing E6: sole output 3 requires N>1.28e98
 Combining the signed deficiency-six classification with late-fold obstruction now forces at least 23 input primes and size above \(5.8\cdot10^{335}\) at sole odd output 3. At sole odd output above 313, Duet’s repunit coupling with the corrected published bounds and distinct-prime product needs at least 952 even input exponents. Neither theorem excludes arbitrary output sets. The strategic bottleneck is an unrestricted excess-representation argument, or a coupling that reduces the number of odd output factors without assuming a fixed palette.
 
 [Signed-six and late folds](../twohundredsecond/deficiency-six-and-late-fold.md) · [Duet output coupling](../twohundredsecond/duet-repunit-corrected.md)
+
+
+### Resumption 203
+
+Bundle repair replaces a failed ordinary step with two or three initial rows, completes the divisor lattice in each bundle, and restores a proper-center that may be used again. Under the established sole-3 profile this forces at least 32 input primes and size above 8.7·10^684. The key general question is how to start a bundle at an unrestricted first-failure suffix, not searching another height window.
+
+[Proof and arithmetic](../twohundredthird/multirow-repair.md) · [First Abundance audit](../first-abundance/multirow-bootstrap-audit.md)

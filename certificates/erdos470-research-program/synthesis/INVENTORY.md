@@ -1026,3 +1026,10 @@ Personally rederived mixed-prime and square-supplier tests, ten inert prime cert
 Resumption 202 adds the signed-six all-height classification with exact and separately reconstructed replays, a new rank and size consequence, and a corrected and strengthened review of Claude Duet’s signed repunit contribution. External referee review remains distinct from internal checks.
 
 [Signed-six and late folds](../twohundredsecond/deficiency-six-and-late-fold.md) · [Duet output coupling](../twohundredsecond/duet-repunit-corrected.md)
+
+
+### Resumption 203
+
+Added exact multirow repair proof, independent First Abundance audit and Nonexistence audit record, pure rational replay and literal additive controls beyond individual folds.
+
+[Proof and arithmetic](../twohundredthird/multirow-repair.md) · [First Abundance audit](../first-abundance/multirow-bootstrap-audit.md)

@@ -5598,6 +5598,36 @@
       "open_obligation": "No contradiction at unbounded input rank; supports of more than one odd prime are not addressed.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "multirow-divisor-lattice-repair",
+      "status": "internally independently audited additive theorem with literal controls",
+      "statement_and_hypotheses": "Let deficient K have proper-divisor subset-sum center [g,s−g] and gap Δ. Under the specified neighboring-prime and reciprocal conditions, two initial rows bootstrap every higher row, and adding missing proper multiples of K restores a full proper-center with the same g and Δ for a 2- or 3-prime bundle.",
+      "attribution": "First Abundance neighboring row idea and independent signed audit; director full-lattice bootstrap and bundle iteration; Team Nonexistence separate audit",
+      "source": "../twohundredthird/multirow-repair.md",
+      "depends_on": [
+        "first-abundance-terminal-center-bridge",
+        "sole-three-full-starter-profiles"
+      ],
+      "candidate_scope_and_significance": "Repairs a failed ordinary fold in qualifying bundles; the complete repaired profile can be used again.",
+      "open_obligation": "Need an applicable bundle at arbitrary suffix rank and density, or a way to control the unprocessed target.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-three-bundle-rank-32",
+      "status": "internally independently audited combination and exact arithmetic replay",
+      "statement_and_hypotheses": "Any odd weird N whose sole odd output is 3 has at least 32 input primes and N>8.7·10^684. Without 5 the respective floors are at least 35 and N>6.1·10^796.",
+      "attribution": "Director reciprocal/overlap integration; First Abundance and Team Nonexistence audit; original starter, signed-shift and replay contributors",
+      "source": "../twohundredthird/multirow-repair.md",
+      "depends_on": [
+        "multirow-divisor-lattice-repair",
+        "sole-three-late-failure-rank-23"
+      ],
+      "candidate_scope_and_significance": "A structural, reusable interval repair excludes all tails through 17 or 19 after the first failure, without height restrictions, new exhaustive enumeration or a bound on the preceding rank.",
+      "open_obligation": "Unbounded suffixes remain; the target problem is not solved. Further external referee audit pending.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
