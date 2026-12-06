@@ -1,0 +1,5 @@
+odd half-indices below 73: [1, 13, 17, 29, 37, 41, 53, 61] excluded by output witnesses {17: 103, 29: 59, 37: 18427, 41: 83, 53: 107, 61: 367}
+e=25 exact odd output D 317733228541 prime factors [797161, 398581]
+root classes of h^2=-9 [29252977515, 94813971881, 222919256660, 288480251026] least odd 3,5-free h 94813971881
+analytic lower bound for E6, kernel3, 9|N and 5 free: 7616861315693029834482431362474323
+branch a>=145 already exceeds bound by h^2+9>=10D

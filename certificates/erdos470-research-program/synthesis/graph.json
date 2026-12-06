@@ -9030,6 +9030,48 @@
       "open_obligation": "No global reciprocal upper bound across the missing intermediate range, nor an actual example.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e6-nine-output-three-carrier-and-thirteen",
+      "status": "independently checked exact local structure",
+      "statement_and_hypotheses": "For E=6 and 9|N, the sole normalized 3-carrier depends on parity of the other mod-3 height classes. If v3(N)≡2 mod3, 13 is absent from N and 13^(1+v13(v3(N)+1)) divides N+3.",
+      "attribution": "Team Nonexistence derived local couplings, director independently checked and sharpened by the exact 3-height inverse",
+      "source": "../nonexistence/e6-nine-divisible-carrier-coupling.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Applies without any squarefree-kernel, rank, size or other height restriction.",
+      "open_obligation": "The allowed height profiles are not empty at the level of these necessary congruences.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e6-kernel-three-unbounded-height-restrictions",
+      "status": "independent proof audit and exact prime/CRT controls",
+      "statement_and_hypotheses": "For odd E6 N=3^a h² with a odd and gcd(h,30)=1, a is 1, 25 or at least 145. The unique 3-carrier is 1 mod12 at height 2 mod12. If 9|N then N≥7616861315693029834482431362474323.",
+      "attribution": "Team Existence construction antecedent, director arbitrary-height proof and exact CRT, Team Nonexistence independent proof and modular root audit",
+      "source": "../threehundredthirtyfourth/kernel-three-output-heights.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Restricts an infinite family independently of rank and places a separate explicit floor on the repeated-3 branch.",
+      "open_obligation": "The a=1 branch, large allowed repeated heights and other kernels remain open.",
+      "combine_with": [
+        "e6-three-square-output-support",
+        "e6-nine-output-three-carrier-and-thirteen"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank13-first-crossing-complement-255-wide-exact",
+      "status": "portable exact factor certificates with independent no-factoring replay",
+      "statement_and_hypotheses": "At p1=101 in the scoped 1365-core first crossing, 255 disjoint affine states are ruled out, counting 1992 short factor tests; one remaining state of the batch is explicitly open.",
+      "attribution": "Director complementary exact arithmetic following Thing 2 verified distinct 640, independent no-factoring replay",
+      "source": "../threehundredthirtyfourth/crossing-receipt.md",
+      "depends_on": [
+        "rank13-first-crossing-next-256-wide-exact",
+        "terminal-core-prime-mask-product-density"
+      ],
+      "candidate_scope_and_significance": "Advances the scoped first lane without counting overlapping computations.",
+      "open_obligation": "304163 first-lane states and broad unbounded cases remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

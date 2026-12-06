@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R334 independently audits the rank-free excess-six kernel-3 proof, including six modular prime witnesses and four CRT classes. It maintains one unfinished finite search, and replays 255 disjoint terminal certificates after Thing 2’s prior 640. [R334 artifacts](../threehundredthirtyfourth/RESUME.md)
+
 R332 verifies genuine signed C47 by an exact floating-free replay, independently audits 1,398,882 and 361,709 gcd-augmented tree states, and proves the low-support cyclotomic sieve for the squarefree 3h² design. [R332 artifacts](../threehundredthirtysecond/RESUME.md)
 
 R331 records the first-abundance specialist’s forcing theorem, the director product lemma and independent audit, plus exact controls. All 256 additional wide resultants, including four long retries, have recursive primality and complete small-divisor checks. [R331 evidence](../threehundredthirtyfirst/RESUME.md)

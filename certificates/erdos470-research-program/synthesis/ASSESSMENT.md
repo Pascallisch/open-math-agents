@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R334 joins the squarefree-cofactor construction with the general 3-carrier structure. At E6 and squarefree kernel 3 the 3-height is 1, 25, or at least 145, with a separate exact CRT floor when 9 divides N. The arbitrary-kernel 3-height inverse remains useful. This is a restricted structural theorem, not a global exclusion. [R334](../threehundredthirtyfourth/RESUME.md)
+
 R332 establishes the unrestricted-prime/rank \(10^{60}\) floor for exact E6 with 3 and 5 absent, extending the genuine Duet C47 residue tree by unitary coprimality and a separately replayed deficient-shell computation. The constructive 3h² route has finite support obstruction and a precise analytic tail gap. [R332](../threehundredthirtysecond/RESUME.md)
 
 R331 proves exact first-abundance dominance and an obstruction to forcing two low-target cuts independently. The normalized predecessor deficiencies are coupled through the uncut core. Exact factor certificates close the next 256 wide p=101 states, but leave the first crossing open. [R331](../threehundredthirtyfirst/RESUME.md)
