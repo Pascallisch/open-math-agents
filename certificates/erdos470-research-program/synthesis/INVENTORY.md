@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R335 derives and independently audits the normalized height bound, checks 2,373,501 coefficients and independently regenerates the two large-base cores and complete terminal factor pairs. [R335 artifacts](../threehundredthirtyfifth/RESUME.md)
+
 R334 independently audits the rank-free excess-six kernel-3 proof, including six modular prime witnesses and four CRT classes. It maintains one unfinished finite search, and replays 255 disjoint terminal certificates after Thing 2’s prior 640. [R334 artifacts](../threehundredthirtyfourth/RESUME.md)
 
 R332 verifies genuine signed C47 by an exact floating-free replay, independently audits 1,398,882 and 361,709 gcd-augmented tree states, and proves the low-support cyclotomic sieve for the squarefree 3h² design. [R332 artifacts](../threehundredthirtysecond/RESUME.md)

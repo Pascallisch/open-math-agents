@@ -9072,6 +9072,37 @@
       "open_obligation": "304163 first-lane states and broad unbounded cases remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e6-three-normalized-height-bound",
+      "status": "independent proof review and exact modular derivation",
+      "statement_and_hypotheses": "For exact E6 and 3|N=QM, Q=3^a, C=3σ(M)−4M is positive and N≥Q(3Q−10). If M is square C≡5 mod12. For nonsquare M 4|C; at odd a, C≡4 mod8. For even a, 8|C forces C≡8 mod16 and one odd-exponent cofactor base 3 mod8.",
+      "attribution": "Director exact normalization and dyadic proof, Team Nonexistence independent substantive rederivation, prior R334 square output restriction",
+      "source": "../threehundredthirtyfifth/nine-normalized-height.md",
+      "depends_on": [
+        "e6-kernel-three-unbounded-height-restrictions"
+      ],
+      "candidate_scope_and_significance": "Binds a single repeated prime at unrestricted rank. With R326, also forces a large square core in two normalized classes.",
+      "open_obligation": "Rank-unrestricted other excess and unrestricted values of C are still open.",
+      "combine_with": [
+        "excess-six-at-most-three-odd-exponents-bounded-core"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e6-nine-upper-height-and-two-large-shell",
+      "status": "completed exact coefficient traversal and independent shell replay",
+      "statement_and_hypotheses": "No 5-free odd E6 solution N≤10^24 and 9|N has a≥18 or has at least two input primes ≥10^6. Exactly 2,373,501 coefficients and 2,174 survivor factorizations cover the upper heights; rederived both small shell cores, and replayed all shorter factors.",
+      "attribution": "Director coefficient-space traversal and independent Python reconstruction of the shell; initial R334 C++ shell and modular certificates",
+      "source": "../threehundredthirtyfifth/nine-normalized-height.md",
+      "depends_on": [
+        "e6-three-normalized-height-bound",
+        "e6-kernel-three-unbounded-height-restrictions"
+      ],
+      "candidate_scope_and_significance": "Excludes a precise union of windows with no rank or other-height conditions.",
+      "open_obligation": "The ≤10^24 tree at lower 3-height and at most one large base is still running.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
