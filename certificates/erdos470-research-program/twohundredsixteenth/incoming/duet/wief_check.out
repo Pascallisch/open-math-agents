@@ -1,0 +1,24 @@
+l=317 m=79 p=15971: v_l=2, cofactor 323 digits, single prime power: False
+l=317 m=79 p=4973: v_l=2, cofactor 284 digits, single prime power: False
+l=331 m=11 p=4483: v_l=2, cofactor 32 digits, single prime power: False
+l=367 m=61 p=4451: v_l=2, cofactor 214 digits, single prime power: False
+l=367 m=61 p=7193: v_l=2, cofactor 227 digits, single prime power: False
+l=373 m=31 p=10357: v_l=2, cofactor 116 digits, single prime power: False
+l=379 m=7 p=11489: v_l=2, cofactor 20 digits, single prime power: False
+l=389 m=97 p=3559: v_l=2, cofactor 336 digits, single prime power: False
+l=419 m=11 p=4909: v_l=2, cofactor 32 digits, single prime power: False
+l=431 m=43 p=4813: v_l=2, cofactor 150 digits, single prime power: False
+l=439 m=73 p=10259: v_l=2, cofactor 284 digits, single prime power: False
+l=457 m=19 p=2069: v_l=2, cofactor 55 digits, single prime power: False
+l=659 m=47 p=8369: v_l=2, cofactor 175 digits, single prime power: False
+l=1553 m=97 p=2741: v_l=2, cofactor 324 digits, single prime power: False
+l=1877 m=67 p=1091: v_l=2, cofactor 194 digits, single prime power: False
+l=1889 m=59 p=5651: v_l=2, cofactor 212 digits, single prime power: False
+l=2137 m=89 p=9277: v_l=2, cofactor 343 digits, single prime power: False
+l=2393 m=23 p=431: v_l=2, cofactor 52 digits, single prime power: False
+l=2833 m=59 p=479: v_l=2, cofactor 149 digits, single prime power: False
+l=2969 m=53 p=9157: v_l=2, cofactor 200 digits, single prime power: False
+l=3109 m=37 p=10103: v_l=2, cofactor 138 digits, single prime power: False
+l=3659 m=59 p=4093: v_l=2, cofactor 203 digits, single prime power: False
+l=15377 m=31 p=2251: v_l=2, cofactor 93 digits, single prime power: False
+survivors (dual blocks with a squared output): []

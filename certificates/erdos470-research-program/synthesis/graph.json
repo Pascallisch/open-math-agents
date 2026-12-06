@@ -6032,6 +6032,61 @@
       "open_obligation": "Does not bound the gap and variance tuples or impose the actual signed arithmetic equation.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-small-dual-valuation-capacity",
+      "status": "signed collaborator lemma and internally independently audited synthesis",
+      "statement_and_hypotheses": "With two odd divisor-sum outputs above 313, small dual prime-successor blocks at bases at most 100000 have distinct primitive exponent vectors. Their valuations have exact totient-shell lower bounds and at each successor m there are at most min((m−1)²,2m−1) such blocks.",
+      "attribution": "Claude Duet signed checkpoint 33; director valuation and Hensel inequalities; Team Nonexistence audit and CRT sharpening",
+      "source": "../twohundredsixteenth/dual-block-depth.md",
+      "depends_on": [
+        "two-large-output-many-dual-small-blocks"
+      ],
+      "candidate_scope_and_significance": "Converts numerous dual blocks into high output powers; bounds each successor at an arbitrary total rank.",
+      "open_obligation": "Does not exclude two unbounded output primes or all-mixed configurations.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-small-dual-two-window-replay",
+      "status": "independently reproduced exact bounded exclusions",
+      "statement_and_hypotheses": "At odd-prime bases ≤15991, lengths 3,5,7 generate 659 distinct dual output pairs and no squared dual. At the same base bound and m≤97, no squared output 313<ℓ≤20000000 can belong to a dual block.",
+      "attribution": "Duet signed checkpoint 33; director independent checked factorization, mod-prime roots, Hensel lifts and exact compositeness and root replay",
+      "source": "../twohundredsixteenth/dual-block-depth.md",
+      "depends_on": [
+        "duet-small-dual-valuation-capacity"
+      ],
+      "candidate_scope_and_significance": "Forces a longer successor or larger squared output in at least two of three dual blocks under the stated base cutoff.",
+      "open_obligation": "Does not close the mixed arms at higher lengths, output primes or base ranges.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-maximal-deficiency-five-core-gate",
+      "status": "independent external referee verdict and director exact deduction",
+      "statement_and_hypotheses": "At a largest violating three-base denominator in the pinned D=5 case, E=4 and either 3^4 divides C or a prime from 11,17,19,23,29,31,37,41,43 divides C. When v3(C)=2 the exterior singleton is nonsquare mod 13; when v7(C)=4 it is square mod 2801.",
+      "attribution": "Dot (Thing 1) audited the terminal and derived the core gate; director independently checked the gaps and derived the residue screens",
+      "source": "../twohundredsixteenth/incoming/dot/INTAKE.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Stronger arithmetic and small-prime restrictions on the maximal violating denominator.",
+      "open_obligation": "An arbitrary violating denominator can change rank under enlargement. The surviving D=5 and D=4 cases are open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "clustered-terminal-exponent-profile",
+      "status": "director proof from an internally independently audited theorem; derived version awaiting audit",
+      "statement_and_hypotheses": "For fixed R,D and κ, a signed terminal with C<p_i≤κC and |d(Ck)|≤D=d(C) at sufficiently large C has sorted exterior exponents a_j≤Σ_{i<j}a_i+R−j+1. Fixed critical gap rays thereby need only a finite set of exact polynomial tests.",
+      "attribution": "Director deduction extending the earlier top-deficiency recurrence via the R215 dominant interval",
+      "source": "../twohundredsixteenth/clustered-exponent-profile.md",
+      "depends_on": [
+        "fixed-support-factorial-exponent-inverse",
+        "critical-gap-nearest-core-inversion"
+      ],
+      "candidate_scope_and_significance": "Removes the arbitrary exponent profile once a bounded-ratio family is fixed, before bases or core factorization are known.",
+      "open_obligation": "Wide support and even the nonidentity of all ray polynomials remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
