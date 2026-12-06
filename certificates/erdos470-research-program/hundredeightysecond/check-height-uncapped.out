@@ -1,0 +1,8 @@
+seed_a 6 repeat_at -1 nodes 4826 prime_steps 47360 terminal 42535 hits 0
+seed_a 4 repeat_at -1 nodes 73918 prime_steps 5154769 terminal 5080852 hits 0
+seed_a 2 repeat_at 0 nodes 54381 prime_steps 3808412 terminal 3754032 hits 0
+seed_a 2 repeat_at 1 nodes 49876 prime_steps 2843600 terminal 2793725 hits 0
+seed_a 2 repeat_at 2 nodes 39089 prime_steps 1607109 terminal 1568021 hits 0
+seed_a 2 repeat_at 3 nodes 1170482 prime_steps 1170481 terminal 905628 hits 0
+seed_a 2 repeat_at 4 nodes 1233052 prime_steps 1233051 terminal 704749 hits 0
+seed_a 2 repeat_at -1 nodes 184833 prime_steps 45094133 terminal 44909301 hits 0

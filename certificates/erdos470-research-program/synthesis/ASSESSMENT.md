@@ -294,3 +294,7 @@ Dot's independent replay confirms the original exact one-fresh-prime theorem and
 ### The 221 endpoint is an exact arithmetic target
 
 Duet's signed proof, checked independently by the director and Team Nonexistence, shows that the genuine small-deficiency 221 residual cannot give semiperfection. The low divisors supply at most 30 units of cubic coefficient, but its actual excess requires 44. Together with the earlier omission certificates this makes the whole original minimum-deficiency triple family equivalent to an explicit prime-and-divisor-sum existence condition. A general five-digit test gives an additional prime pattern, including a previously unavailable arithmetic route through a deficit-one precursor. Both require actual unconstructed cores.
+
+### A finite height result need not inherit an all-height prime cutoff
+
+Thing 2's core-height result now has an independent exact traversal using an analytic first-prime bound of 523, with the newly necessary seed-height-six profile included. The previously reported all-height first-prime exclusions are separate. At arbitrary size the even cyclotomic reciprocity has also been extended to odd divisors of the exponent half-index. If the half-index is divisible by three, it must contain that prime only once and all its other prime divisors must be 1 mod4. This applies only to the precise rank-unrestricted single-odd deficiency-six equation. Primary literature identifies the exact near-triple core catalogue and bounds the distinct almost 2-hyperperfect input, without settling either open construction.

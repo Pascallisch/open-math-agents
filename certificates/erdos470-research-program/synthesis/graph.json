@@ -4794,6 +4794,48 @@
       "open_obligation": "No exact nonsquare U construction; other pairs remain.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank-thirteen-core-height-free-first-ceiling",
+      "status": "independently reproduced computation and exact bounds",
+      "statement_and_hypotheses": "H=105·13^a times five distinct fresh odd prime powers, a positive even, and σ(H)=2H−6 implies H>3.2·10^22. No prior prime ceiling 251 is used. Under the existing four-tail reduction this gives N>6.71·10^112.",
+      "attribution": "Thing 2 height report; director separate exact first-prime bound 523 and C++ exhaustive replay through 60,958,915 prime steps including a=6",
+      "source": "../hundredeightysecond/height-without-first-prime-ceiling.md",
+      "depends_on": [
+        "thing2-1365-rank13-prefix-verified"
+      ],
+      "candidate_scope_and_significance": "Certifies the core height independent of the unresolved all-height first-prime reports.",
+      "open_obligation": "Larger core heights and exact prime supports remain; the N transformation still assumes the prior reduction.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficiency-six-odd-half-index-reciprocity",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For H=105p^aU² of deficiency six with fresh unique odd p^a, let m=(a+1)/2. Every odd h|m forces (p^h+1/5)(p^h+1/7)=1. If 3|m, then m has exactly one factor of 3 and all prime factors of m/3 are 1 mod4, with p=2 mod5 and p=2 or 4 mod7.",
+      "attribution": "Thing 2 even-h transfer; director odd-h theorem and tabulation; Team Nonexistence independent audit",
+      "source": "../hundredeightysecond/odd-cyclotomic-half.md",
+      "depends_on": [
+        "complementary-block-reciprocity"
+      ],
+      "candidate_scope_and_significance": "Restricts the factorization of a+1 and several congruence classes in a genuinely arbitrary-height exact deficiency equation.",
+      "open_obligation": "Mixed odd blocks and surviving one-block exponent factors remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "three-free-deficit-one-literature-floor",
+      "status": "literature result and exact reduction",
+      "statement_and_hypotheses": "An odd 3-free T>1 with 2σ(T)=3T−1 gives odd deficiency-two 3T. Published bounded computation and primary OEIS catalogue force 3T>10^28. The exact deficit-three M locus is catalogued but admits no coverage inference from its table.",
+      "attribution": "Alekseyev published deficiency-two census, primary OEIS A191363 and A395060; literature scout source review and director reduction",
+      "source": "../hundredeightysecond/literature-and-controls.md",
+      "depends_on": [
+        "near-triple-witness-plane"
+      ],
+      "candidate_scope_and_significance": "Imports a bounded result on a supporting equation and prevents repeating an easy positive-sign or small-height scan.",
+      "open_obligation": "Does not establish nonexistence of 3-free almost 2-hyperperfect T or a qualifying near-triple M.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,0 +1,9 @@
+seed exponent 2 repetitions 0 minimizing first prime 499 floor 538464754812291708
+seed exponent 2 repetitions 1 minimizing first prime 293 floor 200681761557028902328
+seed exponent 2 repetitions 2 minimizing first prime 233 floor 52254447523717306702417
+seed exponent 4 repetitions 0 minimizing first prime 523 floor 114734407953374867581
+seed exponent 4 repetitions 1 minimizing first prime 313 floor 44753044329108738587137
+seed exponent 6 repetitions 0 minimizing first prime 523 floor 19417345217971107335488
+seed exponent 6 repetitions 1 minimizing first prime 313 floor 7576009402067022922717573
+seed exponent 8 repetitions 0 minimizing first prime 523 floor 3281558596070969092584593
+checked independent patterns: 8 {'nodes': 2810457, 'prime_steps': 60958915, 'terminal': 59758843, 'hits': 0}
