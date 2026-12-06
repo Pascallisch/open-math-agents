@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R273 completely classifies attainable odd-prime output valuations at a fixed terminal product residue, including the first-valuation gap and a conditional exponential rank cost. Pure local constraints do not prove the global equation. [Proof and audit](../twohundredseventythird/odd-prime-valuation-spectrum.md)
+
 R272 verifies the coverage and arithmetic of Thing 2’s rank-specific H>10^30 and cap 223 returns, without repeating the terminal traversals. Added a general modulo-4/8 refinement of the normalized terminal-product gate. [Intake](../twohundredseventysecond/incoming/thing2/INTAKE.md) · [Gate proof](../twohundredseventysecond/parity-terminal-gate.md)
 
 R271 proves exact lower-row complementary transfer, but the connected support and mandatory-row estimates rule out sparse uses in the distributed low-excess branch. The reverse square-pair sieve fails on the actual core, and single-prime-power cores are now excluded there. [Rows and audit](../twohundredseventyfirst/row-hypergraph.md) · [Reverse construction](../twohundredseventyfirst/reverse-square-pair-remnant.md)

@@ -7502,6 +7502,20 @@
       "open_obligation": "Necessary arithmetic only; no search or global proof.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "odd-prime-terminal-exact-spectrum",
+      "status": "internally independently audited exact local classification and conditional abundance bound",
+      "statement_and_hypotheses": "For variable odd prime inputs and fixed heights, product residue mod an odd ℓ determines the exact possible valuation set of σ(R) by a singleton/ray convolution and a closed minimum. If all e_i≡−1 mod ℓ−1 and product residue is identity, the first increment above the baseline is impossible. A shared core modulus can force r>exp(Mδ/A−1).",
+      "attribution": "Director theorem, arithmetic bridge and exact controls; Team Nonexistence independent audit",
+      "source": "../twohundredseventythird/odd-prime-valuation-spectrum.md",
+      "depends_on": [
+        "normalized-terminal-parity-gate-refinement"
+      ],
+      "candidate_scope_and_significance": "Locally sharp restrictions at arbitrary rank, with explicit limits of purely odd-prime residue floors.",
+      "open_obligation": "Does not give a useful modulus for every candidate or prove a global terminal equation.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

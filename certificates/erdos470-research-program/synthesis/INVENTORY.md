@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R273 personally derived and checked the exact residue-preimage / valuation table, closed group-product minimum and abundance bound, with independent Team Nonexistence audit and exact controls. [Evidence](../twohundredseventythird/odd-prime-valuation-spectrum.md)
+
 R272 checked both Thing 2 body-signed research returns, all 489 height scopes, all-height primary/alternate windows and their exact endpoints, and the base and refined parity gates. [Proofs and checked scope](../twohundredseventysecond/RESUME.md)
 
 R271 checked First-Abundance complementary rows and literal N=15015 control, plus the typed hypergraph, depth and Hoeffding barriers. Reviewed Team Existence reverse sieve and modular exclusion, with separate exact controls. [Proofs and evidence](../twohundredseventyfirst/RESUME.md)
