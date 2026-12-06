@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R308 derived the exact signed polynomial for arbitrary even last height and verified its positivity and high-spread applications independently with Team Nonexistence, plus 25,823 formal exact arithmetic controls. [Proof and replay](../threehundredeighth/RESUME.md)
+
 R307 checked both Thing 2 returns at 63480daf. Literal divisors verified 15,840 conductor menu counts, and independent reconstruction matched all 405 height patterns, 676 receipts and six arithmetic counters. [Archive and replays](../threehundredseventh/thing2-third-conductor.md)
 
 R306 reviewed actual correction chronology, compactness, finite robustness and independently generated two exact feasibility tests for all 14,535 schedules. Team Nonexistence reproduced the profile counts and effective bounds. [Review and replay](../threehundredsixth/RESUME.md)

@@ -8230,6 +8230,21 @@
       "open_obligation": "No other rank/support covered; no repeated full arithmetic run.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "signed-even-last-block-short-eliminant",
+      "status": "internally independently audited exact general divisibility, positivity and high-spread deduction",
+      "statement_and_hypotheses": "For odd H=A q^b r^c of exact positive deficit D with fresh primes r>D+1 and even c≥2, j=2Aq^b−d(Aq^b)r is positive and q^b divides the signed alternating polynomial F_c(S,j(q−1)), S=σ(A). If j≥2D or S>2D(q−1), either q^(b/c)≤4A or r^c≤4A q^(b+1−b/c). At R306 high spread z>4+ε, (2,6,2) fails and r≤p^(9/2+o(1)) without kernel parity assumptions.",
+      "attribution": "Director signed modular elimination and scale synthesis, Team Nonexistence independently checked the general and square equations, positivity, and scope; 25823 exact formal controls",
+      "source": "../threehundredeighth/signed-last-square-eliminant.md",
+      "depends_on": [
+        "deficiency-six-three-block-event-polytope",
+        "deficit-six-even-block-double-rounding"
+      ],
+      "candidate_scope_and_significance": "Provides a new two-block divisibility gate at arbitrary even last height, and rules out one branch the pure event envelope could not see.",
+      "open_obligation": "Small-j positivity not unconditional for general cores; (2,4,2) at permitted spread, lower-spread cases and full problem open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

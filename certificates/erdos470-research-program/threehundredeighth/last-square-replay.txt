@@ -1,0 +1,4 @@
+2 symbolic identities; 25823 formal exact controls, 25823 nonzero certified controls
+Formal S not asserted to equal the actual divisor sum.
+(2,4,2): maximum y 2, minimum b*y-z 1/2
+(2,6,2): maximum y 6/5, minimum b*y-z 2

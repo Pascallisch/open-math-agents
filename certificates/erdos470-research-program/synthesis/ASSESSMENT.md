@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R308 derives an exact modular eliminant for arbitrary even last height. It rules out the R306 (2,6,2) profile above fixed logarithmic spread four and improves the global three-block largest-prime exponent from 5 to 9/2 in that regime. Lower-spread cases remain. [Proof](../threehundredeighth/signed-last-square-eliminant.md)
+
 R307 verifies Thing 2’s third-prime conductor restriction for exact deficit six, sharpening the distinct-successor threshold, and separately checks his new rank-13/1365 height coverage through 10³². The latter validation is not another arithmetic traversal. [Proofs and exact evidence](../threehundredseventh/thing2-third-conductor.md)
 
 R306 uses all actual events in the three-block deficit-six regime to sharpen the old exponent-sum bound from 38 to 18, with 34 exact ordered profiles surviving at arbitrary spread. No arithmetically realized candidate was inferred from a relaxed cell. [Proof and table](../threehundredsixth/three-block-event-polytopes.md)

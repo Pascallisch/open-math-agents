@@ -1,0 +1,7 @@
+# Resumption R308 — uniform signed eliminant for any even last height
+
+An exact two-block signed equation H=A q^b r^c yields Sr≡−j(q−1) mod q^b with S=σ(A), and an explicit short alternating polynomial of degree c divisible by q^b. For even c this polynomial is positive when j≥2D or S>2D(q−1), so either q^(b/c)≤4A or r^c≤4A q^(b+1−b/c). Square c=2 has sharper constants. The director's algebra, positivity, unbounded-height size gate and high-spread scope were independently checked by Team Nonexistence. Replay covers 25,823 formal exact pairs, algebraic identities, and the two exact high-spread polygons without substituting any frozen heights for the general theorem.
+
+For R306's three-block exact negative-six regime, the strong spread branch above level four no longer needs odd-height kernel assumptions: S≫p³≫q and the gate applies even to small j. (2,6,2) cannot survive above level four, and in the remaining (2,4,2) branch r≤p^(9/2+o(1)), improving the whole-regime bound from p^5. No assertion covers the full (2,6,2) profile below that scale, other profiles, more outliers or the low-excess additive gap. [Proof and evidence](signed-last-square-eliminant.md).
+
+Next try to couple several such congruences using the same j for all input blocks around one last block. In the high-spread (2,4,2) residue, the quotient of the displayed exact polynomial may give a second useful integrality gap. Retain all small-j cases except when a stated positivity condition captures them. Keep original lead, 11-member roster, worker alerts and hourly native review.
