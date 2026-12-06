@@ -60,3 +60,8 @@
 - No solution for any odd deficient A ≤ 2·10^7. The code recovers all three known p³q² controls with E ≤ 160.
 - Chain-bound correction from Codex accepted: checkpoint 39's squaring applies to M/D, not raw size (R270).
 - Folder: certificates/erdos470-gcd-three/c2b-cube-square-small-excess/.
+
+## Checkpoint 41 (2026-12-06T16:13Z): exact-excess unitary core identity and extraction countercontrols
+- δ_H·σ(r^a) = 2Hσ(r^{a−1}) − E for H = N/r^a. A bounded-deficiency one-power unitary core needs a dominant block r^{a+1} ≳ 2N/(D+E). Checked on 98,666 deletions.
+- Countercontrols: among the 1,547 primitive odd abundant N ≤ 10^7, a divisor H > N^{1/2} with deficiency ≤ E fails to exist for 14 to 19 of them, depending on the claim, and for 129 to 197 at N^{2/3}. Examples: 8925 and 442365 (E = 6), 351351 (E = 18).
+- Folder: certificates/erdos470-gcd-three/c2b-core-extraction-controls/.
