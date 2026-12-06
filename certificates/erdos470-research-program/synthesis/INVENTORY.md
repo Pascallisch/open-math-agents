@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R306 reviewed actual correction chronology, compactness, finite robustness and independently generated two exact feasibility tests for all 14,535 schedules. Team Nonexistence reproduced the profile counts and effective bounds. [Review and replay](../threehundredsixth/RESUME.md)
+
 R305 checked Duet C43 source and all signed artifact hashes, then independently swept 49,203,397 deficient cores and certified all seven rare factor fallbacks. [Evidence](../threehundredfifth/duet-c43-verified.md)
 
 R304 derived and independently audited the signed non-equality rule, actual denominator correction and maximizing event exchanges. Exact replay checked 11,791 rational events across 10,275 decompositions and the finite maxima for k up to four. [Resumption](../threehundredfourth/RESUME.md)

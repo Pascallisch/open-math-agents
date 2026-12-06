@@ -8186,6 +8186,21 @@
       "open_obligation": "m>10^8, other odd-block heights and rank are not covered.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficiency-six-three-block-event-polytope",
+      "status": "internally independently audited limiting/effective envelope and dual exact projections",
+      "statement_and_hypotheses": "At deficit six with three ordered even-height fresh blocks p<q<r and log M/log p≤1+o(1), the actual chronology forces one of 34 ordered height triples, total ≤18, and q≤p^(2+o(1)), r≤p^(5+o(1)), H≤p^(33+o(1)). Same profiles effectively at log p≥30000 and M≤p^(1+10^−4), with explicit padded log bounds. Applies to R301 exactly-three first fold failure.",
+      "attribution": "Director all-events-before-marker and signed limit/effective reductions; Team Nonexistence independent audit; 14535 exact schedule tests by distinct vertex and elimination methods",
+      "source": "../threehundredsixth/three-block-event-polytopes.md",
+      "depends_on": [
+        "optimized-signed-stop-marker-arbitrary-core",
+        "deficit-six-even-block-double-rounding"
+      ],
+      "candidate_scope_and_significance": "Reduces this open arbitrary-spread, arbitrary-height triple case to a small list of exact arithmetic shapes without a prime search.",
+      "open_obligation": "No numerical realization of a relaxed cell implied; three-block existence, ≥4 outliers and low-excess coverage remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

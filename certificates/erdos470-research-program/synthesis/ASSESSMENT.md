@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R306 uses all actual events in the three-block deficit-six regime to sharpen the old exponent-sum bound from 38 to 18, with 34 exact ordered profiles surviving at arbitrary spread. No arithmetically realized candidate was inferred from a relaxed cell. [Proof and table](../threehundredsixth/three-block-event-polytopes.md)
+
 R305 independently reproduces Duet C43: no excess-six number with two outside singleton primes and an odd square core m² with m≤10^8. This is a scoped computational exclusion, separate from the rank-fixed R304 bound. [Proof and signed return](../threehundredfifth/duet-c43-verified.md)
 
 R304 gives an effective size bound linear in the signed residual at arbitrary fixed exterior count, for every odd deficient or weird number. Exact matching of each saturation correction to its own base improves the event exponent. In the deficiency-six fold obstruction, three remaining blocks have total exponent at most 38 even with arbitrary prime spread. [Proof](../threehundredfourth/signed-optimized-stop-marker.md)
