@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R324 implements two exact height inverses with native arithmetic and guarded GMP, then checks both full bounded-core traversals. Team Existence independently reviewed the smallest-powered branch and wrote a GMP control, and Team Nonexistence independently audited the signed endpoint and middle-powered code. A literal small sieve, 307 actual signed controls and 27 independent interval endpoint checks are recorded. [Exact scope](../threehundredtwentyfourth/RESUME.md)
+
 R323 independently reconstructed the C45 weird-only search and extended the core bound, with separate positive controls and six independently reconstructed wider intervals. It introduced and audited the ordered largest-powered inverse and ran all 226,536,088 positions of its bounded-core application. [Proof and receipts](../threehundredtwentythird/RESUME.md)
 
 R322 separately read and replayed Thing 2's two newest returns, checked 111 disjoint slice receipts and reran the b=6 and original b=5 fallback arithmetic by exact independent endpoints. All listed C45 wide windows are now independently closed, while Duet's full direct traversal and coverage of the list remain independently unverified. The director verified First-Abundance's two literal controls and the chosen-anchor progression argument. [Evidence and attribution](../threehundredtwentysecond/RESUME.md)

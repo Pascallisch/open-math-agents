@@ -8655,6 +8655,49 @@
       "open_obligation": "If a hypothetical three-odd-exponent input survives, one of the two smaller marked primes must repeat; the general problem remains open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "signed-middle-power-even-complement-with-unique-underpole",
+      "status": "internally independently audited exact signed endpoint and actual arithmetic controls",
+      "statement_and_hypotheses": "For N=B q^a r with q<r fresh odd, a≥3, deficient B and Bq^a, and |E|≤σ(B), the sign of A=(2B−σ(B))q−2B gives a unique q=floor(2B/(2B−σ(B))) if A<0, and an exact even-asymptote bound/complementary single quotient for q^a if A>0.",
+      "attribution": "Director and independent Team Nonexistence proof, sign/overflow audit and 307 actual signed controls",
+      "source": "../threehundredtwentyfourth/smaller-powered-endpoints.md",
+      "depends_on": [
+        "signed-largest-power-after-singleton-deficiency-bound"
+      ],
+      "candidate_scope_and_significance": "Eliminates most heights without multiplying two large blocks and applies to arbitrary fixed core rank.",
+      "open_obligation": "Does not settle the surviving q or either terminal when both are repeated.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "excess-six-three-marked-at-most-one-repeated-closed-through-1e8",
+      "status": "complete exact bounded-core checks, independent analytic and source audits",
+      "statement_and_hypotheses": "An excess-six odd weird N with exactly three distinct odd-exponent prime bases and remaining odd square core m², m≤10^8, must have at least two of those exponents ≥3. The two smaller powered orders are now excluded in addition to the R323 largest-powered order and three singletons.",
+      "attribution": "Director two complete native/GMP runs and independent endpoint controls, Team Existence smallest-power source audit and GMP comparator, Team Nonexistence middle and signed proof audit",
+      "source": "../threehundredtwentyfourth/smaller-powered-endpoints.md",
+      "depends_on": [
+        "excess-six-three-odd-heights-two-smallest-singletons-through-1e8",
+        "signed-middle-power-even-complement-with-unique-underpole"
+      ],
+      "candidate_scope_and_significance": "Closes the at-most-one-powered E6 three-odd-exponent lane independent of the size of the largest marked prime.",
+      "open_obligation": "Two or three powered markings, larger core, other excess and unrestricted Erdős 470(i) remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-r321-verified-strict-primitivity-extended-200000760000723",
+      "status": "actual body-attested referee return independently replayed",
+      "statement_and_hypotheses": "Every odd weird N of E≤200000760000723 has all proper divisors deficient. The R321 predecessor proof extends by the exact prime gap, the ℓ≥3 coefficient refinement, and updated ℓ=1,2 scans.",
+      "attribution": "Dot 22bafd0b and ACK 3f450714; director replays and corrects the prime-square identity; Fang search input",
+      "source": "../threehundredtwentyfourth/incoming/dot/INTAKE.md",
+      "depends_on": [
+        "strictly-primitive-odd-weird-through-2e14"
+      ],
+      "candidate_scope_and_significance": "A small exact extension of the conditional strict-primitivity range and independent named referee confirmation of R321.",
+      "open_obligation": "Still no exclusion inside the primitive range and no unrestricted excess bound.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

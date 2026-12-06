@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R324 closes both smaller-powered orderings through square core m≤10^8, so every excess-six odd weird input in the three-odd-exponent lane at that core size must repeat at least two marked primes. The unique negative-side base and the complementary last-singleton endpoint also apply at arbitrary core rank for a specified signed range. [Proof and replays](../threehundredtwentyfourth/smaller-powered-endpoints.md)
+
 R323 verifies two complete ordered excess-six exclusions through odd square core m≤10^8. The all-singleton case uses an independent filtered replay of C45 and six regenerated wider intervals. The second case permits any odd exponent on the largest prime provided the two smaller odd-exponent primes are singletons. The new terminal bound itself works over a deficient core with no rank restriction. [Exact scope and arithmetic](../threehundredtwentythird/ordered-excess-six.md)
 
 R322 independently certifies exponent 13≤8 in Thing 2's scoped rank-13/1365 all-singleton core. It also completes a separate audit of all 1,370 listed Duet C45 wide windows, without independently repeating the roughly 10.36 billion direct middle-base tests. The portable part is an exact CRT spacing bound at arbitrary core rank when the final two blocks are singletons. No uniform interval short enough for an unrestricted exclusion is known. [R322 proofs and scope](../threehundredtwentysecond/RESUME.md)

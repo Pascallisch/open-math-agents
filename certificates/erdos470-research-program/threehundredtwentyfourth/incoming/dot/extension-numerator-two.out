@@ -1,0 +1,3 @@
+raw singleton integral pairs [(1, 1), (3, 9), (33, 129), (4323, 17289)]
+prime gap endpoint 10000019 200000760000723
+powers=5498 tall=[(5, 20, 95367431640625)] singletons=1240350 integral=2 repeated=13081 sol=[]

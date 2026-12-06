@@ -1,0 +1,2 @@
+literal E6 three-marked profiles 500000 [(8925, (1, 1, 1)), (32445, (1, 1, 1))]
+actual signed controls [(('A<0', 'E<0'), 27), (('A<0', 'E>0'), 34), (('A>0', 'E<0'), 114), (('A>0', 'E>0'), 132)]

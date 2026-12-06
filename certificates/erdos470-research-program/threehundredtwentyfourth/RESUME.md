@@ -1,0 +1,9 @@
+# R324 — Complete one-powered orderings at E=6
+
+Both remaining orderings N=m²p^a q r and N=m²p q^a r, p<q<r fresh, odd a≥3, odd m≤10^8, E6 and 5-free, are completely excluded. The middle scan performs 70,184 geometric-power tests after 51,773 negative-side and 187,882,921 positive-side q states. The smallest scan performs 144,734,227 positive-side powers and 7,465 negative-side heights after 459,926,596 q positions. No candidates or open endpoints in either case. Team Existence and Nonexistence audited the respective endpoints and C++ paths. A separate Python checker reproduces all 27 wide interval bounds; literal small and 307 actual signed arithmetic controls also pass.
+
+Together with R323, this means that under E=6, three odd-exponent primes and m≤10^8, any odd weird input must repeat **at least two** of its marked prime bases. Scope excludes neither two/three powered markings nor a larger square core, arbitrary excess or unrestricted odd-exponent count. [Proofs and checked evidence](smaller-powered-endpoints.md)
+
+Portable result: for N=B q^a r with q<r fresh, a≥3, deficient B and Bq^a and |E|≤σ(B), A<0 fixes q as a unique floor, and A>0 gives an exact complementary even cap for q^a. Use this as a possible last-block tool at arbitrary rank rather than just extrapolating numerical core ranges. Next: investigate two-powered orderings, especially whether the signed complement and R323 last-power root together remove large swaths without a Cartesian height scan; check actual collaborator returns and alerts. Preserve original lead, singleton sender, guard, offsite mirror, all numerical workers and standing roster. Exact target open.
+
+Authentic Dot R321 ACK and result independently replayed at 3f450714 and 22bafd0b. The tiny cutoff extension to E≤200000760000723 checks out after correcting the printed prime-square equality, without any scope change. [Intake and proof](incoming/dot/INTAKE.md)
