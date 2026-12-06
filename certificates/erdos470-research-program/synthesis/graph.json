@@ -6668,6 +6668,51 @@
       "open_obligation": "Does not force N≡7 mod9, bound supplier primes or exclude overlap between different input bases.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "distribution-free-dense-shell-divisor-center",
+      "status": "internally independently audited purely combinatorial center theorem at arbitrary exponent heights",
+      "statement_and_hypotheses": "For any n≥x^α distinct primes in [x,Cx], α>2/3, with arbitrary positive exponents, repeated-gap lattices, amplification and unit-residue repair produce a proper-divisor center [g,s0−g] with g=O(n x^K). α=9/10 permits K=3.",
+      "attribution": "Director arbitrary-support seed and multiplicity-grade exchanges; first-abundance specialist separate audit; exact reconstruction and mixed-power tests",
+      "source": "../twohundredthirtyeighth/distribution-free-dense-shell.md",
+      "depends_on": [
+        "optional-prime-power-fold",
+        "thinned-ap-adaptive-seed"
+      ],
+      "candidate_scope_and_significance": "Removes all residue and prime-distribution requirements from a large-shell interval seed.",
+      "open_obligation": "A large center does not by itself place the excess; sparse shells, tail jumps and the small fringe remain separate.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "distribution-free-polynomial-spread-first-crossing-fringe",
+      "status": "internally independently audited polynomial-fringe theorem and decision reduction",
+      "statement_and_hypotheses": "For fixed deficient H and fixed B, any abundant odd N=HP with exterior primes from p to q*≤p^B and N/q* deficient is semiperfect unless E=O(p^{4B}), once p is large. No squarefree or progression hypothesis. In the promised class, weirdness reduces to a polynomial-time exact fringe test.",
+      "attribution": "Director reciprocal-shell, exact fold and trial-division reduction; first-abundance specialist independent asymptotic and bitset-scope audit",
+      "source": "../twohundredthirtyeighth/distribution-free-dense-shell.md",
+      "depends_on": [
+        "distribution-free-dense-shell-divisor-center",
+        "optional-prime-power-fold"
+      ],
+      "candidate_scope_and_significance": "Abundance itself forces a sufficiently populous shell; polynomial support spread then allows tail fit and certification above a small absolute excess.",
+      "open_obligation": "The polynomial low fringe may still contain candidates; arbitrary jumps and general weirdness remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "supplier-free-primitive-polynomial-spread-countercontrol",
+      "status": "internally independently audited constructive theorem and exact primitive semiperfect control",
+      "statement_and_hypotheses": "For fixed integer B≥2 and fixed odd deficient H with log(2/I(H))<log(B)/B, arbitrarily late squarefree-exterior strictly primitive abundant crossings q*≤p^B exist with gcd(N,σ(N)) dividing H. In particular H=9,B=3.",
+      "attribution": "Director greedy weighted color-class construction; Team Nonexistence separately checked primitive crossing, degree bound and missing outputs",
+      "source": "../twohundredthirtyeighth/supplier-free-primitive-crossings.md",
+      "depends_on": [
+        "distribution-free-polynomial-spread-first-crossing-fringe",
+        "thinned-ap-supplier-mass-tradeoff"
+      ],
+      "candidate_scope_and_significance": "Shows that bounded spread and primitive abundance cannot alone supply any exterior prime factors in the excess.",
+      "open_obligation": "Does not give a weird example or show what happens in its polynomial fringe.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

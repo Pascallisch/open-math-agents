@@ -1,0 +1,2 @@
+B=3, x=31, H=9: 3218 primes colored, 24 exterior primes at first crossing, last=151
+Strict primitive abundant; gcd(N,sigma(N))=9; E has 45 digits; exact interval [2511, U] contains E, so semiperfect

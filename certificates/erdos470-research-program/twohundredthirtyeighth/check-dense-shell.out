@@ -1,0 +1,4 @@
+Arbitrary prime shell x=50000 C=3, n=5480, gap=6, L=46, amplifier gaps=[44, 44, 44, 44, 44, 44], ordinary span=2049317783743; 31 exact reconstructions
+Exact predecessor moves: degree 13, support 7, 15 distinct degree-12 divisors
+Exact predecessor moves: degree 6, support 2, 10 distinct degree-5 divisors
+Mixed-power P0=3843686949677575, complete proper center g=16; three optional block folds, exact final span=3789161197859010859353712
