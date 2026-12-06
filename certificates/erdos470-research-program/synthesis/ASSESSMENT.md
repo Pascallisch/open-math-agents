@@ -290,3 +290,7 @@ On the residual core equation 2σ(M)=3(M−1), each full prime block has an inte
 ### Test the arithmetic residue when a row actually has holes
 
 Dot's independent replay confirms the original exact one-fresh-prime theorem and all 3,053 crossings in its finite control. The new director extension shows that some row holes cannot hold the actual excess, so even beyond exact adjacency only a small additional list of factored integers needs inspection under bounded slack. Independently, the large-tail spacing theorem now charges each skipped prime offset and finite exponent, even for exact deficiency 210 returns. The complementary-kernel reciprocity test adds a separate arithmetic filter on every odd-exponent prime block in the residual core. None is a proof of the unrestricted question.
+
+### The 221 endpoint is an exact arithmetic target
+
+Duet's signed proof, checked independently by the director and Team Nonexistence, shows that the genuine small-deficiency 221 residual cannot give semiperfection. The low divisors supply at most 30 units of cubic coefficient, but its actual excess requires 44. Together with the earlier omission certificates this makes the whole original minimum-deficiency triple family equivalent to an explicit prime-and-divisor-sum existence condition. A general five-digit test gives an additional prime pattern, including a previously unavailable arithmetic route through a deficit-one precursor. Both require actual unconstructed cores.

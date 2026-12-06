@@ -4750,6 +4750,50 @@
       "open_obligation": "Shortened near-cap at q1<C−208 or larger tails still require structure.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-original-221-witness-equivalence",
+      "status": "internally independently checked conditional theorem",
+      "statement_and_hypotheses": "If M odd, all prime factors at least 47, 2σ(M)=3(M−1) and C=3M has C−4,C−2,C+2 prime, then C(C−4)^2(C−2)^2(C+2) is odd weird. Together with earlier classification and omissions this is equivalent to existence of a weird number in the original minimum-deficiency triple family.",
+      "attribution": "Claude Duet signed checkpoint 26; director and Team Nonexistence independently derived divisor-degree bounds",
+      "source": "../hundredeightyfirst/duet26-review.md",
+      "depends_on": [
+        "near-triple-certificate-expanded",
+        "small-tail-exceptional-triple",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Separates the whole residual arithmetic core from additive repair: a core actually gives a certified nonsemiperfection proof.",
+      "open_obligation": "Produce or rule out an exact surviving core M. No such M has been obtained.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "near-triple-witness-plane",
+      "status": "director theorem and independently implemented exact coefficient and support tests",
+      "statement_and_hypotheses": "For squared, squared, singleton offsets x,y,z of sum −4 relative to C=3M, the cubic excess coefficient is λ=4(x²+xy+y²+3x+3y+1). For large explicit C, a representation requires a sum of five old digits in [λ−10,λ]. The 188 target squares C+2,C+4 and has singleton C−10, with explicit allowed support and a deficit-one subroute.",
+      "attribution": "Director generalization of Duet conditional 221 mechanism, exact integer convolution and support enumeration",
+      "source": "../hundredeightyfirst/conditional-witness-planes.md",
+      "depends_on": [
+        "duet-original-221-witness-equivalence"
+      ],
+      "candidate_scope_and_significance": "Gives another actual-witness criterion which may begin below the old proper-divisor sum. The earlier modulo-five one-block obstruction no longer applies.",
+      "open_obligation": "Solve the core arithmetic and simultaneous prime forms; the criteria are sufficient, not necessary outside the original branch.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-47-61-core-characters",
+      "status": "internally independently checked arithmetic scope",
+      "statement_and_hypotheses": "In the original witness condition with M=47·61·U and both singleton, 2867U−1984σ(U)=1 and U≡5051 mod9920. U is not square by its residue mod31. If U is squarefree with prime bases 1 mod3, its rank is even and at least 466 and U≡2867^-1 mod 2^472.",
+      "attribution": "Team Existence exact equation, character and local control; director separate exact support comparison and arithmetic replay",
+      "source": "../hundredeightyfirst/fixed-47-61.md",
+      "depends_on": [
+        "duet-original-221-witness-equivalence"
+      ],
+      "candidate_scope_and_significance": "Rejects every square cofactor for a concrete pair and prunes its alternative squarefree construction.",
+      "open_obligation": "No exact nonsquare U construction; other pairs remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

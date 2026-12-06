@@ -1,0 +1,7 @@
+offsets (-4, -2, 2) excess coefficients [-702, 824, -332, 44] threshold 30433
+offsets (2, 4, -10) excess coefficients [7938, 6824, 1996, 188] threshold 271137
+all admissible offset patterns through coefficient 188: [(-4, -2, 2, 44, [2]), (2, 4, -10, 188, [3, 4])]
+minimal forbidden support sizes {1: 12, 2: 18}
+deficit-one polynomial forms pass the claimed local tests
+188 support case excludes [67, 71, 73] cofactor rank floor 170 full N > 10^ 2787
+188 support case excludes [97, 101, 103, 107, 109, 113] cofactor rank floor 186 full N > 10^ 3101
