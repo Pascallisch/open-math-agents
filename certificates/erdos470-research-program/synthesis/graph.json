@@ -6296,6 +6296,34 @@
       "open_obligation": "No second full traversal, no higher-rank conclusion, and the separate all-height first-227 and alternate first-229 jobs remain.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-abundance-exact-target-rows",
+      "status": "internally independently checked conditional characterization and control",
+      "statement_and_hypotheses": "For disjoint proper-divisor rows 1,w_i of a coprime core with a central interval, the clipped residual recursion is equivalent to representability at the actual excess by the chosen rows. An explicit floor-interval test handles exactly three rows even when the multiplier gap exceeds the center width.",
+      "attribution": "First-abundance specialist exact recurrence and odd control 15015; director independent arithmetic and logic check",
+      "source": "../twohundredtwentysixth/target-multirow-induction.md",
+      "depends_on": [
+        "first-abundance-small-even-pair-seed"
+      ],
+      "candidate_scope_and_significance": "Removes the close-prime assumption from the exact chosen-seed test, which can succeed beyond two-divisor representations.",
+      "open_obligation": "No guarantee of an appropriate center and selection in every odd first crossing.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-abundance-circular-gap-rows",
+      "status": "internally independently audited additive theorem with exact controls",
+      "statement_and_hypotheses": "With center normalized to [0,B], anchor u, budgets k_i and L=Σw_i k_i, a maximum cyclic gap ≤B+1 of the residue sumset modulo u gives [L,(u+1)B]. Successive admissible shifts then extend to [L,(1+u+Σw_i)B−L]. A rational-grid test certifies gaps, and odd first-crossing controls have both scaled primes and their separations longer than the center.",
+      "attribution": "Director circular gap, rational grid, four-row and 13626795 controls; first-abundance specialist independent audit and F=0 108465176643285 control",
+      "source": "../twohundredtwentysixth/cyclic-residue-rows.md",
+      "depends_on": [
+        "first-abundance-exact-target-rows"
+      ],
+      "candidate_scope_and_significance": "Gives certified interior coverage even for distant rows and even when no selected pair passes.",
+      "open_obligation": "Forcing a successful choice in every actual primitive odd crossing remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
