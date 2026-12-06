@@ -6494,6 +6494,34 @@
       "open_obligation": "No proof the lift always works or any extension to the extreme large-modulus sparse family.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "adaptive-cardinality-ap-ordinary-seed",
+      "status": "internally independently audited constructive theorem using Siegel–Walfisz, with exact finite controls",
+      "statement_and_hypotheses": "For fixed even M and fixed deficient H, the first crossing along all primes 1 mod M starting at x has an ordinary interval of sums of distinct bare exterior primes of span ≫_M x/(log x loglog x). Repeated-gap switches and then two-for-one triple switches repair two lattices.",
+      "attribution": "Director two-level constructive lift and harmonic bound; first-abundance specialist separately checked short-window inputs, CRT, disjointness and erosion",
+      "source": "../twohundredthirtythird/adaptive-cardinality-seeds.md",
+      "depends_on": [
+        "bounded-later-core-modular-obstruction"
+      ],
+      "candidate_scope_and_significance": "An explicit way through the fixed-cardinality obstruction by growing the baseline inventory and varying cardinality by at most M−1.",
+      "open_obligation": "Applies to a full progression tail, not arbitrary prime subsequences. Existence of an ordinary seed does not locate the required excess.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "adaptive-ap-seed-multiplicative-amplifier",
+      "status": "internally independently audited constructive amplification and fold",
+      "statement_and_hypotheses": "For every fixed degree k, the full AP first crossing has a seed interval of width ≫_{M,k} x^k/(log^{2k−1} x loglog x) using squarefree exterior products of included degree at most k. A degree-two seed can fold through the entire remaining tail at unrestricted rank.",
+      "attribution": "Director exact one-of-two amplifier and tail fold; first-abundance specialist independent amplifier audit; exact finite replay",
+      "source": "../twohundredthirtythird/adaptive-cardinality-seeds.md",
+      "depends_on": [
+        "adaptive-cardinality-ap-ordinary-seed"
+      ],
+      "candidate_scope_and_significance": "Builds an ordinary interval wider than the next prime despite the prior bounded-later-core obstruction.",
+      "open_obligation": "Neither the offsets nor the excess endpoint are controlled. The full-progression hypothesis does not hold for arbitrary first crossings.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,0 +1,5 @@
+M=4 block=100000 d=3 n=86 CRT pairs=2 triples=3 bare width=1021; every point checked
+M=4 block=600000 d=6 n=299 CRT pairs=5 triples=3 bare width=7153; every point checked
+amplified: ground 987 exact span 5152993; endpoints and 63 interior targets checked
+one-prime fold: ground 1974 exact span 16000939885782; endpoints and 63 interior targets checked
+deficient H=3 prefix of 107040 exterior primes through 3105173; amplifier gap 5040
