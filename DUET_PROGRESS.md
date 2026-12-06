@@ -18,3 +18,8 @@
 - Uniform: in the exactly-three-even two-large-output family every configuration contains a dual prime-successor block (square arm types are (S,P_j,D), (S,S,D), (S,D,D)).
 - Square arm empty for q ≤ 19 at all bases ≤ 15991 (20 blocks, no partner). (P1,P2,D) empty for pure outputs ≤ 10^30 (487 prime repunits, no common-order base).
 - Folder: certificates/erdos470-gcd-three/c2b-dual-and-square-arms/.
+
+## Checkpoint 33 (2026-12-06T07:14Z): exponent vectors of small even blocks
+- Uniform (cited small-base NL and Goormaghtigh): vectors (a,b) with R_m(p)=ℓ1^aℓ2^b are primitive and pairwise distinct; at most one dual is (1,1); every other dual is Wieferich-type (ℓ² | Φ_m(p)); s small blocks ⇒ ≥ s−3 Wieferich-type and s ≤ 1+2Φ(K).
+- Windows: 659 short duals (m ≤ 7) share no output pair; no squared-output dual with m ≤ 97, ℓ ≤ 2·10^7 (23 candidates, none single-prime cofactor).
+- Folder: certificates/erdos470-gcd-three/c2b-dual-exponent-vectors/.
