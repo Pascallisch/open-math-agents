@@ -7055,6 +7055,20 @@
       "open_obligation": "Does not exclude remaining height pairs, singleton tails or arbitrary complement rank.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-tail-rational-separation-square-fourth",
+      "status": "internally independently audited effective finiteness theorem",
+      "statement_and_hypotheses": "At fixed δ,E and deficient first prefix, both square-fourth orientations are impossible for sufficiently large smaller base. For coprime E=6 and 3∤δ, R252 then makes the entire double-repeated terminal lane effectively finite independent of H rank, not shown empty.",
+      "attribution": "Director two exact scaled equations and rational separation; Team Nonexistence audited both orientations and local resultant",
+      "source": "../twohundredfiftythird/two-tail-rational-separation.md",
+      "depends_on": [
+        "two-repeated-terminal-height-compression"
+      ],
+      "candidate_scope_and_significance": "Closes the unbounded-base tail of a two-repeated coprime exact excess-six lane.",
+      "open_obligation": "Finite remainder is unsearched at general fixed δ; singleton and arbitrary complement ranks remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

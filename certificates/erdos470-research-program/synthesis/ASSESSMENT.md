@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+The two surviving repeated heights in the fixed-deficiency coprime excess-six lane cannot persist to unbounded prime bases. An exact ratio estimate forces a rational limiting value, but distinct prime ratios cannot approach it that closely. This is an effective finite reduction of that lane, not a full exclusion. [Proof and audit](../twohundredfiftythird/two-tail-rational-separation.md)
+
 When an exact completion has two last prime powers and the preceding prefix remains deficient, the deficiency switch and exact residuals compress both repeated heights at fixed deficiency and excess. For large smaller base one height must be two and the other at most four; the coprime excess-six branch with 3∤δ allows only two and four. No upper bound on the preceding core rank is assumed. [Proof and scope](../twohundredfiftysecond/two-tail-height-compression.md)
 
 At bounded exact excess a cofactor with deficiency o(sqrt(H)) cannot be completed by a repeated one-prime power at any rank. The coprime excess-six branch has stronger cofactor-height exponents when three does not divide that deficiency. Team Existence’s singleton deficit-ten equation remains a precise witness route. The multi-prime and general singleton branches remain open. [Exact reduction](../twohundredfiftyfirst/exact-repeated-terminal.md)

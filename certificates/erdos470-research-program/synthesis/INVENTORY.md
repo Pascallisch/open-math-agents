@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R253 eliminates square-plus-fourth completions at large bases by comparing quadratic and fifth-power limiting equations; Team Nonexistence checked rational separation, the local resultant and the comparable-prime restriction in the remaining (3,2) branch. The symbolic replay checks exact leading coefficients. [Proof](../twohundredfiftythird/two-tail-rational-separation.md)
+
 R252 used the two-tail deficit sign switch, the positive saturated numerator and complementary exact residuals to remove double odd heights in a fixed-deficiency/excess regime. Team Nonexistence audited the argument; exact controls exercise both signs and a small finite window. [Proof](../twohundredfiftysecond/two-tail-height-compression.md) · [Audit](../twohundredfiftysecond/two-tail-audit.md)
 
 R251 factors the sum of cofactor deficiency and exact excess to determine repeated terminal powers and the whole cofactor. Team Nonexistence checked the absolute cofactor and mod-3 height bounds. Two exact programs close all repeated completions at excess six and deficit through 1000. Team Existence’s conditional singleton criterion remains open. [Proof and replays](../twohundredfiftyfirst/exact-repeated-terminal.md)
