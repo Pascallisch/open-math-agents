@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R320 derives and independently checks the immediate-divisor excess identity, exact exceptional odd-perfect lift and the recursive first saturated crossing. Team Nonexistence's threshold check and the director's distinct small direct sieve agree at the sole E≤138 nonprimitive hit. The proof also identifies exactly which parts of the R319 pair endpoint remain valid for nonsquare cores. [Proof and replay](../threehundredtwentieth/RESUME.md)
+
 R319 adds a full audited 49,203,397-core traversal, a distinct 2,460-core direct-band control and an independently reproduced actual Dot return (885,065 units and 51,641,874 literal joined interval entries). [Replays and scope](../threehundrednineteenth/RESUME.md)
 
 R318 independently audited the exact saturation height filters and recorded pre-factor state counts, with Team Existence checking source and first-pair bound. The separate exact all-odd-height traversal used 665,022,286 geometric powers on 49,203,397 deficient square cores after a static source audit, and has an independently structured small direct control. [Readback](../threehundredeighteenth/RESUME.md)

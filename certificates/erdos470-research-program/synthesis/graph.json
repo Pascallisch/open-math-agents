@@ -8507,6 +8507,36 @@
       "open_obligation": "Actual abundancy excesses may lie in the fringe or under the exceptional rows; no independent R311 verdict.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-even-or-odd-excess-nonprimitive-finite",
+      "status": "internally independently audited exact classification and dual small threshold checks",
+      "statement_and_hypotheses": "At any fixed positive E, odd abundant inputs with a nondeficient proper divisor form an effectively finite list, except the semiperfect fresh odd prime lifts of a possible odd perfect A=E/2. Through E=138 the sole hit is N=2835, itself semiperfect. All odd weird inputs with E≤138 are strictly primitive.",
+      "attribution": "Director immediate-divisor proof, sharp threshold and literal sieve; Team Nonexistence independent proof and global threshold reproduction",
+      "source": "../threehundredtwentieth/fixed-excess-primitive-split.md",
+      "depends_on": [
+        "excess",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Extends the conclusions available under strict primitivity to every hypothetical odd weird number of small absolute excess.",
+      "open_obligation": "Strictly primitive candidate space at all excesses remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-saturated-crossing-finite-fixed-core-and-exterior-count",
+      "status": "internally independently audited constructive finite endpoint",
+      "statement_and_hypotheses": "For fixed odd deficient M, E>0 and k marked fresh prime powers in a strictly primitive odd abundant N, the first saturated crossing bounds at least one geometric height. Freeze it and recurse on the still-deficient core. For E=6 and three odd heights all ≥3, the final pair is handled by the R319 exact endpoint even over the nonsquare frozen core.",
+      "attribution": "Director general crossing and R319 pair combination; Team Nonexistence independent proof, sign-case and nonsquare-core scope audit",
+      "source": "../threehundredtwentieth/fixed-excess-primitive-split.md",
+      "depends_on": [
+        "fixed-even-or-odd-excess-nonprimitive-finite",
+        "optimized-signed-stop-marker-arbitrary-core"
+      ],
+      "candidate_scope_and_significance": "Offers a finite structural enumeration distinct from an exhaustive size cutoff. No bounded-core numerical three-powered exclusion was claimed.",
+      "open_obligation": "No uniform core/rank bound and no proof of the required divisor-row coverage.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
