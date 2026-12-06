@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R316 independently reproduces Duet C44 at heights (1,3) for all m≤10^8 and gives a finite exact inverse at all odd heights on any given square core. It also reconciles Thing 2’s new 3e32 rank-thirteen height receipts and proves an exact separate exclusion through largest fresh prime 4363 when all five heights are one. Neither result covers general rank or removes the need for the exact core hypotheses. [Duet replay](../threehundredsixteenth/odd-height-endpoint.md) · [Thing 2 and new cutoff](../threehundredsixteenth/thing2-rank13-audit-and-cap.md)
+
 R315 gives an additive inverse: if the three-row bridge fails its circular coverage condition, the actual row multiplier must solve one of explicitly short congruences. The bad primes are sparse under a stated width-to-row-scale condition. The true excess must still lie in the certified interval. [Inverse](../threehundredfifteenth/residue-failure-inverse.md)
 
 R314 supplies a finite per-block integer test for the entire signed event schedule, with no fixed-rank or asymptotic assumption. When it passes the bound is on the actual integer with no extra residual factor. This can be checked against any proposed marked decomposition. [Exact full-schedule criterion](../threehundredfourteenth/exact-full-marker.md)

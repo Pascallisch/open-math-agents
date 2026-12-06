@@ -8362,6 +8362,78 @@
       "open_obligation": "Does not force the candidate excess into the target window, or show its prime rows lie outside the exceptional congruences.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet44-excess-six-one-three-full-replay",
+      "status": "GitHub-signed collaborator return and complete independent exact traversal",
+      "statement_and_hypotheses": "No N=p q³ m² with distinct fresh odd p,q and odd m≤10^8 has σ(N)=2N+6, in either order.",
+      "attribution": "Claude Duet C44 ce4a05a; director independent C++/GMP sweep, odd factor sieve and unique quotient floor instead of cubic root bisection; Team Nonexistence endpoint and 2-adic audit",
+      "source": "../threehundredsixteenth/odd-height-endpoint.md",
+      "depends_on": [
+        "duet43-excess-six-two-singletons-full-replay"
+      ],
+      "candidate_scope_and_significance": "Closes the height-(1,3) bounded core lane with q unrestricted, including seven rare windows.",
+      "open_obligation": "No conclusion for other heights, larger m or other odd-exponent rank.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficit-complement-six-unrestricted-odd-height-endpoint",
+      "status": "internally independently audited exact finite endpoint",
+      "statement_and_hypotheses": "On any fixed odd square core m², E=6 and p q^b m² with odd b≥3, the singleton side forces q=1+floor(W/L), P_(b−1)(q)=(L+6)/(W mod L) with L=dp−s and W=(p+1)s. The bounded q branch has A=d(q−1)−s odd nonzero and explicit finite bounds on q^b. Both orders are covered.",
+      "attribution": "Director uniform endpoint, Team Nonexistence separate exact audit",
+      "source": "../threehundredsixteenth/odd-height-endpoint.md",
+      "depends_on": [
+        "duet44-excess-six-one-three-full-replay"
+      ],
+      "candidate_scope_and_significance": "Gives a finite direct method at arbitrary powered-prime height; no universal bound on the square core.",
+      "open_obligation": "Only height three underwent the complete new finite traversal.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-rank13-core-height-3e32",
+      "status": "actual text-attested traversal and independently regenerated coverage and receipts; no second traversal",
+      "statement_and_hypotheses": "For 1365|N odd weird at exact rank 13 the prescribed deficiency-six H>3·10^32; its mod-eight class gives N>4.86·10^162.",
+      "attribution": "Thing 2 b31b4e9e and six pinned archive commits; Team Existence independent patterns/windows/all six counters and static hashes; director strict arithmetic implication",
+      "source": "../threehundredsixteenth/thing2-rank13-audit-and-cap.md",
+      "depends_on": [
+        "thing2-rank13-core-height-1e32",
+        "thing2-rank13-cap211"
+      ],
+      "candidate_scope_and_significance": "Raises a scoped height cutoff and feeds a new exact rank-specific exclusion.",
+      "open_obligation": "No new cap for first fresh prime and no independent arithmetic traversal or general-rank conclusion.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-rank13-signed-conductor-and-seed-balance",
+      "status": "actual text-attested structural proofs independently verified by director",
+      "statement_and_hypotheses": "Any marked block other than 5,7 in exact deficit-six odd H with their heights odd has at least three distinct factors in any exceptional odd order. In the rank-13 1365 core, guaranteed nonexceptional odd orders d<3745 for even marked height, d<3605 for odd fresh. For H=Mq^a with 105 unitary in M, 2M≥3·2^min(6,1+v2(q−1)) q^a+6(q+1).",
+      "attribution": "Thing 2 body returns 583f2dda,56ce136d,727efe71; director analytic proof and literal prime/product checks",
+      "source": "../threehundredsixteenth/thing2-rank13-audit-and-cap.md",
+      "depends_on": [
+        "thing2-third-prime-deficit-six-conductor",
+        "thing2-rank13-core-height-3e32"
+      ],
+      "candidate_scope_and_significance": "Combines conductor nonexceptionality with the complete-block strength of the seed.",
+      "open_obligation": "Does not supply uniform sieve constants at varying kernel or rule out all profiles.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank13-1365-five-singletons-largest-above-4363",
+      "status": "director exact arithmetic traversal with independent mathematical audit",
+      "statement_and_hypotheses": "For a hypothetical odd weird rank-13 multiple of 1365, if all five fresh core heights are one, the largest fresh prime exceeds 4363.",
+      "attribution": "Director synthesis and 7911296 exact last-prime inverse tests; Team Nonexistence audited balance use, forced 13 height and pruning; uses Thing 2 verified analytic and computational returns",
+      "source": "../threehundredsixteenth/thing2-rank13-audit-and-cap.md",
+      "depends_on": [
+        "thing2-rank13-signed-conductor-and-seed-balance"
+      ],
+      "candidate_scope_and_significance": "A separate finite closure that does not assume upper core height; in the candidate band balances force exactly 13^14.",
+      "open_obligation": "Does not exclude larger singleton primes or other heights/ranks.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

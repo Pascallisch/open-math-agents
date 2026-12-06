@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R316 checked all eight hashes and independently traversed 49,203,397 deficient m² cores for Duet C44, including all seven wide windows, using a distinct floor inverse. Team Existence independently regenerated Thing 2’s 482 patterns, 753 receipts and counters, while the director audited the conductor and seed-balance proofs and ran 7,911,296 new exact inverse tests. [Evidence and scope](../threehundredsixteenth/RESUME.md)
+
 R315 derived the exact inverse and composite-modulus class bound, independently audited by the First-Abundance specialist. The two replays separately cover 1,385,603 literal unit gaps and 108,397 bounded parameter cases. An actual divisor subset rechecks the new certificate on an old abundance crossing. [Review](../threehundredfifteenth/RESUME.md)
 
 R314 derived and independently audited the exact no-late-event criterion, including zero deviation; used the strictly negative sign to sharpen its constant on deficient inputs. Formal arithmetic replay checked 2,141 safe rows, 144,118 late rows and 11 actual qualifying odd decompositions. [Evidence and replay](../threehundredfourteenth/RESUME.md)

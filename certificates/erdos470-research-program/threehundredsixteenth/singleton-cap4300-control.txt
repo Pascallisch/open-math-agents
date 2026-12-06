@@ -1,0 +1,5 @@
+cap 7472641053108694785; fixed exponent fourteen; 565 fresh primes
+nodes 1 22 9316 904983 59059608
+height prunes 0 0 0 9145 6780871
+index prunes 0 5 7239 718268 44688469
+inverse tests 7590268 hits 0

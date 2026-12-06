@@ -1,0 +1,27 @@
+BUNDLE code-a.pydata sha256 fad264632defb490b8149c39f73560a3d1401de28580f5377fb5898c52f307d0 files 8
+FILE rank13-director-reconstruction-3e32-audit.py sha256 dba9d15d470a2282d4b559dce1b205c1b40c0afb02d61644b6717f47b1d2884a old -
+FILE rank13-height300000000000-check.py sha256 274ede8a565a92ab7ed5769b71889d559d5ef9a37b1bfe9c810029ccf3b6a807 old -
+FILE rank13-height300000000000-driver.cjs sha256 dabb4c953ca9fd61275c86222ceb0092b4d7bf9981d5b3096a999cac3e988d99 old -
+FILE rank13-height300000000000-patterns.txt sha256 cc784aba7de09319c460aa89d210f49f41179eac2cfc6ea65908b923ad3eb778 old -
+FILE rank13-height300000000000-plan.py sha256 61c61efa02a20ada41899b7a830e5813af72a41b7213be6f6717196cf72c4504 old -
+FILE rank13-height300000000000-plan.txt sha256 4dec8e403d292a4831a4f1758af4d6b37b873bf2a12d5917fe077564c25d8173 old -
+FILE rank13-height300000000000-resume.sh sha256 45698e604e5461cd976fe92129feb1a2517be16c248a38c01e2f00333439da35 old -
+FILE rank13-pooled-budget-generic.py sha256 2522c1aad25dfbc234973bd2e2f0ac5a59cbd7b3f4e164bf6b1a4e1db3fc7971 old rank13-pooled-budget-generic.py
+COMPARE {'new_content': 7, 'same_content': 1}
+BUNDLE code-b.pydata sha256 e7815e3206d6f5f73e6b3248532e089641f124bdb8283cfbbf05acc4e4fb2342 files 3
+FILE rank13-complementary-factor-sieve.cjs sha256 c33a6b56c4c550aa5ed1a4b0c8faa88fe03bfdfb062fa21870143c7e0e7af39f old rank13-complementary-factor-sieve.cjs
+FILE rank13-pooled-height-pair-masks-wide-forward-window.cjs sha256 5ba51835e6457a1d8ea8d69169d29f13eeb27f7582cdce08d3ac75cef0706001 old rank13-pooled-height-pair-masks-wide-forward-window.cjs
+FILE rank13-terminal-product-progression.cjs sha256 8917b69352dd719b51b321dc42623eedaa1493451262f8bf0d5946123754606c old rank13-terminal-product-progression.cjs
+COMPARE {'same_content': 3}
+BUNDLE code-c.pydata sha256 b6c9ab5564fae50d80051ca7a3721a3893e8ece5f6547708a2407fddd249b220 files 4
+FILE rank13-mixed-reverse-float.cjs sha256 7ffa7714632ec46d38efb7daff8ff1fa03c6eb473ed6c460d73c41c761014e1d old rank13-mixed-reverse-float.cjs
+FILE rank13-multi-block-mod128.cjs sha256 e24fce7eac3d3c15953ad7959962f0ba03f832d7858065c716aedf4fbad59fc4 old rank13-multi-block-mod128.cjs
+FILE rank13-repeated-pair-product.cjs sha256 85807c5f22db374bce185eff121341566bc7008e6ec9cf0cd29262058b0874c4 old rank13-repeated-pair-product.cjs
+FILE rank13-terminal-pair-residue-masks.cjs sha256 e2b6aedb03a08b9bfc021b4c561ce3afb014e417e1b9e166d8286dac1f5a79c7 old rank13-terminal-pair-residue-masks.cjs
+COMPARE {'same_content': 4}
+BUNDLE receipts-a.pydata sha256 dd6c50db7628b1a33bda797167f5fc54ab4c2ddec0fa74502f9d712627640d77 files 502
+COMPARE {'same_content': 272, 'new_content': 230}
+BUNDLE receipts-b.pydata sha256 7cf6bd517c9d4038fdec48ceb7849ed931f58077d6a17c8a8597afb3385700a6 files 502
+COMPARE {'same_content': 311, 'new_content': 191}
+BUNDLE receipts-c.pydata sha256 f1b0bf372c9a850d4274c2e51563717117c3e27fa5b7d9cb1083c5516d1d5bdf files 502
+COMPARE {'same_content': 433, 'new_content': 69}
