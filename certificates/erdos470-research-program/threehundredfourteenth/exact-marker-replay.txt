@@ -1,0 +1,2 @@
+[1165, 33, 943] formal safe negative,zero,positive controls; [74615, 0, 69503] formal events at/after marker
+[4, 0, 7] actual qualifying marked decompositions of odd N<=180000 by sign

@@ -8334,6 +8334,20 @@
       "open_obligation": "Does not supply a bounded-rank marked decomposition for every odd weird number, or a general additive proof.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exact-per-block-full-signed-marker",
+      "status": "internally independently audited exact theorem and arithmetic replay",
+      "statement_and_hypotheses": "For N=M times k fresh complete powers u_i^e_i, e_i≥2, R_i=N/u_i^e_i and D=|σ(N)−2N|, if c D^e_i≤R_i^(e_i−1) for all i, with c=3 on positive excess and c=2 otherwise, then the marker is after every event (none needed at zero) and N≤((12k+1)M)^(4^k−k2^k)/(12k+1). No fixed k or asymptotic restriction.",
+      "attribution": "Director exact cofactor criterion, deficient improvement and literal control replay; Team Nonexistence independent c=3 and zero audit",
+      "source": "../threehundredfourteenth/exact-full-marker.md",
+      "depends_on": [
+        "subcritical-signed-full-event-schedule"
+      ],
+      "candidate_scope_and_significance": "Gives an effective criterion for simultaneous full-event gates at arbitrary marked rank and height, eliminating the residual multiplier.",
+      "open_obligation": "Does not provide that decomposition unconditionally and is not an additive exclusion.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

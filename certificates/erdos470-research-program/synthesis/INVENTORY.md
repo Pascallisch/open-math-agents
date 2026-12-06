@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R314 derived and independently audited the exact no-late-event criterion, including zero deviation; used the strictly negative sign to sharpen its constant on deficient inputs. Formal arithmetic replay checked 2,141 safe rows, 144,118 late rows and 11 actual qualifying odd decompositions. [Evidence and replay](../threehundredfourteenth/RESUME.md)
+
 R313 proved the placement of all actual events before the marker, checked independently for positive, negative and zero deviation by Team Nonexistence. The director verified the symbolic identity, 600 exact threshold controls and two independent arithmetic constructions of all 14,535 closed schedule cells, with a single possible supra-threshold height pattern. [Review and replay](../threehundredthirteenth/RESUME.md)
 
 R312 rederives the early high-spread bounds without the R306 profile table, keeps the q,r terms correlated, and extends the scope to growing signed deviations. Team Nonexistence independently checked both signs and the positive endpoint. Exact checks include two symbolic identities, 6,470 formal signed remainders, and 1,100 exponent rows. [Proof and replay](../threehundredtwelfth/RESUME.md)

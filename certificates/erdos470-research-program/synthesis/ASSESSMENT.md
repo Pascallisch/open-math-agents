@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R314 supplies a finite per-block integer test for the entire signed event schedule, with no fixed-rank or asymptotic assumption. When it passes the bound is on the actual integer with no extra residual factor. This can be checked against any proposed marked decomposition. [Exact full-schedule criterion](../threehundredfourteenth/exact-full-marker.md)
+
 R313 puts every prime-power event before the residual marker at sufficiently small signed excess, with an arbitrary fixed number of marked blocks and no spread bound. The full denominator bound loses the residual factor. The old 34-profile table for three even blocks extends to signed |Δ|≤p^(5/2−γ), and R312’s narrower range now has its 13/3 bound across all three-even-block height patterns. [Full schedule proof](../threehundredthirteenth/full-signed-schedule.md)
 
 R312 improves the largest-base threshold to 13/3 in the (2,4,2) height pattern by keeping the q and r scales linked through the integer remainder. It extends the restriction from deficit six to signed excess with fixed negative margin exponent below one, and growing positive excess up to p^(5/4+o(1)). It neither forces that pattern nor solves the additive part of the problem. [Signed theorem](../threehundredtwelfth/signed-correlated-spread.md)
