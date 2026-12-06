@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+For a given deficient core and prescribed exterior primes, the signed-deficiency equation now has an exact inverse with at most one exponent per possible dominant base at each step and at most R! terminal branches. The theorem uses no exponent-height cutoff and is polynomial at fixed rank. This makes recovered prime tuples immediately testable at arbitrary powers. It does not bound the number of tuples or ranks. [Proof, signed thresholds and exact replay](../twohundredfifteenth/fixed-support-inverse.md)
+
 The core inverse no longer requires a short packet. A scaled rational index has strictly negative derivative on an effective half-line, with a squared-offset margin that dominates the higher index terms. This recovers a sufficiently large core by exact bisection for any width given the gaps, exponent classes and variance integer. The latter is not uniformly bounded in wide packets. [All-width proof and executable filter](../twohundredfourteenth/all-width-core-inversion.md)
 
 A fourth-order expansion now recovers the core by nearest-integer rounding from a critical-width exterior gap tuple, a bounded integer and the exponent classes 1, 2 or at least 3. This does not independently narrow the old spread bound; it removes the scan over the core within the critical-width route. Wide packets remain open. [Exact inversion](../twohundredthirteenth/critical-gap-inversion.md)

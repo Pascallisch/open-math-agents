@@ -6006,6 +6006,32 @@
       "open_obligation": "Does not bound F in wide packets, reject every reconstructed candidate, or close the general abundance bridge.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-support-factorial-exponent-inverse",
+      "status": "internally independently audited proof with exact controls",
+      "statement_and_hypotheses": "Given a deficient factored core C, fixed R exterior odd primes and signed deficiency δ with 2|δ|≤C, the exponent vectors have an exact height-free enumeration in at most R! terminal branches. Require primes >R for δ≤0 and ≥2R+1 for δ>0.",
+      "attribution": "Director dominant correction and exact replays; Team Nonexistence independent check and sign-specific thresholds",
+      "source": "../twohundredfifteenth/fixed-support-inverse.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Completes the exponent step on each recovered fixed-support tuple; fixed-R polynomial bit complexity.",
+      "open_obligation": "Does not bound the number of gap or variance tuples or ranks, and is not a universal first-abundance proof.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "odd-deficiency-nearest-square-refinement",
+      "status": "internally independently audited analytic supplement",
+      "statement_and_hypotheses": "Under the wide-gap core inverse hypotheses with odd D, the recovered core is the nearest square. Quadratic truncation retains only the singleton/repeated mask, and linear truncation suffices at sufficiently large width of order C^(3/4).",
+      "attribution": "Director error estimates; Team Nonexistence independent check",
+      "source": "../twohundredfourteenth/nearest-square-supplement.md",
+      "depends_on": [
+        "all-width-monotone-core-inverse"
+      ],
+      "candidate_scope_and_significance": "Drops some reconstruction input without losing uniqueness for sufficiently large true cores.",
+      "open_obligation": "Does not bound the gap and variance tuples or impose the actual signed arithmetic equation.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

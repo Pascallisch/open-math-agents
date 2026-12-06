@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R215 derived the dominant geometric-error interval, compared the earlier saturation-based enumeration, and ran two true-integer, 274 finite synthetic and nine deep synthetic controls. Team Nonexistence checked the full proof and improved both sign regimes. [Proof and replay](../twohundredfifteenth/fixed-support-inverse.md)
+
 R214 personally derived and checked the global-on-domain derivative, explicit constants and exact rational bisection. The signed deficiency bound and prior variance theorem are retained. Independent audit and controls distinguish root recovery from verification of a candidate. [Proof](../twohundredfourteenth/all-width-core-inversion.md)
 
 R213 personally rechecked the earlier all-rank variance and exponent limits before proving the next-order inverse. The resulting candidate map is at arbitrary exponent height, with effective error. Independent audit and exact series controls are preserved. [Evidence](../twohundredthirteenth/critical-gap-inversion.md)
