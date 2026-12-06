@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+The director read Dot’s pinned R310 acknowledgment and verdict, verified the simpler inverse and automatic congruences analytically, and independently reproduced all 70,063 synthetic arithmetic rows and two small genuine deficit-six controls. [Source and replay](../threehundredeleventh/incoming/dot/INTAKE.md)
+
 R311 personally derived the coupled remainder expansions and parity-free final divisibility. Team Nonexistence corrected an initial normalization and independently verified the repair. The formal replay checks four exact identities, 124 exponent margins, 3,037 rational source controls, 6,076 third-divisibility rejections and 1,225 mod-eight checks. [Proof and replay](../threehundredeleventh/RESUME.md)
 
 R310 derived the two integral remainders, the first-base floor and the short offset count, independently audited by Team Nonexistence. The director's replay checks three symbolic identities and 21,489 exact synthetic integer controls with a separate mod-eight check. [Review and replay](../threehundredtenth/RESUME.md)

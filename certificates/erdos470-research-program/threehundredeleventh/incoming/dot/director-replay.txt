@@ -1,0 +1,1 @@
+[70063, 3238, 66825, 5839, 1] total, positive, negative, gcd six, least positive remainder; both actual deficit-six controls passed

@@ -8290,6 +8290,20 @@
       "open_obligation": "Does not exclude lower-spread, other marked-block counts or the unrestricted positive-excess question.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-r310-modular-offset-and-mandatory-parity",
+      "status": "independent referee theorem and director-reproduced exact controls",
+      "statement_and_hypotheses": "In the R310 range eventually 0<ℓ<h, so ℓ is the positive least residue of −2d(M−d) modulo h and w=floor(2d(M−d)/h)+1. For exact deficit six and all even appended heights, 4|σ(M) automatically. With g=gcd(2M,d) in {2,6}, g²|ℓ, and at g=6, ℓ≡36 mod 72.",
+      "attribution": "Dot E470-R1 audit and theorem at a403e4ab; director independent proof review, 70063 literal formal rows and two actual deficit-six controls",
+      "source": "../threehundredeleventh/incoming/dot/INTAKE.md",
+      "depends_on": [
+        "signed-first-prime-short-offset-inverse"
+      ],
+      "candidate_scope_and_significance": "An inexpensive modular inverse and mandatory residue filter for each actual first prime; independent referee review of the asymptotic R310 theorem.",
+      "open_obligation": "Necessary only; no new height/rank search or R311 referee verdict.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

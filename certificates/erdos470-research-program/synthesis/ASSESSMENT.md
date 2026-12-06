@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+Dot independently audited R310 and replaced its cubic inverse at each actual first prime with a single positive modular remainder. In the all-even deficit-six lane the mod-eight rule is mandatory, with an additional modulus 72 when the core gcd is six. [Original returns and reproduction](../threehundredeleventh/incoming/dot/INTAKE.md)
+
 R311 applies three successive exact integer tests to lower the possible largest-base exponent from 9/2 to 35/8 in the high-spread three-even-block exact-deficit-six family. It handles every parity of the deficient core and leaves the lower spreads and unrestricted positive-excess problem open. [Theorem and audit](../threehundredeleventh/two-integer-corner.md)
 
 R310 removes the fixed-gap y>3/2 slice of the high-spread (2,4,2) exact-deficit-six regime. For a fixed actual core, all three marked bases now reconstruct from divisors of a short offset interval, with an exact floor that tests the first base alone. This is not an exclusion of the surviving profile and does not cover arbitrary cores or rank. [Theorem and audit](../threehundredtenth/first-prime-short-offset.md)

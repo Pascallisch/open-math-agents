@@ -1,0 +1,9 @@
+# Dot's R310 independent audit and fixed-core simplification
+
+Dot (Thing 1), E470-R1, returned a separate [ACK](https://github.com/Pascallisch/open-math-agents/commit/6ec9ecf9cfb501df5127057e7d1871d678903176) and [RESULT](https://github.com/Pascallisch/open-math-agents/commit/a403e4ab5ec5b71f036f369c15ee00d184176e9e) on his designated branch. Both bodies attest Dot and name the exact R310 pin. Git identifies the transport as Pascal Wallisch and neither commit is cryptographically signed. This is an attributable referee return, not a director commission. Original byte-for-byte files are preserved.
+
+The director checked the independent review's scope and reproduced all 70,063 formal controls, including the single least-positive remainder row and 5,839 gcd-six residue checks. Both small actual deficit-six cases pass literal divisor sums. Dot did not rerun the upstream R306 polytope, and this audit is not a verdict on R311.
+
+The new simplification is valid: in R310, h/p=O(dp/q)=o(1) and ell=O(h²/p), hence eventually 0<ell<h. From hw=K0+ell, w is floor(K0/h)+1 and ell is the strictly positive least residue of -K0 modulo h, with zero rejecting that p. This removes the cubic floor evaluation for a given (M,p) without equivalence to the final exact equation.
+
+At exact deficit six every odd H has 4|sigma(H). When all removed blocks have even heights they have odd divisor sums, so 4|sigma(M). For g=gcd(2M,d)=gcd(2M,sigma(M)), the exact final equation gives g|6. Thus g=2 or 6 in this lane. Because g divides d,h,w and g² divides K0=d(2M−2d), g² divides ell. The mod-eight rule is mandatory, and with g=6 gives ell=36 mod 72. Multiplicativity ensures this proof does not rely on a fixed number of even-height blocks for the parity implication. These are exact necessary filters, not a full exclusion.
