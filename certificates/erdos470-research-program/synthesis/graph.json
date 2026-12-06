@@ -8348,6 +8348,20 @@
       "open_obligation": "Does not provide that decomposition unconditionally and is not an additive exclusion.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "additive-circular-bridge-short-congruence-inverse",
+      "status": "internally independently audited additive theorem and literal arithmetic controls",
+      "statement_and_hypotheses": "If the first K+1 unit residues jq mod u have a circular gap >B+1 and L=u/(K+1)<B+1, then 0<|mq−au|≤floor L for coprime m,a and 1≤m≤min(K,ceil(u/(B+1−L))−1)=J. At most 2 floor L J exceptional unit classes, even for composite u. In the R226 joined-window choice Q≥u>B, B²/(Q log Q)→∞, all but o(Q/log Q) of the dyadic primes q meet the circular test.",
+      "attribution": "Director inverse, counts and literal subset; First-Abundance specialist independent proof and bounded replay; uses R226 joint row covering",
+      "source": "../threehundredfifteenth/residue-failure-inverse.md",
+      "depends_on": [
+        "first-abundance-circular-gap-rows"
+      ],
+      "candidate_scope_and_significance": "Turns absence of an additive certificate inside the R226 target window into literal short congruences for actual prime rows.",
+      "open_obligation": "Does not force the candidate excess into the target window, or show its prime rows lie outside the exceptional congruences.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

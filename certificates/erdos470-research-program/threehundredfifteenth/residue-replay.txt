@@ -1,0 +1,2 @@
+1385603 literal unit gap instances; 127976 failures; 88070 failures at composite modulus
+(51, 33, 23) [5, 15, 21, 65, 67, 335, 447, 469, 745, 1043, 1407, 1937, 2235, 2345, 3129, 149745]

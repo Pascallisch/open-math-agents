@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R315 derived the exact inverse and composite-modulus class bound, independently audited by the First-Abundance specialist. The two replays separately cover 1,385,603 literal unit gaps and 108,397 bounded parameter cases. An actual divisor subset rechecks the new certificate on an old abundance crossing. [Review](../threehundredfifteenth/RESUME.md)
+
 R314 derived and independently audited the exact no-late-event criterion, including zero deviation; used the strictly negative sign to sharpen its constant on deficient inputs. Formal arithmetic replay checked 2,141 safe rows, 144,118 late rows and 11 actual qualifying odd decompositions. [Evidence and replay](../threehundredfourteenth/RESUME.md)
 
 R313 proved the placement of all actual events before the marker, checked independently for positive, negative and zero deviation by Team Nonexistence. The director verified the symbolic identity, 600 exact threshold controls and two independent arithmetic constructions of all 14,535 closed schedule cells, with a single possible supra-threshold height pattern. [Review and replay](../threehundredthirteenth/RESUME.md)
