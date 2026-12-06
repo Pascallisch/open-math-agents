@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R342 removes the extra height assumption from the six-value second-prime restriction in the R329 singleton lane. The entire enlarged bound was replayed exactly and cross-checked by a separate literal window construction. [R342](../threehundredfortysecond/RESUME.md)
+
 R341 independently closes the full excess-three weird class through \(6\cdot10^{43}\) using weighted output-character blocks and exact terminal inverses. Thing 2’s six-q restriction is independently reproduced at the stated stronger height only, and the expanded replay is active. [R341](../threehundredfortyfirst/RESUME.md)
 
 R340 joins R226 circular overlap and R337 Dot threshold rows. A Euclidean floor sum decides and constructs a hit in a prescribed unequal-width rectangle, even at a target where the complete circular criterion fails. Suitable divisor intervals still have to be forced. [R340](../threehundredfortieth/RESUME.md)

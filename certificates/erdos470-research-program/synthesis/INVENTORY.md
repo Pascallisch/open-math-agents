@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R342 finishes all 176,411 broader windows for q≥5851 and reconciles the full weaker cutoff with the verified R329 scope. The six surviving values remain open. [R342 artifacts](../threehundredfortysecond/RESUME.md)
+
 R341 records matching C++ and Python E3 traversals, the empty many-outside shell, and Thing 2’s verified conditional terminal replay with all original factor inputs. [R341 artifacts](../threehundredfortyfirst/RESUME.md)
 
 R340 proves the exact interval membership and classical three-gap multiplicities, independently checks their endpoints and records 254,000 target decisions and 4,130 bands. [R340 artifacts](../threehundredfortieth/RESUME.md)

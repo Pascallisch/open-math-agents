@@ -9248,6 +9248,21 @@
       "open_obligation": "The independent verified H floor is only H>3·10^32; complete the expanded replay or separately prove the stronger height. None of the six q values is closed by this result.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank13-six-q-support-at-established-3e32-floor",
+      "status": "full lower-height exact replay, independent prefix reconstruction and scope audit",
+      "statement_and_hypotheses": "In R329 rank13/1365/deficit-six with all five fresh exponents one, squared 13 and first prime p=101, the second fresh prime is one of 5801, 5807, 5813, 5821, 5827, 5843 at the verified H>3·10^32 floor. All 176,411 wider windows for q≥5851 close, with 468,979,565 direct wheel positions and no pair.",
+      "attribution": "Thing 2 original exact method and Pocklington proofs; Team Existence analytic scope audit; director full weaker-floor replay and separate native integer window reconstruction",
+      "source": "../threehundredfortysecond/RESUME.md",
+      "depends_on": [
+        "rank13-1365-square13-singletons-only-first-crossing",
+        "rank13-q-six-support-at-conditional-high-floor"
+      ],
+      "candidate_scope_and_significance": "Narrows the original independently reduced singleton lane to six exact second-prime values without the unverified stronger height hypothesis.",
+      "open_obligation": "All six supported q values and other exponent profiles remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

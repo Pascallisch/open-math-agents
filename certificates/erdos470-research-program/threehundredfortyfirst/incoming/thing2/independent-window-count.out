@@ -1,3 +1,4 @@
 q cap 23198 eligible q prefixes 1021 r sieve end 1648773 low q support [5801, 5807, 5813, 5821, 5827, 5843]
 native independently built window counts [146065, 176411]
 replay.out {'windows': 146065, 'empty': 32426, 'factored': 485, 'nonempty': 113154, 'exact': '127586446', 'verifiedPrimes': 3821}
+lower-floor-replay.out {'windows': 176411, 'empty': 36727, 'factored': 485, 'nonempty': 139199, 'exact': '468979565', 'verifiedPrimes': 3821}
