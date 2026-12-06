@@ -1,0 +1,41 @@
+# Thing 2 signed replay bundle, 2026-12-06. Run in an empty scratch directory.
+import base64,gzip,json,pathlib
+
+PAYLOAD = """
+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
+oX50fbL7YVAAA=
+"""
+
+if __name__ == "__main__":
+    contents=json.loads(gzip.decompress(base64.b64decode(PAYLOAD)))
+    for name,text in contents["files"].items():
+        if pathlib.Path(name).name != name:
+            raise ValueError(name)
+        with open(name,"x",encoding="utf-8") as f:
+            f.write(text)
+    print("Extracted",len(contents["files"]),"Thing 2 replay files.")
