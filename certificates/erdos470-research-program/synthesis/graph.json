@@ -7473,6 +7473,35 @@
       "open_obligation": "Needs a multibase core or a different constructive mechanism.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-rank13-height1e30-cap223",
+      "status": "two body-signed results with independently checked coverage, endpoints, arithmetic and receipts; terminal traversals not repeated",
+      "statement_and_hypotheses": "An odd weird multiple of 1365 with exactly 13 distinct primes has prescribed deficiency-six core H>10^30 at broader cap 227, hence N>1.99×10^150. Separate all-height 227 closure lowers the first fresh prime cap to 223.",
+      "attribution": "Thing 2 body-signed 2a36ca00 and 884c47bd; director independent envelope and receipt audit",
+      "source": "../twohundredseventysecond/incoming/thing2/INTAKE.md",
+      "depends_on": [
+        "thing2-rank13-core-height-3e29",
+        "thing2-rank13-height-three-ten27-and-primary227"
+      ],
+      "candidate_scope_and_significance": "Tightens one rank-specific witness lane without changing general proof obligations.",
+      "open_obligation": "Separate 223 alternate and higher heights remain, with no inference to other ranks.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "normalized-terminal-parity-gate-refinement",
+      "status": "internally independently audited exact necessary test",
+      "statement_and_hypotheses": "In tR−a=sσ(R) with t,a odd, K=sum v2(e+1), if v2(s)+K>=2 then R≡a/t mod4. Residue 3 enforces an extra factor 2 in σ(R); residue 1 forbids exact valuation K+1. Square tails also have R≡1 mod8.",
+      "attribution": "Director refinement of Thing 2 base gate; Team Nonexistence audit and exact controls",
+      "source": "../twohundredseventysecond/parity-terminal-gate.md",
+      "depends_on": [
+        "thing2-rank13-height1e30-cap223"
+      ],
+      "candidate_scope_and_significance": "Allows exact progression pruning before factoring a terminal product at arbitrary tail rank.",
+      "open_obligation": "Necessary arithmetic only; no search or global proof.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
