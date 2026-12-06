@@ -8082,6 +8082,21 @@
         "deficiency-six-fixed-kernel-adaptive-successor-height"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficiency-six-almost-prime-successor-mass",
+      "status": "internally independently audited analytic dichotomy and independent pattern arithmetic",
+      "statement_and_hypotheses": "For exact deficiency-six, same-kernel unitary extension H=BC of fixed deficient B with 5 and 7 odd, q=P⁻(C) and γ=2/I(B), either log C≫q^γ(log q)^η or the far tail carries ≫1/log q reciprocal mass with Ω(a+1)<r, for fixed η<r−1/2. For ω use the same endpoint when r≤2 and (3·2^(r−2)−1)/2 when r≥3. Joint low-complexity mass is forced below both height scales.",
+      "attribution": "Thing 2 signed transfer in R298; director pattern-priced union and height/mass dichotomy; Team Nonexistence independent main and common-residual audit; director 293864 exact pattern and 79999 literal integer menu controls",
+      "source": "../threehundredth/almost-prime-successor-mass.md",
+      "depends_on": [
+        "deficiency-six-fixed-kernel-adaptive-successor-height",
+        "growing-joint-output-order-box-sieve"
+      ],
+      "candidate_scope_and_significance": "Forces the actual additive index budget in shorter tails into specific prime or almost-prime successor forms without a rank or exponent bound.",
+      "open_obligation": "Fixed prefix and kernel, potentially ineffective constants, large-height alternative and arithmetic of the low-complexity tail remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

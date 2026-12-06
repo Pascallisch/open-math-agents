@@ -1,0 +1,2 @@
+293864 normalized variable patterns with both exact sharp thresholds through r=27
+79999 odd integer menus checked independently by literal divisor accumulation

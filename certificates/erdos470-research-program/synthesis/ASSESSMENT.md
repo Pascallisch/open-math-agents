@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R300 shows that short exact same-kernel deficit-six tails must get part of their abundancy from prime or almost-prime exponent successors, with thresholds at every fixed level of multiplicity and distinctness. The sieve, by itself, still does not tell whether this low-complexity mass can occur at the exact target. [Theorem](../threehundredth/almost-prime-successor-mass.md)
+
 R299 lets both the number of marked prime bases and the number of tested output orders grow. A controlled union over small divisor-rich witnesses yields a reciprocal tail too thin to carry the missing abundancy in a rough deficit-six extension. Exact and arbitrary kernel/menu unions remain distinct. [Theorem and scope](../twohundredninetyninth/growing-joint-box-sieve.md)
 
 R298 transfers the global sign sieve to exact deficiency six and proves a quantitative penalty for rough fresh primes in same-kernel extensions. The bound improves when all fresh exponent successors are composite, but depends on a fixed core and kernel. [Proof and audit](../twohundredninetyeighth/deficiency-six-rough-successors.md)

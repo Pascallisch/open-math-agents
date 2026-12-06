@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R300 derived the menu union and quantitative height-or-mass dichotomies, with two separate Team Nonexistence audits of the analytic arguments. Exact divisor controls checked 293,864 variable patterns and 79,999 integer menus. [Review and replay](../threehundredth/RESUME.md)
+
 R299 derives the uniform Selberg error and rank-dependent density loss, with independent review by Team Nonexistence. A local replay checks the joint sign counts and leading density from exact residue arithmetic. [Review and replay](../twohundredninetyninth/RESUME.md)
 
 R298 independently checked Thing 2’s signed deficiency-six transfer, separately reproduced 348 reduced-class patterns and the three actual small marked controls, and proved the adaptive-witness and composite-only height bounds with independent Team Nonexistence review. [Evidence](../twohundredninetyeighth/RESUME.md)
