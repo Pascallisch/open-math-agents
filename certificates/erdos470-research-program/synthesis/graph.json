@@ -8113,6 +8113,21 @@
       "open_obligation": "No proof the actual positive excess lies above g, no assertion at threshold equality or for varying cores.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exact-deficiency-six-first-escape-square-pair",
+      "status": "internally independently audited signed structural exclusion and inverse",
+      "statement_and_hypotheses": "In the R301 short same-kernel exact deficit-six family, first interval fold failure implies an actual prefix of polynomially small deficiency d. A single remaining block is impossible; two must be squares at p<z with (p/d)^(3/2)≪z≪√d p^(3/2). They satisfy j(z²+z+1)+6z=2Mp² where 4|j, 8≤j≪d⁴, with at most two z classes mod p².",
+      "attribution": "Director first escape, partial-saturation classification, signed zero-resultant exclusion and Pell transfer; Team Nonexistence independent proof and corrected square-pair scope audit; exact formal and genuine control replay",
+      "source": "../threehundredsecond/first-escape-signed-pair.md",
+      "depends_on": [
+        "short-deficiency-six-dense-shell-transfer",
+        "symmetric-squared-block-resultant"
+      ],
+      "candidate_scope_and_significance": "Reduces the two-terminal failure at any original heights to a bounded-remainder signed square-pair inverse.",
+      "open_obligation": "Square pairs with j≥48, three or more outliers, and low-excess semiperfection remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

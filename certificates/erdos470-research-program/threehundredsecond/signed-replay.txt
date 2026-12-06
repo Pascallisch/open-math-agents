@@ -1,0 +1,4 @@
+3499 symbolic signed pair controls: 3114 higher-height and 385 squares; S not asserted to equal sigma(M)
+356 modulus-p-squared brute force comparisons, 338 exact roots
+Genuine one-block control H=315, M=35, p=3, a=2 (outside the large-prime exclusion)
+5/7 finite table certifies j>=48 after j=4 exclusion; j=48 fails at 49 and 125
