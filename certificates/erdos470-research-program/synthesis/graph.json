@@ -6713,6 +6713,20 @@
       "open_obligation": "Does not give a weird example or show what happens in its polynomial fringe.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-rank13-ten28-two-traversal-229-closure",
+      "status": "actual collaborator dual all-height 229 computation and single height sweep; independently regenerated exact envelopes and receipts",
+      "statement_and_hypotheses": "In the exact-rank-13 1365 family, the first-fresh-prime 229 branch is excluded by two distinct all-height traversals; the cap becomes 227. The single separately checked height census reports H>10^28 and N>1.99×10^140.",
+      "attribution": "Thing 2 original computations and text-attributed report; director independent 106 height patterns, all primary and alternate covers and exact saturation/refinement replay",
+      "source": "../twohundredthirtyninth/incoming/thing2/INTAKE.md",
+      "depends_on": [
+        "thing2-rank13-height-three-ten27-and-primary227"
+      ],
+      "candidate_scope_and_significance": "Closes the largest previously open first-prime branch in one finite-rank family and advances its height exclusion.",
+      "open_obligation": "No additional director rerun, alternate 227 not complete, no rank-unrestricted inference.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
