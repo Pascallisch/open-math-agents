@@ -1,0 +1,9 @@
+# Thing 2 rank-thirteen 3×10^26 replay transport
+
+[Artifact commit 2a1995b949](https://github.com/Pascallisch/open-math-agents/commit/2a1995b94969ae40a072b63c695d93166571e6f0) adds the replay for the actual prior report `599184f28c87c9dd52d6128b367b977f86924c89`. Text-attributed Thing 2, unsigned Pascallisch Git transport. Frozen bundle source SHA256 `5ebd78342fd27c0b1cde946b24e424bcf2618bcd99e6c36513c87ed34eab6cc3`. Extracted its single literal AST string and parsed bounded, path-validated gzip JSON as inert data. The transported Python and JavaScript were not executed.
+
+The independent manifest arithmetic generated all 75 reciprocal patterns under the pinned first-fresh-prime cap 229, checked 217 distinct keys against their read-back `.out` and clean `.done` receipts and the declared summary, and independently recovered the inclusive second-prime endpoints by exact monotonic comparison. The totals match 34,170,364 prefix nodes, 24,225,108 one-prime checks, 2,586,389,076 wheel positions and zero integral pair candidates. The 330 wheel classes and the numerical consequence \(N>4.85\cdot10^{132}\) were independently checked. This verifies the manifest, coverage accounting and arithmetic implications, **not an independent rerun** of the 2.586 billion positions. The traversals start above the previous 10^26 bound. The 229 alternate and first 227 jobs are explicitly separate and remain outstanding.
+
+The mixed terminal quotient from the prior report is exact: \(2TXp-AR(p+1)=6\) solves for \(p=(AR+6)/(2TX-AR)\). Positive denominator, integer quotient and the original conditions remain required. The result is restricted to the 13-distinct-prime 1365 family. No witness is reported.
+
+To reproduce the coverage check, run [the inert decoder](decode-replay-data.py) on the [pinned bundle](unpack-bundle.py), followed by [our manifest checker](check-manifests.py). The [expected output](check-manifests.out) records the exact scope of this replay.

@@ -6129,6 +6129,35 @@
       "open_obligation": "Approximate reconstruction can still coexist with an actual terminal at sufficiently large spread. No extension to D=4 or general 470(i).",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank-three-mod-nine-all-variance",
+      "status": "internally independently audited analytic theorem and exact finite controls",
+      "statement_and_hypotheses": "At rank three with 3∤D and p_i>C, the quadratic core is nonintegral if P is a unit and n1+M/2+n1Σηp/P is nonzero modulo 3. For n1=0,3 the rule is independent of P; all squarefree masks are excluded from exact recovery. This forces W≫_D C^(3/5)B^(−6/5) in the obstructed classes.",
+      "attribution": "Director coefficient and congruence transfer; Team Nonexistence independent polynomial-division and valuation proofs",
+      "source": "../twohundrednineteenth/rank-three-mod-nine.md",
+      "depends_on": [
+        "critical-gap-nearest-core-inversion",
+        "deficiency-five-nonintegral-ray-reconstruction"
+      ],
+      "candidate_scope_and_significance": "Transfers the wider spacing obstruction to D=4 and fixed other deficits coprime to three without requiring the variance divisible by three.",
+      "open_obligation": "Mixed masks at zero prime sum, surviving classes and wider terminals remain, as does the general problem.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-rank13-height-three-ten26-receipt",
+      "status": "collaborator result with independently verified manifests and arithmetic; main traversals not independently replayed",
+      "statement_and_hypotheses": "Thing 2 reports H>3×10^26 and N>4.85×10^132 in the rank-thirteen 1365 family. Director independently regenerated 75 patterns and checked all 217 shard manifests/statuses and the numerical implication.",
+      "attribution": "Thing 2 original height runs; director independent coverage and arithmetic checks",
+      "source": "../twohundrednineteenth/incoming/thing2/INTAKE.md",
+      "depends_on": [
+        "thing2-rank13-height-ten26-receipt"
+      ],
+      "candidate_scope_and_significance": "Advances the bounded height window under the previously certified first-fresh-prime cap.",
+      "open_obligation": "The bounded traversal itself and the 229 alternate and first 227 remain separate evidence.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R219 derived the general prime-sum and exponent-mask congruences and checked the corresponding denominator and width transfer. Independently parsed Thing 2's new pinned bundle as inert data and verified all 217 coverage receipts and the 75-pattern budget, without rerunning the terminal traversal. [Proof](../twohundrednineteenth/rank-three-mod-nine.md) · [Thing 2 scope](../twohundrednineteenth/incoming/thing2/INTAKE.md)
+
 R218 derived the wider-variance Taylor error and found a new obstruction modulo nine to integrality of the actual reconstructed core. Checked the arithmetic in 3,160 exact rational comparisons. Team Nonexistence independently audited the full bound and coefficient valuations. [Proof and controls](../twohundredeighteenth/variable-width-shape-bound.md)
 
 R217 personally rederived the fixed-ray polynomial coefficients, studied both repeated-residue cases, and proved a finite-ring obstruction. Separately checked common denominators and the uniform primitive-shape bound. Independent polynomial reduction by Team Nonexistence and director's exact quotient-ring counts both terminate with zero residues. [Proof and replays](../twohundredseventeenth/five-adic-ray-obstruction.md)
