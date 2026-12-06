@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R279 refines the exact-excess window from a full prime-power jump to a compatible partial jump. An unused divisor-sum factor can also supply multiple square blocks in sequence. These are rank-unrestricted reductions for applicable shapes, not forced compatible cores with small deficiency. [Proof and audits](../twohundredseventyninth/compatible-core-packing.md)
+
 R278 turns the earlier common-core spacing law into an exact short-window inversion and an upper count at unbounded rank when full blocks are small. It quantifies why approximate abundance crossings cannot be treated as a supply of exact hits. Sparse exact hits still may exist. [Proof and audit](../twohundredseventyeighth/balanced-core-packing.md)
 
 R277 supplies strictly primitive abundant countercontrols with no proper near-perfect divisor at a polynomial scale, while matching any preassigned excess-two congruence and keeping gcd(N,σ(N))=1. An extraction proof must use stronger input. [Proof and independent audit](../twohundredseventyseventh/no-bounded-unitary-core.md)

@@ -7617,6 +7617,34 @@
       "open_obligation": "Sparsity is not absence, and arbitrary block maxima or growing excess are not controlled by the asymptotic rate.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-excess-compatible-core-packing",
+      "status": "independently audited theorem with direct-versus-inverse integer tests",
+      "statement_and_hypotheses": "For H|N and σ(H)|σ(N), same-excess spacing needs no unitarity. Permuting full blocks with an intermediate height d−1, d=(e+1)/P⁻(e+1), keeps all steps ≤p^(e+1−d) and at most one partial block. An explicit full/partial prefix count yields a short-window packing bound.",
+      "attribution": "Director consecutive-step packing; Team Nonexistence checked within-base optimality, multiplicity and dyadic threshold; director literal replays",
+      "source": "../twohundredseventyninth/compatible-core-packing.md",
+      "depends_on": [
+        "fixed-excess-balanced-core-packing"
+      ],
+      "candidate_scope_and_significance": "Tightens the fixed-excess search across arbitrary prime count when full powers have useful composite lengths.",
+      "open_obligation": "No within-base shrink for prime lengths; this is sparsity, not absence.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-excess-donor-core-packing",
+      "status": "independently audited theorem with exact forest-order controls",
+      "statement_and_hypotheses": "A partially used p^e may borrow σ(p^f)/gcd(σ(p^f),σ(p^e)) from a later donor block. A rooted forest of donors preserves σ(H)|σ(N) while at most one partial block is used, with prefix-packing cost at most the product of subtree sizes. A singleton q can split multiple p² if p+1|q+1.",
+      "attribution": "Director unused-donor and forest ordering; Team Nonexistence checked divisibility scopes, hook cost and square obstruction; director positive controls",
+      "source": "../twohundredseventyninth/donor-core-packing.md",
+      "depends_on": [
+        "fixed-excess-compatible-core-packing"
+      ],
+      "candidate_scope_and_significance": "Widens the method to selected even-height blocks and allows sharing one supply across arbitrary distinct recipients without simultaneous demands.",
+      "open_obligation": "Supplier existence is conditional; no splitting p² through p when the entire N is square.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
