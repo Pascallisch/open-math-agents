@@ -7645,6 +7645,35 @@
       "open_obligation": "Supplier existence is conditional; no splitting p² through p when the entire N is square.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "shared-supplier-reciprocal-mass",
+      "status": "independently audited congruence and mass theorem",
+      "statement_and_hypotheses": "For N=Aq^b∏p_i^(2a_i) with b odd and p_i+1|M=q+1, define m as the common gcd and R=M/m. Then m|2A−E and log I(q^b∏p_i^(2a_i))≤σ_{−1}(R)/max(m/2,m−2), with a two-moment refinement. At fixed-E resonant deficient A=E/2 this forces double exponential growth of R in m.",
+      "attribution": "Director shared-successor congruence, effective Euler-product bound and exact-index mass; Team Nonexistence corrected the m=2 edge and independently audited the uniform result",
+      "source": "../twohundredeightieth/shared-supplier-mass.md",
+      "depends_on": [
+        "fixed-excess-donor-core-packing"
+      ],
+      "candidate_scope_and_significance": "Obstructs polynomially clustered supplier structures at true fixed excess; arbitrary heights and number of marked bases.",
+      "open_obligation": "May have small common m or huge quotient R; shared supplier itself is conditional.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-output-singleton-supplier-excess-two",
+      "status": "independently audited support reduction and independently replayed rational grid",
+      "statement_and_hypotheses": "At E=2 with N=q∏p_i^(2a_i), p_i+1|q+1, and shared quotient R having at most two distinct primes, the only survivor has (q+1)=2^u3^v with u≥7,v≥3 and m=2. It has q≥6911 and at least 15 even-height receivers including the 11 explicit forced bases.",
+      "attribution": "Director dyadic and smooth-shift arithmetic gates; Team Nonexistence independent geometric/rational grid replay and forced-base check",
+      "source": "../twohundredeightieth/two-output-excess-two.md",
+      "depends_on": [
+        "shared-supplier-reciprocal-mass",
+        "two-witness"
+      ],
+      "candidate_scope_and_significance": "Eliminates infinitely many supplier outputs, including all quotient support of size at most one, without a height cutoff.",
+      "open_obligation": "Permits the 2,3-supported survivor and arbitrary quotient support with at least three distinct primes; does not force a supplier in a general candidate.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

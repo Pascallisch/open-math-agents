@@ -1,0 +1,3 @@
+5 strict rational support exclusions; m=2 abundance control N=17325
+74 shifted values, 26 primes, cap < 2.013173
+mandatory [5, 7, 11, 17, 23, 31, 47, 53, 71, 107, 127]; M divisible by 3456, q>=6911, at least 15 receiver bases

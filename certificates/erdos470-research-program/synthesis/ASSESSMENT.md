@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R280 turns the donor structure into exact nonexistence gates for a restricted unbounded-height family. At exact excess two and a singleton supplier with at most two quotient primes, only a 2,3-supported output remains, and it needs at least 15 other bases. No such supplier is known to be forced for general candidates. [Proof and reproducible arithmetic](../twohundredeightieth/two-output-excess-two.md)
+
 R279 refines the exact-excess window from a full prime-power jump to a compatible partial jump. An unused divisor-sum factor can also supply multiple square blocks in sequence. These are rank-unrestricted reductions for applicable shapes, not forced compatible cores with small deficiency. [Proof and audits](../twohundredseventyninth/compatible-core-packing.md)
 
 R278 turns the earlier common-core spacing law into an exact short-window inversion and an upper count at unbounded rank when full blocks are small. It quantifies why approximate abundance crossings cannot be treated as a supply of exact hits. Sparse exact hits still may exist. [Proof and audit](../twohundredseventyeighth/balanced-core-packing.md)
