@@ -1,0 +1,6 @@
+1298 prefix primes, largest 27487 integer terminal cutoff 40578 selected 27733
+Strict primitive and coprime; actual excess digits 5048 residue 6 modulo 202 ; reliable proper center contains actual excess
+Modulus exponent 1298 least permitted residue bit length 1297
+Positive excess needs q ≤ 40578 ; exact six is impossible for this prefix
+Control N 8925 excess 6 terminal 17 height 1 exact 2-adic exponent 5
+Control N 978285 excess 46182 terminal 11 height 3 exact 2-adic exponent 5

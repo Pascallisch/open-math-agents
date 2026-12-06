@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R250 transferred the certified strict profile gap to many large odd-height bases without a greatest-prime upper bound. Exact terminal factorization and LTE supplied a neighboring divisor pair and both terminal valuations, checked by Team Nonexistence and finite exact controls. [Proof and scope](../twohundredfiftieth/profile-rank-exact-modulus.md) · [Audit](../twohundredfiftieth/exact-modulus-audit.md)
+
 R249 independently checked the envelope, count reconciliation and exact size implication for Thing 2’s 280-window rank-13 1365 height continuation. Full numeral traversal not rerun; cap 227 remains. [Attribution and receipts](../twohundredfortyninth/incoming/thing2/INTAKE.md)
 
 R248 converted the local weighted omission count to a delayed differential inequality and proved a positive-operator comparison for its cumulative relaxation. A weighted high-neighbor split forced strictly positive slack for actual supports. Team Nonexistence audited both steps; a rational series and right-endpoint lower sum certify the spread floor. [Proof](../twohundredfortyeighth/coprime-profile-envelope.md) · [Audit](../twohundredfortyeighth/profile-audit.md)

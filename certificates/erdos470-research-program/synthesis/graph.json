@@ -6982,6 +6982,36 @@
       "open_obligation": "Separate 227 alternate still outstanding; unbounded rank and exact original target unaffected.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "coprime-profile-large-base-rank-dichotomy",
+      "status": "internally independently checked arbitrary-height profile transfer",
+      "statement_and_hypotheses": "In the coprime branch 3|E and x=pmin large, either reciprocal even-height mass is ≥10⁻⁴, or at least 10⁻⁴ x^4.22 odd-height primes exceed x^4.22. In the latter case log N≥4.22·10⁻⁴ x^4.22 log x and 2^(kodd−1) divides N+E/2. No maximum-base bound.",
+      "attribution": "Director transfer of R248 strict margin; Team Nonexistence independently checked rank and modulus",
+      "source": "../twohundredfiftieth/profile-rank-exact-modulus.md",
+      "depends_on": [
+        "coprime-profile-forced-slack",
+        "reciprocal-even-height-mass-alternative"
+      ],
+      "candidate_scope_and_significance": "Produces a scale-dependent necessary modulus even when the greatest prime has no spread ceiling.",
+      "open_obligation": "Does not rule out the even-height alternative or the expanding-modulus solutions.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exact-terminal-neighbor-and-two-valuations",
+      "status": "internally independently checked exact arithmetic at unrestricted heights and literal finite controls",
+      "statement_and_hypotheses": "For N=Hq^a at E=2d>0, q divides S−E and a=v_q(S+E(q−1)). For a odd with S even, q+1 divides H−d. If additionally 4|S and d odd, v2(H−d)=v2(q+1), and exact v2(Hq^a+d) gives a unique residue for q at prescribed odd a.",
+      "attribution": "Director exact divisor-sum inversion and LTE; Team Nonexistence audit; literal known positive-excess checks",
+      "source": "../twohundredfiftieth/profile-rank-exact-modulus.md",
+      "depends_on": [
+        "coprime-profile-large-base-rank-dichotomy",
+        "small-excess-antichain-recognition"
+      ],
+      "candidate_scope_and_significance": "For a given prefix the terminal condition reduces to adjacent divisor checks, exact height and a potentially very large modulus.",
+      "open_obligation": "No uniform bound or elimination of eligible prefixes.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

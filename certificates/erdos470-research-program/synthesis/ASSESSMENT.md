@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+In the coprime branch with 3 dividing the excess, the scale-by-scale support constraint forces either substantial even-height mass or many distinct very large odd-height bases. The latter gives an expanding exact modulus on N+E/2. An accompanying inverse terminal identity fixes the height by a valuation and gives a neighboring divisor test; this supplies a concrete exact-target filter without ruling out all prefixes. [Rank and arithmetic](../twohundredfiftieth/profile-rank-exact-modulus.md)
+
 The coprime odd-height support now has a pointwise cumulative envelope across every prime scale, with a stability estimate and a strict gap between actual supports and the first-moment relaxation. As a corollary the squarefree excess-six spread exponent must exceed 4.22 once the least prime is large. The exact target arithmetic is not closed. [Profile and limitations](../twohundredfortyeighth/coprime-profile-envelope.md)
 
 Coprimality now quantitatively limits prime spread in the odd-height branch: the 3-divisible coprime squarefree family needs exponent at least 4.1920178… between the least and greatest base, rather than the Mertens baseline four. When heights are mixed and the exponent is at most four, an order-pmin number of distinct bases must have positive even height. [Spread and mixed-height theorem](../twohundredfortyseventh/coprime-spread-lower.md)
