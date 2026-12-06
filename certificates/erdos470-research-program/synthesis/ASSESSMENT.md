@@ -286,3 +286,7 @@ At the sharp tail budget the distinct-prime offsets cannot satisfy both abundanc
 ### An exact block identity replaces one more rank slice
 
 On the residual core equation 2σ(M)=3(M−1), each full prime block has an integral balance coefficient that also gives the deficit after every partial deletion within that block. It shows which blocks could dominate and isolates the two dyadic cases. This gives a reusable proof and search constraint. Separately, 35 verified identities eliminate additional whole classes of cores by small prime divisors, so any surviving minimum-deficiency triple requires at least 63 distinct primes, or 93 if it contains either lower-singleton exponent profile. The arithmetic or additive mechanism needed at arbitrary unprotected primes is still missing.
+
+### Test the arithmetic residue when a row actually has holes
+
+Dot's independent replay confirms the original exact one-fresh-prime theorem and all 3,053 crossings in its finite control. The new director extension shows that some row holes cannot hold the actual excess, so even beyond exact adjacency only a small additional list of factored integers needs inspection under bounded slack. Independently, the large-tail spacing theorem now charges each skipped prime offset and finite exponent, even for exact deficiency 210 returns. The complementary-kernel reciprocity test adds a separate arithmetic filter on every odd-exponent prime block in the residual core. None is a proof of the unrestricted question.

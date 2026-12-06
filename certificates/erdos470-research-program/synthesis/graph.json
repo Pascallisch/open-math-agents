@@ -4693,6 +4693,63 @@
       "open_obligation": "The special D=210 proof must use the deficiency equation, not merely the size of the seam.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "small-gap-prime-power-dot",
+      "status": "independently verified theorem and reproduced computation",
+      "statement_and_hypotheses": "A deficient H with proper-divisor subset-sum center [F,s−F] and qΔ≤s−2F+1 admits a finite exact one-fresh-prime-power test over its missing targets g<F, factoring σ(H)−g and fixing the exponent by valuation. Dot independently reproduced 3053 crossings on 216 cores with no weird survivor.",
+      "attribution": "Director proof and replay, earlier Team Existence and Duet gap methods; Dot independent referee; Team Nonexistence algebra audit",
+      "source": "../hundredeightieth/dot-small-gap-review.md",
+      "depends_on": [
+        "excess",
+        "duet-terminal-digit"
+      ],
+      "candidate_scope_and_significance": "All exponents for one fresh base within a proven center. Dot verifies exact adjacency as well as computational coverage.",
+      "open_obligation": "General multiplies of different prime bases still open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-residue-small-gap-slack",
+      "status": "director theorem and direct exact controls",
+      "statement_and_hypotheses": "For q≥5 and a certified one-fresh-prime crossing, any omitted E≥F forces q|(H+F−t) for some 1≤t≤qΔ−(s−2F+1); for q=3 a shifted alternative q|(F−t) is possible. This gives an exact all-height finite factor test at bounded slack even if literal row gaps occur.",
+      "attribution": "Director new actual-residue argument; informed by Dot exact adjacency countercontrol",
+      "source": "../hundredeightieth/actual-residue-small-gap.md",
+      "depends_on": [
+        "small-gap-prime-power-dot"
+      ],
+      "candidate_scope_and_significance": "Turns extra literal holes into a finite arithmetic factor menu, often bypassing them.",
+      "open_obligation": "Prior center and one fresh prime are still required; no claim of Dot verification for this new slack extension.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "complementary-block-reciprocity",
+      "status": "internally independently checked theorem and exact local controls",
+      "statement_and_hypotheses": "For near-triple block balance j, if h even and a=−1,0,1 mod 2h, the symbol of the complementary squarefree kernel at (p^h+1)/2 is given by Jacobi(2,b) Jacobi(b,L), with exact block-residue b,L and coprimality. Dominant sole odd blocks exclude positive classes mod29 and, if a=1 mod8, mod641, with explicit no-lift singular residues.",
+      "attribution": "Director theorem and exhaustive local arithmetic controls; literature scout independent reciprocity and singular arithmetic review",
+      "source": "../hundredeightieth/block-reciprocity.md",
+      "depends_on": [
+        "near-triple-block-balance"
+      ],
+      "candidate_scope_and_significance": "Links the complementary squarefree kernel to the block via exact congruences valid without input-rank or height caps.",
+      "open_obligation": "Positive local signature at the required sign or admissible singular lift does not imply an actual core.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exact-deficiency-prime-spacing-budget",
+      "status": "internally independently checked theorem and two independent residue replays",
+      "statement_and_hypotheses": "For C multiple of 906465, D(C)≥210 and all fresh primes ≥C−208, at most 105 added bases leave D(C′)>14271 C′/C²>210. For at least 106 and D(C′)≤210, a quantitative reciprocal tail budget charges all displacements and finite exponents. At exactly 106 and q106−1≥C²/14300, at least 75 of the first 105 exponents repeat.",
+      "attribution": "Director analytic defect accounting; two distinct residue replayers; Team Nonexistence independent proof audit",
+      "source": "../hundredeightieth/exact-deficiency-spacing.md",
+      "depends_on": [
+        "residue-packed-minimum-tail"
+      ],
+      "candidate_scope_and_significance": "Applies to true abundance and exact-deficiency returns, not only to crossing index two.",
+      "open_obligation": "Shortened near-cap at q1<C−208 or larger tails still require structure.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,0 +1,14 @@
+{
+  coreCount: 216,
+  no15: 30,
+  crossing: 3053,
+  perfect: 0,
+  aboveOne: 47,
+  uniformEquality: 0,
+  individualEquality: 0,
+  maxE: 95094,
+  checked: 216,
+  inv: [ [ 31941, 11, 1, 18 ] ],
+  direct: [ [ 31941, 11, 1, 18 ] ],
+  omissions: []
+}
