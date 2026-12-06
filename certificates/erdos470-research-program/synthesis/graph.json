@@ -7166,6 +7166,21 @@
       "open_obligation": "The cap 227, larger cores and all other ranks remain as before.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "reverse-mixed-first-boundary-witness-lattices",
+      "status": "independent constructive and denominator audits; exact prime certificate controls",
+      "statement_and_hypotheses": "In the δ=10,E=6 reversed mixed m=4 family the three complete integrality lattices are t=10, 7/5 or 107/5 modulo 25. With the proper t residues and prime p,q, exact σ(H)=2H−10 suffices for an odd weird witness. Each lattice has a certified fresh prime pair but the example cores fail the equality.",
+      "attribution": "Director construction and prime certificates; Team Existence audited converse and integer controls; Team Nonexistence independently proved complete integrality classification",
+      "source": "../twohundredfiftyeighth/three-witness-lattices.md",
+      "depends_on": [
+        "reverse-mixed-polynomial-boundaries",
+        "reverse-mixed-modular-zero-classes"
+      ],
+      "candidate_scope_and_significance": "Gives a rank-unrestricted core-variable witness route without an additive test, and prevents dismissal of denominator-five or prime-pair cases.",
+      "open_obligation": "No core satisfying the exact identity is known. Other boundaries and near-comparable cases remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
@@ -7196,6 +7211,10 @@
         [
           "deficiency-eight-four-form-transfer",
           "an exact 312-power seed extension and either prescribed prime tuple"
+        ],
+        [
+          "reverse-mixed-first-boundary-witness-lattices",
+          "prime outputs and an exact σ(H)=2H−10 core"
         ]
       ]
     },

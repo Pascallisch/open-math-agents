@@ -1,0 +1,4 @@
+t 103860 H 651858589264192585329886167872143813 a 199183 residual bit length 102 sigma/H upper 1.1123137667829082 deficiency 10 impossible
+t 258960 H 390496298361207415910197150878077595433 a 23 residual bit length 124 sigma/H upper 1.1811607668969286 deficiency 10 impossible
+t 388410 H 6668296455445917782640607765084472559523 a 121 residual bit length 126 sigma/H upper 1.2466944699312554 deficiency 10 impossible
+polynomial identities, integrality, resultants and three deficiency exclusions verified
