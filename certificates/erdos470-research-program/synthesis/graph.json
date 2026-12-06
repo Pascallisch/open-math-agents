@@ -6114,6 +6114,21 @@
       "open_obligation": "Isolated polynomial roots, changing gap shape, variable-F wide packets and the general 470(i) bridge remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficiency-five-nonintegral-ray-reconstruction",
+      "status": "internally independently audited analytic theorem and exact rational controls",
+      "statement_and_hypotheses": "In the pinned D=5,d(Ck)=4,(1,2,2) terminal, 9F C_*(5m)≡3 mod9, so quadratic recovery is never integral. At arbitrary width, C≪F^5 B^12 and W≫C^(3/5)B^(−6/5), with F the variance integer and B primitive gap diameter.",
+      "attribution": "Director growing-variance expansion and 3-adic obstruction; Team Nonexistence independently checked remainders, valuations, and width bound",
+      "source": "../twohundredeighteenth/variable-width-shape-bound.md",
+      "depends_on": [
+        "deficiency-five-fixed-gap-ray-nonidentity",
+        "deficiency-five-arbitrary-violating-denominator-terminal"
+      ],
+      "candidate_scope_and_significance": "Rules out exact reconstructed cores even at isolated dilations, and strengthens fixed-shape width from a square-root scale to a 3/5 power.",
+      "open_obligation": "Approximate reconstruction can still coexist with an actual terminal at sufficiently large spread. No extension to D=4 or general 470(i).",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

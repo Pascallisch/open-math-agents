@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+In the deficiency-five terminal ending at deficiency four, modulo nine the quadratic reconstructed core cannot be integral at any dilation. The variable-variance error estimate then forces every fixed primitive gap shape into spread at least of order C^(3/5), beyond the previous critical square-root scale. This is still a restriction, not a closure of the wider terminal. [Uniform error and arithmetic proof](../twohundredeighteenth/variable-width-shape-bound.md)
+
 For the deficiency-five terminal with terminal deficiency four, no fixed critical-width gap shape can yield an unbounded sequence of candidates. Modulo 625 the exact reconstructed polynomial cannot vanish identically, regardless of which prime is the singleton. The primitive gap diameter must therefore grow at least as a fixed power of the core. This still allows isolated points and a varying shape or wide packet. [Analytic proof and two exact replays](../twohundredseventeenth/five-adic-ray-obstruction.md)
 
 Duet’s distinct primitive exponent vectors now force explicit output-valuation mass in the two-output family. CRT and unique lifting cap each successor independently of total rank. Both reported bounded exclusions were independently reproduced. Dot independently confirmed the deficiency-five terminal and identified a new core prefix gate without changing the scope of the original reduction. [Dual-block proof and checks](../twohundredsixteenth/dual-block-depth.md) · [Dot intake](../twohundredsixteenth/incoming/dot/INTAKE.md)
