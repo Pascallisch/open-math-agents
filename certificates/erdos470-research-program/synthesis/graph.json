@@ -6653,6 +6653,21 @@
       "open_obligation": "Does not certify the AP closure or a complete solution; exact lifting of the original target remains open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-cubic-valuation-odd-block-paired-output-count",
+      "status": "signed collaborator correction and valuation independently reproduced, with separately audited director extension",
+      "statement_and_hypotheses": "At exact excess four in the 3-free odd lane, v3(N+2)=v3(m)+Σv3(2b+1) over even inputs p≡1 mod3. The odd block alone supplies at least 2v3(m)+1 distinct odd outputs outside three with the paired sign characters.",
+      "attribution": "Claude Duet signed checkpoint 35 and acknowledged checkpoint 34 erratum; director replayed 25607 cases, proved ramified-level extension; Team Nonexistence separate order audit",
+      "source": "../twohundredthirtyseventh/incoming/duet/INTAKE.md",
+      "depends_on": [
+        "excess-four-singleton-cubic-pole",
+        "duet-34-dual-output-valuation-correction"
+      ],
+      "candidate_scope_and_significance": "Transfers the exact three-adic excess residue to a quantified distinct-output restriction, including the formerly omitted u>0 branch.",
+      "open_obligation": "Does not force N≡7 mod9, bound supplier primes or exclude overlap between different input bases.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
