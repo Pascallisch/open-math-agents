@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+The exact excess-four equation now puts a scale restriction on each marked cubic supplier if the unique odd-exponent prime occurs just once. An exponent at least eight forces a large core deficiency. At fixed core deficiency the supplier is eventually squared and the singleton prime is \(O_D(C^{5/3})\). Separately, Thing 2's exact-rank-thirteen 1365 height certificate reached \(10^{27}\) for the core. [Exact pole bounds](../twohundredtwentyfifth/singleton-cubic-pole.md) · [Independent coverage and scope](../twohundredtwentyfifth/incoming/thing2/INTAKE.md)
+
 At excess four, unless the unique odd block itself supplies three, another block must supply a cubic factor. The arithmetic on its prime base and the odd block's base is sparse jointly, even at unrelated scales. Their admissible pairs have a finite reciprocal sum with an explicit vanishing tail. This controls a mandatory pair, not the unmarked cofactor. [Cubic supplier theorem](../twohundredtwentyfourth/excess-four-cubic-supplier.md)
 
 At positive excess four, both odd factors of the unique odd-exponent block impose character conditions on every divisor of the half-length. When its base is 13 modulo 48, all length primes must be one modulo eight and the block cannot dominate its cofactor. A fixed-dimensional upper-bound sieve thins possible odd-exponent bases without a dominance assumption. [Paired character proof](../twohundredtwentythird/excess-four-paired-characters.md)

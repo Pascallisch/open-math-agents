@@ -6268,6 +6268,34 @@
       "open_obligation": "Neither excludes admissible pairs nor constrains all unmarked cofactor primes; the q-supplied branch 3|(a+1)/2 remains distinct.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "excess-four-singleton-cubic-pole",
+      "status": "internally independently audited exact theorem and arithmetic controls",
+      "statement_and_hypotheses": "For a hypothetical odd weird E=4 integer qCp^e with singleton q, square C and marked cubic supplier p, set D=2C−σ(C). If e≥8 then D^7>32C^5. Under D≤√C one has e=2 and t=Dp−2C>0. At e=2, positive t satisfies p<16max(t,D)^4/t and gives q=O_D(C^(5/3)) for fixed D.",
+      "attribution": "Director sign, parity and variable-prefix resultant proof, Team Existence singleton factor restrictions, Team Nonexistence independent proof checks",
+      "source": "../twohundredtwentyfifth/singleton-cubic-pole.md",
+      "depends_on": [
+        "excess-four-cubic-supplier-sieve"
+      ],
+      "candidate_scope_and_significance": "Links exact divisor-sum inversion to the marked prime without requiring any rank bound.",
+      "open_obligation": "No automatic low deficiency for C; neither special sign regime nor general weirdness excluded.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-rank13-height-ten27-receipt",
+      "status": "collaborator computation with independently verified manifests, window logic and height implication; full traversal not independently replayed",
+      "statement_and_hypotheses": "Thing 2 reports H>10^27 and N>1.99×10^135 at exact rank 13 in the 1365 family. All 84 exponent patterns and 226 shard manifests were independently checked, including the reversed mixed terminal window.",
+      "attribution": "Thing 2 original run and frozen transport; director independently regenerated plans, endpoints, counters and exact inequality",
+      "source": "../twohundredtwentyfifth/incoming/thing2/INTAKE.md",
+      "depends_on": [
+        "thing2-rank13-height-ten26-receipt"
+      ],
+      "candidate_scope_and_significance": "Updates the bounded-height certificate in the same fixed-rank family.",
+      "open_obligation": "No second full traversal, no higher-rank conclusion, and the separate all-height first-227 and alternate first-229 jobs remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
