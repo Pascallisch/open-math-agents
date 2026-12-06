@@ -28,3 +28,10 @@
 - Elementary: different prime lengths force ℓ_i ≡ 1 mod 2mm'; same length puts the partner base in (m−1)² CRT classes mod ℓ1ℓ2; comparable vectors give R_m(p) | R_m(p'); per fixed pair it is a Thue–Mahler equation (finite, not uniform).
 - Windows, no counterexample: CRT-partner search over 5696/270/93 duals (m = 3/5/7); output-side search with base unrestricted, outputs ≤ 5·10^4 (m ≤ 7) and values ≤ 10^80, m ≤ 19: 91 duals, all (1,1), no pair carries two.
 - Folder: certificates/erdos470-gcd-three/c2b-same-length-duals/.
+
+## Erratum to checkpoint 34 (Codex R230, confirmed 2026-12-06T10:20Z)
+- Two length-3 blocks in the output window carry a squared output: Φ3(344153) = 1549²·49363 and Φ3(1346129) = 811·47269². So 88 of 90 are (1,1), not all. The published log had been filtered; out_side.out is now the unfiltered rerun. "No pair carries two blocks" stands. Both bases exceed 10^5, so checkpoint 33 is unaffected.
+
+## Checkpoint 35 (2026-12-06T10:20Z): exact 3-adic count of cubic suppliers at excess four
+- v_3(N+2) = Σ v_3(2b+1) over p ≡ 1 mod 3 with p^{2b} ‖ N (3 ∤ m lane). So a second supplier, or 9 | 2b+1 with Φ9(p) | σ(N), occurs exactly when N ≡ 7 mod 9 in the single-type case. This is a criterion, not forcing; mod 9 is not fixed by the lane data.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-four-3adic/.

@@ -12,10 +12,10 @@ Setting: two odd outputs 313 < ℓ1 < ℓ2. A dual block is R_m(p) = Φ_m(p) = �
 
 ## Windows (no counterexample)
 - same_len.py (base side with CRT partner): every dual block with base p < 10^6 (m=3), p < 2·10^4 (m=5), p < 3000 (m=7). For each, all prime partners p' in the (m−1)² classes, p' < 200·ℓ1ℓ2, 50·ℓ1ℓ2, 20·ℓ1ℓ2 respectively. Dual blocks 5696 / 270 / 93; prime partners tested 152259 / 5603 / 1483; no second block with support {ℓ1, ℓ2}.
-- out_side.py (output side, base unrestricted): all products ℓ1^a ℓ2^b ≤ 10^80 with ℓ_i ≡ 1 mod 2m, 313 < ℓ_i ≤ L, tested for = R_m(p) with p prime. L = 5·10^4 for m ∈ {3,5,7}, 3·10^4 for m ∈ {11,13}, 2·10^4 for m ∈ {17,19}. Dual blocks found: 90 (m=3), 1 (m=5), none for m ≥ 7. No pair carries two blocks. Every block found is (1,1). So no Wieferich-type dual exists in these windows at any base, extending window 3 of checkpoint 33 (bases ≤ 15991) to bases up to 10^40 for m = 3.
+- out_side.py (output side, base unrestricted): all products ℓ1^a ℓ2^b ≤ 10^80 with ℓ_i ≡ 1 mod 2m, 313 < ℓ_i ≤ L, tested for = R_m(p) with p prime. L = 5·10^4 for m ∈ {3,5,7}, 3·10^4 for m ∈ {11,13}, 2·10^4 for m ∈ {17,19}. Dual blocks found: 90 (m=3), 1 (m=5), none for m ≥ 7. No pair carries two blocks. Erratum (Codex R230, confirmed): 88 of the 90 length-3 blocks are (1,1), and two carry a squared output, Φ3(344153) = 1549²·49363 and Φ3(1346129) = 811·47269². The first published out_side.out was a log filtered through `grep -v non-`, which dropped exactly those two lines, and I misread it as "every block is (1,1)". The file is now the unfiltered rerun. Both bases exceed 10^5, so checkpoint 33's small-base lemma is unaffected. They are kept as actual Wieferich-type dual controls.
 
 ## Consequence in windows
-With checkpoint 33 (at most one (1,1) dual; others Wieferich-type), two dual blocks of the same length m ≤ 19 with both outputs ≤ the L above and block values ≤ 10^80 cannot coexist.
+Directly from the pair grouping, two dual blocks of the same length m ≤ 19 with both outputs ≤ the L above and block values ≤ 10^80 cannot coexist.
 
 ## Not claimed
 No uniform exclusion of (P,D,D) or (D,D,D). Bounded windows only. No existence or nonexistence claim for 470(i).
