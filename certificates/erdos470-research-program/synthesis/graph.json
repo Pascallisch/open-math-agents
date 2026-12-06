@@ -7758,6 +7758,36 @@
       "open_obligation": "Does not establish a near-perfect core exists, and not about arbitrary nonunitary divisors.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-crossing-prescribed-missing-bit",
+      "status": "externally independently audited constructive exact valuation",
+      "statement_and_hypotheses": "For any fixed K and m≥max(1,v₂(K)), R277 controls can satisfy E≡2 mod K with v₂(E−2)=m. Actual E is positive, growing and represented.",
+      "attribution": "Dot independent fixed-progression tuning reconstruction, shell fold and exact bit proof at body-attributed 408d77cd; director verified and replayed 128 dyadic controls",
+      "source": "../twohundredeightyfourth/incoming/dot-20261206T161427Z-core-extraction-verdict.md",
+      "depends_on": [
+        "first-crossing-no-small-deficiency-divisor",
+        "distribution-free-dense-shell-divisor-center"
+      ],
+      "candidate_scope_and_significance": "Shows where the first disagreement with exact E=2 can be forced, not merely how many initial bits can agree.",
+      "open_obligation": "Exact equality is not obtained.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-crossing-complete-finite-local-pairs",
+      "status": "internally independently audited complete local classification and constructive theorem",
+      "statement_and_hypotheses": "For 8|M and a a unit modulo M, all feasible odd-unit (N,σ(N)) residues (a,b) are realized by arbitrarily large-rank odd strictly primitive abundant semiperfect numbers with coprime σ and arbitrary prime and proper-deficiency floors. If b is odd, a is square modulo M; if b≡2 mod4, a≡1 mod4; if b≡4 mod8, a≠7 mod8; if 3|M and a≡−1 mod3 then 3|b. These tests suffice.",
+      "attribution": "Director classification and multi-seed construction building on Dot’s first-missing-bit proof and R277; First-Abundance independent audit and 10 finite seed controls; separate director block-state and literal odd integer replay",
+      "source": "../twohundredeightyfourth/local-pair-controls.md",
+      "depends_on": [
+        "first-crossing-prescribed-missing-bit",
+        "distribution-free-dense-shell-divisor-center"
+      ],
+      "candidate_scope_and_significance": "Completely removes fixed local pair tests as a way to distinguish an exact-excess-two residue from these rough first-abundance controls; simultaneous finite digits are freely prescribed at a=1.",
+      "open_obligation": "Arbitrary fixed modulus is not a height-dependent modulus; actual excess grows and is represented. Need an integer equation, quantitative prime constraints or additive information.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

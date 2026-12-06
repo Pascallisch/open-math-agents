@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R284 classifies all feasible fixed residue pairs for odd unit input and realizes every pair with coprime-output, rough, strictly primitive abundant semiperfect controls of unbounded rank. In particular a fixed modulus cannot distinguish the exact-excess-two residue from these controls, even if the formal target is missing as a divisor sum. The actual excess grows and is represented. Dot supplied the independent R277 audit and exact missing-bit theorem. [Classification and proof](../twohundredeightyfourth/local-pair-controls.md)
+
 R283 turns Dot’s marked-block inequality into exact ordered-prefix tests and a mixed-height bound, and proves from Duet’s complement formula that sufficiently large fixed-excess candidates have at most one small-deficiency whole-block deletion, a singleton. No reason to force such a deletion is known. [Prefix](../twohundredeightythird/marked-prefix-envelope.md) · [Deletion rigidity](../twohundredeightythird/small-deficiency-deletions.md)
 
 R282 closes the entire exact-excess-two shared-supplier branch q+1=27·2^u at arbitrary size, height and rank. Two finite tail refinements give no retained boxes while accounting for all possible receivers. The supplier and exact valuation hypotheses remain essential. [Proof and audit](../twohundredeightysecond/complete-v3-exclusion.md)

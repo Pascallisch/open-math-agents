@@ -1,0 +1,10 @@
+M=8 unrestricted block closure 15
+M=16 unrestricted block closure 60
+M=24 unrestricted block closure 56
+M=40 unrestricted block closure 260
+M=56 unrestricted block closure 546
+M=72 unrestricted block closure 504
+M=120 unrestricted block closure 1000
+total pair classes across the moduli 2441
+literal odd integer checks 138100
+Dot's exact first missing bit checks 128

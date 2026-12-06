@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R284 personally checked the full local classification, bounded seed count, independently reconstructed tuning, block-state closure and proper-divisor fold. R277 referee report and exact dyadic precision are credited to Dot; seed audit and replay to First Abundance. [Proof, raw return and checks](../twohundredeightyfourth/RESUME.md)
+
 R283 verified fresh Duet and Dot branch returns, replayed 98,666 deletion identities and the full corpus, and independently checked the two-product prefix extremum and positive low-deficiency bounds. [Evidence](../twohundredeightythird/marked-prefix-envelope.md)
 
 R282 derived exact discrete windows and a fixed-square congruence, and checked optional-slot coverage, cross-gcd floors and the infinite tail. Independent audit reproduced 352→28→0. Alternate cutoffs with discrete screening disabled also give an empty retention. [Evidence](../twohundredeightysecond/complete-v3-exclusion.md)
