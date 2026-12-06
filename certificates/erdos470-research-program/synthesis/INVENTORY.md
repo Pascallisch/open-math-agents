@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R217 personally rederived the fixed-ray polynomial coefficients, studied both repeated-residue cases, and proved a finite-ring obstruction. Separately checked common denominators and the uniform primitive-shape bound. Independent polynomial reduction by Team Nonexistence and director's exact quotient-ring counts both terminate with zero residues. [Proof and replays](../twohundredseventeenth/five-adic-ray-obstruction.md)
+
 R216 read Dot's exact pinned blob and replayed the divisor-prefix gate and new CRT screens. Independently reproduced both of Duet's signed windows, including all factor certifications and the 23 cofactor witnesses. Derived the valuation capacity and bounded-ratio profile, with the latter still awaiting an independent audit. [Referee intake](../twohundredsixteenth/incoming/dot/INTAKE.md) · [Dual-block evidence](../twohundredsixteenth/dual-block-depth.md) · [Exponent profile](../twohundredsixteenth/clustered-exponent-profile.md)
 
 R215 derived the dominant geometric-error interval, compared the earlier saturation-based enumeration, and ran two true-integer, 274 finite synthetic and nine deep synthetic controls. Team Nonexistence checked the full proof and improved both sign regimes. [Proof and replay](../twohundredfifteenth/fixed-support-inverse.md)

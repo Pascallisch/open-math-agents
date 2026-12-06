@@ -6087,6 +6087,33 @@
       "open_obligation": "Wide support and even the nonidentity of all ray polynomials remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficiency-five-arbitrary-violating-denominator-terminal",
+      "status": "independently audited analytic reduction and signed congruences",
+      "statement_and_hypotheses": "Under the pinned three-prime core hypotheses at any violating denominator with D=5, d(Ck) is 2 or 4; at 4 the exterior mask is (1,2,2) and the variance integer is 27 or 63 modulo 90. The largest-denominator qualification is not needed here.",
+      "attribution": "Team Nonexistence terminal profile and director signed variance congruence; Dot independently verified the pinned terminal profile",
+      "source": "../fiftyseventh/terminal.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Gives the repeated-prime and 5-adic variance hypotheses needed on each admissible D=5,d(Ck)=4 terminal.",
+      "open_obligation": "Does not exclude the profile, force the denominator to be maximal or resolve the 5→2 case.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficiency-five-fixed-gap-ray-nonidentity",
+      "status": "internally independently audited theorem and dual exact replay",
+      "statement_and_hypotheses": "For the D=5,d(Ck)=4, (1,2,2) terminal in any fixed critical-width window, every rational gap ray has a nonzero exact signed-terminal polynomial. Primitive gap diameter B must satisfy C≪_L B^98.",
+      "attribution": "Director derived the 5-adic obstruction and uniform height control; Team Nonexistence independently derived the coefficients, reproduced the mod-625 exclusion and audited uniformity",
+      "source": "../twohundredseventeenth/five-adic-ray-obstruction.md",
+      "depends_on": [
+        "critical-gap-nearest-core-inversion",
+        "deficiency-five-arbitrary-violating-denominator-terminal"
+      ],
+      "candidate_scope_and_significance": "Rules out unbounded terminal sequences on a fixed primitive gap ray in the critical-width window.",
+      "open_obligation": "Isolated polynomial roots, changing gap shape, variable-F wide packets and the general 470(i) bridge remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
