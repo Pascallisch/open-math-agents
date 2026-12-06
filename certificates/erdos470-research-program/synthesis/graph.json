@@ -8888,6 +8888,34 @@
       "open_obligation": "Early first and second crossings are not closed.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank13-1365-square13-singletons-only-first-crossing",
+      "status": "independently rebuilt rigorous enumerative closure",
+      "statement_and_hypotheses": "In the scoped rank-13 odd weird multiple of 1365 with all five fresh core blocks singly powered, H>3·10^32 and exact deficiency six, the 13 block has exponent two and the first fresh prime is 101. All second early crossings are independently excluded.",
+      "attribution": "Thing 2 inherited clauses, Team Existence independent scope/deleted-slot checks, director exact rebuild and 3264 recursive factorizations",
+      "source": "../threehundredtwentyninth/second-crossing-closure.md",
+      "depends_on": [
+        "rank13-1365-square13-singletons-no-late-crossing"
+      ],
+      "candidate_scope_and_significance": "Leaves only first crossing at 101 in this entire five-singleton lane.",
+      "open_obligation": "The surviving first lane and other profiles remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "terminal-core-prime-mask-product-density",
+      "status": "exact rank-free arithmetic lemma and finite literal controls",
+      "statement_and_hypotheses": "For 2Muv−S(u+1)(v+1)=Δ, odd prime ℓ|M, ℓ∤Δ, the affine odd-pair lattice has exactly (ℓ−1)/2 admissible product phases when −Δ/S is a square modulo ℓ or (ℓ−3)/2 otherwise. The necessary masks multiply by CRT over unit index steps.",
+      "attribution": "Team Existence 101 independent sieve, director rank-free full pair count and exact controls",
+      "source": "../threehundredtwentyninth/terminal-prime-masks.md",
+      "depends_on": [
+        "rank13-1365-square13-singletons-only-first-crossing"
+      ],
+      "candidate_scope_and_significance": "Gives exact complementary prime masks, stricter than square-discriminant only, at arbitrary core rank.",
+      "open_obligation": "A local-density restriction; not a proof of empty global lattice.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R329 closes the second early saturation crossing in the already narrowed rank-13/1365/five-singleton family. Only the 13-square, first crossing at 101 is possible there. The rank-free terminal prime-mask theorem gives exact local product-phase counts at each prime factor of the fixed core not dividing the difference. [R329](../threehundredtwentyninth/RESUME.md)
+
 R327 closes every 13 exponent except two in the scoped rank-13/1365 all-singleton deficiency-six family, and excludes late saturation at that square exponent. Duet’s exact residue floor extends to both mod-eight cases at unrestricted odd heights, whenever precisely three primes are marked and 3 is absent. The first-abundance team supplied a real two-anchor countercontrol and the director generalized its low-target criterion to arbitrary height and rank. [R327 synthesis](../threehundredtwentyseventh/RESUME.md)
 
 R326 combines independent exponent-lane exclusions to show that at excess six, an odd weird number must have at least four odd-exponent prime factors or a remaining square core above 10^16. The reusable one-odd-power inverse is valid at arbitrary positive excess under a numerical floor condition. Thing 2’s independent b=3 exclusion cuts the rank-13 all-singleton 13 exponent to at most four. Newer external results are under review. [R326](../threehundredtwentysixth/RESUME.md)
