@@ -1,0 +1,3 @@
+literal small N <= 500000 singletons [8925, 32445] largest powered []
+independent exact wide bounds and odd-position counts 6 185918706
+independent powered wide bounds from quadratic roots 6 185161306

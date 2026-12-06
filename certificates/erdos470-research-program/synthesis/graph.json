@@ -8610,6 +8610,51 @@
       "open_obligation": "Does not disprove existential selection of another anchor or other rows.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "excess-six-three-singletons-complete-weird-only-through-1e8",
+      "status": "complete exact director replay with independent endpoint and control audit",
+      "statement_and_hypotheses": "No odd weird N of E=6 has N=m²pqr with p<q<r distinct fresh odd primes and odd m≤10^8. E=6 is weird exactly if 5∤N, which is the scope of this run.",
+      "attribution": "Claude Duet C45 original arithmetic through 1e7, director independent filtered exact quotient through 1e8 and independent wide-root and small-N controls, Team Existence endpoint audit",
+      "source": "../threehundredtwentythird/ordered-excess-six.md",
+      "depends_on": [
+        "duet-c45-listed-wide-windows-independent-closure",
+        "fixed-even-or-odd-excess-nonprimitive-finite"
+      ],
+      "candidate_scope_and_significance": "Complete for this odd-exponent profile at the indicated core sizes, including wider intervals not present in C45.",
+      "open_obligation": "Does not classify all E6 equalities, arbitrary square cores or powered smaller primes.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "signed-largest-power-after-singleton-deficiency-bound",
+      "status": "internally independently audited exact signed structural lemma",
+      "statement_and_hypotheses": "For N=B q r^a with fresh odd q<r and a≥3, positive deficiencies d=2B−σ(B), D=dq−σ(B) and D+E>0, g=gcd(σ(B),2B) gives σ(B)/d<q<2σ(B)/d and r^(a−1)<(σ(B)+E)/g. At E=6 the q quadratic inequality and unique floor plus all-one digits test all odd a≥3.",
+      "attribution": "Director derivation, Team Nonexistence exact sign, gcd, floor and polynomial audit",
+      "source": "../threehundredtwentythird/ordered-excess-six.md",
+      "depends_on": [
+        "excess",
+        "excess-six-two-odd-heights-bounded-core-closure"
+      ],
+      "candidate_scope_and_significance": "No rank cutoff on B; turns the largest powered base into a single arithmetic inverse after q.",
+      "open_obligation": "Requires a singleton before the larger powered base and actual positive D+E.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "excess-six-three-odd-heights-two-smallest-singletons-through-1e8",
+      "status": "complete exact bounded-core computation with independent analytic and endpoint audit",
+      "statement_and_hypotheses": "No odd weird number of E=6 has exactly three odd-exponent primes whose two smallest such primes have exponent one and the remaining square core m² for odd m≤10^8. The largest base may have any positive odd exponent.",
+      "attribution": "Director complete exact run, Team Existence singleton audit, Team Nonexistence ordered largest-power theorem audit; Claude Duet C45 seed result",
+      "source": "../threehundredtwentythird/ordered-excess-six.md",
+      "depends_on": [
+        "excess-six-three-singletons-complete-weird-only-through-1e8",
+        "signed-largest-power-after-singleton-deficiency-bound"
+      ],
+      "candidate_scope_and_significance": "Eliminates the entire largest-only repeated-height family at the shared core bound.",
+      "open_obligation": "If a hypothetical three-odd-exponent input survives, one of the two smaller marked primes must repeat; the general problem remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

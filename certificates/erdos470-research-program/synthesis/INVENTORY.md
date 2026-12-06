@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R323 independently reconstructed the C45 weird-only search and extended the core bound, with separate positive controls and six independently reconstructed wider intervals. It introduced and audited the ordered largest-powered inverse and ran all 226,536,088 positions of its bounded-core application. [Proof and receipts](../threehundredtwentythird/RESUME.md)
+
 R322 separately read and replayed Thing 2's two newest returns, checked 111 disjoint slice receipts and reran the b=6 and original b=5 fallback arithmetic by exact independent endpoints. All listed C45 wide windows are now independently closed, while Duet's full direct traversal and coverage of the list remain independently unverified. The director verified First-Abundance's two literal controls and the chosen-anchor progression argument. [Evidence and attribution](../threehundredtwentysecond/RESUME.md)
 
 R321 rechecked Pomerance's identity and the scope of Fang's restricted-height result, then ran two routes for each saturation numerator one and two. Team Nonexistence independently audited all cases and reproduced the one tall prime-power pair. Corrected R320 historical attribution to Pomerance and Cohen. [Scope and evidence](../threehundredtwentyfirst/RESUME.md)
