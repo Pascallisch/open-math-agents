@@ -8,6 +8,9 @@ The director re-read [Duet’s three-prime generalization](../hundredeightyfirst
 
 The director rechecked the [primary signed-excess curve bound formulation](../literature/fixed-exponent-height.md), the marked-block elimination and the [seed output primality certificates](../sixtythird/check.py). The new rank-independent low-quotient obstruction uses both a finite-field polynomial calculation and an independent general polynomial-ring replay. The [new dossier](../hundredeightyfifth/marked-block-quotient.md) records the actual open and excluded scopes.
 
+
+Re-examined the old [four-contributing-block proof](../twentieth/README.md), both high-prime projection replays, the original finite seed factorization used in the exact C2-B sieve, the earlier fixed Kummer-tail proof, Duet’s signed checkpoint 27 and Dot’s reproduced symbolic-branch return. Exact frozen incoming blobs, source-pin identities, and scope are recorded in [the inbound review](../hundredeightysixth/incoming-review.md).
+
 ## Personally examined in the first tranche
 
 Derived the elementary output menu and quadratic valuation argument, verified their exact boundary/countercontrols, and read and replayed the received Dot support and terminal source against the pinned original rows. Dot’s own full independent pair regeneration is recorded separately from the director second run.

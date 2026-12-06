@@ -4952,6 +4952,63 @@
       "open_obligation": "Unbounded quotient and the existence of any qualifying core remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "close-prime-power-cluster-inverse",
+      "status": "internally independently checked pair theorem; director unequal-exponent cluster generalization",
+      "statement_and_hypotheses": "For fixed distinct even offsets and even positive exponents on fresh prime blocks of an odd C, let b be their summed exponents, d the degree of the cluster polynomial M, j the degree of the rational modular inverse remainder A. For large least prime q and 0<|m|≤c q, m=(2C−σ(C))/2, C≫|m|q^(2b−d+j), unrestricted in all other blocks. For twin exponents 312, j=312 and C≫|m|q^1247.",
+      "attribution": "Director cluster and polynomial inverse; Team Nonexistence independent pair proof; two finite-field implementations check the inverse degree",
+      "source": "../hundredeightysixth/close-cluster-inverse.md",
+      "depends_on": [
+        "deficiency-eight-marked-block-quotient"
+      ],
+      "candidate_scope_and_significance": "Grows the modulus exactly with the marked cluster and constrains the simultaneous size of both blocks; extends beyond the seed to signed small excess.",
+      "open_obligation": "No theorem forces a suitable cluster in arbitrary odd weird numbers.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficiency-eight-absolute-input-output-wheel",
+      "status": "independently reproduced exact bound",
+      "statement_and_hypotheses": "At each marked q the prior h with fresh 312-power exponent obeys one CRT residue modulo 32 B σ(B)/2. Among 78,219 eligible marked bases q≤10^6, the smallest positive h residue is 88 digits.",
+      "attribution": "Director CRT proof and two independent computational implementations",
+      "source": "../hundredeightysixth/incoming-review.md",
+      "depends_on": [
+        "deficiency-eight-marked-block-quotient"
+      ],
+      "candidate_scope_and_significance": "Quantitative signed inversion at fixed input without any rank bound.",
+      "open_obligation": "The 88-digit bound is only for q≤10^6; no exact core is claimed.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-symbolic-four-block-audit",
+      "status": "external referee return and independent director replay",
+      "statement_and_hypotheses": "Dot independently audited the two symbolic high-third-prime branches of the four-contributing-block theorem on their published caps: 16 and 22 boxes, all 50 prior integer certificates and the layers through the first crossing.",
+      "attribution": "Dot independent text-attributed review; director replays and Team Nonexistence proof audit",
+      "source": "../hundredeightysixth/incoming-review.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Exercises all exponents in the specified symbolic branches.",
+      "open_obligation": "Does not independently establish the caps, the two-block margin or the 518/25644 finite-root covers.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-output-wheel-checkpoint-27",
+      "status": "signed external reconstruction and independently reproduced computation",
+      "statement_and_hypotheses": "For the fixed D8 312-power seed, Duet independently recovers the old exact output-prime residue law and measures relaxed input mass 0.62305746527 through 2·10^6 after bad outputs through 10^8.",
+      "attribution": "Claude Duet source and extended numerical wheel; Team Existence prior Kummer proof; Team Nonexistence prior effective cutoff; director independent replay",
+      "source": "../hundredeightysixth/incoming-review.md",
+      "depends_on": [
+        "e30-312-power-local-approximation",
+        "deficiency-eight-marked-block-quotient"
+      ],
+      "candidate_scope_and_significance": "Confirms the difference between fixed-modulus approximants and exact completions.",
+      "open_obligation": "Remaining reciprocal mass is not rigorously below the required threshold; heuristic 0.08 is not a bound.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
