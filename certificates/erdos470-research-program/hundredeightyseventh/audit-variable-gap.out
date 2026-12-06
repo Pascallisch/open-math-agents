@@ -1,0 +1,14 @@
+rational inverse degree 2 leading coefficient 4
+rational inverse degree 4 leading coefficient 144
+rational inverse degree 6 leading coefficient 5460
+rational inverse degree 8 leading coefficient 217056
+rational inverse degree 12 leading coefficient 370244160
+finite-field inverse degree 24 prime 101 leading coefficient 41
+finite-field inverse degree 64 prime 211 leading coefficient 64
+finite-field inverse degree 312 prime 1009 leading coefficient 283
+finite-field inverse degree 312 prime 1013 leading coefficient 951
+exact bivariate square-pair identities, integral quotients, and determinant all checked
+doubled integer check 1 signed deficit 26101439 parity 1
+doubled integer check 9 signed deficit 124410795 parity 1
+doubled integer check 15 signed deficit 142891734 parity 0
+doubled integer check 945 signed deficit -2269040670 parity 0

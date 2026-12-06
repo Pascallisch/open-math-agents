@@ -5009,6 +5009,34 @@
       "open_obligation": "Remaining reciprocal mass is not rigorously below the required threshold; heuristic 0.08 is not a bound.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "variable-gap-close-pair-inverse",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For odd C with exact marked q^e(q+t)^e, even e≥2, signed Δ=2C−σ(C) nonzero of either parity, and large even t satisfying q≥K_e|Δ|t^(2e²−3e+2), one has C≫_e |Δ|q^(4e−1)/t^(3e−2), strengthened to C≫_e q^(4e)/t^(2e²) when C is abundant.",
+      "attribution": "Director scaling and refined denominator; independently audited by Team Nonexistence; explicit finite-field and integer replays",
+      "source": "../hundredeightyseventh/variable-gap-inverse.md",
+      "depends_on": [
+        "close-prime-power-cluster-inverse"
+      ],
+      "candidate_scope_and_significance": "Allows unbounded gap without a fixed-gap congruence, and covers parity of odd square candidates.",
+      "open_obligation": "Small effective range at high exponents, and no forced pair in the unrestricted conjecture.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "abundant-nearby-square-pair",
+      "status": "internally independently checked exact theorem",
+      "statement_and_hypotheses": "If C is odd and abundant with exact squared blocks q²(q+t)², t even≥2 and q≥40|2C−σ(C)|t⁴, then C≥q⁸/(16t⁸), with no other factorization restriction. For even excess the cutoff is q≥20|2C−σ(C)|t⁴ and denominator is 8.",
+      "attribution": "Director explicit polynomial identity and sign; Team Existence independently audited constants and identified odd-excess doubling; exact symbolic replay",
+      "source": "../hundredeightyseventh/variable-gap-inverse.md",
+      "depends_on": [
+        "variable-gap-close-pair-inverse"
+      ],
+      "candidate_scope_and_significance": "Covers all even gaps up to a fourth root in q at fixed excess; an abundant side gain from a negative exact residue.",
+      "open_obligation": "Need a structural mechanism forcing usable pairs or different cover for remaining exponents and gaps.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

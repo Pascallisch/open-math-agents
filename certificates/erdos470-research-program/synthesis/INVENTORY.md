@@ -11,6 +11,9 @@ The director rechecked the [primary signed-excess curve bound formulation](../li
 
 Re-examined the old [four-contributing-block proof](../twentieth/README.md), both high-prime projection replays, the original finite seed factorization used in the exact C2-B sieve, the earlier fixed Kummer-tail proof, Duet’s signed checkpoint 27 and Dot’s reproduced symbolic-branch return. Exact frozen incoming blobs, source-pin identities, and scope are recorded in [the inbound review](../hundredeightysixth/incoming-review.md).
 
+
+The director reworked the [fixed cluster identity](../hundredeightysixth/close-cluster-inverse.md) in a uniform growing-gap regime and used analytic scaling only for polynomial coefficient limits. The closed form, integral denominator proof, parity-free identity and strengthened abundant constants were individually checked and compared against symbolic controls. [Source and execution evidence](../hundredeightyseventh/variable-gap-inverse.md).
+
 ## Personally examined in the first tranche
 
 Derived the elementary output menu and quadratic valuation argument, verified their exact boundary/countercontrols, and read and replayed the received Dot support and terminal source against the pinned original rows. Dot’s own full independent pair regeneration is recorded separately from the director second run.
