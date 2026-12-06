@@ -1064,3 +1064,10 @@ Resumption 207 records the exact coprime output proof, finite mask rational satu
 
 
 The signed-residue progression refinement and independent prime-list check are now part of Resumption 207. [Mixed progression theorem and replay](../twohundredseventh/mixed-progression-bound.md)
+
+
+### Resumption 208
+
+Resumption 208 adds a signed-base pairing proof, a two-output envelope, jointly audited floor-core certificates, the base-5 output size replay and the last two exact residual gcd checks.
+
+[Main proof and exact controls](../twohundredeighth/two-large-outputs-no-gcd.md) · [Independent audit](../twohundredeighth/independent-audit.md)

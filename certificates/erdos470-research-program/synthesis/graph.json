@@ -5776,6 +5776,36 @@
       "open_obligation": "At least 30 large bases is still conditional, and neither this family nor the original problem is resolved.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-large-output-small-mersenne-unique",
+      "status": "internally independently audited signed-repunit theorem",
+      "statement_and_hypotheses": "With exactly two distinct odd output primes both >313, at most one of 3,7,31,127 can have an odd exponent greater than one. Its successor length is 2q with q odd prime; the two outputs are R_q(p),R_q(−p), actual primes and uniquely pin p by their decremented ratio.",
+      "attribution": "Director signed pairing and ratio; Team Nonexistence independent source and order audit",
+      "source": "../twohundredeighth/two-large-outputs-no-gcd.md",
+      "depends_on": [
+        "sole-large-output-952-even-exponents",
+        "sole-odd-output-structural-restrictions"
+      ],
+      "candidate_scope_and_significance": "Extends the odd-index envelope beyond the coprime restriction without asserting singleton behavior for larger prime bases.",
+      "open_obligation": "Theorem does not hold by this argument when there are three odd outputs or when smaller outputs admit exceptions.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-large-output-at-least-three-even-no-gcd",
+      "status": "internally independently audited theorem, literal witnesses and exact order compatibility",
+      "statement_and_hypotheses": "For odd weird N with exactly two distinct odd primes dividing σ(N), both >313, at least three input exponents are even, with no gcd restriction on the outputs.",
+      "attribution": "Director complete envelope and order compatibility; Existence independent elevated masks and q7 replay; Nonexistence independent algebra and last residual gcds; Duet anchors",
+      "source": "../twohundredeighth/two-large-outputs-no-gcd.md",
+      "depends_on": [
+        "two-large-output-small-mersenne-unique",
+        "large-coprime-two-output-at-least-three-even"
+      ],
+      "candidate_scope_and_significance": "Eliminates all zero-, one- and two-even branches at unrestricted height/rank; surviving mask cases excluded by genuine semiperfection or incompatible output orders.",
+      "open_obligation": "At least three even input exponents, smaller outputs, and arbitrary supports remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

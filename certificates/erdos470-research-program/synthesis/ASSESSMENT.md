@@ -404,3 +404,10 @@ Two large odd output primes with coprime odd lengths are now ruled out at at mos
 
 
 The mixed-progression refinement now makes the 32-total even-exponent conclusion unconditional within the stated large coprime pair family, while the ≥30 large inputs still have extra hypotheses. [Mixed progression theorem and replay](../twohundredseventh/mixed-progression-bound.md)
+
+
+### Resumption 208
+
+Without any gcd assumption on the two output primes above 313, the first three even-count strata now all close. A signed repunit pairing permits at most one elevated small Mersenne. Saturation masks and actual semiperfect subcores close the elevated cases, and a finite small-output order analysis resolves the 13 residual non-elevated masks. Three or more even exponents remain open.
+
+[Main proof and exact controls](../twohundredeighth/two-large-outputs-no-gcd.md) · [Independent audit](../twohundredeighth/independent-audit.md)

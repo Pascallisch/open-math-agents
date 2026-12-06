@@ -1,0 +1,15 @@
+p 61 L< 3358 output primes checked 407 compatible one-block candidates 55
+p 67 L< 562 output primes checked 37 compatible one-block candidates 12
+p 71 L< 382 output primes checked 10 compatible one-block candidates 2
+p 73 L< 333 output primes checked 2 compatible one-block candidates 0
+p 113 L< 12000 output primes checked 1373 compatible one-block candidates 196
+p 131 L< 760 output primes checked 69 compatible one-block candidates 13
+p 137 L< 606 output primes checked 45 compatible one-block candidates 12
+p 139 L< 570 output primes checked 39 compatible one-block candidates 9
+p 149 L< 448 output primes checked 21 compatible one-block candidates 6
+p 151 L< 431 output primes checked 17 compatible one-block candidates 4
+p 157 L< 389 output primes checked 11 compatible one-block candidates 2
+p 163 L< 356 output primes checked 6 compatible one-block candidates 0
+p 167 L< 339 output primes checked 3 compatible one-block candidates 0
+merely nontrivial gcd, but not common single-prime support: [(113, 4079, 2039, 2039, 24469, False), (131, 359, 179, 179, 3581, False)]
+joint residuals []
