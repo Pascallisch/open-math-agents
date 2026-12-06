@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R288 proves exact local lifting of the full normalized equation inside fixed valuation profiles when one input coordinate dominates the sum-side increment. Depth can come from other blocks, not simply the coefficient. The conditional regime includes every dyadic excess-two profile with three or more odd exponents. Singular profiles and global arithmetic are still open. [Proof and controls](../twohundredeightyeighth/profile-preserving-lift.md)
+
 R287 classifies the exact local product residues given the per-block or total divisor-sum valuation and a fixed tame height profile. It works at every rank, handles two or more suppliers and gives a conditional excess-two minimum-parity obstruction. Unit output digits and a globally forced profile are still missing. [Proof and audit](../twohundredeightyseventh/local-valuation-spectrum.md)
 
 R286 independently checks Thing 2’s all-height endpoint 223 exclusion in the fixed rank-13/1365 lane only. The recomputed coverage leaves the 22 first fresh primes 101–211. No change to arbitrary-rank proof obligations. [Coverage audit](../twohundredeightysixth/cap211-audit.md)

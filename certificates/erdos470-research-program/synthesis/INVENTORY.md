@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R288 reviewed the R274 finite slab, derived the profile-conditioned exact difference isometry and the sole translated dyadic case, and checked nonunit t using 866 direct complete profile images. Team Nonexistence independently reviewed all cases and also confirmed the R287 excess-two parity corollary. [Proof and audit](../twohundredeightyeighth/RESUME.md)
+
 R287 derived and independently audited the capped LTE cases, the exact shell sum at odd primes and at 2, and the product/valuation equivalence. Direct residue-product tests compare both the labelled and aggregate spectrum. [Proof and evidence](../twohundredeightyseventh/RESUME.md)
 
 R286 personally checked 152/97/225 cap-211 plan scopes and archived zero-hit receipts, regenerated the three exceptional high suffixes and every exact tile, reproduced 9,187 profile endpoint rows, and compared both transported solvers to the earlier audited versions. [Source and evidence](../twohundredeightysixth/cap211-audit.md)

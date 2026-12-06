@@ -7852,7 +7852,7 @@
     },
     {
       "id": "exact-excess-two-many-negative-block-minimum-parity",
-      "status": "director deduction from independently audited spectrum",
+      "status": "internally independently checked exact corollary",
       "statement_and_hypotheses": "At E=2, take an odd count m≥3 of odd-height bases q≡3 mod4 and d=min(v₂(q+1)−2). If other principal contributions are all at levels≥d+1, the number attaining d is even. In particular this applies when all other heights are multiples of 2^(d+1).",
       "attribution": "Director transfer of the exact dyadic spectrum and the global excess identity",
       "source": "../twohundredeightyseventh/local-valuation-spectrum.md",
@@ -7863,6 +7863,23 @@
       "candidate_scope_and_significance": "Excludes some multi-supplier profiles without a bound on total rank, size or heights.",
       "open_obligation": "The requisite exponents and parity are not forced in a general candidate.",
       "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "valuation-profile-dominant-coordinate-lifting",
+      "status": "internally independently audited full local lifting theorem and finite residue replay",
+      "statement_and_hypotheses": "Fix terminal exponents, tame classes and actual output valuations f_i. With b_i=v_p(t)+v_p(e_i), a coordinate lifts the full tR−sσ(R)=c while preserving all labels if v_p(s)+Σ_{k≠i}f_k>b_i and a finite projected product-spectrum test passes. Unique 2-adic translation is explicit. Includes nonunit t and all exact E=2 dyadic profiles with at least three odd-height blocks.",
+      "attribution": "Director proof by exact difference isometry and dynamic coefficient depth; Team Nonexistence independent checks including nonunit coefficient and E2 consequence",
+      "source": "../twohundredeightyeighth/profile-preserving-lift.md",
+      "depends_on": [
+        "fixed-heights-exact-local-sigma-valuation-spectrum"
+      ],
+      "candidate_scope_and_significance": "Replaces full output unit computations with an exact finite product-spectrum decision whenever an actual output profile supplies a dominant coordinate.",
+      "open_obligation": "Singular profiles and coupling local realizability to actual finite prime intervals remain.",
+      "combine_with": [
+        "scaled-normalized-terminal-lifting",
+        "unsupported-output-exact-power-gate"
+      ],
       "target": "Erdos470.erdos_470.parts.i"
     }
   ],
