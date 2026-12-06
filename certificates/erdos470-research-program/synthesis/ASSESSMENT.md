@@ -320,3 +320,7 @@ At exact deficiency six, the 13-block can force a negative quadratic character o
 ### No dominant prime-power block in the exact twin exception
 
 The sign obstruction on the 7 block now combines with deficiency after deleting a whole block, the prime-power divisor-sum identity and effective hyperelliptic bounds. At fixed positive coefficient k, **every** prime-power block in the exact twin cancellation cofactor is o(q^(4/3)), even when its base varies. An elementary fourth-power spacing argument is stronger at that exponent. This suggests testing the joint restriction on complementary subsets of blocks instead of increasing the same height floor. The cofactor still has unbounded rank, and neither this branch nor the original question is closed.
+
+### 2-adic cancellation can be avoided before the height estimate
+
+The direct Sylvester resultant of the marked input product and its divisor sum is odd for integer-affine forms with matching parity and odd slopes. Thus when four divides the signed deficit the reduced index is never zero. It removes the cancellation branch in Duet’s joint deficiency-eight setting under these exact affine hypotheses and works at any complementary rank. It does not exclude positive indices or force the marked relationship for the unrestricted problem.

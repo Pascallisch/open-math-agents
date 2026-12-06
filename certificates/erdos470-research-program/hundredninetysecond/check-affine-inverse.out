@@ -1,0 +1,8 @@
+integer Bezout controls 35 exact divisor-sum congruences 3818
+e=312 mod 2 controls pass in both affine parity classes
+mod 3 1 0 T (0, 1, 2) remaining unit cuts ()
+mod 3 1 1 T (2, 2, 0) remaining unit cuts ()
+mod 3 1 2 T (0, 2, 2) remaining unit cuts ()
+mod 3 2 0 T (0, 1, 1) remaining unit cuts ()
+mod 3 2 1 T (2, 2, 0) remaining unit cuts (2,)
+mod 3 2 2 T (2, 1, 2) remaining unit cuts ()

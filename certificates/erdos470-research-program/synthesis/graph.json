@@ -5152,6 +5152,22 @@
       "open_obligation": "Individual output symbols, other congruences and actual joint-block factorization remain open; Duet’s new sieve totals are not independently replayed here.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "odd-resultant-affine-block-obstruction",
+      "status": "internally independently audited conditional theorem and exact replays",
+      "statement_and_hypotheses": "At any number of fixed distinct marked primes on odd-slope integer-affine forms with matching parity, let Δ=2C−σ(C) nonzero and no marked prime divide Δ. The direct resultant D is odd. If 4 divides Δ the exact affine-block index J cannot be zero, at any height and arbitrary complementary rank. If additionally all marked exponents are even and |ΔP|<F then C>L F/(2D), where L is the marked input product and F its divisor sum.",
+      "attribution": "Director direct determinant and parity, Team Nonexistence independent identity/parity audit and size-hypothesis correction, Team Existence additional modulo-3 checks and director independent replays",
+      "source": "../hundredninetysecond/odd-resultant-affine-blocks.md",
+      "depends_on": [
+        "variable-gap-close-pair-inverse",
+        "deficiency-eight-marked-block-quotient",
+        "cyclotomic-inversion-aggregate-symbol"
+      ],
+      "candidate_scope_and_significance": "Closes the exact cancellation branch for Duet’s D8/312 pair whenever the marked forms have odd slopes, with no bound on the exponents or unmarked rank. Handles any number of marked shifts and yields a useful explicit denominator.",
+      "open_obligation": "No proof an arbitrary odd weird candidate has sufficient marked primes or a useful excess; positive indices, v2(Δ)=1 and large variable slopes or gaps remain genuinely open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
