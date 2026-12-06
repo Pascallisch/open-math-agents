@@ -6211,6 +6211,34 @@
       "open_obligation": "No unconditional proof that every odd first-abundance crossing supplies the required pair.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "signed-four-character-gate",
+      "status": "internally independently audited algebra and exact residue replay",
+      "statement_and_hypotheses": "If odd N has d(N)=4d, its unique odd-exponent base q has (−2d/ℓ)=1 at every odd prime ℓ|q+1 not dividing d. For d=1 and 225|N this excludes 13 at every rank; if 11|N then q≥193.",
+      "attribution": "Director character argument and Team Nonexistence independent all-rank and support audit",
+      "source": "../twohundredtwentysecond/core-character-gate.md",
+      "depends_on": [
+        "maximal-deficiency-four-core-rank-five"
+      ],
+      "candidate_scope_and_significance": "Eliminates an entire formerly conditional arbitrary-rank core branch and gives a general signed restriction.",
+      "open_obligation": "Does not force the low-excess pair seed or exclude all other cores.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-maximal-d4-third-core-replay",
+      "status": "external referee structural audit with transparently corrected exact replay",
+      "statement_and_hypotheses": "Dot independently verifies the analytic 225 gate and finite support reduction for the maximal D=4 core. A corrected implementation of the least-exponent recursion covers the 12 supports in 185 states and 28 terminal tests, with no solutions. His separate prefix gap bounds the next prime after a given unitary core.",
+      "attribution": "Dot independent referee return c5315bea and prefix gate; director corrected terminal sign, checked positive control and ran corrected recursion",
+      "source": "../twohundredtwentysecond/incoming/dot/INTAKE.md",
+      "depends_on": [
+        "maximal-deficiency-four-core-rank-five"
+      ],
+      "candidate_scope_and_significance": "Provides additional independent scrutiny at the pinned core scope, without adopting the raw sign error.",
+      "open_obligation": "Not a verdict on the exterior exponent menu or the general original question.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
