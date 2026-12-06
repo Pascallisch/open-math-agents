@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R313 proved the placement of all actual events before the marker, checked independently for positive, negative and zero deviation by Team Nonexistence. The director verified the symbolic identity, 600 exact threshold controls and two independent arithmetic constructions of all 14,535 closed schedule cells, with a single possible supra-threshold height pattern. [Review and replay](../threehundredthirteenth/RESUME.md)
+
 R312 rederives the early high-spread bounds without the R306 profile table, keeps the q,r terms correlated, and extends the scope to growing signed deviations. Team Nonexistence independently checked both signs and the positive endpoint. Exact checks include two symbolic identities, 6,470 formal signed remainders, and 1,100 exponent rows. [Proof and replay](../threehundredtwelfth/RESUME.md)
 
 The director read Dot’s pinned R310 acknowledgment and verdict, verified the simpler inverse and automatic congruences analytically, and independently reproduced all 70,063 synthetic arithmetic rows and two small genuine deficit-six controls. [Source and replay](../threehundredeleventh/incoming/dot/INTAKE.md)

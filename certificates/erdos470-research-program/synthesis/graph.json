@@ -8319,6 +8319,21 @@
       "open_obligation": "Does not establish this pattern or excess range for any hypothetical least odd weird number; no conclusion in the lower spread or general additive gap.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "subcritical-signed-full-event-schedule",
+      "status": "internally independently audited theorem and exact transfer replay",
+      "statement_and_hypotheses": "With k fixed marked fresh blocks of heights at least m≥2, least marked prime p, signed |Δ|≤p^((m−1)(k−1+1/m)−γ) for fixed γ>0, all true events precede the marker (or none is needed at zero). N≤((12k+1)M)^(4^k−k2^k)/(12k+1); no residual multiplier. For three even blocks and M≤p^(1+o), R306 34 profiles hold for signed |Δ|≤p^(5/2−γ). Under R312 narrower signed range r≤p^(13/3+o) across all three-even-block height patterns.",
+      "attribution": "Director marker placement and signed profile transfer; Team Nonexistence independent placement and optimization check; 14535 exact two-algorithm schedule validations",
+      "source": "../threehundredthirteenth/full-signed-schedule.md",
+      "depends_on": [
+        "deficiency-six-three-block-event-polytope",
+        "correlated-signed-small-excess-three-block-spread"
+      ],
+      "candidate_scope_and_significance": "Combines signed excess, arbitrary marked exponents and a fully chronological event schedule, eliminating the fixed input height profile at three even blocks.",
+      "open_obligation": "Does not supply a bounded-rank marked decomposition for every odd weird number, or a general additive proof.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

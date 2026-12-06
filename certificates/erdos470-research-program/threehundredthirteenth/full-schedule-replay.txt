@@ -1,0 +1,3 @@
+signed terminal identity checked symbolically
+600 exact balance and prefix-error profiles
+14535 exact schedule checks; 83 cells; 34 profiles; only (2,4,2) reaches 13/3
