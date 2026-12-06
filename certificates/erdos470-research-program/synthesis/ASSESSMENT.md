@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+At bounded exact excess a cofactor with deficiency o(sqrt(H)) cannot be completed by a repeated one-prime power at any rank. The coprime excess-six branch has stronger cofactor-height exponents when three does not divide that deficiency. Team Existence’s singleton deficit-ten equation remains a precise witness route. The multi-prime and general singleton branches remain open. [Exact reduction](../twohundredfiftyfirst/exact-repeated-terminal.md)
+
 In the coprime branch with 3 dividing the excess, the scale-by-scale support constraint forces either substantial even-height mass or many distinct very large odd-height bases. The latter gives an expanding exact modulus on N+E/2. An accompanying inverse terminal identity fixes the height by a valuation and gives a neighboring divisor test; this supplies a concrete exact-target filter without ruling out all prefixes. [Rank and arithmetic](../twohundredfiftieth/profile-rank-exact-modulus.md)
 
 The coprime odd-height support now has a pointwise cumulative envelope across every prime scale, with a stability estimate and a strict gap between actual supports and the first-moment relaxation. As a corollary the squarefree excess-six spread exponent must exceed 4.22 once the least prime is large. The exact target arithmetic is not closed. [Profile and limitations](../twohundredfortyeighth/coprime-profile-envelope.md)

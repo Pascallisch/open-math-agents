@@ -7012,6 +7012,35 @@
       "open_obligation": "No uniform bound or elimination of eligible prefixes.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exact-terminal-deficiency-factorization",
+      "status": "internally independently audited all-height equation and two literal bounded-deficiency traversals",
+      "statement_and_hypotheses": "At exact E>0 and a specified deficient H with deficit δ, any odd prime power completion has K σ(q^(a−1))=δ+E and 2H=qδ+K; positivity and the reconstructed divisor sum give the converse. Repeated a≥2 forces 2H≤δ(δ+E−1)+1. For coprime E=6 and 3∤δ, repeated heights start at 4, odd repeated heights at 7, so δ≳H^(3/4) or H^(6/7).",
+      "attribution": "Director factorization, uniform bounds and two arithmetic replays; Team Nonexistence audit",
+      "source": "../twohundredfiftyfirst/exact-repeated-terminal.md",
+      "depends_on": [
+        "exact-terminal-neighbor-and-two-valuations"
+      ],
+      "candidate_scope_and_significance": "Removes all repeated one-prime terminal completions whenever a bounded-excess core deficit is below the appropriate H-dependent cutoff. No rank or cofactor bound is assumed.",
+      "open_obligation": "Does not handle multiple fresh prime bases or all singleton completions.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficiency-ten-singleton-witness-criterion",
+      "status": "internally independently checked conditional witness route",
+      "statement_and_hypotheses": "Any prime q≡1 mod3 with σ(5q+8)=10q+6 gives the odd weird witness q(5q+8). No q through 10^6 in the checked one-variable search.",
+      "attribution": "Team Existence normalized deficiency congruence; director checked the converse and replayed the finite case",
+      "source": "../twohundredfiftyfirst/exact-repeated-terminal.md",
+      "depends_on": [
+        "exact-terminal-deficiency-factorization",
+        "small-excess-antichain-recognition"
+      ],
+      "candidate_scope_and_significance": "An exact one-variable witness route; no subset-sum search is required once the equality holds.",
+      "open_obligation": "No qualifying prime shown and no unbounded exclusion.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
