@@ -11,7 +11,7 @@ This is the excess-side twin of checkpoint 39. Since every unitary divisor H sat
 
 Consequences:
 - δ_H ≤ D ⟺ 2N·σ(r^{a−1}) ≤ r^a(D·σ(r^a) + E). Since σ(r^a)/σ(r^{a−1}) ∈ (r, r+1], a one-power unitary core of deficiency ≤ D exists only if some block has r^{a+1} ≳ 2N/(D + E).
-- For a = 1 the condition reads r(r+2) ≥ (2N − E)/D, roughly r ≥ (2N/D)^{1/2}.
+- For a = 1 the condition reads exactly D·r(r+1) + E·r ≥ 2N, roughly r ≥ (2N/D)^{1/2}.
 - So, at fixed D and small E, a bounded-deficiency one-power unitary core is equivalent to a single dominant block. This ties the extraction question directly to the concentration bounds of R267–R270. I do not claim a contradiction from that link.
 
 unitary_identity.py checked the identity on all 98,666 one-power deletions of the 20,661 odd abundant N ≤ 10^7, with 0 violations. Over the 1,547 primitive ones, the least one-power deficiency divided by E ranges from 0.0003 to 20.82. The maximum is at 9958905 (E = 270), and 351351 (E = 18) has 17.67.
