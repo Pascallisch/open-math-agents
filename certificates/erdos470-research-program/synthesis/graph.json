@@ -5066,6 +5066,20 @@
       "open_obligation": "Usable pair not known to be forced; E≥98 residual cofactor equations open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e98-first-twin-exception-height",
+      "status": "internally checked theorem and independently reproduced exact arithmetic",
+      "statement_and_hypotheses": "For E=98 and the J=0 smaller-singleton twin branch at q≥12544, the exact cofactor U=7(2(q+3)²−1), σ(U)=14(2(q+2)²−7) would force at least 2142 digits in q and 10710 digits in C. There is no assumed cofactor rank or exponent bound.",
+      "attribution": "Director refined exponent split, exact optimization and two pilot searches; Team Nonexistence independent coarse optimization and forbidden 7-successor factors",
+      "source": "../hundredeightyninth/first-twin-exception-height.md",
+      "depends_on": [
+        "near-singleton-square-small-excess"
+      ],
+      "candidate_scope_and_significance": "Uses real input/output character constraints to derive a large exact no-solution window without enumerating cofactor heights.",
+      "open_obligation": "No closure at greater height or on higher excess and other branches.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
