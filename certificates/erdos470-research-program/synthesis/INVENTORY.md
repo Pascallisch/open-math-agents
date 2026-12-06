@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R301 derived the shifted reciprocal-mass lower bound and the weighted size restriction, checked the shell-to-interval synthesis against R238/R240, and ran 7,040 literal row unions. Team Nonexistence independently audited the concentration, label count and main transfer. [Review and replay](../threehundredfirst/RESUME.md)
+
 R300 derived the menu union and quantitative height-or-mass dichotomies, with two separate Team Nonexistence audits of the analytic arguments. Exact divisor controls checked 293,864 variable patterns and 79,999 integer menus. [Review and replay](../threehundredth/RESUME.md)
 
 R299 derives the uniform Selberg error and rank-dependent density loss, with independent review by Team Nonexistence. A local replay checks the joint sign counts and leading density from exact residue arithmetic. [Review and replay](../twohundredninetyninth/RESUME.md)

@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R301 turns the R300 abundance penalty into an additive certificate in short exact same-kernel deficiency-six extensions. One dyadic shell contains many actual low-complexity blocks, forcing a proper-divisor interval through all but a polylogarithmic number of outliers. The positive excess must still land in the attained interval. [Proof and scope](../threehundredfirst/dense-shell-from-deficit-six.md)
+
 R300 shows that short exact same-kernel deficit-six tails must get part of their abundancy from prime or almost-prime exponent successors, with thresholds at every fixed level of multiplicity and distinctness. The sieve, by itself, still does not tell whether this low-complexity mass can occur at the exact target. [Theorem](../threehundredth/almost-prime-successor-mass.md)
 
 R299 lets both the number of marked prime bases and the number of tested output orders grow. A controlled union over small divisor-rich witnesses yields a reciprocal tail too thin to carry the missing abundancy in a rough deficit-six extension. Exact and arbitrary kernel/menu unions remain distinct. [Theorem and scope](../twohundredninetyninth/growing-joint-box-sieve.md)

@@ -1,0 +1,1 @@
+7040 exact interval unions, including width-equality cases and exponents through eight
