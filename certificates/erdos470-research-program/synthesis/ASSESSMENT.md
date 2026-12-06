@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R304 gives an effective size bound linear in the signed residual at arbitrary fixed exterior count, for every odd deficient or weird number. Exact matching of each saturation correction to its own base improves the event exponent. In the deficiency-six fold obstruction, three remaining blocks have total exponent at most 38 even with arbitrary prime spread. [Proof](../threehundredfourth/signed-optimized-stop-marker.md)
+
 R303 closes both the single- and two-outlier interval failure lanes in short fixed-kernel exact deficit-six extensions. Two exact deficiency equations force incompatible integer roundings, giving a general absolute smaller-base bound in any two even blocks at exact deficit six. Dot’s separately credited review confirms the earlier R299 sieve, not the new rounding step. [Main proof](../threehundredthird/two-outlier-double-rounding.md) · [Dot audit](../threehundredthird/incoming/dot/INTAKE.md)
 
 R302 rules out first interval-fold failure with exactly one outlying block in the short same-kernel deficit-six family. Two outliers must be squares satisfying a bounded-parameter Pell equation and a two-residue inverse. The surviving square-pair cases are not excluded. [Proof and scope](../threehundredsecond/first-escape-signed-pair.md)

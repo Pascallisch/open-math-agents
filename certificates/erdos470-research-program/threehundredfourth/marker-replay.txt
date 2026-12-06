@@ -1,0 +1,5 @@
+k=1: exhaustive integer event relaxation maximum 2
+k=2: exhaustive integer event relaxation maximum 8
+k=3: exhaustive integer event relaxation maximum 40
+k=4: exhaustive integer event relaxation maximum 192
+11791 actual rational prefix or marker checks across 10275 unitary decompositions

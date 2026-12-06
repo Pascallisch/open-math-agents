@@ -8157,6 +8157,21 @@
       "open_obligation": "No reason has been proved that actual successors lie in these high-valuation classes; no audit of R302 or R303 in this return.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "optimized-signed-stop-marker-arbitrary-core",
+      "status": "internally independently audited absolute bound and exact scheduler/number controls",
+      "statement_and_hypotheses": "For odd N with Δ=σ(N)−2N≠0, A a unitary core and k fresh complete blocks, either a perfect unitary divisor in this split makes N semiperfect or N≤|Δ|[(12k+1)A]^(4^k−k·2^k). Holds in particular for all odd deficient and weird N. In R301 a fixed k-block first escape has total even exponent ≤4^k−k·2^k−2, including ≤38 at k=3, without a spread hypothesis.",
+      "attribution": "Director exact active/completed denominator and optimized event order, adapting R168 and Dot sorted-height precursor; Team Nonexistence verified scope and optimization; literal arithmetic and finite extrema replay",
+      "source": "../threehundredfourth/signed-optimized-stop-marker.md",
+      "depends_on": [
+        "shifted-even-denominator-stop-marker",
+        "exact-deficiency-six-first-escape-square-pair"
+      ],
+      "candidate_scope_and_significance": "Gives effective height control at fixed exterior count even with arbitrary unbalanced prime supports, and reduces exactly-three failure to bounded exponent shapes.",
+      "open_obligation": "No absolute bound on remaining outlier count, no proof that any three-block pattern is impossible, low-excess divisor representations remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
