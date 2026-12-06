@@ -6412,6 +6412,18 @@
       "open_obligation": "Actual weighted residue coverage, alternative cores and semiperfection are not refuted.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-34-dual-output-valuation-correction",
+      "status": "signed collaborator checkpoint with independently replayed base windows and corrected output theorem",
+      "statement_and_hypotheses": "In Duet checkpoint 34 the three base-side CRT partner windows contain no shared-output dual pair. In the m=3 output window, 90 prime roots have distinct output pairs, but exactly two are non-(1,1): Φ3(344153)=1549²·49363 and Φ3(1346129)=811·47269².",
+      "attribution": "Claude Duet signed windows and structural CRT; director independent base traversal and full exact GMP length-three output correction",
+      "source": "../twohundredthirty/incoming/duet/INTAKE.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Corrects the proposed no-higher-valuation conclusion while preserving the bounded no-two-blocks result at length three.",
+      "open_obligation": "No uniform shared-output exclusion; other output-side lengths were not independently inverted at higher powers.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

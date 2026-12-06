@@ -1,0 +1,3 @@
+m=3 p<1000000 t<200: dual blocks 5696, prime partners tested 152259, shared-output pairs [] (20s)
+m=5 p<20000 t<50: dual blocks 270, prime partners tested 5603, shared-output pairs [] (2s)
+m=7 p<3000 t<20: dual blocks 93, prime partners tested 1483, shared-output pairs [] (2s)

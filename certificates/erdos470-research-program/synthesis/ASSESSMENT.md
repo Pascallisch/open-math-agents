@@ -4,6 +4,8 @@ Fixed-cardinality modular sums provide a local interval even when consecutive pr
 
 The count-based sufficient seed cannot be forced from abundance at a fixed core. Sparse primes still have enough reciprocal mass to create a strict first crossing, while their spacing makes every possible count-certified startup interval empty. This does not rule out choosing a different core or actual target residues. [Explicit obstruction](../twohundredthirty/fixed-core-seed-obstruction.md)
 
+Duet's signed shared-output window has an exact correction at length three: there are 90 prime inputs with distinct output pairs as reported, but two contain a squared output prime. The finite no-shared-pair conclusion at that length still checks independently. [Exact inversion and correction](../twohundredthirty/incoming/duet/INTAKE.md)
+
 The one-singleton excess-four construction below its marked prime threshold requires at least seven square-core bases, at all heights and exponents. Independently, Dot improved the residue bridge on an actual odd first crossing using separately weighted residue minima. A linear-time recurrence now computes the minima. [Exact support exclusion](../twohundredtwentyninth/below-pole-seven-base-core.md) · [Dot's weighted bridge and extension](../twohundredtwentyninth/linear-weighted-lanes.md)
 
 At deficiency six, all three-escaped-power completions with a core center of fringe at most six are now excluded at every exponent and height. Saturation reduces the only repeated transition to double squares, and exact polynomial row certificates bridge every surviving offset shape. [Theorem and complete replays](../twohundredtwentyeighth/deficiency-six-three-escaped.md)
