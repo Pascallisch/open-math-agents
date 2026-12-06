@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R318 independently audited the exact saturation height filters and recorded pre-factor state counts, with Team Existence checking source and first-pair bound. The separate exact all-odd-height traversal used 665,022,286 geometric powers on 49,203,397 deficient square cores after a static source audit, and has an independently structured small direct control. [Readback](../threehundredeighteenth/RESUME.md)
+
 R317 derived, independently audited and reproduced the first-three saturation endpoint and normalized pair inverse. Two explicit branches passed independent primality/divisor controls and the distinct direct 62,279-test all-height replay. The source profiles the cost of the remaining fourth-prime spans without claiming traversal. [Source and replay](../threehundredseventeenth/RESUME.md)
 
 R316 checked all eight hashes and independently traversed 49,203,397 deficient m² cores for Duet C44, including all seven wide windows, using a distinct floor inverse. Team Existence independently regenerated Thing 2’s 482 patterns, 753 receipts and counters, while the director audited the conductor and seed-balance proofs and ran 7,911,296 new exact inverse tests. [Evidence and scope](../threehundredsixteenth/RESUME.md)

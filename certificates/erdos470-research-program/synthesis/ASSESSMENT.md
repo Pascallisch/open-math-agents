@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R318 gives a global exponent bound at 13 of 42 in the rank-thirteen all-singleton deficiency-six subcase, without a last-prime cutoff. It also completes the separate E=6 abundant search at every odd height on square cores m≤10^8 when one of two odd-exponent primes has height one. These exclude different conditions and do not combine into an unrestricted Erdős proof. [Finite height windows](../threehundredeighteenth/three-prefix-height-windows.md) · [Complete odd-height lane](../threehundredeighteenth/one-singleton-all-odd-heights.md)
+
 R317 replaces a fourth-prime scan and arbitrary height cap by a finite, explicit decomposition at the first three primes in the rank-thirteen all-singleton lane. A normalized factor inverse handles the expensive tail on factorable prefixes. Two concrete prefixes are now closed at all heights; the full profile is not. [Exact endpoint and measured cost](../threehundredseventeenth/three-prefix-inverse.md)
 
 R316 independently reproduces Duet C44 at heights (1,3) for all m≤10^8 and gives a finite exact inverse at all odd heights on any given square core. It also reconciles Thing 2’s new 3e32 rank-thirteen height receipts and proves an exact separate exclusion through largest fresh prime 4363 when all five heights are one. Neither result covers general rank or removes the need for the exact core hypotheses. [Duet replay](../threehundredsixteenth/odd-height-endpoint.md) · [Thing 2 and new cutoff](../threehundredsixteenth/thing2-rank13-audit-and-cap.md)

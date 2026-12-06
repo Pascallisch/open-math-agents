@@ -8449,6 +8449,36 @@
       "open_obligation": "Does not certify all first-three prefixes, rank 13 at other heights, or general Erdős nonexistence.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank13-1365-five-singletons-13-exponent-at-most-42",
+      "status": "internally independently audited exact finite profile, not a final-pair traversal",
+      "statement_and_hypotheses": "For rank-13 1365 scoped all-singleton deficiency-six core, the exponent 2b of 13 is at most 42 with no last-prime cap. Early saturated crossings force b≤3; for later crossings exact order, convex product bounds and seed balance reduce to finite integer windows and max b=21.",
+      "attribution": "Director split-window proof and complete exact prefix profile; Team Nonexistence mathematical audit; Team Existence static source/limits and first-pair independent audit",
+      "source": "../threehundredeighteenth/three-prefix-height-windows.md",
+      "depends_on": [
+        "rank13-1365-three-prefix-all-height-factor-endpoint"
+      ],
+      "candidate_scope_and_significance": "Eliminates all heights b≥22 in this scoped lane and roughly 37 percent of earlier pooled prefix-height states before factoring.",
+      "open_obligation": "No arithmetic traversal of remaining final-prime pairs, other height patterns, ranks or supports.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "excess-six-singleton-any-odd-height-bounded-core-full",
+      "status": "director completed exact traversal with independent source audit and separate small oracle",
+      "statement_and_hypotheses": "No N=p q^b m² with p,q distinct fresh odd primes, odd m≤10^8 and positive odd b has σ(N)=2N+6. b=1 and 3 previously reproduced; b≥5 now complete at all heights and both prime orders.",
+      "attribution": "Director C++/GMP replay of 49203397 deficient cores and 665022286 geometric powers, Team Nonexistence static source audit, prior Duet C43/C44 bounds and receipts, independent exact direct small q control",
+      "source": "../threehundredeighteenth/one-singleton-all-odd-heights.md",
+      "depends_on": [
+        "duet43-excess-six-two-singletons-full-replay",
+        "duet44-excess-six-one-three-full-replay",
+        "deficit-complement-six-unrestricted-odd-height-endpoint"
+      ],
+      "candidate_scope_and_significance": "Closes every one-singleton two-odd-exponent profile at E=6 on the specified square cores.",
+      "open_obligation": "Larger cores, no singleton, more odd-exponent primes, other excesses, and the general target remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
