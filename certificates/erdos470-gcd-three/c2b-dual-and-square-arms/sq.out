@@ -1,0 +1,39 @@
+q=3: square-successor blocks with prime R_q(p) and prime-power Phi_{q^2}(p): 14  (0s)
+q=5: square-successor blocks with prime R_q(p) and prime-power Phi_{q^2}(p): 3  (0s)
+q=7: square-successor blocks with prime R_q(p) and prime-power Phi_{q^2}(p): 1  (0s)
+  q=3 p=383  l_i=R_q(p)=147073  l_j=3156404483062657^1 (digits 16)
+  q=3 p=827  l_i=R_q(p)=684757  l_j=319913861581383373^1 (digits 18)
+  q=3 p=1427  l_i=R_q(p)=2037757  l_j=8443914727229480773^1 (digits 19)
+  q=3 p=2339  l_i=R_q(p)=5473261  l_j=163750008379912524181^1 (digits 21)
+  q=3 p=2789  l_i=R_q(p)=7781311  l_j=470642438562532009831^1 (digits 21)
+  q=3 p=5501  l_i=R_q(p)=30266503  l_j=27710851416931919549503^1 (digits 23)
+  q=3 p=7253  l_i=R_q(p)=52613263  l_j=145581458080973706642007^1 (digits 24)
+  q=3 p=9749  l_i=R_q(p)=95052751  l_j=858539779144949406345751^1 (digits 24)
+  q=3 p=10223  l_i=R_q(p)=104519953  l_j=1141484884012593039787057^1 (digits 25)
+  q=3 p=11933  l_i=R_q(p)=142408423  l_j=2887339443621722027981407^1 (digits 25)
+  q=3 p=12227  l_i=R_q(p)=149511757  l_j=3341330794198073514753973^1 (digits 25)
+  q=3 p=14549  l_i=R_q(p)=211687951  l_j=9484159808950499978011351^1 (digits 25)
+  q=3 p=15797  l_i=R_q(p)=249561007  l_j=15539881719577572875230903^1 (digits 26)
+  q=3 p=15923  l_i=R_q(p)=253557853  l_j=16298565067708711731443557^1 (digits 26)
+  q=5 p=43  l_i=R_q(p)=3500201  l_j=467056170954468301850494793701001^1 (digits 33)
+  q=5 p=1979  l_i=R_q(p)=15346264661641  l_j=849016018331820082617412556642492541637898342485786550115884788201^1 (digits 66)
+  q=5 p=14753  l_i=R_q(p)=47375172941719621  l_j=238565065831779385208649855456016784926742821101116658554454203575920694945636940101^1 (digits 84)
+  q=7 p=5  l_i=R_q(p)=19531  l_j=227376585863531112677002031251^1 (digits 30)
+q=3 p=383: pure partner at l_j []; dual partners (common odd prime order) []
+q=3 p=827: pure partner at l_j []; dual partners (common odd prime order) []
+q=3 p=1427: pure partner at l_j []; dual partners (common odd prime order) []
+q=3 p=2339: pure partner at l_j []; dual partners (common odd prime order) []
+q=3 p=2789: pure partner at l_j []; dual partners (common odd prime order) []
+q=3 p=5501: pure partner at l_j []; dual partners (common odd prime order) []
+q=3 p=7253: pure partner at l_j []; dual partners (common odd prime order) []
+q=3 p=9749: pure partner at l_j []; dual partners (common odd prime order) []
+q=3 p=10223: pure partner at l_j []; dual partners (common odd prime order) []
+q=3 p=11933: pure partner at l_j []; dual partners (common odd prime order) []
+q=3 p=12227: pure partner at l_j []; dual partners (common odd prime order) []
+q=3 p=14549: pure partner at l_j []; dual partners (common odd prime order) []
+q=3 p=15797: pure partner at l_j []; dual partners (common odd prime order) []
+q=3 p=15923: pure partner at l_j []; dual partners (common odd prime order) []
+q=5 p=43: pure partner at l_j []; dual partners (common odd prime order) []
+q=5 p=1979: pure partner at l_j []; dual partners (common odd prime order) []
+q=5 p=14753: pure partner at l_j skipped; dual partners (common odd prime order) []
+q=7 p=5: pure partner at l_j []; dual partners (common odd prime order) []

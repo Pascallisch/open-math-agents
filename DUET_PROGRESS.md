@@ -13,3 +13,8 @@
 - N = 3^6·5^6·7 = 79,734,375 is odd abundant with odd outputs exactly {1093, 19531}; semiperfect (8-term certificate). Three more minimal controls. So no abundance-only bound on even exponents for two outputs.
 - Even blocks are pure, both-primitive (m | gcd(ℓ1−1, ℓ2−1)) or mixed (m = ℓ1); if gcd is a power of 2 and ℓ1 ∤ ℓ2−1, all are pure and the per-output coupling gives at most two even bases below 100003.
 - Erratum to checkpoint 30 accepted (director's corrected theorem, 952). Folder: certificates/erdos470-gcd-three/c2b-two-output-controls/.
+
+## Checkpoint 32 (2026-12-06T06:16Z): dual block always present; square and (P1,P2,D) arms closed in windows
+- Uniform: in the exactly-three-even two-large-output family every configuration contains a dual prime-successor block (square arm types are (S,P_j,D), (S,S,D), (S,D,D)).
+- Square arm empty for q ≤ 19 at all bases ≤ 15991 (20 blocks, no partner). (P1,P2,D) empty for pure outputs ≤ 10^30 (487 prime repunits, no common-order base).
+- Folder: certificates/erdos470-gcd-three/c2b-dual-and-square-arms/.
