@@ -1,0 +1,7 @@
+# Resumption R299 — a growing joint cyclotomic sieve
+
+The director proved a box estimate in which both the number of marked prime coordinates and the total number of tested output orders can grow as a fixed power of the log of the shortest side. The second odd block (at fixed excess) or a varied excess coordinate balances the shared sign. Team Nonexistence independently audited the fibre hypotheses, uniformity and the rank-dependent losses. There is no free union over menus or complementary kernels.
+
+The small divisor-rich witness is a legitimate counted union. This gives super-logarithmic decay of the reciprocal tail in the fixed-character variant, and in particular an actual obstruction to an arbitrarily rough deficit-six tail supported on those blocks alone. The exact algebra and remaining assumptions are all in [the note](growing-joint-box-sieve.md). [Replay](check-growing-fibres.py) checks local counts only, with no claim of empirical verification of the asymptotic.
+
+Next prioritize a structural bridge to exact deficiency and semiperfection. A high-richness supplier cannot carry the abundance gap, so examine the complementary case where exponent successors have few small order divisors. Look for a necessary relation among those blocks, ordinary low-height suppliers and the exact inverse rather than extending analytic counts indefinitely. Review all fresh externally attributed returns before assigning computational work. The original lead and both teams continue unchanged.

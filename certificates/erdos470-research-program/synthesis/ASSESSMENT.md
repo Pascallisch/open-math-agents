@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R299 lets both the number of marked prime bases and the number of tested output orders grow. A controlled union over small divisor-rich witnesses yields a reciprocal tail too thin to carry the missing abundancy in a rough deficit-six extension. Exact and arbitrary kernel/menu unions remain distinct. [Theorem and scope](../twohundredninetyninth/growing-joint-box-sieve.md)
+
 R298 transfers the global sign sieve to exact deficiency six and proves a quantitative penalty for rough fresh primes in same-kernel extensions. The bound improves when all fresh exponent successors are composite, but depends on a fixed core and kernel. [Proof and audit](../twohundredninetyeighth/deficiency-six-rough-successors.md)
 
 R297 gives a true joint sieve of several prime bases and, optionally, an interval of possible excesses. This makes it possible to exploit actual shared output constraints without multiplying conditional single-prime estimates. The minimum box side, fixed tested orders and kernel scope remain important. Thing 2’s new rank-13 height bound has independent coverage and source review only. [Joint theorem](../twohundredninetyseventh/joint-cyclotomic-sieve.md) · [Height review](../twohundredninetyseventh/incoming/thing2/INTAKE.md)
