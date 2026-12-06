@@ -2,7 +2,7 @@
 
 Let an odd polynomial core \(H(t)\) be given by one of the [three R258 witness lattices](../twohundredfiftyeighth/three-witness-lattices.md), and impose \(\sigma(H(t))=2H(t)-10\). For every fixed \(D>0\), only finitely many parameter values admit an exact prime power \(r^a\parallel H(t)\) such that the proper cofactor \(M=H(t)/r^a\) has deficiency \(d=2M-\sigma(M)\le D\). In particular every such one-power deletion has deficiency tending to infinity along unbounded qualifying parameters, uniformly over the choice of deletion. This does not require a rank limit or a height limit.
 
-On any unbounded qualifying sequence, deletion of the largest prime power leaves a proper cofactor with abundancy index tending to two **from below** and absolute deficiency tending to infinity. In the \(t\equiv2\pmod8\) row the corresponding conclusion holds for deleting the unique odd-exponent prime power, and the remaining cofactor is an odd square. The assertions concern hypothetical qualifying cores and prove no such sequence exists with bounded deletion deficiency, not that any qualifying core exists.
+On any unbounded qualifying sequence, deletion of the full power of the largest prime leaves a proper cofactor with abundancy index tending to two **from below** and absolute deficiency tending to infinity. In the \(t\equiv2\pmod8\) row the corresponding conclusion holds for deleting the unique odd-exponent prime power, and the remaining cofactor is an odd square. The assertions concern hypothetical qualifying cores and prove no such sequence exists with bounded deletion deficiency, not that any qualifying core exists.
 
 ## Deficiency factorization
 

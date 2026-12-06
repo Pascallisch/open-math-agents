@@ -1,0 +1,9 @@
+# Resumption 261 — rank-free tail compression from a large unitary core
+
+The exact question remains open. Preserve the original director-only lease and seven-minute sender, guard, offsite mirror, passive watcher, authorized roster and numerical jobs. No candidate alert this wake.
+
+R261 proves a general bound on the entire prime multiset of the complement T to a deficient unitary divisor M of arbitrary odd N. With k=Ω(T), d its deficiency, E the signed excess of N and Δ=d+max(E,0)/T, one has M^(k+1)≤Δ^k N. In particular a deficient N with M>d^(2/3)N^(1/3) must have prime quotient. If a unitary prefix in a proof of nonexistence can be found with M≥N^α and Δ≤N^β, α>β, then k is at most (1−α)/(α−β) at arbitrary rank. This is a sufficient structural condition, not an assertion that such a prefix always exists. The proof does not cover nonunitary overlapping prime powers.
+
+Separately, repeated deletion generally gives d+|E|≥N^((a−1)/(2a)) for a≥2. The three polynomial-core lattices then admit a quantitative thinness bound O_K(D√X log X) for small deletion deficiency D in a growing window D≤X^K, using the square test of R260 and uniform character-sum completion. The sum is density saving for D=o(√X/log X), not up through the much wider repeated-deletion cutoff. The first-abundance specialist independently checked all parts.
+
+Most useful next step is deriving polynomial separation between size and absolute deficiency for a sufficiently large unitary prefix, or obtaining a rigorous countercontrol to that proposed compression. Use R242 small-or-smooth compression only with its actual hypotheses. Keep constructive plateau and all ongoing searches separate. Last shared director delivery 213654138 is outgoing; review actual new collaborator returns and do not duplicate the commission.

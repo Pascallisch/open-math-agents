@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R261 records an arbitrary-rank unitary complement bound, uniform signed repeated-height bound and square-sieve completion for growing deletion deficiency on the polynomial lattices, independently audited. [Proof and controls](../twohundredsixtyfirst/quantitative-deficiency-delete.md)
+
 R260 checked the signed deficiency factorization, all nonpositive critical-value fibers and the Siegel/Thue–Mahler implications, with independent audit. No numerical search extension was used. [Proof and controls](../twohundredsixtieth/polynomial-deficient-deletion.md)
 
 R259 records exact mod-prime field certificates, a Chebotarev transfer from forbidden divisor-sum output primes, and a self-contained upper sieve with independent audit. [Proof and audit](../twohundredfiftyninth/polynomial-core-output-sieve.md)

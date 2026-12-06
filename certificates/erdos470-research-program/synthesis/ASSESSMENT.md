@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+A relative near-abundant unitary prefix can now compress the entire remaining prime multiset if its size and absolute deficiency are separated by powers of the candidate size. This is rank-free. The gap is proving an appropriately large prefix exists. The polynomial family also has a separate square-sieve thinness bound at growing deletion deficiency. [Proof and scope](../twohundredsixtyfirst/quantitative-deficiency-delete.md)
+
 The exact polynomial-core family cannot be covered by inserting one prime power into other cores of bounded deficiency. In an unbounded qualifying sequence the proper largest-power deletion has index tending to two but absolute deficiency diverging. In one parameter row the analogous deletion is an odd square. [Finiteness proof and scope](../twohundredsixtieth/polynomial-deficient-deletion.md)
 
 The first surviving witness boundary imposes a global restriction on which primes its core can use at each exponent. For any fixed small divisor of exponent plus one, the eligible prime factors have summable reciprocals. This excludes bounded-height versions with growing least core prime, and bounds the total qualifying parameter count; it does not exclude the unrestricted family. [Proof and scope](../twohundredfiftyninth/polynomial-core-output-sieve.md)

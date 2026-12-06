@@ -7210,6 +7210,36 @@
       "open_obligation": "Does not establish a uniform effective bound, eliminate unbounded-deficiency cores or decide any witness.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "large-unitary-core-tail-compression",
+      "status": "internally independently audited general rank-free exact inequality",
+      "statement_and_hypotheses": "For N=MT, gcd(M,T)=1, M deficient d, T>1 and k=Ω(T), with signed excess E and Δ=d+max(E,0)/T, the whole complement satisfies M^(k+1)≤Δ^kN. For deficient N, M>d^(2/3)N^(1/3) forces T prime.",
+      "attribution": "Director exact factorization and proper-divisor quotient bound; First-Abundance specialist independently checked",
+      "source": "../twohundredsixtyfirst/quantitative-deficiency-delete.md",
+      "depends_on": [
+        "exact-terminal-deficiency-factorization",
+        "small-or-smooth-near-abundant-compression"
+      ],
+      "candidate_scope_and_significance": "A power-sized separation between unitary core size and Δ forces bounded remaining prime count with multiplicity at arbitrary rank.",
+      "open_obligation": "No guarantee of such a core, no conclusion for nonunitary splits, and no full nonexistence proof.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "polynomial-core-uniform-deletion-square-sieve",
+      "status": "internally independently audited analytic count with finite exact controls",
+      "statement_and_hypotheses": "On each R258 lattice, allowing a full deletion of deficiency up to D gives O_K(min(X,D√X log X)) parameters up to X, for D≤X^K; also signed repeated deletion always satisfies d+|E|≥N^((a−1)/(2a)).",
+      "attribution": "Director Weil-completion square sieve and exact height bound; First-Abundance specialist verified both ranges and the overlap caveat",
+      "source": "../twohundredsixtyfirst/quantitative-deficiency-delete.md",
+      "depends_on": [
+        "polynomial-core-bounded-deficiency-deletion-finiteness",
+        "large-unitary-core-tail-compression"
+      ],
+      "candidate_scope_and_significance": "Quantifies a growing deficiency window and applies to any unitary divisor above the prime-quotient threshold.",
+      "open_obligation": "No pointwise exclusion of such parameters or the witness family; density saving requires D=o(√X/log X).",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
