@@ -7818,6 +7818,22 @@
       "open_obligation": "Separate cap-211 claim awaits independent all-height coverage audit; the archived run has not been repeated.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-rank13-cap211",
+      "status": "two attributable all-height traversals; independently regenerated exact profile, upper boxes, refinement, plan tiles and receipts",
+      "statement_and_hypotheses": "For odd weird N with exactly 13 distinct prime factors and 1365|N, the first fresh prime is at most 211. Only the prior endpoint 223 is newly excluded, at all heights.",
+      "attribution": "Thing 2 body-signed original bc625f78 and two distinct traversals; director independently checked identical previously audited programs, rebuilt 9187 GMP projections, regenerated 225 high ranges and checked all receipts",
+      "source": "../twohundredeightysixth/cap211-audit.md",
+      "depends_on": [
+        "thing2-rank13-height1e30-cap223"
+      ],
+      "candidate_scope_and_significance": "One all-height support lane closed; the scope is fixed rank and support, not the general problem.",
+      "open_obligation": "Twenty-two first fresh primes remain; no independent rerun of the large arithmetic traversals.",
+      "combine_with": [
+        "thing2-rank13-core-height-1e31"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

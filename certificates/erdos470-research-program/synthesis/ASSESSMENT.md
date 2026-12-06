@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R286 independently checks Thing 2’s all-height endpoint 223 exclusion in the fixed rank-13/1365 lane only. The recomputed coverage leaves the 22 first fresh primes 101–211. No change to arbitrary-rank proof obligations. [Coverage audit](../twohundredeightysixth/cap211-audit.md)
+
 R285 derives an exact valuation and power-image obstruction when every repeated block misses a given output-prime order. Unlike adding another preassigned congruence, this constrains primes of the actual output beyond the scanned masks. It remains conditional on the singleton and order profile. Thing 2’s independently source- and coverage-audited height checkpoint reaches \(H>10^{31}\) in the fixed rank-13/1365 family only. [Exact output obstruction](../twohundredeightyfifth/unsupported-output-power.md) · [Height audit](../twohundredeightyfifth/incoming/thing2/filter-audit.md)
 
 R284 classifies all feasible fixed residue pairs for odd unit input and realizes every pair with coprime-output, rough, strictly primitive abundant semiperfect controls of unbounded rank. In particular a fixed modulus cannot distinguish the exact-excess-two residue from these controls, even if the formal target is missing as a divisor sum. The actual excess grows and is represented. Dot supplied the independent R277 audit and exact missing-bit theorem. [Classification and proof](../twohundredeightyfourth/local-pair-controls.md)

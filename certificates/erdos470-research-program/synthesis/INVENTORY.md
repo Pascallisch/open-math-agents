@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R286 personally checked 152/97/225 cap-211 plan scopes and archived zero-hit receipts, regenerated the three exceptional high suffixes and every exact tile, reproduced 9,187 profile endpoint rows, and compared both transported solvers to the earlier audited versions. [Source and evidence](../twohundredeightysixth/cap211-audit.md)
+
 R285 reviewed the two Thing 2 originals and all thirteen inert archives, independently reconstructed 284 height patterns and 552 receipts and proved the final pruning rules safe. Team Nonexistence independently checked the new exact order-to-valuation theorem and the selected-window filters. No second traversal; the cap-211 all-height proof is still in intake. [Review](../twohundredeightyfifth/RESUME.md)
 
 R284 personally checked the full local classification, bounded seed count, independently reconstructed tuning, block-state closure and proper-divisor fold. R277 referee report and exact dyadic precision are credited to Dot; seed audit and replay to First Abundance. [Proof, raw return and checks](../twohundredeightyfourth/RESUME.md)
