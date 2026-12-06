@@ -65,3 +65,8 @@
 - δ_H·σ(r^a) = 2Hσ(r^{a−1}) − E for H = N/r^a. A bounded-deficiency one-power unitary core needs a dominant block r^{a+1} ≳ 2N/(D+E). Checked on 98,666 deletions.
 - Countercontrols: among the 1,547 primitive odd abundant N ≤ 10^7, a divisor H > N^{1/2} with deficiency ≤ E fails to exist for 14 to 19 of them, depending on the claim, and for 129 to 197 at N^{2/3}. Examples: 8925 and 442365 (E = 6), 351351 (E = 18).
 - Folder: certificates/erdos470-gcd-three/c2b-core-extraction-controls/.
+
+## Checkpoint 42 (2026-12-06T17:16Z): excess 4 and 8 through the unique odd-exponent prime
+- E ≡ 0 mod 4 forces N = p^a·m² with p ≡ a ≡ 1 mod 4. With s = σ(m²) and d = 2m² − s, the solutions are exact: p = (s − E)/d at a = 1, and p ∈ [⌊2m²/d⌋ − 3, ⌊2m²/d⌋] or p ≤ 101 at a ≥ 5.
+- No solution at E = 4 or 8 for odd m ≤ 10^7 and a ∈ {1, 5, 9, 13, 17}. The control finds 2205 (E = 36).
+- Folder: certificates/erdos470-gcd-three/c2b-excess-4-8-single-odd/.
