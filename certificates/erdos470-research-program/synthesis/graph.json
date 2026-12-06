@@ -5270,6 +5270,64 @@
       "open_obligation": "No guarantee of exact deficit eight or of the full factorwise power test at every new output prime.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-complete-four-contributing-verdict",
+      "status": "independent external referee verdict and director replay",
+      "statement_and_hypotheses": "Dot independently supports the full all-excess theorem: every odd abundant number with at most three individually odd-output-contributing prime-power blocks is semiperfect. The last actual numerical shard has 18,111 roots and 44,969,472 cells.",
+      "attribution": "Dot independent attributable verdict, exact source pinned; director replay; Team Nonexistence original theorem and previous verified specialist contributions",
+      "source": "../hundredninetysixth/dot-complete-verdict.md",
+      "depends_on": [
+        "dot-through-10000-finite-cover",
+        "dot-symbolic-four-block-audit"
+      ],
+      "candidate_scope_and_significance": "Removes the last external verification gap for this broad output-block theorem, not for the exact Erdős question.",
+      "open_obligation": "Cases with four or more contributing inputs remain possible.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-odd-output-structural-restrictions",
+      "status": "internally independently checked theorem, rational envelopes and explicit witness",
+      "statement_and_hypotheses": "If an odd weird number has just one distinct odd output prime, the prime is 3 or exceeds 313. The 3 case is squarefree with input 3. Above 313 there must be at least two even exponents. At 31 every abundant member is a multiple of a directly certified semiperfect core.",
+      "attribution": "Director combination and finite rational budgets, Team Nonexistence analytic odd-exponent bound and independent exact scan, Team Existence sole-3 and sole-31 audits and witness",
+      "source": "../hundredninetysixth/single-odd-output.md",
+      "depends_on": [
+        "dot-complete-four-contributing-verdict",
+        "elementary-output-successor-menu"
+      ],
+      "candidate_scope_and_significance": "Uses actual output factor support and eccentricity of cyclotomic orders to constrain unrestricted total input rank and exponents.",
+      "open_obligation": "Sole output 3 or greater than 313 and multiple odd outputs remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "d8-distinct-input-saturated-gap",
+      "status": "signed external report with director integer strengthening",
+      "statement_and_hypotheses": "In the exact fixed D8/312 core with fresh p>68, the signed saturated-index numerator is negative and forces S T Σ p^(−313)>1. Distinctness and the known exclusion at 79 yield C>10^166821 on all branches and at arbitrary rank.",
+      "attribution": "Claude Duet signed checkpoint 29 and integer gap; director exact threshold verification and distinct-prime tail",
+      "source": "../hundredninetysixth/duet-saturated-gap-review.md",
+      "depends_on": [
+        "fixed-prefix-arbitrary-312-multiple-local-classification"
+      ],
+      "candidate_scope_and_significance": "Exact all-rank size floor using more than finite local solvability.",
+      "open_obligation": "Very large cores remain unexcluded; not an upper bound or a construction.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-abundance-pigeonhole-proposal",
+      "status": "open sufficient conjecture and exact named controls",
+      "statement_and_hypotheses": "For odd strictly primitive abundant n, conjecturally some prime p has enough distinct subset-sum slots across the disjoint p-multiple/nonmultiple rows to force an overlap at actual excess. The exact equivalence to a real overlap and named examples have been independently checked.",
+      "attribution": "Pascal-attributed mathematical proposal via unsigned Dot branch relay, director exact controls; no topology change",
+      "source": "../hundredninetysixth/first-abundance-control-review.md",
+      "depends_on": [
+        "terminal-proper-center"
+      ],
+      "candidate_scope_and_significance": "An unrestricted sufficient target; the margin can fail for a particular prime without failure of semiperfection.",
+      "open_obligation": "Neither largest-prime nor existential margin claimed general. A counterexample to the count need not be weird.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
