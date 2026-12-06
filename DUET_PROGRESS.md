@@ -92,3 +92,8 @@
 - General: for odd primes t, Σ v_t(σ(ℓ^a)) = v_t(N+3). The mod-3 rules (3 ∤ N, and 9 | N) and the mod-5 rules (5 ∤ N) are made explicit.
 - For three singletons with N ≡ 1 (mod 8), 5 ∤ N and 3 ∤ N, the core must be at least 2,159,187,764,674,536,837,241 (the least admissible core, found by exact branch-and-bound and validated against brute force). So scans to 10^8 cannot reach that class.
 - Folder: certificates/erdos470-gcd-three/c2b-excess-six-residue-ledger/.
+
+## Checkpoint 47 (2026-12-06T22:22Z): excess six with 3 ∤ N and 5 ∤ N, any number of markings
+- Theorem A, unconditional: any such E = 6 number is at least N₀ ≈ 5.69·10^33. N₀ is the least number coprime to 15 meeting the mod-3 rules and σ(N) > 2N.
+- Theorem B: no such number ≤ 10^40 has all prime factors below 10^5. 1,927,667 index candidates were checked against the 2-adic and t-ledgers.
+- The search is validated against brute force at three thresholds. Folder: certificates/erdos470-gcd-three/c2b-excess-six-3free-any-markings/.

@@ -1,0 +1,2 @@
+KAPPA 1, N <= 1000000000000000000000000000000000000, primes < 100000: candidates with index > 2*KAPPA and parity rule: 35; also passing 2-adic and t-ledgers [5, 7, 11, 13]: 0
+least candidate: [5689522852191527958490586326142521]
