@@ -5806,6 +5806,37 @@
       "open_obligation": "At least three even input exponents, smaller outputs, and arbitrary supports remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-large-output-uniform-index-gap",
+      "status": "director exact replay; internal independent mask and reasoning audits",
+      "statement_and_hypotheses": "An odd H with no semiperfect divisor, at most two even input blocks, and at most two odd output primes all above 313 has I(H)≤15999/8000. Without a small Mersenne elevation it has I(H)≤9999/5000.",
+      "attribution": "Director rational and order checks; Team Existence independent sharp masks and logic; Team Nonexistence independent weaker extension; Duet earlier anchors",
+      "source": "../twohundredninth/large-output-deficiency-gap.md",
+      "depends_on": [
+        "two-large-output-at-least-three-even-no-gcd",
+        "two-large-output-small-mersenne-unique",
+        "sole-large-output-952-even-exponents"
+      ],
+      "candidate_scope_and_significance": "Gives a genuine gap below 2 at unbounded exponent height and odd-block rank.",
+      "open_obligation": "Bound is for the stated output support and even-block count; referee review remains.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-large-output-third-even-base-ceiling",
+      "status": "director exact deduction; internal review of dependencies",
+      "statement_and_hypotheses": "For an odd weird N with exactly two odd outputs >313 and even-block bases p1<…<pt, one has Σ_{j≥3}1/pj>1/16000 and p3<16000(t−2). If t=3 all even bases are ≤15991 (≤9973 without small Mersenne elevation) and at least one block is mixed.",
+      "attribution": "Director deletion and mixed-block synthesis; Team Existence and Nonexistence checked gap components",
+      "source": "../twohundredninth/large-output-deficiency-gap.md",
+      "depends_on": [
+        "two-large-output-uniform-index-gap",
+        "sole-large-output-952-even-exponents"
+      ],
+      "candidate_scope_and_significance": "Converts the least-even general two-large-output arm to a finite even base set without a bound on heights.",
+      "open_obligation": "Mixed-block and exponent compatibility beyond the gcd-controlled branch remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
