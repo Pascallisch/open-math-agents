@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R275 personally reviewed prior cluster inversion, then checked exact coefficient cancellation, variance positivity, variable-width bounds and pair exceptions. [Evidence](../twohundredseventyfifth/cluster-deficiency-variance.md)
+
 R274 checked the scaled Taylor coefficients, exact high-coefficient power images, degree-root count and singleton dyadic decision, with independent audits and finite controls. [Evidence](../twohundredseventyfourth/scaled-terminal-lifting.md)
 
 R273 personally derived and checked the exact residue-preimage / valuation table, closed group-product minimum and abundance bound, with independent Team Nonexistence audit and exact controls. [Evidence](../twohundredseventythird/odd-prime-valuation-spectrum.md)

@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R275 proves a growing-width cluster obstruction by a nonzero shifted-offset variance in the full integer equation, uniform in cofactor rank. It gives conditional square-root gap growth at fixed d,E and fixed marked heights. [Proof and audit](../twohundredseventyfifth/cluster-deficiency-variance.md)
+
 R274 gives exact finite-to-all-precision lifting conditions in the normalized equation and proves the absence of modular obstructions away from ta for singleton-plus-odd terminal patterns. Singular dyadic cases and global size are kept distinct. [Proof and audit](../twohundredseventyfourth/scaled-terminal-lifting.md)
 
 R273 completely classifies attainable odd-prime output valuations at a fixed terminal product residue, including the first-valuation gap and a conditional exponential rank cost. Pure local constraints do not prove the global equation. [Proof and audit](../twohundredseventythird/odd-prime-valuation-spectrum.md)
