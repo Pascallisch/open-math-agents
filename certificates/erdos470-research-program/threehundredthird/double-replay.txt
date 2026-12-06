@@ -1,0 +1,2 @@
+4 independent polynomial identities; 1124 formal exact signed pairs including 1124 with positive h and j
+Formal S is not assumed to be the actual divisor sum of M.

@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R303 closes both the single- and two-outlier interval failure lanes in short fixed-kernel exact deficit-six extensions. Two exact deficiency equations force incompatible integer roundings, giving a general absolute smaller-base bound in any two even blocks at exact deficit six. Dot’s separately credited review confirms the earlier R299 sieve, not the new rounding step. [Main proof](../threehundredthird/two-outlier-double-rounding.md) · [Dot audit](../threehundredthird/incoming/dot/INTAKE.md)
+
 R302 rules out first interval-fold failure with exactly one outlying block in the short same-kernel deficit-six family. Two outliers must be squares satisfying a bounded-parameter Pell equation and a two-residue inverse. The surviving square-pair cases are not excluded. [Proof and scope](../threehundredsecond/first-escape-signed-pair.md)
 
 R301 turns the R300 abundance penalty into an additive certificate in short exact same-kernel deficiency-six extensions. One dyadic shell contains many actual low-complexity blocks, forcing a proper-divisor interval through all but a polylogarithmic number of outliers. The positive excess must still land in the attained interval. [Proof and scope](../threehundredfirst/dense-shell-from-deficit-six.md)

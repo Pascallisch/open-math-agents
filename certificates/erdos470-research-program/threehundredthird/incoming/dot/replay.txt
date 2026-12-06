@@ -1,0 +1,1 @@
+168 parity configurations, 1624560 literal unit tuples, 192 fixed signs

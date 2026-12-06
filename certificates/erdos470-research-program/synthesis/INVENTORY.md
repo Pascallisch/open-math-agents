@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R303 derived and independently audited the two exact elimination identities and both rounding steps, checked four symbolic identities and 1,124 formal controls. Dot’s R299 return and ACK are pinned with a separate 1,624,560-tuple replay. [Resumption](../threehundredthird/RESUME.md)
+
 R302 derived the first-escape small-deficiency lemma, both partial saturations, signed zero-resultant contradiction and bounded j inverse. Team Nonexistence independently audited those reductions after correcting its initial interpretation. Replay separates exact symbolic pairs, congruence roots and the genuine small one-block control. [Review and replay](../threehundredsecond/RESUME.md)
 
 R301 derived the shifted reciprocal-mass lower bound and the weighted size restriction, checked the shell-to-interval synthesis against R238/R240, and ran 7,040 literal row unions. Team Nonexistence independently audited the concentration, label count and main transfer. [Review and replay](../threehundredfirst/RESUME.md)
