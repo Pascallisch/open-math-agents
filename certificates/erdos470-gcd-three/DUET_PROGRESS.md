@@ -172,3 +172,8 @@
 
 ## Checkpoint 27 (2026-12-06), C2-B: output-prime law for the exact deficiency-8 core
 [c2b-output-prime-law](c2b-output-prime-law/README.md). Take any exact σ(C) = 2C − 8 on the 312-power seed. Every prime ℓ dividing Φ₃₁₃(p_i) divides C − 4, so 4/B is a 312th-power residue modulo ℓ. The quadratic part holds automatically (313 and reciprocity), so the obstruction runs through characters of order 3, 4, 8 and 13. Predicted bad density is 15/26; observed is 0.5766 over 18,472 ℓ. A sieve up to 10⁸ leaves 53.1% of the inputs below 2·10⁶. A heuristic admissible mass of about 0.08 sits against the 0.322 required. The proposed cubic sieve (Theorem B) is a route, not a proof.
+
+## Checkpoint 28 (2026-12-06), C2-B: limits of the D = 8 output law
+[c2b-output-law-limits](c2b-output-law-limits/README.md). Two negative results on the 312-power seed's output law:
+- **No congruence follows (proved).** The orders 3, 4, 8 and 13 have no reciprocity shadow: (A/x)_{n, K(ζ_n)} = 1 for every x ∈ Q(ζ₃₁₃), so no condition on q at any fixed modulus follows.
+- **No certified mass bound is practical (computed).** The exact large-sieve J(3·10⁶) is 19.64, and the block bounds on [2·10⁶, 1.7·10¹³] sum to 3.50, against a budget of 0.322. An ideal sieve at level √p leaves about 1.58. The finite range alone would need factors of F(p) up to about 10^25.
