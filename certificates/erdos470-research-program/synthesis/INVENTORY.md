@@ -1007,3 +1007,6 @@ Personally rederived mixed-prime and square-supplier tests, ten inert prime cert
 
 
 - 197. Director read both independent sole-output audits, validated literal witnesses and both rational comparisons, and checked the prior menu. First-abundance review read the source memo, odd finite sieve scope and disjoint-block lemma and independently reproduced the example capacities. Publication preserves underlying code, exact masks, certificates, finite-control scope and open obligations. External referee approval of the new theorem has not arrived. [Output exclusion](../hundredninetyseventh/two-even-exclusion.md) · [Layer repair](../hundredninetyseventh/first-abundance-synthesis.md)
+
+
+198. Reviewed the full large-output argument, exact two-output variants, the independent analytic audit, the literature square-repunit source note, corrected paired reciprocity, and both substantive Thing 2 files with original hashes frozen. Independently verified the terminal formula, bounded vectors and 239,069-cell complementary CRT. Full external census reproduction remains outstanding.

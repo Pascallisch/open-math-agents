@@ -1,0 +1,195 @@
+{
+  "visited": 239069,
+  "survivingRows": [
+    {
+      "a": 2,
+      "exponent": 2,
+      "upper": 638943,
+      "visited": 51992,
+      "previous": 7964,
+      "combined": 631,
+      "largest": 25819
+    },
+    {
+      "a": 2,
+      "exponent": 3,
+      "upper": 7418,
+      "visited": 936,
+      "previous": 350,
+      "combined": 11,
+      "largest": 431
+    },
+    {
+      "a": 2,
+      "exponent": 4,
+      "upper": 799,
+      "visited": 134,
+      "previous": 54,
+      "combined": 15,
+      "largest": 97
+    },
+    {
+      "a": 2,
+      "exponent": 6,
+      "upper": 86,
+      "visited": 18,
+      "previous": 8,
+      "combined": 3,
+      "largest": 19
+    },
+    {
+      "a": 2,
+      "exponent": 7,
+      "upper": 45,
+      "visited": 9,
+      "previous": 4,
+      "combined": 1,
+      "largest": 11
+    },
+    {
+      "a": 4,
+      "exponent": 2,
+      "upper": 638943,
+      "visited": 51992,
+      "previous": 2527,
+      "combined": 78,
+      "largest": 1877
+    },
+    {
+      "a": 4,
+      "exponent": 3,
+      "upper": 7418,
+      "visited": 936,
+      "previous": 166,
+      "combined": 3,
+      "largest": 71
+    },
+    {
+      "a": 4,
+      "exponent": 4,
+      "upper": 799,
+      "visited": 134,
+      "previous": 29,
+      "combined": 3,
+      "largest": 23
+    },
+    {
+      "a": 6,
+      "exponent": 2,
+      "upper": 638943,
+      "visited": 51992,
+      "previous": 799,
+      "combined": 6,
+      "largest": 59
+    },
+    {
+      "a": 6,
+      "exponent": 3,
+      "upper": 7418,
+      "visited": 936,
+      "previous": 78,
+      "combined": 1,
+      "largest": 11
+    }
+  ],
+  "directChecks": [
+    {
+      "a": 2,
+      "exponent": 2,
+      "minimum": 25000,
+      "progressionVisits": 28917,
+      "acceptedU": 1,
+      "directLargest": 25819
+    },
+    {
+      "a": 2,
+      "exponent": 3,
+      "minimum": 400,
+      "progressionVisits": 178547,
+      "acceptedU": 4,
+      "directLargest": 431
+    },
+    {
+      "a": 4,
+      "exponent": 2,
+      "minimum": 1800,
+      "progressionVisits": 599434,
+      "acceptedU": 1,
+      "directLargest": 1877
+    },
+    {
+      "a": 4,
+      "exponent": 3,
+      "minimum": 70,
+      "progressionVisits": 9857232,
+      "acceptedU": 3,
+      "directLargest": 71
+    }
+  ],
+  "fixedPrefixChecks": [
+    {
+      "first": 107,
+      "exponent": 2,
+      "bareCount": 617,
+      "prefixCount": 102,
+      "bareMax": 25819,
+      "prefixMax": 4621
+    },
+    {
+      "first": 107,
+      "exponent": 3,
+      "bareCount": 8,
+      "prefixCount": 1,
+      "bareMax": 431,
+      "prefixMax": 131
+    },
+    {
+      "first": 131,
+      "exponent": 2,
+      "bareCount": 615,
+      "prefixCount": 91,
+      "bareMax": 25819,
+      "prefixMax": 2659
+    },
+    {
+      "first": 131,
+      "exponent": 3,
+      "bareCount": 7,
+      "prefixCount": 0,
+      "bareMax": 431,
+      "prefixMax": 0
+    },
+    {
+      "first": 211,
+      "exponent": 2,
+      "bareCount": 609,
+      "prefixCount": 62,
+      "bareMax": 25819,
+      "prefixMax": 1627
+    },
+    {
+      "first": 211,
+      "exponent": 3,
+      "bareCount": 5,
+      "prefixCount": 0,
+      "bareMax": 431,
+      "prefixMax": 0
+    },
+    {
+      "first": 227,
+      "exponent": 2,
+      "bareCount": 607,
+      "prefixCount": 58,
+      "bareMax": 25819,
+      "prefixMax": 1601
+    },
+    {
+      "first": 227,
+      "exponent": 3,
+      "bareCount": 5,
+      "prefixCount": 0,
+      "bareMax": 431,
+      "prefixMax": 0
+    }
+  ]
+}

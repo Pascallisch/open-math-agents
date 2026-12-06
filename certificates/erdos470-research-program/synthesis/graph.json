@@ -5373,6 +5373,49 @@
       "open_obligation": "Prove universal overlap/repair at the actual excess or produce a genuine odd countercontrol; the bounded sieve is not global.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "large-output-arbitrary-support-even-exponent",
+      "status": "internally independently verified general theorem and rational replay",
+      "statement_and_hypotheses": "For odd N with k≥1 distinct odd prime divisors of σ(N), put M the least even integer ≥(12d+1)k for d≥1. If all odd outputs are ≥M^(2d) and every even input exponent is ≤2d, N is deficient, with arbitrary odd exponents and rank. Refined thresholds specialize to two outputs.",
+      "attribution": "Director; Team Nonexistence independent analytic and rational checks",
+      "source": "../hundredninetyeighth/large-odd-output-envelope.md",
+      "depends_on": [
+        "sole-output-long-even-successor"
+      ],
+      "candidate_scope_and_significance": "Connects finite output support to input exponent length uniformly, not as a fixed-rank census.",
+      "open_obligation": "Control mixed supports with very small outputs, or arbitrarily long even exponents.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-complementary-factor-crt",
+      "status": "external mathematical return with director independent arithmetic replay",
+      "statement_and_hypotheses": "In the exact positive block quotient case at deficiency six, V=3p+6uσ(p^e). A unitary fixed factor containing the seed and prior parity force an explicit generalized CRT. Two implementations agree all 239069 seed-base loops at H≤10^24.",
+      "attribution": "Thing 2; director algebra and opposite-direction CRT replay",
+      "source": "../hundredninetyeighth/thing2-return-review.md",
+      "depends_on": [
+        "rank-thirteen-core-height-free-first-ceiling"
+      ],
+      "candidate_scope_and_significance": "Cuts the repeated-base palette without restricting total fresh rank.",
+      "open_obligation": "233 and full 10^24 censuses reported complete by Thing 2, not yet independently replayed by director; CPU replay continues.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-three-1155-seeds",
+      "status": "internally checked explicit semiperfection witnesses",
+      "statement_and_hypotheses": "In the sole odd output 3 squarefree class, 1155 dividing N with an additional allowable prime below 384 forces a semiperfect divisor. The core 1155·431·647 and two-output 15015 give explicit positive controls.",
+      "attribution": "Team Existence, director review",
+      "source": "../existence/sole3-squarefree-seeds/README.md",
+      "depends_on": [
+        "sole-odd-output-structural-restrictions",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Eliminates these seed multiples at any rank, but not all sole-output-3 cases.",
+      "open_obligation": "Handle missing 1155 or all larger allowable primes.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
