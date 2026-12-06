@@ -166,3 +166,6 @@
 - **Clean band (proved).** When μ = M − 2q ≥ 2F, α = H − q ≥ 2F and D ≤ s − 2F, every residue keeps an option in {0, 1, 2}. The singleton classes are K_0 = (μ − Z) ∪ (μ, α) ∪ (α + Z), K_1 = (s − Z) ∪ (s, q) and K_2 = Z. So the centre persists at every height, and the seam reappears as runs of length q − s − 1. This matches 917 cases.
 - **Dead band (proved).** When M/2 < q < H, every residue in (M − q, q) has no option, so P(Hq^k) has no centre at any height. This matches all 7,289 cases with H < 900.
 - **Deficiency 210.** The clean band is (H − 210, H − 197] and the dead band is (H − 105, H). The middle band is open, and so is any actual-excess test for the higher runs.
+
+## Checkpoint 26 (2026-12-06), C2-B: the near-triple residual makes 221 weird
+[c2b-near-triple-221](c2b-near-triple-221/README.md). Take M with every prime factor at least 47 and 2σ(M) = 3(M − 1), and put C = 3M. If C − 4, C − 2 and C + 2 are prime, then N = C(C−4)²(C−2)²(C+2) is odd weird. The reason: the C³ coefficient of the excess is 44, but the available digits reach at most 30. So in this branch Team Nonexistence can only close by ruling out M. No semiperfection mechanism exists for profile 221.
