@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R263 checked both overlapping-height interval mechanisms, greedy and telescoping rules, and the at-most-one initial overlap obstruction from R262. The four integer controls include a literal excess representation. [Proof and audit](../twohundredsixtythird/overlapping-height-fold.md)
+
 R262 records a nonunitary trimming theorem, two actual incoming external results, full independent reproduction of Duet’s mixed arithmetic and director checks of Dot’s exact-order sieve. [Proof and audits](../twohundredsixtysecond/nonunitary-core-trimming.md)
 
 R261 records an arbitrary-rank unitary complement bound, uniform signed repeated-height bound and square-sieve completion for growing deletion deficiency on the polynomial lattices, independently audited. [Proof and controls](../twohundredsixtyfirst/quantitative-deficiency-delete.md)

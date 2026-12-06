@@ -7283,6 +7283,21 @@
       "open_obligation": "No uniformity over growing L or claim of a witness.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "overlapping-prime-height-interval-fold",
+      "status": "internally independently audited additive theorem with four exact controls",
+      "statement_and_hypotheses": "Disjoint right-aligned valuation strips and disjoint proper companion rows preserve the fine subset-sum fringe across overlapping heights. Common-companion upper increments telescope at arbitrary rank. Under a width, size and deficiency criterion all but at most one initially blocked overlapping prime meet the fine first-layer test.",
+      "attribution": "Director additive folds, integer controls and R262 synthesis; First-Abundance specialist independent audit",
+      "source": "../twohundredsixtythird/overlapping-height-fold.md",
+      "depends_on": [
+        "optional-prime-power-fold",
+        "nonunitary-core-relative-gap-trimming"
+      ],
+      "candidate_scope_and_significance": "Preserves exact lower endpoint while expanding upper coverage without reusing any divisor at overlapping prime heights.",
+      "open_obligation": "Conditional on actual seeds and width tests; does not reach below the initial fringe or guarantee the exceptional prime folds.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
