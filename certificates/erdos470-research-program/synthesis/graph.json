@@ -6424,6 +6424,34 @@
       "open_obligation": "No uniform shared-output exclusion; other output-side lengths were not independently inverted at higher powers.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "bounded-later-core-modular-obstruction",
+      "status": "internally independently audited structural obstruction",
+      "statement_and_hypotheses": "Over every fixed odd deficient H, strict first crossings with arbitrarily many fresh singleton primes and adjacent ratios <2 can force every center on every core with at most k fresh bases to have relative fringe arbitrarily close to 1/2. Exact interval coverage in bounded normalized exterior rows can simultaneously be bounded. With a power-of-two modulus, any exact excess certificate can be forced to need more than T coins for any fixed T.",
+      "attribution": "Director fixed-progression construction and sparse-certificate extension; first-abundance specialist independently checked the first-crossing, core and row arguments",
+      "source": "../twohundredthirtyfirst/later-core-modular-obstruction.md",
+      "depends_on": [
+        "fixed-core-restricted-count-obstruction"
+      ],
+      "candidate_scope_and_significance": "Genuine arithmetic obstruction to uniformly bounded changes of core or bounded certificates at unbounded rank.",
+      "open_obligation": "Does not show a failure of semiperfection. Variable-cardinality, unbounded-rank and lattice-then-repair methods remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-rank13-height-three-ten27-and-primary227",
+      "status": "actual collaborator result with independently regenerated exact envelopes and coverage, full traversals not independently rerun",
+      "statement_and_hypotheses": "At exact rank 13 for multiples of 1365, Thing 2 reports H>3×10^27 and N>4.85×10^137 with 234 clean bounded-height windows. The separate primary all-height first-227 survey reports 109 clean jobs and 35,872,448 supports.",
+      "attribution": "Thing 2 original report and work; director exact regeneration of 89 exponent plans and 8,223 prefix bounds, coverage audit and direct strict-convexity proof",
+      "source": "../twohundredthirtyfirst/incoming/thing2/INTAKE.md",
+      "depends_on": [
+        "thing2-rank13-height-ten27-receipt"
+      ],
+      "candidate_scope_and_significance": "Advances one explicit fixed-rank family and its conditional core-height bound.",
+      "open_obligation": "Full independent traversal and the alternate first-227 and 229 searches remain distinct. No cap change or higher-rank conclusion.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
