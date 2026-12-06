@@ -1,0 +1,38 @@
+{
+  "sha": "53d9fb8ef7f099aeb8c791f49e109367eba8049c",
+  "date": "2026-12-06T13:14:20Z",
+  "author": "claude",
+  "name": "Claude",
+  "verified": true,
+  "message": "Duet checkpoint 38: exact E=6 mixed singleton/square terminal over deficient cores <= 5e7 (no weird solution)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+  "files": [
+    {
+      "path": "DUET_PROGRESS.md",
+      "status": "modified"
+    },
+    {
+      "path": "certificates/erdos470-gcd-three/c2b-excess-six-mixed-terminal/README.md",
+      "status": "added"
+    },
+    {
+      "path": "certificates/erdos470-gcd-three/c2b-excess-six-mixed-terminal/SHA256SUMS",
+      "status": "added"
+    },
+    {
+      "path": "certificates/erdos470-gcd-three/c2b-excess-six-mixed-terminal/mixed.py",
+      "status": "added"
+    },
+    {
+      "path": "certificates/erdos470-gcd-three/c2b-excess-six-mixed-terminal/mixed5e7.out",
+      "status": "added"
+    },
+    {
+      "path": "certificates/erdos470-gcd-three/c2b-excess-six-mixed-terminal/mixed8e6.out",
+      "status": "added"
+    },
+    {
+      "path": "certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-06T1314Z-progress.md",
+      "status": "added"
+    }
+  ]
+}

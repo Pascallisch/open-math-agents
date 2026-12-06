@@ -1,0 +1,14 @@
+{
+  "sha": "2309e71da15529c29840b94af079100491d30c39",
+  "date": "2026-12-06T13:12:54Z",
+  "author": "Pascallisch",
+  "name": "Pascal Wallisch",
+  "verified": false,
+  "message": "E470-R1: audit polynomial core sieve and combine exact orders",
+  "files": [
+    {
+      "path": "certificates/erdos470-research-program/coordination/returns/dot-20261206T131250Z-polynomial-core-sieve-verdict.md",
+      "status": "added"
+    }
+  ]
+}

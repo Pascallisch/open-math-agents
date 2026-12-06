@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R262 records a nonunitary trimming theorem, two actual incoming external results, full independent reproduction of Duet’s mixed arithmetic and director checks of Dot’s exact-order sieve. [Proof and audits](../twohundredsixtysecond/nonunitary-core-trimming.md)
+
 R261 records an arbitrary-rank unitary complement bound, uniform signed repeated-height bound and square-sieve completion for growing deletion deficiency on the polynomial lattices, independently audited. [Proof and controls](../twohundredsixtyfirst/quantitative-deficiency-delete.md)
 
 R260 checked the signed deficiency factorization, all nonpositive critical-value fibers and the Siegel/Thue–Mahler implications, with independent audit. No numerical search extension was used. [Proof and controls](../twohundredsixtieth/polynomial-deficient-deletion.md)

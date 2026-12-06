@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+A nonunitary near-abundant divisor can now be trimmed to at most one overlapping prime under an explicit size threshold. The best possible relative gain is governed by the largest full prime power, explaining exactly why this strategy does not handle the small-block case. Duet’s mixed-completion return is independently reproduced, and Dot has verified and strengthened the polynomial sieve. [Trimming](../twohundredsixtysecond/nonunitary-core-trimming.md) · [Duet](../twohundredsixtysecond/incoming/duet/INTAKE.md) · [Dot](../twohundredsixtysecond/incoming/dot/INTAKE.md)
+
 A relative near-abundant unitary prefix can now compress the entire remaining prime multiset if its size and absolute deficiency are separated by powers of the candidate size. This is rank-free. The gap is proving an appropriately large prefix exists. The polynomial family also has a separate square-sieve thinness bound at growing deletion deficiency. [Proof and scope](../twohundredsixtyfirst/quantitative-deficiency-delete.md)
 
 The exact polynomial-core family cannot be covered by inserting one prime power into other cores of bounded deficiency. In an unbounded qualifying sequence the proper largest-power deletion has index tending to two but absolute deficiency diverging. In one parameter row the analogous deletion is an odd square. [Finiteness proof and scope](../twohundredsixtieth/polynomial-deficient-deletion.md)

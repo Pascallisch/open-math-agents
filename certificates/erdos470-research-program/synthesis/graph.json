@@ -7240,6 +7240,49 @@
       "open_obligation": "No pointwise exclusion of such parameters or the witness family; density saving requires D=o(√X/log X).",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "nonunitary-core-relative-gap-trimming",
+      "status": "internally independently audited arbitrary-rank theorem with exact small controls",
+      "statement_and_hypotheses": "For a proper deficient M|N, θ=(I(N)/I(M)−1) controls full fresh multiplicity and distinct overlaps. If M>1000(d+E_+/T)^3 there is at most one overlap; a pure single overlap satisfies N≤(d+|E|)^4. Best θ over proper divisors is of order 1/Q for largest full prime power Q.",
+      "attribution": "Director exact block gain and cubic/height bounds; First-Abundance independent audit",
+      "source": "../twohundredsixtysecond/nonunitary-core-trimming.md",
+      "depends_on": [
+        "large-unitary-core-tail-compression",
+        "exact-terminal-deficiency-factorization"
+      ],
+      "candidate_scope_and_significance": "Removes the unitary-input requirement from the conditional singleton reduction and identifies when no power-sized proper divisor gap is possible.",
+      "open_obligation": "No guarantee the gap exists; small-full-block and additive cases remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-mixed-50million-cores",
+      "status": "signed external computation independently reproduced in full",
+      "statement_and_hypotheses": "Odd deficient H≤50,000,000 with two distinct fresh odd terminal bases at heights one and two and exact E=6 yields six triples and two semiperfect numbers. No separate prime cutoff.",
+      "attribution": "Claude Duet verified commit 53d9fb8e; director fully replayed by a different smaller-base orientation split and original sigma checks",
+      "source": "../twohundredsixtysecond/incoming/duet/INTAKE.md",
+      "depends_on": [
+        "mixed-terminal-singleton-square-conic"
+      ],
+      "candidate_scope_and_significance": "Closes stated mixed window with both orders and independently matches collaborator search.",
+      "open_obligation": "Larger cores, other heights and windows remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-polynomial-exact-order-sieve",
+      "status": "independent referee verdict with director checked stronger theorem",
+      "statement_and_hypotheses": "For fixed L|a+1 on the R258 polynomial core lattices, eligible input r≤R number O_L,ε(R/log^(1+(103/280)(τ(L)−1)−ε)R) by disjoint exact-order contributions.",
+      "attribution": "Dot body-signed 2309e71d; director checked Chebotarev average, parity count and sieve dimensions",
+      "source": "../twohundredsixtysecond/incoming/dot/INTAKE.md",
+      "depends_on": [
+        "polynomial-core-forbidden-output-sieve"
+      ],
+      "candidate_scope_and_significance": "Strengthens the bounded-order projection and independently reviews the previous parameter sieve.",
+      "open_obligation": "No uniformity over growing L or claim of a witness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

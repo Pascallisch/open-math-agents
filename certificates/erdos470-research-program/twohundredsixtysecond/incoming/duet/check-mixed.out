@@ -1,0 +1,7 @@
+H 21 singleton 17 square 5 sigma 32
+H 35 singleton 103 square 3 sigma 48
+H 51 singleton 7 square 5 sigma 72
+H 119 singleton 3 square 5 sigma 144
+H 515 singleton 7 square 3 sigma 624
+H 721 singleton 5 square 3 sigma 832
+SUMMARY 50000000 deficient 24896941 small-base positions 33064514 both-orientation triples 6 max-sieved-base 3053569
