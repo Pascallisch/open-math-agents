@@ -6727,6 +6727,21 @@
       "open_obligation": "No additional director rerun, alternate 227 not complete, no rank-unrestricted inference.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "disjoint-quadratic-template-cubic-fringe",
+      "status": "internally independently audited exact degree-two seed and cubic-fringe theorem",
+      "statement_and_hypotheses": "Under fixed deficient H and spread q*≤p^B with N/q* deficient, a weird candidate at sufficiently large p must have E=O(q*³ log p loglog p), or with no analytic anchor input O(q*³ log²p loglog p). Arbitrary prime supports and exponent heights. Every bounded-spread candidate in scope has at most floor(3B) exterior factors of gcd(N,σ(N)), counted with multiplicity.",
+      "attribution": "Director weighted repetition and disjoint reusable template; first-abundance specialist checked both variants, prime-count bound, grade accounting and disjointness",
+      "source": "../twohundredfortieth/quadratic-templates-cubic-fringe.md",
+      "depends_on": [
+        "distribution-free-polynomial-spread-first-crossing-fringe",
+        "distribution-free-dense-shell-divisor-center"
+      ],
+      "candidate_scope_and_significance": "Improves quartic to cubic absolute excess up to logarithms and lowers seed coins to degree two.",
+      "open_obligation": "Does not close cubic fringe, supplier-free cases or the extreme tail jump.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
