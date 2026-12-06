@@ -8434,6 +8434,21 @@
       "open_obligation": "Does not exclude larger singleton primes or other heights/ranks.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank13-1365-three-prefix-all-height-factor-endpoint",
+      "status": "independently audited exact structural endpoint and two literal all-height exclusions",
+      "statement_and_hypotheses": "In the rank-13 1365 all-singleton core, the saturated index 208Q/(105P) never equals two. At fixed first three fresh primes A=105P−104Q separates crossing and under-saturation; both give explicit finite bounds on x=13^(2b). At each x with d=2M−S, gcd(2M,S)=6 the last pair satisfies (D u−s)(D v−s)=t s+D for D=d/6, s=S/6, t=M/3. Prefixes (101,5801,18144527) and (127,821,1993) are excluded at every possible b.",
+      "attribution": "Director sign split, height endpoints, workload and 62279 exact checks; Team Nonexistence independent proof audit; Team Existence certified factor examples",
+      "source": "../threehundredseventeenth/three-prefix-inverse.md",
+      "depends_on": [
+        "rank13-1365-five-singletons-largest-above-4363",
+        "thing2-rank13-signed-conductor-and-seed-balance"
+      ],
+      "candidate_scope_and_significance": "Reduces arbitrary height before scanning either last prime and converts high-cost ordered prime windows into divisor tests where factorable.",
+      "open_obligation": "Does not certify all first-three prefixes, rank 13 at other heights, or general Erdős nonexistence.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

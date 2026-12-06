@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R317 derived, independently audited and reproduced the first-three saturation endpoint and normalized pair inverse. Two explicit branches passed independent primality/divisor controls and the distinct direct 62,279-test all-height replay. The source profiles the cost of the remaining fourth-prime spans without claiming traversal. [Source and replay](../threehundredseventeenth/RESUME.md)
+
 R316 checked all eight hashes and independently traversed 49,203,397 deficient m² cores for Duet C44, including all seven wide windows, using a distinct floor inverse. Team Existence independently regenerated Thing 2’s 482 patterns, 753 receipts and counters, while the director audited the conductor and seed-balance proofs and ran 7,911,296 new exact inverse tests. [Evidence and scope](../threehundredsixteenth/RESUME.md)
 
 R315 derived the exact inverse and composite-modulus class bound, independently audited by the First-Abundance specialist. The two replays separately cover 1,385,603 literal unit gaps and 108,397 bounded parameter cases. An actual divisor subset rechecks the new certificate on an old abundance crossing. [Review](../threehundredfifteenth/RESUME.md)

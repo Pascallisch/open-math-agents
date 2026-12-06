@@ -1,0 +1,2 @@
+(101, 5801, 18144527) height b=1 forced, four certified divisor tests, no pair
+(127, 821, 1993) 11 complete height windows; 62279 fourth-prime tests, no pair [152, 4792, 6359, 6372, 6372, 6372, 6372, 6372, 6372, 6372, 6372]
