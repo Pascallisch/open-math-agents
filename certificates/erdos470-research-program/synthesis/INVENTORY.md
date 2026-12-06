@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R319 adds a full audited 49,203,397-core traversal, a distinct 2,460-core direct-band control and an independently reproduced actual Dot return (885,065 units and 51,641,874 literal joined interval entries). [Replays and scope](../threehundrednineteenth/RESUME.md)
+
 R318 independently audited the exact saturation height filters and recorded pre-factor state counts, with Team Existence checking source and first-pair bound. The separate exact all-odd-height traversal used 665,022,286 geometric powers on 49,203,397 deficient square cores after a static source audit, and has an independently structured small direct control. [Readback](../threehundredeighteenth/RESUME.md)
 
 R317 derived, independently audited and reproduced the first-three saturation endpoint and normalized pair inverse. Two explicit branches passed independent primality/divisor controls and the distinct direct 62,279-test all-height replay. The source profiles the cost of the remaining fourth-prime spans without claiming traversal. [Source and replay](../threehundredseventeenth/RESUME.md)

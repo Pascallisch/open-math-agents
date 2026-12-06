@@ -8479,6 +8479,34 @@
       "open_obligation": "Larger cores, no singleton, more odd-exponent primes, other excesses, and the general target remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "excess-six-two-odd-heights-bounded-core-closure",
+      "status": "complete exact director traversal with independent endpoint/source audit and separate small replay",
+      "statement_and_hypotheses": "No excess-six N=m²p^a q^b with odd m≤10^8, distinct fresh odd p,q and odd a,b≥3. Together with R318 and earlier C43/C44 this excludes all excess-six inputs with exactly two odd exponents on those bounded remaining square cores.",
+      "attribution": "Director unique floor and single saturation exception, full 49203397-core sweep, source/proof audit by Team Nonexistence, exact 2460-core alternate",
+      "source": "../threehundrednineteenth/both-powered-endpoint.md",
+      "depends_on": [
+        "excess-six-singleton-any-odd-height-bounded-core-full"
+      ],
+      "candidate_scope_and_significance": "Replaces a larger-prime search by one inverse per intermediate odd power and one saturation endpoint, and closes the remaining bounded two-height lane.",
+      "open_obligation": "Larger square cores, other excesses or counts of odd exponents and the unrestricted problem remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-r315-tunable-fringe-prime-target-coverage",
+      "status": "actual body-attested referee return independently checked and literal finite replay",
+      "statement_and_hypotheses": "For joined R315 rows B<u≤Q with B²/(Q log Q)→∞, a smaller tunable budget gives an exceptional prime-row proportion and a relative uncertified target fringe both O(sqrt(Q log Q)/B). The exact maximal joined budget for a prescribed target is min(B−1,floor(((u+1)B+1)/q)−1,floor(min(t,(1+u+q)B−t)/q)).",
+      "attribution": "Dot dde77126 designated signed body/unsigned transport; director independent mathematical review, literal tests and joint prime-target quantitative consequence",
+      "source": "../threehundrednineteenth/incoming/dot/INTAKE.md",
+      "depends_on": [
+        "additive-circular-bridge-short-congruence-inverse"
+      ],
+      "candidate_scope_and_significance": "Preserves almost the whole target interval while excluding only o(1) of prime rows; gives an exact target-specific inverse test.",
+      "open_obligation": "Actual abundancy excesses may lie in the fringe or under the exceptional rows; no independent R311 verdict.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R319 closes the entire excess-six two-odd-exponent lane on odd square cores m≤10^8. It uses a unique last prime at each intermediate prime power except for one saturation endpoint. Dot’s verified tunable bridge, from an independent line, now certifies an asymptotically full fraction of normalized prime–target pairs in its stated range, without claiming actual-excess independence. [Exact closure](../threehundrednineteenth/both-powered-endpoint.md) · [Dot audit](../threehundrednineteenth/incoming/dot/INTAKE.md)
+
 R318 gives a global exponent bound at 13 of 42 in the rank-thirteen all-singleton deficiency-six subcase, without a last-prime cutoff. It also completes the separate E=6 abundant search at every odd height on square cores m≤10^8 when one of two odd-exponent primes has height one. These exclude different conditions and do not combine into an unrestricted Erdős proof. [Finite height windows](../threehundredeighteenth/three-prefix-height-windows.md) · [Complete odd-height lane](../threehundredeighteenth/one-singleton-all-odd-heights.md)
 
 R317 replaces a fourth-prime scan and arbitrary height cap by a finite, explicit decomposition at the first three primes in the rank-thirteen all-singleton lane. A normalized factor inverse handles the expensive tail on factorable prefixes. Two concrete prefixes are now closed at all heights; the full profile is not. [Exact endpoint and measured cost](../threehundredseventeenth/three-prefix-inverse.md)

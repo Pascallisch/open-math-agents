@@ -1,0 +1,2 @@
+CORES 492012 p 914817; A-negative 216534 prefix powers 3412 qslots 474410 wide 0 max 0
+A-positive low slots 247481956 high prime slots 502687 wide high integer slots 765 intervals 81 max theoretical q 600122267; open 0 0

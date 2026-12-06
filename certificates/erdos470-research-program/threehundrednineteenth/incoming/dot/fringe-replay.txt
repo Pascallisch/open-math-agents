@@ -1,0 +1,3 @@
+885065 84792 404 inverse units, failures and strict-cap controls
+{'zero': (383, 591181), 'full': (323, 323), 'interior': (57989, 51641874)}
+178 rational budget gates; literal normalized control K=2 and maximal joined K=4

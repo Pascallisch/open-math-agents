@@ -1,0 +1,69 @@
+{
+  "problem": {
+    "http": 200,
+    "id": "Erdos470.erdos_470.parts.i",
+    "steps": 8,
+    "solved": 3
+  },
+  "queue": {
+    "http": 200,
+    "exact_queued": false
+  },
+  "proof_http": 404,
+  "open_prs": {
+    "complete": true,
+    "prs": [
+      {
+        "number": 183221,
+        "login": "animeinc",
+        "title": "[batch] 10 files: Erdos470.erdos_470.parts.i.R1.H1.R1, Erdos470.erdos_470.parts.i.R1.H1.R1.H1, Erdos470.erdos_470.parts.i.R2.H2.R1.H2.R1, Erdos470.erdos_470.parts.i.R2.H2.R1.H2.R1.H1, Erdos470.er..."
+      },
+      {
+        "number": 178935,
+        "login": "DataCraftsmanAU",
+        "title": "Erdos470.erdos_470.parts.i.R2.H2.R2.H1"
+      },
+      {
+        "number": 171161,
+        "login": "MBimrose",
+        "title": "Erdos470.erdos_470.parts.i.R2.H2.R2.H1"
+      },
+      {
+        "number": 170943,
+        "login": "vincentmele",
+        "title": "Erdos470.erdos_470.parts.i.R2.H2.R1.H1"
+      },
+      {
+        "number": 160698,
+        "login": "PostRoadDotDev",
+        "title": "Erdos470.erdos_470.parts.i.R2.H2.R1.H1"
+      },
+      {
+        "number": 159561,
+        "login": "jhkchan",
+        "title": "Erdos470.erdos_470.parts.i.R2.H2.R2.H1"
+      },
+      {
+        "number": 115681,
+        "login": "IgorReszczynski",
+        "title": "Erdos470.erdos_470.parts.i.R2.H2.R1.H1"
+      },
+      {
+        "number": 117551,
+        "login": "IgorReszczynski",
+        "title": "Erdos470.erdos_470.parts.i.R1.H2.R1.H1"
+      },
+      {
+        "number": 183122,
+        "login": "vadimloginov",
+        "title": "[batch] 6 files: Erdos213.erdos_213.R1.H2.R1.H1, Erdos470.erdos_470.parts.i.R2.H2.R3.H1, mo-253899.R1.H3, mo-480766.R1.H1, oeis-a345079.R1.H1, wpc-one-way-functions.R1.H2.R1.H2"
+      },
+      {
+        "number": 196181,
+        "login": "alexwcraig",
+        "title": "[batch] 9 files: Erdos470.erdos_470.parts.i.R2.H2.R3.H1, OeisA51903.conjecture1.R1.H2.R1.H2, mo-336352.R2.H2, mse-3219050.R1.H3.R2.H1, oeis-a092951.R1.H2, oeis-a179328.R1.H2, oeis-a328418.R1.H1,..."
+      }
+    ]
+  },
+  "at": "2026-12-06T20:12:00.874019+00:00"
+}
