@@ -1,0 +1,6 @@
+actual shift control 3 11 1 -1 M 33
+actual shift control 9 29 1 -1 M 261
+actual shift control 29 3 2 3 M 261
+all partial deletion positions checked in 24404 formal arithmetic controls
+dominant residues verified modulo 5 and 9, including the height-two obstruction
+complete team wheel modulo 140: [37, 57, 117]

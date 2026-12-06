@@ -1,0 +1,4 @@
+b=68, a=1332572050886, b is proper-C sum=True, a is all-C sum=False
+b=69, a=713267464143, b is proper-C sum=True, a is all-C sum=False
+b=70, a=93962877400, b is proper-C sum=False, a is all-C sum=True
+Exact eligible omission confirmed. Not the D=210 lane or an actual-excess equality.

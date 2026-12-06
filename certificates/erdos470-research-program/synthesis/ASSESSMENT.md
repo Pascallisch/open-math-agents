@@ -282,3 +282,7 @@ Duet's verified clean/dead digit rules distinguish an empty radix class from a l
 ### Some large jumps are ruled out before a divisor-sum argument
 
 At the sharp tail budget the distinct-prime offsets cannot satisfy both abundance and the small-prime residue exclusions. In the 906465 moving lane the 105-prime jump beyond the proper-divisor sum is impossible even at saturated exponents. This supersedes the need to bridge its ten putative offsets. The general minimum-deficiency large jump has one possible triple, with exact omission identities at seven divisor classes and a residual core of index just below 3/2. The remaining obstruction is not the next rank slice. It is either a larger moving anchor, the lower-deficiency regime D<2m, or a rigidity question for 2σ(M)=3(M−1) in the stated exceptional family.
+
+### An exact block identity replaces one more rank slice
+
+On the residual core equation 2σ(M)=3(M−1), each full prime block has an integral balance coefficient that also gives the deficit after every partial deletion within that block. It shows which blocks could dominate and isolates the two dyadic cases. This gives a reusable proof and search constraint. Separately, 35 verified identities eliminate additional whole classes of cores by small prime divisors, so any surviving minimum-deficiency triple requires at least 63 distinct primes, or 93 if it contains either lower-singleton exponent profile. The arithmetic or additive mechanism needed at arbitrary unprotected primes is still missing.

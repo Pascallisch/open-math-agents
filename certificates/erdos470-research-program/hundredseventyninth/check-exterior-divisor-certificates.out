@@ -1,0 +1,8 @@
+35 integer-convolution certificates verified
+profile (1, 2, 2) excluded M prime divisors [23, 29, 31, 37, 41, 43, 47, 53, 59, 61]
+profile (2, 1, 2) excluded M prime divisors [23, 29, 31, 37, 41, 43, 47, 53, 59, 61]
+profile (2, 2, 1) excluded M prime divisors [23, 29, 31, 37, 41, 43]
+(1, 2, 2) {'cofactor_rank': 89, 'full_rank': 93, 'power_of_ten': 1298}
+(2, 1, 2) {'cofactor_rank': 89, 'full_rank': 93, 'power_of_ten': 1298}
+(2, 2, 1) {'cofactor_rank': 59, 'full_rank': 63, 'power_of_ten': 794}
+any {'cofactor_rank': 59, 'full_rank': 63, 'power_of_ten': 794}
