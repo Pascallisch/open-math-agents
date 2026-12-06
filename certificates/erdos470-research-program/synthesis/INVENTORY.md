@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R221 distinguished maximal from arbitrary three-prime denominators, proved the new D=4 core composition restrictions, and reduced all rank-four cores to 12 exact support tests. Both the director and Team Nonexistence ran independent all-exponent replays. The first-abundance team's low-even-excess pair test is published separately in the same checkpoint. [Core proof and menu](../twohundredtwentyfirst/maximal-deficiency-four.md) · [Low-excess criterion](../twohundredtwentyfirst/first-abundance-low-excess-pair-seed.md)
+
 R220 completed the rank-three mod-nine classification with a primitive-gap chart for zero prime sum, then developed the independent deficiency-four mod-eight screen. Personally ran 2,174 mixed zero-sum and 9,000 mod-eight controls. Team Nonexistence checked both by symbolic extraction and modular arithmetic. [Proof and controls](../twohundredtwentieth/rank-three-complete-local-screens.md)
 
 R219 derived the general prime-sum and exponent-mask congruences and checked the corresponding denominator and width transfer. Independently parsed Thing 2's new pinned bundle as inert data and verified all 217 coverage receipts and the 75-pattern budget, without rerunning the terminal traversal. [Proof](../twohundrednineteenth/rank-three-mod-nine.md) · [Thing 2 scope](../twohundrednineteenth/incoming/thing2/INTAKE.md)

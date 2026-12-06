@@ -6172,6 +6172,45 @@
       "open_obligation": "Does not rule out wider prime spreads or every mixed mask. R1 and exact 470(i) remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "maximal-deficiency-four-core-rank-five",
+      "status": "internally independently audited proof and two exact all-exponent replays",
+      "statement_and_hypotheses": "If the largest violating denominator has exactly three exterior primes in the pinned D=4 terminal, its core is divisible by 225, excludes 7, and has at least five distinct primes. If 13 divides the core, the exact block 26325 needs at least two further even-exponent primes, both ≥389.",
+      "attribution": "Director prefix, saturation and all-exponent recursion; Team Nonexistence independently checked the reductions and replayed the same 12 supports with an exact last-prime solve",
+      "source": "../twohundredtwentyfirst/maximal-deficiency-four.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "The minimal failing h in this scope has at least eight primes, at arbitrary width.",
+      "open_obligation": "No conclusion for an arbitrary violating denominator whose largest counterpart changes rank.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "maximal-deficiency-four-exact-mask-menu",
+      "status": "internally independently audited local deduction",
+      "statement_and_hypotheses": "For that maximal D=4 terminal, exact quadratic recovery allows only masks (1,3,3),(1,3,4),(1,3,6), with explicit mod-3 and mod-5 base residues and the mod-8 shape condition.",
+      "attribution": "Director synthesis using earlier sharp exponent bounds; Team Nonexistence independently checked the mod-3 and mod-5 menu",
+      "source": "../twohundredtwentyfirst/maximal-deficiency-four.md",
+      "depends_on": [
+        "maximal-deficiency-four-core-rank-five",
+        "rank-three-complete-mod-nine-and-deficiency-four-mod-eight"
+      ],
+      "candidate_scope_and_significance": "All other masks force the larger width obstruction before full exact recovery.",
+      "open_obligation": "Surviving masks and wider configurations not eliminated.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-abundance-small-even-pair-seed",
+      "status": "independently checked elementary target criterion",
+      "statement_and_hypotheses": "For odd first abundance with positive even excess E below the sum of four smallest proper divisors, semiperfection is equivalent to a pair of distinct divisors summing to E, and the pair produces an overlap in every prime-layer split.",
+      "attribution": "First-abundance specialist; director checked the parity proof, all E<16 cases and the E=6 control",
+      "source": "../twohundredtwentyfirst/first-abundance-low-excess-pair-seed.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "An exact no-clustering test at small excess. At p>E only the p-free layer can contribute.",
+      "open_obligation": "No unconditional proof that every odd first-abundance crossing supplies the required pair.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
