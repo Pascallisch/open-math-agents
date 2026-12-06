@@ -1,0 +1,4 @@
+4 symbolic identities
+124 exact interior exponent tests
+3037 rational controls solving the first two integer equations; 6076 third-divisibility rejections
+1225 mod-eight variant controls

@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R311 personally derived the coupled remainder expansions and parity-free final divisibility. Team Nonexistence corrected an initial normalization and independently verified the repair. The formal replay checks four exact identities, 124 exponent margins, 3,037 rational source controls, 6,076 third-divisibility rejections and 1,225 mod-eight checks. [Proof and replay](../threehundredeleventh/RESUME.md)
+
 R310 derived the two integral remainders, the first-base floor and the short offset count, independently audited by Team Nonexistence. The director's replay checks three symbolic identities and 21,489 exact synthetic integer controls with a separate mod-eight check. [Review and replay](../threehundredtenth/RESUME.md)
 
 R309 verified the signed quotient, both sign regimes, repeated-block size bound, and high-spread floor and ceiling. Team Nonexistence independently checked the algebra and scope; replay checks 15,310 signed formal cases. [Review and replay](../threehundredninth/RESUME.md)

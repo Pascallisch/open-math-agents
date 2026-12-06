@@ -8275,6 +8275,21 @@
       "open_obligation": "Neither a factoring-time bound nor an exclusion of all actual cores, lower spread, general ranks or positive excess.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "signed-deficit-six-extreme-spread-three-roundings",
+      "status": "internally independently audited general-in-core asymptotic exclusion and exact arithmetic controls",
+      "statement_and_hypotheses": "For odd exact deficit-six H=M p² q⁴ r², distinct fresh p<q<r and log M/log p≤1+o(1), r≤p^(35/8+o(1)). In a fixed gap above this exponent two normalized residual expansions give dk²=jℓ and ℓ²+(dk−3d²)ℓ+d⁴=0. A third divisibility forces ℓk=2d³, making the quadratic impossible. No parity condition.",
+      "attribution": "Director expansions and parity-free elimination; Team Nonexistence caught the preliminary normalization error, derived a mod-eight special case and independently audited the parity-free repair; exact symbolic and rational controls",
+      "source": "../threehundredeleventh/two-integer-corner.md",
+      "depends_on": [
+        "signed-first-prime-short-offset-inverse",
+        "signed-even-last-block-short-eliminant"
+      ],
+      "candidate_scope_and_significance": "Eliminates every fixed spread gap above 35/8 in the three-even-block exact-deficit-six lane, across arbitrary ranks or exponents of the core.",
+      "open_obligation": "Does not exclude lower-spread, other marked-block counts or the unrestricted positive-excess question.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
