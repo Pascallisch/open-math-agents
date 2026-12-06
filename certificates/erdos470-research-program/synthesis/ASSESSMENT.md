@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R291 completes the dyadic decision for every prescribed mod-eight cell with exactly two odd heights at excess two. Any root in a passing cell lifts through all powers of two with the even-height inputs frozen; using additional 2-adic precision in a passing cell alone will not resolve the global problem. [Exact classification](../twohundredninetyfirst/two-odd-all-mod-eight.md)
+
 R289–R290 address the exact excess-two profiles left singular by first-order lifting. A reciprocal transform decides the two-odd valuation-one branch at 2 and yields one-odd restrictions. Two active coordinates in the sole-positive branch then have an exact translated even-valuation image, which rules out a whole arbitrary-rank height profile. [Singular branches](../twohundredeightyninth/singular-dyadic-excess-two.md) · [Critical-value exclusion](../twohundredninetieth/dyadic-critical-value.md)
 
 R288 proves exact local lifting of the full normalized equation inside fixed valuation profiles when one input coordinate dominates the sum-side increment. Depth can come from other blocks, not simply the coefficient. The conditional regime includes every dyadic excess-two profile with three or more odd exponents. Singular profiles and global arithmetic are still open. [Proof and controls](../twohundredeightyeighth/profile-preserving-lift.md)

@@ -7911,6 +7911,23 @@
       "open_obligation": "Flexible profiles require deeper critical values or independent arithmetic constraints.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exact-excess-two-all-two-odd-mod8-cells",
+      "status": "internally independently audited complete local classification and literal controls",
+      "statement_and_hypotheses": "At E=2 with exactly two odd heights, all fixed height vectors and mod-8 prime-base cells have an explicit necessary and sufficient 2-adic test, valid with the even inputs frozen. Double positives use a split critical image; mixed signs a first-order lift modulo 16; double negatives are impossible.",
+      "attribution": "Director split critical-cell proof plus mixed sign synthesis; Team Nonexistence independently checked every sign and depth; literal finite-ring replay",
+      "source": "../twohundredninetyfirst/two-odd-all-mod-eight.md",
+      "depends_on": [
+        "singular-dyadic-excess-two-reciprocal-profile",
+        "valuation-profile-dominant-coordinate-lifting"
+      ],
+      "candidate_scope_and_significance": "Closes the local lifting question for the two-odd profile and isolates where actual global arithmetic must supply a contradiction.",
+      "open_obligation": "No implication that eligible cells contain global prime solutions, no restriction on the many-odd or remaining sole-odd cases.",
+      "combine_with": [
+        "sole-positive-dyadic-critical-value-exclusion"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
