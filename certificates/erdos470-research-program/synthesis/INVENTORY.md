@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R256 independently checked the polynomial recurrence with bounded denominators at fixed index, the asymptotic classification of exact zeros, and the first-boundary 5-adic exclusion. This yields a structural classification, not a new arbitrary rank cutoff. [Proof and checks](../twohundredfiftysixth/reciprocal-zero-boundary.md)
+
 R255 audited both exact denominator resultants and the parity-protected nonzero remainder. It also records and fully reproduces signed Duet checkpoint 37 through 8,000,000 by an independent smaller-prime-window traversal, rather than the original factor-pair traversal. [Proof](../twohundredfiftyfifth/reverse-pair-resultant.md) · [Intake and replay](../twohundredfiftyfifth/incoming/duet/INTAKE.md)
 
 R254 checked mixed exact residuals and the singleton-square conic in both orientations, with an independent audit and literal examples. Dot's actual return independently verifies the R251 repeated window and adds a rank-independent valuation transfer, with the intake reproducing the bounded counters and checking the exact proof. [Conic](../twohundredfiftyfourth/mixed-two-tail-conic.md) · [Referee intake](../twohundredfiftyfourth/incoming/dot/INTAKE.md)

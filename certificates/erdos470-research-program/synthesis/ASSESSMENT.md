@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+The reverse mixed exact pair has an alternating polynomial recurrence. Outside every fixed near-comparability exponent window, solutions must lie on finitely many explicit zero-boundary families. At deficiency ten and excess six an exact local obstruction excludes the first boundary and gives the 9/7 cutoff. Later boundaries remain open. [Scope and proof](../twohundredfiftysixth/reciprocal-zero-boundary.md)
+
 Two exact divisor descents force a subquadratic range for the surviving smaller-square mixed orientation. For deficiency and excess 2 mod 4 it is at most of order p^(7/5). Separately Duet’s eight-million-core two-singleton window was fully replayed by an independent traversal, with no weird candidate. [Descents](../twohundredfiftyfifth/reverse-pair-resultant.md) · [Duet](../twohundredfiftyfifth/incoming/duet/INTAKE.md)
 
 A mixed two-power completion at large bases has one singleton and one square, with an exact quadratic equation and a recoverable cofactor. In coprime excess six, the smaller-singleton orientation is impossible for small even deficiency prime to three. Dot independently corroborated the single-power theorem and proved a general transfer of valuations at odd primes of the excess. [Mixed tails](../twohundredfiftyfourth/mixed-two-tail-conic.md) · [Dot](../twohundredfiftyfourth/incoming/dot/INTAKE.md)
