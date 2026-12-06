@@ -6870,6 +6870,34 @@
       "open_obligation": "No candidate satisfying any of these exact excess equations has been found.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "coprime-first-crossings-in-fixed-progression",
+      "status": "internally independently audited unconditional theorem",
+      "statement_and_hypotheses": "Every fixed reduced prime progression supports strictly primitive odd squarefree abundant N with gcd(N,σ(N))=1, arbitrarily large least base and fixed polynomial support spread.",
+      "attribution": "Director double-progression weighted BV argument; Team Nonexistence independent check",
+      "source": "../twohundredfortyfifth/progression-coprime-controls.md",
+      "depends_on": [
+        "core-free-primitive-coprime-at-polynomial-spread"
+      ],
+      "candidate_scope_and_significance": "Even the fixed residue constraint p≡1 mod 3 does not yield suppliers or deficiency by itself.",
+      "open_obligation": "Crossings do not come with controlled exact excess or any prescribed rank.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "coprime-finite-modulus-near-abundance-controls",
+      "status": "internally independently audited local obstruction",
+      "statement_and_hypotheses": "For each fixed m and target E0≡2 mod4, there are rough coprime odd squarefree numbers of index tending to two with E≡E0 mod 2m, on either side of two. The abundant controls are not primitive.",
+      "attribution": "Director CRT, deficient obstruction, and padding extension; Team Nonexistence independently checked each scope",
+      "source": "../twohundredfortyfifth/progression-coprime-controls.md",
+      "depends_on": [
+        "coprime-first-crossings-in-fixed-progression"
+      ],
+      "candidate_scope_and_significance": "Locates a real positivity and primitive crossing obligation not addressed by the terminal congruence on near-abundant prefixes.",
+      "open_obligation": "Does not establish local solubility plus strict primitive abundance simultaneously, or any exact prescribed E.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R245 uses a second fixed progression density for the weighted neighbor count and independently audited CRT controls on each side of abundance. The same prescribed local excess congruences are consistent with near-abundance and no suppliers, but the abundant controls are not primitive. [Proof and audit](../twohundredfortyfifth/progression-coprime-controls.md)
+
 R244 archives Duet’s signed checkpoint 36 and independently confirms all 160 antichain sizes and shown entries by 1,134,067 partitions and a separate least-factor sigma census. The director combined this with Team Nonexistence’s three-adic argument for the squarefree coprime class and cross-checked the six-coin test against the full regenerated tables through 160. Both leads’ exact follow-ons are archived with credited scope and unresolved obligations. [Recognition and sources](../twohundredfortyfourth/coprime-small-excess.md)
 
 R243 used BV and BT on weighted smaller-neighbor counts and a random independent-set bound to remove the fixed core from the R238 supplier-free controls. Team Nonexistence audited independently. The director verified a separate exact 5,048-digit excess representation on a 1,299-prime control. Dot independently returned the R236 audit and his corrected R221 terminal traversal, matched to the pinned sources and director replay. [Construction](../twohundredfortythird/supplier-free-without-core.md) · [Referee returns](../twohundredfortythird/incoming/dot/INTAKE.md)
