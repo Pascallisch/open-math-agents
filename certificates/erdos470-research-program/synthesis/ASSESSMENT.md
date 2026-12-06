@@ -357,3 +357,5 @@ The sole-output-3 class now requires ≥9 distinct input primes above 5000 (≥1
 
 
 Sole-output-3 excess six is closed at arbitrary rank and height. The quartic positivity and forced input prime 31 make forbidden prime 41 unavoidable when 5 is absent. This removes the previous low-excess exception to the large prime and size constraints in this output family. The five-free part now requires at least fourteen exterior factors and nineteen total. [Argument](../twohundredfirst/excess-six-closed-by-41.md)
+
+First-failure size refinement after closing E6: sole output 3 requires N>1.28e98. Without 5 it requires N>7.65e259. These are only for this output support.

@@ -37,7 +37,7 @@ The three relevant congruences are
  31\mid U\Longrightarrow j\equiv i+3\pmod5,\qquad
  17\mid U\Longrightarrow j\equiv1+2i\pmod4 .
 \]
-The first follows from the discrete log at 11 above; the second projects \(4W^4\equiv1\bmod31\) to its order-five component (raise to the sixth power, then \(3^6\equiv2^3\bmod31\), and 2 has order 5). The third is \(\beta\equiv2\alpha\bmod16\). The first two force \(i\equiv2\bmod5\); the third makes \(j\) odd. But \(2^{10}=3^4=-1\bmod41\), so \(2^{4i+2}3^{4j}=1\bmod41\). This puts \(41\) in the squarefree \(U\), and \(42=\sigma(41)\) then puts \(7\) in \(\sigma(N)\), a contradiction. There is no exterior-rank cutoff and no bound on \(W\) in the argument.
+The first follows from the discrete log at 11 above; the second projects \(4W^4\equiv1\bmod31\) to its order-five component (raise to the sixth power, then \(3^6\equiv2^4\bmod31\), and 2 has order 5). The third is \(\beta\equiv2\alpha\bmod16\). The first two force \(i\equiv2\bmod5\); the third makes \(j\) odd. But \(2^{10}=3^4=-1\bmod41\), so \(2^{4i+2}3^{4j}=1\bmod41\). This puts \(41\) in the squarefree \(U\), and \(42=\sigma(41)\) then puts \(7\) in \(\sigma(N)\), a contradiction. There is no exterior-rank cutoff and no bound on \(W\) in the argument.
 
 ## Signed shifts six and thirty
 
@@ -55,5 +55,11 @@ At the first failed fold from the prior proof, let \(q\) be the failed prime aft
  >\frac{\delta(K)q}{2K}>\frac{3493}{500}.
 \]
 Each term is at most one, so at least seven suffix primes are needed, in addition to the seven exterior bases already in \(K\). **Every five-free odd weird candidate with sole odd output \(3\) would therefore have at least 14 distinct prime factors exceeding 5,000 and at least 19 distinct prime factors in total.** If there are exactly seven suffix primes, their largest is less than \(500q/493\), and the residue restrictions imply \(\delta(K)=42\). This gives a prescribed density/deficit problem, not a proof about all later gaps.
+
+## Uniform size strengthening
+
+The exact starter profiles have \(\Delta=2\) whenever \(5\mid N\) (5 is already in \(H\)). In this case \(q>499K/1000\). There are at least two suffix primes because even the smallest possible \(\delta(K)=6\) gives \(\sum q/p>1497/1000\). If the prefix has \(\delta(K)\ge42\), the same argument gives at least eleven suffix primes. The excess-six exclusion does **not** exclude a deficient prefix with deficiency six when 5 is present.
+
+Let \(K_0=55335\cdot6143\cdot6911\cdot8191\cdot8747\cdot13121\cdot15551\cdot23327\), the previous rigorous floor on the failure predecessor. With \(5\mid N\), \(N>K_0(499K_0/1000)^2>1.28\cdot10^{98}\). With \(5\nmid N\), the seven suffix primes give \(N>K_0(499K_0/1500)^7>7.65\cdot10^{259}\). These are exact integer-rational comparisons. **Any odd weird number in the sole-output-3 family exceeds \(1.28\cdot10^{98}\).**
 
 Credit: Literature supplied the initial exact forcing argument and independently checked the new upper products; Existence found and independently checked the exponent couplings and confirmed that the finite height rejections were explained by the same global 41 obstruction; Nonexistence audited quartic shape, cyclic congruences and the signed-six boundary. The director derived the compact all-height 41 contradiction, the signed-thirty check and the later-suffix implication. The first-abundance specialist supplied the preceding branch reduction and independent neighboring-shape checks. Dot external review of this increment remains separate. Erdős 470(i) in full remains open.

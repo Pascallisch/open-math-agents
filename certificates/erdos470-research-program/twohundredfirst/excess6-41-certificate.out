@@ -7,3 +7,4 @@ no 5 mod 8 and 31 free index strictly below 197/100
 forcing 31 imposes i=2 mod 5, while 17 makes j odd; hence 41 divides U
 deficiency-thirty boundary [51]
 signed small-shift checks: no five-free deficient-six, deficiency thirty only 51 for 3|K, no abundant thirty
+late-failure counts and strict size comparisons verified

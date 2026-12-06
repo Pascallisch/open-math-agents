@@ -5536,6 +5536,22 @@
       "open_obligation": "Unknown at arbitrary rank and for 5-containing starters.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-three-uniform-late-failure-size",
+      "status": "internally checked consequence of previous exact all-height closure and fold exhaustion",
+      "statement_and_hypotheses": "Every sole-output-three odd weird N exceeds 1.28e98. If 5 is absent it exceeds 7.65e259. If 5 is present with first-failure deficiency ≥42, it requires at least 11 suffix primes; the deficiency-six predecessor is not excluded in that branch.",
+      "attribution": "Director exact suffix/size comparison; Team Nonexistence independently caught and corrected the factor-of-two threshold",
+      "source": "../twohundredfirst/excess-six-closed-by-41.md",
+      "depends_on": [
+        "sole-three-excess-six-closed",
+        "sole-three-five-free-dense-suffix",
+        "sole-three-nine-primes-threshold"
+      ],
+      "candidate_scope_and_significance": "The E6 abundant escape no longer limits the size bound; conditional first-gap structure persists.",
+      "open_obligation": "Unbounded rank, deficiency six at 5-containing failed prefixes, and other output supports are open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

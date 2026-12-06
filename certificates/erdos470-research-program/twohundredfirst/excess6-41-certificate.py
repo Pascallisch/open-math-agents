@@ -56,3 +56,10 @@ print('deficiency-thirty boundary',small)
 assert Q(42*499,3000)==Q(3493,500)
 assert Q(3493,500)>6 and Q(3493,500)-6==Q(493,500)
 print('signed small-shift checks: no five-free deficient-six, deficiency thirty only 51 for 3|K, no abundant thirty')
+
+assert pow(3,6,31)==pow(2,4,31)
+K0=55335*prod((6143,6911,8191,8747,13121,15551,23327))
+assert K0*(Q(499,1000)*K0)**2>128*10**96
+assert K0*(Q(499,1500)*K0)**7>765*10**257
+assert Q(6*499,2000)==Q(1497,1000)
+print('late-failure counts and strict size comparisons verified')
