@@ -6398,6 +6398,20 @@
       "open_obligation": "An arbitrary first crossing need not furnish the certified seed or enough actual excess; large adjacent ratios and low fringe remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-core-restricted-count-obstruction",
+      "status": "internally audited unrestricted sparse construction against a sufficient kit",
+      "statement_and_hypotheses": "At any fixed centered odd deficient core, there are strictly primitive abundant odd completions with every exterior gap at least 2B+2, B the core center span. For any anchor and selected bare-prime subset the DdSH sufficient count budget forces negative startup width. All exterior adjacent ratios can be below two.",
+      "attribution": "Director greedy sparse first-crossing and width obstruction; Team Nonexistence independently checked divergence and normalized width obstruction",
+      "source": "../twohundredthirty/fixed-core-seed-obstruction.md",
+      "depends_on": [
+        "restricted-residue-rank-free-start-and-fold"
+      ],
+      "candidate_scope_and_significance": "Sharp limitation: abundant reciprocal mass cannot alone force the sufficient count criterion at a fixed core.",
+      "open_obligation": "Actual weighted residue coverage, alternative cores and semiperfection are not refuted.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
