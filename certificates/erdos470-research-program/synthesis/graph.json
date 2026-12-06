@@ -6771,6 +6771,51 @@
       "open_obligation": "Does not remove the spread/small-prime hypotheses of the exponent bound or decide the surviving excess values.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "heavy-prefix-index-descent",
+      "status": "internally independently audited proper-prefix theorem and exact finite control",
+      "statement_and_hypotheses": "For large excess E of an odd weird number, if the full prefix A(T) on bases below T≤2U_E satisfies A(T)≥8E log²T, then the bases between C log T loglog T and T contribute O(1/loglog T) to its log abundancy index.",
+      "attribution": "Director retargeted local shell plus optional rows; first-abundance specialist independent size and endpoint audit; exact no-last-prime representation control",
+      "source": "../twohundredfortysecond/heavy-prefix-descent.md",
+      "depends_on": [
+        "excess-forbidden-middle-prime-band",
+        "optional-prime-power-fold"
+      ],
+      "candidate_scope_and_significance": "Moves any large-prefix-supplied abundance down to a much smaller range of bases, ignoring all primes above T.",
+      "open_obligation": "A prefix below the size threshold need not descend and this result does not close small excess.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "heavy-anchor-least-prime-and-limiting-support",
+      "status": "internally independently audited conditional consequences",
+      "statement_and_hypotheses": "A sufficiently large power of the least prime extends E≤qmax^(3/2+o(1)) beyond bounded spread when both E and p grow. With a fixed huge anchor and qmax≤E^(1/3+o(1)), every subsequential convergent finite-prime profile along a diagonal limit has infinite limiting support and generalized index two.",
+      "attribution": "Director iterated prefix losses and compactness transfer; first-abundance audited anchor stop, absence of escaping mass and largest-saturation argument",
+      "source": "../twohundredfortysecond/heavy-prefix-descent.md",
+      "depends_on": [
+        "heavy-prefix-index-descent",
+        "three-halves-greatest-prime-excess-bound"
+      ],
+      "candidate_scope_and_significance": "Extends structural control to arbitrary spread for a specified exponent regime, and forces infinite persistent support in a fixed-anchor regime.",
+      "open_obligation": "An infinite generalized product equal to two is not a contradiction; huge anchor hypothesis is not universal.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "small-or-smooth-near-abundant-compression",
+      "status": "internally independently audited conditional consequence",
+      "statement_and_hypotheses": "For strictly primitive abundant odd weird N along E→∞ with qmax≤E^(1/3+o(1)), for any growing cutoff K(E)≤L_E there is a proper deficient divisor of index tending to two that is either <8E(log L_E)^2 or supported on primes below K(E).",
+      "attribution": "Director first-light stopping rule with Dickson and explicit deletion check; first-abundance specialist independently checked the scope",
+      "source": "../twohundredfortysecond/heavy-prefix-descent.md",
+      "depends_on": [
+        "heavy-prefix-index-descent",
+        "excess-forbidden-middle-prime-band"
+      ],
+      "candidate_scope_and_significance": "Targets the unresolved nearly abundant small-prime case by extracting a smaller or smoother almost-abundant divisor.",
+      "open_obligation": "No universal size bound on the smooth alternative or exclusion of all possible nearly abundant divisors.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
