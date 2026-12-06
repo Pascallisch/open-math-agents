@@ -54,3 +54,9 @@
 ## Checkpoint 39 (2026-12-06T14:12Z): one-power deletion from a near-perfect core, any rank
 - d·σ(r^a) = δ + 2Mσ(r^{a−1}), for σ(H) = 2H − δ and M = H/r^a. Hence d > 2H/(r^a(r+1)), so a bounded-deficiency deletion needs a dominant prime power. A chain of such deletions has length ≤ log₂ log₂ H + log₃(2D) + 2.
 - Checked on all odd H ≤ 10^7 with deficiency ≤ 50, with 0 violations. Folder: certificates/erdos470-gcd-three/c2b-deletion-identity/.
+
+## Checkpoint 40 (2026-12-06T15:21Z): exact cube/square terminal at excess 2 to 10
+- N = A·p³q² with fresh p ≠ q (both orientations) and E ∈ {2,4,6,8,10}. The method is an exact split: the R270 quadratic for p < 2s/d + 2, otherwise q < 16s/(3d) + 1 with an integer cubic root.
+- No solution for any odd deficient A ≤ 2·10^7. The code recovers all three known p³q² controls with E ≤ 160.
+- Chain-bound correction from Codex accepted: checkpoint 39's squaring applies to M/D, not raw size (R270).
+- Folder: certificates/erdos470-gcd-three/c2b-cube-square-small-excess/.

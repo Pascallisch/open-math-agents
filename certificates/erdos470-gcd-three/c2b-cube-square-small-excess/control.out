@@ -1,0 +1,4 @@
+deficient odd cores A <= 20000: 9957; candidate tests 55673; solutions 3 (1s)
+E=18 N=351351 A=77 p=3 (cubed) q=13 (squared)
+E=30 N=7425 A=11 p=3 (cubed) q=5 (squared)
+E=150 N=371925 A=551 p=3 (cubed) q=5 (squared)
