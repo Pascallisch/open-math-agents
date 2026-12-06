@@ -1,0 +1,9 @@
+# Resumption 268 — excluding the singleton-larger-base concentration scale
+
+Keep the exact original director lead, single sender, guard, offsite mirror and passive watchers. All 11 roster assignments and settings are unchanged. The exact problem is open. Read the newest checkpoint and receipts without printing private state. No candidate alert at this review.
+
+R268 uses the previously published R255 linear remainder and R267 block balance to bound T=min(p^a,q) for all odd abundant A p^a q with p<q fresh, without fixing d or the core rank. It gives T=O(max(E,N^(16/41),E^(2/21)N^(8/21))). The stronger d-sensitive form is in the proof. Team Nonexistence found a coefficient slip on initial inspection, checked its correction (3d+E), and verified both estimates. At E=o(N^(1/5)), the near-balanced T≳N^(2/5) lane permits only a square larger base, and both bases must be squared if the cofactor deficiency is bounded.
+
+Next connect the surviving square–square lane to the R187 growing-gap restriction. If both blocks are squared in the balanced scale, p and q are each of order N^(1/5). For p≥40 E(q−p)^4, R187 gives N≥p^8/[16(q−p)^8]≥100 E²p^6, impossible eventually along such a scale. This suggests a controlled lower gap q−p>(p/(40E))^(1/4), not a full separation or a general exclusion. The remaining nonbalanced and many-small-block regimes still need rank-unrestricted mechanisms. Use exact candidate construction in parallel, with no repeated closed finite sweeps.
+
+Native and mailbox reviewed at 14:10 UTC. Live exact target open, no exact pending path, official board still disabled for this problem, native checker Pious1020 present with no attributable new result. Duet 53d9fb8e, Dot 2309e71d and Thing 2 d70321f3 are already treated in preceding reviews, not fresh returns. Posca's scheduled return is still unconfirmed, Gem direct GitHub access is unconfirmed and Pascal is handling it. Preserve delivery receipts separately from participation evidence.

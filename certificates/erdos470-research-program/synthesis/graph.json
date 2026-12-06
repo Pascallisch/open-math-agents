@@ -7386,6 +7386,20 @@
       "open_obligation": "No exclusion of the surviving forms, one large block, or widely distributed smaller blocks.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "singleton-larger-base-balanced-remainder",
+      "status": "internally independently audited arbitrary-rank bound and exact controls",
+      "statement_and_hypotheses": "For odd abundant N=A p^a q with p<q fresh and T=min(p^a,q), T=O(max(E,N^(16/41),E^(2/21)N^(8/21))) without bounding core deficiency. At E=o(N^(1/5)) this excludes singleton larger bases at the T≳N^(2/5) scale.",
+      "attribution": "Director combined prior R255 exact resultant with R267 balance; Team Nonexistence corrected and verified the expanded coefficient, uniform proof and deficiency-sensitive estimate",
+      "source": "../twohundredsixtyeighth/singleton-pair-concentration.md",
+      "depends_on": [
+        "height-sensitive-largest-pair"
+      ],
+      "candidate_scope_and_significance": "Eliminates the mixed height orientation at the extremal concentration scale, and identifies the exact squared-block frontier.",
+      "open_obligation": "The square–square lane and all other abundance distributions remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

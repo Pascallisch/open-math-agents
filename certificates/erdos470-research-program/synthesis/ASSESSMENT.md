@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R268 uses size balance with the already proved R255 resultant to exclude the larger singleton at the maximal two-block concentration scale, uniformly in rank and core deficiency. [Proof and audit](../twohundredsixtyeighth/singleton-pair-concentration.md)
+
 R267 sharpens the small-excess second largest complete-block bound to O(N^(2/5)), with no rank bound. At the new balanced scale and bounded body deficiency, only square–singleton and square–square forms can remain; the general many-small-block regime stays open. [Argument and audit](../twohundredsixtyseventh/pair-height-sensitive.md)
 
 At fixed excess, the second-largest full prime-power factor of any odd weird candidate is now bounded by a constant times N^(3/7), without a rank restriction. This separates a hypothetical single dominant block from distributed abundance; neither is yet ruled out. [Proof and controls](../twohundredsixtysixth/first-saturation-large-block.md)
