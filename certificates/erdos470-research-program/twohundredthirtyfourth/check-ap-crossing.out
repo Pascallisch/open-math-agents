@@ -1,0 +1,6 @@
+H=3, modulus=4, start=29; exact strict first crossing at prime 2441, exterior rank=175
+P0 primes=[29, 37, 41, 53, 61, 73, 89, 97, 101, 109], proper divisor total=187121240010899911, exact center fringe g=1793; all 997 unused coins absorbed
+165 optional row folds verified; E has 510 digits and attained upper has 512 digits
+Exact interval contains E, so the first crossing is semiperfect.
+supplier control x=29: 175 primes, last=2441, pairs={61: 853, 73: 1021}, product=4453; exact product divides E
+supplier control x=101: 2250 primes, last=43753, pairs={229: 457, 233: 13513, 241: 3373, 257: 5653, 269: 1613, 277: 3877, 281: 8429, 293: 5273}, product=20274378900125311961; exact product divides E

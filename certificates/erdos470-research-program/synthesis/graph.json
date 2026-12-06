@@ -6522,6 +6522,63 @@
       "open_obligation": "Neither the offsets nor the excess endpoint are controlled. The full-progression hypothesis does not hold for arbitrary first crossings.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "complete-ap-starting-block-and-fixed-fringe",
+      "status": "internally independently audited exact optional fold and asymptotic theorem",
+      "statement_and_hypotheses": "For fixed deficient H and even M, full progression first crossings starting at x have a centered proper-divisor seed on an initial block with g=O_M(x^4/log x). Optional scaled rows keep the left endpoint g through all the tail. A weird crossing would need 0<E<g.",
+      "attribution": "Director grade completion and optional row fusion; first-abundance specialist independent proof review and exact crossing confirmation",
+      "source": "../twohundredthirtyfourth/ap-crossing-low-excess.md",
+      "depends_on": [
+        "adaptive-ap-seed-multiplicative-amplifier"
+      ],
+      "candidate_scope_and_significance": "Aligns the upper endpoint to the exact first-crossing excess; only the polynomial left fringe survives.",
+      "open_obligation": "The constructed seed is specific to the full progression block or a substitute satisfying the same input criteria.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "full-ap-bv-supplier-closure",
+      "status": "internally independently audited unconditional asymptotic theorem using Bombieri–Vinogradov",
+      "statement_and_hypotheses": "With fixed H,M and (2/I(H))^φ(M)>2, every sufficiently late full-AP first crossing is semiperfect. The deficient prefix already contains prime suppliers of exp(Ω(x)) worth of distinct common prime factors dividing E; the polynomial fringe is impossible.",
+      "attribution": "Director CRT average-distribution argument and exact supplier controls; first-abundance specialist independently checked distribution range and multiplicativity",
+      "source": "../twohundredthirtyfourth/ap-supplier-closure.md",
+      "depends_on": [
+        "complete-ap-starting-block-and-fixed-fringe"
+      ],
+      "candidate_scope_and_significance": "Unconditional elimination of an explicit infinite unbounded-rank family, including H=3,M=4.",
+      "open_obligation": "No explicit uniform threshold, no exclusion for arbitrary subsequences or Dcrit≤2.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-semiperfect-arbitrarily-large-excess-certificates",
+      "status": "internally checked corollary of audited theorems",
+      "statement_and_hypotheses": "For any fixed odd deficient H and any T, there are arbitrarily late strictly primitive odd semiperfect crossings over H whose every exact excess representation uses more than T proper divisors.",
+      "attribution": "Director combines the power-of-two cardinality bound with full-AP semiperfection",
+      "source": "../twohundredthirtyfourth/ap-supplier-closure.md",
+      "depends_on": [
+        "full-ap-bv-supplier-closure",
+        "bounded-later-core-modular-obstruction"
+      ],
+      "candidate_scope_and_significance": "Removes the possible vacuity of the certificate-size barrier in actual semiperfect numbers.",
+      "open_obligation": "Does not rule out compact encoded certificates or decide arbitrary odd weird existence.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "full-ap-power-two-polylog-excess-sieve",
+      "status": "director verified structural sieve; separate collaborator original frozen",
+      "statement_and_hypotheses": "For fixed H and fixed power-of-two M, any positive E≤(log x)^K for fixed K at a sufficiently late full-AP crossing must equal 2H. For 4|M this is impossible by the 2-adic valuation. For M=2 this would instead be genuinely weird if it occurred.",
+      "attribution": "Team Existence fixed-bound sieve for M=2; director uniform Siegel–Walfisz and 2-adic extension",
+      "source": "../twohundredthirtyfourth/power-two-low-excess-sieve.md",
+      "depends_on": [
+        "complete-ap-starting-block-and-fixed-fringe"
+      ],
+      "candidate_scope_and_significance": "Narrows the unresolved low-excess region even for fixed power-of-two moduli below the BV range.",
+      "open_obligation": "M=2 endpoint E=2H unconstructed and unexcluded; polynomial window above polylog range remains when Dcrit≤2.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
