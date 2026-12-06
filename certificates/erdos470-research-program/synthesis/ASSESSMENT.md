@@ -328,3 +328,7 @@ The direct Sylvester resultant of the marked input product and its divisor sum i
 The separate modulo-3 study of the actual positive index in the D8 pair forces at least 618 simple roots in every admissible reduction. The resulting effective bound separates the product of the two prime-power blocks from the unmarked cofactor by a log factor, even when no odd-resultant proof applies. No upper bound of matching scale is known.
 
 The singular slope no longer limits the effective paired separation theorem. The chart using the other marked prime gives a local inverse reducing to X rather than a spurious denominator. This covers every fixed rational slope (and an explicit slow moving regime) at the stated signed deficits and square classes. Without that favorable data, counting critical multiplicities isolates at most four nonzero low-genus indices per fixed relation. This is a structural improvement, not a global contradiction.
+
+### Fixed local data do not force a simple marked pair
+
+A weighted upper-bound sieve makes the smaller endpoints of all prime pairs of height up to roughly the square root of a logarithm have finite reciprocal mass. The remaining primes can realize every finite local word of the D8 controls while approaching abundance two from either side and avoiding the entire supported moving-affine window. An exact-deficit or all-output constraint is therefore indispensable to finish a route via a forced simple relation. The one-exterior low-excess check separately confines any remaining single-block candidate to an old proper-divisor hole.

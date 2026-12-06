@@ -5213,6 +5213,48 @@
       "open_obligation": "Does not by itself eliminate the at-most-four special nonzero indices or the zero member.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "affine-small-partner-sieve",
+      "status": "internally independently checked unconditional analytic theorem",
+      "statement_and_hypotheses": "For each fixed η>0, primes p having a larger prime partner r with cr=ap+b and positive a,c, |b| all ≤sqrt(log p)/(loglog p)^(1+η) have convergent reciprocal sum. The remaining primes have divergent reciprocal sum in every fixed reduced progression.",
+      "attribution": "Director weighted large sieve, prime-factor product estimate and reduced-modulus harmonic sum; Team Nonexistence independent proof audit",
+      "source": "../hundredninetyfourth/no-affine-pair-necessary-from-local-data.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Shows that avoidance of moderately low-height rational affine prime relations need not cost the reciprocal mass required for arbitrary-rank constructions.",
+      "open_obligation": "No result about actual solutions of a prescribed exact deficit.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "near-d8-controls-no-simple-pair",
+      "status": "internally independently checked actual control family",
+      "statement_and_hypotheses": "At every fixed D8 precision and six-form sieve cutoff, B times a product of fresh 312th powers can pass all local requirements and approach relative abundance two from either side, with unbounded joint cofactor ratio for a prechosen suitable marked pair and no pair of affine height at most sqrt(log p)/(loglog p)^(1+η). The controls can be chosen not to satisfy exact D8.",
+      "attribution": "Director analytic sieve and composition with known local groups; Team Existence independent construction audit and initial missing-affine control, Team Nonexistence analytic audit",
+      "source": "../hundredninetyfourth/no-affine-pair-necessary-from-local-data.md",
+      "depends_on": [
+        "affine-small-partner-sieve",
+        "deficiency-eight-four-form-transfer",
+        "all-affine-slope-joint-separation"
+      ],
+      "candidate_scope_and_significance": "Rules out inferring the premise needed by the joint effective separation from fixed local data or relative abundancy closeness alone, even at unbounded rank.",
+      "open_obligation": "Exact-deficit equation and the infinite output-prime conditions remain untouched.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "one-exterior-low-excess-proper-hole",
+      "status": "internally independently checked necessary condition",
+      "statement_and_hypotheses": "For odd deficient H>1 and a fresh odd prime q with exponent a≥1, if 0<E(Hq^a)<q, then E≤σ(H)−H. Any missing excess is therefore a hole among proper-divisor sums of H.",
+      "attribution": "Team Nonexistence one-block proof; director exact identity and endpoint check",
+      "source": "../hundredninetyfourth/one-exterior-low-excess.md",
+      "depends_on": [
+        "terminal-proper-center"
+      ],
+      "candidate_scope_and_significance": "Eliminates the central and above-central range at low excess for a single exterior prime power without an interval-cover assumption.",
+      "open_obligation": "No inference about two or more exterior blocks or missing proper-sum holes.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
