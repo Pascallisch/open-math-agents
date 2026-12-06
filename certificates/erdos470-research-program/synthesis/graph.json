@@ -5183,6 +5183,36 @@
       "open_obligation": "Exponent is weak; no upper bound currently forces a bounded or sublogarithmic joint index. 3-divisible slopes and unrestricted pairs remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "all-affine-slope-joint-separation",
+      "status": "internally independently checked effective theorem and exact controls",
+      "statement_and_hypotheses": "For an exact pair q^312 r^312, nonzero fixed signed deficit prime to 3, no marked prime dividing that deficit, and cofactor U divisible by 3 of fixed square class, every fixed positive rational affine relation has N/(q^312 r^312)^2≫(log q)^(1/(50·624⁴)). A quantitative moving-relation variant also holds.",
+      "attribution": "Director two-chart reconstruction, rational orientation, uniform height bounds; both team leads independent singular audits; Team Existence exact simple-root replay and Team Nonexistence uniform height audit; Duet paired direction",
+      "source": "../hundredninetythird/affine-pairs-all-slopes.md",
+      "depends_on": [
+        "paired-d8-positive-index-height",
+        "odd-resultant-affine-block-obstruction"
+      ],
+      "candidate_scope_and_significance": "Removes the slope obstruction entirely in the exact D8/312 construction, and extends to other fixed signed deficits and square classes under the stated residue hypotheses.",
+      "open_obligation": "No forced affine relation of sufficiently small complexity or cofactor upper bound in a general odd weird number, and the square-class/3-adic conditions are essential to this proof.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "four-affine-low-kernel-indices",
+      "status": "independently checked critical-value argument with strengthened multiplicity count",
+      "statement_and_hypotheses": "For any fixed coprime marked affine input pencil of degree 624, at most four nonzero complex indices have squarefree parity kernel of degree at most two. Index zero is distinct.",
+      "attribution": "Team Nonexistence critical-value approach and counterexample to abstract exclusion; director multiplicity count",
+      "source": "../hundredninetythird/pencil-exceptions.md",
+      "depends_on": [
+        "all-affine-slope-joint-separation",
+        "odd-resultant-affine-block-obstruction"
+      ],
+      "candidate_scope_and_significance": "Identifies a finite computable exact obstruction if the favorable mod-3 data are absent.",
+      "open_obligation": "Does not by itself eliminate the at-most-four special nonzero indices or the zero member.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
