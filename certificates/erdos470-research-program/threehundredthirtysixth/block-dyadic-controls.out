@@ -1,0 +1,5 @@
+{'abundant integers': 1419, 'all unitary prime blocks': 6252, 'dyadic two actual profiles': 1, 'even height valuation-two branch': 32, 'excess 0 mod 4': 70, 'excess 2 mod 4 even height': 1330, 'excess 6 mod 8 prime blocks': 2907, 'odd excess': 18, 'square M actual profiles': 12}
+positive excess six controls [8925, 32445, 442365]
+periodic c-floor tests {2: 160, 3: 8}
+dominant repeated arithmetic control 17 7 217992369 14764
+dominant repeated arithmetic control 41 7 99811565241 315929

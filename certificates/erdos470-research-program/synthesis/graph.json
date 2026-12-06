@@ -9103,6 +9103,35 @@
       "open_obligation": "The ≤10^24 tree at lower 3-height and at most one large base is still running.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dyadic-full-prime-power-block-floors",
+      "status": "independent even-height proof audit and exact modular controls",
+      "statement_and_hypotheses": "For odd N of positive excess E, Q=p^a||N, M=N/Q, F=σ(Q), C=pσ(M)−2(p−1)M>0, FC=2M+pE. If E≡2 mod4 and a even, 4|C. At E≡6 mod8, C≡2 mod4 forces p≡1 mod4,a≡3 mod4. At E6, two even-height residue classes force C≥8 and two narrower 5-free classes force C≥12.",
+      "attribution": "Director generalization and 6252 literal tests; Team Nonexistence independently checked even-height consequences and positive-excess hypothesis",
+      "source": "../threehundredthirtysixth/general-block-dyadic-floor.md",
+      "depends_on": [
+        "e6-three-normalized-height-bound"
+      ],
+      "candidate_scope_and_significance": "Gives individual prime-power lower-bound coefficients independently of rank and forces any million-plus base to be singleton at E6 below 10^24.",
+      "open_obligation": "Other dyadic profiles, the balanced mixed-block case and general odd weirdness remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e6-dominant-full-power-cofactor",
+      "status": "independently audited dominant repeated argument and exact floor synthesis",
+      "statement_and_hypotheses": "At E6, a full prime power Q=p^a>N/Q with a≥2 forces C=1, square M=N/Q, p≡1 mod8 and a≡7 mod16. No such repeated block through 10^24 even with 5 present. For an odd weird number of excess six neither repeated nor singleton dominant full blocks are possible at N≤10^32.",
+      "attribution": "Director exact dominant cases and square-core transfer; Team Nonexistence independent repeated-block proof and exact endpoints",
+      "source": "../threehundredthirtysixth/general-block-dyadic-floor.md",
+      "depends_on": [
+        "dyadic-full-prime-power-block-floors",
+        "excess-six-at-most-three-odd-exponents-bounded-core"
+      ],
+      "candidate_scope_and_significance": "Rules out full-block dominance in an unrestricted-rank finite window by coupling two structural theorems.",
+      "open_obligation": "The balanced residual and all other general cases remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

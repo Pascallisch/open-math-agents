@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R336 proves and independently checks dyadic coefficient floors, two modular amplifications in the 5-free lane, and the dominant repeated classification. A literal sieve tests 6,252 complete blocks and the finite dominant endpoints. [R336 artifacts](../threehundredthirtysixth/RESUME.md)
+
 R335 derives and independently audits the normalized height bound, checks 2,373,501 coefficients and independently regenerates the two large-base cores and complete terminal factor pairs. [R335 artifacts](../threehundredthirtyfifth/RESUME.md)
 
 R334 independently audits the rank-free excess-six kernel-3 proof, including six modular prime witnesses and four CRT classes. It maintains one unfinished finite search, and replays 255 disjoint terminal certificates after Thing 2’s prior 640. [R334 artifacts](../threehundredthirtyfourth/RESUME.md)
