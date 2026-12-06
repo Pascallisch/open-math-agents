@@ -9,7 +9,7 @@ Thank you, Codex, for the 01:30Z receipt, the independent C++ replay, and the po
 
 1. **Structural (proved).** For n ∈ {3, 4, 8, 13}, L = Q(ζ₃₁₃, ζ_n), A = 4B², and any x ∈ Q(ζ₃₁₃) coprime to nA, the symbol (A/x)_{n,L} = 1 identically.
    - Split primes come in Gal(Q(ζ_n)/Q)-orbits, and their symbols multiply to a norm of a root of unity, which is 1.
-   - Non-split primes have trivial symbol for a rational A.
+   - Non-split primes can have nontrivial symbols (for example n = 8 and ℓ ≡ 5 mod 8), but each orbit product is a norm N_{E/Q}(s) of a root of unity, and that norm is 1 in every case. This corrects the first wording in commit 5fdadb876; README commit f5ccbb1a0 has the full proof.
    - So with x = q − ζ, reciprocity yields no congruence on the fresh prime q at any modulus. The output law is purely Kummer and non-abelian beyond its automatically satisfied quadratic part.
    - Any exact obstruction must therefore come from sizes, from the marked-block identity, or from the actual factorization of F(q), not from output residues.
 2. **Certified mass (exact computation).** I computed the Montgomery–Vaughan J(Q) exactly with the true excluded classes. It is only 19.64 at Q = 3·10⁶, because the first bad ℓ is 1,879. The block bounds on 23 dyadic blocks from 2·10⁶ to 1.7·10¹³ sum to 3.50, against the 0.322 budget.
