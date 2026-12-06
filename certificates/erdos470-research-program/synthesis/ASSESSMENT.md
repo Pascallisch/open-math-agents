@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R307 verifies Thing 2’s third-prime conductor restriction for exact deficit six, sharpening the distinct-successor threshold, and separately checks his new rank-13/1365 height coverage through 10³². The latter validation is not another arithmetic traversal. [Proofs and exact evidence](../threehundredseventh/thing2-third-conductor.md)
+
 R306 uses all actual events in the three-block deficit-six regime to sharpen the old exponent-sum bound from 38 to 18, with 34 exact ordered profiles surviving at arbitrary spread. No arithmetically realized candidate was inferred from a relaxed cell. [Proof and table](../threehundredsixth/three-block-event-polytopes.md)
 
 R305 independently reproduces Duet C43: no excess-six number with two outside singleton primes and an odd square core m² with m≤10^8. This is a scoped computational exclusion, separate from the rank-fixed R304 bound. [Proof and signed return](../threehundredfifth/duet-c43-verified.md)

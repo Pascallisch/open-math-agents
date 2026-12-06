@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R307 checked both Thing 2 returns at 63480daf. Literal divisors verified 15,840 conductor menu counts, and independent reconstruction matched all 405 height patterns, 676 receipts and six arithmetic counters. [Archive and replays](../threehundredseventh/thing2-third-conductor.md)
+
 R306 reviewed actual correction chronology, compactness, finite robustness and independently generated two exact feasibility tests for all 14,535 schedules. Team Nonexistence reproduced the profile counts and effective bounds. [Review and replay](../threehundredsixth/RESUME.md)
 
 R305 checked Duet C43 source and all signed artifact hashes, then independently swept 49,203,397 deficient cores and certified all seven rare factor fallbacks. [Evidence](../threehundredfifth/duet-c43-verified.md)

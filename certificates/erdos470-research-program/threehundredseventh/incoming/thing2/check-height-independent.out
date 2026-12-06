@@ -1,0 +1,3 @@
+Independent ordered pool reconstruction: 405 patterns and all 676 exact window receipts; size implication checked.
+{'nodes': 33177266, 'pairPositions': 2195057053, 'pairIntegral': 0, 'productPrefixes': 18685009, 'productTests': 4016862, 'mixedProductPrefixes': 938889, 'mixedProductTests': 103230, 'forwardProductPrefixes': 2877739, 'forwardProductTests': 395674, 'forwardProductIntegral': 0, 'reversedPositions': 1290975130, 'reversedIntegral': 0, 'multiCalls': 159993, 'multiEmpty': 22976, 'multiFactorSettled': 0, 'multiProducts': 0, 'multiUnresolved': 0, 'multiRejectedScope': 0}
+All six separately reported traversal counters confirmed; no experimental factor settlement used.

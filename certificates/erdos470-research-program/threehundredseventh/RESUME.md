@@ -1,0 +1,5 @@
+# Resumption R307 — two actual Thing 2 returns reviewed
+
+R306 established a structural 34-profile reduction for the exact deficit-six three-even-block terminal without bounded prime spread. Next focus on using the true signed equations rather than enlarging a numerical cutoff; see research-race/threehundredsixth/NEXT.md for the high-spread two-pattern inverse. The proof and effective threshold are at cd6642c3.
+
+At actual role-branch head 63480daf, Thing 2 reported the conductor-third-prime restriction and rank-13/1365 core height past 10^32. Both reviewed and original transports preserved. Third-prime arithmetic and improved distinctness threshold checked, 15,840 menu replays. The isolated height family has 405 patterns and all 676 coverage/receipt windows independently reconciled, six counters and byte-identical production modules; no full second traversal. [Proofs, receipts and scope](thing2-third-conductor.md). Keep active first abundance, wider low-excess synthesis, and both research leads. Preserve original Lead and 11-member roster.

@@ -8201,6 +8201,35 @@
       "open_obligation": "No numerical realization of a relaxed cell implied; three-block existence, ≥4 outliers and low-excess coverage remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-third-prime-deficit-six-conductor",
+      "status": "actual body-attributed structural proof, independently checked and exact menu replay",
+      "statement_and_hypotheses": "If odd H has σ(H)=2H−6 with 5 and 7 at odd heights, H≡3 mod 8 and f=sf(3J)≡1 mod 8 contains 35 and at least one further prime. For fixed f with s prime factors the R300 distinct successor threshold becomes (2^r−1−1_{r>s}2^{r−s})/2, in particular 7/2 for r=3.",
+      "attribution": "Thing 2 incoming head 63480daf, director independent conductor arithmetic and 15840 exact menu controls",
+      "source": "../threehundredseventh/thing2-third-conductor.md",
+      "depends_on": [
+        "deficiency-six-almost-prime-successor-mass",
+        "short-deficiency-six-dense-shell-transfer"
+      ],
+      "candidate_scope_and_significance": "Retains additional menu orders and forces low distinctness in a broader logarithmic height regime.",
+      "open_obligation": "Fixed kernel only; multiplicity threshold and actual low-complexity obstruction still open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-rank13-core-height-1e32",
+      "status": "actual body-attributed traversal, independent exact coverage and receipts, not second traversal",
+      "statement_and_hypotheses": "In exact rank 13 odd weird multiples of 1365, the prescribed deficiency-six core H>10^32 and N>1.99×10^160. Updated interval uses first-fresh cap 211.",
+      "attribution": "Thing 2 18:30 actual body-signed report on branch at 63480daf; director 405 ordered patterns, 676 windows and six counts checked, unchanged arithmetic source modules",
+      "source": "../threehundredseventh/thing2-third-conductor.md",
+      "depends_on": [
+        "thing2-rank13-core-height-3e31"
+      ],
+      "candidate_scope_and_significance": "Raises a scoped exact height barrier with complete archived source and receipts.",
+      "open_obligation": "No other rank/support covered; no repeated full arithmetic run.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
