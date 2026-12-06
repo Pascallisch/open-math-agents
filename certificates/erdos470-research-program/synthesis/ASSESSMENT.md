@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+A mixed two-power completion at large bases has one singleton and one square, with an exact quadratic equation and a recoverable cofactor. In coprime excess six, the smaller-singleton orientation is impossible for small even deficiency prime to three. Dot independently corroborated the single-power theorem and proved a general transfer of valuations at odd primes of the excess. [Mixed tails](../twohundredfiftyfourth/mixed-two-tail-conic.md) · [Dot](../twohundredfiftyfourth/incoming/dot/INTAKE.md)
+
 The two surviving repeated heights in the fixed-deficiency coprime excess-six lane cannot persist to unbounded prime bases. An exact ratio estimate forces a rational limiting value, but distinct prime ratios cannot approach it that closely. This is an effective finite reduction of that lane, not a full exclusion. [Proof and audit](../twohundredfiftythird/two-tail-rational-separation.md)
 
 When an exact completion has two last prime powers and the preceding prefix remains deficient, the deficiency switch and exact residuals compress both repeated heights at fixed deficiency and excess. For large smaller base one height must be two and the other at most four; the coprime excess-six branch with 3∤δ allows only two and four. No upper bound on the preceding core rank is assumed. [Proof and scope](../twohundredfiftysecond/two-tail-height-compression.md)

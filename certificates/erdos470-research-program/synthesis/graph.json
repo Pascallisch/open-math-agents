@@ -7069,6 +7069,35 @@
       "open_obligation": "Finite remainder is unsearched at general fixed δ; singleton and arbitrary complement ranks remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "mixed-terminal-singleton-square-conic",
+      "status": "internally independently audited exact conic and large-base height restriction",
+      "statement_and_hypotheses": "With fixed δ,E and deficient H, Hp^a, a mixed two-terminal completion at sufficiently large smaller base uses height one and two. The small-singleton case admits finitely many exact Pell-type conics; in coprime E=6 and even δ≤16 with 3∤δ the smaller-singleton orientation is excluded at all sizes.",
+      "attribution": "Director mixed residuals, exact conic and parity obstruction; Team Nonexistence independent audit",
+      "source": "../twohundredfiftyfourth/mixed-two-tail-conic.md",
+      "depends_on": [
+        "two-repeated-terminal-height-compression",
+        "two-tail-rational-separation-square-fourth"
+      ],
+      "candidate_scope_and_significance": "Together with R253, identifies a unique possible orientation at large bases for each small even δ in the stated exact coprime branch.",
+      "open_obligation": "Does not universally exclude the reverse orientation, all δ, or arbitrary terminal rank.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-odd-excess-valuation-transfer",
+      "status": "independent external referee result and director exact reproduction",
+      "statement_and_hypotheses": "At any odd ℓ dividing E but not N, vℓ(σ(q^(a−1)))=vℓ(δ+E). For q≡1 modℓ this is vℓ(a); otherwise use ordℓ(q) and LTE (with σ(q^a) a unit).",
+      "attribution": "Dot body-signed 5086ab30; director independently checked exact proof, 213 instances, and combined height/size consequence",
+      "source": "../twohundredfiftyfourth/incoming/dot/INTAKE.md",
+      "depends_on": [
+        "exact-terminal-deficiency-factorization"
+      ],
+      "candidate_scope_and_significance": "Gives joint rank-independent height restrictions from the odd prime factors of the prescribed excess.",
+      "open_obligation": "Does not rule out every repeated height at large deficit.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
