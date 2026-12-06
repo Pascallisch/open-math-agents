@@ -7298,6 +7298,21 @@
       "open_obligation": "Conditional on actual seeds and width tests; does not reach below the initial fringe or guarantee the exceptional prime folds.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-odd-excess-composite-successor-sieve",
+      "status": "internally independently audited analytic uniform theorem with exact local controls",
+      "statement_and_hypotheses": "Fix nonzero odd E. Composite successors a+1≤(log p)^(3/2−η) occur on a reciprocal-summable set of primes. At fixed deficient unitary core Z and a completely composite-successor rough tail B of least prime q, log B≫q^(2/I(Z))(log q)^(3/2−η). A general distinct-prime-power pattern bound also holds.",
+      "attribution": "Director simultaneous exact-order and growing restart proof; Team Nonexistence audit; Dot fixed-order antecedent and prior odd-excess restart credited",
+      "source": "../twohundredsixtyfourth/composite-successor-sieve.md",
+      "depends_on": [
+        "fixed-odd-excess-growing-tail-mass",
+        "dot-polynomial-exact-order-sieve"
+      ],
+      "candidate_scope_and_significance": "Removes abundance from a much wider range of composite height successors without restricting rank, and concentrates the remaining exact arithmetic on prime or larger successors.",
+      "open_obligation": "Fixed odd E only, no exclusion for prime or larger composite successors, no uniformity in growing menu size.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+For fixed odd excess, simultaneous exact orders show that small composite exponent successors contribute negligibly to abundance over sufficiently large primes. This applies at arbitrary rank, but leaves prime and larger composite successors unresolved. [Sieve and quantitative scope](../twohundredsixtyfourth/composite-successor-sieve.md)
+
 The additive interval machinery can now lift powers of primes already present in the seed, without duplicating divisors. Companion rows retain the lower endpoint and can bridge a one-height addition that does not fit a second full valuation strip. This does not remove low excess below the lower endpoint. [Proof and literal certificates](../twohundredsixtythird/overlapping-height-fold.md)
 
 A nonunitary near-abundant divisor can now be trimmed to at most one overlapping prime under an explicit size threshold. The best possible relative gain is governed by the largest full prime power, explaining exactly why this strategy does not handle the small-block case. Duet’s mixed-completion return is independently reproduced, and Dot has verified and strengthened the polynomial sieve. [Trimming](../twohundredsixtysecond/nonunitary-core-trimming.md) · [Duet](../twohundredsixtysecond/incoming/duet/INTAKE.md) · [Dot](../twohundredsixtysecond/incoming/dot/INTAKE.md)

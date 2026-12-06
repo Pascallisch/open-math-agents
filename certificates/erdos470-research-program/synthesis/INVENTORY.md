@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R264 independently audited a uniform simultaneous-order sieve, a composite-successor union count and its fixed-core height transfer via shrinking windows. Dot’s fixed-menu theorem and the earlier fixed odd-excess restart were used with distinct provenance. [Proof and checks](../twohundredsixtyfourth/composite-successor-sieve.md)
+
 R263 checked both overlapping-height interval mechanisms, greedy and telescoping rules, and the at-most-one initial overlap obstruction from R262. The four integer controls include a literal excess representation. [Proof and audit](../twohundredsixtythird/overlapping-height-fold.md)
 
 R262 records a nonunitary trimming theorem, two actual incoming external results, full independent reproduction of Duet’s mixed arithmetic and director checks of Dot’s exact-order sieve. [Proof and audits](../twohundredsixtysecond/nonunitary-core-trimming.md)

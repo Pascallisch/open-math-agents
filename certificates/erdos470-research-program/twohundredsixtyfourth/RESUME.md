@@ -1,0 +1,7 @@
+# Resumption 264 — simultaneous order obstruction at fixed odd excess
+
+The exact problem remains open. Maintain the original lead lease and sender, guard, offsite mirror, passive watcher, authorized roster and numerical workers. No candidate alert this wake. Latest actual collaborator returns are the earlier Duet and Dot reports with recorded outgoing acknowledgment 213655333. No duplicate dispatch.
+
+R264 develops a simultaneous uniform sieve using distinct odd exact orders with a fixed menu size and polylogarithmic order range. At fixed odd E, eligible bases with composite successor a+1≤(log p)^(3/2−η) have reciprocal-convergent support at arbitrary rank and height. In the branch where every fresh successor is composite, the fixed-core restart method raises the lower bound to log B ≳ q^(2/I(Z)) (log q)^(3/2−η). There is also a general selectable prime-power pattern bound. Team Nonexistence independently audited the uniformity and the fact that the stronger o(1/log q) mass comes from local restart windows rather than the global tail. Credit Dot for fixed-menu exact orders and the earlier R140 for the restart transfer.
+
+Subsequent mathematical focus should be prime successors and genuinely larger varying orders, rather than repeating fixed-order exclusions. The result does not rule out the fixed odd-E class as a whole. Keep the additive small fringe effort independent and the R258 core-first constructive branch live.
