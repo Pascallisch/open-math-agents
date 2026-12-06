@@ -1,0 +1,8 @@
+Exact abundant control splits through 15000
+('deficient_core_crossing', 1, 1) 115
+('deficient_core_crossing', 2, 1) 48
+('deficient_core_crossing', 2, 2) 111
+('deficient_core_crossing', 3, 2) 63
+('deficient_core_crossing', 3, 3) 32
+('deficient_core_crossing', 4, 3) 21
+abundant_core 2

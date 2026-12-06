@@ -7356,6 +7356,21 @@
       "open_obligation": "Other ranks and larger cores remain; no all-height alternate claim.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-saturation-full-block-power-saving",
+      "status": "internally independently audited arbitrary-rank quantitative theorem with exact controls",
+      "statement_and_hypotheses": "For k full blocks of an odd abundant N with exact excess E, the least of their sizes is O_k(max(A^(2^k−1),(E A^(2^k−1))^(1/k))) for remaining cofactor A unless A perfect. For odd weird N the second largest full block is O(max(N^(3/7), E^(1/8)N^(3/8))).",
+      "attribution": "Director first saturated crossing and per-error denominator cancellation; Team Nonexistence independent audit",
+      "source": "../twohundredsixtysixth/first-saturation-large-block.md",
+      "depends_on": [
+        "nonunitary-core-relative-gap-trimming",
+        "large-unitary-core-tail-compression"
+      ],
+      "candidate_scope_and_significance": "Uniformly prevents a few exact full prime powers from concentrating too much size at small excess, without rank or height assumptions on the cofactor.",
+      "open_obligation": "Leaves a single large block and distributed small-block candidates; no exact additive lift.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

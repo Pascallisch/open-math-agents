@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+At fixed excess, the second-largest full prime-power factor of any odd weird candidate is now bounded by a constant times N^(3/7), without a rank restriction. This separates a hypothetical single dominant block from distributed abundance; neither is yet ruled out. [Proof and controls](../twohundredsixtysixth/first-saturation-large-block.md)
+
 Fixing the exact excess and the actual odd part of the divisor sum now gives an effective finite enumeration without a stipulated prime-count cutoff. The distinction from fixing only the output support is essential. Thing 2’s separate rank-thirteen improvement has an independent coverage audit. [Rank theorem](../twohundredsixtyfifth/fixed-odd-output-part.md) · [Thing 2](../twohundredsixtyfifth/incoming/thing2/INTAKE.md)
 
 For fixed odd excess, simultaneous exact orders show that small composite exponent successors contribute negligibly to abundance over sufficiently large primes. This applies at arbitrary rank, but leaves prime and larger composite successors unresolved. [Sieve and quantitative scope](../twohundredsixtyfourth/composite-successor-sieve.md)
