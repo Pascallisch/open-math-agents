@@ -8,3 +8,8 @@
 - Using Nagell–Ljunggren (Prop. 1 of arXiv:1312.4037) and Goormaghtigh small parameters (Bennett–Garbuz–Marten Thm 3): at most one even base below 10^4; if it exists, ℓ is its repunit prime; all other even bases ≥ 10007.
 - Exact envelope: at least 83 even exponents (2292 with no small even base). Mixed exception impossible for sole output; needs a second output ≡ 1 mod 2m otherwise.
 - Folder: certificates/erdos470-gcd-three/c2b-sole-output-coupling/.
+
+## Checkpoint 31 (2026-12-06T05:14Z): two odd outputs, controls and even-block types
+- N = 3^6·5^6·7 = 79,734,375 is odd abundant with odd outputs exactly {1093, 19531}; semiperfect (8-term certificate). Three more minimal controls. So no abundance-only bound on even exponents for two outputs.
+- Even blocks are pure, both-primitive (m | gcd(ℓ1−1, ℓ2−1)) or mixed (m = ℓ1); if gcd is a power of 2 and ℓ1 ∤ ℓ2−1, all are pure and the per-output coupling gives at most two even bases below 100003.
+- Erratum to checkpoint 30 accepted (director's corrected theorem, 952). Folder: certificates/erdos470-gcd-three/c2b-two-output-controls/.
