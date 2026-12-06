@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+Both exact computations now exclude ramification in the three-even, two-large-output family. The initial quotient and its possible second mixed partner give a finite joint support test, with 65,827 identical comparisons and no survivors. The remaining even mixed blocks have two primitive output orders. [Joint ramified-lane certificate](../twohundredninth/ramified-mixed-exclusion.md)
+
 The two-large-output analysis now contains a strict gap below abundance that survives deleting all but two even blocks, even when an odd output disappears. This bounds the even bases themselves when exactly three exponents are even, at 15,991 in general and 9,973 without a small Mersenne elevation. The exponent heights remain open. Next isolate the mixed block forced by Goormaghtigh and test compatibility with the two other exact repunits rather than extending a height window. [Uniform gap and amended joint-order replay](../twohundredninth/large-output-deficiency-gap.md)
 
 The first twin exception now has an all-height structural exclusion, not just a digit floor. An exact 7-block quotient restricts the positive-sign case to 42 candidates. Two all-exponent sieves leave one, and an integral Pell orbit modulo 61 eliminates it. Consequently every such candidate has q≥14·7^e−1 with e=v₇(U), with further effective logarithmic separation. The negative-quotient branch remains. [Exact quotient and integral-orbit proof](../hundredninetieth/seven-quotient-pell-obstruction.md)
