@@ -1,0 +1,4 @@
+H=1: first crossing at 991, 158 exterior primes, 402-digit excess, 37 distinct finite suppliers, all exact folds and E membership verified
+H=3: first crossing at 167, 30 exterior primes, 56-digit excess, 4 distinct finite suppliers, all exact folds and E membership verified
+H=5: first crossing at 307, 54 exterior primes, 113-digit excess, 11 distinct finite suppliers, all exact folds and E membership verified
+For H=1 the entire 8-base P0 is never a coin; each fused coin retains a proper P0 part.

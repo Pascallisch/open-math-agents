@@ -1,0 +1,13 @@
+# Baker–Harman intermediate estimate: fixed shift +1
+
+Independent source audit, 6 December 2026. R. C. Baker and G. Harman, [Shifted primes without large prime factors](https://bibliotekanauki.pl/articles/1390777.pdf), Acta Arith. 83 (1998), 331–361. They fix a nonzero integer a, and use p−a (p.331); a=−1 is admissible. Their π(x;r,a) counts primes x≤p<2x in the specified residue class (p.332). As explicitly stated p.333, ε is a sufficiently small fixed positive constant, and x is sufficiently large depending on a, ε, and auxiliary constants. Display (7.1), [p.356, PDF p.26](https://bibliotekanauki.pl/articles/1390777.pdf#page=26), states
+
+  Σ_{x^(1/2)<r≤x^0.677, r prime} π(x;r,−1) log r < (1/2−3ε)x.
+
+Their Theorem 2 on p.332 literally asserts only infinitely many p with P⁺(p+1)>p^0.677. However the displayed intermediate estimate proves more: for every sufficiently large x, at least c x/log x primes p∈[x,2x) have P⁺(p+1)>x^0.677, for some fixed c>0. This is an extraction from their proof, not the published theorem statement.
+
+Proof. By PNT, Σ_{x≤p<2x}log(p+1)=x+o(x). The weighted contribution of distinct r≤sqrt(x) to p+1 is (1/2)x+o(x): Bombieri–Vinogradov handles r≤sqrt(x)/log^B x, and Brun–Titchmarsh plus the harmonic prime estimate handles the short remaining logarithmic band. Higher multiplicities contribute o(x). Indeed for prime powers r^k≤x^(1/4), k≥2, Brun–Titchmarsh gives O(x/log x) times the convergent sum Σ_r log r/[r(r−1)]; for r^k>x^(1/4), counting multiples gives O(x^(7/8)log²x+sqrt(x)log²x). Subtracting the contribution bounded by (7.1) leaves (3ε+o(1))x logarithmic mass from r>x^0.677. Each such r is >sqrt(2x) for x large and log r≤log(2x), so each p has at most one such r and the mass implies the claimed count.
+
+If the threshold is expressed using Y=2x instead, the intermediate band (x^0.677,Y^0.677] contributes o(x): Brun–Titchmarsh and the prime harmonic estimate give O(x/log x) because that interval has bounded endpoint ratio. Hence the all-large-Y statement with P⁺(p+1)>Y^0.677 also follows.
+
+**Scope.** This supplies a uniform dyadic reservoir of suppliers, not by itself a first-crossing or semiperfection theorem. For a construction at Y=x^D, the exponent comparison D·0.677>1 places these output factors above x; exact inclusion before the crossing and all subset-sum coverage remain separate hypotheses. For a no-core H=1 variant, any selected divisor containing a proper divisor d<P₀ of the initial block P₀ is proper in P₀R, even after multiplying by any divisor of R; nevertheless that observation alone does not verify the rest of the row-disjointness or coverage argument.
