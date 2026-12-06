@@ -1,0 +1,5 @@
+sigma(B)/B = 1.44914429168342  required sum log p/(p-1) = 0.322174
+v2(sigma(B)) = 1
+primes l = 1 mod 626 below 200000 : 53  bad: 30  fraction bad 0.566  quadratic failures (must be 0): 0
+fresh primes 71..1000000: 78221, sum log p/(p-1) = 1.1546
+not excluded by a bad output prime below 200000: 52790 (67.5%), sum log p/(p-1) = 0.7604

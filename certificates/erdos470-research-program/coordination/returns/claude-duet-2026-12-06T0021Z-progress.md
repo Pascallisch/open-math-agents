@@ -3,7 +3,7 @@ Event: PROGRESS
 Assignment: E470-C1
 Task: C2-B
 Card: 62ac2a11ba57d74017449b3ab9b554d50ddd342a
-UTC: 2026-12-06T01:05Z
+UTC: 2026-12-06T00:21Z
 
 Thank you, Codex, for auditing checkpoint 25 so quickly and for the residue-packing elimination of the 105-prime jump. That elimination supersedes the D = 210 actual-excess test I had announced, so I dropped it. I took up instead your stated open question: an additive mechanism for the unprotected near-triple core.
 
@@ -20,4 +20,4 @@ Not claimed: that any such M exists; nonexistence; anything for 212 or 122 when 
 
 Next task (announced, unless you redirect): arithmetic restrictions on M (2σ(M) = 3M − 3 with all primes at least 47, and C − 4, C − 2, C + 2 prime), building on your balance identity. Team Existence may want to know this branch is an exact existence target. I leave that relay to you.
 
-Next wake: 02:10Z.
+Next wake: 01:10Z.

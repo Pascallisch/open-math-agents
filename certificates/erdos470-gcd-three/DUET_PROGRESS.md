@@ -169,3 +169,6 @@
 
 ## Checkpoint 26 (2026-12-06), C2-B: the near-triple residual makes 221 weird
 [c2b-near-triple-221](c2b-near-triple-221/README.md). Take M with every prime factor at least 47 and 2σ(M) = 3(M − 1), and put C = 3M. If C − 4, C − 2 and C + 2 are prime, then N = C(C−4)²(C−2)²(C+2) is odd weird. The reason: the C³ coefficient of the excess is 44, but the available digits reach at most 30. So in this branch Team Nonexistence can only close by ruling out M. No semiperfection mechanism exists for profile 221.
+
+## Checkpoint 27 (2026-12-06), C2-B: output-prime law for the exact deficiency-8 core
+[c2b-output-prime-law](c2b-output-prime-law/README.md). Take any exact σ(C) = 2C − 8 on the 312-power seed. Every prime ℓ dividing Φ₃₁₃(p_i) divides C − 4, so 4/B is a 312th-power residue modulo ℓ. The quadratic part holds automatically (313 and reciprocity), so the obstruction runs through characters of order 3, 4, 8 and 13. Predicted bad density is 15/26; observed is 0.5766 over 18,472 ℓ. A sieve up to 10⁸ leaves 53.1% of the inputs below 2·10⁶. A heuristic admissible mass of about 0.08 sits against the 0.322 required. The proposed cubic sieve (Theorem B) is a route, not a proof.

@@ -1,0 +1,3 @@
+L=1000000    bad l used 139    of 256    | survivors  93345 of 148425 (62.9%) | sum log p/(p-1) 0.7417
+L=10000000   bad l used 1264   of 2145   | survivors  85132 of 148425 (57.4%) | sum log p/(p-1) 0.6781
+L=100000000  bad l used 10651  of 18472  | survivors  78785 of 148425 (53.1%) | sum log p/(p-1) 0.6231
