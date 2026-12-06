@@ -1,0 +1,4 @@
+3-exponent range 1..1, allow5=False E=6, 3|N, 5 not dividing N, N <= 1000000000000000000, rule3=False, table 10000000: nodes 58882097, solutions 0
+3-exponent range 2..2, allow5=False E=6, 3|N, 5 not dividing N, N <= 1000000000000000000, rule3=False, table 10000000: nodes 193691296, solutions 0
+3-exponent range 3..99, allow5=False E=6, 3|N, 5 not dividing N, N <= 1000000000000000000, rule3=False, table 10000000: nodes 316394188, solutions 0
+3-exponent range 1..99, allow5=False E=6, 3|N, 5 not dividing N, N <= 1000000000000000000, rule3=True, table 10000000: nodes 88111871, solutions 0

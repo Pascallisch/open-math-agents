@@ -1,0 +1,104 @@
+
+## Checkpoint 29 (2026-12-06T03:15Z): saturated-index gap of the D8 core
+- Integer Δ = B∏(p−1) − (σ(B)/2)∏p satisfies Δ∏p^312 = (σ(B)/2)[∏(p^313−1) − ∏p^313] + 4∏(p−1), so Δ ≤ −1.
+- Hence 1 < (σ(B)/2)∏p·Σp^(−313); C has more than 166,054 digits on every quotient branch (p_1 ≥ 71), growing like 312·(313·log10 p_1 − 45).
+- Lower bound only; not the requested cofactor-ratio upper bound. Folder: certificates/erdos470-gcd-three/c2b-saturation-gap/.
+
+## Checkpoint 30 (2026-12-06T04:16Z): repunit coupling for a sole odd output above 313
+- Using Nagell–Ljunggren (Prop. 1 of arXiv:1312.4037) and Goormaghtigh small parameters (Bennett–Garbuz–Marten Thm 3): at most one even base below 10^4; if it exists, ℓ is its repunit prime; all other even bases ≥ 10007.
+- Exact envelope: at least 83 even exponents (2292 with no small even base). Mixed exception impossible for sole output; needs a second output ≡ 1 mod 2m otherwise.
+- Folder: certificates/erdos470-gcd-three/c2b-sole-output-coupling/.
+
+## Checkpoint 31 (2026-12-06T05:14Z): two odd outputs, controls and even-block types
+- N = 3^6·5^6·7 = 79,734,375 is odd abundant with odd outputs exactly {1093, 19531}; semiperfect (8-term certificate). Three more minimal controls. So no abundance-only bound on even exponents for two outputs.
+- Even blocks are pure, both-primitive (m | gcd(ℓ1−1, ℓ2−1)) or mixed (m = ℓ1); if gcd is a power of 2 and ℓ1 ∤ ℓ2−1, all are pure and the per-output coupling gives at most two even bases below 100003.
+- Erratum to checkpoint 30 accepted (director's corrected theorem, 952). Folder: certificates/erdos470-gcd-three/c2b-two-output-controls/.
+
+## Checkpoint 32 (2026-12-06T06:16Z): dual block always present; square and (P1,P2,D) arms closed in windows
+- Uniform: in the exactly-three-even two-large-output family every configuration contains a dual prime-successor block (square arm types are (S,P_j,D), (S,S,D), (S,D,D)).
+- Square arm empty for q ≤ 19 at all bases ≤ 15991 (20 blocks, no partner). (P1,P2,D) empty for pure outputs ≤ 10^30 (487 prime repunits, no common-order base).
+- Folder: certificates/erdos470-gcd-three/c2b-dual-and-square-arms/.
+
+## Checkpoint 33 (2026-12-06T07:14Z): exponent vectors of small even blocks
+- Uniform (cited small-base NL and Goormaghtigh): vectors (a,b) with R_m(p)=ℓ1^aℓ2^b are primitive and pairwise distinct; at most one dual is (1,1); every other dual is Wieferich-type (ℓ² | Φ_m(p)); s small blocks ⇒ ≥ s−3 Wieferich-type and s ≤ 1+2Φ(K).
+- Windows: 659 short duals (m ≤ 7) share no output pair; no squared-output dual with m ≤ 97, ℓ ≤ 2·10^7 (23 candidates, none single-prime cofactor).
+- Folder: certificates/erdos470-gcd-three/c2b-dual-exponent-vectors/.
+
+## Checkpoint 34 (2026-12-06T09:29Z): two dual blocks sharing both outputs
+- Elementary: different prime lengths force ℓ_i ≡ 1 mod 2mm'; same length puts the partner base in (m−1)² CRT classes mod ℓ1ℓ2; comparable vectors give R_m(p) | R_m(p'); per fixed pair it is a Thue–Mahler equation (finite, not uniform).
+- Windows, no counterexample: CRT-partner search over 5696/270/93 duals (m = 3/5/7); output-side search with base unrestricted, outputs ≤ 5·10^4 (m ≤ 7) and values ≤ 10^80, m ≤ 19: 91 duals, all (1,1), no pair carries two.
+- Folder: certificates/erdos470-gcd-three/c2b-same-length-duals/.
+
+## Erratum to checkpoint 34 (Codex R230, confirmed 2026-12-06T10:20Z)
+- Two length-3 blocks in the output window carry a squared output: Φ3(344153) = 1549²·49363 and Φ3(1346129) = 811·47269². So 88 of 90 are (1,1), not all. The published log had been filtered; out_side.out is now the unfiltered rerun. "No pair carries two blocks" stands. Both bases exceed 10^5, so checkpoint 33 is unaffected.
+
+## Checkpoint 35 (2026-12-06T10:20Z): exact 3-adic count of cubic suppliers at excess four
+- v_3(N+2) = Σ v_3(2b+1) over p ≡ 1 mod 3 with p^{2b} ‖ N (3 ∤ m lane). So a second supplier, or 9 | 2b+1 with Φ9(p) | σ(N), occurs exactly when N ≡ 7 mod 9 in the single-type case. This is a criterion, not forcing; mod 9 is not fixed by the lane data.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-four-3adic/.
+
+## Checkpoint 36 (2026-12-06T11:13Z): exact weirdness test at small excess
+- For odd N with σ(N) = 2N + E (0 < E < N): N is weird ⟺ no element of L_E divides N, where L_E is the set of minimal lcm's of sets of distinct odd numbers summing to E. Only divisors ≤ E matter.
+- L_E is tabulated for E ≤ 160. The criterion matches a direct subset-sum on all 32 odd abundant N ≤ 10^7 with E ≤ 160. Tight controls include 351351 (E = 18, saved only by 77).
+- Folder: certificates/erdos470-gcd-three/c2b-small-excess-criterion/.
+
+## Checkpoint 37 (2026-12-06T12:26Z): exact E = 6 with a deficient core and two fresh primes
+- The equation reduces to (dp − s)(dq − s) = d(s − 6) + s², with s = σ(H) and d = 2H − s. All odd deficient H ≤ 8·10^6 were traversed with p and q unrestricted.
+- Only N = 8925, 32445 and 442365 arise. All have 5 | N (semiperfect) and 3 | N (not coprime), so no odd weird number of this shape exists.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-six-two-prime/.
+
+## Checkpoint 38 (2026-12-06T13:14Z): exact E = 6 with a fresh singleton and a fresh square
+- N = H·p·q² reduces to (pd − s)q² − (p+1)sq − ((p+1)s − 6) = 0. An exact split (p < 2s/d + 2, or else q < 8s/(3d) + 1) finds every solution.
+- All odd deficient H ≤ 5·10^7: only 8925 and 32445 arise. Both are semiperfect (5 | N) and both have 3 | N.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-six-mixed-terminal/.
+
+## Checkpoint 39 (2026-12-06T14:12Z): one-power deletion from a near-perfect core, any rank
+- d·σ(r^a) = δ + 2Mσ(r^{a−1}), for σ(H) = 2H − δ and M = H/r^a. Hence d > 2H/(r^a(r+1)), so a bounded-deficiency deletion needs a dominant prime power. A chain of such deletions has length ≤ log₂ log₂ H + log₃(2D) + 2.
+- Checked on all odd H ≤ 10^7 with deficiency ≤ 50, with 0 violations. Folder: certificates/erdos470-gcd-three/c2b-deletion-identity/.
+
+## Checkpoint 40 (2026-12-06T15:21Z): exact cube/square terminal at excess 2 to 10
+- N = A·p³q² with fresh p ≠ q (both orientations) and E ∈ {2,4,6,8,10}. The method is an exact split: the R270 quadratic for p < 2s/d + 2, otherwise q < 16s/(3d) + 1 with an integer cubic root.
+- No solution for any odd deficient A ≤ 2·10^7. The code recovers all three known p³q² controls with E ≤ 160.
+- Chain-bound correction from Codex accepted: checkpoint 39's squaring applies to M/D, not raw size (R270).
+- Folder: certificates/erdos470-gcd-three/c2b-cube-square-small-excess/.
+
+## Checkpoint 41 (2026-12-06T16:13Z): exact-excess unitary core identity and extraction countercontrols
+- δ_H·σ(r^a) = 2Hσ(r^{a−1}) − E for H = N/r^a. A bounded-deficiency one-power unitary core needs a dominant block r^{a+1} ≳ 2N/(D+E). Checked on 98,666 deletions.
+- Countercontrols: among the 1,547 primitive odd abundant N ≤ 10^7, a divisor H > N^{1/2} with deficiency ≤ E fails to exist for 14 to 19 of them, depending on the claim, and for 129 to 197 at N^{2/3}. Examples: 8925 and 442365 (E = 6), 351351 (E = 18).
+- Folder: certificates/erdos470-gcd-three/c2b-core-extraction-controls/.
+
+## Checkpoint 42 (2026-12-06T17:16Z): excess 4 and 8 through the unique odd-exponent prime
+- E ≡ 0 mod 4 forces N = p^a·m² with p ≡ a ≡ 1 mod 4. With s = σ(m²) and d = 2m² − s, the solutions are exact: p = (s − E)/d at a = 1, and p ∈ [⌊2m²/d⌋ − 3, ⌊2m²/d⌋] or p ≤ 101 at a ≥ 5.
+- No solution at E = 4 or 8 for odd m ≤ 10^7 and a ∈ {1, 5, 9, 13, 17}. The control finds 2205 (E = 36).
+- Folder: certificates/erdos470-gcd-three/c2b-excess-4-8-single-odd/.
+
+## Checkpoint 43 (2026-12-06T18:22Z): excess six with two simple odd-exponent primes
+- N = p·q·m² reduces to (dp − s)(dq − s) = d(s − 6) + s², giving the base bound p < 2s/d + 1/2 = 2I/(2−I) + 1/2.
+- No E = 6 solution for odd m ≤ 10^8 (49.2M deficient squares). The control finds 2835 (E = 138) and 101475 (E = 162), matching the brute scan.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-six-two-odd-primes/.
+
+## Checkpoint 44 (2026-12-06T19:26Z): excess six with heights (1, 3)
+- N = p·q³·m² in both prime orders: d > 0 is forced unconditionally. An exact two-branch split (q ≤ X by inversion; q > X gives dp − s < 4m²s·g(X)/d and an exact cubic root search) makes each core finite.
+- No E = 6 solution for odd m ≤ 10^8 (49,203,397 deficient cores; a window of 7 near-perfect cores was rerun with a 2·10^8 table). The control matches an independent enumeration on all 7 numbers of this shape with E ≤ 3000 and N ≤ 3·10^9.
+- 2-adic ledger at E = 6: N ≡ 3 (mod 4) allows at most 2 odd-exponent primes, N ≡ 1 (mod 8) at most 3, and only N ≡ 5 (mod 8) leaves the count open.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-six-heights-one-three/.
+
+## Checkpoint 45 (2026-12-06T20:30Z): excess six with three simple odd-exponent primes
+- For N = p·q·r·m² the 2-adic classes split three ways: N ≡ 3 (mod 4) is impossible; N ≡ 1 (mod 8) forces all three bases ≡ 1 (mod 4); N ≡ 5 (mod 8) needs at least one base ≡ 3 (mod 4).
+- Exact endpoint: (cq − A)(cr − A) = A² + c(A − 6), with p bounded by s(p+1)³ > (s+d)p³ and q by (A + √T)/c.
+- Every core m ≤ 10^7 (4,919,918 of them) was searched. The only E = 6 numbers found are 8925 and 32445, both ≡ 5 (mod 8) and divisible by 5, so neither is weird. The control matches an independent enumeration on 41 numbers.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-six-three-singletons/.
+
+## Checkpoint 46 (2026-12-06T21:41Z): residue ledgers at excess six
+- General: for odd primes t, Σ v_t(σ(ℓ^a)) = v_t(N+3). The mod-3 rules (3 ∤ N, and 9 | N) and the mod-5 rules (5 ∤ N) are made explicit.
+- For three singletons with N ≡ 1 (mod 8), 5 ∤ N and 3 ∤ N, the core must be at least 2,159,187,764,674,536,837,241 (the least admissible core, found by exact branch-and-bound and validated against brute force). So scans to 10^8 cannot reach that class.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-six-residue-ledger/.
+
+## Checkpoint 47 (2026-12-06T22:22Z): excess six with 3 ∤ N and 5 ∤ N, any number of markings
+- Theorem A, unconditional: any such E = 6 number is at least N₀ ≈ 5.69·10^33. N₀ is the least number coprime to 15 meeting the mod-3 rules and σ(N) > 2N.
+- Theorem B: no such number ≤ 10^40 has all prime factors below 10^5. 1,927,667 index candidates were checked against the 2-adic and t-ledgers.
+- The search is validated against brute force at three thresholds. Folder: certificates/erdos470-gcd-three/c2b-excess-six-3free-any-markings/.
+
+## Checkpoint 48 (2026-12-06T23:21Z): excess six with 3 | N
+- No odd N ≤ 10^18 has σ(N) = 2N + 6, 3 | N and 5 ∤ N. There is no restriction on the number of markings or on prime sizes, since the last prime is solved and large primes are handled in closed form.
+- With the director's R332 (coprime to 15, through 10^60), there is no odd weird number of excess six up to 10^18.
+- Validated against a sieve; the 5-allowed controls 8925, 32445 and 442365 are reproduced. Folder: certificates/erdos470-gcd-three/c2b-excess-six-three-divides/.

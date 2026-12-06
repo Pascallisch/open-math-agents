@@ -1,0 +1,39 @@
+complete a=1 nodes 6335183 gcd 1504232 def 2642049 index 238254 terminal single 0 repeated 0 candidates 0
+complete a=2 nodes 919220 gcd 362844 def 373454 index 29272 terminal single 0 repeated 0 candidates 0
+complete a=3 nodes 1872406 gcd 704021 def 790956 index 53108 terminal single 0 repeated 0 candidates 0
+complete a=4 nodes 672242 gcd 254777 def 267135 index 25505 terminal single 0 repeated 0 candidates 0
+complete a=5 nodes 7019 gcd 3814 def 793 index 1247 terminal single 0 repeated 0 candidates 0
+complete a=6 nodes 689528 gcd 256628 def 290337 index 22043 terminal single 0 repeated 0 candidates 0
+complete a=7 nodes 398683 gcd 150747 def 163830 index 13501 terminal single 0 repeated 0 candidates 0
+complete a=8 nodes 196813 gcd 71947 def 83190 index 7363 terminal single 0 repeated 0 candidates 0
+complete a=9 nodes 61259 gcd 23942 def 21818 index 3853 terminal single 0 repeated 0 candidates 0
+complete a=10 nodes 79779 gcd 29889 def 32305 index 3652 terminal single 0 repeated 0 candidates 0
+complete a=11 nodes 709 gcd 375 def 22 index 192 terminal single 0 repeated 0 candidates 0
+complete a=12 nodes 39879 gcd 15236 def 15262 index 2400 terminal single 0 repeated 0 candidates 0
+complete a=13 nodes 25378 gcd 9744 def 9457 index 1627 terminal single 0 repeated 0 candidates 0
+complete a=14 nodes 4414 gcd 1864 def 1024 index 499 terminal single 0 repeated 0 candidates 0
+complete a=15 nodes 6223 gcd 2493 def 2130 index 532 terminal single 0 repeated 0 candidates 0
+complete a=16 nodes 6110 gcd 2413 def 1974 index 548 terminal single 0 repeated 0 candidates 0
+complete a=17 nodes 36 gcd 13 def 0 index 17 terminal single 0 repeated 0 candidates 0
+complete a=18 nodes 2692 gcd 1042 def 847 index 284 terminal single 0 repeated 0 candidates 0
+complete a=19 nodes 700 gcd 289 def 129 index 106 terminal single 0 repeated 0 candidates 0
+height bound excludes 20
+height bound excludes 21
+height bound excludes 22
+height bound excludes 23
+height bound excludes 24
+height bound excludes 25
+height bound excludes 26
+height bound excludes 27
+height bound excludes 28
+height bound excludes 29
+height bound excludes 30
+height bound excludes 31
+height bound excludes 32
+height bound excludes 33
+height bound excludes 34
+height bound excludes 35
+height bound excludes 36
+height bound excludes 37
+height bound excludes 38
+height bound excludes 39

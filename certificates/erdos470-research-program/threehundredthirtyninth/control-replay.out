@@ -1,0 +1,19 @@
+CANDIDATE 442365 prefix 1155 prime 383 height 1
+CANDIDATE 8925 prefix 525 prime 17 height 1
+complete a=1 nodes 421 gcd 75 def 155 index 59 terminal single 3 repeated 0 candidates 2
+CANDIDATE 32445 prefix 315 prime 103 height 1
+complete a=2 nodes 193 gcd 65 def 73 index 26 terminal single 1 repeated 0 candidates 1
+complete a=3 nodes 56 gcd 23 def 6 index 12 terminal single 0 repeated 0 candidates 0
+complete a=4 nodes 84 gcd 29 def 27 index 10 terminal single 0 repeated 0 candidates 0
+complete a=5 nodes 35 gcd 14 def 5 index 6 terminal single 0 repeated 0 candidates 0
+complete a=6 nodes 57 gcd 17 def 19 index 8 terminal single 0 repeated 0 candidates 0
+complete a=7 nodes 10 gcd 3 def 1 index 3 terminal single 0 repeated 0 candidates 0
+height bound excludes 8
+height bound excludes 9
+height bound excludes 10
+height bound excludes 11
+height bound excludes 12
+height bound excludes 13
+height bound excludes 14
+height bound excludes 15
+height bound excludes 16

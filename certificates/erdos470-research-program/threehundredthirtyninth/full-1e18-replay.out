@@ -1,0 +1,37 @@
+complete a=1 nodes 1883976 gcd 455232 def 768894 index 89967 terminal single 0 repeated 0 candidates 0
+complete a=2 nodes 342998 gcd 137990 def 135548 index 13641 terminal single 0 repeated 0 candidates 0
+complete a=3 nodes 652198 gcd 251626 def 263645 index 23456 terminal single 0 repeated 0 candidates 0
+complete a=4 nodes 244535 gcd 95275 def 92061 index 11470 terminal single 0 repeated 0 candidates 0
+complete a=5 nodes 3126 gcd 1680 def 276 index 643 terminal single 0 repeated 0 candidates 0
+complete a=6 nodes 241103 gcd 90529 def 98472 index 9770 terminal single 0 repeated 0 candidates 0
+complete a=7 nodes 134361 gcd 49404 def 55928 index 5918 terminal single 0 repeated 0 candidates 0
+complete a=8 nodes 70284 gcd 26717 def 27875 index 3283 terminal single 0 repeated 0 candidates 0
+complete a=9 nodes 24796 gcd 10078 def 8058 index 1818 terminal single 0 repeated 0 candidates 0
+complete a=10 nodes 31619 gcd 11793 def 12587 index 1782 terminal single 0 repeated 0 candidates 0
+complete a=11 nodes 329 gcd 164 def 12 index 96 terminal single 0 repeated 0 candidates 0
+complete a=12 nodes 14634 gcd 5475 def 5498 index 1064 terminal single 0 repeated 0 candidates 0
+complete a=13 nodes 8935 gcd 3448 def 3134 index 736 terminal single 0 repeated 0 candidates 0
+complete a=14 nodes 1617 gcd 712 def 254 index 221 terminal single 0 repeated 0 candidates 0
+complete a=15 nodes 2689 gcd 1065 def 859 index 270 terminal single 0 repeated 0 candidates 0
+complete a=16 nodes 2595 gcd 1002 def 813 index 274 terminal single 0 repeated 0 candidates 0
+complete a=17 nodes 27 gcd 11 def 0 index 13 terminal single 0 repeated 0 candidates 0
+complete a=18 nodes 1028 gcd 388 def 301 index 129 terminal single 0 repeated 0 candidates 0
+height bound excludes 19
+height bound excludes 20
+height bound excludes 21
+height bound excludes 22
+height bound excludes 23
+height bound excludes 24
+height bound excludes 25
+height bound excludes 26
+height bound excludes 27
+height bound excludes 28
+height bound excludes 29
+height bound excludes 30
+height bound excludes 31
+height bound excludes 32
+height bound excludes 33
+height bound excludes 34
+height bound excludes 35
+height bound excludes 36
+height bound excludes 37
