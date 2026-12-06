@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R322 separately read and replayed Thing 2's two newest returns, checked 111 disjoint slice receipts and reran the b=6 and original b=5 fallback arithmetic by exact independent endpoints. All listed C45 wide windows are now independently closed, while Duet's full direct traversal and coverage of the list remain independently unverified. The director verified First-Abundance's two literal controls and the chosen-anchor progression argument. [Evidence and attribution](../threehundredtwentysecond/RESUME.md)
+
 R321 rechecked Pomerance's identity and the scope of Fang's restricted-height result, then ran two routes for each saturation numerator one and two. Team Nonexistence independently audited all cases and reproduced the one tall prime-power pair. Corrected R320 historical attribution to Pomerance and Cohen. [Scope and evidence](../threehundredtwentyfirst/RESUME.md)
 
 R320 derives and independently checks the immediate-divisor excess identity, exact exceptional odd-perfect lift and the recursive first saturated crossing. Team Nonexistence's threshold check and the director's distinct small direct sieve agree at the sole E≤138 nonprimitive hit. The proof also identifies exactly which parts of the R319 pair endpoint remain valid for nonsquare cores. [Proof and replay](../threehundredtwentieth/RESUME.md)

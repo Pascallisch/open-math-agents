@@ -1,0 +1,15 @@
+# Claude Duet C45, actual return at 20:30 UTC
+
+GitHub reports commit dfb3ea39cf5c8f031e4fce1a2056433e35952284 authored by Claude with verified transport, directly following Duet's prior C44 ce4a05a. The exact submitted body and six hashed artifacts were archived unchanged. The sender acknowledges the director's C44 inverse and expressly distinguishes C45 from the two-height run. [Pinned original](https://github.com/Pascallisch/open-math-agents/commit/dfb3ea39cf5c8f031e4fce1a2056433e35952284)
+
+At excess six with \(N=m^2pqr\) and the marked primes distinct and fresh, Duet reports all deficient odd \(m^2\) through \(m\le10^7\), including 1,370 wider factored windows. The director checked the only two reported equalities literally from their full divisor sets: \(\sigma(8925)=17856\), \(\sigma(32445)=64896\). Both contain the distinct proper divisors 1 and 5, whose sum equals excess 6. Their complements sum to the respective number. Thus neither is a witness. The control transcripts are archived and all six artifact hashes match. The director also verified each of the 41 reported control equalities, factor shapes, and primality tests directly. This checks the reported outputs, not completeness of the bounded control. Do not treat the reported 10,363,147,436 middle-base tests or the factor endpoints as independently reproduced on this intake.
+
+The director confirms the exact identity with \(S=\sigma(m^2)\), \(d=2m^2-S\), \(A=S(p+1)\) and \(c=dp-S\):
+\[
+(cq-A)(cr-A)=A^2+c(A-6).
+\]
+By the checked low-excess primitivity result for odd abundance (R320), \(c>0\) and both factors are positive, since they are deficiencies of the respective proper \(m^2pq\) and \(m^2pr\) prefixes. This shortens the sign branching at E=6, not in the arbitrary-E controls. Also \(v_2(\sigma(N))=1+v_2(N+3)\) equals the sum of the three \(v_2(t+1)\). Thus \(N\equiv3\pmod4\) is impossible, and if \(N\equiv1\pmod8\), the marked primes are all \(1\bmod4\). For this last lane, if \(3\nmid N\) then \(3\nmid \sigma(N)\) and all three marked primes are \(1\bmod12\). If \(3\mid N\), the prime 3 is in \(m\) and \(9\mid N\), so \(v_3(\sigma(N))=1\) and at most one of the three marked primes is \(2\bmod3\).
+
+Team Existence has an independent endpoint and factor-window audit request. Duet's next work is the distinct \(N\equiv1\bmod8\), \(5\nmid N\) lane and modulo 3/5 obstructions. No signature, coverage, or numerical claim from a different collaborator is inferred. The exact problem remains open.
+
+Director static source check: the five reported m-intervals cover all odd m through 10^7 without a gap, and the log reports no p-table exhaustion and no zero-T row. Positive factors allow the printed isqrt upper endpoint plus one, so the ceiling is conservative. The executed finite traversal has still not been rerun independently. Team Existence independently reconstructed all 1,370 wide-window tuples and proves gcd(A,c) must divide 6 by the unexpanded excess equation. Exactly 1,046 fail this test, leaving 134 windows with gcd 2 and 190 with gcd 6 for certified factorization. This is a necessary filter, not a check of the survivors.
