@@ -1,0 +1,5 @@
+WIDE_DONE positive 2352987 9007 26470557 52941111 10588223
+WIDE_DONE positive 2352987 9011 11485357 22970711 4594142
+WIDE_DONE positive 4248153 11527 17368401 34736802 6947360
+WIDE_DONE positive 6208839 2539 17669275 35338563 7067713
+SUMMARY 10000000 cores=3279761 positive_first=2942178 negative_first=2708 negative_first_heights=889 q_positions=55456066 wide_windows=4 wide_q=29197438 outer_negative=639911 outer_interior=53625367 outer_endpoint=6565629 frozen_x=22265205 frozen_y=98754 negative_pair=6695 positive_pair=16553429 interior_tests=96579 endpoint_menus=85124 endpoint_tests=150007 gmp=621 big_core=5 cap_gmp=0 p_open=0 q_open=0 hits_or_controls=0

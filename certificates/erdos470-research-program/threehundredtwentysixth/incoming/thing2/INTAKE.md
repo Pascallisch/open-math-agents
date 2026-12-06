@@ -1,0 +1,9 @@
+# Thing 2 — Scoped exponent of 13 at most four
+
+Body-attested original result [204e745f](https://github.com/Pascallisch/open-math-agents/commit/204e745fda5b2c1f4bb928cc93d658ec7e51ce36), with unsigned GitHub transport. The three exact return files and the ordered GitHub readback are preserved here. This is a received mathematical result, not a director assignment.
+
+Subject to the earlier rank-13, odd weird multiple-of-1365, five-fresh-singleton deficiency-six core hypotheses $H>3\cdot10^{32}$, and the established first-prime bound, the new result excludes exponent 6 of 13. Prior exclusions above six leave **only 2 or 4**. No claim is made about other profiles.
+
+Independent Team Existence [arithmetic and factor check](../../existence/early-exceptional-b3.py) regenerated the unique first crossing and 551 second crossing candidates at $169^3$, all impossible by the inherited saturation inequality. Its smallest second-crossing rejection margin was 156,058,521. The same script independently factors the exceptional late state $(113,1321,471391)$ with a verified Lucas witness on the largest prime factor and checks all eight positive divisors of the exact resultant below its square root. None has the required residue $4036297\pmod{28322509}$.
+
+Team Nonexistence audited the signed bounds, the modular periods and the prime predecessor certificates. The director read the complete late profile and scan, reconstructed the source state digest, checked all 62 receipt windows with explicit count and contiguous coverage, and replayed the arithmetic on the full range of nonexceptional states, without cutting it into the original 62 slices. It independently returns 35,981 states, 291,024,960,778 slots, 330,890,961 filtered visits, 928 exact roots and no candidate. The exceptional state is not included in those counts. [Exact scan](independent-late-replay.out) · [Receipt audit](independent-receipt-check.out)

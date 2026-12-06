@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R326 completed full one-marked and three-powered traversals, checked 21 wide windows, and rebuilt a literal small-N divisor-sum control. Team Nonexistence independently read both mathematical paths and the code. Thing 2 b=3 received original source and receipts, complete unsliced late replay, independent early and exceptional-factor proof and separate modular review. Newer Thing 2 pins are recorded pending intake. [R326](../threehundredtwentysixth/RESUME.md)
+
 R325 ran three exact complete bounded-core searches and independently rebuilt 48 wide windows. Both teams reviewed proof or implementation as credited. There are 37,877 actual arithmetic controls for the general three-power freeze. Thing 2's genuine b=4 return matched two source arithmetic partitions, with independent review of the stricter endpoint and periodic sieves. [Artifacts](../threehundredtwentyfifth/RESUME.md)
 
 R324 implements two exact height inverses with native arithmetic and guarded GMP, then checks both full bounded-core traversals. Team Existence independently reviewed the smallest-powered branch and wrote a GMP control, and Team Nonexistence independently audited the signed endpoint and middle-powered code. A literal small sieve, 307 actual signed controls and 27 independent interval endpoint checks are recorded. [Exact scope](../threehundredtwentyfourth/RESUME.md)

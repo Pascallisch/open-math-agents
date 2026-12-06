@@ -1,0 +1,3 @@
+literal odd E6 through 500000 [((3, True), 2), ((5, True), 1)] [(8925, 3), (32445, 3), (442365, 5)]
+three-powered-1e7.out reconstructed wide windows 4 filtered visits 29197438
+three-powered-1e8.out reconstructed wide windows 21 filtered visits 339205531

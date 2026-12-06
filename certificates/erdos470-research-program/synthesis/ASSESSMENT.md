@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R326 combines independent exponent-lane exclusions to show that at excess six, an odd weird number must have at least four odd-exponent prime factors or a remaining square core above 10^16. The reusable one-odd-power inverse is valid at arbitrary positive excess under a numerical floor condition. Thing 2’s independent b=3 exclusion cuts the rank-13 all-singleton 13 exponent to at most four. Newer external results are under review. [R326](../threehundredtwentysixth/RESUME.md)
+
 R325 completes all three two-powered orders, so in the excess-six three-odd-exponent lane with remaining square core m² and m≤10^8 every marked exponent must be at least three. An arbitrary-core freeze removes the need to scan the last prime before bounding one early exponent in the remaining three-powered lane. In a separate rank-thirteen all-singleton branch, Thing 2's verified exponent-13 cutoff is now six. [Proofs and exact scope](../threehundredtwentyfifth/RESUME.md)
 
 R324 closes both smaller-powered orderings through square core m≤10^8, so every excess-six odd weird input in the three-odd-exponent lane at that core size must repeat at least two marked primes. The unique negative-side base and the complementary last-singleton endpoint also apply at arbitrary core rank for a specified signed range. [Proof and replays](../threehundredtwentyfourth/smaller-powered-endpoints.md)
