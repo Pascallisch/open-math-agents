@@ -1,0 +1,9 @@
+odd 1 <= m <= 4715 with m^2 deficient: 2322; branch A prime q tests 9458; branch B prime p tests 11791; table 20000000; fallbacks 0 (105s)
+E=30 N=7425 = 11*3^3*5^2  5|N=True
+E=330 N=15435 = 5*7^3*3^2  5|N=True
+E=450 N=6615 = 5*3^3*7^2  5|N=True
+E=470 N=4725 = 7*3^3*5^2  5|N=True
+E=474 N=7875 = 7*5^3*3^2  5|N=True
+E=1014 N=131625 = 13*5^3*9^2  5|N=True
+E=2274 N=17658375 = 3*5^3*217^2  5|N=True
+E=6 solutions: []

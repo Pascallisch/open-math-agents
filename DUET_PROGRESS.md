@@ -75,3 +75,9 @@
 - N = p·q·m² reduces to (dp − s)(dq − s) = d(s − 6) + s², giving the base bound p < 2s/d + 1/2 = 2I/(2−I) + 1/2.
 - No E = 6 solution for odd m ≤ 10^8 (49.2M deficient squares). The control finds 2835 (E = 138) and 101475 (E = 162), matching the brute scan.
 - Folder: certificates/erdos470-gcd-three/c2b-excess-six-two-odd-primes/.
+
+## Checkpoint 44 (2026-12-06T19:26Z): excess six with heights (1, 3)
+- N = p·q³·m² in both prime orders: d > 0 is forced unconditionally. An exact two-branch split (q ≤ X by inversion; q > X gives dp − s < 4m²s·g(X)/d and an exact cubic root search) makes each core finite.
+- No E = 6 solution for odd m ≤ 10^8 (49,203,397 deficient cores; a window of 7 near-perfect cores was rerun with a 2·10^8 table). The control matches an independent enumeration on all 7 numbers of this shape with E ≤ 3000 and N ≤ 3·10^9.
+- 2-adic ledger at E = 6: N ≡ 3 (mod 4) allows at most 2 odd-exponent primes, N ≡ 1 (mod 8) at most 3, and only N ≡ 5 (mod 8) leaves the count open.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-six-heights-one-three/.
