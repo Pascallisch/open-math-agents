@@ -6452,6 +6452,48 @@
       "open_obligation": "Full independent traversal and the alternate first-227 and 229 searches remain distinct. No cap change or higher-rank conclusion.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "essential-squarefree-quotient-degrees",
+      "status": "internally independently audited theorem at arbitrary exterior exponent heights with exact controls",
+      "statement_and_hypotheses": "Fix deficient H. For an abundant N=HP coprime across H and P and a deficient predecessor N/q, Q=qσ(q^{a−1}) bounds E/P<2H/Q. At each squarefree quotient degree j any proper-divisor certificate of N must use at least Pσ(H)e_j−E in value. With p the smallest exterior prime, all j≤(1−ε)log p/loglog p become essential and at the last such j the literal coin count is superpolynomial in p.",
+      "attribution": "Director collision and first-crossing theorem, arbitrary multiplicity extension and exact controls; Team Nonexistence separate audit",
+      "source": "../twohundredthirtysecond/essential-quotient-degrees.md",
+      "depends_on": [
+        "bounded-later-core-modular-obstruction"
+      ],
+      "candidate_scope_and_significance": "A bounded degree truncation cannot universally certify first-abundance semiperfection even with unlimited exterior exponent heights.",
+      "open_obligation": "Concerns representations of N, not its excess, and allows compact symbolic certificates and unbounded-depth lifting.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-crossing-old-mass-lift-floor",
+      "status": "exact lifting constraint with independent small control",
+      "statement_and_hypotheses": "If N=HP is represented, its old-part mass A is ≥H+(p−1)(2H−σ(H)). In the all-1-mod-M family the complementary old mass of the trivial modular excess certificate must increase by at least ceil((p−1)(2H−σ(H))/M) entire modulus steps to give an exact solution.",
+      "attribution": "Director bound coupling the full-exterior row with the remaining exterior columns; paired control independently verified",
+      "source": "../twohundredthirtysecond/essential-quotient-degrees.md",
+      "depends_on": [
+        "bounded-later-core-modular-obstruction"
+      ],
+      "candidate_scope_and_significance": "Strengthens the fixed-profile barrier to a quantitative obstruction even when the profile varies at the same total mass.",
+      "open_obligation": "Exchanges among different mass levels and exact lifting remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "three-core-paired-excess-control",
+      "status": "verified sufficient condition with independently reproduced actual strict crossing",
+      "statement_and_hypotheses": "For N=3P with squarefree P all primes 1 mod 4, two fixed bare proper P-divisors d,e plus paired q+3q realize E if (E−d−e)/4 is a subset sum of the remaining proper P-divisors. At N=7,729,350,135 this gives an exact strict-first-crossing semiperfection certificate.",
+      "attribution": "First-abundance specialist original paired criterion and 24-term control; separately enumerated and complemented by director",
+      "source": "../twohundredthirtysecond/paired-lift.md",
+      "depends_on": [
+        "bounded-later-core-modular-obstruction"
+      ],
+      "candidate_scope_and_significance": "Concrete example of target lifting beyond just the congruence, and keeps the two rows disjoint.",
+      "open_obligation": "No proof the lift always works or any extension to the extreme large-modulus sparse family.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
