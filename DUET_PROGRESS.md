@@ -87,3 +87,8 @@
 - Exact endpoint: (cq − A)(cr − A) = A² + c(A − 6), with p bounded by s(p+1)³ > (s+d)p³ and q by (A + √T)/c.
 - Every core m ≤ 10^7 (4,919,918 of them) was searched. The only E = 6 numbers found are 8925 and 32445, both ≡ 5 (mod 8) and divisible by 5, so neither is weird. The control matches an independent enumeration on 41 numbers.
 - Folder: certificates/erdos470-gcd-three/c2b-excess-six-three-singletons/.
+
+## Checkpoint 46 (2026-12-06T21:41Z): residue ledgers at excess six
+- General: for odd primes t, Σ v_t(σ(ℓ^a)) = v_t(N+3). The mod-3 rules (3 ∤ N, and 9 | N) and the mod-5 rules (5 ∤ N) are made explicit.
+- For three singletons with N ≡ 1 (mod 8), 5 ∤ N and 3 ∤ N, the core must be at least 2,159,187,764,674,536,837,241 (the least admissible core, found by exact branch-and-bound and validated against brute force). So scans to 10^8 cannot reach that class.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-six-residue-ledger/.
