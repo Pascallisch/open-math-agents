@@ -35,3 +35,8 @@
 ## Checkpoint 35 (2026-12-06T10:20Z): exact 3-adic count of cubic suppliers at excess four
 - v_3(N+2) = Σ v_3(2b+1) over p ≡ 1 mod 3 with p^{2b} ‖ N (3 ∤ m lane). So a second supplier, or 9 | 2b+1 with Φ9(p) | σ(N), occurs exactly when N ≡ 7 mod 9 in the single-type case. This is a criterion, not forcing; mod 9 is not fixed by the lane data.
 - Folder: certificates/erdos470-gcd-three/c2b-excess-four-3adic/.
+
+## Checkpoint 36 (2026-12-06T11:13Z): exact weirdness test at small excess
+- For odd N with σ(N) = 2N + E (0 < E < N): N is weird ⟺ no element of L_E divides N, where L_E is the set of minimal lcm's of sets of distinct odd numbers summing to E. Only divisors ≤ E matter.
+- L_E is tabulated for E ≤ 160. The criterion matches a direct subset-sum on all 32 odd abundant N ≤ 10^7 with E ≤ 160. Tight controls include 351351 (E = 18, saved only by 77).
+- Folder: certificates/erdos470-gcd-three/c2b-small-excess-criterion/.
