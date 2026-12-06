@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R312 improves the largest-base threshold to 13/3 in the (2,4,2) height pattern by keeping the q and r scales linked through the integer remainder. It extends the restriction from deficit six to signed excess with fixed negative margin exponent below one, and growing positive excess up to p^(5/4+o(1)). It neither forces that pattern nor solves the additive part of the problem. [Signed theorem](../threehundredtwelfth/signed-correlated-spread.md)
+
 Dot independently audited R310 and replaced its cubic inverse at each actual first prime with a single positive modular remainder. In the all-even deficit-six lane the mod-eight rule is mandatory, with an additional modulus 72 when the core gcd is six. [Original returns and reproduction](../threehundredeleventh/incoming/dot/INTAKE.md)
 
 R311 applies three successive exact integer tests to lower the possible largest-base exponent from 9/2 to 35/8 in the high-spread three-even-block exact-deficit-six family. It handles every parity of the deficient core and leaves the lower spreads and unrestricted positive-excess problem open. [Theorem and audit](../threehundredeleventh/two-integer-corner.md)

@@ -8304,6 +8304,21 @@
       "open_obligation": "Necessary only; no new height/rank search or R311 referee verdict.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "correlated-signed-small-excess-three-block-spread",
+      "status": "internally independently audited signed theorem and exact algebra controls",
+      "statement_and_hypotheses": "For odd H=M p²q⁴r² with p<q<r fresh, M≤p^(1+o), and signed Δ=σ(H)−2H with −p^(1−γ)≤Δ and max(Δ,0)≤p^(5/4+o), one has r≤p^(13/3+o). Here γ>0 is fixed.",
+      "attribution": "Director signed proof and correlated remainder improvement; Team Nonexistence independently checked both signs, algebra, correlated powers and positive endpoint; 6470 exact formal signed controls",
+      "source": "../threehundredtwelfth/signed-correlated-spread.md",
+      "depends_on": [
+        "signed-deficit-six-extreme-spread-three-roundings",
+        "signed-positive-quotient-repeated-blocks"
+      ],
+      "candidate_scope_and_significance": "Lowers 35/8 to 13/3 in the (2,4,2) pattern and applies to a growing range of positive excess without input parity or a finite profile table.",
+      "open_obligation": "Does not establish this pattern or excess range for any hypothetical least odd weird number; no conclusion in the lower spread or general additive gap.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

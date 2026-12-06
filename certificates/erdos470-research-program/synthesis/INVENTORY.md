@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R312 rederives the early high-spread bounds without the R306 profile table, keeps the q,r terms correlated, and extends the scope to growing signed deviations. Team Nonexistence independently checked both signs and the positive endpoint. Exact checks include two symbolic identities, 6,470 formal signed remainders, and 1,100 exponent rows. [Proof and replay](../threehundredtwelfth/RESUME.md)
+
 The director read Dot’s pinned R310 acknowledgment and verdict, verified the simpler inverse and automatic congruences analytically, and independently reproduced all 70,063 synthetic arithmetic rows and two small genuine deficit-six controls. [Source and replay](../threehundredeleventh/incoming/dot/INTAKE.md)
 
 R311 personally derived the coupled remainder expansions and parity-free final divisibility. Team Nonexistence corrected an initial normalization and independently verified the repair. The formal replay checks four exact identities, 124 exponent margins, 3,037 rational source controls, 6,076 third-divisibility rejections and 1,225 mod-eight checks. [Proof and replay](../threehundredeleventh/RESUME.md)

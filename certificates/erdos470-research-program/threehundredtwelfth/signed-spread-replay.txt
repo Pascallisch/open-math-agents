@@ -1,0 +1,3 @@
+2 signed symbolic controls
+{-1: 1374, 0: 0, 1: 5096} negative, zero and positive exact formal signed remainders
+1100 exact correlated exponent controls; signed-positive endpoint 5/4
