@@ -81,3 +81,9 @@
 - No E = 6 solution for odd m ≤ 10^8 (49,203,397 deficient cores; a window of 7 near-perfect cores was rerun with a 2·10^8 table). The control matches an independent enumeration on all 7 numbers of this shape with E ≤ 3000 and N ≤ 3·10^9.
 - 2-adic ledger at E = 6: N ≡ 3 (mod 4) allows at most 2 odd-exponent primes, N ≡ 1 (mod 8) at most 3, and only N ≡ 5 (mod 8) leaves the count open.
 - Folder: certificates/erdos470-gcd-three/c2b-excess-six-heights-one-three/.
+
+## Checkpoint 45 (2026-12-06T20:30Z): excess six with three simple odd-exponent primes
+- For N = p·q·r·m² the 2-adic classes split three ways: N ≡ 3 (mod 4) is impossible; N ≡ 1 (mod 8) forces all three bases ≡ 1 (mod 4); N ≡ 5 (mod 8) needs at least one base ≡ 3 (mod 4).
+- Exact endpoint: (cq − A)(cr − A) = A² + c(A − 6), with p bounded by s(p+1)³ > (s+d)p³ and q by (A + √T)/c.
+- Every core m ≤ 10^7 (4,919,918 of them) was searched. The only E = 6 numbers found are 8925 and 32445, both ≡ 5 (mod 8) and divisible by 5, so neither is weird. The control matches an independent enumeration on 41 numbers.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-six-three-singletons/.
