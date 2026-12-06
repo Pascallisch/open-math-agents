@@ -1,0 +1,6 @@
+base-5 repunit primes R_n(5), n<=200: n = [3, 7, 11, 13, 47, 127, 149, 181]
+perfect powers among R_n(5), 3<=n<=200, exponents 2..40: 0
+slice replay hits (n,w,p,m): []
+M*(5/4) = 1.982050130  (< 2: True)
+even blocks at primes >= 10007 needed: K >= 91 ; so at least 92 even exponents in N
+if all other even bases exceed 10^5 (e.g. all w=1): K >= 902
