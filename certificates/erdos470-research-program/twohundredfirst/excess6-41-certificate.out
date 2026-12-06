@@ -1,0 +1,9 @@
+3-free index strictly below 187/100
+5,7-free index strictly below 91/50
+5,11-free index strictly below 19/10
+5,17-free index strictly below 49/25
+5,23-free index strictly below 397/200
+no 5 mod 8 and 31 free index strictly below 197/100
+forcing 31 imposes i=2 mod 5, while 17 makes j odd; hence 41 divides U
+deficiency-thirty boundary [51]
+signed small-shift checks: no five-free deficient-six, deficiency thirty only 51 for 3|K, no abundant thirty

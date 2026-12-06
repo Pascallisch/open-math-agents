@@ -1,0 +1,3 @@
+omit 5,17:  I < 49/25: 131
+omit 31, exclude 5 mod 8: I < 2: 127
+quartic residue contradiction: verified; residue controls: 4

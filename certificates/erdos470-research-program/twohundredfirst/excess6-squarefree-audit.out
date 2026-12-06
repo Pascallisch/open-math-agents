@@ -1,0 +1,3 @@
+residue masks 52 squarefree masks 7
+forced small factors [3, 7, 11, 17, 23, 31, 47, 71, 107]
+excluded small factors [5, 53, 127, 1151, 2591, 4373]

@@ -354,3 +354,6 @@ Sole-output-3 progress now constrains every hypothetical weird example at unboun
 
 
 The sole-output-3 class now requires ≥9 distinct input primes above 5000 (≥14 total), with no upper prime-size constraint in the exclusion. If no odd weird excess-six divisor occurs, it requires a prime >2.66e32 and N>5.68e97. This uses the full starter catalogue, exact profile propagation, the First Abundance terminal bridge and independent fixed-depth/low-excess tests. It does not apply to unrestricted output support. [Proof](../twohundredth/sole-three-nine-large-primes.md)
+
+
+Sole-output-3 excess six is closed at arbitrary rank and height. The quartic positivity and forced input prime 31 make forbidden prime 41 unavoidable when 5 is absent. This removes the previous low-excess exception to the large prime and size constraints in this output family. The five-free part now requires at least fourteen exterior factors and nineteen total. [Argument](../twohundredfirst/excess-six-closed-by-41.md)

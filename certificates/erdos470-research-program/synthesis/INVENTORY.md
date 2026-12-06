@@ -1016,3 +1016,6 @@ Personally rederived mixed-prime and square-supplier tests, ten inert prime cert
 
 
 200. Read and checked new First Abundance terminal proof, Team Nonexistence variable-starter/coprimality and fresh-terminal audit, both full profile reconstructions, two fixed-depth logarithmic near-deficiency tests through six extras, and both E6 censuses through eight extras. Preserved Thing 2 branch 233 replay as still running.
+
+
+201. Reviewed exact forced-prime products, independent signed-six audit, modern literature limitation, quartic residues and the short obstruction using 41. Earlier 52 and seven mask filters and bounded height tests are retained as discovery evidence but superseded for E6 by the all-height theorem. Dot acknowledged separate larger-prime-power gap audit; no blanket verification.

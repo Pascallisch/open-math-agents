@@ -5506,6 +5506,36 @@
       "open_obligation": "Remaining excess six or later logarithmically near-perfect failure, and all different output factors.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-three-excess-six-closed",
+      "status": "independently audited all-height theorem and rational modular replays",
+      "statement_and_hypotheses": "Every odd squarefree N with σ(N) supported in {2,3} and E=6 contains 5 and is semiperfect. Without 5, exact abundance forces 7,11,17, then quartic form and residue restrictions force 31, which forces forbidden input 41. No rank or height cutoff. E=30 is impossible.",
+      "attribution": "Director proof and compact certificate; Literature independent rational bound; Existence modular audit; Nonexistence signed-six check",
+      "source": "../twohundredfirst/excess-six-closed-by-41.md",
+      "depends_on": [
+        "sole-three-nine-primes-threshold",
+        "sole-odd-output-structural-restrictions"
+      ],
+      "candidate_scope_and_significance": "Removes the entire E6 escape, so every sole-three odd weird candidate has largest prime >2.66e32 and N>5.68e97.",
+      "open_obligation": "Exclude later failure at small admissible deficiency or improve arbitrary-output coverage.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-three-five-free-dense-suffix",
+      "status": "internally checked arithmetic consequence and fold theorem",
+      "statement_and_hypotheses": "Five-free sole-3 squarefree 3-multiples cannot be deficient by six; deficiency 30 occurs only at K=51. A five-free sole-three odd weird N therefore has at least 14 distinct exterior primes above 5000 and 19 total. At a first failure with exactly seven suffix primes, δ=42 and all suffix primes lie below (500/493)q.",
+      "attribution": "Director exact signed-shift and suffix arguments; prior audited fold and density bounds",
+      "source": "../twohundredfirst/excess-six-closed-by-41.md",
+      "depends_on": [
+        "sole-three-excess-six-closed",
+        "sole-three-full-starter-profiles"
+      ],
+      "candidate_scope_and_significance": "Requires an extremely dense high-prime region in the minimum-suffix case.",
+      "open_obligation": "Unknown at arbitrary rank and for 5-containing starters.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
