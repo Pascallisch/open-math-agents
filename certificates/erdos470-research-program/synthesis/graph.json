@@ -7400,6 +7400,21 @@
       "open_obligation": "The square–square lane and all other abundance distributions remain.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "symmetric-squared-block-resultant",
+      "status": "internally independently audited arbitrary-rank bound and height synthesis",
+      "statement_and_hypotheses": "In N=A p²q², d=2A−σ(A)>0, E>0, p<q fresh, the smaller block is O(max(d^(2/3)N^(1/3),d^4 E²)). The symmetric elimination plus R267/R268 gives T=O_(d,E)(N^(3/8)) for all heights with fixed d,E, and at that scale only (3,2) survives.",
+      "attribution": "Director symmetric positive remainder and fixed-d synthesis; Team Nonexistence independent algebra and regime audit",
+      "source": "../twohundredsixtyninth/square-pair-symmetric.md",
+      "depends_on": [
+        "singleton-larger-base-balanced-remainder",
+        "height-sensitive-largest-pair"
+      ],
+      "candidate_scope_and_significance": "Closes the previous two-sided high-scale case at fixed body deficiency; independent of any rank or prime-gap bound.",
+      "open_obligation": "No bound on actual cofactor deficiency or additive semiperfection mechanism.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

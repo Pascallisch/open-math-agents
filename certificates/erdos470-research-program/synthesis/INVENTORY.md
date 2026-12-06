@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R269 reviewed the symmetric variables, exact resultant, coefficient and sign conditions and all fixed-parameter height branches. [Proof, independent audit and exact replay](../twohundredsixtyninth/square-pair-symmetric.md)
+
 R268 re-read the R255 remainder and R187 growing gap results, verified the new unbounded-deficiency transfer and tested exact abundant controls through 400,000. The follow-on square-pair condition is tracked in the resumption. [Proof, audit and replay](../twohundredsixtyeighth/singleton-pair-concentration.md)
 
 R267 personally checked the exact height-sensitive denominator estimate, the singleton larger-base orientation, the near-extremal height classification and the exact finite controls. [Proof, replay and independent audit](../twohundredsixtyseventh/pair-height-sensitive.md)

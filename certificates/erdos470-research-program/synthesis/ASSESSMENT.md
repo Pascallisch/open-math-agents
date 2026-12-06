@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R269 supplies a symmetric positive remainder for two squared blocks and a fixed-core-deficiency all-height concentration bound O_{d,E}(N^(3/8)). Only the cube-smaller-base / square-larger-base regime survives at that scale. [Proof and audit](../twohundredsixtyninth/square-pair-symmetric.md)
+
 R268 uses size balance with the already proved R255 resultant to exclude the larger singleton at the maximal two-block concentration scale, uniformly in rank and core deficiency. [Proof and audit](../twohundredsixtyeighth/singleton-pair-concentration.md)
 
 R267 sharpens the small-excess second largest complete-block bound to O(N^(2/5)), with no rank bound. At the new balanced scale and bounded body deficiency, only square–singleton and square–square forms can remain; the general many-small-block regime stays open. [Argument and audit](../twohundredsixtyseventh/pair-height-sensitive.md)
