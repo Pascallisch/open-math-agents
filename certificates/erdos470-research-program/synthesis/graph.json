@@ -6324,6 +6324,21 @@
       "open_obligation": "Forcing a successful choice in every actual primitive odd crossing remains open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficiency-four-two-escaped-all-exponents",
+      "status": "internally independently audited exact theorem and independent normalized-table replays",
+      "statement_and_hypotheses": "Let odd H have deficiency 4 and proper-divisor center [g,H−4−g]. If fresh odd p<q both exceed H−2g−3, every abundant Hp^e q^f, e,f≥1, is semiperfect when g≤6, or when 15|H and g≤552. No rank or height limit.",
+      "attribution": "Director offset, saturation and two-square argument; first-abundance specialist forced-225 lemma and independent arithmetic and table audits",
+      "source": "../twohundredtwentyseventh/deficiency-four-two-escaped-rows.md",
+      "depends_on": [
+        "first-abundance-circular-gap-rows",
+        "signed-four-character-gate"
+      ],
+      "candidate_scope_and_significance": "Fully closes a concrete two-escaped-power first-abundance sector, including the repeated boundary where the singleton product is deficient.",
+      "open_obligation": "Other core deficiencies or profiles, mixed escaped and ordinary rows, and at least three new prime bases remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

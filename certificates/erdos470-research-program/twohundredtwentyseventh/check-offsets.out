@@ -1,0 +1,4 @@
+Odd deficiency-four cores below 794: [5]
+9 small divisors, 326 subset sums, 138 leading coefficients, 759 narrow gap cases
+552 endpoint replayed; selected seed at 553 and (T,delta)=(6,22) has residuals [420, 428, 442, 450, 486, 516, 530, 538, 552]
+All-height H=5 controls and repeated-row polynomial checks passed
