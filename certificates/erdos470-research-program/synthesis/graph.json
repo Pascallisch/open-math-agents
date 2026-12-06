@@ -6941,6 +6941,35 @@
       "open_obligation": "Allows such even-height support, and has no force where the lower bound is negative.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "coprime-odd-height-pointwise-profile",
+      "status": "internally independently audited scale-by-scale analytic theorem",
+      "statement_and_hypotheses": "Every subsequential cumulative odd-height reciprocal profile F obeys F+KF=A−S with nondecreasing slack S and positive delayed K of norm κ<1. The relaxed equality G bounds F pointwise and (1−κ)S≤G−F≤S.",
+      "attribution": "Director delayed Volterra comparison; Team Nonexistence independent audit",
+      "source": "../twohundredfortyeighth/coprime-profile-envelope.md",
+      "depends_on": [
+        "coprime-shifted-omission-spread"
+      ],
+      "candidate_scope_and_significance": "Single uniform constraint on every exponent scale rather than an aggregate endpoint.",
+      "open_obligation": "Does not imply realizability or give exact subset-sum coverage at small excess.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "coprime-profile-forced-slack",
+      "status": "internally independently audited stronger necessity including mixed heights",
+      "statement_and_hypotheses": "High early neighbors require fewer distinct early divisors. This forces slack S(4)≥D>0 and F(b)≤G(b)−(1−κ)D for b≥4, and excludes odd-height coprime 3-divisible candidates at spread ≤p^4.22 for large p.",
+      "attribution": "Director weighted collision proof and rational certificate; Team Nonexistence independent audit",
+      "source": "../twohundredfortyeighth/coprime-profile-envelope.md",
+      "depends_on": [
+        "coprime-odd-height-pointwise-profile",
+        "reciprocal-even-height-mass-alternative"
+      ],
+      "candidate_scope_and_significance": "Shows the simple differential relaxation cannot be saturated, and strengthens the mixed-height budget.",
+      "open_obligation": "Does not exclude wider supports or prove exact arithmetic facts in the small actual excess fringe.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+The coprime odd-height support now has a pointwise cumulative envelope across every prime scale, with a stability estimate and a strict gap between actual supports and the first-moment relaxation. As a corollary the squarefree excess-six spread exponent must exceed 4.22 once the least prime is large. The exact target arithmetic is not closed. [Profile and limitations](../twohundredfortyeighth/coprime-profile-envelope.md)
+
 Coprimality now quantitatively limits prime spread in the odd-height branch: the 3-divisible coprime squarefree family needs exponent at least 4.1920178… between the least and greatest base, rather than the Mertens baseline four. When heights are mixed and the exponent is at most four, an order-pmin number of distinct bases must have positive even height. [Spread and mixed-height theorem](../twohundredfortyseventh/coprime-spread-lower.md)
 
 The finite-modulus obstacle is now simultaneous with true strict primitive abundance, even in the rough squarefree coprime case. The proof concentrates a weighted independent prime set in every fixed-ratio shell, then tunes the final crossing in a chosen congruence class. The examples have large actual excess and are semiperfect; any exclusion based on arithmetic size remains in play. [Proof and finite control](../twohundredfortysixth/primitive-congruence-controls.md)
