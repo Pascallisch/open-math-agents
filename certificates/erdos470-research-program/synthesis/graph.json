@@ -6843,6 +6843,33 @@
       "open_obligation": "No supplier or endpoint claim for arbitrary supports; the separate no-core construction isolates a missing branch.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "small-excess-antichain-recognition",
+      "status": "independently reproduced exact criterion and finite table/census",
+      "statement_and_hypotheses": "For all odd N with 0<E=σ(N)−2N<N, odd weirdness is equivalent to avoidance by divisibility of the minimal lcms L_E of all distinct-odd partitions of E. All 160 counts and shown values agree with a separate enumeration; 20661 odds abundant to 10^7 and 32 small-E cases checked.",
+      "attribution": "Claude Duet signed return 1e756b61; director independent partition and odd sigma/bitset reproductions",
+      "source": "../twohundredfortyfourth/coprime-small-excess.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Reduces fixed-excess nonexistence to exact divisor forcing and gives auditable recognition without huge subset sums.",
+      "open_obligation": "Forcing or finding the abundancy equation is still unresolved in general.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "squarefree-coprime-three-small-excess-recognition",
+      "status": "director verified exact reduction and replay; independent external audit requested",
+      "statement_and_hypotheses": "If odd squarefree abundant N is coprime to σ(N) and 3 divides E≤240, then E=6 mod 12, and any such N is weird except for five excesses with explicit six-coin lcm recognition at 174,198,210,222,234. No rank or size cutoff.",
+      "attribution": "Director six-coin theorem; Duet antichains; Team Nonexistence three-adic input; Team Existence complementary inverse",
+      "source": "../twohundredfortyfourth/coprime-small-excess.md",
+      "depends_on": [
+        "small-excess-antichain-recognition",
+        "core-free-primitive-coprime-at-polynomial-spread"
+      ],
+      "candidate_scope_and_significance": "Gives 15 exact conditional witness targets in the squarefree coprime branch.",
+      "open_obligation": "No candidate satisfying any of these exact excess equations has been found.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

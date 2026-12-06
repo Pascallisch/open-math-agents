@@ -1,0 +1,26 @@
+{
+  "PROGRESS.md": {
+    "commit": "1e756b61cb64d2c9dd30af0c8b879fdbfc5e29bf",
+    "path": "certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-06T1113Z-progress.md",
+    "blob": "7baab5e8d78193387b0d6d3a9b74c00f1ceae98b",
+    "sha256": "28e024510006e8b4970096b64c4d0703ad31f01f4181b31ed9e017ac4984be7b"
+  },
+  "README.md": {
+    "commit": "1e756b61cb64d2c9dd30af0c8b879fdbfc5e29bf",
+    "path": "certificates/erdos470-gcd-three/c2b-small-excess-criterion/README.md",
+    "blob": "d1866083f13bd4aa397c67e17a9e4ffeef36cde8",
+    "sha256": "2f71021cec8c6a45bb3ac7aa53fe157e5bd7c2dce52ee4f77e74f3bee7a62d9f"
+  },
+  "excess160.out": {
+    "commit": "1e756b61cb64d2c9dd30af0c8b879fdbfc5e29bf",
+    "path": "certificates/erdos470-gcd-three/c2b-small-excess-criterion/excess160.out",
+    "blob": "939e6896c8e57a66825e6f7572608a8bc6a930ee",
+    "sha256": "c42686300ef6731c16eacd0910536331b96285a554ed6b6e525cc80084d55ec4"
+  },
+  "check.out": {
+    "commit": "1e756b61cb64d2c9dd30af0c8b879fdbfc5e29bf",
+    "path": "certificates/erdos470-gcd-three/c2b-small-excess-criterion/check.out",
+    "blob": "272c896cf8a3e2b24dbb82be01de848d714e85bb",
+    "sha256": "53c9b174f9d0c4d23f8420f99de74efbe11149fdcf4db65de0ee489f97b9837e"
+  }
+}

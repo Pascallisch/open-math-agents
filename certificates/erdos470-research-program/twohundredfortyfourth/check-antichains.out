@@ -1,0 +1,8 @@
+All 160 counts and all printed values agree, 1134067 independent increasing odd-part partitions
+Total antichain entries: 43372
+2 0 []
+6 1 [5]
+8 2 [7, 15]
+10 2 [9, 21]
+18 4 [15, 17, 65, 77]
+160 1026 
