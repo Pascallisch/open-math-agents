@@ -4836,6 +4836,49 @@
       "open_obligation": "Does not establish nonexistence of 3-free almost 2-hyperperfect T or a qualifying near-triple M.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficiency-six-cross-block-13",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "Let H=105 K V² with exact deficiency six, K squarefree and gcd(KV,105)=1. For any positive even 13 exponent β and d|β+1, (σ(13^(d−1))/K)=(-1)^((d−1)/2)(3/K)^v3(d). Thus β=2 mod6 forces (K/61)=-1, and a sole odd base p cannot divide β+1.",
+      "attribution": "Director exact output-kernel synthesis with Thing 2 parity inputs; Team Nonexistence independent algebra and coprimality audit",
+      "source": "../hundredeightythird/cross-block-deficiency-six.md",
+      "depends_on": [
+        "deficiency-six-odd-half-index-reciprocity"
+      ],
+      "candidate_scope_and_significance": "A cross-block restriction at arbitrary height and rank, including many odd blocks for the K/61 consequence.",
+      "open_obligation": "Mixed kernels and other even exponents remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "unique-odd-rank-thirteen-weighted-core",
+      "status": "internally independently checked theorem and exact finite filters",
+      "statement_and_hypotheses": "For H=105·13^β times five fresh powers at even β≥2, exact deficiency six and a unique odd outsider exponent, H>2.53·10^28; if that odd exponent≥3, H>2.45·10^35. At β=2 the marked prime is at least 947.",
+      "attribution": "Director mixed prime-character synthesis and weighted AM–GM; independent Team Nonexistence proof audit",
+      "source": "../hundredeightythird/single-odd-weighted-height.md",
+      "depends_on": [
+        "deficiency-six-cross-block-13",
+        "rank-thirteen-core-height-free-first-ceiling"
+      ],
+      "candidate_scope_and_significance": "Removes the unique odd block from the first-prime position at β=2 and identifies exactly two possible exponent patterns below 10^32.",
+      "open_obligation": "Bounds only the stipulated unique-odd family and not global rank thirteen.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "unique-odd-rank-thirteen-terminal-height",
+      "status": "director exact computation with independent static audit",
+      "statement_and_hypotheses": "The same unique-odd deficiency-six core H exceeds 10^32. Below that height only β=2 or 4, four new squared bases and one singleton marked p are possible. Exact q-row traversal then linear terminal inversion returns no solutions over 61,220,702 terminal tests.",
+      "attribution": "Director exact C++ terminal replay; Team Nonexistence independent static coverage and arithmetic audit",
+      "source": "../hundredeightythird/unique-odd-terminal-inversion.md",
+      "depends_on": [
+        "unique-odd-rank-thirteen-weighted-core"
+      ],
+      "candidate_scope_and_significance": "Per-profile lower height bound after a structural reduction using arithmetic across blocks. Where the existing exterior reduction holds it gives N>1.99·10^160.",
+      "open_obligation": "No upper bound on core height; mixed odd and all-even models are not covered.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

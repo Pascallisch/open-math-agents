@@ -298,3 +298,7 @@ Duet's signed proof, checked independently by the director and Team Nonexistence
 ### A finite height result need not inherit an all-height prime cutoff
 
 Thing 2's core-height result now has an independent exact traversal using an analytic first-prime bound of 523, with the newly necessary seed-height-six profile included. The previously reported all-height first-prime exclusions are separate. At arbitrary size the even cyclotomic reciprocity has also been extended to odd divisors of the exponent half-index. If the half-index is divisible by three, it must contain that prime only once and all its other prime divisors must be 1 mod4. This applies only to the precise rank-unrestricted single-odd deficiency-six equation. Primary literature identifies the exact near-triple core catalogue and bounds the distinct almost 2-hyperperfect input, without settling either open construction.
+
+### The even block can impose a sign on the odd kernel
+
+At exact deficiency six, the 13-block can force a negative quadratic character on the product of all odd-exponent primes, without a support cutoff. In the unique odd case it also forbids the marked prime itself from dividing the even 13 exponent plus one. Joining the new signs with the odd half-index argument forces the β=2 marked prime to be at least 947. This prevents it from being the first of the five fresh bases, and weighted arithmetic makes a four-square, one-singleton inversion sufficient throughout the new exact height window.

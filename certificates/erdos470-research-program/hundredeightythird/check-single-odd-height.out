@@ -1,0 +1,4 @@
+first necessary-sign primes: general 947, even half-index 2531
+unique odd H > 2.53e28; a>=3 H > 2.45e35; extra even repetition H > 2.84e33
+beta=4 marked lower bound 131 checked independently
+1e32 result records: 61,459,448 prime steps, 61,220,702 terminal checks, zero hits
