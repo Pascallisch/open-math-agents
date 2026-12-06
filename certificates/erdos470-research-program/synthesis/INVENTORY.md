@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R211 personally checked the real and x-adic binomial argument, reviewed seven signed Duet artifacts and independently reproduced the exact negative constraints respecting the use of prime overcovers. [New proof](../twohundredeleventh/primitive-square-layer-powers.md) · [Signed intake](../twohundredeleventh/incoming/duet/INTAKE.md)
+
 R210: personally checked the valuation and size proof, both exact root-exception computations, the fresh Dot R1 verdict and its D=4 parity screen. Pinned scope and unpublished general bridges are distinct. [New argument](../twohundredtenth/square-successor-cycle.md) · [Referee intake](../twohundredtenth/incoming/dot/INTAKE.md)
 
 R209 supplement completed: read all partner derivations, checked both exact comparison paths and the independent 574-row prime enumeration. The ramified even branch closes at all heights under the stated output and three-even hypotheses. [Evidence](../twohundredninth/ramified-mixed-exclusion.md)

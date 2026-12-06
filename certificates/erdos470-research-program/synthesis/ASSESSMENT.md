@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+The remaining square-successor lane now has genuine arithmetic restrictions at unbounded height. The exponent of any long-layer power is coprime to its input prime and q(q−1), and its selected primary parts divide the input prime minus one. Duet’s signed return separately closes the square window q≤19 and one bounded pure-pure-mixed window, both independently reproduced. [Analytic proof](../twohundredeleventh/primitive-square-layer-powers.md) · [Duet intake](../twohundredeleventh/incoming/duet/INTAKE.md)
+
 In the three-even family with two large outputs, two square successors would force a crossed pair of prime repunits. Exact valuations make the product of the output powers divisible by the product of the lengths, but the size forces it smaller than that product. Thus at most one square successor remains and a mixed prime successor is necessary. Distinct-length residuals remain open. [Cross-cycle and root exceptions](../twohundredtenth/square-successor-cycle.md)
 
 Both exact computations now exclude ramification in the three-even, two-large-output family. The initial quotient and its possible second mixed partner give a finite joint support test, with 65,827 identical comparisons and no survivors. The remaining even mixed blocks have two primitive output orders. [Joint ramified-lane certificate](../twohundredninth/ramified-mixed-exclusion.md)

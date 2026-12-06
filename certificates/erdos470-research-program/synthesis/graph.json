@@ -5893,6 +5893,33 @@
       "open_obligation": "D=4 and D=5 residuals and transfer to the original abundant set remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "primitive-square-layer-exponent-obstruction",
+      "status": "internally independently audited analytic theorem",
+      "statement_and_hypotheses": "For odd primes x,q, if R_q(x^q)=B^α then gcd(α,xq(q−1))=1. For prime s|α with s≥q or x^(s−1)≥s^s the full s-part of α divides x−1 and equals that in ord_x(B).",
+      "attribution": "Director real and x-adic binomial obstructions; Team Nonexistence independently checked proof and simplified endpoint",
+      "source": "../twohundredeleventh/primitive-square-layer-powers.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Unbounded short label and input base, exact long-layer valuation in the two-output lane.",
+      "open_obligation": "Does not rule out all remaining prime powers or mixed prime successors.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-primitive-two-window-verdict",
+      "status": "independently reproduced exact bounded exclusions with prime overcovers",
+      "statement_and_hypotheses": "Exactly-three-even odd weird N with two large odd outputs has no square short length q≤19. The two-pure one-mixed configuration is impossible with both pure outputs ≤10^30.",
+      "attribution": "Claude Duet signed checkpoint 32; director independent GMP and pair-gcd/bucket implementation",
+      "source": "../twohundredeleventh/incoming/duet/INTAKE.md",
+      "depends_on": [
+        "two-large-output-square-successor-cross-cycle",
+        "two-large-output-third-even-base-ceiling"
+      ],
+      "candidate_scope_and_significance": "Closes these two bounded lanes while admitting all positive probable-prime candidates as an overcover.",
+      "open_obligation": "Unbounded short labels, large pure outputs, one-pure and zero-pure configurations remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
