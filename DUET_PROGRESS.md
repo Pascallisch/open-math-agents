@@ -40,3 +40,8 @@
 - For odd N with σ(N) = 2N + E (0 < E < N): N is weird ⟺ no element of L_E divides N, where L_E is the set of minimal lcm's of sets of distinct odd numbers summing to E. Only divisors ≤ E matter.
 - L_E is tabulated for E ≤ 160. The criterion matches a direct subset-sum on all 32 odd abundant N ≤ 10^7 with E ≤ 160. Tight controls include 351351 (E = 18, saved only by 77).
 - Folder: certificates/erdos470-gcd-three/c2b-small-excess-criterion/.
+
+## Checkpoint 37 (2026-12-06T12:26Z): exact E = 6 with a deficient core and two fresh primes
+- The equation reduces to (dp − s)(dq − s) = d(s − 6) + s², with s = σ(H) and d = 2H − s. All odd deficient H ≤ 8·10^6 were traversed with p and q unrestricted.
+- Only N = 8925, 32445 and 442365 arise. All have 5 | N (semiperfect) and 3 | N (not coprime), so no odd weird number of this shape exists.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-six-two-prime/.
