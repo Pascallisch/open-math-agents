@@ -1,0 +1,3 @@
+first seven allowed exterior primes [6143, 6911, 8191, 8747, 13121, 15551, 23327]
+failed-prefix floor 801127281222317208454341501224595
+first failed prime > 2.66e32; N > 5.68e97 in the no-excess-six-divisor branch

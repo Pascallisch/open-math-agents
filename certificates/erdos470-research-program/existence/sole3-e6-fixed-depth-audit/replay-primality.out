@@ -1,0 +1,8 @@
+depth 1 nodes [(0, 272)] arithmetic hits 0 examples []
+depth 2 nodes [(0, 272), (1, 292)] arithmetic hits 0 examples []
+depth 3 nodes [(0, 272), (1, 563), (2, 893)] arithmetic hits 0 examples []
+depth 4 nodes [(0, 272), (1, 845), (2, 1758), (3, 2462)] arithmetic hits 0 examples []
+depth 5 nodes [(0, 272), (1, 1117), (2, 2644), (3, 4939), (4, 7204)] arithmetic hits 0 examples []
+depth 6 nodes [(0, 272), (1, 1325), (2, 3503), (3, 7457), (4, 14480), (5, 20586)] arithmetic hits 0 examples []
+depth 7 nodes [(0, 272), (1, 1476), (2, 4264), (3, 9850), (4, 21639), (5, 40757), (6, 52654)] arithmetic hits 0 examples []
+depth 8 nodes [(0, 272), (1, 1577), (2, 4889), (3, 12282), (4, 28920), (5, 61121), (6, 105415), (7, 123843)] arithmetic hits 0 examples []

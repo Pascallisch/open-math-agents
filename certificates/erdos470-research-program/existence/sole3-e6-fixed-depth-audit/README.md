@@ -1,0 +1,7 @@
+# Independent E=6 fixed-depth replay
+
+For the 272 five-free starter masks in `twohundredth/starter-profiles.json`, `check-primality.py 8` checks all extensions by 1 through 8 fresh, increasing prime bases above 5000, without a size cutoff. The independently generated shifted-smooth candidates use SymPy's primality predicate, while the exact terminal inversion accepts even composite shifted-smooth outputs. At every recursive node the first impossible integer upper endpoint is found by exact binary search, rather than retaining the larger doubled bound. `replay-primality.out` records zero arithmetic terminal hits at every depth.
+
+For a more relaxed cross-check, `check.py` admits every odd shifted-smooth number as an intermediate base, whether prime or composite. `replay.out` records zero arithmetic hits through depth 4. The prime-filtered run may accept probable primes above SymPy's deterministic range, which only enlarges the search; its primality test must not reject a true prime.
+
+Completeness: at a deficient prefix H with S=σ(H), D=2H−S>0, and t remaining bases all at least q, index is at most (S/H)((q+1)/q)^t. The first q with S(q+1)^t≤2Hq^t is therefore an exclusion bound. Actual proper prefixes must be deficient: if a proper prefix P were nondeficient, then E(PR)≥2P(σ(R)−R)>6 for the nontrivial, coprime remaining squarefree product R. For the last prime, equality forces q=(S−6)/D. This is a fixed-depth result conditional on the supplied starter catalog, not an unbounded-rank exclusion.

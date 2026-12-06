@@ -351,3 +351,6 @@ The divisor-sum support now has a uniform weighted abundance obstruction. When a
 
 
 Sole-output-3 progress now constrains every hypothetical weird example at unbounded rank: its ≤5000 prime part is one of 1,990 deficient masks and must have index exceeding 2400/1201, and among multiples of 1155 a failed first-abundance fold needs a logarithmically small preceding deficiency. The specialist launched for direct overlap gives the exact low-excess obstruction below twice the least prime. [Palette and gap](../hundredninetyninth/sole3-palette-and-first-gap.md) · [Specialist return](../first-abundance/first-return.md).
+
+
+The sole-output-3 class now requires ≥9 distinct input primes above 5000 (≥14 total), with no upper prime-size constraint in the exclusion. If no odd weird excess-six divisor occurs, it requires a prime >2.66e32 and N>5.68e97. This uses the full starter catalogue, exact profile propagation, the First Abundance terminal bridge and independent fixed-depth/low-excess tests. It does not apply to unrestricted output support. [Proof](../twohundredth/sole-three-nine-large-primes.md)

@@ -5461,6 +5461,51 @@
       "open_obligation": "Exclude nonrepresentable tiny positive E or find an actual example; the scan through 10^6 is not general.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-abundance-terminal-center-bridge",
+      "status": "internally checked conditional overlap theorem",
+      "statement_and_hypotheses": "For a fresh terminal p and deficient K proper center [g,s−g], a single t in the proper subset sums with δ+2g−1≤pt≤s−2g+1 bridges through σ(K)−g. At a repeated terminal prime s−E≥2p, so the predecessor center suffices if g≤2p and E≥g.",
+      "attribution": "First Abundance specialist, director literal replay and analytic audit",
+      "source": "../first-abundance/terminal-center-bridge.md",
+      "depends_on": [
+        "first-abundance-pigeonhole-proposal",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Direct overlap need not require the full fold or a positive cardinality margin.",
+      "open_obligation": "No universal center, no exclusion of the tiny excess cases.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-three-full-starter-profiles",
+      "status": "independently reproduced exact interval profile catalogue",
+      "statement_and_hypotheses": "All 1990 sole-3 starter masks have proper center with g≤26, Δ≤3, relative width >499/500, and the only missed eligible low excess is 6 on exactly 272 five-free masks.",
+      "attribution": "Director bitset construction and independent interval-merging replay; Team Nonexistence variable-starter theorem",
+      "source": "../twohundredth/sole-three-nine-large-primes.md",
+      "depends_on": [
+        "sole-three-deficient-small-palette",
+        "sole-three-1155-logarithmic-first-gap"
+      ],
+      "candidate_scope_and_significance": "Removes every unprofiled starting mask from the unbounded-rank reduction.",
+      "open_obligation": "Handle arbitrarily late failed folds or excess six.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-three-nine-primes-threshold",
+      "status": "internally audited theorem and two exact unbounded-height fixed-depth replays",
+      "statement_and_hypotheses": "Every odd weird N with sole odd output prime 3 has at least nine distinct primes above 5000 and at least fourteen total. Either it contains a weird excess-six divisor, or its largest prime exceeds 2.66e32 and N exceeds 5.68e97.",
+      "attribution": "Director joint proof and fixed-depth fold tests; First Abundance terminal bridge; Team Nonexistence count audit; Team Existence independent exact excess-six replay",
+      "source": "../twohundredth/sole-three-nine-large-primes.md",
+      "depends_on": [
+        "sole-three-full-starter-profiles",
+        "first-abundance-terminal-center-bridge"
+      ],
+      "candidate_scope_and_significance": "Excludes the whole sole-output-3 family with at most eight exterior primes, independent of their size.",
+      "open_obligation": "Remaining excess six or later logarithmically near-perfect failure, and all different output factors.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
