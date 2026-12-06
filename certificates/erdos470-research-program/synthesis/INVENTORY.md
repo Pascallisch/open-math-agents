@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R331 records the first-abundance specialist’s forcing theorem, the director product lemma and independent audit, plus exact controls. All 256 additional wide resultants, including four long retries, have recursive primality and complete small-divisor checks. [R331 evidence](../threehundredthirtyfirst/RESUME.md)
+
 R330 preserves Dot’s real R327 ACK and report, validates the 250,500 odd-target controls exactly, and proves the simultaneous partial-prime-power cut. The first-lane paired-CRT continuation is tracked locally as exact finite computation. [Research record](../threehundredthirtieth/RESUME.md)
 
 R329 independently regenerated every second-crossing CRT state by a second exact profile without the pole prefilter, then verified all 3,264 complete factor certificates. Team Existence independently checked the ordering and every eliminated residue slot. The new local prime mask uses a rank-free unordered-pair count. [R329 artifacts](../threehundredtwentyninth/RESUME.md)

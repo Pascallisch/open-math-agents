@@ -8944,6 +8944,49 @@
       "open_obligation": "No universal hit after the compression is shown.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-abundance-dominant-power-cut-duality",
+      "status": "independently checked forcing and exact actual-excess controls",
+      "statement_and_hypotheses": "For strictly primitive odd abundant N=Qh, Q=p^a, predecessor deficiency d, a top-power cutoff is forced when Q·lpf(h)+p>σ(h), in particular when Q²·lpf(h)≥2N. Any eligible partial cut has both exact complementary targets D_j and D_j+p^j in the truncated core criterion.",
+      "attribution": "First-Abundance specialist derivation and actual controls, director independent replay, Pascal antecedent deletion identity",
+      "source": "../threehundredthirtyfirst/multiple-power-cut-obstruction.md",
+      "depends_on": [
+        "low-target-partial-prime-power-cuts"
+      ],
+      "candidate_scope_and_significance": "Dominant blocks force exact reduction at actual excess, and 8925 shows one literal optional coin can be essential.",
+      "open_obligation": "Does not imply either dual target always hits.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-abundance-simultaneous-cut-product-obstruction",
+      "status": "internally independently audited rank-free structural inequality",
+      "statement_and_hypotheses": "For any k eligible cuts b_i within full blocks Q_i, remaining H, second cofactor least primes s_i and normalized predecessor deficiencies δ_i, product[(b_i/Q_i)s_i+δ_i]>σ(H)^k product Q_i^(k−2) product I(Q_i)^(k−1). At most one distinct prime base of any odd abundant N can pass the coarse forcing b_i s_i+p_i>σ(N/Q_i).",
+      "attribution": "Director product lemma, First-Abundance specialist independently audited normalization, strict thresholds and index-strengthened pair consequence",
+      "source": "../threehundredthirtyfirst/multiple-power-cut-obstruction.md",
+      "depends_on": [
+        "first-abundance-dominant-power-cut-duality"
+      ],
+      "candidate_scope_and_significance": "Uncovers a real dependence between simultaneous actual cuts and prevents a naive rank-general iteration of the dominant cutoff.",
+      "open_obligation": "Actual multiple cuts may occur and hitting the excess remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank13-first-crossing-next-256-wide-exact",
+      "status": "factor-based exact scoped exclusions with independent no-factoring replay",
+      "statement_and_hypotheses": "The next 256 widest outstanding terminal CRT states in the scoped square-13/p1=101 first crossing have been excluded by exact resultants and all their smaller divisors. Initial 252 exact and four retries all verify.",
+      "attribution": "Director factor certificates, full recursive Lucas and exact divisor replay independently of factoring routine",
+      "source": "../threehundredthirtyfirst/first-lane-receipt.md",
+      "depends_on": [
+        "rank13-1365-square13-singletons-only-first-crossing",
+        "terminal-core-prime-mask-product-density"
+      ],
+      "candidate_scope_and_significance": "Eliminates 8.8036e18 formal progression slots without a raw virtual scan.",
+      "open_obligation": "The remaining first-crossing states and general Erdős 470(i) stay open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
