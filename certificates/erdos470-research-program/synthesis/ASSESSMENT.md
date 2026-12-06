@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+A fourth-order expansion now recovers the core by nearest-integer rounding from a critical-width exterior gap tuple, a bounded integer and the exponent classes 1, 2 or at least 3. This does not independently narrow the old spread bound; it removes the scan over the core within the critical-width route. Wide packets remain open. [Exact inversion](../twohundredthirteenth/critical-gap-inversion.md)
+
 The small-ramified case now forces very high rank even when the total input rank and all exponents are unrestricted. Its normalized ramified layer cannot be a higher power at any of the 4,912 small base/order pairs, and there is at most one other small even block. Distinct-prime saturation proves at least 24,475 large even blocks and 266,618 decimal digits in this family. Among three or more small even blocks, all but at most two are prime-length primitive mixed. [Arbitrary-rank proof and replays](../twohundredtwelfth/ramified-small-rank.md)
 
 The remaining square-successor lane now has genuine arithmetic restrictions at unbounded height. The exponent of any long-layer power is coprime to its input prime and q(q−1), and its selected primary parts divide the input prime minus one. Duet’s signed return separately closes the square window q≤19 and one bounded pure-pure-mixed window, both independently reproduced. [Analytic proof](../twohundredeleventh/primitive-square-layer-powers.md) · [Duet intake](../twohundredeleventh/incoming/duet/INTAKE.md)

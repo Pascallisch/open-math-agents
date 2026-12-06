@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R213 personally rechecked the earlier all-rank variance and exponent limits before proving the next-order inverse. The resulting candidate map is at arbitrary exponent height, with effective error. Independent audit and exact series controls are preserved. [Evidence](../twohundredthirteenth/critical-gap-inversion.md)
+
 R212 independently checked both normalizations and the exact counts, the pure partner reduction, and two distinct-prime saturation replays. This is a conditional arbitrary-rank finding on odd abundant numbers, not an unconditional digit bound on odd weird numbers. [Full evidence](../twohundredtwelfth/ramified-small-rank.md)
 
 R211 personally checked the real and x-adic binomial argument, reviewed seven signed Duet artifacts and independently reproduced the exact negative constraints respecting the use of prime overcovers. [New proof](../twohundredeleventh/primitive-square-layer-powers.md) · [Signed intake](../twohundredeleventh/incoming/duet/INTAKE.md)
