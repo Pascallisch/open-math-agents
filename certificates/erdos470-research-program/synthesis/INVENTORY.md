@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R212 independently checked both normalizations and the exact counts, the pure partner reduction, and two distinct-prime saturation replays. This is a conditional arbitrary-rank finding on odd abundant numbers, not an unconditional digit bound on odd weird numbers. [Full evidence](../twohundredtwelfth/ramified-small-rank.md)
+
 R211 personally checked the real and x-adic binomial argument, reviewed seven signed Duet artifacts and independently reproduced the exact negative constraints respecting the use of prime overcovers. [New proof](../twohundredeleventh/primitive-square-layer-powers.md) · [Signed intake](../twohundredeleventh/incoming/duet/INTAKE.md)
 
 R210: personally checked the valuation and size proof, both exact root-exception computations, the fresh Dot R1 verdict and its D=4 parity screen. Pinned scope and unpublished general bridges are distinct. [New argument](../twohundredtenth/square-successor-cycle.md) · [Referee intake](../twohundredtenth/incoming/dot/INTAKE.md)

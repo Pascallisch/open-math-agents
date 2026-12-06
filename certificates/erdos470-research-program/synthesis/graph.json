@@ -5920,6 +5920,66 @@
       "open_obligation": "Unbounded short labels, large pure outputs, one-pure and zero-pure configurations remain.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "ramified-small-even-arbitrary-rank",
+      "status": "independently reproduced exact block analysis, and internally independently audited proof",
+      "statement_and_hypotheses": "For odd N with exactly two odd σ(N) outputs above 313 and a ramified even base ≤100000, that ramified block has the smaller output as its successor and its normalized repunit is not a proper power. At most two even bases are ≤100000, and base 5 is not even.",
+      "attribution": "Director proof and two exact computational methods; Team Nonexistence block and deletion audit",
+      "source": "../twohundredtwelfth/ramified-small-rank.md",
+      "depends_on": [
+        "two-large-output-three-even-no-ramification",
+        "sole-large-output-952-even-exponents"
+      ],
+      "candidate_scope_and_significance": "Extends ramified-partner exclusion to arbitrary input rank at the small-base source threshold.",
+      "open_obligation": "Does not exclude ramified bases >100000 or prove that this output support is impossible.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "ramified-small-rank-and-digit-floor",
+      "status": "independently reproduced exact saturation and rational logarithm bounds",
+      "statement_and_hypotheses": "If the preceding family is abundant, at least 24475 even bases exceed 100000, its maximum even base is ≥402847, and its decimal length is at least 266618. If base 3 is not even the bounds are 33240, 517087, 362771.",
+      "attribution": "Director exact unsigned arithmetic comparisons and distinct-prime argument; Team Nonexistence independently checked envelopes",
+      "source": "../twohundredtwelfth/ramified-small-rank.md",
+      "depends_on": [
+        "ramified-small-even-arbitrary-rank",
+        "two-large-output-uniform-index-gap",
+        "two-large-output-small-mersenne-unique"
+      ],
+      "candidate_scope_and_significance": "Extremely high rank in an arbitrary-height class of odd abundant integers, not just weird integers.",
+      "open_obligation": "Conditional on a small ramified block and two large odd outputs.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-large-output-many-dual-small-blocks",
+      "status": "internally independently audited deduction",
+      "statement_and_hypotheses": "For odd N with exactly two odd σ(N) outputs above 313 and s≥3 even bases ≤100000, at least s−2 of those blocks are mixed at an odd prime length with both outputs primitive.",
+      "attribution": "Director synthesis from ramified and crossed-square results; Team Nonexistence taxonomy audit",
+      "source": "../twohundredtwelfth/ramified-small-rank.md",
+      "depends_on": [
+        "ramified-small-even-arbitrary-rank",
+        "two-large-output-square-successor-cross-cycle"
+      ],
+      "candidate_scope_and_significance": "Prioritizes the primitive prime-order family at arbitrary total rank.",
+      "open_obligation": "Does not rule out the required configuration of small primitive blocks.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-rank13-height-ten26-receipt",
+      "status": "collaborator result with independently verified manifests and arithmetic; full traversal not independently replayed",
+      "statement_and_hypotheses": "Thing 2 reports H>10^26 and N>1.99×10^130 in the rank-thirteen 1365 family. Director independently checked 36/52 exact budget patterns, both manifests and the wheel necessity.",
+      "attribution": "Thing 2 original height runs; director independent coverage and arithmetic checks",
+      "source": "../twohundredtwelfth/incoming/thing2/INTAKE.md",
+      "depends_on": [
+        "thing2-complementary-factor-crt"
+      ],
+      "candidate_scope_and_significance": "Further bounded height progress within one explicit family.",
+      "open_obligation": "Independent full traversal and the 229 and 227 shards remain distinct obligations.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
