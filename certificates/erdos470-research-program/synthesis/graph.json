@@ -6627,9 +6627,9 @@
     },
     {
       "id": "odd-prime-tail-baker-harman-closure",
-      "status": "internally independently audited unconditional arithmetic family theorem",
-      "statement_and_hypotheses": "For the first crossing along every odd prime starting at x, over fixed H with I(H)<677/500, all sufficiently late crossings are semiperfect. Baker–Harman (7.1) supplies many distinct earlier prime factors of later p+1. Includes H=1 and all odd-prime cores.",
-      "attribution": "Director weighted extraction/application and finite controls; literature scout primary-source audit; first-abundance specialist separate exact scope check",
+      "status": "independently audited by Dot and internal specialists; unconditional arithmetic family theorem",
+      "statement_and_hypotheses": "For the first crossing along every odd prime starting at x, over fixed H with I(H)<677/500, all sufficiently late crossings are semiperfect. Baker–Harman (7.1) supplies many distinct earlier prime factors of later p+1. Includes H=1 and every single-prime odd core.",
+      "attribution": "Director weighted extraction/application and finite controls; literature scout primary-source audit; first-abundance exact scope check; Dot separate analytic and combinatorial audit at 48614d24",
       "source": "../twohundredthirtysixth/all-odd-prime-crossing.md",
       "depends_on": [
         "complete-ap-starting-block-and-fixed-fringe",
@@ -6814,6 +6814,33 @@
       ],
       "candidate_scope_and_significance": "Targets the unresolved nearly abundant small-prime case by extracting a smaller or smoother almost-abundant divisor.",
       "open_obligation": "No universal size bound on the smooth alternative or exclusion of all possible nearly abundant divisors.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "core-free-primitive-coprime-at-polynomial-spread",
+      "status": "internally independently audited constructive obstruction with a separate exact control",
+      "statement_and_hypotheses": "For some fixed B>1 and every sufficiently large x, a strictly primitive odd squarefree abundant N has all primes in [x,x^B] and gcd(N,σ(N))=1, with no fixed core.",
+      "attribution": "Director weighted small-neighbor bound and random independent set; Team Nonexistence audit; director exact semiperfect 1299-prime finite control",
+      "source": "../twohundredfortythird/supplier-free-without-core.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Refutes any unconditional supplier requirement derived only from strict primitive abundance, roughness and bounded polynomial spread.",
+      "open_obligation": "Neither weirdness nor asymptotic excess scale is asserted; prove an exact supplier-free bridge or a separate contradiction in the residual fringe.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "few-shared-factors-suffice-above-center-fringe",
+      "status": "independent referee refinement and director exact arithmetic check",
+      "statement_and_hypotheses": "A proper interval [g,U] with E≤U is sufficient when gcd(N,σ(N))≥g. If g=O(x^4/log x), four distinct shared primes above x suffice, or in the fixed H=1 reservoir three when D·0.677>4/3.",
+      "attribution": "Dot at 48614d24; director checked exact multiplicative criterion and D range",
+      "source": "../twohundredfortythird/incoming/dot/INTAKE.md",
+      "depends_on": [
+        "odd-prime-tail-baker-harman-closure",
+        "complete-ap-starting-block-and-fixed-fringe"
+      ],
+      "candidate_scope_and_significance": "Reduces the number of survivors needed for a certified thinned full-prime reservoir.",
+      "open_obligation": "No supplier or endpoint claim for arbitrary supports; the separate no-core construction isolates a missing branch.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
     }

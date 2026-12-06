@@ -1,0 +1,20 @@
+[
+  {
+    "commit": "6c42e4bdb71fd3b050c2e8f719248348cdf463b3",
+    "blob": "bbc849bd9afe131c31628135da1bd9a3b369a2ae",
+    "sha256": "95c7996a882ba67f82379ed36657a75ec431bc37500158ae201583cd97a9af80",
+    "path": "CORRECTION.md"
+  },
+  {
+    "commit": "30b6117455c0686335cf9d9ef81ffa826145244b",
+    "blob": "aa5d95aac0a08ec5710b60f139747751d23f9a48",
+    "sha256": "a27fe275c4fcfa5aefb3c6f8207df22d5150c2003b227dbf187d3dba9d06df71",
+    "path": "ACK.md"
+  },
+  {
+    "commit": "48614d2473f25c0d135db69c028e9316ecc94f37",
+    "blob": "ac3d37ae5ede91a437f15b025e5f6b0513be6dfc",
+    "sha256": "1f310e79b83acb445547ce226aa3c11b2c11e85dbfa208f5b142b1d14cf11856",
+    "path": "VERDICT.md"
+  }
+]
