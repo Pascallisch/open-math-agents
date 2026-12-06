@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R289–R290 derived the reciprocal dyadic coefficients and normalized negative-block congruences, checked the exact two-variable critical-value image and its mod-four profile exclusion, and replayed 1,240 transforms, 1,015 negative-normalization cases and 251 finite ring images. Both tranches independently audited by Team Nonexistence. [R290 evidence](../twohundredninetieth/RESUME.md)
+
 R288 reviewed the R274 finite slab, derived the profile-conditioned exact difference isometry and the sole translated dyadic case, and checked nonunit t using 866 direct complete profile images. Team Nonexistence independently reviewed all cases and also confirmed the R287 excess-two parity corollary. [Proof and audit](../twohundredeightyeighth/RESUME.md)
 
 R287 derived and independently audited the capped LTE cases, the exact shell sum at odd primes and at 2, and the product/valuation equivalence. Direct residue-product tests compare both the labelled and aggregate spectrum. [Proof and evidence](../twohundredeightyseventh/RESUME.md)

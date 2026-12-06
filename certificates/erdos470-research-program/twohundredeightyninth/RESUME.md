@@ -1,0 +1,3 @@
+# Resumption R289 — singular dyadic exact-excess-two branch
+
+The reciprocal-coordinate transformation gives a complete two-odd-height classification when both odd blocks have divisor-sum valuation one, with signs fixed. For the sole positive odd block it gives a quadratic obstruction/criterion to the first meaningful powers of two. In the large-even-height sole negative profile it forces the odd height to be 11 modulo 16 in the fully undominated regime, with stronger explicit height-dependent congruences. All apply without rank restrictions in their stated cases. [Proof and audit](singular-dyadic-excess-two.md). No integer witness follows; the separate [R290](../twohundredninetieth/RESUME.md) eliminates the two active coordinates in an additional sole-positive regime.

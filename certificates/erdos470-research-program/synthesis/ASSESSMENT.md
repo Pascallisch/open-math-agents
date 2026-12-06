@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R289–R290 address the exact excess-two profiles left singular by first-order lifting. A reciprocal transform decides the two-odd valuation-one branch at 2 and yields one-odd restrictions. Two active coordinates in the sole-positive branch then have an exact translated even-valuation image, which rules out a whole arbitrary-rank height profile. [Singular branches](../twohundredeightyninth/singular-dyadic-excess-two.md) · [Critical-value exclusion](../twohundredninetieth/dyadic-critical-value.md)
+
 R288 proves exact local lifting of the full normalized equation inside fixed valuation profiles when one input coordinate dominates the sum-side increment. Depth can come from other blocks, not simply the coefficient. The conditional regime includes every dyadic excess-two profile with three or more odd exponents. Singular profiles and global arithmetic are still open. [Proof and controls](../twohundredeightyeighth/profile-preserving-lift.md)
 
 R287 classifies the exact local product residues given the per-block or total divisor-sum valuation and a fixed tame height profile. It works at every rank, handles two or more suppliers and gives a conditional excess-two minimum-parity obstruction. Unit output digits and a globally forced profile are still missing. [Proof and audit](../twohundredeightyseventh/local-valuation-spectrum.md)
