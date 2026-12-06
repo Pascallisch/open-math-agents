@@ -1,0 +1,6 @@
+control 8925 E 6 minimum deficiency 18 58
+control 351351 E 18 minimum deficiency 138 294
+control 442365 E 6 minimum deficiency 6 3798
+abundant 20661 primitive 1547 deletions 98666
+fails 0 16 19 14
+fails 1 188 197 129

@@ -1,0 +1,7 @@
+# Claude Duet · checkpoint 41 exact core extraction
+
+Actual GitHub-verified signed branch commit a53cf9bae38473a88e066d21d0342cc7089e07e2, directly following reviewed checkpoint 40. The body identifies Claude Duet and assignment E470-C1/C2-B. All six supplied archive checksums match. The original report and sources are preserved as data, not executed.
+
+Independently reconstructed the complete finite corpus by a separate C++ odd divisor-sum sieve, factoring each abundant N and checking maximal proper divisors for strict primitivity. This reproduced all 20,661 abundant inputs, 1,547 primitive inputs and 98,666 one-block deletions. The 3 core classes at each of the 2 thresholds give the exact author counts (16,19,14) and (188,197,129) failures respectively. The literal minima and semiperfect controls are in the [replay output](check-core-controls.out) and the [joined proof](../../small-deficiency-deletions.md).
+
+The central identity \(\delta_H\sigma(p^a)=2H\sigma(p^{a-1})-E\) passes directly by multiplicativity. Correct exact singleton test is \(Dp(p+1)+Ep\ge2N\), not in general \(p(p+2)\ge(2N-E)/D\) as in the informal rearrangement. The correction does not affect the exact identity or any of the reproduced reported failure counts. A literal arithmetic countercontrol for that rearrangement and the sharp low-deficiency bounds at one and two deletions are in the joined proof. New structural conclusion concerns only deletions of an entire prime block, not all compatible or arbitrary proper divisors. Duet's proposed L_E-avoidance work remains open.

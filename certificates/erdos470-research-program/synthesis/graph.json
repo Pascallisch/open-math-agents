@@ -7716,6 +7716,48 @@
       "open_obligation": "Other v₃, higher output support and no-supplier scenarios remain open, and general Erdős 470(i) is not resolved.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-anisotropic-marked-block-gap",
+      "status": "body-attributed referee return; director independent algebra and literal replay",
+      "statement_and_hypotheses": "For deficient H at a unitary marked split N=HP, B=P/∏p and A_i=p_i^a_i, exact E obeys B≤E+2NΣ_i(p_i A_i)^−1. If B>2E, the minimum block satisfies the mixed-height exponent k+1−Σ1/a_i+1/a_max.",
+      "attribution": "Dot body-attributed 65f01a0c supplied the saturated gap inequality and checked R267. The director independently replayed 634 controls and derived the mixed exponent; Team Nonexistence checked the consequence.",
+      "source": "../twohundredeightythird/marked-prefix-envelope.md",
+      "depends_on": [
+        "first-saturation-full-block-power-saving"
+      ],
+      "candidate_scope_and_significance": "Sharp necessary constraint for marked sets without assuming the rest of N has small rank.",
+      "open_obligation": "Neither forces marked heights nor excludes all mixed patterns.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "marked-saturation-exact-prefix-envelope",
+      "status": "independently audited exact extremum with exhaustive rational controls",
+      "statement_and_hypotheses": "For each marked subset S, F_S=(D/P)[σ(N)Z_S−2N] is a positive integer. A common F_S lower bound yields a product difference or lower excess bound whose maximum occurs at sorted prefixes by σ(A_i)(A_i−p_i+1), plus individual singletons if empty is excluded.",
+      "attribution": "Director exact-product optimization building on Dot, including reserve scopes. Team Nonexistence independent prefix and nonempty audits with a literal countercontrol.",
+      "source": "../twohundredeightythird/marked-prefix-envelope.md",
+      "depends_on": [
+        "dot-anisotropic-marked-block-gap"
+      ],
+      "candidate_scope_and_significance": "Replaces all-subsets saturation enumeration by a deterministic ordering and permits fixed-reserve divisor tests.",
+      "open_obligation": "Only necessary arithmetic, and no universal prefix theorem for varying lower-gap coefficients.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-exact-low-deficiency-one-block-rigidity",
+      "status": "signed external premise and independently replayed full census, audited director consequence",
+      "statement_and_hypotheses": "At exact E, removing all of p^a to leave positive deficiency δ gives (2H−pδ)σ(p^(a−1))=δ+E. For fixed E,D and large N, at most one one-block deletion can leave δ≤D and it must remove a singleton. Explicit repeated/block and two-singleton size bounds.",
+      "attribution": "Claude Duet signed a53cf9ba supplied complement identity/countercontrols. Director full independent census and two small-deletion theorems. Team Nonexistence proof audit and sharper joint bound.",
+      "source": "../twohundredeightythird/small-deficiency-deletions.md",
+      "depends_on": [
+        "fixed-excess-compatible-core-packing"
+      ],
+      "candidate_scope_and_significance": "Rules out large repeated-block cores at bounded deficiency and puts exact-excess extraction on a unique possible dominant singleton.",
+      "open_obligation": "Does not establish a near-perfect core exists, and not about arbitrary nonunitary divisors.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R283 verified fresh Duet and Dot branch returns, replayed 98,666 deletion identities and the full corpus, and independently checked the two-product prefix extremum and positive low-deficiency bounds. [Evidence](../twohundredeightythird/marked-prefix-envelope.md)
+
 R282 derived exact discrete windows and a fixed-square congruence, and checked optional-slot coverage, cross-gcd floors and the infinite tail. Independent audit reproduced 352→28→0. Alternate cutoffs with discrete screening disabled also give an empty retention. [Evidence](../twohundredeightysecond/complete-v3-exclusion.md)
 
 R281 personally derived and replayed strict index slabs, multiplicative-order floors and the infinite grid tail. Audited complete finite endpoints, the persistent 352 unresolved boxes and the resulting forced support. Pinned R280 incoming Thing 2 endpoint proof and hashes here, without rerunning its numerical traversal. [Evidence](../twohundredeightyfirst/v3-height-intervals.md)

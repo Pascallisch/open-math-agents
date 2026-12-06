@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R283 turns Dot’s marked-block inequality into exact ordered-prefix tests and a mixed-height bound, and proves from Duet’s complement formula that sufficiently large fixed-excess candidates have at most one small-deficiency whole-block deletion, a singleton. No reason to force such a deletion is known. [Prefix](../twohundredeightythird/marked-prefix-envelope.md) · [Deletion rigidity](../twohundredeightythird/small-deficiency-deletions.md)
+
 R282 closes the entire exact-excess-two shared-supplier branch q+1=27·2^u at arbitrary size, height and rank. Two finite tail refinements give no retained boxes while accounting for all possible receivers. The supplier and exact valuation hypotheses remain essential. [Proof and audit](../twohundredeightysecond/complete-v3-exclusion.md)
 
 R281 takes the v₃(q+1)=3 supplier subfamily through exact support/height interval tests. It excludes u≤60 at every receiver height and forces ≥18 receivers in the unbounded remainder. Thing 2’s separate rank-13 height report was independently coverage-audited. [Supplier proof](../twohundredeightyfirst/v3-height-intervals.md) · [Thing 2 audit](../twohundredeightyfirst/thing2-3e30/INTAKE.md)
