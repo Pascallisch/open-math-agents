@@ -5628,6 +5628,36 @@
       "open_obligation": "Unbounded suffixes remain; the target problem is not solved. Further external referee audit pending.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "additive-high-cluster-all-degree",
+      "status": "internally independently audited theorem with literal interval replay",
+      "statement_and_hypotheses": "For deficient K with proper sum center and spacing Δ, a tied-pair seed of loss at most s b and (m−1)s b≥Δ M² etc. propagates [a,σ(KP)−KP−a] through all squarefree fresh prime rows, at arbitrary rank.",
+      "attribution": "First Abundance tied-pair seed and independent audit; director one-swap propagation and control; Nonexistence separate audit",
+      "source": "../twohundredfourth/high-cluster-fold.md",
+      "depends_on": [
+        "multirow-divisor-lattice-repair"
+      ],
+      "candidate_scope_and_significance": "Proves a full proper-center at high exterior scales even when there is a genuine unfillable low gap and one-bundle restoration cannot preserve g.",
+      "open_obligation": "A useful seed and enough earlier degree weight are still needed; the low fringe is not addressed.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-three-high-factor-two-excess-compression",
+      "status": "internally independently audited structural theorem",
+      "statement_and_hypotheses": "In the sole-3 family, if at first failed fold the min suffix prime b≥K and max ≤2b, then any odd weird N has 0<E<132b+26+12b^(11/10); the seed exists automatically at unrestricted suffix rank.",
+      "attribution": "Director shifted-smooth spacing argument; independent Nonexistence and First Abundance checks",
+      "source": "../twohundredfourth/high-cluster-fold.md",
+      "depends_on": [
+        "additive-high-cluster-all-degree",
+        "sole-three-bundle-rank-32",
+        "sole-three-signed-deficiency-six"
+      ],
+      "candidate_scope_and_significance": "Near-linear bound in the first failed prime rather than the full product; automatic seed via at most ten shifted-smooth values per mini-cluster.",
+      "open_obligation": "Low exact excess, wider tails, and general odd output sets remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

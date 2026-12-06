@@ -373,3 +373,10 @@ Combining the signed deficiency-six classification with late-fold obstruction no
 Bundle repair replaces a failed ordinary step with two or three initial rows, completes the divisor lattice in each bundle, and restores a proper-center that may be used again. Under the established sole-3 profile this forces at least 32 input primes and size above 8.7·10^684. The key general question is how to start a bundle at an unrestricted first-failure suffix, not searching another height window.
 
 [Proof and arithmetic](../twohundredthird/multirow-repair.md) · [First Abundance audit](../first-abundance/multirow-bootstrap-audit.md)
+
+
+### Resumption 204
+
+A rank-unrestricted factor-two high cluster in the sole-3 family now has its actual excess forced below \(132b+26+12b^{11/10}\), where b is the first failed prime and b≥K. New untreated branches are low excess in that high region and unboundedly spread suffixes. The all-degree one-swap lower bound and the shifted-smooth seed counting work without a finite rank search.
+
+[Main proof and controls](../twohundredfourth/high-cluster-fold.md) · [First Abundance audit](../first-abundance/high-cluster-audit.md)

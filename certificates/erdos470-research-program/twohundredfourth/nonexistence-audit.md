@@ -1,0 +1,3 @@
+# Independent Team Nonexistence scope and arithmetic audit
+
+The active Team Nonexistence session independently confirmed the mini-cluster gcd argument, including strict inequalities at the gap boundaries, and the combinatorial one-swap row lower bound through degree m. It checked the placement of every remaining proper multiple of K, the numerical assumptions for the seed, and the proof that an excess at least a is covered. The sole-3 result controls only the high factor-two cluster and leaves a low-excess tail. This audit did not rerun the older exact starter/profile or signed-deficiency certificates. It does not supply Dot verification.

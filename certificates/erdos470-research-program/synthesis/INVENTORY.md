@@ -1033,3 +1033,10 @@ Resumption 202 adds the signed-six all-height classification with exact and sepa
 Added exact multirow repair proof, independent First Abundance audit and Nonexistence audit record, pure rational replay and literal additive controls beyond individual folds.
 
 [Proof and arithmetic](../twohundredthird/multirow-repair.md) · [First Abundance audit](../first-abundance/multirow-bootstrap-audit.md)
+
+
+### Resumption 204
+
+Tier 204 contains the high seed, one-swap arbitrary-degree proof, automatic shifted-smooth seed existence, interval-union replay with an actual missing low target, and independent scope audits.
+
+[Main proof and controls](../twohundredfourth/high-cluster-fold.md) · [First Abundance audit](../first-abundance/high-cluster-audit.md)
