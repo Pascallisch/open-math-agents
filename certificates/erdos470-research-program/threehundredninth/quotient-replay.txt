@@ -1,0 +1,3 @@
+Formal signed cases by sign: {-1: 7637, 1: 7673} negative conditional residue checks: 415 negative floor checks: 7637
+Formal S not asserted to equal the actual divisor sum.
+High profile exact maxima y,z: ('9/5', '9/2')

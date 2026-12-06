@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R309 verified the signed quotient, both sign regimes, repeated-block size bound, and high-spread floor and ceiling. Team Nonexistence independently checked the algebra and scope; replay checks 15,310 signed formal cases. [Review and replay](../threehundredninth/RESUME.md)
+
 R308 derived the exact signed polynomial for arbitrary even last height and verified its positivity and high-spread applications independently with Team Nonexistence, plus 25,823 formal exact arithmetic controls. [Proof and replay](../threehundredeighth/RESUME.md)
 
 R307 checked both Thing 2 returns at 63480daf. Literal divisors verified 15,840 conductor menu counts, and independent reconstruction matched all 405 height patterns, 676 receipts and six arithmetic counters. [Archive and replays](../threehundredseventh/thing2-third-conductor.md)

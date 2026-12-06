@@ -8245,6 +8245,21 @@
       "open_obligation": "Small-j positivity not unconditional for general cores; (2,4,2) at permitted spread, lower-spread cases and full problem open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "signed-positive-quotient-repeated-blocks",
+      "status": "internally independently audited signed structural bound and complete exact identity controls",
+      "statement_and_hypotheses": "For N=B r^c, deficient B and distinct full q^b=Q in B, A=B/Q, signed last remainder j>0 gives positive integer K with QK=σ(A)r+j(q−1). Either r^c<4Aq or Q<4Ar+2E q/r^(c−1), E positive-part excess. For b,c≥2 and r^c≥√N this gives Q=O(N^(3/8)) in the negative case with r>D+1, or the least odd weird case with E≤N^(7/16). High (2,4,2) exact-deficit-six gives q≤p^(9/5+o(1)) and unique q,r per actual M,p.",
+      "attribution": "Director positive quotient and signed scale/inverse deductions; Team Nonexistence independently checked both signed cases, constants and fixed-core high profile; 15310 exact synthetic signed controls",
+      "source": "../threehundredninth/signed-positive-quotient-gate.md",
+      "depends_on": [
+        "signed-even-last-block-short-eliminant",
+        "deficiency-six-three-block-event-polytope"
+      ],
+      "candidate_scope_and_significance": "Uses simultaneous signed identities without an independence assumption; gives a rank-independent positive-excess restriction as well as an exact high-spread inverse.",
+      "open_obligation": "No proof large repeated blocks or low excess are universal; smaller p and arbitrary low-spread survivors unresolved.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

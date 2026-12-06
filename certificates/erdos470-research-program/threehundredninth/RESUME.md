@@ -1,0 +1,7 @@
+# Resumption R309 — signed positive quotient and a rank-independent size restriction
+
+The modular relations for many choices of the earlier block reduce to the same shared-j congruence; they are not independent. The stronger observation is the exact positive integer quotient QK=σ(A)r+j(q−1) in the signed last-block identity. It yields either r^c<4Aq or Q<4Ar+2E q/r^(c−1), where E is the positive part of actual excess. With b,c≥2 this gives an absolute bound on every other repeated block, independent of how many there are. In particular a repeated block ≥√N forces every other repeated block to be O(N^(3/8)) for exact deficient numbers under the stated last-prime condition, or least odd weird numbers with E≤N^(7/16). Neither large-block nor low-excess assumption holds by default. Team Nonexistence independently checked both signs.
+
+In the high-spread remaining (2,4,2) exact-deficit-six profile, q≤p^(9/5+o(1)) and q and r are uniquely determined from actual M,p by ceiling and floor formulas. This does not eliminate the profile. [Proof and exact signed replay](signed-positive-quotient-gate.md).
+
+Next inspect the smaller p against the actual floor/ceiling denominators, seek an arithmetic contradiction or exact count at fixed core, and use the general positive-excess size restriction where a large repeated block is independently forced. Preserve lower-spread and ordinary additive cases, the original Lead, 11-member roster, investigators and computation workers.
