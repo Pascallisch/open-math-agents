@@ -5255,6 +5255,21 @@
       "open_obligation": "No inference about two or more exterior blocks or missing proper-sum holes.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-prefix-arbitrary-312-multiple-local-classification",
+      "status": "internally independently audited exact finite-local iff theorem",
+      "statement_and_hypotheses": "For this fixed D8 seed, a prescribed prefix at arbitrary exponent multiples of 312 extends by arbitrarily large exponent-312 primes to all finite precision and six outer gates iff its input/divisor sum are coprime, all odd output factors pass the power-residue gate, and the exact exceptions at 79 and 313 pass. Known output valuations can be frozen; deficient prefixes permit near-abundance controls on either side.",
+      "attribution": "Director full criterion, exact valuation and affine-avoidant controls; Team Existence and Team Nonexistence independent arithmetic/local-group audits; historical pure-312 prefix theorem retained",
+      "source": "../hundredninetyfifth/fixed-prefix-six-form-completion.md",
+      "depends_on": [
+        "deficiency-eight-four-form-transfer",
+        "near-d8-controls-no-simple-pair"
+      ],
+      "candidate_scope_and_significance": "Specifies what the entire known output of a fixed prefix can and cannot force, including arbitrary exponents and exact cross-block residual conditions.",
+      "open_obligation": "No guarantee of exact deficit eight or of the full factorwise power test at every new output prime.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

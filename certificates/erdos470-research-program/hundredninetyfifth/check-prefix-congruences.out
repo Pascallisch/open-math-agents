@@ -1,0 +1,10 @@
+2 1 0 0
+3 0 1 1
+5 3 4 3
+13 4 0 0
+79 50 11 13
+157 4 0 0
+313 0 305 305
+singular and exceptional checks passed on fresh prime controls
+fresh p=1879 at exponent 624 changes sigma mod313 to 8
+pure 79 obstruction repaired at modulus 79 alone by p=317 with exponent 936

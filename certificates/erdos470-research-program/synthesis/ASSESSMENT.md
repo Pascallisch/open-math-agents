@@ -332,3 +332,5 @@ The singular slope no longer limits the effective paired separation theorem. The
 ### Fixed local data do not force a simple marked pair
 
 A weighted upper-bound sieve makes the smaller endpoints of all prime pairs of height up to roughly the square root of a logarithm have finite reciprocal mass. The remaining primes can realize every finite local word of the D8 controls while approaching abundance two from either side and avoiding the entire supported moving-affine window. An exact-deficit or all-output constraint is therefore indispensable to finish a route via a forced simple relation. The one-exterior low-excess check separately confines any remaining single-block candidate to an old proper-divisor hole.
+
+A prescribed D8 prefix at arbitrary multiples of 312 now has an exact finite-local completion criterion. Full prior output factors affect the input-power gate, and only two extra residual tests survive at 79 and 313. They can be passed while freezing every known output valuation and avoiding new small affine relations. The exact equation and unbounded future output primes are still where an obstruction must come from.
