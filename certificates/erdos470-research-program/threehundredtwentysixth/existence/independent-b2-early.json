@@ -1,0 +1,43 @@
+{
+  "first": [
+    101
+  ],
+  "second_count": 551,
+  "live": [
+    {
+      "p": 107,
+      "q": 3727,
+      "M": 1195930326045,
+      "S": 2391857123328,
+      "deficiency": 3528762,
+      "rmax_integer": 2033453,
+      "rmax_allowed_prime": 2033441,
+      "stages": [
+        86423,
+        55285,
+        54761,
+        54760,
+        28167
+      ],
+      "state_sha256": "57725bd07064a0cd67deca184e02e60fbeb9dc755136550b812c46cc46c08b23"
+    },
+    {
+      "p": 107,
+      "q": 3733,
+      "M": 1197855623055,
+      "S": 2395706678784,
+      "deficiency": 4567326,
+      "rmax_integer": 1573595,
+      "rmax_allowed_prime": 1573577,
+      "stages": [
+        68076,
+        43489,
+        43074,
+        43074,
+        22021
+      ],
+      "state_sha256": "fbb1e9c84c5626a49d19f0443b7b92580eac50cb1ce4b8dc6fbcdf5de2f63de6"
+    }
+  ],
+  "sum": 50188
+}

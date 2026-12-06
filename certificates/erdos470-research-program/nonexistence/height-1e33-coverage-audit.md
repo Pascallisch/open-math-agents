@@ -1,0 +1,9 @@
+# Independent rank-13 1e33 coverage audit
+
+Scope: odd weird multiples of 1365 of exact rank 13, using the previously established nine-prime deficit-six core, first fresh prime at most 211, and earlier exclusion through 3e32. The returned arithmetic windows cover (3e32,1e33]; this is not a second traversal of the individual windows.
+
+The previously audited ordered-block reconstruction, evaluated at K=10^33, independently returns 513 exponent patterns. The delivered reconstruction checks the exact pattern set, 784 distinct canonical plan rows, coverage for every eligible first prime and strict adjoining of the 11111 second-prime subwindows. Its rational endpoint checks and strict final height comparison pass.
+
+An independent receipt reader selected each ordinary or singleton192 canonical receipt, replacing exactly the missing parent 2/11121/101–107 by its 32 forward children and exactly the missing parent 2/11122/101–211 by its 8 mixed children. Thus 784−2+32+8=822 selected receipts. Each selected done file is zero; each JSON row matches its planned a,pattern,l,u,l2,u2, has no found candidate, and all recorded *Integral counters are zero. The unused 21112 mixed split is not selected in addition to its completed canonical parent. The selected counters match the reported totals: nodes 46939790; pairPositions 1803316199; productTests 2729128; reversedPositions 3155342433; mixedProductTests 380153; forwardProductTests 1162673. Split validation checks the 32 forward pieces' exact per-first-prime terminal endpoints and adjacency and the 8 mixed pieces' full 101–211 interval with adjacency.
+
+The seven common production modules are byte-identical to the earlier 3e32 package. This receipt-and-plan audit does not independently traverse the 822 computations or by itself verify the new singleton dispatch arithmetic. Given the earlier core theorem and verified inequality N>2H²(H−2)³, H>10^33 gives N>1.99e165 in this family only.

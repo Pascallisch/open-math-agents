@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R327 independently regenerated the exact E6 residue floor with two saturated height branches and a separate size transfer, audited Thing 2’s two late profiles and early terminal inversion, and reran all 137 receipts and 42 exceptional factor cases. A separate 10^33 report has coverage review only. The low-target subset-sum identity has a literal divisor replay. [R327 artifacts](../threehundredtwentyseventh/RESUME.md)
+
 R326 completed full one-marked and three-powered traversals, checked 21 wide windows, and rebuilt a literal small-N divisor-sum control. Team Nonexistence independently read both mathematical paths and the code. Thing 2 b=3 received original source and receipts, complete unsliced late replay, independent early and exceptional-factor proof and separate modular review. Newer Thing 2 pins are recorded pending intake. [R326](../threehundredtwentysixth/RESUME.md)
 
 R325 ran three exact complete bounded-core searches and independently rebuilt 48 wide windows. Both teams reviewed proof or implementation as credited. There are 37,877 actual arithmetic controls for the general three-power freeze. Thing 2's genuine b=4 return matched two source arithmetic partitions, with independent review of the stricter endpoint and periodic sieves. [Artifacts](../threehundredtwentyfifth/RESUME.md)

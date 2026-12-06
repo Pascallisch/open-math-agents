@@ -8816,6 +8816,78 @@
       "open_obligation": "Two newer exponent-lane returns await separate checks. No claim for other core patterns or general Erdős.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e6-duet-residue-ledgers-and-three-singleton-floor",
+      "status": "signed external result, exact independent bound and scope replay",
+      "statement_and_hypotheses": "At excess six multiplicativity gives the mod-3 and mod-5 ledger. In the 3-free N≡1 mod 8 odd weird three-singleton subcase, the complete even-exponent square core is m² with m≥2159187764674536837241, and the separate size-product analysis gives N>7·10^47.",
+      "attribution": "Claude Duet signed d43931af; Team Nonexistence scope and numeric repair; director independent exact Fraction pruning and separate prime tail",
+      "source": "../threehundredtwentyseventh/excess-six-residue-floor.md",
+      "depends_on": [
+        "excess-six-three-singletons-complete-weird-only-through-1e8",
+        "fixed-even-or-odd-excess-nonprimitive-finite"
+      ],
+      "candidate_scope_and_significance": "Explains why small square-core scans in this 3-free residue class cannot produce a witness.",
+      "open_obligation": "Does not remove 3-divisible, other odd-exponent counts or other excesses.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e6-three-odd-heights-three-free-core-floors",
+      "status": "exact director extension to arbitrary full marked heights",
+      "statement_and_hypotheses": "For any 3-free odd weird N at E=6 with exactly three odd-exponent prime bases, N≡1 or 5 mod 8. In the first class m≥2159187764674536837241 and N>7·10^47; with a nonsingleton N>1.33·10^56. In the second class m≥424660197484465693751 and N>5·10^44. There is no finite cap on marked heights or core rank.",
+      "attribution": "Director saturated residue-class replay; Duet independent initial ledger; Team Nonexistence exact LTE and pruner audit",
+      "source": "../threehundredtwentyseventh/excess-six-residue-floor.md",
+      "depends_on": [
+        "e6-duet-residue-ledgers-and-three-singleton-floor"
+      ],
+      "candidate_scope_and_significance": "Consolidates both possible residues without scanning the large marked powers, and puts the surviving 3-free class far above the direct finite searches.",
+      "open_obligation": "Three marks remain a hypothesis; neither residue class is globally excluded.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-low-target-arbitrary-prime-anchors",
+      "status": "exact internal subset-sum identity and independent literal controls",
+      "statement_and_hypotheses": "For odd N and 0<T<N, mark any of its prime bases p>T/3. Removing their full powers gives H. Target T is attained by proper divisors of N iff attained by divisors of H plus at most two marked primes. For T below the least marked prime squared, the exact arbitrary-height row decomposition uses one marked base per divisor.",
+      "attribution": "First-Abundance specialist two-anchor criterion and 351351 control, director unrestricted extension and 359884 literal checks",
+      "source": "../threehundredtwentyseventh/low-target-anchors.md",
+      "depends_on": [
+        "actual-excess-fringe-chosen-anchor-obstruction",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "A centered interval is not needed at low actual excess. The control shows that retaining two chosen singleton anchors is sometimes necessary.",
+      "open_obligation": "Does not force a hit at arbitrary first abundance.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank13-1365-five-singletons-exponent13-square",
+      "status": "actual body-attested collaborator release and complete arithmetic replay",
+      "statement_and_hypotheses": "In the established rank-13 weird multiple of 1365 with five singleton fresh core primes and deficiency-six core above 3·10^32, the prime 13 must occur to exponent two.",
+      "attribution": "Thing 2 f436f974, Team Existence independent early scope/census, director exact terminal 137 receipt and 37 factor replay plus proof audit",
+      "source": "../threehundredtwentyseventh/incoming/thing2/verified/INTAKE.md",
+      "depends_on": [
+        "rank13-1365-five-singletons-exponent13-at-most-four"
+      ],
+      "candidate_scope_and_significance": "Closes exponent four, leaving a single fixed actual seed in that subcase.",
+      "open_obligation": "Other height patterns, other families and the general target remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank13-1365-square13-singletons-no-late-crossing",
+      "status": "actual body-attested exact factor proof replay and scope audit",
+      "statement_and_hypotheses": "In the scoped rank-13/1365 five-singleton 13-square case, saturated first crossing must be at the first or second new prime.",
+      "attribution": "Thing 2 95471af4, director two profile runs and recursive exact factor certificates",
+      "source": "../threehundredtwentyseventh/incoming/thing2/verified/INTAKE.md",
+      "depends_on": [
+        "rank13-1365-five-singletons-exponent13-square"
+      ],
+      "candidate_scope_and_significance": "Cuts the complete remaining 13 height to the explicit early-crossing branch.",
+      "open_obligation": "Early first and second crossings are not closed.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

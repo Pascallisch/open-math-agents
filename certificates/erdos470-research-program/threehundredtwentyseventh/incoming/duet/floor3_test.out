@@ -1,0 +1,4 @@
+J = 949/665 ~ 1.427068; admissible cores m <= 30000000: 1; also above the refined threshold (singletons coprime to m): 1
+base 3307843 1.4378337469712517 {7: 2, 11: 1, 17: 1, 19: 2}
+refined 3307843 1.4378337469712517 {7: 2, 11: 1, 17: 1, 19: 2}
+J = 16133/10640 ~ 1.516259; admissible cores m <= 30000000: 0; also above the refined threshold (singletons coprime to m): 0

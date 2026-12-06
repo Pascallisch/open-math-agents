@@ -1,0 +1,11 @@
+# An exact low-target rule with any number of prime anchors
+
+Take any odd N>1 and any integer target 0<T<N. Select any set A of prime factors p of N for which 3p>T. Remove their **full** prime powers to obtain the complementary H. Then the proper-divisor subset-sum target hits exactly when
+$$
+T\ \in\ \mathcal S(H)+\big(\{0\}\cup A\cup\{p+q:p,q\in A,\ p<q\}\big),
+$$
+where the sumset of H contains 0 and uses its distinct divisors, including H itself. Indeed every divisor at most T divisible by a marked p must equal p. Any other odd multiple of p is at least 3p. No set of three distinct marked primes can fit in T, since each exceeds T/3. The remaining small divisors are precisely the divisors of H at most T. The converse uses disjoint divisors and is literal. If A contains all prime factors above T/3, the entire subset-sum part is thus done inside the smaller-base core, with at most two additional prime choices, at arbitrary rank and exponents. When T is the positive actual excess less than N, the same is an exact semiperfection criterion.
+
+There is also a weaker cutoff with more information on each row. If A is nonempty, its least prime is L, and T<L², then no divisor at most T contains two marked prime factors counted with multiplicity. The exact target set is therefore the Minkowski sum of the unscaled divisor subset sums of H with p times that same subset-sum set for each marked p, truncated at T. This works including repeated marked exponents. Different layers use different divisors of N even if the same divisor of H is chosen in several local rows.
+
+The first-abundance specialist supplied the initial two-singleton identity and the strictly primitive control 351351=3³·7·11·13² at E=18. Applying the stronger test with H=4563, neither 18, 11 nor 7 lies in the core sumset, but 18−7−11=0 does. Both chosen anchors are therefore genuinely needed. This excludes one simplification of the overlap strategy, not the general conjecture, and is not a weird candidate. The director generalized the rule and independently recalculated all four predecessor deficiencies and the literal set. [Control script](low-target-anchors.py) · [359,884 literal comparisons](low-target-anchors.out).

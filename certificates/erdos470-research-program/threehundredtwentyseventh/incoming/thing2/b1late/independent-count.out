@@ -1,0 +1,6 @@
+b1 counts 6 0 0 total 6
+early crossings skipped 1 551; continuing first pairs 1881
+sign -; triples 395447; pooled 484653 / 385894; order 139686; boxes 139686 / 138657; gcd 135533 / 134531; height 73330 / 72992; max b 4 -> 4
+branch slots 139686 0 0; after height 73330 0 0
+sign +; triples 1127053; pooled 11591961 / 1127053; order 10216690; boxes 8318752 / 1116483; gcd 8054579 / 1083629; height 7557143 / 1083629; max b 21 -> 21
+branch slots 0 1380130 7896622; after height 0 839638 7296962

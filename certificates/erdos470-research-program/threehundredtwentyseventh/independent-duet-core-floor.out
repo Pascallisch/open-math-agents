@@ -1,0 +1,2 @@
+{"kind": "singleton", "L": 4464934083947101046620, "parity": true, "scale": "1", "states": 1702, "hits": 1, "first": [2159187764674536837241], "digest": "4867c74c9a0951541dda7fa777140afe707a34a7832c1411042fa94d5dbba3f9"}
+{"kind": "singleton", "L": 44649340839471010, "parity": false, "scale": "99996000059999600001/100000000000000000000", "states": 136, "hits": 0, "first": [], "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
