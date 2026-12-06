@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+At excess four, unless the unique odd block itself supplies three, another block must supply a cubic factor. The arithmetic on its prime base and the odd block's base is sparse jointly, even at unrelated scales. Their admissible pairs have a finite reciprocal sum with an explicit vanishing tail. This controls a mandatory pair, not the unmarked cofactor. [Cubic supplier theorem](../twohundredtwentyfourth/excess-four-cubic-supplier.md)
+
 At positive excess four, both odd factors of the unique odd-exponent block impose character conditions on every divisor of the half-length. When its base is 13 modulo 48, all length primes must be one modulo eight and the block cannot dominate its cofactor. A fixed-dimensional upper-bound sieve thins possible odd-exponent bases without a dominance assumption. [Paired character proof](../twohundredtwentythird/excess-four-paired-characters.md)
 
 A quadratic character now excludes thirteen from every odd deficiency-four core divisible by 225, at arbitrary rank. If eleven divides such a core, the unique odd-exponent base is at least 193. Dot’s separate maximal-core reduction was reviewed, including a corrected terminal-equation replay that still gives no solutions. [Character restriction](../twohundredtwentysecond/core-character-gate.md) · [Referee scope](../twohundredtwentysecond/incoming/dot/INTAKE.md)

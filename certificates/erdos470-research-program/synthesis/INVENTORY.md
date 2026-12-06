@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R224 personally developed the joint residue counts and uniform moving-character row bound, derived the reciprocal tuple tail, and checked the CRT remainder and exact modular controls. Team Nonexistence independently checked the same thresholds and verified that no exclusion of the full branch follows. [Proof and scope](../twohundredtwentyfourth/excess-four-cubic-supplier.md)
+
 R223 derived two complementary output-prime characters for every divisor of the odd repunit length at positive excess four. Personally checked the multiplier and singleton bounds and fixed-dimensional sieve inputs. Team Nonexistence independently checked the full scope and stronger branch split. [Paired character proof](../twohundredtwentythird/excess-four-paired-characters.md)
 
 R222 personally derived the signed character restriction, checked all its rank-four residue gates, and audited Dot's actual report including the last-step sign. Replayed the least-exponent recursion with the corrected identity and a positive sign control. [Character proof](../twohundredtwentysecond/core-character-gate.md) · [Referee intake](../twohundredtwentysecond/incoming/dot/INTAKE.md)
