@@ -9160,6 +9160,34 @@
       "open_obligation": "Does not determine whether an unmarked-row value actually hits.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e4-dominant-square-cyclotomic-characterization",
+      "status": "independent exact proof audit and two rank and cost implementations",
+      "statement_and_hypotheses": "In odd E4, if p²||N dominates N/p², the exact cofactor is M=Φ₆(p) and σ(M)=2[(p−1)²+1]. It is equivalent to a qualifying odd weird witness. Necessarily p≡1 mod12, M has at least 183 input bases and N>2·10^4753; for p≡13 mod24 N>10^4780.",
+      "attribution": "Director polynomial reduction, rank/cost proof and exact replay; Team Nonexistence independent reduction and weight reconstruction",
+      "source": "../threehundredthirtyeighth/excess-four-dominant-square.md",
+      "depends_on": [
+        "dyadic-full-prime-power-block-floors"
+      ],
+      "candidate_scope_and_significance": "Recasts a dominant even-height lane as one single-parameter cyclotomic equation and imposes an unrestricted-rank size floor.",
+      "open_obligation": "Only a specific E4 family; no conclusion for the balanced case or for the general target.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dominant-block-split-diagonal-exclusion",
+      "status": "independent proof audit and exact low-height factors",
+      "statement_and_hypotheses": "For E>0 and dominant complete Q=p^a with σ(p^(a−1))≥pE/2, C=1, the cofactor is square, and odd a gives X²−2(p−1)Y²=1+p(p−1)E. The split case p=2s²+1 excludes every dominant odd repeated exponent at E2, E4 or E6.",
+      "attribution": "Director general splitting and size comparison; Team Nonexistence independent proof audit and exact exponent-three factor menu",
+      "source": "../threehundredthirtyeighth/split-dominant-block.md",
+      "depends_on": [
+        "dyadic-full-prime-power-block-floors"
+      ],
+      "candidate_scope_and_significance": "Provides an infinite exact exclusion in three excess classes at arbitrary remaining rank.",
+      "open_obligation": "Nonsplit coefficient and nondominant shapes remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

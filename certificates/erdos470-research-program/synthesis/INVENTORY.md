@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R338 independently proves the dominant E4 polynomial characterization and replays the 183-base threshold and 182 weighted ordinary block minima with separate code. The split companion includes the finite height-three factor identities. [R338 artifacts](../threehundredthirtyeighth/RESUME.md)
+
 R337 ingests Dot’s original ACK and result, verifies 120,808 literal controls, and adds a fresh exact two-row inverse with 24,378 checks. [R337 artifacts](../threehundredthirtyseventh/RESUME.md)
 
 R336 proves and independently checks dyadic coefficient floors, two modular amplifications in the 5-free lane, and the dominant repeated classification. A literal sieve tests 6,252 complete blocks and the finite dominant endpoints. [R336 artifacts](../threehundredthirtysixth/RESUME.md)

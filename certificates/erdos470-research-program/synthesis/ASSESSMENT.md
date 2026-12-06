@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R338 identifies the exact E4 cyclotomic equation for a dominant square prime block, with an independent rank and weighted lower-size proof. It also rules out the split-diagonal case for odd repeated dominant powers at excesses 2, 4 and 6. [R338](../threehundredthirtyeighth/RESUME.md)
+
 R337 validates Dot’s multiple-coin row decomposition without the individual cutoff. At two threshold powers whose product exceeds the target, each prospective unmarked sum determines the two remaining coefficients by modular inversion. [R337](../threehundredthirtyseventh/RESUME.md)
 
 R336 extends the normalized height bound to any odd prime block and uses it with R326 to rule out a single dominating full block in any excess-six odd weird number through \(10^{32}\). The balanced configurations remain open. [R336](../threehundredthirtysixth/RESUME.md)
