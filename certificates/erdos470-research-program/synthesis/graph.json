@@ -6579,6 +6579,51 @@
       "open_obligation": "M=2 endpoint E=2H unconstructed and unexcluded; polynomial window above polylog range remains when Dcrit≤2.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thinned-ap-adaptive-seed",
+      "status": "internally independently audited constructive theorem with exact deletion control",
+      "statement_and_hypotheses": "A small fixed fraction in a fixed-dilation region may fail to occur to exponent one, and the three-stage squarefree interval seed and grade completion still attain a proper center of fringe O_M(x^4/log x). Pooled nonunit gap residues generate the modulus.",
+      "attribution": "Director retained-tile argument and pooled-CRT repair; first-abundance specialist independent lift audit",
+      "source": "../twohundredthirtyfifth/thinned-progression-crossings.md",
+      "depends_on": [
+        "complete-ap-starting-block-and-fixed-fringe",
+        "adaptive-cardinality-ap-ordinary-seed"
+      ],
+      "candidate_scope_and_significance": "Removes full progression occupancy from the interval side and requires no special distribution of omissions across the early tiles.",
+      "open_obligation": "A sufficiently dense early block is still required.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "optional-prime-power-fold",
+      "status": "internally independently audited exact lifting lemma with exhaustive finite bitset controls",
+      "statement_and_hypotheses": "For an attained interval [g,U], g≥1, U−g≥qg−1 and q fresh, disjoint optional q^j rows yield [g,σ(q^a)U] at arbitrary exponent a.",
+      "attribution": "Director prime-power span extension; first-abundance specialist exact algebra check",
+      "source": "../twohundredthirtyfifth/thinned-progression-crossings.md",
+      "depends_on": [
+        "complete-ap-starting-block-and-fixed-fringe"
+      ],
+      "candidate_scope_and_significance": "Removes exterior squarefreeness outside the starting block.",
+      "open_obligation": "Large unhandled base jumps can still block the optional fit.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thinned-ap-supplier-mass-tradeoff",
+      "status": "internally independently audited asymptotic structural semiperfection theorem and method countercontrol",
+      "statement_and_hypotheses": "With initial retained seed, exact tail fit, D>2 and a deficient exterior prime direction, supplier survival follows when unusable q in (x^D/2,x^D] number ≤c λ_x x^D/log(x^D), where λ_x≫1/log x is selected outgoing reciprocal mass in [2x,x^α], 1<α<D/2. Use odd exponents of q. A fixed-dilation source only tolerates order Y/log²Y omissions by this argument; deleting its entire supplier union invalidates any o(Y/log Y) guarantee.",
+      "attribution": "Director supplier edge/mass proof and structural transfer; first-abundance independently identified fixed-shell loss and audited weighted tradeoff",
+      "source": "../twohundredthirtyfifth/thinned-progression-crossings.md",
+      "depends_on": [
+        "full-ap-bv-supplier-closure",
+        "thinned-ap-adaptive-seed",
+        "optional-prime-power-fold"
+      ],
+      "candidate_scope_and_significance": "An infinite partial-occupancy family with arbitrary extra prime factors and exponent heights is excluded under deterministic cohort and fold conditions.",
+      "open_obligation": "Strong missing-supplier sets and sparse early supports remain unresolved; deleting all edges alone does not show weirdness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

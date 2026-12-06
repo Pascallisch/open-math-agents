@@ -1,0 +1,4 @@
+Thinning control: removed 427 progression primes, 70 base pairs, both nonunit lifts 3 and 2 mod 6, 3 triples, ordinary span 1073; exact bitset match
+Exact optional power fold q=5, a=4, initial [7,117], final [7,91377]
+Exact optional power fold q=11, a=3, initial [3,155], final [3,226920]
+Supplier-shell control: 8 bases, 421 eligible suppliers, 17 edges, union deletion 17 primes deletes every link; parity controls agree
