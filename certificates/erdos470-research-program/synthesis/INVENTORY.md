@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R321 rechecked Pomerance's identity and the scope of Fang's restricted-height result, then ran two routes for each saturation numerator one and two. Team Nonexistence independently audited all cases and reproduced the one tall prime-power pair. Corrected R320 historical attribution to Pomerance and Cohen. [Scope and evidence](../threehundredtwentyfirst/RESUME.md)
+
 R320 derives and independently checks the immediate-divisor excess identity, exact exceptional odd-perfect lift and the recursive first saturated crossing. Team Nonexistence's threshold check and the director's distinct small direct sieve agree at the sole E≤138 nonprimitive hit. The proof also identifies exactly which parts of the R319 pair endpoint remain valid for nonsquare cores. [Proof and replay](../threehundredtwentieth/RESUME.md)
 
 R319 adds a full audited 49,203,397-core traversal, a distinct 2,460-core direct-band control and an independently reproduced actual Dot return (885,065 units and 51,641,874 literal joined interval entries). [Replays and scope](../threehundrednineteenth/RESUME.md)

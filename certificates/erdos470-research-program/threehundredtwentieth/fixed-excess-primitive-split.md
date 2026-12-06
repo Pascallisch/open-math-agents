@@ -2,6 +2,8 @@
 
 Write \(\Delta(n)=\sigma(n)-2n\). Call an abundant integer strictly primitive when all of its proper divisors are deficient.
 
+The nonprimitive classification and sharp onset below are independent rederivations, not new priority claims. Pomerance proved the general finiteness result with its regular exception and Cohen's 1983 Table 2 gives the sharp odd onset through 210. The [priority audit](../literature/fixed-excess-nonprimitive-priority.md) gives exact source locations. The published odd-weird search and its predecessor-height application give the substantially larger strict-primitivity range in [R321](../threehundredtwentyfirst/primitive-through-2e14.md).
+
 ## Nonprimitive numbers
 
 For each positive integer \(E\), the odd abundant numbers of excess \(E\) with a nondeficient proper divisor are effectively enumerable as a finite set, with exactly the following possible infinite exception. If the odd integer \(A=E/2\) is perfect, include all \(Ap\) for odd primes \(p\nmid A\). This exception is semiperfect, because the sum of the proper divisors of \(A\) is \(A\) and can be scaled by \(p\). No assumption concerning odd perfect numbers enters the classification.

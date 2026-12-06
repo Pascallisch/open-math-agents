@@ -636,13 +636,13 @@
       "status": "internally checked theorem",
       "statement_and_hypotheses": "Every odd weird N of E≤141421400237333 is strictly primitive abundant.",
       "attribution": "Director, team and Fang height input",
-      "source": "../ordinary-hyperperfect/height.md",
+      "source": "../thirtyninth/height.md",
       "depends_on": [
         "primitive",
         "excess"
       ],
       "candidate_scope_and_significance": "All surviving two-exterior candidates are automatically primitive.",
-      "open_obligation": "Larger excess need not be primitive.",
+      "open_obligation": "R321 improves this cutoff, not unrestricted excess.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
     },
@@ -8535,6 +8535,21 @@
       ],
       "candidate_scope_and_significance": "Offers a finite structural enumeration distinct from an exhaustive size cutoff. No bounded-core numerical three-powered exclusion was claimed.",
       "open_obligation": "No uniform core/rank bound and no proof of the required divisor-row coverage.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "strictly-primitive-odd-weird-through-2e14",
+      "status": "internally independently audited exact predecessor theorem and dual replays",
+      "statement_and_hypotheses": "Every odd weird N with σ(N)−2N≤200000000000000 has all proper divisors deficient. At ℓ≥3 its immediate weird ancestor would have height <10^28 automatically; ℓ=1 and ℓ=2 require independent exact replays. The ancestor also has excess <10^14 and is excluded by Fang Theorem 1.2.",
+      "attribution": "Director combined exact ancestors and dual replays; Team Nonexistence independent proof and power-menu audit; Pomerance identity; Fang restricted search",
+      "source": "../threehundredtwentyfirst/primitive-through-2e14.md",
+      "depends_on": [
+        "small-primitive",
+        "fixed-even-or-odd-excess-nonprimitive-finite"
+      ],
+      "candidate_scope_and_significance": "Raises the range where proofs for strict first abundance apply to every odd weird candidate at that excess, independent of rank and height.",
+      "open_obligation": "Does not assert that a strictly primitive odd abundant integer is semiperfect, nor cover E beyond this cutoff.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
     }
