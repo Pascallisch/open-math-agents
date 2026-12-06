@@ -401,3 +401,6 @@ The first multiple-output extension classifies every exponent for all five known
 Two large odd output primes with coprime odd lengths are now ruled out at at most two even exponents. For the no-small-mixed subfamily the semiperfect subcore obstruction raises the bound to at least 32 even exponents including 30 large bases. This is an arbitrary-rank structural-plus-exact result, not absolute nonexistence.
 
 [Main proof and exact computations](../twohundredseventh/two-output-coprime-even.md) · [Internal independent audit](../twohundredseventh/independent-audit.md)
+
+
+The mixed-progression refinement now makes the 32-total even-exponent conclusion unconditional within the stated large coprime pair family, while the ≥30 large inputs still have extra hypotheses. [Mixed progression theorem and replay](../twohundredseventh/mixed-progression-bound.md)

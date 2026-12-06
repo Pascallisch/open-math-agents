@@ -5761,6 +5761,21 @@
       "open_obligation": "No upper bound on number of large even inputs and no full theorem beyond these outputs.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "large-coprime-two-output-at-least-32-even",
+      "status": "internally independently audited theorem and exact mixed-progression certificate",
+      "statement_and_hypotheses": "An odd weird N with exactly two odd divisor-sum prime factors >313 whose decremented gcd is a power of 2 must have at least 32 even input exponents. Mixed blocks are permitted.",
+      "attribution": "Director residue-progression and worst-mask synthesis; Team Nonexistence independent enumeration and audit; relies on Duet and Existence prior controls",
+      "source": "../twohundredseventh/mixed-progression-bound.md",
+      "depends_on": [
+        "large-coprime-no-mixed-at-least-32-even",
+        "large-coprime-two-output-at-least-three-even"
+      ],
+      "candidate_scope_and_significance": "Removes the mixed exclusion from the total count using prime-progressions at the two exceptional small outputs and an exact max-mask check.",
+      "open_obligation": "At least 30 large bases is still conditional, and neither this family nor the original problem is resolved.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,0 +1,20 @@
+# The total of 32 even exponents also holds when mixed blocks are allowed
+
+Under the [same coprime two-output hypotheses](two-output-coprime-even.md), any odd weird number has at least **32 even input exponents**, now **without** assuming that mixed blocks are absent or that the smaller output exceeds 50000. The earlier claim of 30 bases at least 100003 remains conditional; the new bound concerns the total.
+
+Separate the pure even blocks with base below 100003 from all other even blocks. The same small-base Nagell–Ljunggren and Goormaghtigh theorems apply to the pure blocks regardless of whether mixed blocks are present, so their count \(s\) is at most two; if two, their output primes are distinct. Every remaining pure even base is at least 100003. A mixed base is \(p=1+2\ell_1 k\), \(k\ge1\), because the only nonprimitive factor is the length \(m=\ell_1\) and \(p\) must be odd. The successive distinct \(k\)'s are bounded below by \(1,2,\ldots\). Therefore for \(h\) remaining even blocks and a lower bound \(L\le\ell_1\), their combined correction factor is at most
+\[
+ U(L,h)=\prod_{j=1}^h\left(1+\max\left\{\frac1{100002},\frac1{2Lj}\right\}\right).
+\]
+To justify this even in the presence of both types, put their costs in decreasing order. If a cost in position \(j\) exceeds the pure constant, every preceding cost also comes from distinct mixed bases, so position \(j\) costs at most \(1+1/(2Lj)\). The saturation at lower cutoff is uniform in all actual exponents.
+
+The conservative budget on all odd inputs plus the \(s\) pure small even inputs remains the one used in the earlier proof. Suppose the total even count is at most 31.
+- If \(s=0\), or \(s=1\) and the pure base is not 5, use \(B\) or \(B(9/8)\) with \(U(317,31-s)\). Both bounds are strictly below 2.
+- If \(s=1\) and that base is 5, one output is at least 19531. For \(\ell_1\ge337\), the odd bound using output floors \((337,19531)\), times \(5/4\) and \(U(337,30)\), is \(<2\). The only smaller possibilities above 313 are \(\ell_1=317,331\). For each one, enumerate by trial division the possible prime mixed bases \(1+2\ell_1 k<100003\) and use their exact \(p/(p-1)\) factors, plus a supply of the cutoff factor for every larger block. Taking the largest 30 factors gives \(<2\) in both cases.
+- If \(s=2\) and 5 is not one of the bases, use \(B(9/8)(11/10)\,U(317,29)<2\). If they are 5 and 7, omit at least one of the two singleton bases 3 and 31 lest the earlier semiperfect core divide \(N\); the old budget times \(U(317,29)\) is again \(<2\). The pair 5 and 3 is arithmetically impossible.
+- If \(s=2\) and the other pure small base is \(p\ge13\), both output primes are at least 19531, since \(R_5(13)=30941\). Among masks left after the certified semiperfect cores are removed, every budget other than \(p=61,S=\{3,7,31\}\) is less than \(1.996425\), so it remains \(<2\) after \(U(19531,29)\). The partitions for 127 and \(p\ge151\) are included here.
+- In the single maximal mask \(p=61,S=\{3,7,31\}\), the competing output is at least \(R_5(61)=14076605\). Either the base-5 output is its exact length-seven value 19531, or its length is at least eleven and its output is at least \(R_{11}(5)=12207031\). In the latter case both odd outputs are too large for any mixed base below 100003. In the former case \(\ell_1=19531\), and the only two possible mixed inputs below 100003 are \(39063\) and \(78125\), both composite. So every remaining even base is at least 100003 here as well, and the earlier exact \(C_*(100003/100002)^{29}<2\) applies.
+
+All inequalities and the small progression list are reproduced by the [short exact script](mixed-progression-check.py). The proof exploits congruence spacing of actual mixed bases, not an assumption of purity across the whole family. No result for a non-coprime decremented-output pair is claimed.
+
+The [independent internal audit](independent-audit.md) reproduces the progression counts, all scope distinctions and the worst-mask exclusion of small mixed bases.

@@ -1,0 +1,11 @@
+zero small pure exactly < 2; decimal display 1.6057048594898895
+one small pure, not 5 exactly < 2; decimal display 1.80632606064442
+one small pure at 5, smaller output >=337 exactly < 2; decimal display 1.9998634143657432
+one small pure at 5, exact smaller output 317 exactly < 2; decimal display 1.9899391832676476
+  number of prime progression members below cutoff 25
+one small pure at 5, exact smaller output 331 exactly < 2; decimal display 1.9914351157909485
+  number of prime progression members below cutoff 27
+two small pure, no 5 exactly < 2; decimal display 1.9868542053941725
+pair 5,7 without anchor exactly < 2; decimal display 1.9847113965131444
+two small pure, 5 and p>=13, nonmax mask exactly < 2; decimal display 1.9970399580373248
+single maximal mask p61, no small mixed base exactly < 2; decimal display 1.9999838578112226

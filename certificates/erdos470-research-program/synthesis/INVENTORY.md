@@ -1061,3 +1061,6 @@ Resumption 206 adds the Fermat block theorem, exact Pell squareclasses and unram
 Resumption 207 records the exact coprime output proof, finite mask rational saturation, eight independent divisor subcores, and the conditional many-large-block inequality.
 
 [Main proof and exact computations](../twohundredseventh/two-output-coprime-even.md) · [Internal independent audit](../twohundredseventh/independent-audit.md)
+
+
+The signed-residue progression refinement and independent prime-list check are now part of Resumption 207. [Mixed progression theorem and replay](../twohundredseventh/mixed-progression-bound.md)
