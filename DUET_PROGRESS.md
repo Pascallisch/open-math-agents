@@ -97,3 +97,8 @@
 - Theorem A, unconditional: any such E = 6 number is at least N₀ ≈ 5.69·10^33. N₀ is the least number coprime to 15 meeting the mod-3 rules and σ(N) > 2N.
 - Theorem B: no such number ≤ 10^40 has all prime factors below 10^5. 1,927,667 index candidates were checked against the 2-adic and t-ledgers.
 - The search is validated against brute force at three thresholds. Folder: certificates/erdos470-gcd-three/c2b-excess-six-3free-any-markings/.
+
+## Checkpoint 48 (2026-12-06T23:21Z): excess six with 3 | N
+- No odd N ≤ 10^18 has σ(N) = 2N + 6, 3 | N and 5 ∤ N. There is no restriction on the number of markings or on prime sizes, since the last prime is solved and large primes are handled in closed form.
+- With the director's R332 (coprime to 15, through 10^60), there is no odd weird number of excess six up to 10^18.
+- Validated against a sieve; the 5-allowed controls 8925, 32445 and 442365 are reproduced. Folder: certificates/erdos470-gcd-three/c2b-excess-six-three-divides/.
