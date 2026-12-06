@@ -1040,3 +1040,10 @@ Added exact multirow repair proof, independent First Abundance audit and Nonexis
 Tier 204 contains the high seed, one-swap arbitrary-degree proof, automatic shifted-smooth seed existence, interval-union replay with an actual missing low target, and independent scope audits.
 
 [Main proof and controls](../twohundredfourth/high-cluster-fold.md) · [First Abundance audit](../first-abundance/high-cluster-audit.md)
+
+
+### Resumption 205
+
+Resumption 205 includes the modular catalogue obstruction, pure Python packed-row replay, independent C++ residue-cell replay, and separate bundle inequalities, with exact branch-specific size consequences.
+
+[Signed shifts and bundle consequence](../twohundredfifth/signed-deficit-obstruction.md) · [First Abundance audit](../first-abundance/signed-deficit-bundle-audit.md)

@@ -380,3 +380,10 @@ Bundle repair replaces a failed ordinary step with two or three initial rows, co
 A rank-unrestricted factor-two high cluster in the sole-3 family now has its actual excess forced below \(132b+26+12b^{11/10}\), where b is the first failed prime and b≥K. New untreated branches are low excess in that high region and unboundedly spread suffixes. The all-degree one-swap lower bound and the shifted-smooth seed counting work without a finite rank search.
 
 [Main proof and controls](../twohundredfourth/high-cluster-fold.md) · [First Abundance audit](../first-abundance/high-cluster-audit.md)
+
+
+### Resumption 205
+
+The new signed-shift projection restricts the first failed deficiency throughout an iterated prefix. Pair/triple repairs now force 44 input primes with 5 and 3837 without it, in the sole-3 family only. The decisive new lever is compatibility of the two smooth exponents with the certified starter, not spending more time on finished height windows.
+
+[Signed shifts and bundle consequence](../twohundredfifth/signed-deficit-obstruction.md) · [First Abundance audit](../first-abundance/signed-deficit-bundle-audit.md)

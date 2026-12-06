@@ -5658,6 +5658,37 @@
       "open_obligation": "Low exact excess, wider tails, and general odd output sets remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-three-signed-catalogue-projection",
+      "status": "independently reproduced exact residue obstruction with two algorithms",
+      "statement_and_hypotheses": "For sole-3 odd weird N and any prefix J containing its complete certified small starter, signed d=(σ(J)−2J)/6 must pass all starter congruences projected from 2^α3^β=J/3+d on 720² exponent cells. Negative d forces deficit ≥66 if 5 is present and ≥8898 if absent. Closed d extend to congruence classes.",
+      "attribution": "Director exact modular bitset and certificate integration; Nonexistence independent literal-cell Python and C++ checks; starter provenance is inherited",
+      "source": "../twohundredfifth/signed-deficit-obstruction.md",
+      "depends_on": [
+        "sole-three-full-starter-profiles",
+        "sole-three-signed-deficiency-six"
+      ],
+      "candidate_scope_and_significance": "Higher definite minima for every failure, without height or rank cap. Five-free first compatible mask is 69373, not an actual example.",
+      "open_obligation": "Need actual impossibility on surviving normalized shifts or an unrestricted overlap argument.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sole-three-signed-bundles-rank-44",
+      "status": "internally independently reproduced synthesis and exact size/rank certificate",
+      "statement_and_hypotheses": "Sole-3 odd weird N requires ω≥44 and N>10^1076 if 5 divides N. If 5 is absent it requires ω≥3837 and N>10^1130600.",
+      "attribution": "Director arithmetic size and structural synthesis; First Abundance independent pair/triple threshold checks; Nonexistence independent modular replay",
+      "source": "../twohundredfifth/signed-deficit-obstruction.md",
+      "depends_on": [
+        "sole-three-signed-catalogue-projection",
+        "sole-three-bundle-rank-32",
+        "sole-three-nine-primes-threshold"
+      ],
+      "candidate_scope_and_significance": "Raises the guaranteed full profile repair to m≤31 and m≤3819, using a new signed-gap obstruction, not a finite-height search.",
+      "open_obligation": "No exclusion of arbitrary ranks and no claim about multiple odd output primes.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
