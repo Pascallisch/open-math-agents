@@ -6354,6 +6354,34 @@
       "open_obligation": "Does not force the center for a general first crossing, and does not cover other deficiencies, larger fringes or four new primes.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "excess-four-below-pole-core-seven",
+      "status": "internally independently audited exact support and all-exponent theorem",
+      "statement_and_hypotheses": "In singleton excess four N=qCp^e with cubic supplier p and t=(2C−σ(C))p−2C<0, the odd square core C has at least seven distinct prime bases; thus N has at least nine.",
+      "attribution": "Team Existence saturation and collision restrictions; director exact deficiency ceiling and support replay; Team Nonexistence independent fraction audit",
+      "source": "../twohundredtwentyninth/below-pole-seven-base-core.md",
+      "depends_on": [
+        "excess-four-singleton-cubic-pole"
+      ],
+      "candidate_scope_and_significance": "Eliminates the entire rank-six square-core lane at arbitrary heights, not just a prime window.",
+      "open_obligation": "Larger cores, positive-pole candidates and the general target remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-weighted-circular-lanes",
+      "status": "actual independently verified referee theorem and audited linear algorithm",
+      "statement_and_hypotheses": "For a selected interval-row seed, Dot uses minima and reflected maxima by residue modulo u to get an exact central bridge when the two extreme anchor intervals touch in every lane. The director’s cyclic deque update computes all residue minima in O(u) operations per bounded row.",
+      "attribution": "Dot original theorem and strict same-seed controls in 7973f429; director invariant and independent replay, cyclic deque update; Team Nonexistence separate algorithm audit",
+      "source": "../twohundredtwentyninth/linear-weighted-lanes.md",
+      "depends_on": [
+        "first-abundance-circular-gap-rows"
+      ],
+      "candidate_scope_and_significance": "Broadens usable fixed seeds and makes them cheaper to test independent of coefficient widths.",
+      "open_obligation": "Universal existence of a useful first-abundance seed is still unproved.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

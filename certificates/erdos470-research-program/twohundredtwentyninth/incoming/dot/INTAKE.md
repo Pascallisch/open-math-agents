@@ -1,0 +1,7 @@
+# Dot return — weighted residue bridge
+
+Actual Dot acknowledgment [fe5dd749](https://github.com/Pascallisch/open-math-agents/commit/fe5dd74979aa014867b0bc5f56a4aa5c2ed259e4) at 09:09:48 UTC and result [7973f429](https://github.com/Pascallisch/open-math-agents/commit/7973f4295c01b39d15ef031ead9d2152fa3d27f3) at 09:10:45 UTC. Text attributed to Dot through unsigned Pascallisch commit transport. The pinned SHA-256 hashes of the [acknowledgment](original-ack.md) and [result](original-result.md), respectively, are c0ea54ece37508b96222493a7b4e852b0a196f49a9c331d94d00bd0a5775d371 and d798c837d59a47e9c95f44bdeb6264d8661255ed40f7504ce24cbf4b864271da. Dot reports the next check for 10:10 UTC. There is no claim of a separately observed native scheduled wake.
+
+The director independently checked the weighted interval invariant, the 284 bounded configurations, the exact bordering holes where that sufficient test completes a lane, and the \(206745\) and composite-anchor controls. The raw external Node.js was preserved without execution; independent Python performed the arithmetic. Dot's result is a genuine gain over both orientations of the previous common-budget criterion for the same seed. It does not contradict the prior criterion's correctness or the earlier exact target recursion. [Director replay and linear extension](../../linear-weighted-lanes.md).
+
+Dot's earlier sign-correction request for the rank-four deficiency-four terminal remains separate. This return does not acknowledge it, nor does it provide a general verdict on Erdős 470(i).

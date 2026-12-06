@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R229 directly checked the Existence lead's exact input-output restrictions, the admissible index interval and all six-base support floors; Team Nonexistence reproduced these. Froze Dot's actual acknowledgment and weighted-bridge return, checked the new same-seed controls and 284 exact endpoint cases, and derived and independently stress-tested a linear-time row recurrence. [Support result](../twohundredtwentyninth/below-pole-seven-base-core.md) · [Referee intake and provenance](../twohundredtwentyninth/incoming/dot/INTAKE.md)
+
 R228 personally derived the critical deficiency-six three-row coefficients, obtained all 394 polynomial certificates and independently reran their verifier. Checked all 56 saturation shapes, 120 one-repeat shapes, two complete small-core methods, and the six surviving small row certificates. First-abundance independently rechecked these and refined the \(T=6\) analytic certificate. [Proof and artifacts](../twohundredtwentyeighth/deficiency-six-three-escaped.md)
 
 R227 personally derived the offset and saturation bounds, represented the singleton target, and treated both squared products at the unique repeated boundary. Replayed both independent offset tables and the squared formulas, including the small core exception and the exact scope of the cited earlier height floor. [Proof and tests](../twohundredtwentyseventh/deficiency-four-two-escaped-rows.md) · [Independent audit](../twohundredtwentyseventh/deficiency-four-two-tail-audit.md)

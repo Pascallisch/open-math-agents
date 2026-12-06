@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+The one-singleton excess-four construction below its marked prime threshold requires at least seven square-core bases, at all heights and exponents. Independently, Dot improved the residue bridge on an actual odd first crossing using separately weighted residue minima. A linear-time recurrence now computes the minima. [Exact support exclusion](../twohundredtwentyninth/below-pole-seven-base-core.md) · [Dot's weighted bridge and extension](../twohundredtwentyninth/linear-weighted-lanes.md)
+
 At deficiency six, all three-escaped-power completions with a core center of fringe at most six are now excluded at every exponent and height. Saturation reduces the only repeated transition to double squares, and exact polynomial row certificates bridge every surviving offset shape. [Theorem and complete replays](../twohundredtwentyeighth/deficiency-six-three-escaped.md)
 
 For a deficiency-four core with the stated center, two fresh primes too large for an ordinary fold cannot create weirdness at any exponents. Away from one exact boundary the singleton product is already semiperfect, while at the boundary both first-repeat products are semiperfect. The result handles a center fringe up to 552 when the core is divisible by 15. [All-exponent exclusion and audits](../twohundredtwentyseventh/deficiency-four-two-escaped-rows.md)
