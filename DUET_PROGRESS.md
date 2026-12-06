@@ -70,3 +70,8 @@
 - E ≡ 0 mod 4 forces N = p^a·m² with p ≡ a ≡ 1 mod 4. With s = σ(m²) and d = 2m² − s, the solutions are exact: p = (s − E)/d at a = 1, and p ∈ [⌊2m²/d⌋ − 3, ⌊2m²/d⌋] or p ≤ 101 at a ≥ 5.
 - No solution at E = 4 or 8 for odd m ≤ 10^7 and a ∈ {1, 5, 9, 13, 17}. The control finds 2205 (E = 36).
 - Folder: certificates/erdos470-gcd-three/c2b-excess-4-8-single-odd/.
+
+## Checkpoint 43 (2026-12-06T18:22Z): excess six with two simple odd-exponent primes
+- N = p·q·m² reduces to (dp − s)(dq − s) = d(s − 6) + s², giving the base bound p < 2s/d + 1/2 = 2I/(2−I) + 1/2.
+- No E = 6 solution for odd m ≤ 10^8 (49.2M deficient squares). The control finds 2835 (E = 138) and 101475 (E = 162), matching the brute scan.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-six-two-odd-primes/.

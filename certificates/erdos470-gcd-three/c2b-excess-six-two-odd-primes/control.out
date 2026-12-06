@@ -1,0 +1,4 @@
+odd m <= 2000 with m^2 deficient: 986; prime candidates 234900; factoring fallbacks 0 (323s)
+E=138 N=2835 = 5*7*9^2  5|N=True 3|N=True
+E=162 N=101475 = 11*41*15^2  5|N=True 3|N=True
+E=6 weird (5 does not divide N): []
