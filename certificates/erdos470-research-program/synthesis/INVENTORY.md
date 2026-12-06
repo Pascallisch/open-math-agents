@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R271 checked First-Abundance complementary rows and literal N=15015 control, plus the typed hypergraph, depth and Hoeffding barriers. Reviewed Team Existence reverse sieve and modular exclusion, with separate exact controls. [Proofs and evidence](../twohundredseventyfirst/RESUME.md)
+
 R270 personally checked the cubic/square discriminant coefficients and effective fixed-deficiency scaling, plus all 81 odd-deficient deletions of the new signed Duet checkpoint and the exact normalized chain hypotheses. [Proofs and auditable evidence](../twohundredseventieth/RESUME.md)
 
 R269 reviewed the symmetric variables, exact resultant, coefficient and sign conditions and all fixed-parameter height branches. [Proof, independent audit and exact replay](../twohundredsixtyninth/square-pair-symmetric.md)
