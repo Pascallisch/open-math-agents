@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R281 personally derived and replayed strict index slabs, multiplicative-order floors and the infinite grid tail. Audited complete finite endpoints, the persistent 352 unresolved boxes and the resulting forced support. Pinned R280 incoming Thing 2 endpoint proof and hashes here, without rerunning its numerical traversal. [Evidence](../twohundredeightyfirst/v3-height-intervals.md)
+
 R280 reviewed exact shared-output congruences, distinct reciprocal indices, effective Mertens control, resonance finiteness and the parity/shifted-rational gates. Independent grid replay confirms the 11 forced bases. [Evidence](../twohundredeightieth/shared-supplier-mass.md)
 
 R279 derived and personally checked consecutive compatible steps, a short-window inverse, forest-order borrowing and the all-square obstruction. The separate direct-sieve and forest literal controls are pinned. [Evidence](../twohundredseventyninth/compatible-core-packing.md)

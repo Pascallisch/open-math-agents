@@ -7674,6 +7674,34 @@
       "open_obligation": "Permits the 2,3-supported survivor and arbitrary quotient support with at least three distinct primes; does not force a supplier in a general candidate.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-rank13-core-height-3e30",
+      "status": "body-signed traversal; independent exact-pattern, endpoint and receipt audit",
+      "statement_and_hypotheses": "At exactly 13 distinct prime factors and 1365|N, an odd weird candidate must have its prescribed nine-prime deficiency-six core H>3×10^30, so N>4.85×10^152.",
+      "attribution": "Thing 2 body-signed af77ab81 one traversal; director independently rebuilt 239 patterns and 507 receipts and checked modulo-128 merge and inverse cutoffs",
+      "source": "../twohundredeightyfirst/thing2-3e30/INTAKE.md",
+      "depends_on": [
+        "thing2-rank13-height1e30-cap223"
+      ],
+      "candidate_scope_and_significance": "Extends the checked fixed-family height plus associated size bound.",
+      "open_obligation": "No general rank bound, no second traversal, and independent alternate at cap 223 remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "v3-singleton-receiver-height-intervals",
+      "status": "independently audited complete small-supplier certificate and unbounded-height support restrictions",
+      "statement_and_hypotheses": "In the E=2 singleton-square shared-output lane with q+1=27·2^u, exact interval and primality bounds force u≥61, q≥62257761248769736703, at least 18 even-height receivers, and six new forced bases.",
+      "attribution": "Director support/height slabs and exact certificates; Team Nonexistence independently audited dependency, truncation and modular floor rules",
+      "source": "../twohundredeightyfirst/v3-height-intervals.md",
+      "depends_on": [
+        "two-output-singleton-supplier-excess-two"
+      ],
+      "candidate_scope_and_significance": "Eliminates all heights at each supplier up to the stated cutoff and narrows the remaining at arbitrarily large u.",
+      "open_obligation": "Retained boxes are unresolved; higher 3-adic levels and all other odd-weird lanes remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

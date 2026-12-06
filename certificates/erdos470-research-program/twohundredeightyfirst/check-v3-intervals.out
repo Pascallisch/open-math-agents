@@ -1,0 +1,9 @@
+finite 6911 menu 16 stats {'support_nodes': 13, 'support_leaves': 3, 'height_nodes': 9} candidates []
+finite 27647 menu 17 stats {'support_nodes': 19, 'support_leaves': 6, 'height_nodes': 18} candidates []
+finite 442367 menu 21 stats {'support_nodes': 209, 'support_leaves': 98, 'height_nodes': 338} candidates []
+finite 7247757311 menu 27 stats {'support_nodes': 12595, 'support_leaves': 6286, 'height_nodes': 21604} candidates []
+unbounded: menu 27 tail mass 948310173003443337166844/14439331669914479354071526408193 stats {'support_nodes': 12595, 'support_leaves': 6286, 'height_nodes': 22274, 'retained_boxes': 352}
+forced [5, 7, 11, 17, 23, 31, 47, 53, 71, 107, 127, 191, 383, 431, 6143, 6911, 8191] minimum counted receiver rank 18
+reduced endpoints 3710851743743 menu 30 stats {'support_nodes': 14571, 'support_leaves': 7280, 'height_nodes': 44210} candidates []
+reduced endpoints 7421703487487 menu 32 stats {'support_nodes': 58251, 'support_leaves': 29120, 'height_nodes': 176744} candidates []
+all remaining u<=60 composite or excluded; q>=62257761248769736703
