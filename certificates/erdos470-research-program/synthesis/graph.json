@@ -7928,6 +7928,23 @@
         "sole-positive-dyadic-critical-value-exclusion"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exact-excess-two-other-odd-height-mod8-cells",
+      "status": "internally independently audited complete local decision across further arbitrary-rank profiles",
+      "statement_and_hypotheses": "At E=2 and ≥3 odd heights, every mod-eight input cell is 2-adically solvable iff product is 7 mod8. With sole odd height a and v₂(a+1)≠2, every such cell is solvable iff odd base is 7 mod8, with exact root depths determined by the frozen even input product. No odd heights impossible.",
+      "attribution": "Director output- and input-dominant difference proofs; Team Nonexistence independent checks; 2480 plus 270 literal controls",
+      "source": "../twohundredninetysecond/other-odd-height-dyadic-cells.md",
+      "depends_on": [
+        "valuation-profile-dominant-coordinate-lifting"
+      ],
+      "candidate_scope_and_significance": "With R291 leaves only sole-odd-height a≡3 mod8 for the unrestricted dyadic cell test at E=2.",
+      "open_obligation": "No global integer tuples, inputs are frozen only locally; finer output valuations not preserved under many-odd single-coordinate moves.",
+      "combine_with": [
+        "exact-excess-two-all-two-odd-mod8-cells",
+        "sole-positive-dyadic-critical-value-exclusion"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

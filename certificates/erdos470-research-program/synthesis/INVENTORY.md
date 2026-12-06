@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R292 independently tested 2,480 many-odd cells and 270 sole-odd solutions with exact normalized depths. Team Nonexistence audited both input- and output-dominant isometries. [Reproducible results](../twohundredninetysecond/RESUME.md)
+
 R291 personally derived the split critical image on even displacement, computed its critical residue, checked all sign patterns and replayed 1,246 local cells. Independent Team Nonexistence checks agree. [Proof](../twohundredninetyfirst/two-odd-all-mod-eight.md)
 
 R289–R290 derived the reciprocal dyadic coefficients and normalized negative-block congruences, checked the exact two-variable critical-value image and its mod-four profile exclusion, and replayed 1,240 transforms, 1,015 negative-normalization cases and 251 finite ring images. Both tranches independently audited by Team Nonexistence. [R290 evidence](../twohundredninetieth/RESUME.md)

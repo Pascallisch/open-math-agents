@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R292 decides mod-eight dyadic local solvability at exact excess two when there are at least three odd heights, and when there is only one whose height is not 3 modulo 8. Combined with R291, only the sole-odd-height 3-mod-8 case remains locally partial. This does not solve the global equation. [Proof and audits](../twohundredninetysecond/other-odd-height-dyadic-cells.md)
+
 R291 completes the dyadic decision for every prescribed mod-eight cell with exactly two odd heights at excess two. Any root in a passing cell lifts through all powers of two with the even-height inputs frozen; using additional 2-adic precision in a passing cell alone will not resolve the global problem. [Exact classification](../twohundredninetyfirst/two-odd-all-mod-eight.md)
 
 R289–R290 address the exact excess-two profiles left singular by first-order lifting. A reciprocal transform decides the two-odd valuation-one branch at 2 and yields one-odd restrictions. Two active coordinates in the sole-positive branch then have an exact translated even-valuation image, which rules out a whole arbitrary-rank height profile. [Singular branches](../twohundredeightyninth/singular-dyadic-excess-two.md) · [Critical-value exclusion](../twohundredninetieth/dyadic-critical-value.md)
