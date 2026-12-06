@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R257 records the general parity obstruction, full mod-eight parameter table and separate exact ring replays, plus a signed Thing 2 return with independent coverage audit and no claim of a second numerical traversal. [Boundary proof](../twohundredfiftyseventh/modular-zero-index.md) · [Return audit](../twohundredfiftyseventh/incoming/thing2/INTAKE.md)
+
 R256 independently checked the polynomial recurrence with bounded denominators at fixed index, the asymptotic classification of exact zeros, and the first-boundary 5-adic exclusion. This yields a structural classification, not a new arbitrary rank cutoff. [Proof and checks](../twohundredfiftysixth/reciprocal-zero-boundary.md)
 
 R255 audited both exact denominator resultants and the parity-protected nonzero remainder. It also records and fully reproduces signed Duet checkpoint 37 through 8,000,000 by an independent smaller-prime-window traversal, rather than the original factor-pair traversal. [Proof](../twohundredfiftyfifth/reverse-pair-resultant.md) · [Intake and replay](../twohundredfiftyfifth/incoming/duet/INTAKE.md)

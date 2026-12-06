@@ -1,0 +1,6 @@
+d mod 8 1 e mod 8 1 additional forbidden m mod 16 3
+d mod 8 5 e mod 8 1 additional forbidden m mod 16 13
+d mod 8 5 e mod 8 3 additional forbidden m mod 16 5
+d mod 8 5 e mod 8 5 additional forbidden m mod 16 3 13
+d mod 8 5 e mod 8 7 additional forbidden m mod 16 5
+All 64 modular starts are periodic. All 16 parameter cells and 48 index residues checked.

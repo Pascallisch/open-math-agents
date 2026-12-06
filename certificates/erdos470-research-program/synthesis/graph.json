@@ -7140,6 +7140,32 @@
       "open_obligation": "Does not exclude later zero boundaries, verify the reconstructed divisor sum or close near-comparable primes.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "reverse-mixed-modular-zero-classes",
+      "status": "independently checked modular theorem and exact finite replay",
+      "statement_and_hypotheses": "In the R256 reciprocal recurrence no zero index is 2 mod 4. At δ=10, E=6, none is 5 mod 16 either. A finite exact ring table gives further obstructions at other odd local parameters.",
+      "attribution": "Director derivation; Team Nonexistence independently checked the general parity and concrete mod-16 obstruction; director replayed general table by two independent arithmetic formulas",
+      "source": "../twohundredfiftyseventh/modular-zero-index.md",
+      "depends_on": [
+        "reverse-mixed-polynomial-boundaries"
+      ],
+      "candidate_scope_and_significance": "Eliminates infinite classes of explicit wide-prime boundary families at any core rank.",
+      "open_obligation": "m=4 remains open at δ=10 and E=6, as do near-comparable primes and core divisor sum verification.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-rank13-core-height-1e29",
+      "status": "signed computation with independently audited patterns, endpoints and receipts",
+      "statement_and_hypotheses": "An odd weird multiple of 1365 at exactly 13 distinct primes has its prescribed rank-nine deficiency-six core above 10^29, according to the completed height traversal, yielding N>1.99×10^145.",
+      "attribution": "Thing 2 body-signed ffaf63c9; director independently reconciled exact endpoint and coverage arithmetic and receipts, not a second traversal",
+      "source": "../twohundredfiftyseventh/incoming/thing2/INTAKE.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Advances the stated fixed-rank height barrier only.",
+      "open_obligation": "The cap 227, larger cores and all other ranks remain as before.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

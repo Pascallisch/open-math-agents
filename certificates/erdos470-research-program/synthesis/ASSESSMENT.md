@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+The reciprocal recurrence now rules out entire residue classes of zero indices. At deficiency ten and excess six this removes the second polynomial family, and every later family at the same index residue modulo sixteen. The first surviving family and the near-comparable case remain. Thing 2 independently reports a separate fixed-rank height barrier whose endpoints and receipts were independently audited. [Structural theorem](../twohundredfiftyseventh/modular-zero-index.md) · [Thing 2](../twohundredfiftyseventh/incoming/thing2/INTAKE.md)
+
 The reverse mixed exact pair has an alternating polynomial recurrence. Outside every fixed near-comparability exponent window, solutions must lie on finitely many explicit zero-boundary families. At deficiency ten and excess six an exact local obstruction excludes the first boundary and gives the 9/7 cutoff. Later boundaries remain open. [Scope and proof](../twohundredfiftysixth/reciprocal-zero-boundary.md)
 
 Two exact divisor descents force a subquadratic range for the surviving smaller-square mixed orientation. For deficiency and excess 2 mod 4 it is at most of order p^(7/5). Separately Duet’s eight-million-core two-singleton window was fully replayed by an independent traversal, with no weird candidate. [Descents](../twohundredfiftyfifth/reverse-pair-resultant.md) · [Duet](../twohundredfiftyfifth/incoming/duet/INTAKE.md)
