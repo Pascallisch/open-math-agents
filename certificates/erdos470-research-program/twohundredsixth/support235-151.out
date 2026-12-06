@@ -1,0 +1,5 @@
+cap 151 palette [3, 5, 7, 11, 17, 19, 23, 29, 31, 47, 53, 59, 71, 79, 89, 107, 127, 149] tail strictly below 529/500 true necessary starter index strictly above 1000/529
+visited 145311 pruned 7973 explicit semiperfect ancestor certificates 8274 unresolved abundant cores 0 deficient candidate starters 56412
+unresolved leading []
+surviving group counts {'0': 4674, '1': 30432, '3': 21306}
+surviving cube-7 count 17912

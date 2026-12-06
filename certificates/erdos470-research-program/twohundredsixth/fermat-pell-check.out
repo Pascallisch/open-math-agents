@@ -1,0 +1,10 @@
+170 period 1 fundamental y bits 1 outside support False y fingerprint 4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a
+2570 period 9 fundamental y bits 9 outside support True y fingerprint c7b89cfb9abf2c4cb212a4840b37d762f4c880b8517b0dadb0c310ded24dd86d
+655370 period 195 fundamental y bits 311 outside support True y fingerprint 2a711abab5ead8b21da2405c12f9764ba2032204b1de037be13b10c257c987a4
+8738 period 4 no negative Pell solution
+2228258 period 52 no negative Pell solution
+33686018 period 126 no negative Pell solution
+2863311530 period 2199 fundamental y bits 3838 outside support True y fingerprint befa60485f1ee36ec553b8ddd0281b16d32653d9ca41f10002c0b78884bcae62
+Pell divisibility controls match; proof does not depend on this finite test
+D=170 unramified r 257 ratio (175, 231) exact order 129
+D=170 unramified r 65537 ratio (65198, 65511) exact order 2979

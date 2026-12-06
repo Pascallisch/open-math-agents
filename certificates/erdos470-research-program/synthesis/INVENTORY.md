@@ -1047,3 +1047,10 @@ Tier 204 contains the high seed, one-swap arbitrary-degree proof, automatic shif
 Resumption 205 includes the modular catalogue obstruction, pure Python packed-row replay, independent C++ residue-cell replay, and separate bundle inequalities, with exact branch-specific size consequences.
 
 [Signed shifts and bundle consequence](../twohundredfifth/signed-deficit-obstruction.md) · [First Abundance audit](../first-abundance/signed-deficit-bundle-audit.md)
+
+
+### Resumption 206
+
+Resumption 206 adds the Fermat block theorem, exact Pell squareclasses and unramified order checks, the 151-smooth catalogue with literal vector/coin verification, two signed valuations, and the completed Thing 2 shard receipt.
+
+[Fermat blocks](../twohundredsixth/fermat-output-blocks.md) · [235 starter and signed filters](../twohundredsixth/support235-starter-theorem.md) · [Thing 2 completion](../twohundredsixth/thing2-233-completion.md)

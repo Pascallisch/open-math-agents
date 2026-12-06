@@ -387,3 +387,10 @@ A rank-unrestricted factor-two high cluster in the sole-3 family now has its act
 The new signed-shift projection restricts the first failed deficiency throughout an iterated prefix. Pair/triple repairs now force 44 input primes with 5 and 3837 without it, in the sole-3 family only. The decisive new lever is compatibility of the two smooth exponents with the certified starter, not spending more time on finished height windows.
 
 [Signed shifts and bundle consequence](../twohundredfifth/signed-deficit-obstruction.md) · [First Abundance audit](../first-abundance/signed-deficit-bundle-audit.md)
+
+
+### Resumption 206
+
+The first multiple-output extension classifies every exponent for all five known Fermat-prime outputs and establishes a 151-smooth starter restriction plus sharp signed valuations for the smaller {2,3,5} support. The rank-thirteen first-233 shard also now has a completed, byte-identical director replay. Neither settles the original question.
+
+[Fermat blocks](../twohundredsixth/fermat-output-blocks.md) · [235 starter and signed filters](../twohundredsixth/support235-starter-theorem.md) · [Thing 2 completion](../twohundredsixth/thing2-233-completion.md)

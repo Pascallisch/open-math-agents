@@ -1,0 +1,8 @@
+omit 3,5 approximate cap for display 1.8809448244527784
+  exact strict bound 19/10
+omit 3,7 approximate cap for display 1.935492224361909
+  exact strict bound 197/100
+omit 3, v5 <= 1 approximate cap for display 1.9595137921918822
+  exact strict bound 199/100
+omit 5, 3 singleton, v3 <= 1 approximate cap for display 1.8997977056003006
+  exact strict bound 199/100

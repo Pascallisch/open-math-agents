@@ -5689,6 +5689,48 @@
       "open_obligation": "No exclusion of arbitrary ranks and no claim about multiple odd output primes.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "known-fermat-outputs-cubic-menu",
+      "status": "internally independently audited mathematical theorem with exact Pell residue replay",
+      "statement_and_hypotheses": "If all odd prime divisors of σ(N) for odd N belong to {3,5,17,257,65537}, every positive input exponent equals 1 except that 3 and 7 can be cubed. The odd-length repunit obstruction is elementary and holds for any Fermat-prime output set.",
+      "attribution": "Director elementary/Pell reduction; Team Nonexistence independent CF and unramified D170 audit",
+      "source": "../twohundredsixth/fermat-output-blocks.md",
+      "depends_on": [
+        "sole-odd-output-structural-restrictions"
+      ],
+      "candidate_scope_and_significance": "Moves the fixed output-support investigation beyond sole 3 without imposing any height or rank cap.",
+      "open_obligation": "Does not show these finite output families are semiperfect, nor classify unrestricted output sets.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "235-output-starters-and-signed-valuations",
+      "status": "internally checked arithmetic theorem and independently verified full starter vectors",
+      "statement_and_hypotheses": "For σ(N) supported on {2,3,5}, an odd weird N has a prime ≥179 and its p≤151 starter has index between 1000/529 and 2. For abundant N in this support, 3-free forces 5,7 inputs and v5(E)=1; if 5-free with 3 singleton then v3(E)=1.",
+      "attribution": "Director certificate and unpruned verifier; Team Existence cube controls and independent product comparison; Team Nonexistence scope/valuation check",
+      "source": "../twohundredsixth/support235-starter-theorem.md",
+      "depends_on": [
+        "known-fermat-outputs-cubic-menu"
+      ],
+      "candidate_scope_and_significance": "Provides a new, finite starter space and definite signed restrictions at fixed two odd outputs.",
+      "open_obligation": "56412 deficient starter masks and unknown high completions; no general claim.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-233-frozen-source-completion",
+      "status": "collaborator full calculation with byte-identical director replay of frozen source",
+      "statement_and_hypotheses": "The full rank-thirteen, exact deficiency-six first-fresh-prime 233 shard returns 17160851 supports, 732295911 core boxes, 123950056 solve boxes, 8613 ceiling boxes, and zero hits.",
+      "attribution": "Thing 2 original GMP and reported Node methods; director frozen-source execution plus separate earlier CRT arithmetic review",
+      "source": "../twohundredsixth/thing2-233-completion.md",
+      "depends_on": [
+        "thing2-complementary-factor-crt"
+      ],
+      "candidate_scope_and_significance": "Closes independent execution check for one all-height shard, not proof on subsequent first primes.",
+      "open_obligation": "Separate 35-job height census and all other shards have distinct verification states.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
