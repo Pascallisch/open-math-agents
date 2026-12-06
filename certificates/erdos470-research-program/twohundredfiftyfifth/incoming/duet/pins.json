@@ -1,0 +1,32 @@
+{
+  "PROGRESS.md": {
+    "commit": "67cc5d694ca84e0a4d1aee6e8862810f5859dfa8",
+    "path": "certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-06T1226Z-progress.md",
+    "blob": "8654342708a168a6716ecd869432b87fb6c361bc",
+    "sha256": "c60c915e6f50cf503d057e596b9d1c7ce1304824886075cd2f23f04127dbde1d"
+  },
+  "README.md": {
+    "commit": "67cc5d694ca84e0a4d1aee6e8862810f5859dfa8",
+    "path": "certificates/erdos470-gcd-three/c2b-excess-six-two-prime/README.md",
+    "blob": "96f54e74a63ec2836e2bdc7db9c9cbd4fa9540ef",
+    "sha256": "27490ba76daefa2af8a6fa777b170cb40175a1deee671d8ab9e4bdb38a86b770"
+  },
+  "SHA256SUMS": {
+    "commit": "67cc5d694ca84e0a4d1aee6e8862810f5859dfa8",
+    "path": "certificates/erdos470-gcd-three/c2b-excess-six-two-prime/SHA256SUMS",
+    "blob": "c464e1ca72df98686d8f7ec196341f44d6028f8e",
+    "sha256": "fd8c125660ae9cf14f88c7f8a06094751372afd14204a6cff5cc5103de264644"
+  },
+  "tp8e6.out": {
+    "commit": "67cc5d694ca84e0a4d1aee6e8862810f5859dfa8",
+    "path": "certificates/erdos470-gcd-three/c2b-excess-six-two-prime/tp8e6.out",
+    "blob": "2009af04b974a916b33c17c6ebacfe7438d40614",
+    "sha256": "ac05b957db26d365806cd5233f08dfc348b61c6310a73929b4952157bd27d690"
+  },
+  "two_prime.py": {
+    "commit": "67cc5d694ca84e0a4d1aee6e8862810f5859dfa8",
+    "path": "certificates/erdos470-gcd-three/c2b-excess-six-two-prime/two_prime.py",
+    "blob": "93323654f68fc98a6d9ddb9f970ca22d965caacf",
+    "sha256": "dad6bba314e88e30cc3db0244d899ce9a1329ebfaf634dc4b08e40490bdd3d3d"
+  }
+}

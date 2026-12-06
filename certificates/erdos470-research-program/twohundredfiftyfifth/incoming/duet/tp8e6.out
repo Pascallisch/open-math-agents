@@ -1,0 +1,6 @@
+deficient odd cores H <= 8000000: 3983545; two-prime exact E=6 completions: 16 (819s)
+N=8925 H=75 p=7 q=17 5|N=True Hp_deficient=True 3|N=True
+N=32445 H=45 p=7 q=103 5|N=True Hp_deficient=True 3|N=True
+N=442365 H=105 p=11 q=383 5|N=True Hp_deficient=True 3|N=True
+distinct N: 3
+weird (5 does not divide N): []

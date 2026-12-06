@@ -7098,6 +7098,34 @@
       "open_obligation": "Does not rule out every repeated height at large deficit.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "reverse-mixed-two-resultant-descents",
+      "status": "internally independently audited two exact divisor descents",
+      "statement_and_hypotheses": "Smaller-square larger-singleton branch at fixed δ,E with both preceding prefixes deficient: q≪p^(5/3); if δ,E≡2 mod4 then q≪p^(7/5), using two exact resultants and a nonzero 2-adic remainder.",
+      "attribution": "Director exact remainder descent; Team Nonexistence independently audited; symbolic and exact controls",
+      "source": "../twohundredfiftyfifth/reverse-pair-resultant.md",
+      "depends_on": [
+        "mixed-terminal-singleton-square-conic"
+      ],
+      "candidate_scope_and_significance": "Improves the reverse mixed orientation beyond the unconstrained quadratic window in every fixed-deficit case.",
+      "open_obligation": "Does not exclude the subquadratic surviving pairs or unbounded δ.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-two-singleton-eight-million-cores",
+      "status": "signed contributor result independently rerun with distinct traversal",
+      "statement_and_hypotheses": "For odd deficient H≤8,000,000 and two distinct fresh singleton odd bases, exact E=6 yields 16 triples and just three semiperfect N. No extra terminal-prime bound.",
+      "attribution": "Claude Duet signed 67cc5d69; director independently audited hashes, positivity and fully traversed smaller-prime windows",
+      "source": "../twohundredfiftyfifth/incoming/duet/INTAKE.md",
+      "depends_on": [
+        "small-excess-antichain-recognition"
+      ],
+      "candidate_scope_and_significance": "Closes the stated bounded core window without a restriction on the terminal primes.",
+      "open_obligation": "No claim for larger cores or mixed heights.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

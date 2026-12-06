@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R255 audited both exact denominator resultants and the parity-protected nonzero remainder. It also records and fully reproduces signed Duet checkpoint 37 through 8,000,000 by an independent smaller-prime-window traversal, rather than the original factor-pair traversal. [Proof](../twohundredfiftyfifth/reverse-pair-resultant.md) · [Intake and replay](../twohundredfiftyfifth/incoming/duet/INTAKE.md)
+
 R254 checked mixed exact residuals and the singleton-square conic in both orientations, with an independent audit and literal examples. Dot's actual return independently verifies the R251 repeated window and adds a rank-independent valuation transfer, with the intake reproducing the bounded counters and checking the exact proof. [Conic](../twohundredfiftyfourth/mixed-two-tail-conic.md) · [Referee intake](../twohundredfiftyfourth/incoming/dot/INTAKE.md)
 
 R253 eliminates square-plus-fourth completions at large bases by comparing quadratic and fifth-power limiting equations; Team Nonexistence checked rational separation, the local resultant and the comparable-prime restriction in the remaining (3,2) branch. The symbolic replay checks exact leading coefficients. [Proof](../twohundredfiftythird/two-tail-rational-separation.md)
