@@ -7702,6 +7702,20 @@
       "open_obligation": "Retained boxes are unresolved; higher 3-adic levels and all other odd-weird lanes remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "v3-singleton-shared-supplier-complete-exclusion",
+      "status": "internally independently audited exact proof with alternate cutoff replay",
+      "statement_and_hypotheses": "There is no N=q∏p_i^(2a_i) of exact E=2, singleton q, q+1=27·2^u, and all p_i+1|q+1. R281 handles u≤60; a finite certificate handles all u≥61 with exact infinite grid tail.",
+      "attribution": "Director discrete supplier window, dyadic and cross-gcd refinements and two exact replays; Team Nonexistence independently checked the coverage and reproduced 352→28→0",
+      "source": "../twohundredeightysecond/complete-v3-exclusion.md",
+      "depends_on": [
+        "v3-singleton-receiver-height-intervals"
+      ],
+      "candidate_scope_and_significance": "Closes a whole unbounded shared-supplier branch without a size, rank or exponent limit.",
+      "open_obligation": "Other v₃, higher output support and no-supplier scenarios remain open, and general Erdős 470(i) is not resolved.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
