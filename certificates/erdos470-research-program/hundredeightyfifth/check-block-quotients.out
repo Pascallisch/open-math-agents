@@ -1,0 +1,6 @@
+core 31250 starting mod-32 candidates
+  primes checked: 61 final count: 3712 least: [301, 365, 397, 653, 781, 1037, 1517, 1741, 1997, 2093, 2765, 3245]
+half 31250 starting mod-32 candidates
+  primes checked: 61 final count: 3692 least: [301, 365, 397, 653, 781, 1037, 1517, 1741, 1997, 2093, 2765, 3245]
+four 31250 starting mod-32 candidates
+  primes checked: 61 final count: 2922 least: [301, 365, 397, 781, 1037, 1517, 1997, 3245, 3277, 3437, 3565, 4013]

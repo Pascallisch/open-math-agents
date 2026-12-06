@@ -4937,6 +4937,21 @@
       "open_obligation": "No qualifying exact core or outer prime pattern is known.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficiency-eight-marked-block-quotient",
+      "status": "internally independently checked theorem and independent finite proofs",
+      "statement_and_hypotheses": "In the fixed 312-power deficiency-eight extensions C of B with fresh inputs >68, for every marked q the cofactor U=hΦ313(q)+4q has h≡13 mod32, h≥397 and q^312<sqrt(C/397). At h=397 a certified 53-digit residue floor forces C to have at least 32,483 digits. Every bounded h ratio is effectively finite by the fixed genus-155 curve.",
+      "attribution": "Director quotient, two finite replays and CRT; Team Nonexistence independently checked the signed identity, mod-32 reduction, squarefree curve and scope; Team Existence supplied initial seed and output certs",
+      "source": "../hundredeightyfifth/marked-block-quotient.md",
+      "depends_on": [
+        "deficiency-eight-four-form-transfer",
+        "e30-312-power-local-approximation"
+      ],
+      "candidate_scope_and_significance": "True exact-core exclusion at arbitrary support rank, beyond simultaneous finite-modulus solvability, and a finite reduction for a bounded cofactor-to-block ratio.",
+      "open_obligation": "Unbounded quotient and the existence of any qualifying core remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

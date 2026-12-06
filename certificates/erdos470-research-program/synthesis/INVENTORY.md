@@ -5,6 +5,9 @@ The pinned public snapshot contains **2994 research artifacts**, including **119
 
 The director re-read [Duet’s three-prime generalization](../hundredeightyfirst/conditional-witness-planes.md), the [primary 312-power local construction](../sixtythird/universal.md), its original direct local code and the [planted-prime theorem](../sixtyfifth/planting.md). Their assumptions are now reconciled in [the degree theorem](../hundredeightyfourth/general-divisor-degree.md) and [the six-form transfer](../hundredeightyfourth/six-form-transfer.md). Both updated fixed-precision replays were personally run. The exact inequality and local receipt from each team are distinct from new collaborator evidence.
 
+
+The director rechecked the [primary signed-excess curve bound formulation](../literature/fixed-exponent-height.md), the marked-block elimination and the [seed output primality certificates](../sixtythird/check.py). The new rank-independent low-quotient obstruction uses both a finite-field polynomial calculation and an independent general polynomial-ring replay. The [new dossier](../hundredeightyfifth/marked-block-quotient.md) records the actual open and excluded scopes.
+
 ## Personally examined in the first tranche
 
 Derived the elementary output menu and quadratic valuation argument, verified their exact boundary/countercontrols, and read and replayed the received Dot support and terminal source against the pinned original rows. Dot’s own full independent pair regeneration is recorded separately from the director second run.
