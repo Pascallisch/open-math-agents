@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R228 personally derived the critical deficiency-six three-row coefficients, obtained all 394 polynomial certificates and independently reran their verifier. Checked all 56 saturation shapes, 120 one-repeat shapes, two complete small-core methods, and the six surviving small row certificates. First-abundance independently rechecked these and refined the \(T=6\) analytic certificate. [Proof and artifacts](../twohundredtwentyeighth/deficiency-six-three-escaped.md)
+
 R227 personally derived the offset and saturation bounds, represented the singleton target, and treated both squared products at the unique repeated boundary. Replayed both independent offset tables and the squared formulas, including the small core exception and the exact scope of the cited earlier height floor. [Proof and tests](../twohundredtwentyseventh/deficiency-four-two-escaped-rows.md) · [Independent audit](../twohundredtwentyseventh/deficiency-four-two-tail-audit.md)
 
 R226 personally audited the first-abundance specialist's exact target recursion and \(15015\) control, then derived the circular-gap and rational-grid bridge. Replayed the specialist's zero-auxiliary-coin example and checked a genuinely four-row normalized control and 38,043 small modular interval certificates. [Bridge and controls](../twohundredtwentysixth/cyclic-residue-rows.md) · [Independent audit](../twohundredtwentysixth/cyclic-gap-audit.md)

@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+At deficiency six, all three-escaped-power completions with a core center of fringe at most six are now excluded at every exponent and height. Saturation reduces the only repeated transition to double squares, and exact polynomial row certificates bridge every surviving offset shape. [Theorem and complete replays](../twohundredtwentyeighth/deficiency-six-three-escaped.md)
+
 For a deficiency-four core with the stated center, two fresh primes too large for an ordinary fold cannot create weirdness at any exponents. Away from one exact boundary the singleton product is already semiperfect, while at the boundary both first-repeat products are semiperfect. The result handles a center fringe up to 552 when the core is divisible by 15. [All-exponent exclusion and audits](../twohundredtwentyseventh/deficiency-four-two-escaped-rows.md)
 
 The first-abundance approach can now certify targets using widely separated divisor rows. Circular coverage of a modular sumset replaces a close-prime assumption and can require several rows together. Actual odd first crossings demonstrate both the gain over two-divisor tests and a certificate with no auxiliary coin. The open step is forcing a usable collection of rows for every crossing. [Exact target test](../twohundredtwentysixth/target-multirow-induction.md) · [Circular bridge](../twohundredtwentysixth/cyclic-residue-rows.md)
