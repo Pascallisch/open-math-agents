@@ -14,6 +14,9 @@ Re-examined the old [four-contributing-block proof](../twentieth/README.md), bot
 
 The director reworked the [fixed cluster identity](../hundredeightysixth/close-cluster-inverse.md) in a uniform growing-gap regime and used analytic scaling only for polynomial coefficient limits. The closed form, integral denominator proof, parity-free identity and strengthened abundant constants were individually checked and compared against symbolic controls. [Source and execution evidence](../hundredeightyseventh/variable-gap-inverse.md).
 
+
+The director reviewed the prior growing-gap equal-exponent inverse and redid the scaling and denominator at unequal exponents, preserving the parity-free identity. The exact small-excess singleton/square exception and complementary divisor-sum constraints were derived independently and checked against symbolic and actual arithmetic controls. [Source](../hundredeightyeighth/mixed-exponent-near-pair.md).
+
 ## Personally examined in the first tranche
 
 Derived the elementary output menu and quadratic valuation argument, verified their exact boundary/countercontrols, and read and replayed the received Dot support and terminal source against the pinned original rows. Dot’s own full independent pair regeneration is recorded separately from the director second run.

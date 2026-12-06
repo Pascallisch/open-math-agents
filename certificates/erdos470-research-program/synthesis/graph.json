@@ -5037,6 +5037,35 @@
       "open_obligation": "Need a structural mechanism forcing usable pairs or different cover for remaining exponents and gaps.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "variable-gap-unequal-exponent-pair",
+      "status": "internally independently checked theorem",
+      "statement_and_hypotheses": "For unequal fixed marked exponents 1≤a<b on nearby primes of odd C with signed nonzero Δ=2C−σ(C), and large even gap t with q≥K|Δ|t^(2ab−2a−b+2), C≫|Δ|q^(2a+2b−1)/t^(2a+b−2). The abundant side strengthens to C≫q^(2a+2b)/t^(2ab) when b is even or the larger exponent belongs to the larger prime.",
+      "attribution": "Director regular scaling and monic integer inverse; Team Nonexistence independent exact audit",
+      "source": "../hundredeightyeighth/mixed-exponent-near-pair.md",
+      "depends_on": [
+        "variable-gap-close-pair-inverse"
+      ],
+      "candidate_scope_and_significance": "Does not require equal parity or equal exponents of the marked blocks; handles the degeneracy of the scaled polynomial.",
+      "open_obligation": "No general mechanism yet forces a nearby pair in a hypothetical odd weird number.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "near-singleton-square-small-excess",
+      "status": "internally independently checked exact theorem",
+      "statement_and_hypotheses": "For odd C with nearby singleton and squared marked primes, q their smaller prime and t their even gap, q≥32|Δ|t² implies C≥|Δ|q⁵/(144t²). If abundant and E=−Δ<98, then C≥q⁶/(24t⁴) at all gaps and both orientations. At larger E the only possible cancellation is the singleton-smaller twin pair with E=14k and explicit complementary σ equations.",
+      "attribution": "Director polynomial and exact exception; Team Existence independent constants, parity and exception audit",
+      "source": "../hundredeightyeighth/mixed-exponent-near-pair.md",
+      "depends_on": [
+        "variable-gap-unequal-exponent-pair",
+        "abundant-nearby-square-pair"
+      ],
+      "candidate_scope_and_significance": "Eliminates the small-excess cancellation exception and allows an unbounded gap up to a power below one half for fixed excess.",
+      "open_obligation": "Usable pair not known to be forced; E≥98 residual cofactor equations open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
