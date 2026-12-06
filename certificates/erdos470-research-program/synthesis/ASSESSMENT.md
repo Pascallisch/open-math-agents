@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+Coprimality now quantitatively limits prime spread in the odd-height branch: the 3-divisible coprime squarefree family needs exponent at least 4.1920178… between the least and greatest base, rather than the Mertens baseline four. When heights are mixed and the exponent is at most four, an order-pmin number of distinct bases must have positive even height. [Spread and mixed-height theorem](../twohundredfortyseventh/coprime-spread-lower.md)
+
 The finite-modulus obstacle is now simultaneous with true strict primitive abundance, even in the rough squarefree coprime case. The proof concentrates a weighted independent prime set in every fixed-ratio shell, then tunes the final crossing in a chosen congruence class. The examples have large actual excess and are semiperfect; any exclusion based on arithmetic size remains in play. [Proof and finite control](../twohundredfortysixth/primitive-congruence-controls.md)
 
 The no-supplier construction now survives any fixed reduced residue condition on the entire prime support, including all bases 1 mod 3. Independently checked terminal CRT controls distinguish local matching from the actual positivity and primitivity needed for an exact witness. [Progression extension](../twohundredfortyfifth/progression-coprime-controls.md)

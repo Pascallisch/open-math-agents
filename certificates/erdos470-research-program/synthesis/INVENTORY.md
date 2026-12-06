@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R247 reversed the weighted supplier argument, using bounded multiplicity of early neighbors to turn BV edge mass into a mandatory omission budget for the odd-height support. The proof, fixed class union, constants and arbitrary-height mass alternative were checked by Team Nonexistence; the numerical floor has a rational-series check. [Proof](../twohundredfortyseventh/coprime-spread-lower.md) · [Audit](../twohundredfortyseventh/spread-audit.md)
+
 R246 adds heterogeneous independent sampling with bounded differences for simultaneous local densities, replaces finitely many terminal bases to tune a positive primitive crossing, and applies R240 to certify asymptotic semiperfection. Team Nonexistence audited; the finite exact 6 mod 202 check uses a distinct terminal prime and an independently checked proper-divisor interval. [Statements and limitations](../twohundredfortysixth/primitive-congruence-controls.md)
 
 R245 uses a second fixed progression density for the weighted neighbor count and independently audited CRT controls on each side of abundance. The same prescribed local excess congruences are consistent with near-abundance and no suppliers, but the abundant controls are not primitive. [Proof and audit](../twohundredfortyfifth/progression-coprime-controls.md)

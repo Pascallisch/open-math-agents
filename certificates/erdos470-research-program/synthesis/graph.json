@@ -6913,6 +6913,34 @@
       "open_obligation": "These controls have large absolute excess, not small E or a witness; use exact terminal arithmetic or a shrinking width in actual integer units.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "coprime-shifted-omission-spread",
+      "status": "internally independently audited lower spread at arbitrary odd heights",
+      "statement_and_hypotheses": "For odd abundant coprime N and fixed odd divisors of E including 3, with all positive heights odd, liminf log(qmax)/log(pmin)≥2^(1/ρ) exp(ρJ). For 3 alone this is 4.1920178…. No rank bound.",
+      "attribution": "Director reversed weighted shifted-prime argument; Team Nonexistence independent audit including fixed union of classes",
+      "source": "../twohundredfortyseventh/coprime-spread-lower.md",
+      "depends_on": [
+        "coprime-first-crossings-in-fixed-progression"
+      ],
+      "candidate_scope_and_significance": "Rules out the range from the plain progression abundance threshold through the strengthened numerical spread bound for coprime squarefree excess-six candidates and broader families.",
+      "open_obligation": "Does not exclude larger spread or arbitrary mixed heights.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "reciprocal-even-height-mass-alternative",
+      "status": "internally independently audited arbitrary-height consequence",
+      "statement_and_hypotheses": "In the same fixed excess-divisor/coprime setting but arbitrary exponents, when qmax≤pmin^B the even-height reciprocal mass is at least log 2−ρ log B+ρ²J(min(B,4))−o(1). At B=4 and ρ=1/2 at least (0.02344…−o(1))pmin distinct bases have positive even height.",
+      "attribution": "Director and Team Nonexistence; restrict the same graph argument to the odd-height support",
+      "source": "../twohundredfortyseventh/coprime-spread-lower.md",
+      "depends_on": [
+        "coprime-shifted-omission-spread"
+      ],
+      "candidate_scope_and_significance": "Turns the narrow-spread mixed case into a genuinely large even-height-support obligation.",
+      "open_obligation": "Allows such even-height support, and has no force where the lower bound is negative.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
