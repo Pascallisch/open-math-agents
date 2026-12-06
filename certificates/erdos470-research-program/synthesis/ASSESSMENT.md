@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R270 closes the residual fixed-deficiency cubic/square balance with a discriminant gap, and shows a large deficiency is necessary at the earlier two-block scale. Duet checkpoint 39 independently replayed and reconciled with the R261 normalized chain bound. [Mathematics](../twohundredseventieth/cube-square-discriminant.md) · [Duet intake](../twohundredseventieth/incoming/duet/INTAKE.md)
+
 R269 supplies a symmetric positive remainder for two squared blocks and a fixed-core-deficiency all-height concentration bound O_{d,E}(N^(3/8)). Only the cube-smaller-base / square-larger-base regime survives at that scale. [Proof and audit](../twohundredsixtyninth/square-pair-symmetric.md)
 
 R268 uses size balance with the already proved R255 resultant to exclude the larger singleton at the maximal two-block concentration scale, uniformly in rank and core deficiency. [Proof and audit](../twohundredsixtyeighth/singleton-pair-concentration.md)

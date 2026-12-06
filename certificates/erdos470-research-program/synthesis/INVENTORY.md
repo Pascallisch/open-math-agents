@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R270 personally checked the cubic/square discriminant coefficients and effective fixed-deficiency scaling, plus all 81 odd-deficient deletions of the new signed Duet checkpoint and the exact normalized chain hypotheses. [Proofs and auditable evidence](../twohundredseventieth/RESUME.md)
+
 R269 reviewed the symmetric variables, exact resultant, coefficient and sign conditions and all fixed-parameter height branches. [Proof, independent audit and exact replay](../twohundredsixtyninth/square-pair-symmetric.md)
 
 R268 re-read the R255 remainder and R187 growing gap results, verified the new unbounded-deficiency transfer and tested exact abundant controls through 400,000. The follow-on square-pair condition is tracked in the resumption. [Proof, audit and replay](../twohundredsixtyeighth/singleton-pair-concentration.md)

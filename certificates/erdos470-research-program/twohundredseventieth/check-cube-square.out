@@ -1,0 +1,2 @@
+Exact quartic and cubic coefficients: 2*d*k - 4*h**2 -8*h**2 - 2*h*k
+Exact true divisor-sum controls: {'all positive cases': 4311, 'first error scale': 4311}

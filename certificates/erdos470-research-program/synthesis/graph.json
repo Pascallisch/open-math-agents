@@ -7415,6 +7415,36 @@
       "open_obligation": "No bound on actual cofactor deficiency or additive semiperfection mechanism.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "cube-square-fixed-d-discriminant",
+      "status": "internally independently audited arbitrary-rank theorem and exact controls",
+      "statement_and_hypotheses": "The weighted cubic/square first-error case forces p=O_d(1+sqrt(E)). At fixed d,E every marked pair has T=O(N^(5/14)), or O(N^(1/3)) if the larger base is repeated or d≡E≡2 mod 4. Near the earlier N^(2/5) scale with small E, d grows polynomially.",
+      "attribution": "Director discriminant and synthesis; Team Nonexistence independent audit",
+      "source": "../twohundredseventieth/cube-square-discriminant.md",
+      "depends_on": [
+        "height-sensitive-largest-pair",
+        "singleton-larger-base-balanced-remainder",
+        "symmetric-squared-block-resultant"
+      ],
+      "candidate_scope_and_significance": "Removes the sole earlier 3/8 fixed-parameter regime and identifies the larger deficiency needed near the original balance.",
+      "open_obligation": "Does not guarantee a suitable unitary core, or exclude every candidate.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-normalized-deficient-deletion-chains",
+      "status": "signed external computation fully independently replayed, corrected chain proof",
+      "statement_and_hypotheses": "For odd deficient H with bounded-deficiency unitary descent H=M0>...>Mj>=2D, each retained core has d<=D and the product of 1+Omega(Mi/Mi+1) is at most log2(H/D). The original small sweep has 43 cores, 81 checks and 66 bounded deletions.",
+      "attribution": "Claude Duet incoming 79c48944; director independent multiplicative replay and normalized multiplicity-weighted R261 extension",
+      "source": "../twohundredseventieth/incoming/duet/INTAKE.md",
+      "depends_on": [
+        "large-unitary-core-tail-compression"
+      ],
+      "candidate_scope_and_significance": "Quantifies how little a bounded-deficiency descent can do before its scale collapses.",
+      "open_obligation": "Existence of a useful bounded-deficient core or chain is not established.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
