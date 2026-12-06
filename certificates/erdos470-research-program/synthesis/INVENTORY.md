@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R298 independently checked Thing 2’s signed deficiency-six transfer, separately reproduced 348 reduced-class patterns and the three actual small marked controls, and proved the adaptive-witness and composite-only height bounds with independent Team Nonexistence review. [Evidence](../twohundredninetyeighth/RESUME.md)
+
 R297 personally derived the joint sign fibres and sieve error, replayed 848 plus 80 finite densities, and independently regenerated Thing 2’s 350 patterns, 618 intervals and six receipt counters. Team Nonexistence audited the theorem, and Team Existence separately checked the new wide-forward driver. [Evidence](../twohundredninetyseventh/RESUME.md)
 
 R296 preserved two actual collaborator returns, verified Duet’s bundle hashes, replayed all 4,919,918 deficient-square cores with arbitrary height via a new inverse, and replayed Dot’s adaptive anchor calculations plus the director’s strict-interior criterion. [Evidence](../twohundredninetysixth/RESUME.md)

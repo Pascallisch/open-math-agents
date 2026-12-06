@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R298 transfers the global sign sieve to exact deficiency six and proves a quantitative penalty for rough fresh primes in same-kernel extensions. The bound improves when all fresh exponent successors are composite, but depends on a fixed core and kernel. [Proof and audit](../twohundredninetyeighth/deficiency-six-rough-successors.md)
+
 R297 gives a true joint sieve of several prime bases and, optionally, an interval of possible excesses. This makes it possible to exploit actual shared output constraints without multiplying conditional single-prime estimates. The minimum box side, fixed tested orders and kernel scope remain important. Thing 2’s new rank-13 height bound has independent coverage and source review only. [Joint theorem](../twohundredninetyseventh/joint-cyclotomic-sieve.md) · [Height review](../twohundredninetyseventh/incoming/thing2/INTAKE.md)
 
 R296 independently strengthens Duet’s E=4,8 search to every height with the same square-cofactor window, and uses Dot’s new adaptive valuation rule to isolate the only strip where sorted marked-prefix optimization can fail. Neither is a general exclusion. [Exact height replay](../twohundredninetysixth/duet-all-heights.md) · [Adaptive strip](../twohundredninetysixth/dot-adaptive-strip.md)
