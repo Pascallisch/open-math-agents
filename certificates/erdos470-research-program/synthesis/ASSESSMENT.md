@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+The finite-modulus obstacle is now simultaneous with true strict primitive abundance, even in the rough squarefree coprime case. The proof concentrates a weighted independent prime set in every fixed-ratio shell, then tunes the final crossing in a chosen congruence class. The examples have large actual excess and are semiperfect; any exclusion based on arithmetic size remains in play. [Proof and finite control](../twohundredfortysixth/primitive-congruence-controls.md)
+
 The no-supplier construction now survives any fixed reduced residue condition on the entire prime support, including all bases 1 mod 3. Independently checked terminal CRT controls distinguish local matching from the actual positivity and primitivity needed for an exact witness. [Progression extension](../twohundredfortyfifth/progression-coprime-controls.md)
 
 A verified Duet return isolates exact small-excess recognition as an antichain of divisibility conditions. Joining it to the coprime squarefree branch and the three-adic constraint gives 15 specific possible excess equations at which a qualifying solution would automatically be odd weird, at arbitrary rank and size. It does not establish that those equations are attainable. [Exact characterization and computations](../twohundredfortyfourth/coprime-small-excess.md)
