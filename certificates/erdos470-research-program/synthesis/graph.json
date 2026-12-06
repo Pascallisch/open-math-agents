@@ -6239,6 +6239,21 @@
       "open_obligation": "Not a verdict on the exterior exponent menu or the general original question.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "excess-four-paired-characters",
+      "status": "internally independently audited all-rank arithmetic and sieve bounds",
+      "statement_and_hypotheses": "For an odd weird E=4 integer q^a x², q≡1 or13 mod48. Every prime of m=(a+1)/2 is 1 or3 mod8 in the first branch, and 1 mod8 in the second. The second branch permits a=1 or a≥33, with x²>(21/2)q^a when a>1. Possible q≤X number O(X/(log X)^(3/2)) without assuming dominance.",
+      "attribution": "Director paired-factor, size and sieve proof; Team Nonexistence independent arithmetic and sieve audit; first-abundance specialist pair seed",
+      "source": "../twohundredtwentythird/excess-four-paired-characters.md",
+      "depends_on": [
+        "signed-four-character-gate",
+        "first-abundance-small-even-pair-seed"
+      ],
+      "candidate_scope_and_significance": "Substantially thins the all-rank excess-four candidate family and sends the q≡13 mod48 branch entirely outside the dominant search.",
+      "open_obligation": "No exclusion of all non-dominant configurations or general proof of 470(i).",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

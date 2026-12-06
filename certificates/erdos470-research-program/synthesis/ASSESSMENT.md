@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+At positive excess four, both odd factors of the unique odd-exponent block impose character conditions on every divisor of the half-length. When its base is 13 modulo 48, all length primes must be one modulo eight and the block cannot dominate its cofactor. A fixed-dimensional upper-bound sieve thins possible odd-exponent bases without a dominance assumption. [Paired character proof](../twohundredtwentythird/excess-four-paired-characters.md)
+
 A quadratic character now excludes thirteen from every odd deficiency-four core divisible by 225, at arbitrary rank. If eleven divides such a core, the unique odd-exponent base is at least 193. Dot’s separate maximal-core reduction was reviewed, including a corrected terminal-equation replay that still gives no solutions. [Character restriction](../twohundredtwentysecond/core-character-gate.md) · [Referee scope](../twohundredtwentysecond/incoming/dot/INTAKE.md)
 
 An odd deficiency-four core divisible by 225 must have at least five distinct prime bases. This applies when the largest failing denominator in the pinned D=4 branch still has three exterior bases, so the complete deficient integer in that scope has at least eight. Even there, arbitrary wider spacing is not excluded. Separately, the first-abundance team isolated an exact two-divisor test for small even excess. [Maximal-core result](../twohundredtwentyfirst/maximal-deficiency-four.md) · [Low-even-excess test](../twohundredtwentyfirst/first-abundance-low-excess-pair-seed.md)

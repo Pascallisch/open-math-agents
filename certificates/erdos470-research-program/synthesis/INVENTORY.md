@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R223 derived two complementary output-prime characters for every divisor of the odd repunit length at positive excess four. Personally checked the multiplier and singleton bounds and fixed-dimensional sieve inputs. Team Nonexistence independently checked the full scope and stronger branch split. [Paired character proof](../twohundredtwentythird/excess-four-paired-characters.md)
+
 R222 personally derived the signed character restriction, checked all its rank-four residue gates, and audited Dot's actual report including the last-step sign. Replayed the least-exponent recursion with the corrected identity and a positive sign control. [Character proof](../twohundredtwentysecond/core-character-gate.md) · [Referee intake](../twohundredtwentysecond/incoming/dot/INTAKE.md)
 
 R221 distinguished maximal from arbitrary three-prime denominators, proved the new D=4 core composition restrictions, and reduced all rank-four cores to 12 exact support tests. Both the director and Team Nonexistence ran independent all-exponent replays. The first-abundance team's low-even-excess pair test is published separately in the same checkpoint. [Core proof and menu](../twohundredtwentyfirst/maximal-deficiency-four.md) · [Low-excess criterion](../twohundredtwentyfirst/first-abundance-low-excess-pair-seed.md)

@@ -1,0 +1,4 @@
+allowed (d mod 8, L mod 8) {1: [(1, 3), (3, 1)], 13: [(1, 5)]}
+least positive multiples of 3 in the multiplier classes [3, 9, 21]
+singleton predecessor minima 23 17
+q=13 length 7 fails the plus factor, even though the minus factor passes
