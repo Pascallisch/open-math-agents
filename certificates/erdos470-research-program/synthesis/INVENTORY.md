@@ -994,3 +994,5 @@ Personally rederived mixed-prime and square-supplier tests, ten inert prime cert
 - Hundredninetyfirst external checkpoint: original Duet C2-B report and proof scope checked. The four-order cancellation is extended by the director to arbitrary n>2 with inversion fixing the field intersection. The report’s numerical relaxations are not assumed or counted as a closure.
 
 - Hundredninetysecond: derived the odd direct affine resultant, exact indicated-excess parity exclusions and growth bound. Both team leads independently checked complementary parts, including the essential distinction between odd and even marked divisor sums. Director exact controls checked 35 Bézout systems, 3,818 arithmetic cases and the modulo-3 return at exponent 312. Earlier staged gap result kept separate.
+
+- Hundredninetysecond follow-up: exact modulo-3 pencil arithmetic reproduced by two implementations, including the degree-drop case. Team Nonexistence independently audited the director’s simple-root lift, factor height uniformity and joint effective result. Both audit layers are separate from a global nonexistence claim.

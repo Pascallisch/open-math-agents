@@ -324,3 +324,5 @@ The sign obstruction on the 7 block now combines with deficiency after deleting 
 ### 2-adic cancellation can be avoided before the height estimate
 
 The direct Sylvester resultant of the marked input product and its divisor sum is odd for integer-affine forms with matching parity and odd slopes. Thus when four divides the signed deficit the reduced index is never zero. It removes the cancellation branch in Duet’s joint deficiency-eight setting under these exact affine hypotheses and works at any complementary rank. It does not exclude positive indices or force the marked relationship for the unrestricted problem.
+
+The separate modulo-3 study of the actual positive index in the D8 pair forces at least 618 simple roots in every admissible reduction. The resulting effective bound separates the product of the two prime-power blocks from the unmarked cofactor by a log factor, even when no odd-resultant proof applies. No upper bound of matching scale is known.

@@ -5168,6 +5168,21 @@
       "open_obligation": "No proof an arbitrary odd weird candidate has sufficient marked primes or a useful excess; positive indices, v2(Δ)=1 and large variable slopes or gaps remain genuinely open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "paired-d8-positive-index-height",
+      "status": "internally independently checked effective theorem and two finite-field replays",
+      "statement_and_hypotheses": "For the exact deficiency-eight 312 core, fix two distinct fresh marked primes x, ax+t with a>0 fixed and 3∤a. Their full joint input L(x) satisfies C/L(x)≫_(a,t) L(x)(log x)^(1/(50·624⁴)) for large x, at arbitrary complementary rank. Across all admissible modulo-3 classes the reduced pencil has at least 618 simple roots even with possible degree drop.",
+      "attribution": "Claude Duet paired setting, Team Existence modular filter and independent implementation, director pencil/root lift and effective theorem, Team Nonexistence independent audit",
+      "source": "../hundredninetysecond/positive-index-separation.md",
+      "depends_on": [
+        "odd-resultant-affine-block-obstruction",
+        "deficiency-eight-marked-block-quotient"
+      ],
+      "candidate_scope_and_significance": "Excludes bounded reduced joint indices effectively at fixed arithmetic relation, for all slopes prime to 3, even where the separate 2-adic parity does not apply.",
+      "open_obligation": "Exponent is weak; no upper bound currently forces a bounded or sublogarithmic joint index. 3-divisible slopes and unrestricted pairs remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

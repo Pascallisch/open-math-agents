@@ -26,7 +26,7 @@ $$
 
 If $4\mid\Delta$, then $JF(x)\equiv2\pmod4$, because $D,U$ are odd. **Consequently $J\ne0$ at every height**. If all marked exponents are even, $F(x)$ is odd and $J\equiv2\pmod4$; otherwise $F(x)\equiv2\pmod4$ and $J$ is odd. In particular the cases with at least two odd marked exponents cannot occur at this signed excess at all.
 
-If Δ is odd, there is also a direct obstruction when all marked exponents equal an even $e\ge2$ and their number $s$ is a power of 2. In characteristic two $F=(1+m+\cdots+m^e)^s$ and $m^{s(e+1)}\equiv1\pmod F$, by raising the underlying identity to the $s$-th power. Thus $P\equiv m^s\pmod2$ as reduced polynomials, since $s<es\$ and $D$ is odd. At the actual odd primes $m(x)=1$, proving $P(x)$ odd and $J$ odd. Equality of marked exponents cannot be dropped in this particular reasoning. For example $(2,4)$ gives $P(x)\equiv0\pmod2$ at odd affine evaluations, as the control shows. This example does not exhibit a number with $J=0$.
+If Δ is odd, there is also a direct obstruction when all marked exponents equal an even $e\ge2$ and their number $s$ is a power of 2. In characteristic two $F=(1+m+\cdots+m^e)^s$ and $m^{s(e+1)}\equiv1\pmod F$, by raising the underlying identity to the $s$-th power. Thus $P\equiv m^s\pmod2$ as reduced polynomials, since $s<es$ and $D$ is odd. At the actual odd primes $m(x)=1$, proving $P(x)$ odd and $J$ odd. Equality of marked exponents cannot be dropped in this particular reasoning. For example $(2,4)$ gives $P(x)\equiv0\pmod2$ at odd affine evaluations, as the control shows. This example does not exhibit a number with $J=0$.
 
 ## Uniform cofactor bounds and exact denominators
 
