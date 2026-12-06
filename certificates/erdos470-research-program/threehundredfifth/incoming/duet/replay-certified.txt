@@ -1,0 +1,9 @@
+rare 66147081 factorization {2: 2, 3: 3, 7: 1, 13: 1, 25704293: 1, 303132088703181549943: 1} algebraic pairs 0
+rare 66159093 factorization {2: 2, 3: 3, 5: 1, 7: 2, 13: 2, 179: 1, 4327: 1, 4481: 1, 111779: 1, 44173978903: 1} algebraic pairs 0
+rare 66177111 factorization {2: 2, 3: 3, 7: 1, 13: 1, 17: 1, 23: 1, 702503: 1, 28418496982969029023: 1} algebraic pairs 0
+rare 66183117 factorization {2: 2, 3: 3, 7: 1, 13: 1, 763073: 1, 10233344852728561866007: 1} algebraic pairs 0
+rare 66219153 factorization {2: 2, 3: 3, 5: 1, 7: 1, 13: 2, 461: 1, 25463: 1, 89003: 1, 115239351530339: 1} algebraic pairs 0
+rare 66255189 factorization {2: 2, 3: 3, 7: 1, 13: 1, 59422609: 1, 26777: 1, 4929022051122391: 1} algebraic pairs 0
+rare 66267201 factorization {2: 2, 3: 3, 7: 1, 13: 1, 23: 2, 59: 1, 83: 2, 36502738205004129161: 1} algebraic pairs 0
+No E=6 pair; independently processed 49203397 deficient cores, 103042046 trial primes, 1 ordinary algebraic pairs, 7 rare windows, 54 rare certified factors
+One benign difference from Duet’s trial count: m=1 excluded before querying p=3, since T<0.

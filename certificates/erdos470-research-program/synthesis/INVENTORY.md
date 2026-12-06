@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R305 checked Duet C43 source and all signed artifact hashes, then independently swept 49,203,397 deficient cores and certified all seven rare factor fallbacks. [Evidence](../threehundredfifth/duet-c43-verified.md)
+
 R304 derived and independently audited the signed non-equality rule, actual denominator correction and maximizing event exchanges. Exact replay checked 11,791 rational events across 10,275 decompositions and the finite maxima for k up to four. [Resumption](../threehundredfourth/RESUME.md)
 
 R303 derived and independently audited the two exact elimination identities and both rounding steps, checked four symbolic identities and 1,124 formal controls. Dot’s R299 return and ACK are pinned with a separate 1,624,560-tuple replay. [Resumption](../threehundredthird/RESUME.md)

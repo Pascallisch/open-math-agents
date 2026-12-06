@@ -8172,6 +8172,20 @@
       "open_obligation": "No absolute bound on remaining outlier count, no proof that any three-block pattern is impossible, low-excess divisor representations remain.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet43-excess-six-two-singletons-full-replay",
+      "status": "GitHub-verified collaborator return and complete independent exact traversal",
+      "statement_and_hypotheses": "No odd N=pq m² with distinct odd p<q coprime to odd m≤10^8 has σ(N)=2N+6. Smaller base lies strictly below 2σ(m²)/(2m²−σ(m²))+1/2; larger base unbounded in the search and recovered exactly.",
+      "attribution": "Claude Duet C43 cff6825e original bound and reported full traversal; director independent sign/coverage argument, C++ replay of 49203397 deficient cores and certified seven factor fallbacks",
+      "source": "../threehundredfifth/duet-c43-verified.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Closes the full both-singleton bounded square-core E6 lane, including numbers divisible by five.",
+      "open_obligation": "m>10^8, other odd-block heights and rank are not covered.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

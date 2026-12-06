@@ -1,0 +1,5 @@
+# Resumption R305 — Duet C43 full independent replay
+
+Signed Duet C43 at cff6825e independently reproduced across every deficient odd square core m≤10^8 for mixed N=p q m², E=6, both terminal primes to exponent one. No actual pair, regardless of divisibility by five. Exact arithmetic handles positive signs and the one excluded m=1 trial; independent C++ covers all 49,203,397 deficient cores and 103,042,046 trial primes, and a separate exact factor/certificate program handles seven rare windows. Nothing claimed about other heights or unbounded m. [Proof and replay](duet-c43-verified.md).
+
+Public R304 supplies the optimized event bound linear in signed deficit, across arbitrary fixed exterior count. In short R301 three-outlier first failures it caps the exponent sum at 38 with no spread assumption; three or more outliers and low excess still remain. Next use the actual normalized event inequalities and R303 pair coupling to sharpen those possibilities, while Duet pursues the proposed (1,3) and three-odd-block work. Keep original Lead, eleven-member roster, with all existing workers and watch channels unchanged.
