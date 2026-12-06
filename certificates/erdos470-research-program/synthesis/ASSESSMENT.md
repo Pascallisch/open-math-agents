@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+The exact polynomial-core family cannot be covered by inserting one prime power into other cores of bounded deficiency. In an unbounded qualifying sequence the proper largest-power deletion has index tending to two but absolute deficiency diverging. In one parameter row the analogous deletion is an odd square. [Finiteness proof and scope](../twohundredsixtieth/polynomial-deficient-deletion.md)
+
 The first surviving witness boundary imposes a global restriction on which primes its core can use at each exponent. For any fixed small divisor of exponent plus one, the eligible prime factors have summable reciprocals. This excludes bounded-height versions with growing least core prime, and bounds the total qualifying parameter count; it does not exclude the unrestricted family. [Proof and scope](../twohundredfiftyninth/polynomial-core-output-sieve.md)
 
 The first surviving wide reversed-mixed boundary now yields a direct one-variable witness criterion on three explicit lattices. Each has a certified fresh prime pair, so the live obstruction is the exact core divisor sum. A successful core would remove the need for a separate additive search. [Scope and certificates](../twohundredfiftyeighth/three-witness-lattices.md)

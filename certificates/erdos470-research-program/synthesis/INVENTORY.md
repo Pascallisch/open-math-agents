@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R260 checked the signed deficiency factorization, all nonpositive critical-value fibers and the Siegel/Thue–Mahler implications, with independent audit. No numerical search extension was used. [Proof and controls](../twohundredsixtieth/polynomial-deficient-deletion.md)
+
 R259 records exact mod-prime field certificates, a Chebotarev transfer from forbidden divisor-sum output primes, and a self-contained upper sieve with independent audit. [Proof and audit](../twohundredfiftyninth/polynomial-core-output-sieve.md)
 
 R258 preserves the exact witness identity, the complete valuations and lattices, independent audits of both parts, and six prime certifications with three failed exact-core checks. [Construction and audit](../twohundredfiftyeighth/three-witness-lattices.md)

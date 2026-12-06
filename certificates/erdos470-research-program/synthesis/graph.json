@@ -7195,6 +7195,21 @@
       "open_obligation": "No uniform sieve when λ grows, no exclusion for bounded least primes or for other core polynomials, and no witness.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "polynomial-core-bounded-deficiency-deletion-finiteness",
+      "status": "internally independently audited Diophantine finiteness and exact critical-value certificate",
+      "statement_and_hypotheses": "On the three R258 lattices a full one-power deletion from an exact core cannot have bounded deficiency along unbounded H, uniformly over the deletion. Deleting the largest prime power gives a deficient cofactor with index tending to two and absolute deficiency growing; in the t≡2 mod8 row deleting its unique odd-exponent power gives such an odd square.",
+      "attribution": "Director exact equality, critical-value resultant, Siegel and Thue–Mahler; Team Nonexistence independence check",
+      "source": "../twohundredsixtieth/polynomial-deficient-deletion.md",
+      "depends_on": [
+        "reverse-mixed-first-boundary-witness-lattices",
+        "polynomial-core-forbidden-output-sieve"
+      ],
+      "candidate_scope_and_significance": "Rules out a bounded-deficiency recursion covering the unbounded branch with no rank or exponent bound.",
+      "open_obligation": "Does not establish a uniform effective bound, eliminate unbounded-deficiency cores or decide any witness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
