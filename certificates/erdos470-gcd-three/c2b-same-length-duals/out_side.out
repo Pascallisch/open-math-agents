@@ -1,0 +1,9 @@
+m=3 L=50000 NMAX=1e80: 2526 output primes, 523044609 products checked, 90 dual blocks found, pairs with >=2 blocks: {} (273s)
+m=5 L=50000 NMAX=1e80: 1258 output primes, 129616032 products checked, 1 dual blocks found, pairs with >=2 blocks: {} (258s)
+m=7 L=50000 NMAX=1e80: 839 output primes, 57726930 products checked, 0 dual blocks found, pairs with >=2 blocks: {} (98s)
+m=11 L=30000 NMAX=1e80: 319 output primes, 9347694 products checked, 0 dual blocks found, pairs with >=2 blocks: {} (15s)
+m=13 L=30000 NMAX=1e80: 264 output primes, 6322255 products checked, 0 dual blocks found, pairs with >=2 blocks: {} (10s)
+m=17 L=20000 NMAX=1e80: 140 output primes, 1940203 products checked, 0 dual blocks found, pairs with >=2 blocks: {} (3s)
+m=19 L=20000 NMAX=1e80: 118 output primes, 1367740 products checked, 0 dual blocks found, pairs with >=2 blocks: {} (2s)
+
+[exited with code 0]

@@ -23,3 +23,8 @@
 - Uniform (cited small-base NL and Goormaghtigh): vectors (a,b) with R_m(p)=ℓ1^aℓ2^b are primitive and pairwise distinct; at most one dual is (1,1); every other dual is Wieferich-type (ℓ² | Φ_m(p)); s small blocks ⇒ ≥ s−3 Wieferich-type and s ≤ 1+2Φ(K).
 - Windows: 659 short duals (m ≤ 7) share no output pair; no squared-output dual with m ≤ 97, ℓ ≤ 2·10^7 (23 candidates, none single-prime cofactor).
 - Folder: certificates/erdos470-gcd-three/c2b-dual-exponent-vectors/.
+
+## Checkpoint 34 (2026-12-06T09:29Z): two dual blocks sharing both outputs
+- Elementary: different prime lengths force ℓ_i ≡ 1 mod 2mm'; same length puts the partner base in (m−1)² CRT classes mod ℓ1ℓ2; comparable vectors give R_m(p) | R_m(p'); per fixed pair it is a Thue–Mahler equation (finite, not uniform).
+- Windows, no counterexample: CRT-partner search over 5696/270/93 duals (m = 3/5/7); output-side search with base unrestricted, outputs ≤ 5·10^4 (m ≤ 7) and values ≤ 10^80, m ≤ 19: 91 duals, all (1,1), no pair carries two.
+- Folder: certificates/erdos470-gcd-three/c2b-same-length-duals/.
