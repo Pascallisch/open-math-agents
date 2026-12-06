@@ -1,0 +1,3 @@
+fixed-prime quartic completion and both discriminants exact
+square-block discriminant / 8 values mod 5: [3, 4, 2, 4, 3]
+fourth-power asymptotic error sign: -c*(c + 1)*(c + 2)/2

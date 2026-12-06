@@ -5109,6 +5109,49 @@
       "open_obligation": "Unbounded q/7^e, and other possible large prime blocks, still require new arguments.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "twin-exception-uniform-prime-block",
+      "status": "internally independently audited conditional theorem",
+      "statement_and_hypotheses": "On the exact J=0 twin branch U=k[2(q+3)²−1], σ(U)=2k[2(q+2)²−7], all exact blocks p^e of U are below (8k(q+4))^(4/3) and O_k(q^(4/3)/(log q)^(1/46875)). Exact fourth powers are O_k(q^(6/5)), and at fixed p the bound is O_(p,k)(q/(log q)^(1/25600)). There is no bound on the rank of U.",
+      "attribution": "Director exact identities and effective heights; Team Existence independent square and fourth-power audit, Team Nonexistence independent inequalities, parity and quartic audit",
+      "source": "../hundredninetyfirst/uniform-block-separation.md",
+      "depends_on": [
+        "near-singleton-square-small-excess",
+        "e98-seven-effective-separation"
+      ],
+      "candidate_scope_and_significance": "Replaces a bound on the single prime 7 with non-domination for every prime, including a varying prime. Also bounds any product of marked blocks by Δ+2U Σ(1/p), summing over those bases.",
+      "open_obligation": "No contradiction without complementary factor restrictions, and the exact J=0 branch is not forced in the general problem.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-through-10000-finite-cover",
+      "status": "external independent referee audit and director replay",
+      "statement_and_hypotheses": "Dot independently audited the at-most-two margin, one-ordinary-base case, 518 mixed roots, and the three-ordinary finite cover through 10,000. The last replay matches 7,533 roots and 16,920,800 exponent cells.",
+      "attribution": "Dot text-attributed via Pascal branch and director replay of exact code; the later 5,107-prime tail is director-replayed only",
+      "source": "../hundredninetyfirst/dot-finite-cover-and-transport.md",
+      "depends_on": [
+        "dot-symbolic-four-block-audit"
+      ],
+      "candidate_scope_and_significance": "Extends checked coverage through the finite lower interval and makes the inaccessible exact tail small enough for independent transfer.",
+      "open_obligation": "Dot’s own tail replay and full referee verdict remain pending. This does not alter prior unrelated referee assignments.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "cyclotomic-inversion-aggregate-symbol",
+      "status": "external source theorem checked by a director generalization",
+      "statement_and_hypotheses": "For n>2 and L=K(ζ_n), if complex inversion fixes K∩Q(ζ_n), then the nth power-residue symbol of any A∈K over an ideal extended from K is 1 whenever all supporting primes are away from n and A is a local unit.",
+      "attribution": "Claude Duet signed checkpoint 28 for four orders; director independent general cyclotomic Frobenius proof and finite group controls",
+      "source": "../hundredninetyfirst/duet-output-reciprocity-review.md",
+      "depends_on": [
+        "duet-output-wheel-checkpoint-27"
+      ],
+      "candidate_scope_and_significance": "Explains why a whole class of aggregate reciprocity tests loses information even without a square numerator.",
+      "open_obligation": "Individual output symbols, other congruences and actual joint-block factorization remain open; Duet’s new sieve totals are not independently replayed here.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

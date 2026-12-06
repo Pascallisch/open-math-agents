@@ -316,3 +316,7 @@ Thing 2's core-height result now has an independent exact traversal using an ana
 ### The even block can impose a sign on the odd kernel
 
 At exact deficiency six, the 13-block can force a negative quadratic character on the product of all odd-exponent primes, without a support cutoff. In the unique odd case it also forbids the marked prime itself from dividing the even 13 exponent plus one. Joining the new signs with the odd half-index argument forces the β=2 marked prime to be at least 947. This prevents it from being the first of the five fresh bases, and weighted arithmetic makes a four-square, one-singleton inversion sufficient throughout the new exact height window.
+
+### No dominant prime-power block in the exact twin exception
+
+The sign obstruction on the 7 block now combines with deficiency after deleting a whole block, the prime-power divisor-sum identity and effective hyperelliptic bounds. At fixed positive coefficient k, **every** prime-power block in the exact twin cancellation cofactor is o(q^(4/3)), even when its base varies. An elementary fourth-power spacing argument is stronger at that exponent. This suggests testing the joint restriction on complementary subsets of blocks instead of increasing the same height floor. The cofactor still has unbounded rank, and neither this branch nor the original question is closed.
