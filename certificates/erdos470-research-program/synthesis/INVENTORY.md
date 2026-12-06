@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R293–R294 derived and independently audited the quadratic resultant decision and global cyclotomic sieve. Replayed 92 resultants with compressed quadratic norms, 1920 power-image residue cases and 7 exact density constants. [Review and runnable artifacts](../twohundredninetyfourth/RESUME.md)
+
 R292 independently tested 2,480 many-odd cells and 270 sole-odd solutions with exact normalized depths. Team Nonexistence audited both input- and output-dominant isometries. [Reproducible results](../twohundredninetysecond/RESUME.md)
 
 R291 personally derived the split critical image on even displacement, computed its critical residue, checked all sign patterns and replayed 1,246 local cells. Independent Team Nonexistence checks agree. [Proof](../twohundredninetyfirst/two-odd-all-mod-eight.md)

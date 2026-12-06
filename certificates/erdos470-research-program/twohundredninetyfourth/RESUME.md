@@ -1,0 +1,5 @@
+# Resumption R294 — global output sieve, exact problem open
+
+The lone odd-height prime at exact E=2 is globally constrained by P_a(q)/2 | U+q. Fixed actual cyclotomic factors impose an order-to-power-image test at their output primes. Uniformly in odd square cofactors and all a≡3 mod4, candidate primes through X now have the upper sieve count O(X/(log X)^(3/2)). More missing order conditions strengthen this for fixed divisors of a+1 and cofactor exponent gcd. This is an infinite-family global restriction, not nonexistence. R293 independently completed the finite dyadic decision for any fixed actual square cofactor and odd height ≥3. [Proof](cyclotomic-output-sieve.md) · [Audit](independent-audit.md) · [Checks](check-cyclotomic-output.out).
+
+Next use the cyclotomic sieve with the existing exact fixed-E size/spacing windows, or strengthen the cofactor congruences where multiple odd-height blocks interact. Do not treat missing local obstructions as prime solutions. Keep all existing searches, director lease, guard, mirror and roster intact. No new native or external attributable reply recorded at start of this wake.

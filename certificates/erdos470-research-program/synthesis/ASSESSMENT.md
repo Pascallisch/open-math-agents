@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R293 closes the full dyadic decision for a frozen actual deficient square cofactor by a quadratic resultant. R294 uses the exact integer output to obtain a stronger, global order sieve for the sole odd-height base. The square-cofactor, 3-mod-4 height case has at most \(O(X/\log^{3/2}X)\) eligible primes through X, with unbounded cofactor rank. A sparse candidate pool is not a nonexistence proof. [Global sieve](../twohundredninetyfourth/cyclotomic-output-sieve.md) · [Local decision](../twohundredninetythird/frozen-cofactor-discriminant.md)
+
 R292 decides mod-eight dyadic local solvability at exact excess two when there are at least three odd heights, and when there is only one whose height is not 3 modulo 8. Combined with R291, only the sole-odd-height 3-mod-8 case remains locally partial. This does not solve the global equation. [Proof and audits](../twohundredninetysecond/other-odd-height-dyadic-cells.md)
 
 R291 completes the dyadic decision for every prescribed mod-eight cell with exactly two odd heights at excess two. Any root in a passing cell lifts through all powers of two with the even-height inputs frozen; using additional 2-adic precision in a passing cell alone will not resolve the global problem. [Exact classification](../twohundredninetyfirst/two-odd-all-mod-eight.md)

@@ -1,0 +1,5 @@
+# Team Nonexistence review of the output-prime sieve
+
+Independent direct check confirmed that multiplying the exact equation after halving by \(q\) gives \(P/2\mid U+q\). For an input residue of exact order \(d>1\) dividing \(L\), the order of \(-q\) is the stated \(D(d)\), and the cyclic group \(G\)-th power condition is equivalent to the prime-power divisibility used in \(M(d,G)\). Distinct order classes are disjoint. This validates the displayed fixed-parameter sieve dimension and its expression for the dyadic orders. The product of primes making up \((q^2+1)/2\), followed by LTE or the square-root classes of one, gives the stated residue of \(q\). The independently reviewed dimension uses the usual fixed-dimensional upper bound; the director's text additionally supplies an elementary Selberg-weight proof of that bound here.
+
+The constants need not be uniform in \(L,G\) as they vary. The uniform-subfamily statement uses only the **fixed** tested \(L_0,G_0\) divisors, and so does not require such uniformity. No witness or general exclusion is implied.

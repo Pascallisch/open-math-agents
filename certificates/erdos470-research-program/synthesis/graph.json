@@ -7945,6 +7945,39 @@
         "sole-positive-dyadic-critical-value-exclusion"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "frozen-square-cofactor-quadratic-resultant-lift",
+      "status": "internally independently audited effective local decision and exact resultant replay",
+      "statement_and_hypotheses": "For fixed odd square U>1 with δ=2U−σ(U)>0 and odd a≥3, the full one-coordinate excess-two polynomial F admits a finite test for every dyadic cell. A quadratic J0 yields nonzero R=Res(J0,(X−1)F). Precision max(2v₂R+1,v₂R+3) suffices and the norm is accessible by quadratic modular powering.",
+      "attribution": "Director lacunary squarefreeness and resultant proof; Team Nonexistence checked common roots, derivatives and Hensel; 92 direct resultant tests",
+      "source": "../twohundredninetythird/frozen-cofactor-discriminant.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Closes the full local decision with an actual frozen cofactor, including the singular odd height 3-mod-8 case.",
+      "open_obligation": "Does not classify all odd square cofactors jointly or provide a global candidate.",
+      "combine_with": [
+        "exact-excess-two-other-odd-height-mod8-cells"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exact-excess-two-sole-odd-cyclotomic-output-sieve",
+      "status": "internally independently audited global exact obstruction and fixed-parameter sieve",
+      "statement_and_hypotheses": "For actual E=2 at N=Uq^a with U a Gth power, G even and a odd, P_a(q)/2|U+q. An odd output prime with input order d>1 requires an explicit strengthened modulus M(d,G). Sieve exponent 1+Σ(1−φ(d)/φ(M)) for fixed divisors of a+1,G; in particular O(X/log^(3/2)X) possible primes when a≡3 mod4, uniformly in all square cofactors.",
+      "attribution": "Director divisibility, order-strengthening, exact Dirichlet density and Selberg proof; Team Nonexistence independently confirmed order conditions and sieve dimension; direct finite residue tests",
+      "source": "../twohundredninetyfourth/cyclotomic-output-sieve.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "A genuinely global candidate restriction from the factors of the actual output, at all even-cofactor ranks.",
+      "open_obligation": "Sparsity is not exclusion, arbitrary support and larger excess are not addressed.",
+      "combine_with": [
+        "unsupported-output-exact-power-gate",
+        "fixed-excess-compatible-core-packing"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
