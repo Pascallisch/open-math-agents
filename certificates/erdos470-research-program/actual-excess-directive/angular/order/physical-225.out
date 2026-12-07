@@ -1,0 +1,3 @@
+offsets modulo 403 (neither, only 13, only 31, both possible) [90, 105, 96, 112]
+pairs allowing at least one necessary divisor 16242 both 360
+1561 offset fails at both primes; 6961 offset has a residue surviving both

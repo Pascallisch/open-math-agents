@@ -39,10 +39,11 @@
       "card": "https://github.com/Pascallisch/open-math-agents/blob/fa40ff67c374855485695932cd8c8e97e837620f/certificates/erdos470-research-program/coordination/actual-excess-20261207/dot.md",
       "issued_at": "2026-12-07T08:32:09.448658+00:00",
       "dispatch_status": "issued and read back",
-      "recipient_status": "announced by referee; new start receipt outstanding",
+      "recipient_status": "Dot personally acknowledged and began reconstructing AE-R4 at 740fb7ea4511a9fb6bd083cc64c6ea41a574cf56",
       "review": "pass recorded for the earlier chain with exactly three exterior singleton rows",
       "sources": [
-        "https://github.com/Pascallisch/open-math-agents/blob/bb52542b203e06ce02423d0b1b0faf4b73fb5ab2/certificates/erdos470-research-program/coordination/returns/20261207T081348Z-dot-ae-r3-result.md"
+        "https://github.com/Pascallisch/open-math-agents/blob/bb52542b203e06ce02423d0b1b0faf4b73fb5ab2/certificates/erdos470-research-program/coordination/returns/20261207T081348Z-dot-ae-r3-result.md",
+        "https://github.com/Pascallisch/open-math-agents/blob/740fb7ea4511a9fb6bd083cc64c6ea41a574cf56/certificates/erdos470-research-program/coordination/returns/20261207T091001Z-dot-ae-r4-ack.md"
       ]
     },
     {
@@ -114,6 +115,92 @@
       "dispatch_status": "issued and read back",
       "recipient_status": "issued; signed start for this assignment pending; one existing arithmetic window reported running separately",
       "review": "director directly verified 22 distinct proper divisors divide N and total its computed E=253411673744502"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "14999b1aa6b130edb1b1daf7cc65d8a07dca3a27",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/14999b1aa6b130edb1b1daf7cc65d8a07dca3a27/certificates/erdos470-research-program/coordination/returns/thing2-20261207T084000Z-height3e35-result.md"
+      ],
+      "received": "Scoped rank-13 multiples-of-1365 1,289-window producer completion through H=3·10^35",
+      "next_assignment": "AE-T9",
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/14999b1aa6b130edb1b1daf7cc65d8a07dca3a27#commitcomment-213753769",
+      "issued_at": "2026-12-07T08:44:15Z",
+      "dispatch_status": "issued and read back as direct reply on originating commit",
+      "recipient_status": "new start pending",
+      "review": "Scope read; one producer reconstruction checks coverage rather than rerunning arithmetic. Independent full replay pending."
+    },
+    {
+      "agent": "posca",
+      "source_commit": "a0ef2091415069cc82cc35e444759dc097e3ea9b",
+      "received": "AE-P3 replay, all remaining r²t⁴ ordering units, and both-repeat terminal",
+      "next_assignment": "AE-P4",
+      "recipient_status": "subsequent signed live checkpoint and producer completion of AE-P4 at b684a3b05018; P5 follows",
+      "review": "exact one-prime identity checked; source and large coverage ledger audit continues",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/a0ef2091415069cc82cc35e444759dc097e3ea9b/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T084611Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/a0ef2091415069cc82cc35e444759dc097e3ea9b#commitcomment-213754445",
+      "issued_at": "2026-12-07T08:49:36Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "83abe8922e1d2808a76a81fec975ad16fffb23c8",
+      "received": "independent arbitrary-rank square-tail spread audit, with fixed-rank fixed-height extension",
+      "next_assignment": "AE-T8",
+      "recipient_status": "AE-T8 subsequently signed complete at 89f2a764dcbb; AE-T10 follows",
+      "review": "the director reconstructed the allocation, grounded inverse, energy sign and integrality independently; quantitative rate is a separate claim",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/83abe8922e1d2808a76a81fec975ad16fffb23c8/certificates/erdos470-research-program/coordination/returns/thing2-20261207T084500Z-ae-t7-square-spread-audit.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/83abe8922e1d2808a76a81fec975ad16fffb23c8#commitcomment-213754456",
+      "issued_at": "2026-12-07T08:49:38Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "b684a3b050182762b4b7ca8d7639eea258498dfc",
+      "received": "Nine-singleton lane, 223 producer units and 11,663,515 seven-prefixes; no reported hit",
+      "next_assignment": "AE-P5",
+      "recipient_status": "producer specifies its first action; separate execution checkpoint required",
+      "review": "director independently regenerated all 223 ordered starting pairs, pinned the SHA256 and reconciled all per-unit counts; full deeper arithmetic replay remains separate",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/b684a3b050182762b4b7ca8d7639eea258498dfc/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T085156Z.md",
+        "https://github.com/Pascallisch/open-math-agents/blob/be8c4a0b600273ebe97f98f2cb015fda58d46569/certificates/erdos470-research-program/coordination/returns/posca-PROGRESS-20261207T085126Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/b684a3b050182762b4b7ca8d7639eea258498dfc#commitcomment-213756204",
+      "issued_at": "2026-12-07T09:03:22Z",
+      "dispatch_status": "issued and read back on originating commit",
+      "prior_running_evidence": "23/223 units in the signed PROGRESS preceding the final result."
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "89f2a764dcbb2d07154dcbc481c83ab2a1c1ea13",
+      "received": "Exact three-reserve, same-E modular shortlist with available square scale; producer also reports a numerical band started",
+      "next_assignment": "AE-T10",
+      "recipient_status": "T8 delivered; next audit issued; actual T10 start pending",
+      "review": "director checked costs, moduli, distinct supports and interval length; compatibility example is a scale control only",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/89f2a764dcbb2d07154dcbc481c83ab2a1c1ea13/certificates/erdos470-research-program/coordination/returns/thing2-20261207T084700Z-ae-t8-square-tail-mixed-reserve.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/89f2a764dcbb2d07154dcbc481c83ab2a1c1ea13#commitcomment-213756209",
+      "issued_at": "2026-12-07T09:03:25Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "af5071c5fe7d2bf1d61b7857d5505b996789afd5",
+      "received": "All singleton matched pairs fail on three reserve rows at N=5775; six distinct proper divisors repair E=354 using a composite matched row",
+      "next_assignment": "AE-T7",
+      "recipient_status": "self-start in original filing and completion through subsequently frozen independent T7 audit; now T10 and T11",
+      "review": "director independently enumerated all nine singleton/mixed reserve pairings and checked the six divisors and deletion tests",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/af5071c5fe7d2bf1d61b7857d5505b996789afd5/certificates/erdos470-research-program/coordination/returns/thing2-20261207T084250Z-ae-t6-three-reserve-miss.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/af5071c5fe7d2bf1d61b7857d5505b996789afd5#commitcomment-213756569",
+      "issued_at": "2026-12-07T09:06:28Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }

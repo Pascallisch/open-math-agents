@@ -1,0 +1,5 @@
+index 225·7² and 225·13²·31² 7657/3675 20191/10075
+nonresidue offsets mod 13 and 31 [0, 2, 6, 8, 9, 12] [0, 3, 4, 5, 12, 13, 14, 17, 18, 20, 21, 24, 27, 28, 30]
+t mod 403: neither, only 13, only 31, both 90 105 96 112
+pairs: union, both, excluded 16242 360 146167
+fixed q, h=1561: both impossible; h=6961: (t,a)=(205,198) mod 403 meets both

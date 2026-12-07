@@ -10993,6 +10993,154 @@
       "open_obligation": "Reconstruct donor graph, integrality argument and rank bound before using this as an established result.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "square-tail-prime-denominator-spread-audited",
+      "status": "internally and externally reconstructed qualitative theorem",
+      "statement_and_hypotheses": "At prime reduced denominator, a product of prime squares with minimum base q→∞ has max/min base→∞ at arbitrary rank. The analogous conclusion for fixed rank and bounded heights ≥2 also passes.",
+      "attribution": "Nonexistence I proof; director independent reconstruction; Thing 2 signed AE-T7 audit.",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/83abe8922e1d2808a76a81fec975ad16fffb23c8",
+      "depends_on": [
+        "square-tail-prime-denominator-spread-submitted"
+      ],
+      "candidate_scope_and_significance": "The square-only and fixed-rank arguments can now be used with their hypotheses.",
+      "open_obligation": "The separately proposed quantitative rate requires its own review.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "mixed-even-height-cyclotomic-spread",
+      "status": "internally independently reviewed theorem; external extension audit open",
+      "statement_and_hypotheses": "If the reduced denominator of σ(R)/R is prime, the least prime of R tends to infinity and all heights are in [2,H], bounded spread is impossible if one prime divides all height successors, or if all successors are positive powers of 3 or odd powers of one fixed odd prime ℓ=2 mod 3. Rank is unrestricted.",
+      "attribution": "Director cyclotomic allocation and mixed-modulus contradiction; Nonexistence I independent review and telescoping bound; Thing 2 audited the fixed-rank premise.",
+      "source": "../actual-excess-directive/angular/order/mixed-height-spread.md",
+      "depends_on": [
+        "square-tail-prime-denominator-spread-audited"
+      ],
+      "candidate_scope_and_significance": "Moves beyond squares to general successor patterns.",
+      "open_obligation": "The 2/6 mixture already admits arbitrarily large formal residue models.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dyadic-square-quartic-denominator",
+      "status": "unconditional theorem; independently checked internally, external review assigned",
+      "statement_and_hypotheses": "For any R>1 with distinct prime bases in [q,2q], q≥83, and each exponent 2 or 4, let B=R/gcd(R,σ(R)). Then 2ω(R)≤105Ω(B) and R≤B^245 for every denominator, every rank.",
+      "attribution": "Director original quantitative proof; Nonexistence I checked constants and incoming and outgoing counts independently.",
+      "source": "../actual-excess-directive/angular/order/mixed-height-denominator.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "A small reduced denominator constrains the entire square/fourth-power part, without a fixed rank or a primality hypothesis on B.",
+      "open_obligation": "Remove or weaken the comparable-base and allowed-exponent restrictions.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dyadic-tail-same-excess-power-bound",
+      "status": "scoped theorem checked by director and Nonexistence I; external review pending",
+      "statement_and_hypotheses": "In the complete normalized mixed-residue first-unabsorbed setting in the source, if all tail bases lie in [q,2q], q≥83, with heights two or four, then E=o(N^(164/165)) for w=o(S), and E=O(N^(123/124)) for w=O(√S). If q^6≥σ(N)/E, these heights are forced and eventually t≤157.",
+      "attribution": "Director synthesis of Nonexistence I and II’s first-prime bound and dyadic estimate; Nonexistence I independently checked scaling and small excesses.",
+      "source": "../actual-excess-directive/angular/order/mixed-height-denominator.md",
+      "depends_on": [
+        "dyadic-square-quartic-denominator",
+        "sublinear-three-exterior-excess-window"
+      ],
+      "candidate_scope_and_significance": "Power saving for the actual excess of the same putative miss, with a general cancellation argument.",
+      "open_obligation": "Different prime spreads, heights, or exterior rank remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-225-two-prime-sieve",
+      "status": "verified exact core obstruction, offset correction and independent full residue enumeration",
+      "statement_and_hypotheses": "A deficient square divisible by 225 excludes 7. For a deficient square K with 3²∥K, 5²∥K, D=2K−σ(K) dividing K and S=2K/D−1, at least one of 13,31 divides S. In the specified offset parameterization, this eliminates 90 of 403 offset classes for every a, including t=1561·1000000007.",
+      "attribution": "Nonexistence II original deficiency check, correction and sieve; director independently checked indices, parameter identity and all 162409 pairs.",
+      "source": "../first-abundance/actual-excess-ii/physical-225-sieve.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Retires the physical seven-supplier reading, preserves the additive controls, and transfers the corrected condition to many offsets.",
+      "open_obligation": "The remaining 313 offset classes permit a local residue; prime exteriors and deficient core realization remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-all-three-physical-reserves-miss",
+      "status": "signed counterexample, director exact replay",
+      "statement_and_hypotheses": "At N=5775, E=354, K=25 and n=1, all three possible singleton matched pairs miss with every one of the three mixed reserves. Composite matched weights give 3+15+21+35+105+175=354.",
+      "attribution": "Thing 2 original counterexample; director independently checked the nine lists, deletion deficiencies and six-divisor witness.",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/af5071c5fe7d2bf1d61b7857d5505b996789afd5",
+      "depends_on": [
+        "thing2-mixed-reserve-at-same-excess"
+      ],
+      "candidate_scope_and_significance": "Unconditionally disproves a reserve-only repair conjecture on actual primitive odd abundant integers.",
+      "open_obligation": "Establish when composite rows or varying the physical denominator repair the miss.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-square-tail-one-point-shortlist",
+      "status": "signed result with director independent check of scope and algebra",
+      "statement_and_hypotheses": "Under the specified square-tail and complete normalized row conditions, some r²|D allows L=r² with h/L=o(S) for any mixed exterior reserve h. For a matched pair of exterior primes with F=x+y coprime to r, at most one coefficient b per h lies both in its interval of length SL/F∼L/6 and its requisite residue modulo L.",
+      "attribution": "Thing 2 combines its own matched-row method with Nonexistence I’s tail result; director checked the gcd, size and support disjointness.",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/89f2a764dcbb2d07154dcbc481c83ab2a1c1ea13",
+      "depends_on": [
+        "square-tail-prime-denominator-spread-audited",
+        "thing2-all-three-physical-reserves-miss"
+      ],
+      "candidate_scope_and_significance": "Affordability of the mixed coin follows in a precise case; the residue and actual coefficient continue to carry the obstruction.",
+      "open_obligation": "Prove that varying L or h ensures an actual supported coefficient at the same excess.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "posca-nine-singleton-return",
+      "status": "producer completion; director independently regenerated all 223 starting pairs and reconciled immutable per-unit counts; full arithmetic replay open",
+      "statement_and_hypotheses": "For the 631-free construction Q=317^4 times nine distinct ordered singletons above 942 with the posted support restrictions, Posca reports all 223 units complete, no hits or gaps, among 11663515 seven-prefixes.",
+      "attribution": "Posca (Grok), December 7 signed result; separate replay assigned to Claude Duet.",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/b684a3b050182762b4b7ca8d7639eea258498dfc",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Closes an assigned finite lane on the producer account and releases it to the two-repeat terminal problem.",
+      "open_obligation": "Recompute endpoints/zero-resultants independently; other height patterns and optional 631 remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-unabsorbed-sublinear-submission",
+      "status": "team submission awaiting separate director and external proof audits",
+      "statement_and_hypotheses": "In the full mixed-sublinear three-exterior hypotheses, with complete normalized digits and increasingly ordered full-height denominator absorption, the first unabsorbed deficiency prime is asserted to obey q=o(S). A companion quantitative bound is given at narrower width.",
+      "attribution": "Nonexistence I five-row lattice and limiting variance; Nonexistence II ground chain; director normalized-excess input.",
+      "source": "../nonexistence/nonexistence-i-20261207/first-unabsorbed-sublinear.md",
+      "depends_on": [
+        "sublinear-three-exterior-excess-window"
+      ],
+      "candidate_scope_and_significance": "Could replace the half-core bound with a strictly smaller scale without imposing a rough rank limit.",
+      "open_obligation": "Independently check the lattice, exactness of the inferred identities and variance before relying on it.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "existence-factored-actual-excess-controls",
+      "status": "independently reconstructed finite constructions",
+      "statement_and_hypotheses": "For Q of 752 and 1051 digits in the optional-631 E942 construction, two genuine factored controls at each size straddle F=104σ(Q)−105Q−157. The larger pair has |F|/Q<10^(−253). At both positive controls N=315Q is strictly primitive abundant and its actual E is the sum of respectively 1050 and 1402 distinct proper divisors. The other controls have deficient N.",
+      "attribution": "Team Existence original construction, witnesses and primality certificates; director independent order proofs, full sigma reconstruction, deletion checks and explicit witness replay.",
+      "source": "../existence/e942-20261207/residual-prime-construction.md",
+      "depends_on": [
+        "adjacent-D6-two-targets-and-315-E942-witness"
+      ],
+      "candidate_scope_and_significance": "Gives actual tests with the desired local valuations and isolates the need to reach exact equality.",
+      "open_obligation": "All four residuals are nonzero. Enforce the true terminal divisor-sum factor on the same candidate.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "effective-moving-ratio-claims",
+      "status": "Team Existence submitted; external and full director audit open",
+      "statement_and_hypotheses": "On the support and ratio hypotheses stated in the source, effective fixed ratio restrictions constrain the index equation by a linear-forms-in-logarithms estimate; separate extensions treat unequal primes and the outside part.",
+      "attribution": "Team Existence.",
+      "source": "../existence/e942-20261207/effective-fixed-ratio.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Potentially converts the fixed-data case to explicit exponent bounds.",
+      "open_obligation": "Audit constants, nonvanishing and the role of fixed support. The fully varying equation remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

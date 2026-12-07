@@ -1,0 +1,5 @@
+exterior p 7-height 142 unit counts (845, 669, 604) SHA256 a6150661409d9488d4ef444679daf7b5ad566a373008fdac825e53289cc0980c
+exterior u 7-height 142 unit counts (842, 677, 607) SHA256 31a19d422e9e5b6f7f706120f79fb4025f7f0e8e08641f6b2f990e5a859e4608
+forced 7-donor exponent bound 500000002 forced q^2 output prime 164826110927971
+A mod ell 64577657346490 S mod ell 129155314692979 negative bound at all heights: delta>997/1000, G<404q
+525 proper holes [2, 14, 17, 450, 453, 465] archived formal exterior factors u,z share 11

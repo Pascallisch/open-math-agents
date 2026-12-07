@@ -1,0 +1,4 @@
+coefficients [1, 2, 1] limiting variance 1/8 linear term at k=100 271799
+coefficients [1, 2, 2] limiting variance 2/25 linear term at k=100 4348748/25
+coefficients [1, 1, 1] limiting variance 0 linear term at k=100 -4
+formal dual control reconstructed (3229, 2923, 3027) with common intercept -3

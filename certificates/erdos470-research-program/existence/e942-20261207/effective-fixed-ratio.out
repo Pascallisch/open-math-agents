@@ -1,0 +1,5 @@
+Certified rotation: 0 < m*alpha-n < 10^-21; 0.29 < m*beta-k < 0.30
+Matveev and rotation bounds: max(e,f) < 10^18, then e <= 27 and f <= 24
+648 exponent pairs; forced (e, f, g, T) = (4, 1, 2, 665824310133859544609915933)
+forced sigma(T)=669045584626496074499285164; 947 exactly divides T; forced sigma(T) mod 948=676
+actual E942 equalities at this reduced ratio: 0
