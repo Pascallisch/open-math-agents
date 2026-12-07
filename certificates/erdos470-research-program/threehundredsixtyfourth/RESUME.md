@@ -1,17 +1,17 @@
 # R364 resumption
 
 Erdős 470(i) remains open. The [first-excess theorem and exact replays](first-excess-recovery.md)
-give (2A+66le E<15A) at arbitrary prime-power heights for a
+give \(2A+66\le E<15A\) at arbitrary prime-power heights for a
 weird rough four-fresh-prime completion of a large deficiency-six
-two-hole G core (A). This excludes eleven exact, consecutive
+two-hole G core \(A\). This excludes eleven exact, consecutive
 six-step excess levels for every core size. It does not close the
 whole four-block branch or unrestricted rank.
 
 The director derived the exact affine terminal inverse. Team
 Nonexistence independently audited the identities and interval
 logic, not the polynomial calculation. The director ran 10,500
-symbolic lattice-interval checks on the full half-line above (10^9),
-a complete 4,761,905-input odd-multiple-of-105 sieve up to (10^9),
+symbolic lattice-interval checks on the full half-line above \(10^9\),
+a complete 4,761,905-input odd-multiple-of-105 sieve up to \(10^9\),
 and 1,000 direct exact rational checks on the four small menus.
 All cleared. The final replay matched its recorded bytes.
 
@@ -29,3 +29,5 @@ target last checked open at 02:00 UTC. The active standing roster is
 11, including four Terra High specialists, six external members,
 and the director. The retired independent theorist is archival.
 Do not change the lease, sender, guard, mirror, watcher or roster.
+
+Public commit and readback: 12517a42aae72932a4766b6d8c5e95704858f0bb.
