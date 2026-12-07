@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R365 covers an unbounded four-block gap with two analytic upper-band arguments separately audited by Team Nonexistence, and adds 5,750 exact fixed-offset interval tests. Two Thing 2 returns are verified with pinned, body-attributed sources and exact replays. [R365 record](../threehundredsixtyfifth/RESUME.md)
+
 R364 gives all-height terminal affine recovery and an exact integer-lattice exclusion for the lowest eleven rough four-block excesses, with 10,500 polynomial sign checks for the terminal intervals, a complete 4,761,905-input small-core census, and 1,000 exact small-core terminal interval checks. The reduction was independently audited, not the polynomial replay. [R364 evidence](../threehundredsixtyfourth/first-excess-recovery.md)
 
 R363 independently audits a short residue seed, collective absorption, and exact affine-vertex signs in the rough four-block window. Dot's genuine R345 referee return is pinned, its independent counts reconciled, and its new dominant congruences checked. [R363 evidence](../threehundredsixtythird/RESUME.md)

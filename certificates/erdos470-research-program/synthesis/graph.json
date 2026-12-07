@@ -9721,6 +9721,49 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "four-rough-G-disjoint-excess-strips",
+      "status": "independently audited all-height structural exclusion and exact fixed-offset replays",
+      "statement_and_hypotheses": "For a rough four-prime-power completion of a large deficiency-six two-hole G core A, weirdness requires E≡2A mod12 and either 2A+180≤E<(2+ρ)A or 5A−12<E<15A, with ρ=(√37−5)/6.",
+      "attribution": "Director reciprocal, pair and scaled-divisor bands and exact offset replays; Team Nonexistence independent analytic audit",
+      "source": "../threehundredsixtyfifth/saturation-gap.md",
+      "depends_on": [
+        "four-rough-G-linear-excess-and-low-menu",
+        "four-rough-G-first-offsets-terminal-lattice-excluded"
+      ],
+      "candidate_scope_and_significance": "Creates a size-proportional excess gap, by short additive arguments and without bounding any exponent.",
+      "open_obligation": "Remaining upper and growing-offset lower strips; arbitrary core classes and exterior rank remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-terminal-valuation-inverse",
+      "status": "body-attested result independently proved and reproduced, director synthesis",
+      "statement_and_hypotheses": "For fixed odd prefix Y, S=σ(Y), D=2Y−S, E>0 and fresh odd terminal t, S+(t−1)E=(2Y−Dt)t^f. When S−E≠0 its factorization gives all candidate primes, with height v_t(S+(t−1)E) and exact remaining-cofactor test. When D>0 and t>E, first recover at most two bases without factoring.",
+      "attribution": "Thing 2 833ee53a original result; director verified and combined with R364, reproduced source and ran independent exact controls",
+      "source": "../threehundredsixtyfifth/incoming/thing2/INTAKE.md",
+      "depends_on": [
+        "four-rough-G-first-offsets-terminal-lattice-excluded"
+      ],
+      "candidate_scope_and_significance": "Removes a terminal height scan, and in the deficient large terminal case also avoids factoring a possibly large fixed integer.",
+      "open_obligation": "Prefix heights, near-deficit growth and upper strip remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-mixed-terminal-convex-split-and-bands",
+      "status": "body-attested result independently proved and reproduced",
+      "statement_and_hypotheses": "On the positive affine corridor of the mixed one-repeated/one-singleton equation, the affine quotient is decreasing convex, the even quotient inverse is strictly monotone, and the exact height band contains at most two ordered odd intervals.",
+      "attribution": "Thing 2 9934d9c2 original proofs and source; director independent algebra audit and full source replay",
+      "source": "../threehundredsixtyfifth/incoming/thing2-convex/INTAKE.md",
+      "depends_on": [
+        "mixed-terminal-affine-remainder-coupled"
+      ],
+      "candidate_scope_and_significance": "Gives exact geometry and minimizes the unweighted raw split for bounded mixed inversions without loss of coverage.",
+      "open_obligation": "Repeat heights not globally capped, optional masks need caller hypotheses, and the overall mixed family remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "dot-r345-dominant-mod16-and-five-successor",
       "status": "genuine external referee return, independently verified new congruences and corroborated earlier counts",
       "statement_and_hypotheses": "For a dominant complete p^a in an odd weird number of exact E=5, a≡6 mod 16 and 5∤a+1. For E=7, a≡8 mod16 or 0 mod16 according as p≡1 or 9 mod16. Dot also reports an independent exact replay matching the two 10^46 exclusions.",

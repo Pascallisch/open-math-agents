@@ -1,0 +1,33 @@
+offset 72 closed; admissible menus 0
+(82, 86, 88) threshold 1000000000 left 0 right 250 lattice denominators [20800, 54080, 270400, 338000, 878800, 1098500, 1975509, 2197000, 4394000, 8992364, 17373979, 17576000, 17779581] unsettled 0
+(82, 86, 92) threshold 1000000000 left 0 right 250 lattice denominators [31944, 127776, 191664, 287496, 383328, 766656, 1149984, 2044416, 2299968, 4599936, 6133248, 9410548, 18191447, 18399744, 18609625] unsettled 0
+(82, 88, 92) threshold 1000000000 left 0 right 250 lattice denominators [247646, 495292, 744385, 2114907, 2406104, 3721925, 4705274, 6344721, 9410548, 18609625, 18821096, 19034163] unsettled 0
+(86, 88, 92) threshold 1000000000 left 0 right 250 lattice denominators [87480, 437400, 546750, 984150, 1093500, 4920750, 5030912, 9841500, 19465109, 19683000, 19902511] unsettled 0
+offset 84 closed; admissible menus 4
+offset 96 closed; admissible menus 0
+offset 108 closed; admissible menus 0
+(118, 122, 124) threshold 1000000000 left 0 right 250 lattice denominators [389344, 778688, 1013060, 1557376, 3114752, 5582601, 12459008, 49430863, 49836032, 50243409] unsettled 0
+(118, 122, 128) threshold 1000000000 left 0 right 250 lattice denominators [357492, 1042139, 2144952, 3217428, 4289904, 5719872, 6434856, 7294973, 12869712, 17159616, 26156812, 51064811, 51478848, 51895117] unsettled 0
+(118, 124, 128) threshold 1000000000 left 0 right 250 lattice denominators [234375, 703125, 769318, 1188946, 2109375, 2377892, 5859375, 13078406, 13289344, 17578125, 26156812, 51895117, 52313624, 52734375] unsettled 0
+(122, 124, 128) threshold 1000000000 left 0 right 250 lattice denominators [274360, 1500282, 1928934, 3000564, 6001128, 13502538, 27005076, 53582633, 54010152, 54439939] unsettled 0
+offset 120 closed; admissible menus 4
+offset 132 closed; admissible menus 0
+(142, 146, 148) threshold 1000000000 left 0 right 250 lattice denominators [1331000, 2662000, 3176523, 3407360, 4259200, 5324000, 9529569, 10648000, 17036800, 21296000, 43175444, 84604519, 85184000, 85766121] unsettled 0
+(142, 146, 152) threshold 1000000000 left 0 right 250 lattice denominators [607836, 3647016, 5470524, 7294032, 9725376, 10941048, 21882096, 29176128, 44358268, 86938307, 87528384, 88121125] unsettled 0
+(142, 148, 152) threshold 1000000000 left 0 right 250 lattice denominators [3524845, 9923847, 17624225, 22179134, 22478848, 29771541, 44358268, 88121125, 88716536, 89314623] unsettled 0
+(146, 148, 152) threshold 1000000000 left 0 right 250 lattice denominators [81000, 405000, 843750, 911250, 2531250, 5062500, 11543176, 22781250, 45562500, 90518849, 91125000, 91733851] unsettled 0
+offset 144 closed; admissible menus 4
+offset 156 closed; admissible menus 0
+(166, 172, 176) threshold 1000000000 left 0 right 250 lattice denominators [12562583, 15533151, 34747958, 35152000, 46599453, 69495916, 138188413, 138991832, 139798359] unsettled 0
+offset 168 closed; admissible menus 1
+small core 315 offset 120 triple (433, 439, 443) closed both terminal intervals
+small core 315 offset 144 triple (457, 461, 463) closed both terminal intervals
+small core 315 offset 144 triple (457, 461, 467) closed both terminal intervals
+small core 315 offset 144 triple (457, 463, 467) closed both terminal intervals
+small core 315 offset 144 triple (461, 463, 467) closed both terminal intervals
+small core 1155 offset 120 triple (1277, 1279, 1283) closed both terminal intervals
+small core 1155 offset 144 triple (1297, 1301, 1303) closed both terminal intervals
+small core 1155 offset 144 triple (1297, 1301, 1307) closed both terminal intervals
+small core 1155 offset 144 triple (1297, 1303, 1307) closed both terminal intervals
+small core 1155 offset 144 triple (1301, 1303, 1307) closed both terminal intervals
+exact interval counts: 3250 symbolic and 2500 small-core

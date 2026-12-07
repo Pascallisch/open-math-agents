@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R365 replaces the single rough four-block excess range by two disjoint ranges. In the low menu, reciprocal saturation gives an exact cutoff proportional to the core size. In the former upper strip, short divisor sums eliminate the entire range through 5A−12 without any exponent limit. Thing 2 supplies two distinct exact terminal inversions. [R365 proof and incoming results](../threehundredsixtyfifth/RESUME.md)
+
 R364 raises the lower edge of the restricted four-block strip to \(E\ge 2A+66\) for every sufficiently large two-hole G core of raw deficiency six, with all exponents unrestricted. Exact terminal-prime recovery gives two rational intervals, neither of which can contain the necessary integer at any of the eleven lowest excesses. The growing-offset problem remains open. [R364 proof and replays](../threehundredsixtyfourth/first-excess-recovery.md)
 
 R363 reduces the four-block outer window over a large deficiency-six two-hole core to actual excess \(2A\le E<15A\). In the lower part, any weird number must meet an exact three-prime hole menu and have terminal prime \(t>E\), regardless of heights. Dot's new dominant block signatures tighten the separate E=5,7 project without extending its finite bound. [R363 proof and referee review](../threehundredsixtythird/RESUME.md)

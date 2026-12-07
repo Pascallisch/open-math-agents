@@ -1,0 +1,37 @@
+{
+  "2": {
+    "planted": 808,
+    "direct": 780,
+    "inverse": 28,
+    "bandPositions": 30458,
+    "splitWins": 780
+  },
+  "3": {
+    "planted": 781,
+    "direct": 763,
+    "inverse": 18,
+    "bandPositions": 20220,
+    "splitWins": 763
+  },
+  "4": {
+    "planted": 794,
+    "direct": 784,
+    "inverse": 10,
+    "bandPositions": 18128,
+    "splitWins": 784
+  },
+  "5": {
+    "planted": 772,
+    "direct": 765,
+    "inverse": 7,
+    "bandPositions": 13694,
+    "splitWins": 765
+  },
+  "6": {
+    "planted": 807,
+    "direct": 795,
+    "inverse": 12,
+    "bandPositions": 17232,
+    "splitWins": 795
+  }
+}
