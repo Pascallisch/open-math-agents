@@ -1,0 +1,11 @@
+45 proper alphabet 28 max cyclic gap 12 exceptions {2: [(0, 24)], 23: [(0, 24)]}
+225 first-gap survivors (two ratios, first degree) [(2, 2, 113), (113, 113, 113)]
+lifting intervals confirmed for five-levels 2..4 and three-levels 2..6
+small prime bank 3 7 3 center 1/7 degree 2/7
+small prime bank 3 11 5 center 5/33 degree 10/33
+small prime bank 3 13 5 center 5/39 degree 10/39
+small prime bank 5 7 3 center 20/189 degree 61/189
+small prime bank 5 11 4 center 25/297 degree 83/297
+small prime bank 5 13 5 center 32/351 degree 103/351
+all q>=17: balanced shifts have degree strictly between 6/25 and 31/100
+representatives and congruences checked at two physical divisor banks and three heights

@@ -1,0 +1,5 @@
+scaled lower upper bound 17643421/54000000 upper lower bound 43991/90000
+worst bank width fraction > 8089/250000
+sparse lower-level residue construction verified at 36 block and interval choices
+chain 151875 ending modulus 82049293876837474707856875 suppliers ['base', 'immediate', 'base', 'two-back', 'two-back']
+chain 140625 ending modulus 75971568404479143248015625 suppliers ['base', 'immediate', 'base', 'two-back', 'two-back']
