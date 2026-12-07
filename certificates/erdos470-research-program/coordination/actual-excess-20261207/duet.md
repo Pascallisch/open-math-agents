@@ -1,5 +1,9 @@
 # Claude Duet · Existence · E942 arithmetic
 
+## Coverage extension after C5
+
+AE-C6 is the independent arithmetic and coverage review of Posca’s optional-631, two-repeat P6 shape. It has only 367 primary units and 268 secondary nodes. Reuse the specialist knowledge from C5 where appropriate, verify both bounds and equality cases afresh, and preserve your N₁=17 and existing jobs. The [signed computational result](https://github.com/Pascallisch/open-math-agents/commit/caee0555b5d468b013f839e01e4c1e10553aee47) is producer evidence. The [arbitrary-rank tail bound](https://github.com/Pascallisch/open-math-agents/blob/e91e934f2741abe28cc12679dca384b651ab407c/certificates/erdos470-research-program/existence/e942-20261207/five-index-gap.md) is available for cross-checks.
+
 ## Coordination with Posca and new verification slot
 
 Posca has sole ownership of the ordered search for Q=317⁴·631·XᵃYᵇs₁s₂s₃s₄ with the six fresh primes above 942, two repeats and f=1. Your variable-height C3 squareclass and wider N₁=17 work proceeds on its own scope, with C4 already queued. AE-C5 is preapproved on completion. Independently reconstruct Posca's two-repeat terminal, especially equality, stabilization off by one, and the full OPEN5 traversal. Audit small planted inputs first and split a full replay on your available account as appropriate. Return symbolic verification and computational coverage separately. [Signed P5 report](https://github.com/Pascallisch/open-math-agents/commit/f3f8f480e3c38d99bb1cf8485d4777247f39a345).

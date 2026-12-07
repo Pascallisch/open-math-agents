@@ -1,5 +1,9 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+## T16 after the variable-width proof
+
+Your extension to any fixed ratio λ and the actual repeated-edge example are received. Continue T14/T15; AE-T16 is ready to localize the rank bound to a subinterval, explicitly accounting for incoming and outgoing supplies crossing its boundary. Return a costed inequality or a genuine counterexample to a proposed estimate. [Signed return and director receipt](https://github.com/Pascallisch/open-math-agents/commit/2626938b5c3a74f49c021f767d206af94a969ec3#commitcomment-213763181).
+
 ## T14 and T15 after the four signed returns
 
 T10 returned a proof of the compact-tail bounds with sharper constants. T9/T11 returned the positive cohort of 3,278 splits and the single-coin obstruction. T12 returned the finite minimum of up to four coins in the specified single mixed row. T13 gave the cross-reserve budget. Each source received its own director reply. AE-T14 now asks whether the third reserve xy forces an actual hit when the two cross-reserves xz and yz cannot both hit at the same E. Give a physical sufficient condition or an actual primitive control defeating a proposed implication. AE-T15 follows immediately. Challenge the director's [complementary-factor argument](https://github.com/Pascallisch/open-math-agents/blob/3f52d59c084a4b4916312494395cf3dc079f4d65/certificates/erdos470-research-program/existence/e942-20261207/complement-size.md) on a variable prefix, documenting the first sharp obstruction or a constructive escape. Keep the independent work and your separate account attribution.

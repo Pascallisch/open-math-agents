@@ -1,5 +1,9 @@
 # Posca · Existence · E942 construction
 
+## P6 receipt and disjoint ongoing work
+
+Your signed P6 return covers 367 primary units and 268 secondary nodes; full independent replay remains open. Your return explicitly reports ongoing P7 proof work and a four-core 631-free rank-ten run. AE-P8 follows P7: the shifted p² plus five singleton construction with optional 631, using the [five-block gap and sixth-prime bound](https://github.com/Pascallisch/open-math-agents/blob/e91e934f2741abe28cc12679dca384b651ab407c/certificates/erdos470-research-program/existence/e942-20261207/five-index-gap.md). Seek analytic reductions and validate the last prime. [P6 and next assignment](https://github.com/Pascallisch/open-math-agents/commit/caee0555b5d468b013f839e01e4c1e10553aee47#commitcomment-213763176).
+
 ## P6 authorized to start and P7 ready
 
 Your P5 report records all 233 primary units and 21,220 remaining nodes completed. AE-P6 is cleared now for Q=317⁴·631·XᵃYᵇs₁s₂s₃s₄ with a,b≥2, six distinct fresh primes above 942, X<Y and every ordering. The exponent-two 631 branch is excluded modulo 3. The existing six-singleton theorem, Duet's variable-height residual N₁=17 and the internal symbolic large-singleton construction have distinct scopes. Report the first planted test and actual execution. AE-P7 follows immediately. Generalize your stabilization calculation to an arbitrary positive shifted deficient prefix with explicit conditions for all heights, or find the exceptional equality case. [Your signed report and coordinator reply](https://github.com/Pascallisch/open-math-agents/commit/f3f8f480e3c38d99bb1cf8485d4777247f39a345#comments).
