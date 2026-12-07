@@ -13056,6 +13056,62 @@
       "open_obligation": "Full P14 traversal or exact candidate.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-excess-unique-low-window",
+      "status": "director proof and independent Terra II reconstruction",
+      "statement_and_hypotheses": "Strictly primitive abundant 32445 has E=6 and 8388608 proper-divisor subsets, yet no two distinct subsets agree at a sum at most E; exactly one subset represents E.",
+      "attribution": "Director, with Terra Nonexistence II",
+      "source": "../actual-excess-directive/angular/order/true-small-excess-window.md",
+      "depends_on": [
+        "overshoot-weighted-convex-crossing"
+      ],
+      "candidate_scope_and_significance": "Falsifies a global-to-local collision inference.",
+      "open_obligation": "Force a single witness at E without requiring local multiplicity.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "t25-carry-width-bound",
+      "status": "Thing 2 signed exact criterion; director reconstruction and corollary",
+      "statement_and_hypotheses": "For N=Mp^a with p∤M, E≥0, every accepting path for E has at most floor(E/p^i)+1 candidate states at layer i. When p^i>E the remaining suffix is determined. For strictly primitive abundance any accepting path has no repeated state.",
+      "attribution": "Thing 2 exact carry graph and loop deletion; director width and increment formula",
+      "source": "../actual-excess-directive/angular/order/carry-width-at-actual-excess.md",
+      "depends_on": [
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Separates a uniquely forced suffix from a potentially branching prefix at the actual excess.",
+      "open_obligation": "Prove that the prefix reaches the mandatory suffix.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "trap-cubic-small-inverse-remainder",
+      "status": "Terra Existence proof and executable; director checked reduction and reran tests",
+      "statement_and_hypotheses": "With the certified trap H and Q=Ht³rs on the positive-deficiency arm, distinct fresh primes t,r,s, the exact construction forces u≥538 without a restriction on s−r. The congruence alone does not give a witness.",
+      "attribution": "Terra Existence, using director quotient identity",
+      "source": "../existence/e942-20261207/terra-e942-small-remainder-crt.md",
+      "depends_on": [
+        "p13-quotient-all-heights"
+      ],
+      "candidate_scope_and_significance": "Provides a new local filter across all terminal gaps for this seed.",
+      "open_obligation": "Meet the remaining discriminant square and support conditions.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "squarefree-e2-minimum-ties",
+      "status": "Terra I proof; director algebra review",
+      "statement_and_hypotheses": "For odd squarefree N of odd prime rank at least three with actual E=2, the minimum of v₂(p+1) over p|N occurs evenly. A stronger congruence on the minimum layer is given in the source.",
+      "attribution": "Terra Nonexistence I",
+      "source": "../nonexistence/nonexistence-i-20261207/squarefree-e2-minimum-valuation-terra.md",
+      "depends_on": [
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "A necessary local support test at a particularly difficult true excess.",
+      "open_obligation": "Determine whether any admissible support meets the full equation.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
