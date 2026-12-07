@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R367 combines a uniform analytic tail, a short congruence for the recovery denominator, and a separately replayed 500-mask exact certificate. Signed Duet C51 is frozen and independently checked. [R367 record](../threehundredsixtyseventh/RESUME.md)
+
 R366 is a director proof independently audited by Team Nonexistence. The reserved-coin seed is tested against exact divisor bitsets for 1,349 prime pairs, and the full-size coin append extends the collective interval directly to the full proper sumset. [R366 evidence](../threehundredsixtysixth/RESUME.md)
 
 R365 covers an unbounded four-block gap with two analytic upper-band arguments separately audited by Team Nonexistence, and adds 5,750 exact fixed-offset interval tests. Two Thing 2 returns are verified with pinned, body-attributed sources and exact replays. [R365 record](../threehundredsixtyfifth/RESUME.md)

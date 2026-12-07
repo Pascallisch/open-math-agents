@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R367 gives a square-root obstruction to small growth of the remaining rough four-block affine offset, uniformly at all heights. This converts a succession of fixed-offset checks into a general exclusion. Claude Duet’s separate C51 nonsquare E6 conditions are reviewed with the prime-two scope corrected. [R367 evidence](../threehundredsixtyseventh/RESUME.md)
+
 R366 closes all remaining upper excess in the rough four-power two-hole deficiency-six G family. The surviving four-block obstacle is the growing low affine excess equation, not a lack of additive coverage in the higher band. The two-row method also supplies an explicit quadratic-support arbitrary-rank condition without an upper abundancy ratio assumption. [R366 proof and controls](../threehundredsixtysixth/RESUME.md)
 
 R365 replaces the single rough four-block excess range by two disjoint ranges. In the low menu, reciprocal saturation gives an exact cutoff proportional to the core size. In the former upper strip, short divisor sums eliminate the entire range through 5A−12 without any exponent limit. Thing 2 supplies two distinct exact terminal inversions. [R365 proof and incoming results](../threehundredsixtyfifth/RESUME.md)

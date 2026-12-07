@@ -1,0 +1,8 @@
+15 {3: 1, 5: 1} Q=15 Q%8=7 T4 split True sigma primes | M+1 True block Jacobi True T4b True
+207 {3: 2, 23: 1} Q=23 Q%8=7 T4 split True sigma primes | M+1 True block Jacobi True T4b True P1(k=1) True T5 True
+1023 {3: 1, 11: 1, 31: 1} Q=1023 Q%8=7 T4 split True sigma primes | M+1 True block Jacobi True T4b True T5 True
+2975 {5: 2, 7: 1, 17: 1} Q=119 Q%8=7 T4 split True sigma primes | M+1 True block Jacobi True T4b True
+19359 {3: 4, 239: 1} Q=239 Q%8=7 T4 split True sigma primes | M+1 True block Jacobi True T4b True P1(k=1) True T5 True
+147455 {5: 1, 7: 1, 11: 1, 383: 1} Q=147455 Q%8=7 T4 split True sigma primes | M+1 True block Jacobi True T4b True
+1207359 {3: 3, 97: 1, 461: 1} Q=134151 Q%8=7 T4 split True sigma primes | M+1 True block Jacobi True T4b True T5 True
+5017599 {3: 3, 83: 1, 2239: 1} Q=557511 Q%8=7 T4 split True sigma primes | M+1 True block Jacobi True T4b True T5 True

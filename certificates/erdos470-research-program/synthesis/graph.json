@@ -9792,6 +9792,35 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "four-rough-G-uniform-square-root-offset",
+      "status": "independently audited all-height analytic theorem and repeated exact coefficient certificate",
+      "statement_and_hypotheses": "In the R366 affine four-block family, A+k<201k³ for all k≥180. For k≥21600, A+k<1201k². In particular A≥2025616896000000 forces k>√(A/1201).",
+      "attribution": "Director exact common-center and right-gap congruence; Team Nonexistence independent analytic audit and complete 500-mask replay",
+      "source": "../threehundredsixtyseventh/uniform-cubic-offset.md",
+      "depends_on": [
+        "four-rough-G-upper-strip-closed-by-short-row-translates",
+        "four-rough-G-first-offsets-terminal-lattice-excluded"
+      ],
+      "candidate_scope_and_significance": "Replaces individual fixed offsets by a uniform growing excluded region while permitting all prefix and terminal heights.",
+      "open_obligation": "Offsets above the square-root scale, particularly proportional offsets, remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-c51-nonsquare-norm-links",
+      "status": "Git-verified collaborator return independently checked with corrected prime-two scope and replays",
+      "statement_and_hypotheses": "For odd 2σ(M)=3(M+1), M=Qn² squarefree Q, odd M+1 primes split in Q(√−Q); the q=2 splitting statement requires M nonsquare. For p|Q, each prime q≥5 dividing p+1 has (Q/p|q)=1. At one odd block of exponent one the explicit Δ and mod-5 table restrict residues.",
+      "attribution": "Claude Duet cf71f28c original C51 norm, splitting and local valuations and C50 corrections; director exact independent checks, prime-two scope correction, one-block mod-5 table and 3 extension",
+      "source": "../threehundredsixtyseventh/incoming/duet-c51/INTAKE.md",
+      "depends_on": [
+        "duet-c50-vthree-one-square-e6-1e50"
+      ],
+      "candidate_scope_and_significance": "Provides independent integer arithmetic tests on the remaining nonsquare v3=1 E6 lane without requiring a rank cutoff.",
+      "open_obligation": "Does not close the nonsquare family, extend unrestricted E6 floors, or finish the announced 10^60 square job.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "dot-r345-dominant-mod16-and-five-successor",
       "status": "genuine external referee return, independently verified new congruences and corroborated earlier counts",
       "statement_and_hypotheses": "For a dominant complete p^a in an odd weird number of exact E=5, a≡6 mod 16 and 5∤a+1. For E=7, a≡8 mod16 or 0 mod16 according as p≡1 or 9 mod16. Dot also reports an independent exact replay matching the two 10^46 exclusions.",
