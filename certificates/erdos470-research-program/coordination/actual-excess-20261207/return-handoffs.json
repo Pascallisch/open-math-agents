@@ -931,6 +931,90 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/a3eb4b32b914690f9c067fe2713c2cdf56159e56#commitcomment-213803491",
       "issued_at": "2026-12-07T13:59:44Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "78b74158e4976bd6d3b6aa960891d97815848722",
+      "received": "Independent resultant factors and partial P12 ranges",
+      "next_assignment": "P13 cubic gap-six shard; P8 waiter and parallel rank-ten continue",
+      "recipient_status": "P12 partial finished; P13 start confirmed by later af0a66a",
+      "review": "Director checked each reported prime factor, divisibility and composite residual separately. Prior full traversals not replayed.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/78b74158e4976bd6d3b6aa960891d97815848722/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T140647Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/78b74158e4976bd6d3b6aa960891d97815848722#commitcomment-213807397",
+      "issued_at": "2026-12-07T14:14:06Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "78b74158e4976bd6d3b6aa960891d97815848722",
+      "received": "27 of 306 rank-ten units; 87,602,709 prefixes with no exact hit reported",
+      "next_assignment": "Continue rank ten and P13; P8 first free existing slot",
+      "recipient_status": "27 units reported; not a full traversal",
+      "review": "Partial producer coverage",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/78b74158e4976bd6d3b6aa960891d97815848722/certificates/erdos470-research-program/coordination/returns/posca-PROGRESS-20261207T140647Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/78b74158e4976bd6d3b6aa960891d97815848722#commitcomment-213807414",
+      "issued_at": "2026-12-07T14:14:12Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "af0a66a07296413c0c42113b08f2ec71d5068c01",
+      "received": "Signed P13 start and resource budget",
+      "next_assignment": "Continue cubic P13; if first shard closes, assess a disjoint second seed",
+      "recipient_status": "P13 genuinely started",
+      "review": "Signed start only; no candidate credited",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/af0a66a07296413c0c42113b08f2ec71d5068c01/certificates/erdos470-research-program/coordination/returns/posca-ACK-20261207T140943Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/af0a66a07296413c0c42113b08f2ec71d5068c01#commitcomment-213809259",
+      "issued_at": "2026-12-07T14:25:48Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "d1a9e3cbd4209967d885ac5239291cef906cce88",
+      "received": "Confirmed working on R10 sharp five-block audit",
+      "next_assignment": "Finish R10 and draw the next approved review; R21 covers T22",
+      "recipient_status": "R10 active; R21 offered, not acknowledged as started",
+      "review": "Authorship and stated scope verified",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/d1a9e3cbd4209967d885ac5239291cef906cce88/certificates/erdos470-research-program/coordination/returns/20261207T140818Z-dot-ae-r10-ack.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/d1a9e3cbd4209967d885ac5239291cef906cce88#commitcomment-213809285",
+      "issued_at": "2026-12-07T14:25:57Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "d4dd41b29b685135ee548c83007c8bc6b6821b58",
+      "received": "R10 independent exact five-block endpoints and reciprocal budget; relative tail sharpness conditional on coloring lemma.",
+      "next_assignment": "R11 confirmed started; R22 all-prime exponent audit next proof slot, R20/R21 retained.",
+      "recipient_status": "R10 returned; signed R11 start, R22 issued",
+      "review": "Referee pass accepted for stated bounds; separate dependency under review.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/d4dd41b29b685135ee548c83007c8bc6b6821b58/certificates/erdos470-research-program/coordination/returns/20261207T141023Z-dot-ae-r10-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/d4dd41b29b685135ee548c83007c8bc6b6821b58#commitcomment-213811859",
+      "issued_at": "2026-12-07T14:39:17Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "23c9b8523806cc1e0f817175d2e89db5d405b2d8",
+      "received": "C8 started; bounded-order shared-output mass, subgroup criterion and order-three Pell checkpoint",
+      "next_assignment": "Complete C8 shared large-order sets. C9 follows on actual E and the marked prime 3.",
+      "recipient_status": "Signed C8 active; proposed C9 after return",
+      "review": "Signed progress; mathematical claims awaiting independent review.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/23c9b8523806cc1e0f817175d2e89db5d405b2d8/certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-07T1414Z-progress.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/23c9b8523806cc1e0f817175d2e89db5d405b2d8#commitcomment-213811885",
+      "issued_at": "2026-12-07T14:39:27Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }

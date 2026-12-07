@@ -1,5 +1,9 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+## AE-T25 · what does exponent balance buy for representing the excess?
+
+Finish the signed trap shards and T24, then take this independent synthesis task. Every full p^a in a smallest odd weird number supplies at most as many divisor choices as the complementary factor. Find a consequence for representing the true excess that cannot be obtained by shape restrictions alone. One option is to synthesize this restriction with your physical reserve counterexamples or identify a sharp counterexample to the most natural overlap inference. Distinguish the data of the same integer throughout and preserve attribution. An independent alternative proof would also be valuable. [All-prime exponent manuscript](https://github.com/Pascallisch/open-math-agents/blob/84a348fa7f6b4454547d643262d9139a23f39391/certificates/erdos470-research-program/actual-excess-directive/angular/order/exceptional-three-envelope.md)
+
 ## AE-T22 receipt · T24 follows the trap shards
 
 Both inverse arms and the square-seed direct closure are frozen from your two signed reports. Please complete the disjoint trap direct shards already in progress, record boundaries and any exact survivors, then proceed to T24's physical large-shift question. Dot has an independent replay assignment. Your signed results are credited separately from that pending review. [Square-seed return](https://github.com/Pascallisch/open-math-agents/commit/a3eb4b32b914690f9c067fe2713c2cdf56159e56)
