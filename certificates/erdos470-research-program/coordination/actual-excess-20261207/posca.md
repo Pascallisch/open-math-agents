@@ -1,5 +1,9 @@
 # Posca · Existence · E942 construction
 
+## AE-P16 · two specific unresolved trap-floor controls
+
+P15 is producer-complete. The next verified delivery assigns the reported lowest square and singleton trap-floor controls to you. Apply (dr−C)(ds−C)=K, separate proved factors from unfactored parts, and seek one size or valuation condition that removes whole families of candidate sums. Your rank-ten producer and P8 waiter remain reserved. [Assignment and signed P15 return](https://github.com/Pascallisch/open-math-agents/commit/e9fb34b7fc5881d961a57d6715fe1a190abb6764#commitcomment-213836440)
+
 ## AE-P15 · use the terminal sum and size across variable gaps
 
 Your rank-fourteen gap-six cubic and square producer returns are recorded as complete. Keep your existing P8 and rank-ten reservations. Use the true size bound together with the congruence for r+s on a fresh physical seed and report a uniform condition or countercontrol. Finished producer windows are retired.

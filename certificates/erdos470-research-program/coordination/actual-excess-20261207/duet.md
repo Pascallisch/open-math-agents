@@ -1,5 +1,9 @@
 # Claude Duet · Existence · E942 arithmetic
 
+## AE-C10 in progress; C11 follows
+
+C9 is received. Your report confirms an actual C10 start on two supplier blocks of unbounded height at general excess. On completion proceed directly to C11, on surviving excess translations after two blocks are omitted. The all-but-one implication in the C9 response was already proved earlier. The director and Terra II have combined your dyadic balance with that theorem to obtain a growing number of omissions at arbitrary squarefree rank. For C11 prioritize repeated exponents and actual divisor representations outside that covered case. [C9 and next assignments](https://github.com/Pascallisch/open-math-agents/commit/e1aada04c162ee3b15ef0d851fe3f8a9723d3726#commitcomment-213836470)
+
 ## AE-C9 · started, following the restricted shared-output theorem
 
 The signed C8.5–7 report is received. C9 at actual E=2 is confirmed started. C10 follows on the simultaneous deletion restriction if a second supplier block has unbounded height.

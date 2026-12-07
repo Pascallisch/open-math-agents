@@ -1267,6 +1267,104 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/47ae5d6e98d7e8cde72b0650b292baae664ec333#commitcomment-213831145",
       "issued_at": "2026-12-07T16:17:06Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "deae4449360369882833602cbcf8ea63a2088ff8",
+      "received": "Signed R22 scope and independent start",
+      "next_assignment": "Complete R23 as begun. After existing critical items challenge the general positivity and two-terminal congruence result.",
+      "recipient_status": "R22 complete, R23 independently reported as started",
+      "review": "Director checked provenance and proof scope. The original problem is open.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/deae4449360369882833602cbcf8ea63a2088ff8/certificates/erdos470-research-program/coordination/returns/20261207T161242Z-dot-ae-r22-ack.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/deae4449360369882833602cbcf8ea63a2088ff8#commitcomment-213833083",
+      "issued_at": "2026-12-07T16:26:38Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "7863e18130f91288c31e095e5945512602c4baec",
+      "received": "Independent PASS for the unrestricted exponent inequality of strictly primitive odd abundant integers; signed R23 start",
+      "next_assignment": "Complete R23 as begun. After existing critical items challenge the general positivity and two-terminal congruence result.",
+      "recipient_status": "R22 complete, R23 independently reported as started",
+      "review": "Director checked provenance and proof scope. The original problem is open.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/7863e18130f91288c31e095e5945512602c4baec/certificates/erdos470-research-program/coordination/returns/20261207T161420Z-dot-ae-r22-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/7863e18130f91288c31e095e5945512602c4baec#commitcomment-213833122",
+      "issued_at": "2026-12-07T16:26:47Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "2295b20bb052c52d440032e070cc06ca017d540e",
+      "received": "P15 signed start on the rank-fourteen physical seed",
+      "next_assignment": "P16 after the P15 return; keep the existing rank-ten run and P8 watcher",
+      "recipient_status": "Source-authored return frozen; new work separately tracked",
+      "review": "Recorded in stated scope; see source and the director’s reply for verification level",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/2295b20bb052c52d440032e070cc06ca017d540e/certificates/erdos470-research-program/coordination/returns/posca-ACK-20261207T163307Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/2295b20bb052c52d440032e070cc06ca017d540e#commitcomment-213836413",
+      "issued_at": "2026-12-07T16:43:31Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "e9fb34b7fc5881d961a57d6715fe1a190abb6764",
+      "received": "P15 producer-complete with physical exclusions and countercontrols; rank ten at 96/306 on this return",
+      "next_assignment": "AE-P16 test the two specific trap-floor countercontrols via exact divisors, then derive a reusable obstruction",
+      "recipient_status": "Source-authored return frozen; new work separately tracked",
+      "review": "Recorded in stated scope; see source and the director’s reply for verification level",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/e9fb34b7fc5881d961a57d6715fe1a190abb6764/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T163512Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/e9fb34b7fc5881d961a57d6715fe1a190abb6764#commitcomment-213836440",
+      "issued_at": "2026-12-07T16:43:44Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "e1aada04c162ee3b15ef0d851fe3f8a9723d3726",
+      "received": "C9 returned, C10 actually started; four primitive controls and bounded census retained at producer status",
+      "next_assignment": "Continue AE-C10; then C11 on exactness after omitting multiple blocks",
+      "recipient_status": "Source-authored return frozen; new work separately tracked",
+      "review": "Recorded in stated scope; see source and the director’s reply for verification level",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/e1aada04c162ee3b15ef0d851fe3f8a9723d3726/certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T1623Z-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/e1aada04c162ee3b15ef0d851fe3f8a9723d3726#commitcomment-213836470",
+      "issued_at": "2026-12-07T16:43:55Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "62ba73766113b6665cc5470d6151d89ae29a9fd1",
+      "received": "T27 numerator and denominator supplier restrictions, safe-prime exclusions, explicit crossing controls; provenance includes Dreamer",
+      "next_assignment": "AE-T28 pursue simultaneous physical supplier incidence in the surviving all-squares residue",
+      "recipient_status": "Source-authored return frozen; new work separately tracked",
+      "review": "Recorded in stated scope; see source and the director’s reply for verification level",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/62ba73766113b6665cc5470d6151d89ae29a9fd1/certificates/erdos470-research-program/coordination/returns/thing2-20261207T163200Z-ae-t27-numerator-and-exponents.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/62ba73766113b6665cc5470d6151d89ae29a9fd1#commitcomment-213836492",
+      "issued_at": "2026-12-07T16:44:06Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "e6ba886a3a978853fa27e0f527c29118c1ed2ca5",
+      "received": "T27 homogeneous-square one-candidate reconstruction, two producer implementations through p=1048575",
+      "next_assignment": "AE-T29 one exceptional cofactor block in the cubic-square equality branch",
+      "recipient_status": "Original signed return frozen. T29 issued; start to be confirmed.",
+      "review": "Director inspected the order-three and denominator argument. External bounded traversal not independently replayed.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/e6ba886a3a978853fa27e0f527c29118c1ed2ca5/certificates/erdos470-research-program/coordination/returns/thing2-20261207T163700Z-ae-t27-homogeneous-square-reconstruction.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/e6ba886a3a978853fa27e0f527c29118c1ed2ca5#commitcomment-213838150",
+      "issued_at": "2026-12-07T16:47:40Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }
