@@ -53,9 +53,10 @@ the four-way splits at SD = 2 (`v50_*.out`) and SD = 3 (`w50_*.out`) each sum to
 `s60_*.out` (16 workers, SD = 3) is the 10^60 run; `s60_sum.out` holds the summed counts.
 
 **Status at this commit: the 10^60 receipt is NOT complete, and nothing is claimed beyond 10^50.**
-* 15 of 16 workers finished with 0 solutions (69,106,657 nodes); worker 1 is still running.
-* Those workers report 24 'uncovered' nodes (15 in worker 0, 8 in worker 4, 1 in worker 5).  At these, the exact test
+* All 16 workers finished with 0 solutions (120,710,204 nodes; worker 1, which finished after the first commit of this
+  checkpoint, alone had 51,603,547).
+* The workers report 54 'uncovered' nodes (worker 0: 15, worker 1: 30, worker 4: 8, worker 5: 1).  At these, the exact test
   cannot exclude a suffix of two or more primes above the table bound 10^6 (at 10^60 up to four squares above
   10^12 fit).  The guard did its job: at 10^50 the count was 0, at 10^60 it is not.
-* To finish: let worker 1 end, then settle the 24 nodes exactly, by dumping them and either rerunning them with a
+* To finish: settle the 54 nodes exactly, by dumping them and either rerunning them with a
   larger table or solving the two-large-prime square suffix in closed form.

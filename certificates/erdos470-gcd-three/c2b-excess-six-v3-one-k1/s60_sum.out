@@ -1,2 +1,2 @@
-10^60 square branch, SD=3, 16 workers; finished workers [0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] (15 of 16); summed counts {'nodes': 69106657, 'gcd_cut': 5049852, 'excess_cut': 31445734, 'index_cut': 3906322, 'rule_cut': 527028290, 'term_power': 38491, 'uncovered': 24}; solutions 0 in every finished worker
-NOT COMPLETE
+10^60 square branch, SD=3, 16 workers, all finished; summed counts {'nodes': 120710204, 'gcd_cut': 9556241, 'excess_cut': 55333628, 'index_cut': 5333754, 'rule_cut': 885392603, 'term_power': 45849, 'uncovered': 54}; solutions 0 in every worker
+NOT COMPLETE: 54 uncovered nodes (a suffix of >= 2 primes above the 10^6 table is not excluded there)
