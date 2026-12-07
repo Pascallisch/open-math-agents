@@ -1,0 +1,4 @@
+3 {3: 1} p=23 Delta=1 M=207 I(n^2)=1.444444 checks True [True, True, True]
+9 {3: 2} p=239 Delta=1 M=19359 I(n^2)=1.493827 checks True [True, True, True]
+59049 {3: 10} p=10460353199 Delta=1 M=36472996363223648799 I(n^2)=1.500000 checks True [True, True, True]
+NMAX 3000000 hits 3

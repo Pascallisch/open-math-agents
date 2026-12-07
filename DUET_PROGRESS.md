@@ -120,3 +120,10 @@
 - T4b links the odd-exponent primes through p + 1. P1: for one odd-exponent prime with a = 1, p = (2s − 3)/(3n² − 2s) and p ≡ 7 (mod 8). T5 gives the 5-adic ledger.
 - All 8 controls pass. 1207359 shows that p + 1 need not be {2,3}-smooth. No infinite nonsquare profile is closed.
 - Folder: certificates/erdos470-gcd-three/c2b-excess-six-v3-one-nonsquare/.
+
+## Checkpoint 52 (2026-12-07T0453Z): the one-odd-prime profile of v₃(N) = 1, and a partial 10^60 square run
+- Corrections to C51 (that folder is unchanged): T4 at q = 2 needs the nonsquare branch; five controls are coprime to 5, not four.
+- k = 1, a = 1 (M = p·n²): exact reduction to the squares alone, Δ = 3n² − 2σ(n²) | 3(n²−1) with p = 3(n²−1)/Δ − 1. Δ is odd, v₂(p+1) = v₂(n²−1). A 3-adic dichotomy: if 3 ∤ σ(n²) then p ≡ −1 (mod 72); if p ≡ 1 (mod 3) then σ(n²) ≡ 6 (mod 9). Index window 21/16 < I(n²) < 3/2.
+- Control: no 3-free n ≤ 3·10^6 (5 allowed) gives a solution, for p of any size. The sharp control is n = 3^b: Δ = 1 and p = 3^(2b+1) − 4 (prime at b = 1, 2, 10), but 3 | M, so these are not E = 6 numbers.
+- 10^60 square run, split 16 ways (the split matches C50's counts exactly at 10^50): it is NOT complete. 15 of 16 workers show 0 solutions, but the guard flags 24 nodes where two primes above 10^6 are not excluded. Nothing is claimed beyond 10^50.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-six-v3-one-k1/.
