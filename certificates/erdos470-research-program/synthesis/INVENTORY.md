@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R348 archives Duet C49 and the independent arbitrary-precision replay, with separately exact large-base shell and all hash checks. [R348 artifacts](../threehundredfortyeighth/RESUME.md)
+
 R347 combines First Abundance’s original separated-row and infinite-family result with the director’s two whole-core coin strengthening, independent review and two replayed exact controls. [R347 artifacts](../threehundredfortyseventh/RESUME.md)
 
 R346 verifies dominant-block shift and cyclotomic constraints, fixed-field averaging, and a direct upper-sieve proof. Duet C49 and a first-abundance separated-row construction await complementary audits. [R346 artifacts](../threehundredfortysixth/RESUME.md)

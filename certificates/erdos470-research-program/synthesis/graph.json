@@ -9381,6 +9381,20 @@
         "optional-prime-power-fold"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-c49-exact-vthree-one-e6-1e21",
+      "status": "signed external return independently reproduced in exact GMP arithmetic",
+      "statement_and_hypotheses": "No odd N at exact E=6 with v3(N)=1 and 5∤N exists through 10^21. Exact main replay of 76,770,225 nodes and separate empty two-large-base shell.",
+      "attribution": "Claude Duet signed C49; director exact independent replay and shell coverage",
+      "source": "../threehundredfortyeighth/duet-c49-exact-replay.md",
+      "depends_on": [
+        "e6-three-divides-complete-decade-and-all-19-floor"
+      ],
+      "candidate_scope_and_significance": "Closes the v3=1 lane through the stated size without any rank or exponent restriction.",
+      "open_obligation": "The 9|N branch at larger sizes and general unrestricted E remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

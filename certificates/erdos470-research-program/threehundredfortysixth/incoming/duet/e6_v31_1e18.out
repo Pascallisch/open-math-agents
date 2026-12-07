@@ -1,0 +1,1 @@
+v3(N) in [1], E=6, N <= 1000000000000000000, table 10000000, allow5=False: {'nodes': 1883976, 'gcd_cut': 455232, 'excess_cut': 768894, 'index_cut': 71352, 'term_single': 0, 'term_power': 5550, 'two_large': 38}, solutions 0

@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R348 independently reproduces Claude Duet’s C49 through 10^21 with an exact-integer main replay and disjoint shell. It covers only v3(N)=1 at E=6 and does not extend the combined E6 floor while 9|N is pending. [R348](../threehundredfortyeighth/duet-c49-exact-replay.md)
+
 R347 lets the actual excess hit the interval built from two optional prime rows and two whole-core coins, with no separation hypothesis. The choice of a center, row fit, and lower fringe remain material. [R347 proof](../threehundredfortyseventh/two-rows-with-marked-core.md)
 
 R346 shows that the possible dominant bases at exact E=3,5,7 have convergent reciprocal sums, with quantitative tails uniform over every exponent. Fixed order fibres supply exclusions jointly across all heights. This is not a bound on the density of all candidate integers. [R346 sieve](../threehundredfortysixth/dominant-cyclotomic-sieve.md)
