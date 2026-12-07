@@ -1,0 +1,24 @@
+toy t0=53 r0=101:
+SHARD arm=r lo=50 hi=64 crt_candidates=0 slots=15 hits=0 secs=0.00 us_per_slot=1.400
+HIT t-arm t=53 r=101
+SHARD arm=t lo=27 hi=112 crt_candidates=0 slots=86 hits=1 secs=0.00 us_per_slot=0.535
+toy t0=59 r0=1543:
+SHARD arm=r lo=106 hi=134 crt_candidates=0 slots=29 hits=0 secs=0.00 us_per_slot=0.931
+HIT t-arm t=59 r=1543
+SHARD arm=t lo=55 hi=254 crt_candidates=0 slots=200 hits=1 secs=0.00 us_per_slot=0.375
+toy t0=97 r0=151:
+SHARD arm=r lo=83 hi=105 crt_candidates=0 slots=23 hits=0 secs=0.00 us_per_slot=1.000
+HIT t-arm t=97 r=151
+SHARD arm=t lo=44 hi=199 crt_candidates=0 slots=156 hits=1 secs=0.00 us_per_slot=0.295
+toy t0=1009 r0=103:
+HIT r-arm t=1009 r=103
+SHARD arm=r lo=98 hi=125 crt_candidates=0 slots=28 hits=1 secs=0.00 us_per_slot=2.643
+SHARD arm=t lo=52 hi=231 crt_candidates=0 slots=180 hits=0 secs=0.00 us_per_slot=0.306
+toy t0=4999 r0=151:
+HIT r-arm t=4999 r=151
+SHARD arm=r lo=149 hi=188 crt_candidates=0 slots=40 hits=1 secs=0.00 us_per_slot=1.200
+SHARD arm=t lo=77 hi=363 crt_candidates=0 slots=287 hits=0 secs=0.00 us_per_slot=0.209
+toy t0=10007 r0=227:
+HIT r-arm t=10007 r=227
+SHARD arm=r lo=225 hi=283 crt_candidates=0 slots=59 hits=1 secs=0.00 us_per_slot=1.661
+SHARD arm=t lo=115 hi=549 crt_candidates=0 slots=435 hits=0 secs=0.00 us_per_slot=0.131

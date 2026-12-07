@@ -1,0 +1,2 @@
+SHARD arm=r lo=691748969624274 hi=691802610899399 crt_candidates=96457836 slots=96457836 hits=0 secs=33.12 us_per_slot=0.343
+SHARD arm=t lo=345874484812139 hi=346343068070999 crt_candidates=451396746 slots=451396746 hits=0 secs=76.93 us_per_slot=0.170
