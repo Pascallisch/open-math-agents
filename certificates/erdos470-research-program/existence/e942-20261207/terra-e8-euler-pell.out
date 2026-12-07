@@ -1,0 +1,56 @@
+[
+  {
+    "Euler_base": 29,
+    "unit": [
+      9801,
+      910
+    ],
+    "z_bound": 2034,
+    "reduced_seeds": [
+      [
+        11,
+        1
+      ],
+      [
+        2251,
+        209
+      ]
+    ]
+  },
+  {
+    "Euler_base": 41,
+    "unit": [
+      2049,
+      160
+    ],
+    "z_bound": 357,
+    "reduced_seeds": [
+      [
+        13,
+        1
+      ],
+      [
+        397,
+        31
+      ]
+    ]
+  },
+  {
+    "Euler_base": 101,
+    "unit": [
+      201,
+      10
+    ],
+    "z_bound": 22,
+    "reduced_seeds": []
+  },
+  {
+    "Euler_base": 269,
+    "unit": [
+      13449,
+      410
+    ],
+    "z_bound": 916,
+    "reduced_seeds": []
+  }
+]

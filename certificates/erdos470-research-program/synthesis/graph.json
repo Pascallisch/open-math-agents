@@ -11633,6 +11633,91 @@
       "open_obligation": "Can it fail at a complete row normalized by actual deficiency?",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dominant-small-even-excess-one-equation",
+      "status": "director algebraic proof; external audit pending",
+      "statement_and_hypotheses": "For odd abundant N with even E≤2N^(1/4) and p^a exactly dividing N with a even and H=N/p^a≤p^a, one has a=2 and 4|E. With g=E/2, H=p²+(1−g)p+1 and σ(H)=2(p²−gp+g). The inverse map gives p=2(H−1)/(2H−σ(H)). At every fixed positive even g, a reduced progression of prime p leaves no eligible divisor except 1 below or equal to 2g, conditioning on the actual equality.",
+      "attribution": "Director unified the E4/E8 branches and the project output-neighbor method.",
+      "source": "../actual-excess-directive/angular/order/dominant-small-even.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Replaces infinitely many possible even heights and even excesses in this regime with one deficient-cofactor equation.",
+      "open_obligation": "Find a prime and cofactor satisfying the equation and the physical gap, or bound the inverse equation across all positive excesses.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dominant-eight-four-euler-bases",
+      "status": "Existence proof and director independent reduction and exact orbit-seed replay; review by Dot open",
+      "statement_and_hypotheses": "The Euler base q of the dominant E8 cofactor cannot be 29,41,101 or 269 at any odd height. Each exclusion uses a finite reduction of x²−4qz²=5 with no upper bound on p.",
+      "attribution": "Team Existence norm-five algorithm; director checked all odd heights and both-seed boundary; team credits earlier quartic norm work.",
+      "source": "../existence/e942-20261207/terra-e8-euler-pell.md",
+      "depends_on": [
+        "dominant-even-eight-residues"
+      ],
+      "candidate_scope_and_significance": "Removes four full Euler prime families.",
+      "open_obligation": "Both full residue lanes remain possible.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-variable-prefix-anchor",
+      "status": "signed Thing 2 result; director reconstruction of double-anchor inequality; external reconstruction open",
+      "statement_and_hypotheses": "For G=G₀P with fresh prime P, 1<κ=105G₀/(104σ(G₀))=u/v, an exact E942 completion M=Hrᵃ with a full fresh block and P+1≥8uvL² requires H>L. This holds at arbitrary cofactor rank and height.",
+      "attribution": "Thing 2 independently extended the fixed-prefix result.",
+      "source": "../actual-excess-directive/evidence/thing2-ff80cdebeae9-thing2-20261207T103850Z-ae-t15-variable-prefix.md",
+      "depends_on": [
+        "e942-complement-size-unrestricted"
+      ],
+      "candidate_scope_and_significance": "Makes the separation argument uniform while a prefix prime grows.",
+      "open_obligation": "The other prefix G₀ and its anchor denominator can vary.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-subinterval-external-edge-cost",
+      "status": "signed external result; director checked physical edge controls; full independent inequality audit pending",
+      "statement_and_hypotheses": "For an interval of square and quartic bases in a larger factorization, an incoming edge adds one unit of internal defect. R=(3·181·313)² with reduced denominator 313² defeats a count using only local global-denominator valuations. The signed source proposes a quantitative compensating term for outgoing edges.",
+      "attribution": "Thing 2; director directly recomputed the reduced denominator and the distant lift.",
+      "source": "../actual-excess-directive/evidence/thing2-8590cb4ce9a7-thing2-20261207T104000Z-ae-t16-boundary-allocation.md",
+      "depends_on": [
+        "dyadic-square-quartic-denominator"
+      ],
+      "candidate_scope_and_significance": "Identifies a missing boundary hypothesis for extending global restrictions to subintervals.",
+      "open_obligation": "Audit the full priced-boundary inequality or control incoming edges with global hypotheses.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-third-reserve-local-repair",
+      "status": "physical certificate independently reproduced; general interval argument human-checked",
+      "statement_and_hypotheses": "For T14 N=1062765, true core deficiency 82, raw unit/5/11 rows represent [8,4412]. A disjoint 55-row gives 55(19+57) and the remaining 4370, covering actual E=8550 despite the matched three-reserve failures.",
+      "attribution": "Nonexistence II built the repair on Thing 2’s signed independent input.",
+      "source": "../first-abundance/actual-excess-ii/t14-local-window-actual-core.md",
+      "depends_on": [
+        "thing2-third-reserve-physical-counterexample"
+      ],
+      "candidate_scope_and_significance": "Gives a successful physical row model at the same N and E without assuming complete normalized units.",
+      "open_obligation": "Genuine uniform coverage remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dominant-even-twelve-equation",
+      "status": "director and Existence independent mathematical checks; formal and external reviews open",
+      "statement_and_hypotheses": "For any prime p>12, H=p²−5p+1 and σ(H)=2(p²−6p+6) suffice for p²H to be odd weird. The exact equation rules out input primes 3 and 7 by the simple ramification of 21; 11 is inert.",
+      "attribution": "Team Existence selected g=6 in the director’s reduction. The director removed all support assumptions and Existence reconstructed the proof.",
+      "source": "../actual-excess-directive/angular/order/dominant-small-even.md",
+      "depends_on": [
+        "dominant-small-even-excess-one-equation",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "A single equation suffices at excess twelve at any size.",
+      "open_obligation": "Find a prime satisfying it or exclude the equality at arbitrary size.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
@@ -11675,6 +11760,10 @@
         [
           "dominant-even-eight-equation",
           "a prime p>7 with σ(p²−3p+1)=2(p−2)²"
+        ],
+        [
+          "dominant-even-twelve-equation",
+          "a prime p>12 solving the displayed excess-twelve equation"
         ]
       ]
     },

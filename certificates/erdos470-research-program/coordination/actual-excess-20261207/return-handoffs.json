@@ -481,6 +481,76 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/ba842ee07310efa2d366e62757cdf4df0f55d66c#commitcomment-213769295",
       "issued_at": "2026-12-07T10:38:55Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "544862ddc897189bbf7f33aef4dbcc7fd729c39e",
+      "received": "AE-P9 first version, later corrected by Posca",
+      "next_assignment": "AE-P10 and P8",
+      "recipient_status": "Superseded by corrected same-filename return",
+      "review": "Original sign in section 2 is superseded by Posca at 9befb8f9.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/544862ddc897189bbf7f33aef4dbcc7fd729c39e/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T102533Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/544862ddc897189bbf7f33aef4dbcc7fd729c39e#commitcomment-213770460",
+      "issued_at": "2026-12-07T10:46:26Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "ea7dd92432fcc6be532a0565f4fe6b4e39abad55",
+      "received": "Rank ten 3/306 and P8 waiter status",
+      "next_assignment": "AE-P8 and AE-P10",
+      "recipient_status": "External four-worker rank-ten search reported 3 completed; P8 queued only",
+      "review": "HIT zero in the three reported units only; separate independent coverage audit open.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/ea7dd92432fcc6be532a0565f4fe6b4e39abad55/certificates/erdos470-research-program/coordination/returns/posca-PROGRESS-20261207T102609Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/ea7dd92432fcc6be532a0565f4fe6b4e39abad55#commitcomment-213770469",
+      "issued_at": "2026-12-07T10:46:29Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "ff80cdebeae992a35a31b97c54841f458f9a036e",
+      "received": "AE-T15 variable-prefix rational anchor and original separator limitation",
+      "next_assignment": "AE-T16 returned and AE-T17 active; AE-T18 approved after the current task",
+      "recipient_status": "T16 start in T15 followed by signed T16 return",
+      "review": "Director checked reciprocal anchor inequalities, resonance-prime exclusion and the final P[105G₀M−bσ(M)] identity. Full independent external review pending.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/ff80cdebeae992a35a31b97c54841f458f9a036e/certificates/erdos470-research-program/coordination/returns/thing2-20261207T103850Z-ae-t15-variable-prefix.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/ff80cdebeae992a35a31b97c54841f458f9a036e#commitcomment-213770812",
+      "issued_at": "2026-12-07T10:49:42Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "8590cb4ce9a7ae5907331ca36a76e69c1b74fbbe",
+      "received": "AE-T16 boundary charge for square and quartic input blocks; actual long-edge and multiplicity controls",
+      "next_assignment": "AE-T17, then AE-T18",
+      "recipient_status": "T14, T15 and T16 received, T17 offered; awaiting T17 start",
+      "review": "Director independently recovered R/gcd(R,σ(R))=313², the double edge at 181, and the 327923 lift. The general cost inequality remains under independent review.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/8590cb4ce9a7ae5907331ca36a76e69c1b74fbbe/certificates/erdos470-research-program/coordination/returns/thing2-20261207T104000Z-ae-t16-boundary-allocation.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/8590cb4ce9a7ae5907331ca36a76e69c1b74fbbe#commitcomment-213770819",
+      "issued_at": "2026-12-07T10:49:45Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "8e490b17f97dffb478d3c9882caad3616056a895",
+      "received": "Signed C3 and rebuilt C2 partial scan, C4 independent four-worker start",
+      "next_assignment": "AE-C4 then C5/C6/C7",
+      "recipient_status": "C4 actually started at 10:36 UTC; 1 of 223 units reported; C5-C7 queued",
+      "review": "Independent collaborator execution is confirmed. Finite C2/C3 exclusions remain producer results until independently replayed.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/8e490b17f97dffb478d3c9882caad3616056a895/certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-07T1036Z-progress.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/8e490b17f97dffb478d3c9882caad3616056a895#commitcomment-213770825",
+      "issued_at": "2026-12-07T10:49:48Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }
