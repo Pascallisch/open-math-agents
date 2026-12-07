@@ -11973,6 +11973,91 @@
       "open_obligation": "The rest of the two-repeat traversal still requires independent coverage.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "coupled-terminal-congruences-and-strict-primitive-controls",
+      "status": "director synthesis, Existence local and shell reconstruction, Nonexistence II independent fold audit; external review open",
+      "statement_and_hypotheses": "For each admissible fixed κ and each preassigned M, arbitrarily high-rank strictly primitive semiperfect odd 315Q miss 942, have actual E≡942 mod 6M tending to infinity, pass both terminal congruences and full gcd filters, and attain arbitrarily small positive normalized residuals. See source for exact hypotheses.",
+      "attribution": "Director, Team Existence, Nonexistence II; inherited literature scout and Team Nonexistence results",
+      "source": "../actual-excess-directive/angular/order/coupled-defect-screens.md",
+      "depends_on": [
+        "e942-strict-primitive-finite-screen-barrier",
+        "formal-exact-942-equation-to-odd-weird"
+      ],
+      "candidate_scope_and_significance": "Shows why finite congruences, strict primitivity and relative smallness together do not force the exact E942 identity on this kernel.",
+      "open_obligation": "Control the absolute integer defect or obtain restrictions at moving primes.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-mark-polynomials-outside-any-fixed-prime-set",
+      "status": "director proof from published Theorem 2.1(i); Existence independent two-mark and general reconstructions; external review outstanding",
+      "statement_and_hypotheses": "At Aσ(Q)=BQ+c, m≥2 distinct fixed exact marked prime powers force the product of the raw gaps outside S to be ≫Q^(m−1−ε). With a moving singleton s at fixed positive preceding defect κ and m≥1 fixed marks in the prefix it is ≫s^(2m−1−ε), also after removing shared primes to the extent of pairwise gcds. No bound on other rank or heights.",
+      "attribution": "Team Existence marked-cofactor transfer; director polynomial and arbitrary-mark theorems; published Bugeaud–Evertse–Győry input; Terra Existence independent quartic audit",
+      "source": "../actual-excess-directive/angular/order/marked-polynomial-values.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Three fixed marks at E942 force separate growing prime factors, for any fixed finite S.",
+      "open_obligation": "Find a divisor-sum obstruction to those moving factors, or an exact construction.",
+      "combine_with": [
+        "coupled-terminal-congruences-and-strict-primitive-controls"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-e2-singleton-oddpart-bound",
+      "status": "director and Nonexistence I independent arithmetic; external review open",
+      "statement_and_hypotheses": "For odd N=qz² of actual excess 2 with fresh prime q and D=2z²−σ(z²)>0, m the odd part of q+1 satisfies q≤8Dm²+8m−1. Fixed D,m give at most 2τ(Dm) half-neighbor choices.",
+      "attribution": "Director odd-neighbor observation; Team Nonexistence I derivation",
+      "source": "../nonexistence/nonexistence-i-20261207/e2-singleton-oddpart-terra.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "At arbitrary rank a large candidate needs a large joint deficiency or odd part.",
+      "open_obligation": "Neither quantity is bounded uniformly.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-e2-singleton-oddpart-prime-support",
+      "status": "director checked elementary argument by Nonexistence I; external review open",
+      "statement_and_hypotheses": "Under the preceding E2 hypotheses if m>1, Dm must have at least two distinct prime divisors. Its being 1 or a proper prime power is impossible even if m=1.",
+      "attribution": "Team Nonexistence I; director check of coprime consecutive neighbors and actual small remainders",
+      "source": "../nonexistence/nonexistence-i-20261207/e2-oddpart-joint-sigma-terra.md",
+      "depends_on": [
+        "actual-e2-singleton-oddpart-bound"
+      ],
+      "candidate_scope_and_significance": "Excludes whole prime-power-support possibilities with no rank restriction.",
+      "open_obligation": "Two or more odd prime bases in Dm remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-pfree-central-gap-rigidity",
+      "status": "Nonexistence II proof and director integer identity check; external review open",
+      "statement_and_hypotheses": "At positive actual E, N=p^a h odd with a≥2, d=2h−σ(h)>0 and h−d<E<h, if d≤(p+1)/2 then a=2, d=4t, h=t(2p+1), E=2t(p−1), where t=E−(h−d); gcd(N,E) is neither 1 nor 3.",
+      "attribution": "Team Nonexistence II; director independent numerator reconstruction",
+      "source": "../first-abundance/actual-excess-ii/pfree-central-gap-gcd.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "An all-rank obstruction in an actual p-free subset-sum gap.",
+      "open_obligation": "At larger deficiency two physical rows can be needed.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-two-row-proper-core-repair",
+      "status": "Nonexistence II elementary equivalence and finite witnesses; director check; external review open",
+      "statement_and_hypotheses": "Writing P for subset sums of proper divisors of h and E=σ(h)−h+t<h in the same central gap, E∈P+pP iff some b∈P satisfies pb−t∈P. Applies outside the small-deficiency restriction as demonstrated at 1575 and 342225.",
+      "attribution": "Team Nonexistence II, with prior control credit in source",
+      "source": "../first-abundance/actual-excess-ii/proper-core-two-row-central-gap.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Separates the exact physical repair condition from sufficient interval or prime-power constructions.",
+      "open_obligation": "It remains open whether all genuine primitive central-gap cases are repaired by two rows.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

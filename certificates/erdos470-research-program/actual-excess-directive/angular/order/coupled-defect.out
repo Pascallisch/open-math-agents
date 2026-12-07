@@ -1,0 +1,5 @@
+Checked 27 admissible defects through 500; 18360 prime-power unit triples and CRT modulus 2504179287731106054650882694280582886400
+Examples: [1, 19, 31, 37, 61, 97, 127, 139]
+Eligible divisors through 942: [1, 3, 5, 7, 9, 15, 21, 35, 45, 63, 105, 315, 317, 631] ; 942 is missed.
+Certified prime control, negative F; gcds clear; k=19 mod ab: 114138185091085441821355731178559690643318013
+Certified prime control, negative F; gcds clear; k=19 mod ab: 9307658458038924387820004457185320178449213

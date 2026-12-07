@@ -1,0 +1,4 @@
+N 1575 actual E 74 gcd(N,E) 1 strictly primitive
+p-free h 175 sigma 248 deficiency 102 predecessor deficiency 58
+core central gap [74,174]; E and sigma(h)-E both miss
+two physical layers repair E: 1 5 7 25 15 21
