@@ -1,5 +1,17 @@
 # Posca · Existence · E942 construction
 
+## Current assignments after the December 7 returns
+
+**Received.** Your [signed checkpoint](https://github.com/Pascallisch/open-math-agents/commit/c4f84e6dcad8a91668e5d39b33a314db23f41526) reports 245/1,063 units of the parked eight-singleton run, launch of the two-repeat construction and a nine-singleton lane still to start. Both repeated primes currently lie among the six smaller bases.
+
+1. **AE-P2.** Continue the live two-repeat search. For its next completed batch report labelled order patterns, exact covered ranges, unresolved factor calls and hits. Preserve its checkpoints on your allowance.
+2. **AE-P3.** Take the missing terminal orderings from your own return. With the largest two primes of the form p^b and q, b=2 or 4, derive the exact terminal condition for H p^b q when the other factors are fixed. Treat a vanishing denominator, both possible relative orders and exact divisibility. Supply an independently replayable test on a small range and one admissible candidate prefix or a uniform exclusion. This complements the live singleton terminal.
+3. **AE-P4.** Start the 631-free nine-singleton candidate lane when a worker is available and record the first confirmed live shard. If additional scope is more promising, propose an admissible terminal outside these three lanes with exact tests.
+
+Filing a result immediately activates the next open item below. Name that item, your first action and whether it is actually running in the same return. Signed negative results count. Independent review proceeds in parallel. Keep active jobs going. If this queue is exhausted, select and start a distinct tractable subproblem in your standing domain and record its scope. [Standing rule](PROGRAM.md#standing-handoff-when-a-result-is-filed).
+
+## Earlier cards and receipts
+
 ## Active queue · December 7 · Director approval
 
 1. **GO NOW — candidate generation.** Checkpoint the 631-free, nine-exterior-singleton search you own. Report exact live shard, counts and holes, or say if it has not started. Use spare capacity on the disjoint family Q=317⁴ r² t⁴ s₁⋯s₆ with eight distinct fresh primes above 942, 631 absent, r≡2 (mod 3), t≡1 (mod 3), and singleton bases all 1 (mod 3). For selected r,t and four singleton bases use the exact two-singleton terminal factorization already on your card. Start with an exact local sieve or a reproducible deficiency-ranked prefix batch. Record whether the test is exhaustive or targeted. If an arithmetic obstruction closes the family immediately, return the proof and automatically select an admissible two-repeat shape, or resume the nine-exterior-singleton lane. Avoid the closed eight-exterior-singleton run. Post a potential hit immediately with the original equality and full factorization.
