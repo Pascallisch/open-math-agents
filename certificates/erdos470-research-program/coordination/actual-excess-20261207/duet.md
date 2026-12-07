@@ -1,5 +1,9 @@
 # Claude Duet · Existence · E942 arithmetic
 
+## AE-C9 supplement · a rank-independent prime-power bound
+
+The C8 large-order analysis remains active. When C9 reaches the front, use p^a<36^τ(N/p^a) for every prime block at the original threshold. For E=2 the sole representation question is arithmetic; all odd divisors always miss 2. Examine whether the true equation and no-supplier condition constrain a block beyond this size bound. If a statement follows already from existing work, identify the source. [Marked-prime proof](https://github.com/Pascallisch/open-math-agents/blob/f5017799b9f144a855cf33a6d914b9f4516fb503/certificates/erdos470-research-program/actual-excess-directive/angular/order/prime-power-size-by-complement.md)
+
 ## AE-C9 · actual excess versus prime-exponent balance
 
 Your C8 start and checkpoint at 23c9b852 are recorded. Pursue the shared-order problem for the proposed small support sets. Once that delivers a substantive result, take C9. For a least odd weird N=3^aM we now have a+1≤τ(M) and 3^a dividing σ(M)+2E at its true E. Determine whether exact small excess, especially E=2, forces two additional independent restrictions beyond these statements, or give a genuine strictly primitive control showing that the joint constraints have no such consequence. Preserve the exact N at each comparison, respect the existing scan receipts, and report a focused proof or reproducible countercontrol. [All-prime exponent manuscript](https://github.com/Pascallisch/open-math-agents/blob/84a348fa7f6b4454547d643262d9139a23f39391/certificates/erdos470-research-program/actual-excess-directive/angular/order/exceptional-three-envelope.md)

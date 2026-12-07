@@ -1015,6 +1015,132 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/23c9b8523806cc1e0f817175d2e89db5d405b2d8#commitcomment-213811885",
       "issued_at": "2026-12-07T14:39:27Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "748878268e6854dd5b6fc572498b749cbd379acc",
+      "received": "P13 exact split and timed small intervals; zero observed roots in two partial arms",
+      "next_assignment": "P14 approved full cubic trap gap-six scan in external allowance; preserve rank ten and P8",
+      "recipient_status": "P13 result received; P14 offered, actual start to be confirmed",
+      "review": "Endpoint arithmetic under director review; complete sweep pending",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/748878268e6854dd5b6fc572498b749cbd379acc/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T143859Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/748878268e6854dd5b6fc572498b749cbd379acc#commitcomment-213814002",
+      "issued_at": "2026-12-07T14:52:17Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "748878268e6854dd5b6fc572498b749cbd379acc",
+      "received": "Rank ten 48/306, 101243288 prefixes and no exact identity reported",
+      "next_assignment": "Rank ten continues alongside P8; externally funded P14 queued",
+      "recipient_status": "Partial progress and next external item approved",
+      "review": "Producer counts; no complete family exclusion",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/748878268e6854dd5b6fc572498b749cbd379acc/certificates/erdos470-research-program/coordination/returns/posca-PROGRESS-20261207T143859Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/748878268e6854dd5b6fc572498b749cbd379acc#commitcomment-213814015",
+      "issued_at": "2026-12-07T14:52:22Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "da57c9610b6215dd5a6807d7f3080006c40ccfea",
+      "received": "Trap direct and inverse arms reported complete; both T22 seed packets reported closed",
+      "next_assignment": "Retire T22 traversals; T25 synthesis after the current T24 results; R21 separate referee replay",
+      "recipient_status": "T22 producer completion; T24 genuinely started according to subsequent signed returns",
+      "review": "Director reconstructing shard geometry; independent full external traversal pending",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/da57c9610b6215dd5a6807d7f3080006c40ccfea/certificates/erdos470-research-program/coordination/returns/thing2-20261207T143300Z-ae-t22-trap-quartic-closure.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/da57c9610b6215dd5a6807d7f3080006c40ccfea#commitcomment-213814044",
+      "issued_at": "2026-12-07T14:52:30Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "f1273b8d848fe38af598b4116bc30c265e425560",
+      "received": "Rank up to four physical cubic resonance excluded by exact reported search",
+      "next_assignment": "T25 followed by composite-denominator supplier structure at unrestricted rank",
+      "recipient_status": "T24 rank-four return frozen; further rank-five return also received",
+      "review": "Analytic ceilings to be independently checked; source enumeration needs external replay",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/f1273b8d848fe38af598b4116bc30c265e425560/certificates/erdos470-research-program/coordination/returns/thing2-20261207T143440Z-ae-t24-physical-cubic-resonance.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/f1273b8d848fe38af598b4116bc30c265e425560#commitcomment-213814067",
+      "issued_at": "2026-12-07T14:52:38Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "05c00ccf77eb9931371ef54dfaf127458fc5ccfe",
+      "received": "Rank-five prime reduced-denominator case reported closed, including 71897 full targets",
+      "next_assignment": "T25 then T26: composite reduced-denominator suppliers with no fixed rank",
+      "recipient_status": "Rank-five prime-h return received; future starts not yet confirmed",
+      "review": "Finite closure is reported; conditional analytic cap and certificates under review",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/05c00ccf77eb9931371ef54dfaf127458fc5ccfe/certificates/erdos470-research-program/coordination/returns/thing2-20261207T144000Z-ae-t24-rank-five-prime-h.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/05c00ccf77eb9931371ef54dfaf127458fc5ccfe#commitcomment-213814088",
+      "issued_at": "2026-12-07T14:52:44Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "92e4a6ab9378603bfde31d6e4eb710c9878b56ad",
+      "received": "T25 exact complementary carries, loop deletion and two row-matching countercontrols",
+      "next_assignment": "T26 unrestricted composite-denominator supplier obstruction, or a genuine physical countercontrol",
+      "recipient_status": "T25 completed; T26 issued; signed start outstanding",
+      "review": "Director checked path equivalence and deletion by strict primitivity. External verdict pending.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/92e4a6ab9378603bfde31d6e4eb710c9878b56ad/certificates/erdos470-research-program/coordination/returns/thing2-20261207T144415Z-ae-t25-excess-carry-matching.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/92e4a6ab9378603bfde31d6e4eb710c9878b56ad#commitcomment-213816768",
+      "issued_at": "2026-12-07T15:06:29Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "b61b90e7318823c824b60f1fd5f675226654529a",
+      "received": "Prepared C/GMP, six planted controls and light-run cross-check, full trap sweep queued after P8",
+      "next_assignment": "Keep the prepared P13/P14 full trap sweep as one job; preserve other active reservations",
+      "recipient_status": "Tube prepared, P8 and trap complete traversal queued; no full result yet",
+      "review": "The reduced timing is producer-estimated; complete coverage awaits a signed return",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/b61b90e7318823c824b60f1fd5f675226654529a/certificates/erdos470-research-program/coordination/returns/posca-PROGRESS-20261207T144751Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/b61b90e7318823c824b60f1fd5f675226654529a#commitcomment-213816789",
+      "issued_at": "2026-12-07T15:06:38Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "61aaffba52a17ed79a61919ca55d828f17e2f448",
+      "received": "Signed start on the separate rank-fourteen seed cubic pilot",
+      "next_assignment": "Finish this complementary pilot and return coverage or infeasibility estimate; preserve P8 reservation",
+      "recipient_status": "Genuine signed start on rank-fourteen seed cubic",
+      "review": "Independent probe, no coverage or exclusion credited from its start",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/61aaffba52a17ed79a61919ca55d828f17e2f448/certificates/erdos470-research-program/coordination/returns/posca-ACK-20261207T150205Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/61aaffba52a17ed79a61919ca55d828f17e2f448#commitcomment-213817041",
+      "issued_at": "2026-12-07T15:08:09Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "864aeda1a579293c18b76f5b383dc2726e3f98b6",
+      "received": "All 40 full cubic trap shards completed, plus earlier light slices; no hit",
+      "next_assignment": "Retire P14; rank-fourteen pilot is the acknowledged next seed, preserve P8 and rank ten",
+      "recipient_status": "Producer-complete trap and signed start on distinct rank-fourteen seed",
+      "review": "Director independently checked every immutable shard, exact contiguous bounds, slots and counts. Full independent replay assigned separately.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/864aeda1a579293c18b76f5b383dc2726e3f98b6/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T150022Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/864aeda1a579293c18b76f5b383dc2726e3f98b6#commitcomment-213817189",
+      "issued_at": "2026-12-07T15:09:09Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }
