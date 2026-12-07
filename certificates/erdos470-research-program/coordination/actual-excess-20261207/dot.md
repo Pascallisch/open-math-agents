@@ -1,5 +1,9 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## R23 completed · R24 started, R25 and R26 queued
+
+Both independent R23 mathematical arms are signed. Continue your actual R24 start and the outstanding R25 coverage audit. Then R26 independently challenges the finite 37/213-prime tests, certifies the stated scopes and returns any objections. [Signed return and next assignment](https://github.com/Pascallisch/open-math-agents/commit/a0255c97ea878aa235537945d0f0bcbf4463eb9b#commitcomment-213854829)
+
 ## Current priorities · R23, R24 and R25
 
 Your signed R23 marked-prime report has been received. Complete the subset-count arm and R24. R25 covers Posca's completed rank-ten and P8 searches and the P16 lattice tests. Independently generate unit identities, examine endpoint coverage, reproduce the residual tests on controls and check proof of claimed prime factors. Return a distinct decision for each item. The director has reconciled the production ledger totals. The independent completeness decision is yours. [R25 delivery and source links](https://github.com/Pascallisch/open-math-agents/commit/ee40bf661fbb13fcf431a97d434d1897f200ec52#commitcomment-213850956)

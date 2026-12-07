@@ -1,0 +1,875 @@
+[
+  {
+    "p": 3581,
+    "q": 38456351,
+    "A": 10739,
+    "h": 5371,
+    "C": "3306310492406",
+    "L": "220643237782648895",
+    "first_base": 41,
+    "branches": [
+      {
+        "first_exponent": 2,
+        "residual": [
+          "440299",
+          "225713"
+        ],
+        "denominator_factors": {
+          "131": 1,
+          "1723": 1
+        },
+        "forced_base": 1723,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "758635177",
+              "389129343"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 4,
+            "residual": [
+              "2252182250380033",
+              "1155219565540891"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 4,
+        "residual": [
+          "740142619",
+          "379429055"
+        ],
+        "denominator_factors": {
+          "5": 1,
+          "131": 1,
+          "579281": 1
+        },
+        "forced_base": 579281,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "428750556476939",
+              "219796421839165"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 6,
+        "residual": [
+          "1244179742539",
+          "637820246957"
+        ],
+        "denominator_factors": {
+          "43": 1,
+          "131": 1,
+          "113229229": 1
+        },
+        "forced_base": 113229229,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "140877512985109472431",
+              "72219895441350958743"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 8,
+        "residual": [
+          "2091466147208059",
+          "1072175835140219"
+        ],
+        "denominator_factors": {
+          "131": 1,
+          "487": 1,
+          "1723": 1,
+          "9753949": 1
+        },
+        "forced_base": 9753949,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "20400054135093899874991",
+              "10457949487166049037281"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 10,
+        "residual": [
+          "3515754593456747179",
+          "1802327578870713641"
+        ],
+        "denominator_factors": {
+          "23": 1,
+          "131": 1,
+          "132947": 1,
+          "4499415031": 1
+        },
+        "forced_base": 4499415031,
+        "status": "CLOSED: forced square block exceeds L"
+      }
+    ]
+  },
+  {
+    "p": 14897,
+    "q": 665702231,
+    "A": 44687,
+    "h": 22345,
+    "C": "238028268138410",
+    "L": "275066876613101135596",
+    "first_base": 5,
+    "branches": [
+      {
+        "first_exponent": 2,
+        "residual": [
+          "223435",
+          "138539"
+        ],
+        "denominator_factors": {
+          "31": 1,
+          "41": 1,
+          "109": 1
+        },
+        "forced_base": 109,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "24354415",
+              "15240561"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 4,
+            "residual": [
+              "289354804615",
+              "181073245051"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 6,
+            "residual": [
+              "3437824433630815",
+              "2151331224590741"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 8,
+            "residual": [
+              "40844792095967713015",
+              "25559966279362733631"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 10,
+            "residual": [
+              "485276974892192398331215",
+              "303677959365108638409721"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 4,
+        "residual": [
+          "5585875",
+          "3490289"
+        ],
+        "denominator_factors": {
+          "11": 1,
+          "41": 1,
+          "71": 1,
+          "109": 1
+        },
+        "forced_base": 109,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "608860375",
+              "383963811"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 4,
+            "residual": [
+              "7233870115375",
+              "4561877560801"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 6,
+            "residual": [
+              "85945610840770375",
+              "54199667303398991"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 8,
+            "residual": [
+              "1021119802399192825375",
+              "643946247231686934381"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 10,
+            "residual": [
+              "12131924372304809958280375",
+              "7650725363359672470902971"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 6,
+        "residual": [
+          "139646875",
+          "87284039"
+        ],
+        "denominator_factors": {
+          "41": 1,
+          "109": 1,
+          "19531": 1
+        },
+        "forced_base": 19531,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "2727443115625",
+              "1704831854217"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 4,
+            "residual": [
+              "208082068903206198125",
+              "130065018524252358809"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 8,
+        "residual": [
+          "3491171875",
+          "2182127789"
+        ],
+        "denominator_factors": {
+          "19": 1,
+          "31": 1,
+          "41": 1,
+          "109": 1,
+          "829": 1
+        },
+        "forced_base": 829,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "2894181484375",
+              "1811168697111"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 4,
+            "residual": [
+              "1989000177503359375",
+              "1244709388756020781"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 6,
+            "residual": [
+              "1366922470987586200234375",
+              "855415325038078662315251"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 10,
+        "residual": [
+          "87279296875",
+          "54553221539"
+        ],
+        "denominator_factors": {
+          "41": 1,
+          "109": 1,
+          "12207031": 1
+        },
+        "forced_base": 12207031,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "1065421082611328125",
+              "665932921029666717"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 12,
+        "residual": [
+          "2181982421875",
+          "1363830565289"
+        ],
+        "denominator_factors": {
+          "41": 1,
+          "109": 1,
+          "305175781": 1
+        },
+        "forced_base": 305175781,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "665888189723974609375",
+              "416208059277572635467"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 14,
+        "residual": [
+          "54549560546875",
+          "34095764159039"
+        ],
+        "denominator_factors": {
+          "11": 1,
+          "31": 1,
+          "41": 1,
+          "71": 1,
+          "109": 1,
+          "181": 1,
+          "1741": 1
+        },
+        "forced_base": 1741,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "94970784912109375",
+              "59394840749057517"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 4,
+            "residual": [
+              "57572828340436279296875",
+              "36006114665321871171299"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 6,
+            "residual": [
+              "872539530494789689437255859375",
+              "545687250229392447074208891713"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 16,
+        "residual": [
+          "1363739013671875",
+          "852394104002789"
+        ],
+        "denominator_factors": {
+          "41": 1,
+          "109": 1,
+          "409": 1,
+          "466344409": 1
+        },
+        "forced_base": 466344409,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "635972064361053466796875",
+              "397509225518659276387311"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 18,
+        "residual": [
+          "34093475341796875",
+          "21309852600096539"
+        ],
+        "denominator_factors": {
+          "41": 1,
+          "109": 1,
+          "191": 1,
+          "6271": 1,
+          "3981071": 1
+        },
+        "forced_base": 3981071,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "135728545972442626953125",
+              "84836057510376881503717"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 20,
+        "residual": [
+          "852336883544921875",
+          "532746315002440289"
+        ],
+        "denominator_factors": {
+          "31": 1,
+          "41": 1,
+          "109": 1,
+          "379": 1,
+          "19531": 1,
+          "519499": 1
+        },
+        "forced_base": 519499,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "442788158664703369140625",
+              "276761710644793230309711"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 22,
+        "residual": [
+          "21308422088623046875",
+          "13318657875061034039"
+        ],
+        "denominator_factors": {
+          "41": 1,
+          "109": 1,
+          "8971": 1,
+          "332207361361": 1
+        },
+        "forced_base": 332207361361,
+        "status": "CLOSED: forced square block exceeds L"
+      },
+      {
+        "first_exponent": 24,
+        "residual": [
+          "532710552215576171875",
+          "332966446876525877789"
+        ],
+        "denominator_factors": {
+          "11": 1,
+          "41": 1,
+          "71": 1,
+          "101": 1,
+          "109": 1,
+          "251": 1,
+          "401": 1,
+          "9384251": 1
+        },
+        "forced_base": 9384251,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "4999089532339572906494140625",
+              "3124641045033967203102070867"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 26,
+        "residual": [
+          "13317763805389404296875",
+          "8324161171913146971539"
+        ],
+        "denominator_factors": {
+          "19": 1,
+          "31": 1,
+          "41": 1,
+          "109": 2,
+          "271": 1,
+          "829": 1,
+          "4159": 1,
+          "31051": 1
+        },
+        "forced_base": 31051,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "413529883921146392822265625",
+              "258481852978327332566037117"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 4,
+            "residual": [
+              "79742175106481685459613800048828125",
+              "49843810528519591736035937803254989"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 28,
+        "residual": [
+          "332944095134735107421875",
+          "208104029297828674315289"
+        ],
+        "denominator_factors": {
+          "41": 1,
+          "59": 1,
+          "109": 1,
+          "35671": 1,
+          "22125996444329": 1
+        },
+        "forced_base": 22125996444329,
+        "status": "CLOSED: forced square block exceeds L"
+      }
+    ]
+  },
+  {
+    "p": 25229,
+    "q": 1909406399,
+    "A": 75683,
+    "h": 37843,
+    "C": "1156198402051526",
+    "L": "3832481315766728804142",
+    "first_base": 13,
+    "branches": [
+      {
+        "first_exponent": 2,
+        "residual": [
+          "983879",
+          "532713"
+        ],
+        "denominator_factors": {
+          "3": 1,
+          "41": 1,
+          "61": 1,
+          "71": 1
+        },
+        "forced_base": 71,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "69855409",
+              "38362839"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 4,
+            "residual": [
+              "352141116769",
+              "193387611615"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 6,
+            "residual": [
+              "1775143369632529",
+              "974866950691431"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 8,
+            "residual": [
+              "8948497726317578689",
+              "4914304298436043887"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 10,
+            "residual": [
+              "45109377038366914171249",
+              "24773007968416097774583"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 4,
+        "residual": [
+          "166275551",
+          "90069251"
+        ],
+        "denominator_factors": {
+          "41": 1,
+          "71": 1,
+          "30941": 1
+        },
+        "forced_base": 30941,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "5144731823491",
+              "2786922767353"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 4,
+            "residual": [
+              "4925285762175998494171",
+              "2668047917221498953955"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 6,
+        "residual": [
+          "28100568119",
+          "15221744173"
+        ],
+        "denominator_factors": {
+          "41": 1,
+          "71": 1,
+          "5229043": 1
+        },
+        "forced_base": 5229043,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "146939079018680117",
+              "79595170037363523"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 8,
+        "residual": [
+          "4748996012111",
+          "2572474805991"
+        ],
+        "denominator_factors": {
+          "3": 2,
+          "41": 1,
+          "61": 1,
+          "71": 1,
+          "1609669": 1
+        },
+        "forced_base": 1609669,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "588023973986053943",
+              "318525809304702393"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 10,
+        "residual": [
+          "802580326046759",
+          "434748242253233"
+        ],
+        "denominator_factors": {
+          "23": 1,
+          "41": 1,
+          "71": 1,
+          "419": 1,
+          "859": 1,
+          "18041": 1
+        },
+        "forced_base": 18041,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "14479351662209579119",
+              "7843727810830620499"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 4,
+            "residual": [
+              "4712705801399469147638143039",
+              "2552958338264791816145626765"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 12,
+        "residual": [
+          "135636075101902271",
+          "73472452940837131"
+        ],
+        "denominator_factors": {
+          "41": 1,
+          "53": 1,
+          "71": 1,
+          "264031": 1,
+          "1803647": 1
+        },
+        "forced_base": 1803647,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "244639599949320725382337",
+              "132518442801875745148661"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 14,
+        "residual": [
+          "22922496692221483799",
+          "12416844547001515893"
+        ],
+        "denominator_factors": {
+          "3": 1,
+          "41": 1,
+          "61": 1,
+          "71": 1,
+          "4651": 1,
+          "30941": 1,
+          "161971": 1
+        },
+        "forced_base": 161971,
+        "status": "EXPANDED",
+        "children": [
+          {
+            "exponent": 2,
+            "residual": [
+              "3712779711735805952407829",
+              "2011181145043590444032379"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "exponent": 4,
+            "residual": [
+              "97403308599070759352075046289700189",
+              "52762542603888513435954397587474015"
+            ],
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "first_exponent": 16,
+        "residual": [
+          "3873901940985430762031",
+          "2098446728443256226671"
+        ],
+        "denominator_factors": {
+          "41": 1,
+          "71": 1,
+          "103": 1,
+          "443": 1,
+          "15798461357509": 1
+        },
+        "forced_base": 15798461357509,
+        "status": "CLOSED: forced square block exceeds L"
+      },
+      {
+        "first_exponent": 18,
+        "residual": [
+          "654689428026537798783239",
+          "354637497106910302348153"
+        ],
+        "denominator_factors": {
+          "41": 1,
+          "71": 1,
+          "12865927": 1,
+          "9468940004449": 1
+        },
+        "forced_base": 9468940004449,
+        "status": "CLOSED: forced square block exceeds L"
+      }
+    ]
+  }
+]

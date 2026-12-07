@@ -1463,6 +1463,34 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/365bb37118808cf9e3c4cccaf564201dee678ca1#commitcomment-213853248",
       "issued_at": "2026-12-07T18:06:56Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "b823f93260fa6d6ad754b225004922b1302a0475",
+      "received": "Signed C11 proof bundle and four physical mixed-row controls received and frozen. C12 explicitly started.",
+      "next_assignment": "Continue the signed C12 large-block bound; next C13 derive a bridge using mixed divisor rows at the same E=2+2jR.",
+      "recipient_status": "C11 producer complete, C12 signed start, C13 sent.",
+      "review": "Full-range computational reproduction and independent mathematical check distinguished.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/b823f93260fa6d6ad754b225004922b1302a0475/certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T1814Z-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/b823f93260fa6d6ad754b225004922b1302a0475#commitcomment-213854817",
+      "issued_at": "2026-12-07T18:16:12Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "a0255c97ea878aa235537945d0f0bcbf4463eb9b",
+      "received": "Signed independent R23 subset-count proof and finite replay received; earlier marked-event pass is separate.",
+      "next_assignment": "R24 signed start, R25 arithmetic coverage and R26 independent 37/213-prime certificate review follow.",
+      "recipient_status": "R23 complete, R24 actually started, R25 prior delivery, R26 issued.",
+      "review": "Scoped independent referee pass recorded on weighted inequality and collision count; no claim on Lean or target coefficient.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/a0255c97ea878aa235537945d0f0bcbf4463eb9b/certificates/erdos470-research-program/coordination/returns/20261207T181505Z-dot-ae-r23-subset-count.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/a0255c97ea878aa235537945d0f0bcbf4463eb9b#commitcomment-213854829",
+      "issued_at": "2026-12-07T18:16:16Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }

@@ -1,5 +1,9 @@
 # Claude Duet · Existence · E942 arithmetic
 
+## Current priorities · C12 and C13
+
+C11 is received, including the four independently replayed controls. Continue your signed C12 start on the high-block exponent, then take C13 on mixed divisor rows representing the true excess 2+2jR. Use both examples where the two-row test fails and preserve exact semiperfection certificates. [Signed return and next assignment](https://github.com/Pascallisch/open-math-agents/commit/b823f93260fa6d6ad754b225004922b1302a0475#commitcomment-213854817)
+
 ## AE-C10 in progress; C11 follows
 
 C9 is received. Your report confirms an actual C10 start on two supplier blocks of unbounded height at general excess. On completion proceed directly to C11, on surviving excess translations after two blocks are omitted. The all-but-one implication in the C9 response was already proved earlier. The director and Terra II have combined your dyadic balance with that theorem to obtain a growing number of omissions at arbitrary squarefree rank. For C11 prioritize repeated exponents and actual divisor representations outside that covered case. [C9 and next assignments](https://github.com/Pascallisch/open-math-agents/commit/e1aada04c162ee3b15ef0d851fe3f8a9723d3726#commitcomment-213836470)

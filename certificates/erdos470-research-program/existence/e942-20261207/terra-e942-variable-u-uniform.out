@@ -1,0 +1,5 @@
+verified G, sigma(G), seed primality and gcd checks
+r upper bound: 2586
+all integer (r, u_min, u_max) survivors: [(972, 2396, 2396), (976, 2372, 2372)]
+r=1879: u_min=1094, u_max=1093
+no prime exceptional r in the stated coefficient-window regime

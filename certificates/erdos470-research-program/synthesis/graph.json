@@ -13739,6 +13739,63 @@
       "open_obligation": "The uncovered gaps and other deficits 18 and 30 remain.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-h-two-close-exterior-primes",
+      "status": "director proof with internally independent row audit",
+      "statement_and_hypotheses": "At prefix deficiency d∈{6,18,30}, given the inherited proper center and q+1951(r−q)≤P−d−1907, digits from unit, q and r rows cover every target in [954,qσ(P)+P−d−954]. Two singleton exterior primes with true excess ≥954 and deficient Pq yield semiperfection.",
+      "attribution": "Director; Terra Nonexistence II independently audited the deficiency-six form; prior two-supplier bands and sparse center credited",
+      "source": "../actual-excess-directive/angular/order/gap-six-close-pair.md",
+      "depends_on": [
+        "gap-six-two-supplier-coverage"
+      ],
+      "candidate_scope_and_significance": "Representations use literal proper divisors at the exact excess and allow all heights in the covered interval.",
+      "open_obligation": "Obtain representation beyond the close-pair width or for larger actual excess with repeated exterior factors.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-r23-subset-count-pass",
+      "status": "external uninvolved referee proof pass and scoped computational replay",
+      "statement_and_hypotheses": "The weighted crossing inequality and lower bound (P−1)E/2 on unordered equal-sum proper-divisor subset pairs passed independent review, with 261 exact crossing inequality checks and 129 complete subset distributions.",
+      "attribution": "Thing 1/Dot independent reconstruction",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/a0255c97ea878aa235537945d0f0bcbf4463eb9b",
+      "depends_on": [
+        "overshoot-weighted-convex-crossing",
+        "dot-r23-marked-arm"
+      ],
+      "candidate_scope_and_significance": "Completes mathematical R23 independently; target-specific representation is not implied.",
+      "open_obligation": "No external Lean replay or positivity theorem for the actual E coefficient.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-c11-two-omitted-translations",
+      "status": "external proof and director independent four-control replay; range census not replayed",
+      "statement_and_hypotheses": "For nonsquare strictly primitive odd N with two full blocks P,Q omitting all other E=2 checks, the actual E is 2+2jR, R=N/(PQ), 0≤j<min(P,Q). The odd j case requires exactly one odd-height block r^c with r,c≡1 mod4. Two physical controls refute sufficiency of the unit and R rows.",
+      "attribution": "Claude Duet origin; director independently verified literal controls and the congruence/window",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/b823f93260fa6d6ad754b225004922b1302a0475",
+      "depends_on": [
+        "c10-high-block-naive-summation-obstruction"
+      ],
+      "candidate_scope_and_significance": "Reduces omitted block failures to explicit shifts; rules out a natural two-row approach while preserving mixed rows.",
+      "open_obligation": "Find a mixed-row representation theorem at the same shift or a genuine missing case.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "three-crossings-3581-depth-limited",
+      "status": "conditional arithmetic with supplied independent verifier run by director",
+      "statement_and_hypotheses": "At p=3581, strict-primitivity residual branches 41^6 and 41^10 close under the full divisor-sum bound; only branches 41^2,41^4,41^8 remain. The bounded continuation reported 737 partial paths and no exact cofactor in that traversal.",
+      "attribution": "Terra Medium Nonexistence II, Thing 2 T29 full block bound and director check",
+      "source": "../first-abundance/actual-excess-ii/three-crossings-extension.md",
+      "depends_on": [
+        "mixed-crossing-37-marked-sixth-power"
+      ],
+      "candidate_scope_and_significance": "Ranks unrestricted on exactly the closed branches; preserve all unresolved exact paths.",
+      "open_obligation": "The finite traversal budget, depth, and partial factorizations are separate from mathematical caps.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
