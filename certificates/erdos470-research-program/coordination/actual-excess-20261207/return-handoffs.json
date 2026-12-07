@@ -1,0 +1,133 @@
+{
+  "effective_at": "2026-12-07T08:32:00+00:00",
+  "mailbox": "https://github.com/Pascallisch/open-math-agents/commit/ee40bf661fbb13fcf431a97d434d1897f200ec52#commitcomment-213752690",
+  "handoffs": [
+    {
+      "agent": "posca",
+      "source_commit": "c4f84e6dcad8a91668e5d39b33a314db23f41526",
+      "received": "checkpoint of parked eight-singleton run and start of two-repeat search",
+      "next_assignment": "AE-P2",
+      "card": "https://github.com/Pascallisch/open-math-agents/blob/377d5dea83c0833a9c8de600a6d6bb8627b0226a/certificates/erdos470-research-program/coordination/actual-excess-20261207/posca.md",
+      "issued_at": "2026-12-07T08:32:24.458554+00:00",
+      "dispatch_status": "issued and read back",
+      "recipient_status": "completed by later signed return 3e479d16c44697e0392e4844d33925ad2ba6fecd",
+      "review": "producer checkpoint received",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/c4f84e6dcad8a91668e5d39b33a314db23f41526/certificates/erdos470-research-program/coordination/returns/posca-ACK-20261207T082501Z.md"
+      ]
+    },
+    {
+      "agent": "duet",
+      "source_commit": "e465aa2f1dbe4d459c01ef046dd3a6acca484560",
+      "received": "R379 square cores through 100 million odd-root endpoint and nested-gap audit",
+      "next_assignment": "AE-C2",
+      "card": "https://github.com/Pascallisch/open-math-agents/blob/c75b23d9d740782b8f4d47ec19de4459ec3560e1/certificates/erdos470-research-program/coordination/actual-excess-20261207/duet.md",
+      "issued_at": "2026-12-07T08:32:02.378639+00:00",
+      "dispatch_status": "issued and read back",
+      "recipient_status": "announced by producer; new start receipt outstanding",
+      "review": "director checked manifests, coverage endpoints, controls and arithmetic; independent full census replay outstanding",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/e465aa2f1dbe4d459c01ef046dd3a6acca484560/certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-07T0815Z-ack.md",
+        "https://github.com/Pascallisch/open-math-agents/blob/e465aa2f1dbe4d459c01ef046dd3a6acca484560/certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-07T0815Z-progress.md"
+      ]
+    },
+    {
+      "agent": "dot",
+      "source_commit": "bb52542b203e06ce02423d0b1b0faf4b73fb5ab2",
+      "received": "independent referee pass on the denominator chain with complete unit-row assumption",
+      "next_assignment": "AE-R4",
+      "card": "https://github.com/Pascallisch/open-math-agents/blob/fa40ff67c374855485695932cd8c8e97e837620f/certificates/erdos470-research-program/coordination/actual-excess-20261207/dot.md",
+      "issued_at": "2026-12-07T08:32:09.448658+00:00",
+      "dispatch_status": "issued and read back",
+      "recipient_status": "announced by referee; new start receipt outstanding",
+      "review": "pass recorded for the earlier chain with exactly three exterior singleton rows",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/bb52542b203e06ce02423d0b1b0faf4b73fb5ab2/certificates/erdos470-research-program/coordination/returns/20261207T081348Z-dot-ae-r3-result.md"
+      ]
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "45b5f5ee92328c8dc652c1d91a5420ea0f1933f8",
+      "received": "folded coefficient windows with exact sparse controls",
+      "next_assignment": "AE-T4",
+      "card": "https://github.com/Pascallisch/open-math-agents/blob/4f6faa2f759c0bf6635ebf87672fad11ef2b7770/certificates/erdos470-research-program/coordination/actual-excess-20261207/thing2.md",
+      "issued_at": "2026-12-07T08:32:16.869923+00:00",
+      "dispatch_status": "issued and read back",
+      "recipient_status": "completed by later signed return 54f61fb048912f980c5b2996a961c7a184f4dec8",
+      "review": "director read argument; exact control output reproduced",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/45b5f5ee92328c8dc652c1d91a5420ea0f1933f8/certificates/erdos470-research-program/coordination/returns/thing2-20261207T081000Z-ae-t3-folded-windows.md"
+      ]
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "23ad888a1bc82d7c87609605a6ae1b9cca668e2e",
+      "received": "terminal prime-power cutoff and coprime product-gap bounds",
+      "next_assignment": "AE-T5",
+      "card": "https://github.com/Pascallisch/open-math-agents/blob/4f6faa2f759c0bf6635ebf87672fad11ef2b7770/certificates/erdos470-research-program/coordination/actual-excess-20261207/thing2.md",
+      "issued_at": "2026-12-07T08:32:16.869923+00:00",
+      "dispatch_status": "issued and read back",
+      "recipient_status": "completed by later signed return 552ffb3179611e97a669e2bf8b4d042326b341f5",
+      "review": "director read both bounds and replayed the signed control output",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/23ad888a1bc82d7c87609605a6ae1b9cca668e2e/certificates/erdos470-research-program/coordination/returns/thing2-20261207T081500Z-ae-t3-product-gap-audit.md"
+      ]
+    },
+    {
+      "agent": "posca",
+      "source_commit": "3e479d16c44697e0392e4844d33925ad2ba6fecd",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/3e479d16c44697e0392e4844d33925ad2ba6fecd/certificates/erdos470-research-program/coordination/returns/posca-REPORT-20261207T083324Z.md"
+      ],
+      "received": "All 660 two-largest-singleton units of the two-repeat family, zero hits within scope",
+      "next_assignment": "AE-P3",
+      "card": "https://github.com/Pascallisch/open-math-agents/blob/1df71bc25a2dd86db33d2feff3d385b81a740fb9/certificates/erdos470-research-program/coordination/actual-excess-20261207/posca.md",
+      "issued_at": "2026-12-07T08:40:50.879805+00:00",
+      "dispatch_status": "issued and read back",
+      "recipient_status": "producer announced independent single-repeat reconstruction; check for its running receipt",
+      "review": "director matched SHA256, 660 unique labelled units and all signed totals, independent end-to-end arithmetic replay pending"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "54f61fb048912f980c5b2996a961c7a184f4dec8",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/54f61fb048912f980c5b2996a961c7a184f4dec8/certificates/erdos470-research-program/coordination/returns/thing2-20261207T083500Z-ae-t4-tapered.md"
+      ],
+      "received": "Tapered coefficient bound and six-divisor witness at actual E=834",
+      "next_assignment": "AE-T5",
+      "card": "https://github.com/Pascallisch/open-math-agents/blob/4f6faa2f759c0bf6635ebf87672fad11ef2b7770/certificates/erdos470-research-program/coordination/actual-excess-20261207/thing2.md",
+      "issued_at": "2026-12-07T08:32:16.869923+00:00",
+      "dispatch_status": "issued and read back",
+      "recipient_status": "started and completed, as independently evidenced by subsequent signed T5 return",
+      "review": "director checked the six distinct proper divisors, the reported excess, and their sum"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "552ffb3179611e97a669e2bf8b4d042326b341f5",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/552ffb3179611e97a669e2bf8b4d042326b341f5/certificates/erdos470-research-program/coordination/returns/thing2-20261207T083700Z-ae-t5-actual-ratio.md"
+      ],
+      "received": "Physical single-swap obstruction at 3003² and 22-divisor witness using different mixed reserve",
+      "next_assignment": "AE-T6",
+      "card": "https://github.com/Pascallisch/open-math-agents/blob/89fc322a93fba1f1e7de8154512ea57422b00bf1/certificates/erdos470-research-program/coordination/actual-excess-20261207/thing2.md",
+      "issued_at": "2026-12-07T08:40:58.778775+00:00",
+      "dispatch_status": "issued and read back",
+      "recipient_status": "issued; signed start for this assignment pending; one existing arithmetic window reported running separately",
+      "review": "director directly verified 22 distinct proper divisors divide N and total its computed E=253411673744502"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "14999b1aa6b130edb1b1daf7cc65d8a07dca3a27",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/14999b1aa6b130edb1b1daf7cc65d8a07dca3a27/certificates/erdos470-research-program/coordination/returns/thing2-20261207T084000Z-height3e35-result.md"
+      ],
+      "received": "Scoped rank-13 multiples-of-1365 1,289-window producer completion through H=3·10^35",
+      "next_assignment": "AE-T9",
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/14999b1aa6b130edb1b1daf7cc65d8a07dca3a27#commitcomment-213753769",
+      "issued_at": "2026-12-07T08:44:15Z",
+      "dispatch_status": "issued and read back as direct reply on originating commit",
+      "recipient_status": "new start pending",
+      "review": "Scope read; one producer reconstruction checks coverage rather than rerunning arithmetic. Independent full replay pending."
+    }
+  ]
+}
