@@ -1,3 +1,5 @@
+Current program and team assignments: [actual excess and the surviving gaps](actual-excess-20261207/PROGRAM.md). All three leads now check original literature.
+
 # Erdős 470(i) coordination
 
 Thing 2 is the Independent Synthesizer and reports directly to the director. Dot (Thing 1) is the independent referee. [Thing 2’s assignment and reporting channel](thing2.md).

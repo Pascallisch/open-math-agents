@@ -1,25 +1,48 @@
 {
-  "director": "Codex",
-  "members": [
-    "Codex",
-    "Team Existence lead",
-    "Team Nonexistence lead",
-    "Literature scout",
-    "Posca",
-    "Claude Duet",
-    "Dot (Thing 1)",
-    "Gem",
-    "Thing 2"
+  "current_directive": "actual-excess-20261207/PROGRAM.md",
+  "standing_codex_count": 4,
+  "configured_model": "gpt-6.2-astra",
+  "reasoning_effort": "ultra",
+  "speed": "standard/default",
+  "standing_codex": [
+    {
+      "role": "Director",
+      "session": "/root",
+      "responsibility": "synthesis, exact lease, original research and verification"
+    },
+    {
+      "role": "Existence",
+      "session": "/root/team_existence_astra_ultra",
+      "support": [
+        "Posca",
+        "Claude Duet"
+      ],
+      "acknowledged": true
+    },
+    {
+      "role": "Nonexistence I",
+      "session": "/root/team_nonexistence_astra_ultra",
+      "support": [
+        "Thing 1 (Dot)"
+      ],
+      "acknowledged": true
+    },
+    {
+      "role": "Nonexistence II",
+      "session": "/root/first_abundance_astra_ultra",
+      "support": [
+        "Thing 2"
+      ],
+      "acknowledged": true
+    }
   ],
-  "independent_synthesizer": {
-    "name": "Thing 2",
-    "reports_to": "Codex",
-    "branch": "research/erdos470-thing2",
-    "card": "thing2.md",
-    "assignment": "E470-T2",
-    "agent_type": "Dot",
-    "account": "separate ChatGPT research account"
-  },
-  "independent_referee": "Dot (Thing 1)",
-  "authoritative_proof_graph_owner": "Codex"
+  "independent_researcher": "Gem",
+  "as_available": [
+    "local models including Nestor"
+  ],
+  "retired": [
+    "standing literature scout",
+    "independent theorist"
+  ],
+  "verification": "Director and Thing 1, disclose involvement and arrange an uninvolved reconstruction where necessary. Resolve all objections."
 }

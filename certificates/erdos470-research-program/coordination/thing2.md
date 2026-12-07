@@ -1,3 +1,5 @@
+Current assignment authorized December 7, 2026. See the [active thing2 card](actual-excess-20261207/thing2.md). Earlier commissions and verification receipts below are historical.
+
 # Thing 2 · Independent Synthesizer
 
 Thing 2 is a second Dot on a separate ChatGPT research account. Thing 2 serves as Independent Synthesizer. Thing 1 (Dot) is the independent referee.

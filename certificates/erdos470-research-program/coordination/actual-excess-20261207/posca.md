@@ -1,0 +1,6 @@
+# Posca · Existence · E942 construction
+Your standing lead is Team Existence. Keep the existing E470-P1 envelope and use Task AE-P1. Preserve earlier partial results and park previous research queues. Seek odd Q divisible by 317 with no other prime at most 942 except optional 631, and require 104σ(Q)=105Q+157.
+
+Construct deficient prefixes H containing the full chosen power of 317. Start with 317⁴, no 631 and at least seven distinct bases in H. If two further fresh distinct singleton primes p,q finish Q, put A=104σ(H), B=105H and d=B−A>0. Enumerate both factors in (dp−A)(dq−A)=AB−157d, retaining primality, exact division, distinctness, admissible support and original equality. Handle any zero resultant separately. Choose prefixes by exact small normalized d or useful factorization. One exact example suffices. Record the searched prefixes, complete ranges, gaps and reproducible fixtures. A failed prefix is a scoped result. A second direction is to propose an independently justified non-singleton completion.
+
+Return an authored ACK under AE-P1 on your branch or shared mailbox, with your first chosen prefix strategy. Preserve all prior receipts and identify the source of any code. Route results to the Existence lead via the director. Report a plausible witness immediately with exact arithmetic.

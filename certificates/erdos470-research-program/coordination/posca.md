@@ -1,3 +1,5 @@
+Current assignment authorized December 7, 2026. See the [active posca card](actual-excess-20261207/posca.md). Earlier commissions and verification receipts below are historical.
+
 # Posca's research queue
 
 [Active Phase II assignment queue](PHASE-II-QUEUES.md) takes priority. Earlier assignments below are historical unless carried forward.
