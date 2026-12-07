@@ -1,0 +1,4 @@
+units 367
+{'L1_p6': 3046, 'L2_X': 19100, 'L2_s': 318744, 'L2_EQ': 0, 'SXmax': 2757, 'X': 19100, 'pairs': 1270425, 'OPEN_D0': 0, 'oneD': 269190, 'oneD_w': 3790852, 'gamma0': 0, 'H0': 0, 'GAP': 0, 'corner': 1254331, 'R0': 0, 'nodes': 268}
+terminal stats (L1 + L2) {'p6': 0, 'open5': 0, 'X': 595060, 'Xskip': 216, 'eq': 0, 'a_steps': 5723499, 'GAP': 0, 'pairs': 592179, 'R0': 0, 'amax': 14}
+HIT_HIGH 0 HIT_LOW 0

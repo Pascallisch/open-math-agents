@@ -1,0 +1,12 @@
+L  7 JX 3 bases []  exact product 1.000000000  tail factor 1.069954746  index bound 1.283945695  deficient
+L  7 JX 6 bases []  exact product 1.000000000  tail factor 1.003554983  index bound 1.204265980  deficient
+L 13 JX 3 bases [(3, 0, 1)]  exact product 1.444444444  tail factor 1.016666650  index bound 1.762222193  deficient
+L 13 JX 6 bases [(3, 0, 1)]  exact product 1.444444444  tail factor 1.000349512  index bound 1.733939154  deficient
+L 19 JX 3 bases [(7, 1, 1)]  exact product 1.163265306  tail factor 1.007248236  index bound 1.406036313  deficient
+L 19 JX 6 bases [(7, 1, 1)]  exact product 1.163265306  tail factor 1.000086819  index bound 1.396039560  deficient
+L 37 JX 3 bases []  exact product 1.000000000  tail factor 1.001752076  index bound 1.202102491  deficient
+L 37 JX 6 bases []  exact product 1.000000000  tail factor 1.000007768  index bound 1.200009322  deficient
+L 31 JX 3 bases [(5, 0, 1)]  exact product 1.240000000  tail factor 1.002544500  index bound 1.491786216  deficient
+L 31 JX 6 bases [(5, 0, 1)]  exact product 1.240000000  tail factor 1.000014698  index bound 1.488021870  deficient
+L 43 JX 3 bases []  exact product 1.000000000  tail factor 1.001278315  index bound 1.201533978  deficient
+L 43 JX 6 bases []  exact product 1.000000000  tail factor 1.000004526  index bound 1.200005432  deficient

@@ -1,0 +1,7 @@
+S_X 2757  limit integer False  limit 2757.997470942  node (967, 991, 997)  X 947
+S_X 2732  limit integer False  limit 2732.915836391  node (967, 991, 997)  X 953
+S_X 2662  limit integer False  limit 2662.083753107  node (967, 991, 997)  X 971
+S_X 2639  limit integer False  limit 2639.837725794  node (967, 991, 997)  X 977
+S_X 2631  limit integer False  limit 2631.287349650  node (967, 991, 1033)  X 947
+integer limits anywhere: 0 of 19100
+max S_X: mine 2757, Posca-formula 2758; (Posca - mine) distribution [(0, 9514), (1, 9586)]

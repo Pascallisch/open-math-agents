@@ -1,0 +1,7 @@
+units: Duet 367 Posca 367 same set True
+open three-prefix nodes: Duet 268 Posca main-file 268 Posca open-file 268; identical sets True True
+open nodes per unit agree on 367/367 units
+Duet bounded four-prefixes <= Posca prefixes on 367/367 units; Posca prefixes - Duet bounded = 3051
+Duet: four-prefixes 805843, X 5078883, Xskip 144871; Posca: prefixes 808894, X 5609443, Xskip 145087
+Posca open-file: SXmax 2758, i_s 166157, ii_pairs 1271719, corner 1254240, oneD_tests 127406, OPEN_D0 0, GAP 0, hits 0
+hits: Duet 0, Posca main 0

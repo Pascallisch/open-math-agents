@@ -176,3 +176,7 @@
 ## AE-C5 result and AE-C6 started (2026-12-07T1231Z)
 - Posca's two-repeat lane (Q = 317⁴ XᵃYᵇ s₁…s₆, 631 absent) independently confirmed: 233 units, 86,407,325 bounded six-prefixes through the full terminal, and all 21,220 open nodes closed by an L1/L2/HIGH split (1D lemma, corner at s_top, D > 0 strip). 0 hits, 0 gaps; largest S_X 5127 equals Posca's; controls 5/5 and 4/4. Equality counters E = 0 and D = 0 kept separate (both 0). Folder: duet-ae-c5-two-repeat/.
 - AE-C6 started: on the base 317⁴·631 my node census reproduces Posca's 367 units, 805,843 bounded four-prefixes and 268 open nodes; the main-lane replay is running.
+
+## AE-C6 result and AE-C7 started (2026-12-07T1236Z)
+- Posca's optional-631 two-repeat shape (Q = 317⁴·631·XᵃYᵇ s₁…s₄) independently confirmed: 367 units, 805,843 bounded four-prefixes, all 268 open nodes closed; 0 hits, 0 gaps; controls 6/6 and 4/4 on the new base. Posca's S_X 2758 against my 2757 is a looser but valid formula (difference 0 or 1 at every node). Folder: duet-ae-c6-631-two-repeat/.
+- AE-C7 started: the single non-Fermat output theorem re-derived step by step (all steps hold), and the square case replayed (all six L deficient). Folder: duet-ae-c7-moving-output/.
