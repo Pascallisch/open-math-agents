@@ -14164,6 +14164,62 @@
       "open_obligation": "Does not eliminate rank≥27 or the ε=−1 branch; smallest-prime saturation alone stops at 27.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "all-block-fiber-miss-certificate",
+      "status": "conditionally sufficient criterion, internally reconstructed",
+      "statement_and_hypotheses": "For abundant N with actual E, if a set M of repeated prime blocks all have E missing from proper-divisor p-adic valuation 0/1 fibers and E<Σ_{p∈M}p², then N is weird.",
+      "attribution": "Terra Nonexistence II; director contrapositive and proof check; Terra Nonexistence I independent audit",
+      "source": "../first-abundance/actual-excess-ii/all-block-fiber-miss.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "A checkable rank-unrestricted weirdness certificate without requiring a global subset-sum exclusion.",
+      "open_obligation": "No qualifying N found; prior literature and external referee review pending.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "odd-block-successor-gcd",
+      "status": "necessary identity, internally reconstructed",
+      "statement_and_hypotheses": "For odd abundant N, actual E, and p^a exactly dividing N with a odd, gcd(p+1,E)=2 gcd((p+1)/2,N/p^a); if p+1 divides E, a specified disjoint paired-row hit forces semiperfection.",
+      "attribution": "Terra Nonexistence I; director and Terra Nonexistence II independent audits",
+      "source": "../nonexistence/nonexistence-i-20261207/odd-block-excess-paired-rows-terra.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Links actual excess and literal paired divisors at arbitrary rank.",
+      "open_obligation": "No odd-height block need exist, and p+1 need not divide E; the identity alone does not force a contradiction.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e8-fixed-terminal-13",
+      "status": "conditional witness criterion, internally reconstructed",
+      "statement_and_hypotheses": "If z is odd, gcd(z,273)=1, and 7σ(z²)=13z²+4, then 13z² is odd weird with excess 8. Any such z has at least 10 prime bases.",
+      "attribution": "Terra Existence; Terra Nonexistence II independent audit; existing saturation bounds credited",
+      "source": "../existence/e942-20261207/terra-e8-terminal13.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "A concrete exact σ equation with no rank or height bound.",
+      "open_obligation": "No solution z is known; literature and external referee review pending.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e8-t13-output-character",
+      "status": "conditional necessary theorem, internally reconstructed",
+      "statement_and_hypotheses": "Under 7σ(z²)=13z²+4, every odd prime ℓ dividing σ(z²) satisfies (−13/ℓ)=1, with ℓ=13 impossible. Inert outputs exclude input bases 23,47,53,59 whenever their exponents in z are 1 mod3.",
+      "attribution": "Terra Existence output observation; director direct full-equation proof; Terra Nonexistence II independent audit",
+      "source": "../existence/e942-20261207/terra-e8-t13-output-characters.md",
+      "depends_on": [
+        "e8-fixed-terminal-13"
+      ],
+      "candidate_scope_and_significance": "Unbounded-rank output restriction for the t=13 witness lane.",
+      "open_obligation": "Does not settle the full equation or other terminal primes; external novelty and referee review pending.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
