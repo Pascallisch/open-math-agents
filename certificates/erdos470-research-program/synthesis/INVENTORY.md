@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R362 derives and independently audits a sharp all-height 3-lattice cap for the full large deficient G-core class. It records the finite digit models separately and reduces a four-base weird completion to one raw deficiency and first-prime window without height bounds. [R362 proof](../threehundredsixtysecond/two-hole-exact-cap.md)
+
 R361 extends the earlier carry method to exact complete-lattice coverage and shortest missing targets, with a uniform \(h\)-dependent horizon in small-deficiency escaped cases. It also independently reproduces signed Duet C50 at two heights using exact integer-only pruning. [R361 evidence](../threehundredsixtyfirst/RESUME.md)
 
 R360 independently verifies nested-lattice strip propagation, its index-three two-escape corollary and two strict controls outside the old certificate. Thing 2's exact mixed-terminal affine remainder, original control replay and the independent two-repeat extension are recorded separately. [R360 source review](../threehundredsixtieth/RESUME.md)

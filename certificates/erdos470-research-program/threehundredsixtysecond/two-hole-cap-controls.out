@@ -1,0 +1,5 @@
+abstract digit models, literal heights 1 and 2: 720
+actual core 315 boundary prime checks [(293, True, None), (307, True, None), (311, True, None), (313, False, (1, 627)), (317, False, (1, 97638))]
+actual core 1155 boundary prime checks [(1129, True, None), (1151, True, None), (1153, False, (1, 2307))]
+actual core 35595 boundary prime checks [(35537, True, None), (35543, True, None)]
+saturation polynomial checks 1205
