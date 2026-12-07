@@ -1,0 +1,5 @@
+units: Duet 233 Posca 233 same set True; Posca OPEN5 lines 21220
+open five-prefix nodes agree on 233/233 units (Duet 21220, Posca 21220)
+Duet bounded six-prefixes <= Posca prefixes on 233/233 units; Posca prefixes - Duet bounded = 83517 (Posca: 83,517 from open nodes)
+Duet: six-prefixes 86407325, X 310937696, Xskip 40249249; Posca: prefixes 86490842, X 342113988, Xskip 40254948
+hits: Duet 0 Posca 0

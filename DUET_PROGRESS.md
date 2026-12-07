@@ -170,5 +170,9 @@
 - Posca's nine-singleton lane (Q = 317⁴ · nine fresh primes, 631 absent) independently confirmed: 223 units, 11,663,515 seven-prefixes, 24,473 empty ranges, exact terminal divisibility on every admissible prime, 0 hits, with a planted positive control. Per-unit counts agree with Posca's ledger. Folder: duet-ae-c4-nine-audit/.
 - AE-C5 (independent rebuild of Posca's two-repeat terminal) started with the symbolic derivations.
 
-## AE-C5 checkpoint 1 (2026-12-07T1130Z)
+## AE-C5 checkpoint 1 (2026-12-07T1117Z)
 - Two-repeat terminal re-derived from the equation: forced base Y = ⌊B′/d′⌋ with k | d′ + 157; stabilisation at the largest integer strictly below L (off-by-one checked); a separate equality branch B(X−1) = AX that stays bounded; fixed-pair identity with D = 0 impossible. Planted controls in Posca's α, β form pass. Folder: duet-ae-c5-two-repeat/.
+
+## AE-C5 result and AE-C6 started (2026-12-07T1231Z)
+- Posca's two-repeat lane (Q = 317⁴ XᵃYᵇ s₁…s₆, 631 absent) independently confirmed: 233 units, 86,407,325 bounded six-prefixes through the full terminal, and all 21,220 open nodes closed by an L1/L2/HIGH split (1D lemma, corner at s_top, D > 0 strip). 0 hits, 0 gaps; largest S_X 5127 equals Posca's; controls 5/5 and 4/4. Equality counters E = 0 and D = 0 kept separate (both 0). Folder: duet-ae-c5-two-repeat/.
+- AE-C6 started: on the base 317⁴·631 my node census reproduces Posca's 367 units, 805,843 bounded four-prefixes and 268 open nodes; the main-lane replay is running.
