@@ -11931,6 +11931,20 @@
       "open_obligation": "New support and repeated-exponent constructions remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "balanced-e4-external-integral-table",
+      "status": "published independent integral-point data, identified by Nonexistence I and read directly by the director",
+      "statement_and_hypotheses": "The integral x-coordinates on y²=x³+14x in LMFDB curve 12544.g2 are 0,2,7,18,56. An E4 double crossing gives x=2b²>0, hence x=2 or 18, b=1 or 3. Both fail the actual split.",
+      "attribution": "LMFDB integral-point data; Nonexistence I identified the curve; director checked the table, morphism and final arithmetic.",
+      "source": "../actual-excess-directive/angular/order/unitary-split-norm.md",
+      "depends_on": [
+        "actual-balanced-unitary-finiteness"
+      ],
+      "candidate_scope_and_significance": "Checks the numerical step independently of the team’s two PARI Thue runs.",
+      "open_obligation": "Thing 1’s full independent verification and the all-unbalanced branch are open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

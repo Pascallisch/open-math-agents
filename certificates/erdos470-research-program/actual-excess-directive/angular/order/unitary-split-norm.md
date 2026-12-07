@@ -41,3 +41,7 @@ An independent small-excess control, 8925=3·25·7·17, has E=6, all prime power
 Nonexistence II independently checked the ideal descent, solved the conjugate four forms with opposite unit convention, and recovered the same b=1,3. Both calculations use PARI’s same Thue implementation. [Conjugate forms, source and second solver run](../../../first-abundance/actual-excess-ii/e4-conjugate-thue-ii.md)
 
 Every simultaneous crossing is also balanced in factor size. From (a/A)(c/B)=2+E/N and both indices >√2, one obtains 1≤X<2A²[(1+E/(2N))²−1], or B/A<2E+E²/(2N); the same inequality holds for A/B. Thus for fixed small E one need only test unitary splits whose two integer factors are comparable on this explicit scale. The 8925 example shows why the existence of such a crossing remains an additional mathematical condition.
+
+### Independent published check of the integral points
+
+Nonexistence I identified elliptic curve **12544.g2** (Cremona 12544b1). A solution c²=2b⁴+7 gives an integral point (x,y)=(2b²,2bc) on y²=x³+14x. The director read the curve equation and integral-point table directly. The published affine x-coordinates are 0,2,7,18,56, with y equal respectively to 0, ±6, ±21, ±78, ±420. Only x=2 and 18 are twice a positive square. They give b=1,3 and c=3,13. This separately matches the complete quartic output above. Our check uses the database’s integral-point determination and the elementary substitution. [LMFDB curve and integral points](https://www.lmfdb.org/EllipticCurve/Q/12544/g/2)
