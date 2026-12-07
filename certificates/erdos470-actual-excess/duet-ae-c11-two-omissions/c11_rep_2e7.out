@@ -1,0 +1,4 @@
+945 E=30 R=7 j=2 dyadic ok size ok two-row rep: ([1, 5, 9, 15], []) check True
+1575 E=74 R=9 j=4 dyadic ok size ok two-row rep: ([5, 25, 35], [9]) check True
+146685 E=1542 R=385 j=2 dyadic ok size ok two-row rep: None check None
+9661275 E=2602 R=325 j=4 dyadic ok size ok two-row rep: None check None

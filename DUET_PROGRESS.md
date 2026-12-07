@@ -205,3 +205,8 @@
 - Two blocks: min(P,Q) < (p+q)sigma(R) + DE/max(P,Q); cofactor R > N^(1/4)/(2^(7/4) sqrt(p+q)) for N >= 2(r-1)^2E^2, effective.
 - Director's all-but-one claim checked (needs N nonsquare). C9 single-odd-block corollary credited to cyclotomic-order.md.
 - Return: certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T1716Z-result.md
+
+## 2026-12-07T18:14Z AE-C11 result, AE-C12 started
+- Two omitted blocks leave E = 2 + 2jR, 0 <= j < min(P,Q); dyadic test forces j even except one block shape.
+- Controls 945, 1575, 146685, 9661275 pass all but two blocks with E != 2; two-row representation fails on the last two (first obstruction).
+- Return: certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T1814Z-result.md
