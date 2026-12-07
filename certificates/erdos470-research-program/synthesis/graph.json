@@ -12239,6 +12239,78 @@
       "open_obligation": "Does not control simultaneously very remote primes or small E.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-157-even-r-repair",
+      "status": "independent external referee found an error and repaired it; director and Nonexistence II checked the repair",
+      "statement_and_hypotheses": "At even r-height the paired intervals of the five-base 157 construction contain only multiples of r. A widened raw interval and an unused level-zero divisor digit repair the physical interval and the original scoped conclusion.",
+      "attribution": "Thing 1/Dot independent discovery and fix; Terra Nonexistence II reconstruction and 300 literal controls; director checked transfer",
+      "source": "../first-abundance/actual-excess-ii/third-row-157-repair-audit.md",
+      "depends_on": [
+        "physical-safe-supplier-prime-handoff"
+      ],
+      "candidate_scope_and_significance": "Records an actual referee objection with its counterexample and verified correction.",
+      "open_obligation": "Original first-variance, deficiency and cofactor hypotheses remain necessary for this argument.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-157-extended-physical-inputs",
+      "status": "director proof and complete finite certificate; Nonexistence II reconstructed the all-height steps and all 36 input checks; Dot has reviewed the earlier repair only",
+      "statement_and_hypotheses": "For the stated actual 157 stratum each of 36 possible input primes gives a distinct-divisor representation at the actual excess when 0<L≤(6−1/900)A and each remaining input meets the enlarged 99(q+1)BCσ(P)+1 cutoff in some order.",
+      "attribution": "Director fixed lower endpoint, wide moving cutoff and 36-prime synthesis; Dot level-zero correction; Terra Nonexistence II independent audit",
+      "source": "../actual-excess-directive/angular/order/extended-157-bank.md",
+      "depends_on": [
+        "actual-157-even-r-repair"
+      ],
+      "candidate_scope_and_significance": "Removes the five-prime restriction and covers complementary targets approaching zero, with a larger admissible range for every remaining prime factor.",
+      "open_obligation": "Does not supply a required prime in every actual core or control a remaining outside prime.",
+      "combine_with": [
+        "actual-157-composite-donor"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-both-prefixes-singleton-and-fourth",
+      "status": "director proof and independent Terra Existence cutoff and exhaustive integer-pair replay",
+      "statement_and_hypotheses": "For either specified certified E942 prefix every genuine fresh r^e and singleton s completing the exact equation must have e=4 and r≡s≡1 mod3. Every singleton pair is excluded even at integer bases, and only e=2,3,4 remain for the intermediate defects 1,19.",
+      "attribution": "Director linear remainder, all-height bounds and split sum test; Terra Existence original square elimination and independent integer-pair replay; related prior last-pair work by Posca and Duet",
+      "source": "../actual-excess-directive/angular/order/two-block-all-heights.md",
+      "depends_on": [
+        "e942-two-specific-seeds-terminal-all-heights"
+      ],
+      "candidate_scope_and_significance": "Removes an unbounded height and eliminates the whole two-singleton endpoint for both seeds under actual divisor sums.",
+      "open_obligation": "Quartic-singleton completion and other prefixes remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-forced-order-arbitrary-multiplicity",
+      "status": "director proof and independent Nonexistence I reconstruction; conditional on physical deficiency and eligible orders",
+      "statement_and_hypotheses": "For H=[C(g^n+1)]^(2t) with actual positive odd deficiency D, inert output primes dividing an eligible primitive order impose a computable lower bound on the input valuation. At full order this lower bounds v_r(g^(r−1)−1)+v_r(C) without a v_r(n) cost; multiple distinct orders admit a finite actual output budget.",
+      "attribution": "Director forced-order synthesis and explicit D=3 chains; Terra Nonexistence I character and exact multi-order budget",
+      "source": "../actual-excess-directive/angular/order/forced-order-cascades.md",
+      "depends_on": [
+        "primitive-orders-versus-output-valuation"
+      ],
+      "candidate_scope_and_significance": "The required input prime is forced by the cyclotomic factor; the threshold can grow across parameter choices.",
+      "open_obligation": "No proof that all candidate cofactors contain the required cyclotomic factor or meet the character criteria.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-shell-outside-deficiency",
+      "status": "director derived elimination of largest outside prime and Nonexistence II independently proved and sharpened it",
+      "statement_and_hypotheses": "For the dense proper shell A, g=5Y³ and P^a||N its largest outside prime, a least odd weird N with E≥g and H=N/P^a=AC must satisfy 0<D(H)/C<2Ag/(σ(A)−A+1−2g) when the denominator is positive. Multiple shells give simultaneous deficiency intervals.",
+      "attribution": "Director elimination from actual abundance and the shell fold; Terra Nonexistence II height identity and multi-shell recurrence",
+      "source": "../first-abundance/actual-excess-ii/shell-outside-deficiency-recurrence.md",
+      "depends_on": [
+        "least-weird-excess-scale-tail-mass"
+      ],
+      "candidate_scope_and_significance": "Removes the size of the outside prime from a necessary constraint on the deficiency of the surviving cofactor.",
+      "open_obligation": "The shared-prime bounds do not multiply and no contradiction is established.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

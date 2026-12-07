@@ -1,0 +1,9 @@
+trap k=1 gcd=1 first_sufficient_cutoff=6 bound_holds=True
+trap k=19 gcd=1 first_sufficient_cutoff=6 bound_holds=True
+trap k=-157 gcd=1 first_sufficient_cutoff=6 bound_holds=True
+trap y=345874484812139 g=5783931430973412785856937136514435994
+square_seed k=1 gcd=1 first_sufficient_cutoff=5 bound_holds=True
+square_seed k=19 gcd=1 first_sufficient_cutoff=5 bound_holds=True
+square_seed k=-157 gcd=1 first_sufficient_cutoff=5 bound_holds=True
+square_seed y=2099213161697851959866945626630 g=291334421996022715536255721945040519159236469397365
+e4_control r=345874484812237 prime_certificate=Pocklington_2 factor=21622560941 gcds=1,1 x_positive=True W_mod_x=135454891732360140368348577679678681760917556769408162121596094622584809623634677346

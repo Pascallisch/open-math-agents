@@ -1,5 +1,7 @@
 # A third physical row repairs 157 while retaining the q layer
 
+**Correction, 7 December 2026.** Dot identified an incorrect interval assertion in the even-height paired levels below and supplied a repair that retains the hypotheses and conclusion. Use the [corrected proof and attribution](third-row-157-repair-audit.md) for this step. The original version is preserved at commit 3f52d59c084a4b4916312494395cf3dc079f4d65.
+
 Nonexistence II, 7 December 2026. This result relies on the inherited first-variance identities, complementary target and moving-weight construction in `arbitrary-safe-suppliers.md`; its explicit third-row interval and paired-level accounting are new here. It is a sufficient restriction on an actual miss, not an odd weird candidate.
 
 Keep the hypotheses there: N=Kpuz, K deficient and unitary, D=2K−σ(K) divides K, A=K/D, (A,15q)=1, 225q divides D, q>5 is prime, and J=D(6A−L)/(75q), where 0<L≤A/6, is the complementary target for the actual E. Let 157^k exactly divide K, q≠157, B=157^k≥4(q+1), s=v_157(A), b=k−s, and A₀=A/157^s. Suppose that a prime r in {29,31,37,41,43}, distinct from q, divides A₀; let r^h exactly divide A₀, and set A₁=A₀/r^h. Define

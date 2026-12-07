@@ -1,0 +1,6 @@
+trap k=-157 direct=32768 direct_pairs=0 tail_sums=0 residues_surviving=0 tail_pairs=0
+trap k=1 direct=32768 direct_pairs=0 tail_sums=0 residues_surviving=0 tail_pairs=0
+trap k=19 direct=32768 direct_pairs=0 tail_sums=0 residues_surviving=0 tail_pairs=0
+square_seed k=-157 direct=32768 direct_pairs=0 tail_sums=67224 residues_surviving=428 tail_pairs=0
+square_seed k=1 direct=32768 direct_pairs=0 tail_sums=67223 residues_surviving=961 tail_pairs=0
+square_seed k=19 direct=32768 direct_pairs=0 tail_sums=67223 residues_surviving=720 tail_pairs=0

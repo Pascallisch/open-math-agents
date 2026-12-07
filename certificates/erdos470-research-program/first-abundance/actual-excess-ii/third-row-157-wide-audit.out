@@ -1,0 +1,8 @@
+r 29 max H gap 2 and wide-bank sample reconstructions passed
+r 31 max H gap 2 and wide-bank sample reconstructions passed
+r 37 max H gap 2 and wide-bank sample reconstructions passed
+r 41 max H gap 2 and wide-bank sample reconstructions passed
+r 43 max H gap 2 and wide-bank sample reconstructions passed
+largest lower endpoint cost bound: 956250/53210911 < 3/100
+wide bank, both parities, literal allocations passed
+36-base square-core extension checked; worst r,g,M,ratio: (109, 7633, 329, Fraction(780305625, 236040943814))
