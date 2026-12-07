@@ -1,0 +1,11 @@
+# a=104, all positive solutions (every prime automatically > 104)
+a=104 FLOOR=104 r=2: 19 prefix states (prefix exponent-fixing nodes 0, prime-choice nodes 1)
+nodes 127 leaves (empty L, closed exactly) 89
+branch signs: Lam>T 0  Lam<T 19  x_r fixed 19
+largest prefix exponent on any branch: 3
+solutions: []
+a=104 FLOOR=104 r=3: 3976 prefix states (prefix exponent-fixing nodes 0, prime-choice nodes 39)
+nodes 327365 leaves (empty L, closed exactly) 266430
+branch signs: Lam>T 6686  Lam<T 16285  x_r fixed 37964
+largest prefix exponent on any branch: 15
+solutions: []

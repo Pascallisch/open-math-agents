@@ -1,0 +1,38 @@
+# controls; rank-4 runs need the prefix exponent-fixing path (e.g. 7/6*11/10 > 5/4)
+a=40 FLOOR=41 r=3: 621 prefix states (prefix exponent-fixing nodes 0, prime-choice nodes 18)
+nodes 54432 leaves (empty L, closed exactly) 44525
+branch signs: Lam>T 966  Lam<T 2687  x_r fixed 6254
+largest prefix exponent on any branch: 15
+solutions: [(175300121, 27821, 6301, 6301), (360564761, 26359, 13679, 13679)]
+a=100 FLOOR=101 r=2: 20 prefix states (prefix exponent-fixing nodes 0, prime-choice nodes 1)
+nodes 133 leaves (empty L, closed exactly) 93
+branch signs: Lam>T 0  Lam<T 20  x_r fixed 20
+largest prefix exponent on any branch: 3
+solutions: [(165101, 107, 1543, 1543), (357101, 103, 3467, 3467), (40301, 191, 211, 211), (49901, 139, 359, 359), (51101, 137, 373, 373), (99101, 113, 877, 877)]
+a=4 FLOOR=5 r=3: 7 prefix states (prefix exponent-fixing nodes 0, prime-choice nodes 4)
+nodes 772 leaves (empty L, closed exactly) 640
+branch signs: Lam>T 7  Lam<T 38  x_r fixed 87
+largest prefix exponent on any branch: 12
+solutions: []
+a=4 FLOOR=5 r=4: 438 prefix states (prefix exponent-fixing nodes 7, prime-choice nodes 23)
+nodes 1033744 leaves (empty L, closed exactly) 951125
+branch signs: Lam>T 2038  Lam<T 13796  x_r fixed 66785
+largest prefix exponent on any branch: 51
+solutions: [(54375629, 42119, 1291, 1291)]
+a=10 FLOOR=11 r=4: 7749 prefix states (prefix exponent-fixing nodes 59, prime-choice nodes 92)
+nodes 24279901 leaves (empty L, closed exactly) 22261240
+branch signs: Lam>T 66101  Lam<T 341416  x_r fixed 1611144
+largest prefix exponent on any branch: 68
+solutions: []
+a=16 FLOOR=17 r=4: 69220 prefix states (prefix exponent-fixing nodes 146, prime-choice nodes 194)
+nodes 75079554 leaves (empty L, closed exactly) 68800249
+branch signs: Lam>T 235089  Lam<T 1042341  x_r fixed 5001875
+largest prefix exponent on any branch: 58
+solutions: [(128807153, 478837, 269, 269)]
+# cross-check: c14_search.py W=4 EMAX=6 PMAX=30000 (capped, warnings removed)
+a=4 floor=5
+W=4 EMAX=6: nodes by level [1, 24, 481, 14245, 0], exact closings 2, solutions [(7, 11, 1), (42119, 1291, 1)]
+a=10 floor=11
+W=4 EMAX=6: nodes by level [1, 48, 2455, 302867, 0], exact closings 1, solutions [(13, 47, 1)]
+a=16 floor=17
+W=4 EMAX=6: nodes by level [1, 66, 5421, 1138357, 0], exact closings 3, solutions [(19, 107, 1), (478837, 269, 1), (29, 37, 1)]
