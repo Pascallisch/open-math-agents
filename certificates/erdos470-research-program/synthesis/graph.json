@@ -10022,6 +10022,34 @@
       "open_obligation": "Larger support in this family and the original problem remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-parity-shadow-unknown-order-reduction",
+      "status": "independently audited rank-free modular theorem with exact controls",
+      "statement_and_hypotheses": "In E942 let H be a fixed proper divisor with the same exponent parity. If one unknown odd v satisfies e_q≡h_q mod(v−1) and v divides e_q+1 whenever raised, then v divides one of 105H+157,105H+157−104σ(H),157,104σ(H)−157. The last two apply only when v is a fresh base.",
+      "attribution": "Director shifted-height shadow and strict threshold primitivity; Team Nonexistence independent proof and degeneracy checks; earlier exponent stripping antecedent in C231 literature",
+      "source": "../threehundredseventyfifth/shadow-prime-orders.md",
+      "depends_on": [
+        "e942-reverse-valuation-and-norm-tests"
+      ],
+      "candidate_scope_and_significance": "Bounds an initially unknown shared prime order without bounding rank, with mixed old height raises and fresh progression exponents.",
+      "open_obligation": "Unrelated orders and shadows not fixed in advance are not covered.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "common-order-height-uniform-fresh-prefix-bounds",
+      "status": "independently audited compact separation and reciprocal-sieve synthesis",
+      "statement_and_hypotheses": "For an E942 fixed shadow and its common-order condition, every fixed number of first fresh prime bases ranges over a finite set independently of total rank and heights. The finite possible orders give a reciprocal-summable upper set. The compact index family on a fixed partial support has v₃≤0 and positive distance from 105/104.",
+      "attribution": "Director compact abundance-gap and mixed order synthesis; Team Nonexistence independent compactness and character checks; inherited R107 dimension-3/2 cyclotomic sieve",
+      "source": "../threehundredseventyfifth/shadow-prime-orders.md",
+      "depends_on": [
+        "fixed-parity-shadow-unknown-order-reduction"
+      ],
+      "candidate_scope_and_significance": "Iterates a fixed-order sieve at arbitrarily many prefix stages without fixing any intermediate prime-power heights.",
+      "open_obligation": "An infinite limiting support is not a finite rational product; no total-rank bound or arbitrary-order coverage.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

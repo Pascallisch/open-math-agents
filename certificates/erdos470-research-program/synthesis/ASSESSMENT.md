@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R375 fixes the parity shadow, not all exponents. An initially unknown shared prime order then lies among the factors of four explicit integers. The inherited norm sieve and new uniform compact abundance gap bound each fixed sequence of initial fresh bases, even at unbounded final rank. Unrelated orders remain open. [R375 proof and evidence](../threehundredseventyfifth/RESUME.md)
+
 R374 uses the largest unsaturated prime-power error to give a finite exact height algorithm on any fixed prime support for a positive affine divisor-sum equation. This closes both smallest support layers in the E942 witness family, at every exponent. Larger supports are not excluded. [R374 proof and evidence](../threehundredseventyfourth/RESUME.md)
 
 R373 turns the fixed smallest-prime height in the exact E942 witness equation into a valuation of the remaining divisor sum. Character constraints also link the odd-exponent blocks at arbitrary rank. Both tests transfer to the general adjacent D6 second-target lane, which is still open. [R373 proof and evidence](../threehundredseventythird/RESUME.md)

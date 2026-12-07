@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R375 contains the audited four-integer reduction, rank-free height-uniform initial-support proof, 13,200 exact modular controls, certified example factors and two rational gap certificates. [R375 proof and evidence](../threehundredseventyfifth/RESUME.md)
+
 R374 contains the independently audited exact saturation-error inversion, complete extremal-support runs and a separate rank-seven endpoint-inversion coverage replay. [R374 proof and evidence](../threehundredseventyfourth/RESUME.md)
 
 R373 contains the exact inversion and unrestricted norm proofs, independently checked analytic signs, and a separately scoped local prime-profile calculation. [R373 proof and evidence](../threehundredseventythird/RESUME.md)
