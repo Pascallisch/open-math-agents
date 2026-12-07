@@ -9535,7 +9535,7 @@
       "id": "normalized-lattice-unscaled-low-gap-congruence",
       "status": "independently audited central congruence and exact analytic refinements",
       "statement_and_hypotheses": "For complete proper h-lattice core A and abundant AV with normalized excess 0<e≤S, a missing unscaled target e=a−r requires 2dV≡2r−d mod S. At d=2 all large-base extensions hit this low window when s≥4. At d=3, 3|a excludes both gaps; the other case has explicit square-class and unit constraints.",
-      "attribution": "Director gap congruence and Jacobi refinements; Team Nonexistence independent congruence, gcd and parity audit",
+      "attribution": "Director general congruence; original d=3 signs and square-normalizer exclusion corrected in R378 after Team Nonexistence found the error",
       "source": "../threehundredfiftysixth/normalized-unscaled-gap.md",
       "depends_on": [
         "normalized-lattice-terminal-certificate",
@@ -10078,6 +10078,78 @@
       ],
       "candidate_scope_and_significance": "Applies actual E942 magnitude at all heights and imposes a height-uniform sparse support condition without a shared-order hypothesis.",
       "open_obligation": "Does not constrain balanced nondominant blocks or give uniform constants in R.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "d3-low-gap-corrected-square-kernel",
+      "status": "corrected theorem; supersedes R356 signed specializations",
+      "statement_and_hypotheses": "In the normalized d=3 low gap, 6V≡1 mod S at e=a−2 and 6V≡−1 at e=a−1. The odd gap is excluded for a≡5,7 mod12. At square h its quadratic-residue screen is automatic at every prime power; the earlier blanket square-h exclusion is withdrawn.",
+      "attribution": "Team Nonexistence discovered the sign transposition. Director independently derived the signed congruences, square kernel and replacement Jacobi restriction.",
+      "source": "../threehundredseventyeighth/corrected-signs.md",
+      "depends_on": [
+        "normalized-lattice-unscaled-low-gap-congruence"
+      ],
+      "candidate_scope_and_significance": "Restores the true remaining low targets and prevents circular use of the withdrawn exclusion.",
+      "open_obligation": "Classify actual outside products and obtain physical divisor representations for remaining gaps.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "escaped-two-prime-high-excess-three-rows",
+      "status": "director-audited proof and reproduced integer controls",
+      "statement_and_hypotheses": "For a deficient core A with complete proper normalized h-lattice, s≥4, d=2 or 3, and fresh s+1<p<q, any abundant N=Ap^u q^v with u,v≥1, deficient N/q and normalized excess e≥q is semiperfect. At d=2 a low residual requires e=a−1+tp with t≥2 even. At d=3 only a−2 and a−1 survive the unscaled rows.",
+      "attribution": "Team Nonexistence three-row proof; director checked the bounds, induction and replay.",
+      "source": "../nonexistence/ultra-20261206/escaped-lattice.md",
+      "depends_on": [
+        "normalized-lattice-terminal-certificate",
+        "d3-low-gap-corrected-square-kernel"
+      ],
+      "candidate_scope_and_significance": "Attains the actual excess above q at any heights without an auxiliary strip.",
+      "open_obligation": "Low actual targets, and extension to additional unrestricted exterior factors.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rough-d18-exact-precursor-generator",
+      "status": "exact inversion and independently reproduced complete bounded-core exclusion",
+      "statement_and_hypotheses": "All eligible R371 D18 cores A=105·13^e V through 10^18 are excluded at all ranks. The core satisfies (104·13^e−8)σ(V)=105·13^e V−9; independent exact generation and factorization found 142120 coprime inputs and zero equalities. Every rough central completion therefore exceeds 10^198.",
+      "attribution": "Team Existence inversion and two replays; director independent target-sum inverse and complete factor checks.",
+      "source": "../existence/ultra-20261206/d18-precursor-inverse.md",
+      "depends_on": [
+        "rough-central-D18-core-and-tail-rank-signs"
+      ],
+      "candidate_scope_and_significance": "Reduces this central construction to explicit arithmetic output equality, before a G-core or exterior is required.",
+      "open_obligation": "Global precursor existence and an actual weird completion remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "shifted-divisor-sum-terminal-exponent-count",
+      "status": "independently audited conditional counting theorem",
+      "statement_and_hypotheses": "For R372 E942 inputs or R371 D18 precursor inputs through X, exempt a fixed finite set of prime bases. If the remaining exponents f obey Σmax(θ−f,0)≤θ for fixed θ>1, exact terminal enumeration has ≤X^(1/θ+o(1)) candidates. Arbitrary heights, moving kernels and arbitrarily repeated successor orders allowed within that condition.",
+      "attribution": "Literature scout distinct-order support and E942 recovery. Director exponent extension, signed transfer and elementary lift count. Independently checked by both.",
+      "source": "../threehundredseventyeighth/affine-count.md",
+      "depends_on": [
+        "rough-central-D18-core-and-tail-rank-signs",
+        "e942-reverse-valuation-and-norm-tests"
+      ],
+      "candidate_scope_and_significance": "Controls balanced inputs and covers capped low exponents across two different candidate constructions.",
+      "open_obligation": "Counting gives neither an infinite cutoff nor a general attainment theorem.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "escaped-two-primes-proper-center-and-exterior-fold",
+      "status": "director-audited analytic supplement and exact replay",
+      "statement_and_hypotheses": "With the preceding complete-lattice pair hypotheses and Spq>2a(p−1)(q−1), all B=Ap^u q^v have a full normalized proper middle [q,s_B−q], including deficient B. For deficient coprime C with q P⁺(C)≤s_B−2q+1 and abundant BC with normalized excess at least q, BC is semiperfect.",
+      "attribution": "Team Nonexistence proper-row gap recursion; earlier arbitrary-cofactor fold; director checked row endpoints, step bounds and completeness.",
+      "source": "../nonexistence/ultra-20261206/proper-center-extension.md",
+      "depends_on": [
+        "escaped-two-prime-high-excess-three-rows"
+      ],
+      "candidate_scope_and_significance": "Removes predecessor deficiency in the two-prime case, then permits arbitrary rank and heights past the prefix under the exterior cutoff.",
+      "open_obligation": "Further exterior size and actual small-excess targets.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
     }

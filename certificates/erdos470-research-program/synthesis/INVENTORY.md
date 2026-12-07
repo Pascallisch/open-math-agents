@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R378 preserves the corrected R356 source, the director-checked two-escape row construction, the three independent D18 arithmetic routes, the scout and director terminal count, and the exact return and matching 360-pair referee replay. [R378 proofs and evidence](../threehundredseventyeighth/RESUME.md)
+
 R377 includes independently audited exact coefficient and small-base CRT tables, 120 nonsquare norm checks, and the analytically proved four-fibre sieve. [R377 proof and evidence](../threehundredseventyseventh/RESUME.md)
 
 R376 contains the audited two-block CRT tuning, strict first crossing and semiperfection, plus 255 prime-power controls and literal coprime tuner/padding examples. [R376 proof and evidence](../threehundredseventysixth/RESUME.md)

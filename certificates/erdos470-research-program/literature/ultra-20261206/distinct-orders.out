@@ -1,0 +1,6 @@
+synthetic (1876, 3475, 1) limit 300000 matches [2025] radicals/lifts/divisors (4, 22, 939)
+synthetic (1876, 3475, 3) limit 300000 matches [] radicals/lifts/divisors (4, 22, 324)
+synthetic (49114, 91933, 1) limit 300000 matches [151875] radicals/lifts/divisors (4, 22, 1038)
+matched height vectors 717 equal-height matching (14, 14)
+two distinct orders without representatives 99225 retained radical sixth power 11390625
+balanced 315Q arithmetic control Q digits 223 residual digits 221 prefix deficit digits 215 terminal (1223, 2) actual residual modulo 1000000007 833748005

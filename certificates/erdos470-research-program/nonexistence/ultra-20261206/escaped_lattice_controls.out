@@ -1,0 +1,6 @@
+d, three-row intervals, first q crossings, low two-row omissions: 2 8135 23054 13
+d, three-row intervals, first q crossings, low two-row omissions: 3 322 932 1
+literal propagated center at u=2: 7 2 11 13 13 10319
+literal propagated center at u=2: 17 3 19 23 23 134861
+actual strict primitive low control: 124405155 E = 954 = 35+63+107+749
+formal d=3 control: 35 43 47 34 6V modulo S = 66
