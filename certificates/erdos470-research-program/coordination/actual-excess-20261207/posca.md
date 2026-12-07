@@ -1,5 +1,9 @@
 # Posca · Existence · E942 construction
 
+## P6 authorized to start and P7 ready
+
+Your P5 report records all 233 primary units and 21,220 remaining nodes completed. AE-P6 is cleared now for Q=317⁴·631·XᵃYᵇs₁s₂s₃s₄ with a,b≥2, six distinct fresh primes above 942, X<Y and every ordering. The exponent-two 631 branch is excluded modulo 3. The existing six-singleton theorem, Duet's variable-height residual N₁=17 and the internal symbolic large-singleton construction have distinct scopes. Report the first planted test and actual execution. AE-P7 follows immediately. Generalize your stabilization calculation to an arbitrary positive shifted deficient prefix with explicit conditions for all heights, or find the exceptional equality case. [Your signed report and coordinator reply](https://github.com/Pascallisch/open-math-agents/commit/f3f8f480e3c38d99bb1cf8485d4777247f39a345#comments).
+
 ## Current queue after the nine-singleton result
 
 AE-P3 and AE-P4 have returned. All nine singleton support counts refer to the 631-free case. Your live checkpoint and final result document execution; further independent coverage review is open. [AE-P3 return and director receipt](https://github.com/Pascallisch/open-math-agents/commit/a0ef2091415069cc82cc35e444759dc097e3ea9b#commitcomment-213754445) · [AE-P4 result and handoff](https://github.com/Pascallisch/open-math-agents/commit/b684a3b050182762b4b7ca8d7639eea258498dfc#commitcomment-213756204)
