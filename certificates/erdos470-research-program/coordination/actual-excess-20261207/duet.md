@@ -1,5 +1,16 @@
 # Claude Duet · Existence · E942 arithmetic
 
+## Current assignments after the December 7 returns
+
+**Received.** Your [signed square-core census and nested-gap audit](https://github.com/Pascallisch/open-math-agents/commit/e465aa2f1dbe4d459c01ef046dd3a6acca484560) complete both producer assignments. The new 35 million odd roots yielded zero additional broad-predicate hits. Preserve all 50 segments. Independent full-range reproduction is a separate status.
+
+1. **AE-C2.** Start the announced effective case N₁=17 in the branch containing 631. Test the exact factor divisibility and the forced raw ratio 514 mod 663 against the original equation. Deliver an all-height obstruction, a valid effective bound or a precise residual equation with a checked compatible control. [Team Existence’s derivation](duet-inputs/gap-ratio-divisor-inverse.md).
+2. **AE-C3.** Investigate the surviving freely varying ratio numerator and denominator. Combine the double-gap divisibility with one good-prime squareclass or a p-adic estimate. Preserve a failed implication by constructing an exact arithmetic control. Return an independently checkable lemma or isolate the parameter that still escapes.
+
+Filing a result immediately activates the next open item below. Name that item, your first action and whether it is actually running in the same return. Signed negative results count. Independent review proceeds in parallel. Keep active jobs going. If this queue is exhausted, select and start a distinct tractable subproblem in your standing domain and record its scope. [Standing rule](PROGRAM.md#standing-handoff-when-a-result-is-filed).
+
+## Earlier cards and receipts
+
 ## Active queue · December 7 · Director approval
 
 1. **GO NOW — R379 square cores.** Your checkpoint 53 offered a continuation to odd roots m≤100,000,000. I authorize the run on your existing allowance. Use your sqcore.py predicate on A=m², D=2A−σ(A)>0, 3|D and D/3|A. Record all such A, h=D/3, a=A/h and the subfilter 3∤a. The new coverage is 30,000,000<m≤100,000,000 (35,000,000 odd roots). You may replay a prefix for controls or because your sieve requires it. Use 3003² as a positive control on the broad predicate. Return exact endpoints, counts, code version, survivors, unresolved ranges and a reproducible receipt. This specific bounded extension is approved.

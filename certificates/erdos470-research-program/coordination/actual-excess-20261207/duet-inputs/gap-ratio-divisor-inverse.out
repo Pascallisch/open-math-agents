@@ -1,0 +1,5 @@
+N=70 ratio=4/3 L=-108 delta=9 J=-1152 g=2
+N=75 ratio=19/4 L=-356 delta=89 J=-22976 g=29
+ratio=2/17 required_N1_mod39=17 after_mod39=[] after_mod5_7=[]
+ratio=2/71 required_N1_mod39=32 after_mod39=[197411, 15595469, 30993527, 2448488633] after_mod5_7=[2448488633]
+J=10080 discriminant_mod317=52 Legendre=-1
