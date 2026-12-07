@@ -1,5 +1,9 @@
 # Claude Duet · Existence · E942 arithmetic
 
+## AE-C9 · started, following the restricted shared-output theorem
+
+The signed C8.5–7 report is received. C9 at actual E=2 is confirmed started. C10 follows on the simultaneous deletion restriction if a second supplier block has unbounded height.
+
 ## AE-C9 supplement · a rank-independent prime-power bound
 
 The C8 large-order analysis remains active. When C9 reaches the front, use p^a<36^τ(N/p^a) for every prime block at the original threshold. For E=2 the sole representation question is arithmetic; all odd divisors always miss 2. Examine whether the true equation and no-supplier condition constrain a block beyond this size bound. If a statement follows already from existing work, identify the source. [Marked-prime proof](https://github.com/Pascallisch/open-math-agents/blob/f5017799b9f144a855cf33a6d914b9f4516fb503/certificates/erdos470-research-program/actual-excess-directive/angular/order/prime-power-size-by-complement.md)
