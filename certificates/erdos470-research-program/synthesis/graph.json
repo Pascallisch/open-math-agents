@@ -14136,6 +14136,34 @@
       "open_obligation": "The general all-row source lemma is false without a properness restriction; full interval hypotheses do not follow from primitivity.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e8-square-linear-witness",
+      "status": "conditional witness criterion; two internal audits",
+      "statement_and_hypotheses": "For ε=±1, odd z and fresh prime t=2z−4ε−1>7 with gcd(21,zt)=1, if σ(z²)=2z²−z−2ε then z²t is odd weird with actual excess 8.",
+      "attribution": "Terra Existence; Terra Nonexistence II and director independent algebra and controls",
+      "source": "../existence/e942-20261207/terra-e8-square-linear.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Explicit variable-prefix E=8 route with unrestricted prime heights and rank.",
+      "open_obligation": "Find z meeting the actual σ equation and primality; external review and literature comparison pending.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e8-linear-plus-27-support",
+      "status": "conditional necessary theorem, internally reconstructed",
+      "statement_and_hypotheses": "In the ε=+1 branch of the E8 square-linear witness criterion, freshness forces 5∤z, and all other support restrictions force at least 27 distinct prime bases of z.",
+      "attribution": "Terra Nonexistence II; director exact independent saturation comparison",
+      "source": "../first-abundance/actual-excess-ii/e8-square-linear-independent-audit.md",
+      "depends_on": [
+        "e8-square-linear-witness"
+      ],
+      "candidate_scope_and_significance": "Rules out low-rank candidates in one construction branch.",
+      "open_obligation": "Does not eliminate rank≥27 or the ε=−1 branch; smallest-prime saturation alone stops at 27.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,0 +1,17 @@
+rank 1 z_min 5 saturation gap 47/100
+rank 2 z_min 55 saturation gap 14669/24200
+rank 3 z_min 715 saturation gap 24981193/49077600
+rank 4 z_min 12155 saturation gap 94685246873/226934822400
+rank 5 z_min 230945 saturation gap 485720860456019/1474622475955200
+rank 6 z_min 5311735 saturation gap 395426326155994223/1560150579560601600
+rank 7 z_min 154040315 saturation gap 7019886318782484294379/36738425847493046476800
+rank 8 z_min 4775249765 saturation gap 27703637145456096586488689/211833763436644905985228800
+rank 9 z_min 176684241305 saturation gap 823271490227171517380174882189/10440015197211607546576016179200
+rank 10 z_min 7244053893505 saturation gap 4328272657779400029374113840123361/140397324372101698286354265577881600
+epsilon +1: all 26 rank-specific exact saturation checks pass; last prime 113
+eps,z,t,sigma(H),required,actual E: 1 11 17 133 229 -1720
+eps,z,t,sigma(H),required,actual E: 1 17 29 307 559 -7552
+eps,z,t,sigma(H),required,actual E: 1 23 41 553 1033 -20152
+eps,z,t,sigma(H),required,actual E: -1 5 13 31 47 -216
+eps,z,t,sigma(H),required,actual E: -1 17 37 307 563 -9720
+eps,z,t,sigma(H),required,actual E: -1 29 61 871 1655 -48600
