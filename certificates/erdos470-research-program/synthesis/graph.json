@@ -9545,6 +9545,23 @@
       "open_obligation": "High normalized E and remaining d=3 unit classes persist.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "oversized-prime-lattice-bridge-reflect-toggle",
+      "status": "independently audited arbitrary-height structural theorem with exact controls",
+      "statement_and_hypotheses": "For odd deficient A, h|gcd(A,σ(A)), normalized a,S,s,d, a complete proper h-lattice and an ordinary proper center of radius g and gap Δ survive every fresh p-height if pΔ≤hs−2g+1, ps≥a, p≤S+1 and some proper c|A satisfies h(d−1)+g≤cp≤h(s+1)−g. Every abundant completion by one further fresh prime power is semiperfect. In the two-escaped-prime lane with s≥4 and d≥2, the ps and p≤S+1 checks are automatic.",
+      "attribution": "Director analytic bridge, exact controls and saturation bound; First Abundance independent proof audit, reflection and strict primitive abundant control",
+      "source": "../threehundredfiftyeighth/oversized-lattice-bridge.md",
+      "depends_on": [
+        "normalized-lattice-terminal-certificate"
+      ],
+      "candidate_scope_and_significance": "Repairs the former normalized cutoff with disjoint actual coins and removes all heights and excesses of the captured two-prime lane.",
+      "open_obligation": "Forcing the ordinary fit and a repair coin in d=2,3, or extending the argument to three escaping blocks, remains open.",
+      "combine_with": [
+        "two-escaped-prime-normalized-deficiency-at-most-three",
+        "normalized-lattice-unscaled-low-gap-congruence"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

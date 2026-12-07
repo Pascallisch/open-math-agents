@@ -1,0 +1,8 @@
+A=315 p=107 c=1 height=0: proper sum 309; exact lattice and center
+A=315 p=107 c=1 height=1: proper sum 33687; exact lattice and center
+A=315 p=107 c=1 height=2: proper sum 3605133; exact lattice and center
+N=3673845 is strictly primitive abundant; excess 65430 represented by [3, 5, 7, 9, 15, 21, 45, 63, 105, 107, 315, 535, 749, 963, 2247, 3745, 4815, 6741, 11235, 33705]
+A=675 p=127 c=3 height=0: proper sum 565; exact lattice and center
+A=675 p=127 c=3 height=1: proper sum 72995; exact lattice and center
+A=675 p=127 c=3 height=2: proper sum 9271605; exact lattice and center
+Confirmed non-unit adjustment and a case requiring reflection for the chosen top row.

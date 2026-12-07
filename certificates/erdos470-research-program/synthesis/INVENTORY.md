@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R358 independently audits the off-lattice repair by a single top-row divisor and replays two exact oversized-prime controls, including a strict primitive abundant example. [R358 artifacts](../threehundredfiftyeighth/RESUME.md)
+
 R357 preserves exact q5813 low-floor completion, independent width postcondition audit, original factor archive provenance and the separate height intake. R356 adds low-gap congruence and parity consequences. [R357](../threehundredfiftyseventh/RESUME.md)
 
 R355 covers complete and partial normalized lattice transfer, arbitrary intervening fitted blocks and the escaped-pair deficiency bound, with independent proof review. [R355 artifacts](../threehundredfiftyfifth/RESUME.md)

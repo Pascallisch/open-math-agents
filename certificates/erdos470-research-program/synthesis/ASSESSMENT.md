@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R358 combines the ordinary center with a complete normalized lattice. A single proper divisor in the new top row repairs the middle gap, even when the new prime exceeds the normalized row size. This removes all heights and excesses in a two-escape lane when the center and adjustment fit. The strategically useful next question is whether those fits are forced at normalized deficiencies two and three. [R358 proof](../threehundredfiftyeighth/oversized-lattice-bridge.md)
+
 R357 closes q=5813 on the independently established weaker core floor, leaving q=5801 and 5807 in the scoped singleton lane. The separate reported higher general height floor is not assumed. R356 constrains the low normalized excess gaps by an exact exterior-product congruence. [R357 evidence](../threehundredfiftyseventh/RESUME.md)
 
 R355 replaces ordinary centers by lattices inherited from a common divisor of a core and its divisor sum. Complete lattices close every one-prime-power extension, and an exact saturation argument limits two large escaping primes to normalized deficiency at most three. [R355 proof](../threehundredfiftyfifth/normalized-terminal-lattice.md)
