@@ -10725,6 +10725,52 @@
         "sublinear-three-exterior-excess-window"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-fractional-core-lifting",
+      "status": "director theorem, Nonexistence II independent construction and arithmetic audit; external referee review open",
+      "statement_and_hypotheses": "For a complete normalized deficient core K, 45|D, S→∞, three fresh singleton primes of span w=o(S) in both nonzero classes mod 3, any surviving weird sequence has S<E/D≤(8/5+o(1))S, and its two like-residue primes are congruent modulo M=3^v₃(D)5^v₅(D) with the same double or inverse-double relation to the third. Thus 2M≤w. A finite version uses |h−3S|≤S/200, S≥6 and e≤(S−3)p.",
+      "attribution": "Director fractional-row coverage and uniform 3- and 5-adic lifts; Nonexistence II audited both and produced independent 5-adic proof; contributions of Thing 2 and the literature scout in the prior theorem.",
+      "source": "../actual-excess-directive/angular/order/fractional-lift.md",
+      "depends_on": [
+        "sublinear-three-exterior-excess-window"
+      ],
+      "candidate_scope_and_significance": "Binds an unbounded part of the physical core deficiency to an actual exterior-prime difference; reduces the remaining excess by an unbounded factor at first width.",
+      "open_obligation": "Small smooth part of D, sparse cores and homogeneous residues can remain.",
+      "combine_with": [
+        "complementary-two-remainder-finite-test"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-width-midpoint-actual-controls",
+      "status": "Nonexistence I exact midpoint formula independently checked by director; signed modulo-45 classes checked by both",
+      "statement_and_hypotheses": "At λ=3, X=4 and near-midpoint |p+z−2u|=o(S^(1/3)), a putative miss has e≥S+3409. Adding 45|D and the double relation leaves nine (v,a) classes mod 45, hence v≤−55. The a=42 and 482 controls at v=−7 give semiperfection for every compatible complete core, with no 45-divisibility assumption.",
+      "attribution": "Nonexistence I exact quotient and prime controls; director integral phase comparison, squarefree-part lifting and explicit representations.",
+      "source": "../actual-excess-directive/angular/order/fractional-lift.md",
+      "depends_on": [
+        "physical-fractional-core-lifting"
+      ],
+      "candidate_scope_and_significance": "Checks the upper and lower limits on exactly the same input. A formal triple at the earlier apparent lower endpoint can fail due to physical divisors forced by A.",
+      "open_obligation": "Obtain an actual universal conflict rather than compatible bounds on S.",
+      "combine_with": [
+        "actual-excess-shared-gap"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "E942-rank-nine-mixed-recovery-submitted",
+      "status": "producer proof and reproducible computation; independently checked file hashes; independent coverage verification pending",
+      "statement_and_hypotheses": "Producer reports that every no-631 solution of 104σ(Q)=105Q+157 of rank nine, 317|Q with all other bases above 942, needs two repeated exterior primes. With exactly two, one exterior exponent is at least four. The claimed mixed-height exclusion uses 806199 six-singleton prefixes.",
+      "attribution": "Team Existence mixed-height inverse and planted controls; director mod-3 exclusion for eight exterior singletons; R374 antecedent.",
+      "source": "../existence/e942-20261207/moving-mixed-rank-nine.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "If independently confirmed, it removes a whole mixed exponent pattern from a direct witness search.",
+      "open_obligation": "Independent reconstruction is outstanding. Producer reruns do not establish independent coverage.",
+      "combine_with": [
+        "posca-singleton-parity-review"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

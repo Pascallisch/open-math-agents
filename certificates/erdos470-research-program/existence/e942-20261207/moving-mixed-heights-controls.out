@@ -1,0 +1,8 @@
+planted (4, 1013, 2, 1033) recovered [(4, 1013, 2, 1033)] counts {'two-free-height boxes': 1, 'height nodes': 6, 'literal leaves': 2}
+planted (6, 1103, 4, 1117) recovered [(6, 1103, 4, 1117)] counts {'two-free-height boxes': 1, 'height nodes': 6, 'literal leaves': 2}
+planted (10, 1013, 2, 967) recovered [(10, 1013, 2, 967)] counts {'eventual repeated bases': 1, 'height nodes': 6, 'literal leaves': 2}
+planted (6, 1171, 3, 967) recovered [(6, 1171, 3, 967)] counts {'eventual repeated bases': 1, 'height nodes': 8, 'literal leaves': 2}
+planted (4, 1013, 2, 1000003) recovered [(4, 1013, 2, 1000003)] counts {'two-free-height boxes': 2, 'one-height quotient tests': 1, 'height nodes': 3, 'literal leaves': 1}
+planted (6, 1103, 4, 1000000000177) recovered [(6, 1103, 4, 1000000000177)] counts {'two-free-height boxes': 6, 'one-height quotient tests': 6, 'height nodes': 3, 'literal leaves': 1}
+planted (4, 3000017, 2, 967) recovered [(4, 3000017, 2, 967)] counts {'pre-stability powers': 1, 'eventual repeated bases': 1, 'height nodes': 4, 'literal leaves': 1}
+planted (6, 1013, 2, 2000000011) recovered [(6, 1013, 2, 2000000011)] counts {'two-free-height boxes': 2, 'one-height quotient tests': 2, 'height nodes': 3, 'literal leaves': 1}

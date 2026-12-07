@@ -1,0 +1,11 @@
+denominator 45 digits 28 strict gap maximum 14 exceptional first edge 24 three-row minima {(2, 2): (23, 1, 21, 1), (2, 23): (14, 9, 1, 4), (23, 23): (24, 0, 3, 21)}
+midpoint classes 45 9 [1, 5, 16, 20, 31, 35] first negative v -55 excess margin 1370545
+mod 45 pairs [(1, 1), (5, 0), (5, 26), (16, 1), (20, 0), (20, 26), (31, 1), (35, 0), (35, 26)]
+denominator 135 digits 92 strict gap maximum 30 exceptional first edge 69 three-row minima {(2, 2): (68, 1, 66, 1), (2, 68): (35, 33, 1, 1), (68, 68): (69, 0, 3, 66)}
+midpoint classes 135 9 [1, 20, 46, 65, 91, 110] first negative v -115 excess margin 12339385
+denominator 189 digits 104 strict gap maximum 59 exceptional first edge 95 three-row minima {(2, 2): (95, 0, 94, 1), (2, 95): (48, 47, 1, 0), (95, 95): (95, 0, 1, 94)}
+midpoint classes 189 12 [1, 55, 56, 64, 118, 119, 127, 181, 182] first negative v -7 excess margin 3409
+denominator 225 digits 163 strict gap maximum 47 exceptional first edge 113 three-row minima {(2, 2): (113, 0, 112, 1), (2, 113): (59, 54, 1, 4), (113, 113): (113, 0, 1, 112)}
+midpoint classes 225 9 [1, 50, 76, 125, 151, 200] first negative v -175 excess margin 43273825
+denominator 819 digits 620 strict gap maximum 182 exceptional first edge 410 three-row minima {(2, 2): (410, 0, 409, 1), (2, 410): (206, 204, 1, 1), (410, 410): (410, 0, 1, 409)}
+midpoint classes 819 24 [1, 35, 64, 118, 181, 182, 274, 308, 337, 391, 454, 455, 547, 581, 610, 664, 727, 728] first negative v -91 excess margin 6136585

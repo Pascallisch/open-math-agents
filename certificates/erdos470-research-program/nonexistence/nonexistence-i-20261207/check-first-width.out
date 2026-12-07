@@ -1,0 +1,7 @@
+formal S, prime triple, e, F 2925 (8719, 8761, 8849) 6334 392355
+formal S, prime triple, e, F 170125 (509879, 510361, 510889) 173534 171829223
+formal S, prime triple, e, F 236125 (707789, 708361, 708979) 239534 280992233
+formal S, prime triple, e, F 312925 (938099, 938761, 939469) 316334 428711243
+known core 3003^2, X=4: retained least primes 16 positive targets strictly below fringe 0
+modulo 45 pairs using director residue restriction [(1, 1), (5, 0), (5, 26), (16, 1), (20, 0), (20, 26), (31, 1), (35, 0), (35, 26)]
+fractional shifts for 5|K at v=-7 verified [(0, 6, 1), (0, 1, 1), (0, 1, 6), (1, 1, 5), (1, 1, 0)]
