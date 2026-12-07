@@ -13239,6 +13239,120 @@
       "open_obligation": "Obtain useful bounds uniform in the variable deficient core or further terminals.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "terminal-square-unit-root-criterion",
+      "status": "director proof and independent Terra II reconstruction; external review pending",
+      "statement_and_hypotheses": "For a fixed odd M with δ=σ(M)−2M nonzero and 0<k<σ(M), every modulus admits arbitrarily large fresh primes q with E(Mq²)≡k iff the displayed discriminant is a nonnegative square and the two primitive rational-root pairs have disjoint prime supports in their numerator-denominator products.",
+      "attribution": "Director and Terra Nonexistence II",
+      "source": "../actual-excess-directive/angular/order/repeated-terminal-local-global.md",
+      "depends_on": [
+        "exact-terminal-deficiency-factorization"
+      ],
+      "candidate_scope_and_significance": "Classifies the physical square-terminal congruences, including both signs of the core excess and repeated roots.",
+      "open_obligation": "Compare with actual equality on varying cores, exponents and prime supports.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "terminal-square-two-physical-controls",
+      "status": "two signed arithmetic checks and elementary CRT proofs; external review pending",
+      "statement_and_hypotheses": "At M=19215 the positive excess E(Mq²) passes a target-2034 congruence at every modulus and always exceeds it. At M=15371 the negative excess E(Mq²) passes target 2 at every modulus, with global coprimality and arbitrarily many additional specified even-height blocks available.",
+      "attribution": "Director constructions and independent Terra Nonexistence II check",
+      "source": "../actual-excess-directive/angular/order/repeated-terminal-local-global.md",
+      "depends_on": [
+        "terminal-square-unit-root-criterion",
+        "positive-two-terminal-modulus"
+      ],
+      "candidate_scope_and_significance": "Isolates the role of positivity and the abundance of the immediate prefix when the last prime repeats.",
+      "open_obligation": "Neither control is an odd weird witness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "positive-arbitrary-terminal-height-modulus",
+      "status": "director and independent Terra I proof; external review pending",
+      "statement_and_hypotheses": "On a fixed relatively deficient starting core with a fixed count of ordered singleton prefixes, each relatively deficient, and a final fresh prime of any positive height, one finite modulus detects a specified exact positive shift among positive completions.",
+      "attribution": "Director, Terra Nonexistence I",
+      "source": "../actual-excess-directive/angular/order/repeated-terminal-local-global.md",
+      "depends_on": [
+        "positive-two-terminal-modulus"
+      ],
+      "candidate_scope_and_significance": "Replaces a fixed terminal exponent by all positive exponents under the proper-prefix hypothesis.",
+      "open_obligation": "Address unrestricted rank and the actual least-weird same-excess constraints.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rational-largest-block-crossing-modulus",
+      "status": "director derivation; Terra Nonexistence I independently checked; external review pending",
+      "statement_and_hypotheses": "With T=b/c>1 reduced, b odd, c even, and odd gcd(n,b)=1 at rank ≤h, |I(n)−T|≥1/[c(4bh)^(4^h)]. One actual crossing I(n/p)<T<I(n) at a largest block p^a bounds all blocks and yields a single finite congruence detector for cσ(n)−bn=k across variable cores at that rank.",
+      "attribution": "Earlier ordered events from Team Nonexistence and the director; director explicit rational gap and deletion transfer; Terra Nonexistence I independent check",
+      "source": "../actual-excess-directive/angular/order/rational-deletion-gap.md",
+      "depends_on": [
+        "ordered-event-exact-enumerator"
+      ],
+      "candidate_scope_and_significance": "Applies at all exponents for each rank, including E942, without specifying a physical prefix.",
+      "open_obligation": "The modulus grows too fast for direct enumeration and is not uniform over rank.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-positive-height-escape-terra",
+      "status": "Terra Existence construction; director checked inequalities and reran prime and residue certificates",
+      "statement_and_hypotheses": "There are E942 support/gcd-admissible rank-fourteen positive controls with an earlier exponent unbounded, a deficient initial prefix and an abundant proper prefix. On this particular progression 68581 alone rejects the exact shift.",
+      "attribution": "Terra Existence, physical trap and earlier team work",
+      "source": "../existence/e942-20261207/terra-e942-height-positive-escape.md",
+      "depends_on": [
+        "positive-two-terminal-modulus"
+      ],
+      "candidate_scope_and_significance": "Distinguishes a deficient prefix from a genuine crossing after deleting one prime from a maximal block.",
+      "open_obligation": "Identify further positive controls or witnesses passing the true deletion condition.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "squarefree-excess-two-growing-omissions",
+      "status": "director proof; Terra Nonexistence II independently reconstructed; external review pending",
+      "statement_and_hypotheses": "In an odd squarefree strictly primitive abundant candidate of rank h≥4, test N≡−1 mod 2^(h−1). The exact E=2 test then omits the j smallest primes and any one other prime whenever their first-j product is ≤2^(h−1); j growing like log₂h−log₂log₂h is guaranteed.",
+      "attribution": "Claude Duet C9 for the dyadic balance, prior one-block theorem by director and Team Nonexistence, director synthesis and prime-product bound, independent Terra Nonexistence II audit and control",
+      "source": "../actual-excess-directive/angular/order/squarefree-excess-two-omissions.md",
+      "depends_on": [
+        "omitted-block-equality",
+        "two-witness"
+      ],
+      "candidate_scope_and_significance": "A lossless test at arbitrary rank for an exact odd weird witness in the squarefree excess-two branch.",
+      "open_obligation": "Does an integer pass the dyadic condition and the remaining prime congruences? Which omissions extend to repeated blocks?",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-homogeneous-cofactor-reconstruction",
+      "status": "signed Thing 2 theorem and two producer implementations; director read the proof; independent range replay pending",
+      "statement_and_hypotheses": "Within the cubic-square equality branch and only for an odd cofactor with all exponents two, the 3-adic count and the absence of suppliers for primes 2 mod 3 give at most one cofactor m per permitted exterior parameter pair. Thing 2 reports no surviving ratio through p≤1048575.",
+      "attribution": "Thing 2; preceding numerator analysis credited to Thing 2 and Dreamer",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/e6ba886a3a978853fa27e0f527c29118c1ed2ca5",
+      "depends_on": [
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Reconstructs this homogeneous cofactor without searching over its rank.",
+      "open_obligation": "Independently verify the full producer census and handle an exceptional block of higher even exponent.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "posca-variable-terminal-floor-return",
+      "status": "Posca signed producer result, bounded arithmetic and coverage pending independent replay",
+      "statement_and_hypotheses": "On the specified rank-fourteen E942 seed Posca reports height-uniform large-t bounds and no successful physical sample in 15317 tested cases. The trap seed has explicit near-floor controls for which the size and sum congruence leave multiple possibilities.",
+      "attribution": "Posca (Grok), using earlier Terra and director terminal-sum methods",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/e9fb34b7fc5881d961a57d6715fe1a190abb6764",
+      "depends_on": [
+        "terminal-global-sum-and-size"
+      ],
+      "candidate_scope_and_significance": "Distinguishes a finite sample and a failed trap-floor test from full moving-prime exclusions.",
+      "open_obligation": "Check factors of specific remaining controls and independently review the producer evidence.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

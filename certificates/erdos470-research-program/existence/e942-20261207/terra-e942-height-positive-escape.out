@@ -1,0 +1,5 @@
+t= 1000000000000000079 r= 1093 q= 68581 all_certified_prime=True
+height_step= 4969033592400613817972717014461008702950048187153102581071704113814167481236080 height_moduli_output_all_1=True
+saturated_prefix_deficient=True prefix_plus_r_above_threshold=True
+for_all_positive_multiples_height and all s: F_mod_q= 45269
+Dirichlet fresh s classes provide genuine positive-residual controls with both gcds
