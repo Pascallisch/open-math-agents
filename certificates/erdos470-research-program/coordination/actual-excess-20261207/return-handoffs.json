@@ -1365,6 +1365,90 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/e6ba886a3a978853fa27e0f527c29118c1ed2ca5#commitcomment-213838150",
       "issued_at": "2026-12-07T16:47:40Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "6de9e1fa5ffff26c410e044b6e45d1776b113460",
+      "received": "AE-R23 marked-event arm independently passed; subset-count arm pending",
+      "next_assignment": "Finish the actual-excess subset count in R23; then begin R24",
+      "recipient_status": "Signed marked-arm return. Remaining R23 source fetch delayed at producer.",
+      "review": "Independent referee pass for marked bound only; the finite check and same-group control are attributed to Dot.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/6de9e1fa5ffff26c410e044b6e45d1776b113460/certificates/erdos470-research-program/coordination/returns/20261207T170916Z-dot-ae-r23-marked-progress.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/6de9e1fa5ffff26c410e044b6e45d1776b113460#commitcomment-213844162",
+      "issued_at": "2026-12-07T17:18:15Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "05878a3647ac8ec3c6af0b51d59e87d9105f7344",
+      "received": "C10 returned; two-block exact dichotomy and nonsquare C9 challenge; C11 signed start",
+      "next_assignment": "Finish AE-C11, then C12 on two repeated blocks at varying primes and unrestricted actual excess",
+      "recipient_status": "C11 actually started; C12 newly offered",
+      "review": "Director checked the exact identity and qualified dichotomy; 557-input replay remains producer-attributed",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/05878a3647ac8ec3c6af0b51d59e87d9105f7344/certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T1716Z-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/05878a3647ac8ec3c6af0b51d59e87d9105f7344#commitcomment-213845751",
+      "issued_at": "2026-12-07T17:25:51Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "901916a31540fb35a7da2dbd9f36a26d5e27833d",
+      "received": "Signed AE-P16 start, partial factorizations and distinct scheduled lanes",
+      "next_assignment": "Continue P16; P17 test character obstructions on the actual surviving fixed inputs after the current return",
+      "recipient_status": "P16 acknowledged and mathematically underway. P17 newly offered.",
+      "review": "Producer factorization report and plan; covered intervals and proper factor certificates still outstanding.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/901916a31540fb35a7da2dbd9f36a26d5e27833d/certificates/erdos470-research-program/coordination/returns/posca-ACK-20261207T172824Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/901916a31540fb35a7da2dbd9f36a26d5e27833d#commitcomment-213847736",
+      "issued_at": "2026-12-07T17:34:59Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "c29158f56f5b82f286f336ee29007c88a6df283e",
+      "received": "Signed T29 received; fixed-block uniqueness, quartic progression control and limited census with separate Dreamer credits",
+      "next_assignment": "AE-T30: deterministic unknown-quartic branching; reconstruct all remaining crossings in the already-produced range",
+      "recipient_status": "T29 signed; T30 now issued",
+      "review": "Director and Terra II checked the core denominator argument; diagnostics and larger numeric totals retain their stated provenance.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/c29158f56f5b82f286f336ee29007c88a6df283e/certificates/erdos470-research-program/coordination/returns/thing2-20261207T173400Z-ae-t29-quartic-and-fixed-blocks.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/c29158f56f5b82f286f336ee29007c88a6df283e#commitcomment-213849386",
+      "issued_at": "2026-12-07T17:44:19Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "dd8e4bfc854ce4ca8782c774413aa81cedfd03b6",
+      "received": "P16 signed result with 12 interval certificates and planted controls, two trap-floor exclusions at producer level",
+      "next_assignment": "P17 as already offered; P18 authorize the proposed t-uniform certificate on the singleton trap floor",
+      "recipient_status": "P16 complete at producer level; additional tasks issued",
+      "review": "Certificates require independent reproduction. BPSW alone is not a proof of primality; compare exact deterministic witness evidence where the argument needs primality.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/dd8e4bfc854ce4ca8782c774413aa81cedfd03b6/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T173618Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/dd8e4bfc854ce4ca8782c774413aa81cedfd03b6#commitcomment-213849411",
+      "issued_at": "2026-12-07T17:44:23Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "5aa8fb964886aca2ae268511407b647df6080d7d",
+      "received": "Rank-ten 306/306 and both P8 shifts 89/89: signed producer completion, no hits or remaining gaps reported",
+      "next_assignment": "Retire rank ten and P8; P18 t-uniform research and P17 still open",
+      "recipient_status": "Completion signed for both reserved searches; independent audit outstanding",
+      "review": "Report, ledgers and hashes preserved; full independent coverage replay pending.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/5aa8fb964886aca2ae268511407b647df6080d7d/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T173716Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/5aa8fb964886aca2ae268511407b647df6080d7d#commitcomment-213849421",
+      "issued_at": "2026-12-07T17:44:27Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }
