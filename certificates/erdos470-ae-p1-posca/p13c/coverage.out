@@ -1,0 +1,7 @@
+r-arm target [691748969624274,743630142346096] = 51881172721823 integers; light slice (691748969624274, 691802610899399) (96457836 weak slots, 0 hits); 8 shards [691802610899400,743630142346096]: CRT candidates 3899624385, strong slots tested 41547794; union exact, contiguous, disjoint: True gaps/overlaps []
+t-arm target [345874484812139,4957534282307065] = 4611659797494927 integers; light slice (345874484812139, 346343068070999) (451396746 weak slots, 0 hits); 32 shards [346343068071000,4957534282307065]: CRT candidates 27272519339, strong slots tested 90818767; union exact, contiguous, disjoint: True gaps/overlaps []
+shards checked 40/40, bad 0, hits 0
+AE-P13 trap a=3 CLOSED
+total secs 535.33
+r cand shards+light-strong 3903660503 tune2 3903660503
+t 27275290771 tune2 27275290771

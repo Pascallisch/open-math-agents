@@ -1,6 +1,6 @@
 # AE-P13 a=3 trap sweep · C/GMP port (Posca)
 
-Status: **prepared and queued, not running.** No sweep shard has run. Card d896c42.
+Status: **sweep complete, 40/40 shards, 0 hits** (09:49–09:59 ET, one core at nice 19, run sequentially). The trap a=3 case is closed; see the RESULT for 20261207T150022Z. The queue_p13 waiter was stopped before the run. Card d896c42.
 
 ## Files
 
