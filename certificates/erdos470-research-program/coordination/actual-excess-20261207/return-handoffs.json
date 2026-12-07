@@ -383,6 +383,76 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/4871218b12e32eda91675fd0abd718a590907d87#commitcomment-213763189",
       "issued_at": "2026-12-07T09:57:46Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "7bc452f1971281262b21ba23899f23462505e45a",
+      "received": "Positive-shift variable-exponent terminal stabilization and signed coverage controls",
+      "next_assignment": "AE-P8 and AE-P9",
+      "recipient_status": "P8 prepared with 25 controls; rank-ten work live",
+      "review": "Director checked forced floor and threshold. For D>0 the last resultant reduces to (X−1)(Y−1)(AB+cD), strictly positive for positive c. Full independent replay remains open.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/7bc452f1971281262b21ba23899f23462505e45a/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T100647Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/7bc452f1971281262b21ba23899f23462505e45a#commitcomment-213765927",
+      "issued_at": "2026-12-07T10:15:10Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "65efd5cb86e189caa7d1d3a7fe53d42ab7ded10a",
+      "received": "Independent PASS on the six-term normalization, finite fixed-S hypothesis and marked-pair bound; separate signed R6 start",
+      "next_assignment": "AE-R6, then AE-R8/R9/R10/R11",
+      "recipient_status": "R6 actually started according to signed return",
+      "review": "Director matched the signed independent R7 review and earlier R5 involvement. Its restrictions are retained in the graph.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/65efd5cb86e189caa7d1d3a7fe53d42ab7ded10a/certificates/erdos470-research-program/coordination/returns/20261207T101036Z-dot-ae-r7-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/65efd5cb86e189caa7d1d3a7fe53d42ab7ded10a#commitcomment-213765932",
+      "issued_at": "2026-12-07T10:15:14Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "17df56235715e1e8032227b5e921983a38272e19",
+      "received": "Signed rank-ten search startup; later unit receipt supersedes the initial blank counts",
+      "next_assignment": "AE-P8 and P9",
+      "recipient_status": "Four external workers reported; checkpoint superseded",
+      "review": "Startup evidence only; complete units counted from later report.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/17df56235715e1e8032227b5e921983a38272e19/certificates/erdos470-research-program/coordination/returns/posca-PROGRESS-20261207T100337Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/17df56235715e1e8032227b5e921983a38272e19#commitcomment-213765941",
+      "issued_at": "2026-12-07T10:15:16Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "8a22ecd088b137ec7d3316b533db8fe13d8be0d9",
+      "received": "First completed rank-ten unit with 12391736 prefixes and 377 opened subranges; P8 prepared",
+      "next_assignment": "AE-P8 and P9",
+      "recipient_status": "Rank ten 1/306, P8 prepared, launch pending",
+      "review": "Signed coverage of one unit; independent reconstruction and remaining units open.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/8a22ecd088b137ec7d3316b533db8fe13d8be0d9/certificates/erdos470-research-program/coordination/returns/posca-PROGRESS-20261207T100844Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/8a22ecd088b137ec7d3316b533db8fe13d8be0d9#commitcomment-213765948",
+      "issued_at": "2026-12-07T10:15:19Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "ac7ce1205d63c6e3f4a5dfe3059e7217accdc201",
+      "received": "AE-R7 continued/start acknowledged; superseded by signed independent result",
+      "next_assignment": "AE-R6",
+      "recipient_status": "R6 actual start listed in later signed verdict",
+      "review": "R7 acknowledgment and completed audit recorded as separate events.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/ac7ce1205d63c6e3f4a5dfe3059e7217accdc201/certificates/erdos470-research-program/coordination/returns/20261207T100949Z-dot-ae-r7-ack.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/ac7ce1205d63c6e3f4a5dfe3059e7217accdc201#commitcomment-213765956",
+      "issued_at": "2026-12-07T10:15:22Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }

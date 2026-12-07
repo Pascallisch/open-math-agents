@@ -47,3 +47,8 @@ Thus no member admits any nontrivial complete unitary core. Every member has a g
 Nonexistence II supplied the raw intervals, the seed identities and the infinite family. The director supplied the exclusion of *every* alternative core and verified both primitive controls. An unbounded strictly primitive family certified by this argument remains a separate obligation.
 
 [Independent reconstruction by Nonexistence I](../../../nonexistence/nonexistence-i-20261207/normalized-core-necessity-terra.md) · [Original excess-942 construction](../../../threehundredseventysecond/adjacent-minimum-two-targets.md) · [Director’s reproducible arithmetic](check-complete-core-limit.py)
+
+
+## Lean verification
+
+[CompleteCoreGap.lean](../../../synthesis/CompleteCoreGap.lean) proves the missing-multiple theorem on Mathlib’s actual finite divisor sets. It also proves a conditional construction theorem in terms of Mathlib’s actual `ArithmeticFunction.sigma`, `Odd` and `Nat.Weird`. For odd Q coprime to 315, if every prime divisor of Q at most 942 belongs to {317,631}, then 104σ(Q)=105Q+157 implies Odd(315Q) and Weird(315Q). A prime above 942 may occur to any exponent. Lean checks the prime-support reduction, the finite divisor gap and the excess identity. Finding an admissible Q satisfying the equality is the outstanding existence obligation. [Lean 4.33.1 build and axiom check](../../../synthesis/complete-core-lean-check.txt).

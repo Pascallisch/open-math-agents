@@ -11477,6 +11477,35 @@
       "open_obligation": "Find positivity and actual coverage on unbounded primitive inputs.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "formal-exact-942-equation-to-odd-weird",
+      "status": "kernel-checked Lean 4.33.1 without additional axioms; original equality is open",
+      "statement_and_hypotheses": "For odd Q coprime to 315 whose prime divisors ≤942 are in {317,631}, the exact equation 104σ(Q)=105Q+157 implies Odd(315Q) and Nat.Weird(315Q). The same source proves h=2K−σ(K) for deficient K when the full divisor sets cover every multiple of h, with h|K and h|σ(K).",
+      "attribution": "Director Lean formalization of the project construction and central-gap theorem. Nonexistence I independently reconstructed the latter on paper; prior construction attribution in R372.",
+      "source": "CompleteCoreGap.lean",
+      "depends_on": [
+        "full-common-divisor-row-central-gap",
+        "adjacent-D6-two-targets-and-315-E942-witness"
+      ],
+      "candidate_scope_and_significance": "Machine-checks that the search can win by solving the integer equation and the explicit prime-support conditions. No exponent, length or largest-prime cutoff enters the implication.",
+      "open_obligation": "Produce such a Q, including its certified prime factorization and actual divisor sum.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "outside-support-six-term-dot-r7",
+      "status": "Thing 1 independent source audit and arithmetic reconstruction of previously checked proof",
+      "statement_and_hypotheses": "With a nondegenerate pair and fixed finite S, the deletion-orbit normalization has primitive height at least N/gcd(N,E) and obeys the outside-prime-product bound in the pinned manuscript. The bound applies to the product, and its constant may depend on S and ε.",
+      "attribution": "Director original proof; independent Thing 1/Dot AE-R7 checked Evertse Corollary 1 and replayed 9,260 pairs with 62 proper nonempty masks each. Thing 1 independently reviewed pair selection in AE-R5.",
+      "source": "../actual-excess-directive/evidence/dot-65efd5cb86e1-20261207T101036Z-dot-ae-r7-result.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Independent review validates a rank-unrestricted conditional estimate on outside support, retaining the nondegeneracy and fixed-S assumptions.",
+      "open_obligation": "A factorwise estimate or uniform control for S growing with each input does not follow.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
