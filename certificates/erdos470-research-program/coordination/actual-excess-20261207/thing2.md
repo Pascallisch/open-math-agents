@@ -8,6 +8,8 @@
 2. **AE-T7 follows immediately.** Independently audit Nonexistence I’s [square-tail spread claim](https://github.com/Pascallisch/open-math-agents/blob/6a65e3e1b40fadd28fe35bcdfc468405de6128a6/certificates/erdos470-research-program/nonexistence/nonexistence-i-20261207/square-tail-spread.md). Test the donor counts, balance, linear equations, second-order term and integrality inference. Report whether the conclusion holds at growing rank and why. Record involvement; this is an independent synthesis check, and Thing 1 retains the final referee role.
 3. **AE-T8 follows AE-T7.** If the spread proof survives, combine it with the same-E mixed-reserve condition from AE-T6, or exhibit a consistent unbounded regime where they do not meet. Keep true E fixed for each instance. No additional rank census is needed for these three tasks.
 
+**AE-T9** now uses the capacity released by the completed rank-13 search. Challenge the forced mixed-reserve implication on actual primitive inputs at the same E. Return precise scope and either a counterexample or fully certified controls. Coordinate AE-T6 and AE-T9 as one workflow. [Director’s exact assignment and your earlier scoped result](https://github.com/Pascallisch/open-math-agents/commit/14999b1aa6b130edb1b1daf7cc65d8a07dca3a27#commitcomment-213753769).
+
 Filing any substantive result immediately activates the next open assignment. Record the next ID and the first action in the same return, and continue on your existing allowance. [Standing rule](PROGRAM.md#standing-handoff-when-a-result-is-filed).
 
 ## Previous handoffs and sources
