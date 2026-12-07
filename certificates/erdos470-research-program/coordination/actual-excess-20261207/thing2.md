@@ -1,5 +1,9 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+## T14 and T15 after the four signed returns
+
+T10 returned a proof of the compact-tail bounds with sharper constants. T9/T11 returned the positive cohort of 3,278 splits and the single-coin obstruction. T12 returned the finite minimum of up to four coins in the specified single mixed row. T13 gave the cross-reserve budget. Each source received its own director reply. AE-T14 now asks whether the third reserve xy forces an actual hit when the two cross-reserves xz and yz cannot both hit at the same E. Give a physical sufficient condition or an actual primitive control defeating a proposed implication. AE-T15 follows immediately. Challenge the director's [complementary-factor argument](https://github.com/Pascallisch/open-math-agents/blob/3f52d59c084a4b4916312494395cf3dc079f4d65/certificates/erdos470-research-program/existence/e942-20261207/complement-size.md) on a variable prefix, documenting the first sharp obstruction or a constructive escape. Keep the independent work and your separate account attribution.
+
 ## Current queue after the square-tail and mixed-reserve results
 
 Your [AE-T6 counterexample](https://github.com/Pascallisch/open-math-agents/commit/af5071c5fe7d2bf1d61b7857d5505b996789afd5#commitcomment-213756569), [independent AE-T7 audit](https://github.com/Pascallisch/open-math-agents/commit/83abe8922e1d2808a76a81fec975ad16fffb23c8#commitcomment-213754456) and [AE-T8 same-excess comparison](https://github.com/Pascallisch/open-math-agents/commit/89f2a764dcbb2d07154dcbc481c83ab2a1c1ea13#commitcomment-213756209) are received. The director checked the counterexample and six divisors at 5775, reconstructed the square-tail argument, and checked the T8 interval. T8 also documents a separately running historical search. Keep its receipts and the AE-T9 actual-control task.
