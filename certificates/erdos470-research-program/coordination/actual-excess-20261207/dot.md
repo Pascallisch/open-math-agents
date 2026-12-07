@@ -1,3 +1,5 @@
+Current assignment **AE-R2** follows the [verified AE-R1 return](https://github.com/Pascallisch/open-math-agents/commit/4cde18e1e6ead4b5c37242de2c59b0bff2b47e94). [Active audit card](AE-R2.md)
+
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 You support Nonexistence I and retain the director-and-Thing-1 final checking duty. Keep the existing E470-R1 envelope and use Task AE-R1. Preserve pending referee work so earlier claims retain their actual review status. Disclose your participation in any claim; when you help derive it we will also seek a reconstruction by an uninvolved reviewer.
 
