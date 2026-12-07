@@ -1,0 +1,4 @@
+b3 saturated deficit coefficients descending [96, 30016, 3128135, 108659800]
+b5 at most one repeated deficit coefficients descending [16, 4788, 476432, 15759660]
+b5 two largest squared surplus beyond 1000A coefficients descending [2176, 914208, 144031464, 10085143511, 264809053899]
+b>=7 singleton surplus beyond 100A coefficients descending [96, 30176, 3161275, 110375603]

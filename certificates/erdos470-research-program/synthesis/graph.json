@@ -9691,6 +9691,35 @@
         "deficiency-six-three-escaped-all-exponents"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "four-rough-G-linear-excess-and-low-menu",
+      "status": "independently audited structural theorem and exact sign/control replays",
+      "statement_and_hypotheses": "For A a large odd two-hole G core of deficiency six and four fresh coprime prime powers with p≥A−2, odd weirdness requires 2A≤E<15A. If E≤p+σ(A), it is equivalent to t>E and the first three bases lying in (E−A)+{−2,2,4,8}, excluding the A−2,A+2 pair at E=2A.",
+      "attribution": "Director short residue seed, collective absorption specialization, affine exclusions; First Abundance proof audit; Team Nonexistence independent signs; literature scout earlier collective predecessor inequality credited",
+      "source": "../threehundredsixtythird/four-outer-linear-excess.md",
+      "depends_on": [
+        "large-two-hole-G-four-fresh-base-reduction"
+      ],
+      "candidate_scope_and_significance": "Restricts actual excess linearly independently of all heights, and characterizes the lowest strip using the whole retained support.",
+      "open_obligation": "An affine low triple with sufficiently large terminal base, the upper linear strip, and unbounded outside rank remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-r345-dominant-mod16-and-five-successor",
+      "status": "genuine external referee return, independently verified new congruences and corroborated earlier counts",
+      "statement_and_hypotheses": "For a dominant complete p^a in an odd weird number of exact E=5, a≡6 mod 16 and 5∤a+1. For E=7, a≡8 mod16 or 0 mod16 according as p≡1 or 9 mod16. Dot also reports an independent exact replay matching the two 10^46 exclusions.",
+      "attribution": "Dot original 13898d97 proof and referee counts; director regenerated palettes and verified all signatures; transported JS source not supplied",
+      "source": "../threehundredsixtythird/incoming/dot/INTAKE.md",
+      "depends_on": [
+        "odd-prime-excess-five-seven-through-1e46",
+        "small-odd-excess-dominant-block-exponent-class"
+      ],
+      "candidate_scope_and_significance": "Sharpens the dominant infinite exponent classes and supplies external referee corroboration of the completed finite runs.",
+      "open_obligation": "Nondominant cases and remaining exponent heights remain, with no increase in the finite exclusion.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

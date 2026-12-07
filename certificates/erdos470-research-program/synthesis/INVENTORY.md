@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R363 independently audits a short residue seed, collective absorption, and exact affine-vertex signs in the rough four-block window. Dot's genuine R345 referee return is pinned, its independent counts reconciled, and its new dominant congruences checked. [R363 evidence](../threehundredsixtythird/RESUME.md)
+
 R362 derives and independently audits a sharp all-height 3-lattice cap for the full large deficient G-core class. It records the finite digit models separately and reduces a four-base weird completion to one raw deficiency and first-prime window without height bounds. [R362 proof](../threehundredsixtysecond/two-hole-exact-cap.md)
 
 R361 extends the earlier carry method to exact complete-lattice coverage and shortest missing targets, with a uniform \(h\)-dependent horizon in small-deficiency escaped cases. It also independently reproduces signed Duet C50 at two heights using exact integer-only pruning. [R361 evidence](../threehundredsixtyfirst/RESUME.md)
