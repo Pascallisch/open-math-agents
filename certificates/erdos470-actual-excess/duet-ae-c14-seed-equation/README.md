@@ -41,28 +41,37 @@ every solution, such as 77 for a = 4 and 97783 for a = 6).
 whenever p = 104 sigma(K) + 1 is prime. From K = 1 this gives p = 105, which is not prime, so no solution is a single
 prime power. Any solution found would generate an infinite family K p^e, e >= 1, when 104 sigma(K) + 1 is prime.
 
-## C14.3. Exclusion for at most five distinct primes (exponent caps stated)
+## C14.3. Exclusions with stated exponent caps
 
-`c14_search.py W EMAX` enumerates all prime-power products A with every prime > 315, prunes by the index bound
-sigma(A)/A (p/(p - 1))^(remaining) > 105/104, and closes each A exactly by C14.2.
+`c14_search.py W EMAX PMAX prune` enumerates all prime-power products A with every prime > 315 (up to PMAX), prunes
+by the index bound sigma(A)/A (p/(p - 1))^(remaining) > 105/104, and closes each A exactly by C14.2 with the
+**largest** prime, whose exponent is free. `prune` applies the necessary C14.1 rule that 3, 5 and 7 divide no
+sigma(p^e). The script warns if a level runs out of primes; every run quoted below printed no warning, so the index
+bound closed every level.
 
-- omega(K) <= 3: impossible, by the index bound alone (no nodes survive).
-- **omega(K) = 4: no solution** with the exponents of the three smaller primes <= 20 and any exponent on the largest
-  prime. 17.5 million three-prime prefixes, 0 exact closings, over all primes > 315 (`c14_search_w4_e20.out`; the
-  EMAX = 8 run agrees).
-- **omega(K) = 5: no solution** with the four smaller exponents <= 4, largest exponent free (2.45 million four-prime
-  prefixes, `c14_search_w5_e4_prune.out`). This run uses the C14.1 rule that no sigma(p^e) is divisible by 3, 5 or 7.
-- The script warns if any level exhausts its prime list (to 10^6). No a = 104 run printed a warning, so the index
-  pruning closed every level. The a = 6 control, with a list only to 10^5, warns at 7^5 and 7^6; these approach
-  7/6, which is exactly the a = 6 target, so the warning is expected there.
-- **Positive controls** (`c14_search_w4_e8.out`): the same code with a sigma(K) = (a+1)K - 1 and a small prime floor
-  finds 77 = 7 * 11 (a = 4) and, for a = 6, 97783 = 7 * 61 * 229 and 889399 * 32257, with and without the
-  corresponding pruning.
+| omega(K) | exponents of the smaller primes | prefixes closed | solutions | file |
+| --- | --- | --- | --- | --- |
+| <= 3 | any | 0 (index bound) | none | |
+| 4 | <= 20 (unpruned) and <= 40 (pruned) | 17.5 M; 8.9 M | none | `c14_search_w4_e20.out`, `c14_w4_e40.out` |
+| 5 | <= 4; <= 8; <= 12 (pruned) | 2.4 M; 26 M; 297 M | none | `c14_search_w5_e4_prune.out`, `c14_w5_e8.out`, `c14_w5_e12.out` |
+| 6 | <= 2 (pruned, primes to 2*10^7) | 15.3 M | none | `c14_w6_e2_p2e7.out` |
+
+With primes only to 5*10^6, the omega = 6 run warned at five four-prime prefixes very close to 105/104, such as
+331 * 337 * 467^2 * 691. Their fifth prime bound is at most 1.4*10^7, so the 2*10^7 run closes them.
+
+**Any-position closing** (`c14_search_any.py`): the closing prime may be any prime > 315 not dividing A, and the
+index bound reserves one slot at 317/316. **omega(K) = 4: no solution in which at most one exponent exceeds 20**,
+whatever its prime (10.1 M prefixes, `c14_any_w4_e20.out`). The same variant at omega = 5 exhausts the prime list
+(weak pruning), so it is not claimed.
+
+**Positive controls** (`c14_search_w4_e8.out`): the same code with a sigma(K) = (a+1)K - 1 and a small prime floor
+finds 77 = 7 * 11 (a = 4) and, for a = 6, 97783 = 7 * 61 * 229 and 889399 * 32257, with and without the
+corresponding pruning. The a = 6 control, with primes only to 10^5, warns at 7^5 and 7^6; these approach 7/6, which
+is exactly the a = 6 target, so the warning is expected there.
 
 ## Not claimed
 
-- No exclusion of omega(K) = 4 with a non-largest exponent above 20. The C14.2 parametrisation does not yet bound
-  those exponents.
-- Nothing about omega(K) = 5 with a smaller exponent above 4, or omega(K) >= 6. **Announced next computations:**
-  omega(K) = 5 with the smaller exponents <= 12, and omega(K) = 6 with the smaller exponents <= 2.
+- No exclusion of omega(K) = 4 with two exponents above 20, of omega(K) = 5 with a smaller exponent above 12, of
+  omega(K) = 6 with a smaller exponent above 2, or of omega(K) >= 7. The C14.2 parametrisation does not bound
+  exponents.
 - No statement about the later floor and primality steps of the construction.
