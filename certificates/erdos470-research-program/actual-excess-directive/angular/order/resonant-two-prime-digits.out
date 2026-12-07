@@ -1,0 +1,4 @@
+exponent cap 2 successful prime supports and first (u,v) {(5, 7): (1, 5), (5, 11): (6, 12)}
+exponent cap None successful prime supports and first (u,v) {(5, 7): (0, 13), (5, 11): (1, 12)}
+14-base upper bound 95993978542907/48157949952000 below actual index lower bound 11855/5929
+14-base upper bound 5855632691117327/2966529717043200 below actual index lower bound 8447/4225

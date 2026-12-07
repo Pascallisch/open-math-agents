@@ -1,0 +1,7 @@
+packet H,u,v,digits: 385 5 18 [184, 132, 53, 18, 5, 18]
+packet H,u,v,digits: 455 1 12 [216, 196, 41, 36, 1, 12]
+packet H,u,v,digits: 715 0 1 [224, 288, 0, 69, 0, 1]
+packet H,u,v,digits: 175 6 12 [176, 176, 26, 36, 6, 12]
+packet H,u,v,digits: 3025 6 12 [176, 176, 26, 36, 6, 12]
+5^6 block split check, 7^4 Jacobi check, four modular controls pass
+14-base saturation: 5855632691117327/2966529717043200 <99/50

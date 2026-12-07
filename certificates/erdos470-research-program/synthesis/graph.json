@@ -12561,6 +12561,49 @@
       "open_obligation": "Construct a genuine prefix meeting the equality and every support condition.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "resonant-two-prime-template-exhaustion",
+      "status": "exact finite coefficient proof and director replay; positive certificates independently supplied by Terra II; external review pending",
+      "statement_and_hypotheses": "When only divisors of a two-prime H|h supply the six small coefficients in the specified two-complement row formula, exactly {5,7} and {5,11} can succeed across arbitrary heights and bases. Thus for square h, either 35|h or 55|h implies semiperfection.",
+      "attribution": "Director completeness proof and Terra II positive constructions; Terra I independent audit of related templates",
+      "source": "../actual-excess-directive/angular/order/resonant-two-prime-digits.md",
+      "depends_on": [
+        "d3-resonant-unequal-divisor-rows"
+      ],
+      "candidate_scope_and_significance": "Provides exact scope and cutoff for a construction based on two input primes.",
+      "open_obligation": "Enlarge the class of row identities for other supports.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "d3-physical-rank-or-sigma-supplier",
+      "status": "director synthesis of two Terra lead estimates; independent recomputation and external review pending",
+      "statement_and_hypotheses": "Every weird physical cubic-square resonance with D=3 has either ω(N)≥17 and Ω(N)≥35, or a full prime power rᵉ in its square cofactor m has r^(e−1)|gcd(σ(m),2m). At g=1 the rank conclusion is unconditional inside this family.",
+      "attribution": "Director generalization; Terra I and II complementary index bounds and explicit physical repairs",
+      "source": "../actual-excess-directive/angular/order/resonant-two-prime-digits.md",
+      "depends_on": [
+        "resonant-two-prime-template-exhaustion",
+        "cubic-square-resonant-sharp-shift"
+      ],
+      "candidate_scope_and_significance": "Links common prime divisibility to a forced cofactor size without fixing rank or excess.",
+      "open_obligation": "Does the exceptional arithmetic force a divisor representation at the actual E?",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "d3-resonance-actual-gcd",
+      "status": "two internal reconstructions, with the normalized versus physical gcd distinction explicit",
+      "statement_and_hypotheses": "At a physical D=3 strictly crossed cubic-square resonance, gcd(N,E)=g gcd(h,365). Thus gcd(N,E)=1 forces g=1 and excludes 5,73 from h. g=1 alone permits these primes in h.",
+      "attribution": "Terra Nonexistence I with a parallel reconstruction at g=1 by Terra Nonexistence II. Director checked the identities.",
+      "source": "../nonexistence/nonexistence-i-20261207/d3-resonance-cofactor-divisors-terra.md",
+      "depends_on": [
+        "cubic-square-resonant-sharp-shift"
+      ],
+      "candidate_scope_and_significance": "Aligns actual output suppliers with the cofactor primes that can divide the excess.",
+      "open_obligation": "Large cofactor primes can avoid this small set.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
