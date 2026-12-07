@@ -13954,6 +13954,21 @@
       "open_obligation": "Address d=6, E<954, additional exterior primes and external referee verification.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-h-d6-genuine-gap-and-singleton-inverse",
+      "status": "Terra Nonexistence I theorem independently checked by director",
+      "statement_and_hypotheses": "For fixed-H first-failure P of deficiency 6 with old heights frozen and all preceding exterior bases above 315, N=Pq^a r^b, q>P/3, r>315q, has no proper-divisor subset sum in (309q+σ(P),315q). This interval has 6q−σ(P)−1 integer points. If actual E is in the interval, N is odd weird. For a=b=1, E≡σ(P)(q+1) mod 6q−σ(P), leaving at most one target E and forcing r by exact division.",
+      "attribution": "Terra Nonexistence I; director independently reconstructed divisor bounds and exact excess identity",
+      "source": "../nonexistence/nonexistence-i-20261207/d6-physical-gap-terra.md",
+      "depends_on": [
+        "fixed-h-d18-two-exterior-all-heights-closed",
+        "fixed-h-d30-two-exterior-all-heights-closed"
+      ],
+      "candidate_scope_and_significance": "Reveals a literal unattainable interval in the remaining first-failure branch and a single explicit prime-output candidate in each singleton slice.",
+      "open_obligation": "Produce an actual qualifying P and primes or prove one of the strict-deficiency and primality conditions impossible.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
