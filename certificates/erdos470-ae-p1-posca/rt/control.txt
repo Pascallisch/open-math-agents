@@ -1,0 +1,15 @@
+tree control pattern=r1t111 head=[953, 967, 1021, 1033] planted +(7459,22381) found=True {'prefixes': 2849, 'W': 2848, 'Wints': 2865787, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 1}
+tree control pattern=r1t111 head=[953, 967, 1021] planted +(7459,22381) found=True {'prefixes': 36609, 'W': 36558, 'Wints': 24653212, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 51}
+route-F control pattern=r1t111 [953, 967, 1021, 1033, 1051, 1063]+(7459,22381) c0=-60209365567639182693946275044406345620823897965 found=True {'prefixes': 0, 'W': 0, 'Wints': 0, 'F': 1, 'Fdivs': 1152, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+tree control pattern=1111rt head=[967, 997, 1009, 1033] planted +(7669,23011) found=True {'prefixes': 2989, 'W': 2988, 'Wints': 3071722, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 1}
+tree control pattern=1111rt head=[967, 997, 1009] planted +(7669,23011) found=True {'prefixes': 46286, 'W': 46220, 'Wints': 34294983, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 66}
+route-F control pattern=1111rt [967, 997, 1009, 1033, 1049, 1093]+(7669,23011) c0=-110033055494075594318686399565565397561398436685 found=True {'prefixes': 0, 'W': 0, 'Wints': 0, 'F': 1, 'Fdivs': 12, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+tree control pattern=t1r111 head=[1021, 1051, 1097, 1123] planted +(8209,24631) found=True {'prefixes': 3256, 'W': 3254, 'Wints': 3473168, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 2}
+tree control pattern=t1r111 head=[1021, 1051, 1097] planted +(8209,24631) found=True {'prefixes': 45113, 'W': 45056, 'Wints': 33426961, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 57}
+route-F control pattern=t1r111 [1021, 1051, 1097, 1123, 1153, 1171]+(8209,24631) c0=-354570481267335572257978233113772779397810077645 found=True {'prefixes': 0, 'W': 0, 'Wints': 0, 'F': 1, 'Fdivs': 48, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+tree control pattern=11t1r1 head=[967, 1009, 1069, 1087] planted +(7867,23623) found=True {'prefixes': 3264, 'W': 3262, 'Wints': 3515961, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 2}
+tree control pattern=11t1r1 head=[967, 1009, 1069] planted +(7867,23623) found=True {'prefixes': 40229, 'W': 40170, 'Wints': 29139091, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 59}
+route-F control pattern=11t1r1 [967, 1009, 1069, 1087, 1103, 1117]+(7867,23623) c0=-207248199966559432564348236814073209110399640985 found=True {'prefixes': 0, 'W': 0, 'Wints': 0, 'F': 1, 'Fdivs': 384, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+negative control: r = 967 (= 1 mod 3) prunes the whole subtree
+controls passed: 12
+CONTROL OK
