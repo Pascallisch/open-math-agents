@@ -12604,6 +12604,20 @@
       "open_obligation": "Large cofactor primes can avoid this small set.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "gap-six-coupled-quartic",
+      "status": "construction-lead proof with director algebra and original calculation replay; external review pending",
+      "statement_and_hypotheses": "For either of the two specified exact-E942 seeds, a t² r(r+6) completion yields an integral point on the squarefree quartic Y²=P(r)²+4T(r)(P(r)−157) within the stated finite r interval and four coupled classes mod 105, with 2Tt=P+Y, T>0 and suitable prime and support conditions.",
+      "attribution": "Terra Existence and director replay",
+      "source": "../existence/e942-20261207/terra-e942-gap6-quartic.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Places a surviving exact construction on a genus-one curve, preserving the true shift.",
+      "open_obligation": "Determine integral points in the admissible range; local survivors do not imply an actual example.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
