@@ -10466,6 +10466,50 @@
       "open_obligation": "Settle the first numerical limiting value using physical divisor rows or produce a qualifying candidate; no realizability is assumed.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-core-forced-factor-split",
+      "status": "director proof; Nonexistence I independently verified the specialization",
+      "statement_and_hypotheses": "For D|K with K odd deficient, A=K/D and h its squarefree kernel, K=AhB². At ℓ^v exactly dividing Ah, either ℓ|B or σ(ℓ^v)|((2A−1)h)B². Divisor certificates on each forced c|B scale to any compatible actual core and exterior T coprime to K.",
+      "attribution": "Director; builds on the square-core lift and Nonexistence II physical control.",
+      "source": "../actual-excess-directive/angular/forced-core.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Allows literal certificates for arbitrary core height without assuming core subset-sum coverage.",
+      "open_obligation": "Find covering lists on further branches.",
+      "combine_with": [
+        "three-singleton-mixed-two-widths"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "mixed-width-thirty-first-triple-closed",
+      "status": "two explicit certificates independently checked by Nonexistence I; external review pending",
+      "statement_and_hypotheses": "Every odd K of deficiency D>0 with σ(K)=2693D and coprime to T=7937·8087·8221 yields a semiperfect KT. This holds at every K without digit-coverage hypotheses.",
+      "attribution": "Nonexistence II produced the formal triple; director found the forced split and both literal certificates; Nonexistence I independently checked their divisibility, distinctness, targets and scaling.",
+      "source": "../actual-excess-directive/angular/forced-core.md",
+      "depends_on": [
+        "physical-core-forced-factor-split"
+      ],
+      "candidate_scope_and_significance": "Closes the first explicit mixed-residue control at limiting width 30.",
+      "open_obligation": "Other actual triples, including further classes of the same parametrization.",
+      "combine_with": [
+        "three-singleton-mixed-two-widths"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "mixed-width-thirty-fourteen-residues",
+      "status": "director and Nonexistence II independently checked; external review pending",
+      "statement_and_hypotheses": "For the cited v=4, b=−16 family with a complete normalized core, every prime-producing t≥8 in the fourteen specified classes modulo 117 yields semiperfection.",
+      "attribution": "Nonexistence II parametrization; director forced-denominator transfer; Nonexistence II independent residue and admissibility check.",
+      "source": "../actual-excess-directive/angular/forced-core.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Eliminates parameter classes extending to arbitrary size in the first mixed construction.",
+      "open_obligation": "Other residues and incomplete cores.",
+      "combine_with": [
+        "mixed-width-thirty-first-triple-closed"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
