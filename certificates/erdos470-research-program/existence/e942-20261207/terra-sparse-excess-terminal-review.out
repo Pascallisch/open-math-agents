@@ -1,0 +1,19 @@
+H,V,x,sigmaV= 7342932460058674499064847886545578558309897230761555231105065 82976306365259554842894190549243502996050427505 88494327859513 165952612730517232736771811364921969129436479488
+threshold_floors= 100088415977033525 100088415978312720 100088415978312720 U= 100088415978312721
+E= 630 b= 1 gcd= 6 least_ge_C= True
+E= 630 b= 2 gcd= 126 least_ge_C= True
+E= 630 b= 3 gcd= 30 least_ge_C= True
+E= 630 b= 4 gcd= 6 least_ge_C= True
+E= 630 b= 5 gcd= 126 least_ge_C= True
+E= 630 b= 6 gcd= 6 least_ge_C= True
+E= 630 b= 7 gcd= 30 least_ge_C= True
+E= 630 C= 1301721088135499248168894707573075963022345323158603359554877 G8_greater=True 4U3_lt_C=True
+E= 942 b= 1 gcd= 6 least_ge_C= True
+E= 942 b= 2 gcd= 126 congruence_impossible=True
+E= 942 b= 3 gcd= 30 congruence_impossible=True
+E= 942 b= 4 gcd= 6 least_ge_C= True
+E= 942 b= 5 gcd= 126 congruence_impossible=True
+E= 942 b= 6 gcd= 6 least_ge_C= True
+E= 942 b= 7 gcd= 30 congruence_impossible=True
+E= 942 C= 2249424617436771153719537989596098186945696309716766135217665 G8_greater=True 4U3_lt_C=True
+small_b_power_identity=True; algebra proves all b

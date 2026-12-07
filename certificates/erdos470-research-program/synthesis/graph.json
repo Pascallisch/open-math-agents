@@ -13412,6 +13412,81 @@
       "open_obligation": "Find a candidate passing a sufficient collection of tests or prove that none exists.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-r23-marked-arm",
+      "status": "external uninvolved referee pass on marked-event theorem only",
+      "statement_and_hypotheses": "Dot reconstructed the marked-event prime-power size bound, checked both grouping cases including a nonminimal grouping on 945, and verified 1206 marked-power inequalities through 599999. R23 actual-excess subset-count arm is pending.",
+      "attribution": "Thing 1/Dot, originating signed return, director intake",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/6de9e1fa5ffff26c410e044b6e45d1776b113460",
+      "depends_on": [
+        "rank-free-marked-event-size"
+      ],
+      "candidate_scope_and_significance": "Independent external audit at arbitrary rank and height.",
+      "open_obligation": "Independently review the separate subset-count theorem.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-core-height-rigidity",
+      "status": "director theorem with independent Terra Nonexistence I proof and exact replay",
+      "statement_and_hypotheses": "For the displayed H=Vx, every odd weird multiple fixes the thirteen exponents of V, has at least two new prime bases, all larger than 100088415977033525, and allows arbitrary b on x^b. Each possible new prime exceeds the saturation threshold T_b of the physical H_b in that same number.",
+      "attribution": "Director; Terra Nonexistence I",
+      "source": "../actual-excess-directive/angular/order/physical-core-all-heights.md",
+      "depends_on": [
+        "e942-physical-sparse-mixed-control",
+        "terminal-proper-center",
+        "strict-terminal-inverse"
+      ],
+      "candidate_scope_and_significance": "Uniform over exponents, excess and rank of the multiples of this fixed core.",
+      "open_obligation": "Find a genuine extension or exclude all multiples.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-core-small-excess-divisor",
+      "status": "director theorem with independent Terra Nonexistence II proofs and exact replay",
+      "statement_and_hypotheses": "For weird multiples of the specified H, E is 630 or 942 or exceeds s(H_b)−954. If all exterior primes are at most floor((s(H)−1907)/10), or there are exactly two exterior primes, only the two exact excesses survive. Every weird multiple with at most three exterior primes has a weird divisor containing H with one of those excesses.",
+      "attribution": "Director; Terra Nonexistence I prefix and Terra Nonexistence II transfers; earlier sparse-tail work by Duet and Team Nonexistence",
+      "source": "../actual-excess-directive/angular/order/physical-core-all-heights.md",
+      "depends_on": [
+        "physical-core-height-rigidity",
+        "terminal-proper-center",
+        "reciprocal-cap-semiperfection"
+      ],
+      "candidate_scope_and_significance": "Removes prime-size and exponent bounds in the two-base statement and in the divisibility-minimal three-base statement.",
+      "open_obligation": "Test E=630 and E=942 at repeated heights and the unrestricted larger-excess case.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-core-two-singletons-closed",
+      "status": "director congruence and exact checks; independent Terra Existence reconstruction",
+      "statement_and_hypotheses": "For the displayed H_b=Vx^b and either surviving actual excess, L=N/H_b has a uniform positive lower bound C_E exceeding 10^60 at every b. The two full singleton exterior factors would instead give L<6U^3<C_E. No odd weird multiple of H has exactly two new primes both to exponent one.",
+      "attribution": "Director and Terra Existence, building on both Nonexistence leads and the original control",
+      "source": "../actual-excess-directive/angular/order/physical-core-all-heights.md",
+      "depends_on": [
+        "physical-core-small-excess-divisor"
+      ],
+      "candidate_scope_and_significance": "A complete exclusion for this fixed prefix at unbounded old height, with a cofactor lower bound at any exterior rank.",
+      "open_obligation": "Decide whether repeated exterior prime powers can realize a surviving exact excess.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-c10-height-dependent-two-blocks",
+      "status": "director synthesis and independent internal review of rational and physical estimates",
+      "statement_and_hypotheses": "For a strict rational crossing Aσ(p^a r^b)>B p^a r^b at both immediate exponent deletions and h=min(a,b)≥3, n=p^a r^b<(3B)^(3h/(h−2)) and (pr)^(h−2)<(3B)^3. For two blocks in a strictly primitive odd abundant N, their cofactor R exceeds (g/6)^(3h/(4h−2)) N^((h−2)/(4h−2)), g=gcd(σ(R),2R), with arbitrary excess and moving bases.",
+      "attribution": "Claude Duet C9/C10 identities; director synthesis; Terra Nonexistence I independent audit.",
+      "source": "../actual-excess-directive/angular/order/duet-two-tall-blocks.md",
+      "depends_on": [
+        "strict-rational-two-component-denominator-bound",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Removes the base-size and excess dependence of the cofactor exponent for two high blocks. Earlier estimates remain stronger in some low-height or small-shift regimes.",
+      "open_obligation": "Seek sharper uniform estimates and links to actual excess representations; retain the two-square exceptions.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
