@@ -1,0 +1,8 @@
+prime-power cases 5680 closed formula zone 3628 strict reductions 692 literal checks 279
+coprime products 13715 coincident bounds 7937
+control 9 35 bounds (6, 12) actual 6
+control 45 49 bounds (1, 12) actual 2
+control 35 99 bounds (1, 22) actual 2
+control 57 77 bounds (1098, 1098) actual 1098
+control 45 17 bounds (126, 126) actual 126
+control 77 3 bounds (78, 78) actual 78
