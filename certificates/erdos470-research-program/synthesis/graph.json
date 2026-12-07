@@ -11945,6 +11945,34 @@
       "open_obligation": "Thing 1’s full independent verification and the all-unbalanced branch are open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "nine-singletons-c4-independent-replay",
+      "status": "independent full arithmetic replay by Duet; director compared signed range and planted-control receipts",
+      "statement_and_hypotheses": "On the E942 search Q=317⁴ times nine distinct fresh singleton primes above 942 without 631, all 223 units gave zero hits in two independent programs. Duet used a direct scan on the six units with Posca’s alternative endpoint treatment.",
+      "attribution": "Posca original full search; Claude Duet independent reconstruction and arithmetic; director checked original authenticated aggregate receipts and reconciled counts.",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/18539dd4e362383992b55edbe475aa7ca41bc40a",
+      "depends_on": [
+        "adjacent-D6-two-targets-and-315-E942-witness"
+      ],
+      "candidate_scope_and_significance": "Closes this complete family with independent coverage.",
+      "open_obligation": "Two-repeat and higher-rank supports remain; C5 is underway.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-single-repeat-stabilization-equality",
+      "status": "mathematical clarification independently checked by the director",
+      "statement_and_hypotheses": "At a physical E942 prefix H with B=105H and fresh prime X>942, AX=B(X−1) is impossible by reduction modulo X. The fixed-pair D0=AXY−B(X−1)(Y−1) is a different expression; the one-repeat equality would imply D0=AX.",
+      "attribution": "Duet isolated the equality and requested a coverage check; Existence separated the counters and excluded the physical branch; director checked the proof.",
+      "source": "../existence/e942-20261207/terra-c5-equality-audit.md",
+      "depends_on": [
+        "adjacent-D6-two-targets-and-315-E942-witness"
+      ],
+      "candidate_scope_and_significance": "Resolves a symbolic coverage question without a new search.",
+      "open_obligation": "The rest of the two-repeat traversal still requires independent coverage.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
