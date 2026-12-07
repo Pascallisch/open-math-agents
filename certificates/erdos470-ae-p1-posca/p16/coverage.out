@@ -1,0 +1,2 @@
+square intervals 5 contiguous [rmin,rmax] exact: True r-values covered 2099213161697851959866945626630 hits []
+singleton intervals 9 contiguous [rmin,rmax] exact: True r-values covered 39133020530404654476993192023 hits []

@@ -1,0 +1,10 @@
+singleton brute 39133020530404654476993192024 39133020530404654476995192023 hits [] 0.6 s
+singleton int1 r[3.913e+28,3.913e+28] frac=0.0000 m=8 n=16 hits=[] 3s
+singleton int2 r[3.913e+28,3.913e+28] frac=0.0000 m=8 n=16 hits=[] 5s
+singleton int3 r[3.913e+28,3.913e+28] frac=0.0000 m=8 n=16 hits=[] 7s
+singleton int4 r[3.913e+28,3.913e+28] frac=0.0000 m=8 n=16 hits=[] 9s
+singleton int5 r[3.913e+28,3.913e+28] frac=0.0000 m=8 n=16 hits=[] 10s
+singleton int6 r[3.913e+28,3.913e+28] frac=0.0000 m=8 n=16 hits=[] 11s
+singleton int7 r[3.913e+28,3.972e+28] frac=0.0151 m=8 n=16 hits=[] 13s
+singleton int8 r[3.972e+28,7.827e+28] frac=1.0000 m=8 n=16 hits=[] 14s
+singleton DONE intervals 8 hits [] secs 14.4

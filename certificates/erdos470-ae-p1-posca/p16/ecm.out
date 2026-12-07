@@ -1,0 +1,4 @@
+square 48 0.5 [(37, 1, 'prime'), (173, 1, 'prime'), (199, 1, 'prime'), (587, 1, 'prime'), (81943973, 1, 'prime'), ('C147', 1, 'composite')]
+square 64 9.8 [(37, 1, 'prime'), (173, 1, 'prime'), (199, 1, 'prime'), (587, 1, 'prime'), (81943973, 1, 'prime'), ('C147', 1, 'composite')]
+singleton 48 0.6 [(1109, 1, 'prime'), (1366291, 1, 'prime'), (154062182763899, 1, 'prime'), ('C111', 1, 'composite')]
+singleton 64 7.3 [(1109, 1, 'prime'), (1366291, 1, 'prime'), (154062182763899, 1, 'prime'), ('C111', 1, 'composite')]

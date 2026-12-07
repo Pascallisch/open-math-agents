@@ -1,0 +1,6 @@
+square brute 2099213161697851959866945626629 2099213161697851959866947626628 hits [] 0.8 s
+square int1 r[2.099e+30,2.099e+30] frac=0.0000 m=8 n=16 hits=[] 7s
+square int2 r[2.099e+30,2.099e+30] frac=0.0000 m=8 n=16 hits=[] 12s
+square int3 r[2.099e+30,2.401e+30] frac=0.1440 m=8 n=16 hits=[] 19s
+square int4 r[2.401e+30,4.198e+30] frac=1.0000 m=8 n=16 hits=[] 19s
+square DONE intervals 4 hits [] secs 19.5
