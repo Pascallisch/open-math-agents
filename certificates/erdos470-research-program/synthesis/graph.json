@@ -10152,6 +10152,77 @@
       "open_obligation": "Further exterior size and actual small-excess targets.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-escape-d3-only-singletons",
+      "status": "audited mathematical proof with independently checked resultant and Pell arithmetic; Lean specializes the odd branch",
+      "statement_and_hypotheses": "For a complete normalized proper h-lattice on deficient odd A, s≥4,d=3, a weird Ap^u q^v with two fresh primes requires u=v=1, E=A−h, a=A/h congruent to 7 or 11 modulo 12, and a(2p+2q+1)=3pq+3p+3q+2. Thus all abundant completions are semiperfect when h=1 mod4, or one height exceeds one.",
+      "attribution": "Director height bounds, odd gap, conics and independent replays; Team Nonexistence audits; scout independent odd gap and short cube proof; Team Existence negative Pell closure.",
+      "source": "../threehundredseventyninth/two-base-low-excess.md",
+      "depends_on": [
+        "escaped-two-primes-proper-center-and-exterior-fold",
+        "d3-low-gap-corrected-square-kernel"
+      ],
+      "candidate_scope_and_significance": "Removes all repeated-height cases at arbitrary size and proves the square-h two-base case left by the R356 correction.",
+      "open_obligation": "Two singleton primes with h=3 mod4, the actual square core, three or more exterior primes and other cores.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-escape-d3-physical-singleton-target",
+      "status": "analytic physical repairs, exact two-direction bounded profile replay",
+      "statement_and_hypotheses": "In the remaining d=3 singleton case gcd(h,p+q)=1 is necessary, and a true proper-divisor target on a·k with k dividing the kernel of a repairs the full excess. Two such tests exclude 26 of 147 formal profiles with smaller prime at most 200000 for any compatible h.",
+      "attribution": "Scout initial two-coin 5 repair; director common-divisor and finite inversions; Team Nonexistence complement lift; Team Existence 35-core shadow certificate.",
+      "source": "../threehundredseventyninth/singleton-repairs.md",
+      "depends_on": [
+        "two-escape-d3-only-singletons"
+      ],
+      "candidate_scope_and_significance": "Uses real divisor representations independent of unknown normalizer height.",
+      "open_obligation": "Remaining formal profiles and arbitrary p.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-escape-d2-three-height-profiles",
+      "status": "independently checked analytic loss of both height caps",
+      "statement_and_hypotheses": "In the escaped normalized d=2 low-gap case with s≥4, only ordered heights (1,1),(2,1),(2,2) survive. The square pair additionally requires p=1 mod4 and q²<S(p²+p+1).",
+      "attribution": "Director saturation and terminal bounds; Team Nonexistence sharpened and independently checked.",
+      "source": "../threehundredseventyninth/remaining-low-targets.md",
+      "depends_on": [
+        "escaped-two-primes-proper-center-and-exterior-fold"
+      ],
+      "candidate_scope_and_significance": "Reduces both exponents independently of normalized core size.",
+      "open_obligation": "The three remaining actual-excess equations.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "d3-small-unscaled-exterior-height-obstruction",
+      "status": "independent mod-3 and parity argument",
+      "statement_and_hypotheses": "At normalized d=3,a=1 mod12,s≥4 an unrepresented low unscaled target requires an outside prime 1 mod3 with even height 4 mod6, or in the even gap its unique odd exponent is 9 mod12 at a prime 1 mod12. No upper bound on exterior rank.",
+      "attribution": "Director and literature scout with independent Team Nonexistence verification.",
+      "source": "../threehundredseventyninth/remaining-low-targets.md",
+      "depends_on": [
+        "d3-low-gap-corrected-square-kernel"
+      ],
+      "candidate_scope_and_significance": "Precludes all free exterior heights at most three in the low gap regardless of rank.",
+      "open_obligation": "Larger coefficients, larger heights or a different normalizer.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-affine-fifth-root-kernel-count",
+      "status": "analytic theorem audited by director; exact controls reproduced",
+      "statement_and_hypotheses": "For either E942 or signed D18 in the stated supports and each prescribed squarefree kernel R, the count of exact inputs up to X is at most (RX)^(1/5) X^o(1), hence X^(1/5+o(1)) at fixed R, with unrestricted rank or exponents.",
+      "attribution": "Literature scout combined exact prefix deficit, selected root divisor and Pollack–Pomerance counting; director checked derivation and controls.",
+      "source": "../literature/ultra-20261206/kernel-fifth.md",
+      "depends_on": [
+        "shifted-divisor-sum-terminal-exponent-count"
+      ],
+      "candidate_scope_and_significance": "Controls balanced arbitrary-height inputs without a common-order or exponent deficit assumption.",
+      "open_obligation": "No upper bound for all inputs or unrestricted kernel and no witness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

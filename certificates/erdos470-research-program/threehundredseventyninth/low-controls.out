@@ -1,0 +1,8 @@
+primes bounded by 1200 heights 1 through 6
+('gap', 2, 1, 1) 14
+('gap', 3, 1, 1) 4
+('low', 2) 2881
+('low', 3) 1150
+first formal fixtures by branch {(2, 1, 1): (21, 23, 149, 66), (3, 1, 1): (35, 43, 47, 34)}
+8P-3 candidates [5, 125]
+admissible modular fixtures checked 2662

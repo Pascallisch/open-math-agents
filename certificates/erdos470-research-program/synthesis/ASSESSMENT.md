@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R379 eliminates every repeated exterior exponent in the normalized deficiency-three two-prime route. Only two singleton primes and one exact low excess survive; every square normalizer is now excluded on this route. A separate unrestricted-height theorem gives a fifth-root count for exact inputs at fixed kernel in two constructor equations. [R379 proofs](../threehundredseventyninth/RESUME.md)
+
 R378 reopens the square-h odd gap after a sign correction. A direct three-row proof covers the high excess under the two-prime hypotheses, and two affine construction lanes admit a unified radical-based search with repeated exponent successors. The D18 size bound here applies only to the rough central family. [R378 proofs and evidence](../threehundredseventyeighth/RESUME.md)
 
 R377 uses the exact E942 equality to bound a dominant coefficient, excludes dominance at 317 for every kernel and at 631 and 1171 for kernel 1171, and obtains four disjoint sieve fibres for height-uniform dominant even bases. The nondominant region remains open. [R377 proof and evidence](../threehundredseventyseventh/RESUME.md)

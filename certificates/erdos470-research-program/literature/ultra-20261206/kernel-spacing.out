@@ -1,0 +1,2 @@
+all odd roots <=40000 with maximal prime to fifth <= root cubed 7354 with repetitions 2594
+actual synthetic unit-shift tests with shared kernel base and nonunitary d [(3, 27, 3, 27, 3, 3280), (5, 125, 5, 125, 5, 97656), (7, 245, 7, 49, 7, 19608), (11, 605, 11, 121, 11, 177156)]

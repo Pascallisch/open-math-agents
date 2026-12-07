@@ -1,0 +1,9 @@
+J 2 normalized conic -4*r**2 - r*t - 3*r + 6*t**2 - 2
+J 4 normalized conic -8*r**2 - 5*r*t - 7*r + 6*t**2 - 4*t - 4
+reduced positive y upper bound 10930 superset of seeds [(-20, 8), (20, 8), (-113, 11), (113, 11), (-2708, 184), (2708, 184), (-5405, 367), (5405, 367), (-7615, 517), (7615, 517), (-86603, 5879), (86603, 5879)]
+seed/parity -20 8 1 r mod 12 8 y mod 12 8 obstruction mod 12 4
+seed/parity -113 11 0 r mod 12 11 y mod 12 11 obstruction mod 12 10
+seed/parity 2708 184 0 r mod 12 0 y mod 12 4 obstruction mod 12 8
+seed/parity 5405 367 1 r mod 12 3 y mod 12 1 obstruction mod 12 8
+seed/parity -7615 517 1 r mod 12 3 y mod 12 7 obstruction mod 12 2
+seed/parity -86603 5879 1 r mod 12 11 y mod 12 5 obstruction mod 12 4
