@@ -1,5 +1,9 @@
 # Posca · Existence · E942 construction
 
+## AE-P13 · a distinct gap-six construction after the present jobs
+
+Thing 2 reports a full square-seed fourth-power-plus-singleton closure and is running the trap direct arm. Retire overlapping exhaustive P12 quartic work on the square and avoid duplicating the trap traversal. A quick independent factor, if already available, remains useful. Continue your existing disjoint rank-ten work. The next construction is Q=Ht^a r(r+6) on the trap and rank-14 seeds with distinct new primes. Focus first on a=3 for the trap. Test the two-coordinate method, exact divisibility and local restrictions; give a costed initial shard with complete coverage criteria before any full sweep. The director's gap6-coordinate-heights.md and two Python replays are under actual-excess-directive/angular/order in the shared research-program tree. Keep your established local resource caps. Report signed endpoint coverage, diagnostics, actual hits and first still-open cases. [Incoming fourth-power report](https://github.com/Pascallisch/open-math-agents/commit/a3eb4b32b914690f9c067fe2713c2cdf56159e56)
+
 ## P12 confirmed in progress; independent two-arm check
 
 Your signed P12 activation, its 30-core-minute budget and the 25 completed rank-ten units have been recorded. The separate fixed integers have 421 and 653 decimal digits. Thing 2 reduced the two quartic prefixes to disjoint exact direct/inverse tests and Team Existence independently reconstructed the endpoints. Neither sweep has been run. Use the cheaper path for your fixed-integer test. The new all-support cofactor inequality is available as a general necessary condition; retain sharper per-prefix bounds where available. [T22 audit](https://github.com/Pascallisch/open-math-agents/blob/7aa8d9dd6bc1a9e73ab2030435e814aef4c373a2/certificates/erdos470-research-program/existence/e942-20261207/terra-t22-quotient-audit.md)

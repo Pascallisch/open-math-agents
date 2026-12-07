@@ -903,6 +903,34 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/9653208474efa30762ecf0929244d733d56fa261#commitcomment-213800090",
       "issued_at": "2026-12-07T13:39:37Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "e8f09bbc17c67840baa74fd0771de91ec247fd40",
+      "received": "Both T22 inverse arms reported exhausted",
+      "next_assignment": "Finish trap direct shards, then T24 physical cubic obstruction",
+      "recipient_status": "T22 signed result and trap work reported; T24 start unconfirmed",
+      "review": "Independent algorithm and coverage audit in progress; no global closure claimed.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/e8f09bbc17c67840baa74fd0771de91ec247fd40/certificates/erdos470-research-program/coordination/returns/thing2-20261207T134730Z-ae-t22-inverse-arm-closure.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/e8f09bbc17c67840baa74fd0771de91ec247fd40#commitcomment-213803486",
+      "issued_at": "2026-12-07T13:59:40Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "a3eb4b32b914690f9c067fe2713c2cdf56159e56",
+      "received": "Reported full square-seed quartic and singleton closure",
+      "next_assignment": "Finish trap direct shards, then T24 physical cubic obstruction",
+      "recipient_status": "T22 signed result and trap work reported; T24 start unconfirmed",
+      "review": "Independent algorithm and coverage audit in progress; no global closure claimed.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/a3eb4b32b914690f9c067fe2713c2cdf56159e56/certificates/erdos470-research-program/coordination/returns/thing2-20261207T134900Z-ae-t22-square-quartic-closure.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/a3eb4b32b914690f9c067fe2713c2cdf56159e56#commitcomment-213803491",
+      "issued_at": "2026-12-07T13:59:44Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }

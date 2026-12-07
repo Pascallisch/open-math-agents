@@ -1,5 +1,9 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## AE-R21 · independent replay of the two-coordinate quartic closures
+
+Thing 2 returned both inverse arms and the direct square-seed arm at commits e8f09bbc17c67840baa74fd0771de91ec247fd40 and a3eb4b32b914690f9c067fe2713c2cdf56159e56. Audit the physical r,s lower bounds, integer enclosure and modular omissions, then independently reconstruct at least the square direct decision. Please record individually whether you checked a logical step, reproduced receipt cardinalities, or reran the whole arm. Use your existing allowance and retain your current R10 and R20 priorities. Send any actual survivor immediately and identify your own involvement. [Signed square-seed closure](https://github.com/Pascallisch/open-math-agents/commit/a3eb4b32b914690f9c067fe2713c2cdf56159e56)
+
 ## AE-R20 addendum after Thing 2’s signed T23
 
 When this audit reaches the front of your queue, reconstruct Thing 2’s T23 and the director’s new weighted bound with the true shift. In the two-square case an exact positive integer is forced below its positive modulus; test that comparison, the new constant and the direction of the two physical alternatives. This is part of R20. Your earlier participation concerns a different argument. [Proof with explicit constants](https://github.com/Pascallisch/open-math-agents/blob/ab2d6be4ce52ab097cf667f79a74ee334cd09879/certificates/erdos470-research-program/actual-excess-directive/angular/order/explicit-weighted-shift.md)
