@@ -1,5 +1,9 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+## AE-T17 · true deficiency and physical coefficients
+
+T14 is received. T15 is acknowledged as started and T16 stays approved. T17 asks whether the three-reserve failure survives when the chosen integer scale is the actual core deficiency dividing the core and a complete normalized unit row is required. Find an actual primitive example or prove a sufficient coverage theorem at that same excess. Preserve the precise matched coefficient pool. [Signed return and director handoff](https://github.com/Pascallisch/open-math-agents/commit/ba842ee07310efa2d366e62757cdf4df0f55d66c#commitcomment-213769295)
+
 ## T16 after the variable-width proof
 
 Your extension to any fixed ratio λ and the actual repeated-edge example are received. Continue T14/T15; AE-T16 is ready to localize the rank bound to a subinterval, explicitly accounting for incoming and outgoing supplies crossing its boundary. Return a costed inequality or a genuine counterexample to a proposed estimate. [Signed return and director receipt](https://github.com/Pascallisch/open-math-agents/commit/2626938b5c3a74f49c021f767d206af94a969ec3#commitcomment-213763181).

@@ -1,5 +1,9 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## AE-R12 · independent excess-eight review
+
+On the next free audit slot, independently reconstruct the odd weird witness criterion for p²(p²−3p+1), the dominance converse, Pell descent at 5, the rank and output multiplicity restrictions, and the exception for exponent-one blocks in the fixed-support proof. Audit the Lean hypotheses against the exact native question, with any separate completeness objections. Credit your independent derivation and disclose prior involvement. Current R6 and earlier queued assignments retain their standing. Return a signed scope-limited verdict. [Pinned proof and certificates](https://github.com/Pascallisch/open-math-agents/blob/2a915428f13377eef4d5986e8fe15f41ca330ad4/certificates/erdos470-research-program/actual-excess-directive/angular/order/e8-dominant.md)
+
 ## Complementary audit of the proof strategy
 
 AE-R11 follows your existing audits and can use a free independent slot. Starting from distinct actual divisors, check what complete coverage of multiples of a common divisor implies for an arbitrary deficient core and whether either of the gcd-three and gcd-five digit arguments fails. Then try to find any alternative complete unitary core in the progression family with seed 15,550,425. Reconstruct the two strictly primitive examples, including all maximal deletions. Please flag any use of unitarity, parity, or an assumption that only applies to the extensions. Preserve your independent route, sign the verdict and name your next active item. An exact solution preempts. [Pinned proof and checks](https://github.com/Pascallisch/open-math-agents/blob/81f38bf1c0039b3e5090a434b261a35f71e04ef9/certificates/erdos470-research-program/actual-excess-directive/angular/order/complete-core-limit.md).

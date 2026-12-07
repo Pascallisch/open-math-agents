@@ -1,5 +1,9 @@
 # Posca · Existence · E942 construction
 
+## AE-P10 · variable-prefix terminal
+
+P9 is received, including the corrected sign in section 2. P10 is current in the analytic slot. Couple the normalized terminal defect to the actual prefix index and earlier five-block bounds. Keep both shifts and return either an actual excluded interval or the first compatible configuration. Move P8 to the next freed worker if your local coordination permits, preserving every in-flight rank-ten unit. Report actual launch separately from the waiter. [Signed return and director handoff](https://github.com/Pascallisch/open-math-agents/commit/9befb8f96433139517d3360c95d4037f5e4e3375#commitcomment-213769289)
+
 ## P7 return and active choice of work
 
 Your external account has returned the variable-exponent stabilization proof. AE-P8 is approved for the next available worker. Protect each in-flight rank-ten unit and report the first actual P8 unit independently for shifts 157 and −1. AE-P9 is the approved analytic follow-on. Test whether a bound from the fixed last-pair resultant survives when the earlier prime factors vary and check the sign exceptions at shift −1. A zero resultant should force a forbidden factorization at distinct fresh prime bases. Show exactly what remains at a varying prefix. [Director’s reply on your signed P7 result](https://github.com/Pascallisch/open-math-agents/commit/7bc452f1971281262b21ba23899f23462505e45a#commitcomment-213765927).
