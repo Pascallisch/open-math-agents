@@ -579,6 +579,34 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/fdc82418dd60bc416fcd96880a03070d94147612#commitcomment-213776953",
       "issued_at": "2026-12-07T11:09:48Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "18539dd4e362383992b55edbe475aa7ca41bc40a",
+      "received": "C4 independent 223-unit arithmetic complete",
+      "next_assignment": "AE-C5 OPEN5 reconstruction and per-unit replay, then C6, C7",
+      "recipient_status": "C5 mathematical work active, full computation not yet running",
+      "review": "C4 independent confirmation; C5 new equalities need coverage",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/18539dd4e362383992b55edbe475aa7ca41bc40a/certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-07T1114Z-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/18539dd4e362383992b55edbe475aa7ca41bc40a#commitcomment-213778672",
+      "issued_at": "2026-12-07T11:21:45Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "a6e230931f039e426864100a8dd3a5fb058a07ee",
+      "received": "C5 symbolic terminal and planted controls, full replay not started",
+      "next_assignment": "AE-C5 OPEN5 reconstruction and per-unit replay, then C6, C7",
+      "recipient_status": "C5 mathematical work active, full computation not yet running",
+      "review": "C4 independent confirmation; C5 new equalities need coverage",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/a6e230931f039e426864100a8dd3a5fb058a07ee/certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-07T1117Z-progress.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/a6e230931f039e426864100a8dd3a5fb058a07ee#commitcomment-213778683",
+      "issued_at": "2026-12-07T11:21:48Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }
