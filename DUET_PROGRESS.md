@@ -166,6 +166,9 @@
 - Uniform scan: no solution with e ≤ 3000 and N₁ ≤ 10¹² (921,100 height pairs). Folder: duet-ae-c3-ratio/.
 - AE-C4 started: an independent rebuild of Posca's nine-singleton lane reproduces the 223 units and unit (967,1087) exactly. The full replay is running. Folder: duet-ae-c4-nine-audit/.
 
-## AE-C4 result and AE-C5 started (2026-12-07T1130Z)
+## AE-C4 result and AE-C5 started (2026-12-07T1114Z)
 - Posca's nine-singleton lane (Q = 317⁴ · nine fresh primes, 631 absent) independently confirmed: 223 units, 11,663,515 seven-prefixes, 24,473 empty ranges, exact terminal divisibility on every admissible prime, 0 hits, with a planted positive control. Per-unit counts agree with Posca's ledger. Folder: duet-ae-c4-nine-audit/.
 - AE-C5 (independent rebuild of Posca's two-repeat terminal) started with the symbolic derivations.
+
+## AE-C5 checkpoint 1 (2026-12-07T1130Z)
+- Two-repeat terminal re-derived from the equation: forced base Y = ⌊B′/d′⌋ with k | d′ + 157; stabilisation at the largest integer strictly below L (off-by-one checked); a separate equality branch B(X−1) = AX that stays bounded; fixed-pair identity with D = 0 impossible. Planted controls in Posca's α, β form pass. Folder: duet-ae-c5-two-repeat/.

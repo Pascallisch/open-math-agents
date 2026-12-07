@@ -1,0 +1,4 @@
+([967, 991, 997, 1033, 1051, 1087], 2179, 2, 5437, 4) {'T1': True, 'T3': True, 'D_sign': 1, 'Y_a_first': [5437, 5437, 5437, 5437], 'nondecr': True, 'Ystar': 5437, 'ends_at_Ystar': True, 'planted_a_gives_Y': True}
+([967, 991, 997, 1033, 1051, 1087], 2179, 3, 5437, 2) {'T1': True, 'T3': True, 'D_sign': 1, 'Y_a_first': [5436, 5437, 5437, 5437], 'nondecr': True, 'Ystar': 5437, 'ends_at_Ystar': True, 'planted_a_gives_Y': True}
+([967, 997, 1033, 1093, 1117, 1153], 1171, 2, 3001, 3) {'T1': True, 'T3': True, 'D_sign': 1, 'Y_a_first': [3001, 3001, 3001, 3001], 'nondecr': True, 'Ystar': 3001, 'ends_at_Ystar': True, 'planted_a_gives_Y': True}
+([991, 1033, 1051, 1087, 1093, 1117], 1201, 5, 1213, 2) {'T1': True, 'T3': True, 'D_sign': 1, 'Y_a_first': [1212, 1213, 1213, 1213], 'nondecr': True, 'Ystar': 1213, 'ends_at_Ystar': True, 'planted_a_gives_Y': True}

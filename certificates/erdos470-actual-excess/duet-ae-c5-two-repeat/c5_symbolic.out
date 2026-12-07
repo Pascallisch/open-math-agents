@@ -1,0 +1,5 @@
+T3: (Dz-AY)(Dw-AX) - RHS == D * (X-1)(Y-1)*(equation defect), 2000 random cases: True
+planted K = 574940914592348581308899188024666279185688659063 (sign +, digits 48)
+T1 at the plant: d1 > 0: True  0 < k < d1: False  identities: True  floor(B1/d1) == Y: False
+T3 at the plant: D = 1640624182475581506104852916838664  identity: True
+T2: L = 14697.848717, largest integer below L = 14697, Y_a for a=2..12: [14697, 14697, 14697, 14697, 14697, 14697, 14697, 14697, 14697, 14697, 14697]  nondecreasing: True  final == Ystar: True
