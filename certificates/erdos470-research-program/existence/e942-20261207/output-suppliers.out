@@ -1,0 +1,5 @@
+finite mass superset and guaranteed first bases 134 [631, 8191, 10111, 49927, 131071, 524287, 2588671]
+full mass < 1837/10^6 True
+minimum nonsmooth block counts and corresponding largest-base caps [('631 singleton', 5, 2502), ('631 absent', 6, 1040), ('631 higher', 6, 2504)]
+no-631 minimum case forces singleton blocks 8191 10111
+minimum blocks supplying any odd output prime, with/without 631 6 7

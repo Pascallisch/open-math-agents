@@ -1,0 +1,5 @@
+six-base menu [947, 953, 967, 971, 977, 983, 991, 997, 1009, 1013, 1019, 1021, 1031, 1033, 1039]
+optional singleton superset through 10^14 [49927, 131071, 524287, 2588671, 12781567, 77900161, 2147483647, 4038975487, 13088325631, 19942441471, 258494431231, 486174911041, 1276316254207, 81684240269311]
+infinite remainder reciprocal cap 1/250000000000000
+target {'supports': 5005, 'nodes': 5381, 'initial nonempty intervals': 42, 'singleton branches': 140, 'height branches': 48} unresolved 0
+planted shifted equality kept 1 boxes

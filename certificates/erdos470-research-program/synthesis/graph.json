@@ -10510,6 +10510,20 @@
         "mixed-width-thirty-first-triple-closed"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "all-primes-two-79-output-classification",
+      "status": "elementary proof and exact 54-prime boundary independently checked by director and Team Existence; external review pending",
+      "statement_and_hypotheses": "For any odd prime p and positive h, σ(p^h) has all prime factors in {2,79} if and only if h=1 and p+1=2^a79^b with a≥1 and b≥0.",
+      "attribution": "Team Existence cyclotomic reduction and exclusions at heights 2 and 12; director all-odd-prime extension and independent proof review, separately reproduced by Team Existence.",
+      "source": "../existence/e942-20261207/smooth-block-classification.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Replaces all even-height branches by an exact singleton description wherever such output support is imposed, at all input ranks.",
+      "open_obligation": "Couple the remaining blocks with other output primes in the equality 104σ(Q)=105Q+157.",
+      "combine_with": [
+        "adjacent-D6-two-targets-and-315-E942-witness"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
