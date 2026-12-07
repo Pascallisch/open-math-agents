@@ -1,0 +1,3 @@
+minimum e=4 fixed signs: [(11, 1), (311, -1), (2961121, 1)]
+scope 943..100000: prime, elementary, one-block norm, e=4-mask counts [9432, 386, 130, 16]
+surviving local profiles [1171, 4651, 4723, 7723, 9931, 11443, 15643, 27427, 43003, 49747, 52963, 57667, 60427, 61051, 79843, 96331]

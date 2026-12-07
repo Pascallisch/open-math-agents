@@ -9976,6 +9976,23 @@
       "open_obligation": "Nondominant cases and remaining exponent heights remain, with no increase in the finite exclusion.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-reverse-valuation-and-norm-tests",
+      "status": "independently audited rank-free arithmetic filters and director exact local controls",
+      "statement_and_hypotheses": "For the core 315 exact E942 witness equation, Q=317^e V implies e=v_317(26σ(V)+12403), then an exact residual quotient test. Splitting tests attach to all sigma factors and every odd-exponent r+1 block. Both methods transfer to the general adjacent D6 second target without height or rank restrictions.",
+      "attribution": "Director general and E942 synthesis; Thing 2 prior valuation technique; Duet prior C51 norm technique; Team Nonexistence independent identities, unit and sign audit",
+      "source": "../threehundredseventythird/e942-reverse-and-norm.md",
+      "depends_on": [
+        "adjacent-D6-two-targets-and-315-E942-witness"
+      ],
+      "candidate_scope_and_significance": "Eliminates independent exponent scanning over the mandatory least prime and gives both fixed and variable quadratic-character masks.",
+      "open_obligation": "An exact equality, or an unbounded obstruction to the surviving arithmetic profiles, is still needed.",
+      "combine_with": [
+        "thing2-terminal-valuation-inverse",
+        "duet-c51-nonsquare-norm-links"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
