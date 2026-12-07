@@ -13838,6 +13838,21 @@
       "open_obligation": "Remove one of the seven bounded-height cases at the same excess or give an independently verified witness.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-h-d30-two-singletons-closed",
+      "status": "Terra Nonexistence II proof independently reviewed by director",
+      "statement_and_hypotheses": "For fixed H dividing P with the inherited center, deficiency 30, fresh primes q<r and both one-copy deletions deficient, N=Pqr with actual E≥954 is semiperfect. No hypothesis on the q,r gap remains.",
+      "attribution": "Terra Nonexistence II, director independent row and inequality review; prior near-pair theorem by director",
+      "source": "../first-abundance/actual-excess-ii/singleton-d30-wide-row.md",
+      "depends_on": [
+        "fixed-h-wide-pair-seven-height-menu",
+        "fixed-h-wider-exterior-pair-all-heights"
+      ],
+      "candidate_scope_and_significance": "Eliminates the (1,1) cell at d=30 for all prime sizes and true excess ≥954.",
+      "open_obligation": "Handle actual E<954 separately and the other six height pairs.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
