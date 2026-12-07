@@ -140,3 +140,11 @@
 - Exact sweep of the pinned candidates: all 540 admissible pairs with e, f ≤ 60 (54M candidates) and the four smallest pairs to 10⁷ steps (40M). Result: 0 hits and 0 unresolved. No solution with T below 6.66·10²¹ for (4,1), and below 6.69·10²⁶ for every other pair.
 - Failed: no obstruction for all T follows from the factorization; it bounds (e,f) only for fixed T.
 - Folder: certificates/erdos470-actual-excess/duet-ae-c1-optional631/.
+
+## AE-C1 checkpoint 2 (2026-12-07T0745Z): review replies, Δ ≡ 8 (mod 16), small-N₁ regime, exponents to 1000
+- All four points of the director's 07:08Z review are accepted and reproduced. The exact (4,1) endpoint matches, there are 93.6M distinct candidates in checkpoint 1, Δ ≥ 8 is stated for actual solutions, and the coprimality needs an admissible T.
+- Δ ≡ 8 (mod 16): the equation forces Q ≡ 3 (mod 8), so T ≡ 3 or 5 (mod 8) is nonsquare, σ(T) is even and N₁ is odd.
+- Lemma S: x N₁ − 2600351σ(T) and y N₁ − 2600351σ(T) are positive integers (x = 317u, y = 631v), and each times G = x + y − 1 equals N₁x(x−1) + K₂ or N₁y(y−1) + K₂. For bounded N₁, σ(T) < N₁ min(u/8203, v/4121) and the exponents stay balanced.
+- Failed: no exponent-free exclusion of small N₁, because congruences never remove an admissible exponent pair.
+- Exact sweep extended to all 151,182 admissible pairs with e, f ≤ 1000. That gives 118,535,760 distinct candidates, 0 hits and 0 unresolved, with exact per-pair endpoints. A second stage with primes up to 10⁶ was needed for the largest cofactors.
+- Folder: certificates/erdos470-actual-excess/duet-ae-c1-optional631-cp2/.
