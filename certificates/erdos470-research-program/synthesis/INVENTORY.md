@@ -1409,3 +1409,7 @@ The signed-residue progression refinement and independent prime-list check are n
 Resumption 208 adds a signed-base pairing proof, a two-output envelope, jointly audited floor-core certificates, the base-5 output size replay and the last two exact residual gcd checks.
 
 [Main proof and exact controls](../twohundredeighth/two-large-outputs-no-gcd.md) · [Independent audit](../twohundredeighth/independent-audit.md)
+
+## December 7 actual-excess program
+
+Reviewed the original directive, R236, R241, R355, R372, R374 and R376. The current roster, open obligations and authorship are in the new program. The supply identity and its first limiting profile have distinct review statuses in the graph. [Director’s comparison](../actual-excess-directive/comparison.md)

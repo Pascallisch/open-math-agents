@@ -10294,6 +10294,55 @@
       "open_obligation": "Obtain useful control of the other factors or an actual completion.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-excess-prime-supply-identity",
+      "status": "established Euler-factor identity, independently reconstructed",
+      "statement_and_hypotheses": "Let N=KT with gcd(K,T)=1, K deficient, T>1, and N abundant. For t=(2K−σ(K))/(2K), u=E/(2N), and c_i=1−p_i^a/σ(p_i^a) over the full exterior prime powers, (1−t)/(1+u)=∏(1−c_i). This determines the exact losses in the reciprocal bound t<r/q.",
+      "attribution": "Nonexistence I and director",
+      "source": "../actual-excess-directive/comparison.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Uses the same actual E and exponents as the additive test; no rank or size restriction.",
+      "open_obligation": "Bound the losses strongly enough for a simultaneous miss across arbitrary K and T.",
+      "combine_with": [
+        "excess-forbidden-middle-prime-band"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-excess-first-tight-level",
+      "status": "necessary asymptotic profile, director arithmetic cross-check; independent referee pending",
+      "statement_and_hypotheses": "For hypothetical E=2 and three exterior primes with bounded q²(3/q−t) as q→∞, the smallest possible limiting level from spacing and height is 11, requiring offsets 0,2,6 and all exterior exponents at least two. With 3|K the two endpoint exponents are even and the middle exponent is not 2 mod 3.",
+      "attribution": "Nonexistence I for level and offsets; director for the 3|K restriction",
+      "source": "../actual-excess-directive/comparison.md",
+      "depends_on": [
+        "actual-excess-prime-supply-identity"
+      ],
+      "candidate_scope_and_significance": "Excludes three exact squares in the tightest regime when 3 divides K.",
+      "open_obligation": "Neither existence of a suitable K nor exclusion of other levels is established.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-excess-shared-gap",
+      "status": "open mathematical obligation",
+      "statement_and_hypotheses": "Show that for every odd strictly primitive abundant N one of the exact proper-divisor layers covers E=σ(N)−2N, or exhibit one admissible integer for which every layer misses. At E=2 all layers miss by oddness alone, so exclude the actual equation or exhibit its solution.",
+      "attribution": "Pascal Wallisch strategy, director synthesis and both nonexistence leads",
+      "source": "../actual-excess-directive/PROGRAM.md",
+      "depends_on": [
+        "primitive",
+        "actual-excess-prime-supply-identity"
+      ],
+      "candidate_scope_and_significance": "Connects abundance constraints with simultaneous misses at the same integer and excess.",
+      "open_obligation": "Produce incompatible quantitative constraints on all surviving cores, including sparse, repeated and coprime profiles.",
+      "combine_with": [
+        "odd-prime-tail-baker-harman-closure",
+        "normalized-lattice-terminal-certificate",
+        "adjacent-D6-two-targets-and-315-E942-witness"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
@@ -10328,6 +10377,10 @@
         [
           "reverse-mixed-first-boundary-witness-lattices",
           "prime outputs and an exact σ(H)=2H−10 core"
+        ],
+        [
+          "adjacent-D6-two-targets-and-315-E942-witness",
+          "an admissible exact solution of 104σ(Q)=105Q+157"
         ]
       ]
     },
@@ -10337,6 +10390,14 @@
       "cases": [
         "all ordered pairs below the half-threshold",
         "at least one exceptional ordered pair: y or H is deficient-perfect"
+      ],
+      "prerequisite": "primitive"
+    },
+    {
+      "target": "negation of Erdos470.erdos_470.parts.i",
+      "logical_form": "universal alternative",
+      "cases": [
+        "actual-excess-shared-gap for every primitive odd abundant N"
       ],
       "prerequisite": "primitive"
     }

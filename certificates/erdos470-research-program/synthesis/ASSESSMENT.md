@@ -751,3 +751,7 @@ The mixed-progression refinement now makes the 32-total even-exponent conclusion
 Without any gcd assumption on the two output primes above 313, the first three even-count strata now all close. A signed repunit pairing permits at most one elevated small Mersenne. Saturation masks and actual semiperfect subcores close the elevated cases, and a finite small-output order analysis resolves the 13 residual non-elevated masks. Three or more even exponents remain open.
 
 [Main proof and exact controls](../twohundredeighth/two-large-outputs-no-gcd.md) · [Independent audit](../twohundredeighth/independent-audit.md)
+
+## December 7 actual-excess program
+
+The common comparison keeps the actual E fixed across both proof tracks. The first tight three-exterior profile at E=2 survives the initial tests. If 3 divides K, three squares cannot realize that profile. The exact E=942 equation remains the constructive target. [Director’s comparison](../actual-excess-directive/comparison.md)
