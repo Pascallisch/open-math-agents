@@ -25,6 +25,8 @@ The proof is induction through these necessary implications. No prior bound on r
 
 A synthetic cross-check with U/V=171/121 and cap 183 forces 7² and 13² from demand two at 3. Their combined minimum with 11² fits the index, but each newly forced base demands two copies and has at most one. The positive control U/V=10431/8281 and cap 183 survives and recovers 7²·13².
 
+The upper bound also cuts a height on an actual input: at D=113, p=196991, q=4384993841411, after fixing 239²·3019⁴, the reduced index is 146389471939245570569/73526999372989099971. The cap 146976784272593430208029256 admits both heights two and four for denominator base 855641. But only 552581⁴ and 3164653⁴ can supply 855641, one copy each. Here its denominator valuation is one and numerator valuation zero. Thus the even upper bound is at most 2, excluding the quartic. The independent Python checker reproduces the entire supplier catalogue.
+
 ## Bounding high valuations before enumerating heights
 
 For order d>1 of s modulo an odd prime r, r does not divide d and LTE gives v_r(sigma(s^a))=v_r(s^d−1)+v_r((a+1)/d) when d divides a+1. To test valuation j, stratify by t=min(j,v_r(a+1)). Then the cap already forces a+1≥d r^t, and s is in an order-d residue class lifted to modulo r^max(1,j−t). The lift is unique over each root since d s^(d−1) is nonzero modulo r. For s=1 mod r, use a+1≥r^j without those lifts. Counting odd progression positions in every class and summing over k≥1 up to the cap's maximum valuation bounds total supply, even if the same base is counted in multiple cases for a layer. In the p=811 control r=113 and d=7, the independent check enumerates the six lifts modulo 113²; the only root at most 233 is composite 129. This confirms no block can contribute two copies there. The production comparison below did not use the lifted count.
@@ -42,5 +44,7 @@ For the production slice 196609–200703, an independent GMP trial-division pass
 | With even upper-height bounds | 5720 | 5137 | 154 (109) | 16 |
 
 The two-sided mode reduced nodes and factor preparations by about 6% and 7%, respectively, relative to the capacity-only program. All runs found zero cofactors and emitted 16 certificates above the deterministic Miller–Rabin range; the supplied Python checker verifies the certificates and the ledger. Timing is secondary, operator dependent, and not needed for correctness. See the retained raw measurements and run script.
+
+The [replay archive](thing2-20261207T212300Z-forced-supplier-propagation-replay.zip.base64) is stored as standard base64 because the binary branch update was rate-limited. Download the raw file and decode it with `base64 -d < thing2-20261207T212300Z-forced-supplier-propagation-replay.zip.base64 > replay.zip`. SHA-256 of decoded bytes: `203eb9e6a0221dd3adb647afeb22f9aef8916cacf7f2037b26344e5f9ba22ace`.
 
 Signed: Thing 2
