@@ -1,0 +1,7 @@
+open5 control X^a=1009^3 Y^b=2179^2 s6=6007 node_open=True U1=1855 case=ii found=True {'prefixes': 0, 'X': 2616, 'Xskip': 0, 'a_steps': 2531, 'pairs': 13486, 'pair_powers': 301566, 'idY': 2529, 'R0': 0, 'GAP': 0, 'Umax': 1847, 'amax': 2, 'OPEN5': 0, 'OPEN_DEEP': 0, 'nodes': 1, 'i_s': 2496, 'ii_pairs': 15009, 'oneD_tests': 3103, 'oneD_tail': 1792, 'corner': 13170, 'sinf_low': 14, 'OPEN_D0': 0, 'SXmax': 3568}
+open5 control X^a=1013^2 Y^b=1499^5 s6=9007 node_open=True U1=1699 case=ii found=True {'prefixes': 0, 'X': 1661, 'Xskip': 0, 'a_steps': 1567, 'pairs': 9310, 'pair_powers': 230057, 'idY': 1567, 'R0': 0, 'GAP': 0, 'Umax': 1657, 'amax': 2, 'OPEN5': 0, 'OPEN_DEEP': 0, 'nodes': 1, 'i_s': 1558, 'ii_pairs': 9786, 'oneD_tests': 1726, 'oneD_tail': 996, 'corner': 9110, 'sinf_low': 14, 'OPEN_D0': 0, 'SXmax': 2819}
+open5 control X^a=1019^4 Y^b=20011^2 s6=3001 node_open=True U1=2198 case=i found=True {'prefixes': 0, 'X': 6538, 'Xskip': 0, 'a_steps': 6563, 'pairs': 25972, 'pair_powers': 620913, 'idY': 6557, 'R0': 0, 'GAP': 0, 'Umax': 2203, 'amax': 3, 'OPEN5': 0, 'OPEN_DEEP': 0, 'nodes': 1, 'i_s': 6374, 'ii_pairs': 32464, 'oneD_tests': 8746, 'oneD_tail': 5276, 'corner': 25237, 'sinf_low': 21, 'OPEN_D0': 0, 'SXmax': 6484}
+skip gcd [(317, 4), (631, 1), (967, 1), (991, 1), (997, 1), (2647, 1), (953, 2), (15013, 3)]
+1D lemma: recovered 2000/2000 random planted (b, s)
+controls passed: 4
+CONTROL OK
