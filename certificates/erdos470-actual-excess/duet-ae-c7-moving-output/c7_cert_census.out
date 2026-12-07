@@ -1,0 +1,4 @@
+L values (prime, < 10^18, from a base r < 100000): 1853
+excluded (U(L) < 2): 627; largest U among them 1.800020
+skipped (an odd d | L-1 above 3000): 1226; smallest skipped [9069133, 9250723, 9843907, 10378063, 10572253]
+not excluded: []

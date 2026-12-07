@@ -183,3 +183,6 @@
 
 ## AE-C7 checkpoint 1 (2026-12-07T1240Z)
 - Single non-Fermat output L: one repeated base can't reach index 2, so at least two bases must share L; two bases leave only {3, 5} and {3, 7}, and the equal-power cases 2·3ᵃ = 5ᵇ + 1 and 3ᵃ⁺¹ = 7ᵇ + 2 are excluded by congruences. Census over r < 10⁴, Φ_d(r) < 10³⁰⁰: 1,221 prime-power values, none shared. Open: unequal powers and three or more bases.
+
+## AE-C7 result (2026-12-07T1320Z)
+- C7 finished: the single non-Fermat output note checks out. Two bases with equal powers are excluded; unequal powers need a fixed-base Nagell–Ljunggren perfect power (none at prime exponent ≤ 50,000 except 11²). The smallest base fixes L. A per-L certificate excludes 627 of 1,853 candidate L below 10¹⁸ and none fails. Open: perfect powers above 50,000, three or more bases outside the searched range, and the large-d tail behind both. AE-C8 is next.

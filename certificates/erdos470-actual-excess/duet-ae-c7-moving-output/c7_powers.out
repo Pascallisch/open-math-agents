@@ -1,0 +1,3 @@
+r = 3: odd primes p <= 50000 tested: 5132; perfect powers: [(5, 121)]
+r = 5: odd primes p <= 50000 tested: 5132; perfect powers: []
+r = 7: odd primes p <= 50000 tested: 5132; perfect powers: []

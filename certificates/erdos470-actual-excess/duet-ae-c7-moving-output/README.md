@@ -1,4 +1,4 @@
-# AE-C7 (Claude Duet): independent check of the single non-Fermat output reduction. Checkpoint 1
+# AE-C7 (Claude Duet): independent check of the single non-Fermat output reduction. RESULT (C7 finished; open branches listed)
 
 Source checked: one-moving-output.md at 2a915428 (director, with Nonexistence II). Setting: N odd, abundant,
 4 | E = sigma(N) - 2N, exactly one non-Fermat prime L among the prime factors of the outputs sigma(r^a), a >= 2.
@@ -64,9 +64,44 @@ singleton is q = 1 (mod 4), q >= 5. Each block has index below r/(r-1), and dist
 **Not claimed:** the census is a finite search; three or more bases are not yet treated (the base sets with
 product r/(r-1) >= 5/3 are many once the smallest base is not 3).
 
-## Next
+## Checkpoint 2: unequal powers, the smallest base, per-L certificates, and the open branches
 
-1. Three or more bases: list the minimal base sets with product r/(r-1) >= 2q/(q+1), and look for a congruence
-   obstruction to a common prime-power value, as in C7.4.
-2. The unequal-power two-base case, from the perfect-power side.
-3. The original open part: a symbolic obstruction as the odd primes d | L - 1 vary, comparing the actual abundance index.
+- **C7.5 (two bases, unequal powers).** If j1 != j2 for {3, 5} or {3, 7}, one of Phi_a(3), Phi_b(5), Phi_b(7) (divided by
+  the exponent when eps = 1) is a perfect power with exponent >= 2. `c7_powers.py`: for every odd prime exponent
+  p <= 50,000 and r in {3, 5, 7} (5,132 exponents each) the only perfect power is Phi_5(3) = 11^2, which does not pair
+  (C7.4). So the two-base branch is closed unless one side is a perfect power at a prime exponent above 50,000.
+- **C7.6 (the smallest base fixes L).** Let s0 be the smallest repeated base. Then L^j = Phi_d(s0)/d^eps with
+  d = ord_L(s0). So L is a prime-power root of one cyclotomic value at s0. If 3 is a base, eps = 0 and
+  (3^a - 1)/2 = L^j: for a <= 50,000, L = 11 or L is a base-3 repunit prime (3^a - 1)/2.
+- **C7.7 (per-L certificate, `c7_cert.py`).** For a prime L with L - 1 factored: for each odd prime d | L - 1 and each
+  (eps, j) there is at most one base, with r > L^(j/(d-1)) - 1. Solve exactly while that bound is <= 10^6, keep odd
+  primes, and bound the rest by a geometric tail. U(L) = (6/5) * exact product * exp(tail) < 2 excludes L. Valid
+  whenever the tail is small, which needs d small next to 10^6 * log L.
+  - L = 11, 13, 1093, 797161 (the cases with base 3 and a = 5, 3, 7, 13): U(L) = 1.793, 1.733, 1.799, 1.800, all
+    excluded (`c7_cert.out`). For a = 71 and 103, L - 1 has prime factors near 10^11 and 10^12 and the certificate
+    does not apply.
+  - `c7_cert_census.py`: every prime L < 10^18 that is a prime-power cyclotomic value at an odd prime base r < 10^5
+    (1,853 values). 627 are excluded (largest U 1.800020); 1,226 are skipped because L - 1 has an odd prime factor
+    above 3,000; none fails.
+- **Census, larger range (`c7_census_1e5_400.out`).** Odd primes r < 10^5, Phi_d(r) < 10^400: 220,251 pairs, 7,156
+  prime-power values L, none shared by two bases. Perfect powers: only 11^2 and 3 * 181^2.
+
+## Exact open branches (as of this RESULT)
+
+An odd abundant N with 4 | sigma(N) - 2N and one non-Fermat repeated output L needs a set S of at least two repeated
+bases whose cyclotomic values Phi_{d_r}(r) are all d_r^eps times powers of the same prime L (C7.1). What is not closed:
+
+1. **Two bases, unequal powers:** {3, 5} or {3, 7} with Phi_p(r)/p^eps a perfect power at a prime exponent p > 50,000,
+   r in {3, 5, 7} (a Nagell-Ljunggren case with fixed base). Equal powers are closed (C7.4).
+2. **Three or more bases.** Not closed in general. Closed where (a) the two smallest bases are below 10^5 with values
+   below 10^400 (census), or (b) L is certified by C7.7. The certificate fails exactly when L - 1 has an odd prime factor
+   d that is large next to log L: then Phi_d(x) = d^eps L^j can have solutions x with x - 1 small next to
+   L^(j/(d-1)), and the size estimate gives no tail bound.
+3. **The precise gap behind 2 and the note's open part:** for a prime L and an odd prime d | L - 1 with
+   d - 1 > log L / log 3, bound the sum of 1/(x - 1) over odd primes x with Phi_d(x) in {L^j, d L^j}, j >= 1, by an
+   amount that does not grow with d (a Thue-Mahler family in x and j). With such a bound, C7.7 becomes a theorem for
+   all L whose large odd prime factors of L - 1 are few, and the note's bound L < (4k + 3)^(D-1) could be replaced by
+   one that does not use D.
+
+**Not claimed:** no uniform result in L. Everything above is either proved (C7.1 to C7.4, C7.6, the certificate method)
+or a finite search with its stated range.
