@@ -1,0 +1,20 @@
+(1) literal witnesses
+  N=945 E=30=2+2*2*7: 21+9  [rows 3 and 9 (no unit row)]
+  N=1575 E=74=2+2*4*9: 9+5+15+45  [rows 1 and 5]
+  N=146685 E=1542=2+2*2*385: 1155+231+105+33+15+3  [row 3 alone]
+  N=9661275 E=2602=2+2*4*325: 2025+405+81+65+25+1  [rows 1 and 81]
+  N=146685 E=1542=2+2*2*385: 1397+77+55+7+5+1  [rows 1 and 127]
+(2) CRT residue and size
+  N=945 u=3 v=5: c0=0; CRT form needs E>=v*sigma(R)=40: FAILS by size
+  N=945 u=5 v=3: c0=2 (C9 prediction 2); CRT form needs E>=v*sigma(R)=24: ok
+  N=1575 u=5 v=7: c0=0; CRT form needs E>=v*sigma(R)=91: FAILS by size
+  N=1575 u=7 v=5: c0=4 (C9 prediction 4); CRT form needs E>=v*sigma(R)=65: ok
+  N=146685 u=3 v=127: c0=0 (C9 prediction 0); CRT form needs E>=v*sigma(R)=73152: FAILS by size
+  N=146685 u=127 v=3: c0=0 (C9 prediction 0); CRT form needs E>=v*sigma(R)=1728: FAILS by size
+  N=9661275 u=3 v=367: c0=0; CRT form needs E>=v*sigma(R)=159278: FAILS by size
+  N=9661275 u=367 v=3: c0=235 (C9 prediction 235); CRT form needs E>=v*sigma(R)=1302: ok
+  identity c0 = sigma(R)(1+v-sigma(V)) mod u checked on 1563 (u single, V any) pairs of strictly primitive odd N <= 200000
+(3) row-chain interval lemma, brute force on synthetic cores
+  R=5005: U(R) contains [58,3001] (length 2944); lemma verified on admissible chains
+  R=6545: U(R) contains [123,3700] (length 3578); lemma verified on admissible chains
+  10 chain tests passed
