@@ -1,0 +1,36 @@
+v3(N) in [1, 2, 3, 4, 5, 6], E=6, N <= 50000000, table 1000, allow5=True: {'nodes': 846, 'gcd_cut': 223, 'excess_cut': 283, 'index_cut': 74, 'term_single': 8, 'term_power': 14, 'two_large': 6}, solutions 3
+8925 {3: 1, 5: 2, 7: 1, 17: 1}
+32445 {3: 2, 5: 1, 7: 1, 103: 1}
+442365 {3: 1, 5: 1, 7: 1, 11: 1, 383: 1}
+v3(N) in [1, 2, 3, 4, 5, 6], E=18, N <= 50000000, table 1000, allow5=True: {'nodes': 967, 'gcd_cut': 174, 'excess_cut': 338, 'index_cut': 95, 'term_single': 15, 'term_power': 20, 'two_large': 6}, solutions 4
+8415 {3: 2, 5: 1, 11: 1, 17: 1}
+31815 {3: 2, 5: 1, 7: 1, 101: 1}
+351351 {3: 3, 7: 1, 11: 1, 13: 2}
+20487159 {3: 2, 7: 1, 11: 1, 17: 1, 37: 1, 47: 1}
+v3(N) in [1, 2, 3, 4, 5, 6], E=26, N <= 50000000, table 1000, allow5=True: {'nodes': 304, 'gcd_cut': 148, 'excess_cut': 67, 'index_cut': 26, 'term_single': 3, 'term_power': 5, 'two_large': 4}, solutions 1
+78975 {3: 5, 5: 2, 13: 1}
+v3(N) in [1, 2, 3, 4, 5, 6], E=30, N <= 50000000, table 1000, allow5=True: {'nodes': 1026, 'gcd_cut': 200, 'excess_cut': 362, 'index_cut': 91, 'term_single': 15, 'term_power': 20, 'two_large': 6}, solutions 4
+945 {3: 3, 5: 1, 7: 1}
+7425 {3: 3, 5: 2, 11: 1}
+437745 {3: 1, 5: 1, 7: 1, 11: 1, 379: 1}
+20355825 {3: 1, 5: 2, 7: 2, 29: 1, 191: 1}
+v3(N) in [1, 2, 3, 4, 5, 6], E=36, N <= 50000000, table 1000, allow5=True: {'nodes': 967, 'gcd_cut': 174, 'excess_cut': 340, 'index_cut': 95, 'term_single': 6, 'term_power': 25, 'two_large': 6}, solutions 1
+2205 {3: 2, 5: 1, 7: 2}
+v3(N) in [1, 2, 3, 4, 5, 6], E=6, N <= 27000000, table 300, allow5=True: {'nodes': 654, 'gcd_cut': 178, 'excess_cut': 208, 'index_cut': 51, 'term_single': 8, 'term_power': 11, 'two_large': 18}, solutions 3
+8925 {3: 1, 5: 2, 7: 1, 17: 1}
+32445 {3: 2, 5: 1, 7: 1, 103: 1}
+442365 {3: 1, 5: 1, 7: 1, 11: 1, 383: 1}
+v3(N) in [1, 2, 3, 4, 5, 6], E=18, N <= 27000000, table 300, allow5=True: {'nodes': 730, 'gcd_cut': 130, 'excess_cut': 244, 'index_cut': 66, 'term_single': 13, 'term_power': 15, 'two_large': 18}, solutions 4
+8415 {3: 2, 5: 1, 11: 1, 17: 1}
+31815 {3: 2, 5: 1, 7: 1, 101: 1}
+351351 {3: 3, 7: 1, 11: 1, 13: 2}
+20487159 {3: 2, 7: 1, 11: 1, 17: 1, 37: 1, 47: 1}
+v3(N) in [1, 2, 3, 4, 5, 6], E=26, N <= 27000000, table 300, allow5=True: {'nodes': 240, 'gcd_cut': 119, 'excess_cut': 49, 'index_cut': 21, 'term_single': 3, 'term_power': 5, 'two_large': 10}, solutions 1
+78975 {3: 5, 5: 2, 13: 1}
+v3(N) in [1, 2, 3, 4, 5, 6], E=30, N <= 27000000, table 300, allow5=True: {'nodes': 791, 'gcd_cut': 157, 'excess_cut': 264, 'index_cut': 65, 'term_single': 14, 'term_power': 16, 'two_large': 19}, solutions 4
+945 {3: 3, 5: 1, 7: 1}
+7425 {3: 3, 5: 2, 11: 1}
+437745 {3: 1, 5: 1, 7: 1, 11: 1, 379: 1}
+20355825 {3: 1, 5: 2, 7: 2, 29: 1, 191: 1}
+v3(N) in [1, 2, 3, 4, 5, 6], E=36, N <= 27000000, table 300, allow5=True: {'nodes': 730, 'gcd_cut': 130, 'excess_cut': 246, 'index_cut': 66, 'term_single': 6, 'term_power': 19, 'two_large': 18}, solutions 1
+2205 {3: 2, 5: 1, 7: 2}

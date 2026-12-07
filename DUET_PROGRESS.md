@@ -102,3 +102,8 @@
 - No odd N ≤ 10^18 has σ(N) = 2N + 6, 3 | N and 5 ∤ N. There is no restriction on the number of markings or on prime sizes, since the last prime is solved and large primes are handled in closed form.
 - With the director's R332 (coprime to 15, through 10^60), there is no odd weird number of excess six up to 10^18.
 - Validated against a sieve; the 5-allowed controls 8925, 32445 and 442365 are reproduced. Folder: certificates/erdos470-gcd-three/c2b-excess-six-three-divides/.
+
+## Checkpoint 49 (2026-12-07T00:17Z): excess six with v₃(N) = 1 through 10^21
+- No odd N ≤ 10^21 has σ(N) = 2N + 6, v₃(N) = 1 and 5 ∤ N (76,770,225 nodes).
+- Method: unitary gcd cut, excess cut, index cut, a closed-form terminal block of any height, and a factored two-large terminal.
+- The exact control reproduces all 13 small-excess odd multiples of 3 below 5·10^7. Folder: certificates/erdos470-gcd-three/c2b-excess-six-v3-one/.
