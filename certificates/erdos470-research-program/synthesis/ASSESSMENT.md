@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R376 constructs arbitrarily large strictly primitive, semiperfect E942-shaped controls satisfying any preassigned finite arithmetic screens and exact excess congruences with mixed large prime successors. Their actual excess is unbounded, isolating the need for absolute-excess or global output arguments. [R376 proof and evidence](../threehundredseventysixth/RESUME.md)
+
 R375 fixes the parity shadow, not all exponents. An initially unknown shared prime order then lies among the factors of four explicit integers. The inherited norm sieve and new uniform compact abundance gap bound each fixed sequence of initial fresh bases, even at unbounded final rank. Unrelated orders remain open. [R375 proof and evidence](../threehundredseventyfifth/RESUME.md)
 
 R374 uses the largest unsaturated prime-power error to give a finite exact height algorithm on any fixed prime support for a positive affine divisor-sum equation. This closes both smallest support layers in the E942 witness family, at every exponent. Larger supports are not excluded. [R374 proof and evidence](../threehundredseventyfourth/RESUME.md)

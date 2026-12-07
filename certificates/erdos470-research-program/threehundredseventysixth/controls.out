@@ -1,0 +1,5 @@
+old odd output/coefficient prime unit signs: (11, 13, 293, 311, 2961121)
+prime-power tests: 255
+CRT product modulus bits: 7 two residue replays: passed
+literal prime blocks (base, successor): [(2029, 6143), (2113, 2579), (751969, 2593)]
+CRT product modulus bits: 189 two residue replays: passed

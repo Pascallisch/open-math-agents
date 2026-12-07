@@ -10050,6 +10050,22 @@
       "open_obligation": "An infinite limiting support is not a finite rational product; no total-rank bound or arbitrary-order coverage.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-strict-primitive-finite-screen-barrier",
+      "status": "independently audited construction with exact arithmetic controls",
+      "statement_and_hypotheses": "For every M, finite output-prime cutoff, and requested number of distinct new prime successors there exist arbitrarily large strictly primitive abundant semiperfect N=315Q with fixed Q-kernel 1171, 104σ(Q)−105Q≡157 mod M, coprime Q and σ(Q), and every screened odd output prime split. Actual excess tends to infinity.",
+      "attribution": "Director local CRT tuning and coprime unrelated-order construction; Team Nonexistence independent audit; inherited Scout finite differences and Team Nonexistence dense shell",
+      "source": "../threehundredseventysixth/finite-screen-barrier.md",
+      "depends_on": [
+        "e942-reverse-valuation-and-norm-tests"
+      ],
+      "candidate_scope_and_significance": "Disproves a finite-screen-only obstruction even with true exponent-primitivity and small relative excess.",
+      "open_obligation": "Does not satisfy exact E942, test all output primes, or give a weird number.",
+      "combine_with": [
+        "common-order-height-uniform-fresh-prefix-bounds"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
