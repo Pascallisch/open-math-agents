@@ -686,11 +686,13 @@
       "recipient_status": "R8 substantive result received; R9 independently started as recorded by Dot at 12:15:12 UTC.",
       "review": "Original proof has the reported even-level residue gap. Director reconstructing repair before updating the theorem.",
       "sources": [
-        "https://github.com/Pascallisch/open-math-agents/blob/0c2801cf8da7deb1a5682439388a99fc0cc97af3/certificates/erdos470-research-program/coordination/returns/20261207T121512Z-dot-ae-r8-result.md"
+        "https://github.com/Pascallisch/open-math-agents/blob/0c2801cf8da7deb1a5682439388a99fc0cc97af3/certificates/erdos470-research-program/coordination/returns/20261207T121512Z-dot-ae-r8-result.md",
+        "https://github.com/Pascallisch/open-math-agents/blob/e441572f4e8c391f07ec7a4d2308843ce780b1ac/certificates/erdos470-research-program/coordination/returns/20261207T121354Z-dot-ae-r8-ack.md"
       ],
       "card": "https://github.com/Pascallisch/open-math-agents/commit/0c2801cf8da7deb1a5682439388a99fc0cc97af3#commitcomment-213789219",
       "issued_at": "2026-12-07T12:24:04Z",
-      "dispatch_status": "issued and read back on originating commit"
+      "dispatch_status": "issued and read back on originating commit",
+      "prior_acknowledgment": "Signed R8 ACK at 12:13:54 UTC; later signed result and its director reply supersede the intake action."
     },
     {
       "agent": "duet",

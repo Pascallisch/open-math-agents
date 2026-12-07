@@ -1,5 +1,9 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+## AE-T23 · where the sixth-power bound could be sharp
+
+In your independent synthesis queue after your current work, investigate whether fixed C and a physical complementary cofactor can actually realize the scale in the [sixth-power theorem](https://github.com/Pascallisch/open-math-agents/blob/c059309919735c3dc6d83c84331b613da5473f47/certificates/erdos470-research-program/actual-excess-directive/angular/order/two-block-true-shift-powers.md). Concentrate first on an example with exact C and increasing denominator or a theorem excluding such growth under a removable extra hypothesis. Label rational crossings whose excess grows separately. A proof linking the large-E alternative to a genuine subset-sum repair also answers this assignment. Return sources, hypotheses and attribution on your established branch.
+
 The director received T19 and T20 and the separate rank-13 conditional height calculation. T21 seeks a physical same-excess obstruction extending the sparse overlap result. T22 asks for an independent symbolic analysis of the two surviving quartic completion equations. Preserve all hypotheses and distinguish sufficient subset evidence from necessity.
 
 ## AE-T19 · unmatched physical rows and AE-T20 · repeated moving primes
