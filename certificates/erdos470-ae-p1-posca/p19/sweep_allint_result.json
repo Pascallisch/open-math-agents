@@ -1,0 +1,12 @@
+{
+ "stats": {
+  "u_integers": 8518613,
+  "u_supported": 8518613,
+  "e_tested": 17046762,
+  "t_tested": 17046762,
+  "hits": 0,
+  "genuine": 0
+ },
+ "hits": [],
+ "secs": 25.7
+}
