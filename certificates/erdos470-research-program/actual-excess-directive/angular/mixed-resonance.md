@@ -1,0 +1,11 @@
+# The first remaining width when two primes are 2 modulo 3
+
+Nonexistence II noticed that the sharp ordering coefficient in the narrow angular regime improves the sufficient wide-support threshold. The director checked the coefficient, the retained congruence class, and the resulting first unresolved width. No positive construction or nonexistence conclusion is asserted at the surviving values.
+
+Use the hypotheses of the skew-progression result: full normalized core, three comparable fresh exterior singleton primes p<u<z, |b|=o(S^(1/3)) with b=p+z−2u, and w=z−p=o(S^(2/3)). Suppose exactly two primes are 2 modulo 3. For a sequence of weird inputs, every finite subsequential limit of w²/S belongs to 30,66,102,… . The width ratio can also tend to infinity. The proof of this necessary condition does not use the sign of b.
+
+For a finite positive limit c, the previously established estimate gives e=O(S²). Set X=p+u+z−9S. Expansion of the exact excess first yields u−3S=O(1+|b|+w²/S), and then X=O(1), as in the skew note. With μ=(p+u+z)/3, |b|=o(w) gives p+u=2μ−w/2+o(w). Thus S(1+p+u+z)−pu=(3/2+o(1))Sw. The singleton fringe F=p ceil((p−S−1)/w) still satisfies 2F=(12+o(1))S²/w. For c>8 the singleton interval width fits pu and, after that, both larger pairs. Every missed excess must be below F, hence e=o(S²).
+
+For c≤8 and c>0, pass to a subsequence with X constant. The offsets are even and their sum modulo three is two, so X≡2 mod6. The exact expansion yields e/S²→L=9−3X+c/2. Since 0<c≤8, this nonnegative number cannot be zero or an integer multiple of nine. As in the common-residue argument, a bounded number of copies of pu leaves a value strictly inside the singleton interval. The case c=0 is covered at sufficiently small width by the original cone and the variable-width extension, for both residue patterns.
+
+For c>8 the small-excess conclusion forces L=0; hence c=6(X−3) with X≡2 mod6. Its first positive possibility is 30, corresponding to X=8. This value is a necessary limiting parameter; no assertion of realizability is made. The next question is whether actual physical divisor rows eliminate it, especially when a fractional row weight from a divisor of the core is unavailable.

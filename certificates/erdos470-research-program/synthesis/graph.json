@@ -10451,6 +10451,21 @@
       "open_obligation": "Realizability at exact E=2 is open; separate integrality argument unaudited by Dot.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "three-singleton-mixed-two-widths",
+      "status": "director checked Nonexistence II argument; external review pending",
+      "statement_and_hypotheses": "For a normalized full deficiency-one core and a comparable three-singleton prime completion in the stated skew regime with exactly two primes 2 mod3, every finite limiting width ratio w²/S of a putative weird sequence must be 30+36k, k≥0. The infinite-ratio case remains possible.",
+      "attribution": "Nonexistence II sharpening of wide-support threshold; director checked constant, residue and exact expansion.",
+      "source": "../actual-excess-directive/angular/mixed-resonance.md",
+      "depends_on": [
+        "wide-prime-support-all-heights",
+        "skew-three-prime-progressions"
+      ],
+      "candidate_scope_and_significance": "Excludes all finite widths below the first limiting value 30 and all other nonresonant finite values under the hypotheses.",
+      "open_obligation": "Settle the first numerical limiting value using physical divisor rows or produce a qualifying candidate; no realizability is assumed.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
