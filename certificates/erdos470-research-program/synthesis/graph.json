@@ -13639,6 +13639,35 @@
       "open_obligation": "Check the interval certificates and the roles of factor primality; the full P15 floor was not covered.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "all-square-unit-parity-and-successor-sign",
+      "status": "director theorem and independent Terra I reconstruction",
+      "statement_and_hypotheses": "Every odd square m with 3-adic unit of its abundancy congruent to 2 has an odd number of full blocks p^a with p≡1 mod3 and a+1=3^j(6k+5). More generally for an odd prime ℓ and all a divisible by ℓ−1 the ℓ-adic unit of I(m) equals the product modulo ℓ of units of a+1 at the p≡1 mod ℓ blocks.",
+      "attribution": "Director synthesis of the Dreamer and Thing 2 quartic sign rule and the earlier excess-six specialization; independent Terra Nonexistence I proof.",
+      "source": "../actual-excess-directive/angular/order/power-index-unit-inversion.md",
+      "depends_on": [
+        "thing2-t29-fixed-exceptional-blocks"
+      ],
+      "candidate_scope_and_significance": "Unrestricted rank and arbitrary even exponents at ℓ=3; identifies a required type of exceptional block on every negative-unit crossing.",
+      "open_obligation": "Control the simultaneous outputs and actual excess of the forced blocks.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "prime-power-successors-fixed-valuation-inversion",
+      "status": "director theorem, independent Terra I proof and exact planted controls",
+      "statement_and_hypotheses": "At a fixed reduced α∈(1,3) and fixed v_ℓ(m)=c, all odd m of abundancy α with full exponents ℓ^j−1 (ℓ odd prime, j≥1) can be reconstructed without any other exponent, prime-size or rank cap. With K=c+v_ℓ(A)−v_ℓ(B)≥1 at most 2^(K−1) reconstructions are possible. A sufficiently small residual index bounds c too.",
+      "attribution": "Director; independent mathematical review by Terra Nonexistence I; fixed-list and denominator antecedents by the Dreamer and Thing 2.",
+      "source": "../actual-excess-directive/angular/order/power-index-unit-inversion.md",
+      "depends_on": [
+        "all-square-unit-parity-and-successor-sign",
+        "unlocated-square-exception-finite-inversion"
+      ],
+      "candidate_scope_and_significance": "Eliminates the need for any local height menu away from a single distinguished prime for this exponent family.",
+      "open_obligation": "Handle arbitrary c when the residual ratio exceeds ℓ/(ℓ−1), and the remaining mixed-exponent profiles.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
