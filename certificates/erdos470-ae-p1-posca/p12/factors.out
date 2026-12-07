@@ -1,0 +1,10 @@
+[trap] L digits 421; FLINT factor_smooth(64) completed (the 80-bit level timed out)
+   factor 1187 ^1  (4 digits)  PARI isprime (proven) = True; mod 157: 88
+   factor 238943417263 ^1  (12 digits)  PARI isprime (proven) = True; mod 157: 5
+   cofactor C of 406 digits: BPSW probable prime = False; Fermat base 2 = False
+   generated divisors 8; max small-part product 283625836291181 (15 digits); cofactor multiples min 406 digits; in x window (81..106 digits): 0
+[square_seed] L digits 653; FLINT factor_smooth(64) completed (the 80-bit level timed out)
+   factor 1827773137 ^1  (10 digits)  PARI isprime (proven) = True; mod 157: 18
+   factor 3653830023941 ^1  (13 digits)  PARI isprime (proven) = True; mod 157: 41
+   cofactor C of 632 digits: BPSW probable prime = False; Fermat base 2 = False
+   generated divisors 8; max small-part product 6678372364923426672917 (22 digits); cofactor multiples min 632 digits; in x window (142..164 digits): 0

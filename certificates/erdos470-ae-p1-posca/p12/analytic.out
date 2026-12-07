@@ -1,0 +1,8 @@
+[trap] digits: A=53 d=39 L=421;  y=345874484812139  R=59726406922559802838774
+   jmax=5149245412321233604309709  (< d: True, < g: True);  jmax/d = 5.073e-14
+   heuristic expected survivors of the least-residue sieve over all r in [y,R]: 8.774e+00
+   congruence algebra verified on 2000 random r; divisor->r map verified on a planted K'
+[square_seed] digits: A=82 d=52 L=653;  y=2099213161697851959866945626630  R=39264632242840641641517725174656502231
+   jmax=6543874782687321136294  (< d: True, < g: True);  jmax/d = 3.271e-30
+   heuristic expected survivors of the least-residue sieve over all r in [y,R]: 3.433e+00
+   congruence algebra verified on 2000 random r; divisor->r map verified on a planted K'

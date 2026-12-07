@@ -1,0 +1,21 @@
+[trap]
+   identities x=(dr-B)U+d and W=AB+157(dr-B) verified
+   exact upper end R_true = max{r: x(r) <= W(r)} = 59116269690518207  (Terra R = 59726406922559802838774; ratio 1.010e+06)
+   r range [y, R_true] has 58770395205706069 integers; x window [x(y), W(R_true)] = [81, 106] digits
+   j(y) = floor(W/x) at r=y: 5149245412321218716696894
+   m-scan: every integer r in [y, y+100000000) : x|W hits = []   (69.5s)
+   j-scan: j=1..10000000, covers every r in [1148126257254368, 59116269690518207] : integer roots = []   (61.6s; last root 1148126283164831)
+   UNCOVERED r interval: [345874584812139, 1148126257254367]  (802251672442229 integers)
+[square_seed]
+   identities x=(dr-B)U+d and W=AB+157(dr-B) verified
+   exact upper end R_true = max{r: x(r) <= W(r)} = 2099213162650834885876337178952  (Terra R = 39264632242840641641517725174656502231; ratio 1.870e+07)
+   r range [y, R_true] has 952982926009391552323 integers; x window [x(y), W(R_true)] = [142, 164] digits
+   j(y) = floor(W/x) at r=y: 6543874782687321136294
+   m-scan: every integer r in [y, y+100000000) : x|W hits = []   (75.9s)
+   j-scan: j=1..10000000, covers every r in [2099213161697852055165228827529, 2099213162650834885876337178952] : integer roots = []   (52.8s; last root 2099213161697852055165238357357)
+   UNCOVERED r interval: [2099213161697851959867045626630, 2099213161697852055165228827528]  (95298183200899 integers)
+   planted control trap r0=y+17 j0=17203696264954049391339: found=True
+   planted control trap r0=y+9701315754822602 j0=1234: found=True
+   planted control square_seed r0=y+17 j0=55581681194244057953: found=True
+   planted control square_seed r0=y+772271415969384946 j0=1234: found=True
+P12 SCAN OK
