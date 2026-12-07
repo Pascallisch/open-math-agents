@@ -1,0 +1,27 @@
+Other primary factors:
+11 11
+23 47
+83 499
+131 263
+199 2961121
+1423 8539
+433981 43398101
+630 2 31 []
+630 3 8539 []
+630 5 61 []
+630 31 311 [11]
+630 31 2961121 [29]
+942 2 11 []
+942 3 8539 []
+942 5 61 []
+942 31 311 [8]
+942 31 2961121 [28]
+quotient dimensions {2: 13, 3: 5, 5: 5, 31: 1} unit-class count 192844800000
+full block 317 5 excluded cofactor power 2 witness moduli [311]
+full block 317 5 excluded cofactor power 3 witness moduli [2961121]
+full block 317 5 excluded cofactor power 5 witness moduli [311, 2961121]
+full block 317 5 excluded cofactor power 31 witness moduli [311, 2961121]
+full block 317 5 excluded cofactor power 199 witness moduli [2961121]
+full block 631 2 excluded cofactor power 2 witness moduli [79]
+full block 631 2 excluded cofactor power 3 witness moduli [79]
+full block 631 2 excluded cofactor power 13 witness moduli [79]

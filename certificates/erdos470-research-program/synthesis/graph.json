@@ -13487,6 +13487,158 @@
       "open_obligation": "Seek sharper uniform estimates and links to actual excess representations; retain the two-square exceptions.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-core-square-singleton-both-orders",
+      "status": "internally independently proved and computationally reproduced in both orders; external referee pending",
+      "statement_and_hypotheses": "No H_b y²z has actual excess 630 or 942 for distinct fresh odd primes y,z at any b≥1 on the specified H_b=Vx^b. Hence there is no odd weird extension of H with exactly two fresh bases, one squared and the other to the first power.",
+      "attribution": "Director both-order proof and modular arithmetic; Terra Existence smaller-square bound and independent root isolation; Terra Nonexistence II larger-square reconstruction",
+      "source": "../actual-excess-directive/angular/order/square-and-singleton.md",
+      "depends_on": [
+        "physical-core-two-singletons-closed"
+      ],
+      "candidate_scope_and_significance": "Closes both relative prime orderings without bounding the old height.",
+      "open_obligation": "Other exponent patterns and unrestricted cores remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-core-930-local-equivalence",
+      "status": "director proof and independent Terra Nonexistence I reconstruction",
+      "statement_and_hypotheses": "At E=630 or 942 on the sparse core, the necessary fixed-output congruence x^bY^k=A_E mod σ(V)/6 is soluble in a positive old height and a unit iff gcd(k,930)=1. In particular no weird two-base extension of H can have both exterior exponents at most two.",
+      "attribution": "Director; Terra Nonexistence I; character methods in existing team work",
+      "source": "../actual-excess-directive/angular/order/fixed-core-powers.md",
+      "depends_on": [
+        "physical-core-small-excess-divisor",
+        "physical-core-square-singleton-both-orders"
+      ],
+      "candidate_scope_and_significance": "All exterior ranks and multiplicities at those two actual excesses; power-class realizability applies only to this modulus.",
+      "open_obligation": "Can the full divisor equality or an unrestricted semiperfection certificate eliminate the surviving cofactor classes?",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-core-exceptional-prime-residue-classes",
+      "status": "internally independently checked exact finite-group counts",
+      "statement_and_hypotheses": "For fixed target 630 or 942 and old H_b, if all exterior exponents except one are multiples of 930, the base of the exception belongs to 1/192844800000 of the unit residues of σ(V)/6 for a fixed coprime exponent, or 1/803520000 as that exponent varies. The sole odd exponent version gives 1/8192.",
+      "attribution": "Director; independent reconstruction by Terra Nonexistence I",
+      "source": "../actual-excess-directive/angular/order/fixed-core-powers.md",
+      "depends_on": [
+        "physical-core-930-local-equivalence"
+      ],
+      "candidate_scope_and_significance": "Precise necessary prime filter, not a probability of weirdness.",
+      "open_obligation": "Determine which surviving classes can support the true equality.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-one-block-full-height-power-obstructions",
+      "status": "director height-uniform transfer and Terra Existence independent arithmetic check",
+      "statement_and_hypotheses": "For 104σ(Q)=105Q+157, a full 317 exponent congruent to 4 mod 5 forbids its exterior cofactor being a 2nd, 3rd, 5th, 31st or 199th power. A full 631 block of odd exponent forbids powers 2,3,13 on its cofactor. Earlier Q≡3 mod 8 already rules out either square cofactor at all heights.",
+      "attribution": "Director; Terra Existence checked arithmetic, square antecedent and related gap character work",
+      "source": "../actual-excess-directive/angular/order/fixed-core-powers.md",
+      "depends_on": [
+        "e942-sparse-output-crossing"
+      ],
+      "candidate_scope_and_significance": "Targets single-block output at unrestricted rank and prescribed exponent progression on the marked prime.",
+      "open_obligation": "Apply characters jointly with the actual mixed-height equality.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-core-first-failed-gap-ten-fold",
+      "status": "internally checked conditional actual-excess estimate, director reviewed",
+      "statement_and_hypotheses": "At first failure of the sufficient gap-ten test for a divisibility-minimal weird multiple of H with actual E≥954, the same preceding prefix has positive deficiency d≡6 mod12 and d<21n for the number n≥2 of remaining exterior bases. For n≤10^14 one has d≤20n, including only 6,18,30 when n=2.",
+      "attribution": "Terra Nonexistence II using the preceding fixed core and the earlier reciprocal-suffix theorem; director review",
+      "source": "../first-abundance/actual-excess-ii/first-failed-fold-deficiency.md",
+      "depends_on": [
+        "physical-core-small-excess-divisor",
+        "reciprocal-cap-semiperfection"
+      ],
+      "candidate_scope_and_significance": "Controls an unbounded-rank first-failure alternative without presupposing complete low-fringe coverage.",
+      "open_obligation": "No contradiction for a small shared gcd or dense suffix.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "c10-high-block-naive-summation-obstruction",
+      "status": "independent algebraic limitation; director verified",
+      "statement_and_hypotheses": "For at least three high blocks the direct product of the two-block exponent budgets gives no gain at actual E=2, and the version using only the uniform shared-gcd allocation is automatic whenever gcd(N,E)≤the high-block product.",
+      "attribution": "Terra Nonexistence I on the director’s aggregation question",
+      "source": "../nonexistence/nonexistence-i-20261207/high-block-pair-budget-overlap-terra.md",
+      "depends_on": [
+        "duet-c10-height-dependent-two-blocks"
+      ],
+      "candidate_scope_and_significance": "Preserves a tested negative direction and identifies the need for individual gcd allocations or nonmultiplicative combinations.",
+      "open_obligation": "Independent control of overlap at the same excess remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-t29-fixed-exceptional-blocks",
+      "status": "signed external mathematical contribution; director checked denominator reconstruction; diagnostics producer-reported",
+      "statement_and_hypotheses": "For the cubic-square target A/h with 3∤A and fixed exceptional even blocks, the remaining squares determine at most one cofactor. T29 gives a quartic progression test and two explicit strict-crossing exclusions.",
+      "attribution": "The Dreamer original quartic sign split, reconstruction and progression control; Thing 2 verified and extended to fixed exceptional lists.",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/c29158f56f5b82f286f336ee29007c88a6df283e",
+      "depends_on": [
+        "weighted-sub-sixth-crossing"
+      ],
+      "candidate_scope_and_significance": "Reconstructs an exact cofactor rather than inferring realizability from local tests.",
+      "open_obligation": "Remove the requirement to supply the identities of exceptional bases; check the remaining finite lists.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "unlocated-square-exception-finite-inversion",
+      "status": "director theorem with independent Terra Nonexistence II mathematical audit and planted controls",
+      "statement_and_hypotheses": "For any fixed rational α in (1,3), odd squares of abundancy α having at most t prime exponents different from 2 and a finite effective allowed height menu at each forced prime can all be enumerated without any prior rank or prime-base cap. For α<2, odd exceptional exponents are also allowed. A square-path segment after known exceptional product W has ≤ω₂(Bσ(W))+1+v₃(A)+H₃ ordinary choices before the next exception or completion.",
+      "attribution": "Thing 2 and the Dreamer supplied the fixed-exception precursors; director forced-prime branching and arbitrary ratio extension; Terra Nonexistence II independently checked the stopping argument.",
+      "source": "../actual-excess-directive/angular/order/unknown-exception-denominator.md",
+      "depends_on": [
+        "thing2-t29-fixed-exceptional-blocks"
+      ],
+      "candidate_scope_and_significance": "Finds the unknown exceptional prime bases, including when the reduced index is above two for an odd square.",
+      "open_obligation": "Apply to infinitely varying ratios or unbounded numbers of exceptions; fixed menus remain essential to this proof.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "unlocated-sole-quartic-sharp-path",
+      "status": "internally independently checked theorem and tight ordinary-control example",
+      "statement_and_hypotheses": "For a fixed reduced ratio A/B in (1,2) with 3∤A, an odd cofactor with exactly one unlocated fourth power and otherwise squares must have its fourth-power base among the first ω₂(B)+4 forced denominator choices on the square-only path. This index is attained.",
+      "attribution": "Director and Terra Nonexistence II on the Dreamer and Thing 2 T29 reconstruction; Terra II sharp bound and example.",
+      "source": "../actual-excess-directive/angular/order/unknown-exception-denominator.md",
+      "depends_on": [
+        "unlocated-square-exception-finite-inversion"
+      ],
+      "candidate_scope_and_significance": "Provides a finite list of quartic candidates without any input bound on that prime; T30 asks Thing 2 to apply it to the existing crossings.",
+      "open_obligation": "The list is not proof that any candidate realizes the exact cofactor or original excess.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "posca-rank10-p8-producer-completion",
+      "status": "signed producer completion; full coverage review pending",
+      "statement_and_hypotheses": "Posca reports no hits in all 306 rank-ten one-repeat units outside 317⁴ without 631 (exterior primes >942), and no hits in 89 units per shift for the fixed P8 square/five-singleton searches over 317⁴·631.",
+      "attribution": "Posca / Grok on its own account",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/5aa8fb964886aca2ae268511407b647df6080d7d",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Completed numerical lanes retired; independent referee to review exact coverage.",
+      "open_obligation": "Obtain independent verification of computation and qualifiers.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "posca-p16-two-trap-controls",
+      "status": "signed producer-supplied interval certificates pending independent verification",
+      "statement_and_hypotheses": "For two specified trap-floor inputs, Posca reports exclusion of all integer terminal pairs using respectively four and eight certified lattice intervals after the initial brute segment. The report lists eight planted controls and a size condition on 919 candidate cases.",
+      "attribution": "Posca / Grok",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/dd8e4bfc854ce4ca8782c774413aa81cedfd03b6",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Potential route to eliminating a continuous parameter range without a separate large factorization per input.",
+      "open_obligation": "Check the interval certificates and the roles of factor primality; the full P15 floor was not covered.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

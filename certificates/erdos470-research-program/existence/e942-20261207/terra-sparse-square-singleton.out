@@ -1,0 +1,15 @@
+E 630 b 2 least_exceeds_bound=True
+E 630 b 3 least_exceeds_bound=True
+E 630 b 4 least_exceeds_bound=True
+E 630 b 5 least_exceeds_bound=True
+E 630 b 6 least_exceeds_bound=True
+E 630 b 7 least_exceeds_bound=True
+E 630 b 8 least_exceeds_bound=True
+E 630 b_ge9_excluded=True k_range=0.. 123000885 k_after_mod105= 56228977
+E 942 b 4 least_exceeds_bound=True
+E 942 b 6 least_exceeds_bound=True
+E 942 b_ge9_excluded=True k_range=0.. 123000885 k_after_mod105= 56228976
+toy H=45 r=7 s=11 actual_E= 4842 output_identities=True
+hybrid E 630 far_k_max 32799 monotone_constant=True near_width=10000
+hybrid E 942 far_k_max 32799 monotone_constant=True near_width=10000
+toy_quartic_zero=True; no hybrid arm enumerated

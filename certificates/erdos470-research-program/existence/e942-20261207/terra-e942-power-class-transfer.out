@@ -1,0 +1,13 @@
+p= 317 ell= 311 k= 2 target= 71 power= 310
+p= 317 ell= 311 k= 5 target= 71 power= 6
+p= 317 ell= 311 k= 31 target= 71 power= 7
+p= 317 ell= 2961121 k= 3 target= 1663394 power= 2447347
+p= 317 ell= 2961121 k= 5 target= 1663394 power= 100489
+p= 317 ell= 2961121 k= 31 target= 1663394 power= 247917
+p= 317 ell= 2961121 k= 199 target= 1663394 power= 1657151
+p= 631 ell= 79 k= 2 target= 3 power= 78
+p= 631 ell= 79 k= 3 target= 3 power= 23
+p= 631 ell= 79 k= 13 target= 3 power= 18
+higher-height divisibility identities=True; no candidate enumeration
+mod8 p= 317 cofactor_residue_classes= [3, 7] square_excluded_all_heights=True
+mod8 p= 631 cofactor_residue_classes= [3, 5] square_excluded_all_heights=True

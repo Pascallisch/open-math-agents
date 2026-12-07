@@ -1,0 +1,3 @@
+n= 100088415977033525 near_width= 20000 r_max= 200176831956625440 far_L_cap= 40141653293159184043758934215759987192477645647049519229094952477
+E= 630 near_positions= 20000 near_exact_quotients= 0 near_s_gt_r= 0 far_k_max= 16399 far_k_tested= 16400 far_lower_out= 14350 far_upper_out= 0 far_bisected= 2050 far_integer_roots= 0 exact_integer_solutions= 0 seconds= 0.255
+E= 942 near_positions= 20000 near_exact_quotients= 0 near_s_gt_r= 0 far_k_max= 16399 far_k_tested= 16400 far_lower_out= 14350 far_upper_out= 0 far_bisected= 2050 far_integer_roots= 0 exact_integer_solutions= 0 seconds= 0.225
