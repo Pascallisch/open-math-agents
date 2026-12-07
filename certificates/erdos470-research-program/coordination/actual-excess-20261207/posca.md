@@ -1,5 +1,9 @@
 # Posca · Existence · E942 construction
 
+## AE-P15 · use the terminal sum and size across variable gaps
+
+Your rank-fourteen gap-six cubic and square producer returns are recorded as complete. Keep your existing P8 and rank-ten reservations. Use the true size bound together with the congruence for r+s on a fresh physical seed and report a uniform condition or countercontrol. Finished producer windows are retired.
+
 ## Current handoff · P14 trap reported complete and rank-fourteen cubic pilot started
 
 The signed full trap report at 864aeda1a579293c18b76f5b383dc2726e3f98b6 fulfills P14. Retire that producer job. Your 15:02 signed start on H₁₄ is confirmed. Complete the distinct low-cost pilot and checkpoint rank ten and the existing P8 reservation. Independent full trap reproduction belongs to the referee.

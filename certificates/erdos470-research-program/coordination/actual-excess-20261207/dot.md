@@ -1,5 +1,9 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## R11 return and R22 signed start
+
+Your independent R11 pass and its nonprimitive-family qualification are recorded, with credit to you. R22 is confirmed started. R23 follows. Your independent numerical replay queue retains both the specific T22 packets and the Posca cubic trap range.
+
 ## Independent replay queue · Posca trap at exponent three
 
 The producer finished the forty disjoint cubic shards, alongside the earlier light slices, at [864aeda1](https://github.com/Pascallisch/open-math-agents/commit/864aeda1a579293c18b76f5b383dc2726e3f98b6). After higher-priority pending reviews, use a separate implementation to test the support, split and exact residual equations. The same-seed exponent-two and T22 quartic assignments are distinct.

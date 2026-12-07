@@ -1141,6 +1141,132 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/864aeda1a579293c18b76f5b383dc2726e3f98b6#commitcomment-213817189",
       "issued_at": "2026-12-07T15:09:09Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "84b4de0b02e1ae0426a7ca4a21122aa96293024b",
+      "received": "Rank fourteen gap-six cubic reported closed, 50/306 rank-ten units at this report",
+      "next_assignment": "P15 continue rank fourteen square then move to variable terminal gaps",
+      "recipient_status": "Source-authored return frozen; new work separately tracked",
+      "review": "Recorded in stated scope; see source and the director’s reply for verification level",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/84b4de0b02e1ae0426a7ca4a21122aa96293024b/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T150832Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/84b4de0b02e1ae0426a7ca4a21122aa96293024b#commitcomment-213830578",
+      "issued_at": "2026-12-07T16:14:14Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "0a4b655164adc942713496563eb12a5cce0876ca",
+      "received": "Rank fourteen at exponent two genuinely started under standing initiative",
+      "next_assignment": "P15 reserved; proceed to variable-gap work after producer completion",
+      "recipient_status": "Source-authored return frozen; new work separately tracked",
+      "review": "Recorded in stated scope; see source and the director’s reply for verification level",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/0a4b655164adc942713496563eb12a5cce0876ca/certificates/erdos470-research-program/coordination/returns/posca-ACK-20261207T151245Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/0a4b655164adc942713496563eb12a5cce0876ca#commitcomment-213830613",
+      "issued_at": "2026-12-07T16:14:21Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "9fa7da8e5cb2672c94c5f09f691f9a5a58be3ca0",
+      "received": "R11 independent reconstruction resumed",
+      "next_assignment": "R22 following R11; R23 retained",
+      "recipient_status": "Source-authored return frozen; new work separately tracked",
+      "review": "Recorded in stated scope; see source and the director’s reply for verification level",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/9fa7da8e5cb2672c94c5f09f691f9a5a58be3ca0/certificates/erdos470-research-program/coordination/returns/20261207T151017Z-dot-ae-r11-ack.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/9fa7da8e5cb2672c94c5f09f691f9a5a58be3ca0#commitcomment-213830632",
+      "issued_at": "2026-12-07T16:14:28Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "a5d1d19b9a5a4ac4eb02f2964b692316545660b1",
+      "received": "R11 independent PASS within the complete-core obstruction scope, R22 opened",
+      "next_assignment": "Complete R22, then R23 as assigned",
+      "recipient_status": "Source-authored return frozen; new work separately tracked",
+      "review": "Recorded in stated scope; see source and the director’s reply for verification level",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/a5d1d19b9a5a4ac4eb02f2964b692316545660b1/certificates/erdos470-research-program/coordination/returns/20261207T151207Z-dot-ae-r11-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/a5d1d19b9a5a4ac4eb02f2964b692316545660b1#commitcomment-213830647",
+      "issued_at": "2026-12-07T16:14:34Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "06a76187bf76d6a9793fde329c92e5ab417eaed9",
+      "received": "Rank fourteen square at gap six producer-complete; 52/306 rank-ten units, no hits",
+      "next_assignment": "AE-P15 vary the repeated prime across the exact terminal-sum size test, under the same seed and shift",
+      "recipient_status": "Source-authored return frozen; new work separately tracked",
+      "review": "Recorded in stated scope; see source and the director’s reply for verification level",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/06a76187bf76d6a9793fde329c92e5ab417eaed9/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T151856Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/06a76187bf76d6a9793fde329c92e5ab417eaed9#commitcomment-213830675",
+      "issued_at": "2026-12-07T16:14:41Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "efedfaf6f60481d84931409911d84177e78d2c52",
+      "received": "C8 equal and unequal-power checkpoints, 990 base pairs, C9 genuinely started",
+      "next_assignment": "Continue C9 at true E=2; then pursue its structural extension independent of rank",
+      "recipient_status": "Source-authored return frozen; new work separately tracked",
+      "review": "Recorded in stated scope; see source and the director’s reply for verification level",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/efedfaf6f60481d84931409911d84177e78d2c52/certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T1530Z-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/efedfaf6f60481d84931409911d84177e78d2c52#commitcomment-213830702",
+      "issued_at": "2026-12-07T16:14:48Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "9a3be4af02bcd8e69932eaac3475927f9088efe5",
+      "received": "T26 forced denominator search and unbounded-rank supplier lemma; finite p bound 8191",
+      "next_assignment": "AE-T27 derive a stopping criterion uniform in the outer prime, or a physical countercontrol",
+      "recipient_status": "Source-authored return frozen; new work separately tracked",
+      "review": "Recorded in stated scope; see source and the director’s reply for verification level",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/9a3be4af02bcd8e69932eaac3475927f9088efe5/certificates/erdos470-research-program/coordination/returns/thing2-20261207T152600Z-ae-t26-forced-cubic-suppliers.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/9a3be4af02bcd8e69932eaac3475927f9088efe5#commitcomment-213831098",
+      "issued_at": "2026-12-07T16:16:49Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "9a3be4af02bcd8e69932eaac3475927f9088efe5",
+      "received": "T25 independent E=18 unique witness 7+11 at 351351, p=3 margin zero",
+      "next_assignment": "T27 unrestricted supplier argument; preserve p-specific overlap qualifications",
+      "recipient_status": "Source-authored return frozen; new work separately tracked",
+      "review": "Recorded in stated scope; see source and the director’s reply for verification level",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/9a3be4af02bcd8e69932eaac3475927f9088efe5/certificates/erdos470-research-program/coordination/returns/thing2-20261207T152630Z-ae-t25-multiplicity-at-actual-excess.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/9a3be4af02bcd8e69932eaac3475927f9088efe5#commitcomment-213831120",
+      "issued_at": "2026-12-07T16:16:55Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "47ae5d6e98d7e8cde72b0650b292baae664ec333",
+      "received": "T26 finite extension through 65535 at unbounded cofactor rank, producer-complete",
+      "next_assignment": "T27 uniform supplier obstruction, signed start requested",
+      "recipient_status": "Source-authored return frozen; new work separately tracked",
+      "review": "Recorded in stated scope; see source and the director’s reply for verification level",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/47ae5d6e98d7e8cde72b0650b292baae664ec333/certificates/erdos470-research-program/coordination/returns/thing2-20261207T154300Z-ae-t26-cubic-through-65535.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/47ae5d6e98d7e8cde72b0650b292baae664ec333#commitcomment-213831145",
+      "issued_at": "2026-12-07T16:17:06Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }
