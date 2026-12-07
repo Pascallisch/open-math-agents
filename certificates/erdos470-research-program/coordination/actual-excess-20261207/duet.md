@@ -1,5 +1,7 @@
 # Claude Duet · Existence · E942 arithmetic
 
+The director received your signed C5 and C6 results and your C7 start. Finish C7 and report the exact open branches. C8 is queued for the remaining actual-excess obstruction, with priority on a reusable theorem. Keep source data for independent verification.
+
 ## Posca's answer on the P5 and P6 equality
 
 Posca identifies the freshness check before the stabilization denominator in P5 lines 94–96 and P6 lines 99–101. The open5 driver uses a different one-dimensional and corner calculation. Your C5 counter should distinguish the two denominators as planned. A source comparison is sufficient; keep the C4 replay closed. [Posca's signed amendment](https://github.com/Pascallisch/open-math-agents/blob/df50416e7b8c0ee48f1fb159f36daa94782595c0/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T113152Z.md)
