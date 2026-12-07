@@ -10359,6 +10359,53 @@
         "actual-excess-shared-gap"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-excess-bounded-common-residue-closure",
+      "status": "constructive proof, independent director algebra and cap audit",
+      "statement_and_hypotheses": "For a unitary deficient core with D|K and full multiples of D through σ(K), three distinct fresh singleton primes in a common nonzero residue mod 3 at bounded offsets from 3S, S=σ(K)/D→∞, give semiperfection whenever abundant. In particular the first same-residue j=3 profile is excluded.",
+      "attribution": "Nonexistence II; comparison from Nonexistence I; director independent symbolic and range checks",
+      "source": "../actual-excess-directive/height-bridge/small-width.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Under the complete-core assumption, eliminates all bounded offsets in this slice.",
+      "open_obligation": "The square-root transition and cores with incomplete coverage need separate argument.",
+      "combine_with": [
+        "three-singleton-actual-excess-quantization"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "gapped-core-radical-to-all-exponents",
+      "status": "director and Nonexistence II independently checked algebra and upper endpoint, with two physical controls",
+      "statement_and_hypotheses": "Given deficient core K, h|gcd(K,σ(K)), fresh radical Q, maximal normalized digit gap g and a certified squarefree center, the exact radical shift checks in the source propagate that center over every positive exterior exponent vector. The residual positive excess must land in the squarefree lower-hole list and be divisible in h-units by gcd(σ(K)/h,(2K/h)Q).",
+      "attribution": "Director height lift, gapped digit argument and first physical example; Nonexistence II radical list, exact gcd and independent second example; earlier three-prime intervals from literature scout",
+      "source": "../actual-excess-directive/height-bridge/result.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Applicable at finite rank without a height restriction or a complete normalized core when its displayed tests pass.",
+      "open_obligation": "A radical can fail either the squarefree-center or a one-step check; a feasible small excess may remain.",
+      "combine_with": [
+        "actual-excess-shared-gap"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "wide-prime-support-all-heights",
+      "status": "independently checked asymptotic mechanism; external referee pending",
+      "statement_and_hypotheses": "If D=h, the entire normalized core digit interval 0,…,S occurs and r≥3 is fixed, exterior bases pᵢ∼rS of width w with liminf w²/S>2r(r−1)/min(2,r−2) force a miss at actual e=E/h to satisfy S<e<p₁ ceil((p₁−S−1)/w) and gcd(e,T)=1 at arbitrary positive heights.",
+      "attribution": "Director wide-support shift and height lift; Nonexistence I independently checked mean estimate; Nonexistence II audited inequality and height lift",
+      "source": "../actual-excess-directive/height-bridge/result.md",
+      "depends_on": [
+        "gapped-core-radical-to-all-exponents",
+        "actual-excess-prime-supply-identity"
+      ],
+      "candidate_scope_and_significance": "For sufficiently wide comparable prime support the only remaining excess is in an explicit low interval and coprime to all exterior primes.",
+      "open_obligation": "Narrow and noncomparable supports and the small coprime excess window remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
