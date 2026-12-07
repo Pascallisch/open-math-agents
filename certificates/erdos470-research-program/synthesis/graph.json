@@ -13983,6 +13983,47 @@
       "open_obligation": "Find a qualifying P and prime pair or prove a general obstruction; external verification needed.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "general-literal-row-gap",
+      "status": "internally checked theorem; external referee pending",
+      "statement_and_hypotheses": "For N=Pq^a r^b with fresh primes, consecutive subset sums α<β of the P-divisors isolate the proper-divisor-sum gap (αq+σ(P),βq) when q>β, r>βq and (β−α)q>σ(P).",
+      "attribution": "Terra Nonexistence II; director independent proof",
+      "source": "../first-abundance/actual-excess-ii/general-literal-divisor-gap.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Unrestricted P and heights; generalizes the fixed-core literal gap.",
+      "open_obligation": "Seek actual excess in the gap, independent external verification, and prior literature.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "general-row-gap-witness",
+      "status": "conditionally sufficient construction; no witness known",
+      "statement_and_hypotheses": "Let odd P be deficient with S=σ(P), d=2P−S. For consecutive P-divisor subset sums α<β with β−α=d, fresh odd prime q>β, δ=dq−S>0, define r=floor(q(S−α)/δ), v=q(S−α) mod δ. If v>0 and r>βq is prime then Pqr is odd weird.",
+      "attribution": "Director; Terra Nonexistence II independently checked",
+      "source": "../actual-excess-directive/angular/order/general-gap-construction.md",
+      "depends_on": [
+        "general-literal-row-gap",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Gives a sufficient witness criterion without a prescribed prefix, at arbitrary P.",
+      "open_obligation": "Construct a qualifying P and primes; external verification and novelty assessment pending.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "general-row-gap-necessary-window",
+      "status": "internally checked necessary conditions for a construction",
+      "statement_and_hypotheses": "The general row-gap construction requires α<P−d and S/d<q<[S(β+1)−α]/(βd); hence the central deficiency gap is unusable and each fixed P has a finite q window.",
+      "attribution": "Terra Nonexistence I and director central-gap obstruction; Terra Existence finite window",
+      "source": "../actual-excess-directive/angular/order/general-gap-construction.md",
+      "depends_on": [
+        "general-row-gap-witness"
+      ],
+      "candidate_scope_and_significance": "Eliminates the central and higher gaps from this witness mechanism.",
+      "open_obligation": "Does not exclude other gaps, other witnesses, or unbounded cores.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
