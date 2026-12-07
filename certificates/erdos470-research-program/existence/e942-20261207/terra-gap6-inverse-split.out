@@ -1,0 +1,8 @@
+trap c=2075246908872828 rmin=691748969624274 direct_raw=1383497939248554 direct_mod10920=3040654811535
+trap tmin=345874484812139 tmax=518811727218208 inverse_raw=172937242406070 inverse_mod30030=829269494057
+trap t_projection_mod11=[1, 3, 5, 6, 8, 10] mod13=[1, 4, 5, 8, 9, 12] mod17_count=9
+trap first_14_prime_projections_nonempty=True no_interval_sweep=True
+rank14 c=2158100863577048 rmin=719366954525680 direct_raw=1438733909051368 direct_mod10920=3162052547365
+rank14 tmin=359683477262843 tmax=539525215894262 inverse_raw=179841738631420 inverse_mod30030=862377967462
+rank14 t_projection_mod11=[1, 2, 4, 7, 9, 10] mod13=[2, 4, 6, 7, 9, 11] mod17_count=7
+rank14 first_14_prime_projections_nonempty=True no_interval_sweep=True

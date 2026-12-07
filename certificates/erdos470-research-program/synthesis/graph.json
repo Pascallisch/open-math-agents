@@ -12744,6 +12744,63 @@
       "open_obligation": "Rational and admissible integral points remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "gap6-all-exponent-cap",
+      "status": "director proof and exact modular exhaustion",
+      "statement_and_hypotheses": "On the trap and rank-14 prefixes for the exact gap-six completion H t^a r(r+6), the only surviving exponents a≥2 are in {2,3} and {2,3,9,10,14}, respectively.",
+      "attribution": "Director; seed equations and saturation boundaries from Terra Existence",
+      "source": "../actual-excess-directive/angular/order/gap6-coordinate-heights.md",
+      "depends_on": [
+        "gap-six-coupled-quartic"
+      ],
+      "candidate_scope_and_significance": "Bounds all heights on each specified seed.",
+      "open_obligation": "Decide the remaining exponents and the distinct singleton case a=1.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "gap6-coordinate-split",
+      "status": "director theorem and independent Existence audit of the split",
+      "statement_and_hypotheses": "For exponent two the exact gap-six equation has disjoint direct r and inverse t arms. With the specified CRT filters the two seeds respectively have 20255148929 and 25297749227 projected positions in total.",
+      "attribution": "Director; independent cut and endpoint audit by Terra Existence",
+      "source": "../actual-excess-directive/angular/order/gap6-coordinate-heights.md",
+      "depends_on": [
+        "gap-six-coupled-quartic"
+      ],
+      "candidate_scope_and_significance": "Removes more than sixteen orders of magnitude from the old bounded residue counts on each prefix.",
+      "open_obligation": "Run independently checked, affordable tests on the remaining coordinates or exclude them structurally.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "selected-three-denominators",
+      "status": "proof by Terra Nonexistence I; averaging argument checked by director",
+      "statement_and_hypotheses": "For odd N with n≥6 distinct prime factors and H=gcd(N,σ(N)), some three disjoint two-block deletions have product of reduced index denominators at most N^(3−6/n)/H^(3−12/n+6/(n(n−1))). The same-selection square correction applies to the physical crossing denominators.",
+      "attribution": "Terra Nonexistence I and director",
+      "source": "../nonexistence/nonexistence-i-20261207/selected-denominator-budget-terra.md",
+      "depends_on": [
+        "deletion"
+      ],
+      "candidate_scope_and_significance": "A bound uniform in the excess E and block exponents; H equals gcd(N,E).",
+      "open_obligation": "Use independent denominator lower bounds on all admissible triples.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "primitive-donor-window",
+      "status": "conditional proof by Terra Nonexistence II, director checked the physical example",
+      "statement_and_hypotheses": "Distinct p-row and q-row donor subsets can repair the actual excess when their shifted targets intersect; for M3^a q^b with 25|M, a≥4 and b≥2 an explicit window suffices under the stated primality and coprimality conditions.",
+      "attribution": "Terra Nonexistence II",
+      "source": "../first-abundance/actual-excess-ii/primitive-donor-residue-window.md",
+      "depends_on": [
+        "excess",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Gives a physical five-proper-divisor certificate at 342225 even though both complete deleted cores miss its excess.",
+      "open_obligation": "Force a suitable support and a compatible magnitude from primitive abundance.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,0 +1,5 @@
+strict primitive N,E: 342225 1983
+five donors, cost, residues: (1, 3, 5, 9, 15) 33 13
+all matching donor slots fall in U(325) central gap: [(24, 147)]
+actual repair uses q-digit 271 and p-digit 90
+binary-chain and small-divisor donor sample, original window pass
