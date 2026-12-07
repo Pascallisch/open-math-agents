@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R343 unifies the E3 and E9 methods into two complete output-palette exclusions for odd abundant coprime squares. Minimal abundant unitary descent and exhaustive terminal heights avoid assuming the original number primitive. Two further q branches close within the verified rank-13 family. [R343](../threehundredfortythird/RESUME.md)
+
 R342 removes the extra height assumption from the six-value second-prime restriction in the R329 singleton lane. The entire enlarged bound was replayed exactly and cross-checked by a separate literal window construction. [R342](../threehundredfortysecond/RESUME.md)
 
 R341 independently closes the full excess-three weird class through \(6\cdot10^{43}\) using weighted output-character blocks and exact terminal inverses. Thing 2’s six-q restriction is independently reproduced at the stated stronger height only, and the expanded replay is active. [R341](../threehundredfortyfirst/RESUME.md)

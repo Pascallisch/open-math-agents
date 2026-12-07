@@ -9263,6 +9263,49 @@
       "open_obligation": "All six supported q values and other exponent profiles remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-odd-coprime-square-output-palette-exclusions",
+      "status": "independently rerun exact enumeration and structural verification",
+      "statement_and_hypotheses": "No 3-free odd abundant square with gcd(N,σN)=1 has σ-output supported on {1,5,7,11} mod24 through 6·10^43 or on {1,11,17,19} mod24 through 2·10^45. Minimal abundant unitary divisor proof, weighted shell, and exhaustive last even block. Corollary for odd E=3u² or 9u² with gcd(N,E)=1 in the 3-free case; absolute bounds at E=3,9,27,81.",
+      "attribution": "Director unitary-minimum and exact character synthesis, two arithmetic implementations; Team Nonexistence independent structural audit and inexpensive complete replay",
+      "source": "../threehundredfortythird/odd-square-output-palettes.md",
+      "depends_on": [
+        "excess-three-square-output-and-full-size-floor",
+        "dyadic-full-prime-power-block-floors"
+      ],
+      "candidate_scope_and_significance": "Combines many excesses without needing to assume the original abundant square is primitive.",
+      "open_obligation": "Other output palettes, noncoprime cases and larger sizes are open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "odd-excess-dominant-height-two-norm-obstruction",
+      "status": "independent norm audit and finite exact exceptional arithmetic",
+      "statement_and_hypotheses": "A dominant p² at odd E with p≥E−3 forces coefficient C=1 and (p−(E−1)/2)²−2Y²=((E−1)/2)²−1. In the 3-free case E≡1 mod24 is necessary. Forty-five finite exceptional pairs then rule out dominant height two in odd weird E=3,9,27,81 at all sizes.",
+      "attribution": "Director general quadratic norm and exception sieve; Team Nonexistence independent E9 and four-excess scope check",
+      "source": "../threehundredfortythird/odd-square-output-palettes.md",
+      "depends_on": [
+        "dyadic-full-prime-power-block-floors"
+      ],
+      "candidate_scope_and_significance": "A size-free obstruction on dominant complete squares across a set of exact odd excesses.",
+      "open_obligation": "Higher even heights and nondominant configurations remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank13-four-q-at-verified-weaker-height",
+      "status": "two complete weaker-floor replays and independent Pocklington factor audits",
+      "statement_and_hypotheses": "Under R329 rank13/1365/square13/p1=101/five fresh singleton blocks and H>3·10^32, q=5843 and q=5827 close. Remaining q are 5801,5807,5813,5821. The low-floor q5821 wheel is still running, factor portion checked.",
+      "attribution": "Thing 2 original three returns and factor inputs; director two complete weaker-floor exact replays and native independent window regeneration; Team Existence independent factor and scope audit",
+      "source": "../threehundredfortythird/thing2-fixed-q-intake.md",
+      "depends_on": [
+        "rank13-six-q-support-at-established-3e32-floor"
+      ],
+      "candidate_scope_and_significance": "Cuts two complete support branches without any stronger height premise.",
+      "open_obligation": "Four q values and all other base/height profiles remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

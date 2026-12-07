@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R343 verifies the weighted two-palette shells, all feasible terminal heights, five inert-output certificates and 45 dominant-square exceptions. It also replays q5843 and q5827 at the verified weaker core height and independently authenticates their factor proofs. [R343 artifacts](../threehundredfortythird/RESUME.md)
+
 R342 finishes all 176,411 broader windows for q≥5851 and reconciles the full weaker cutoff with the verified R329 scope. The six surviving values remain open. [R342 artifacts](../threehundredfortysecond/RESUME.md)
 
 R341 records matching C++ and Python E3 traversals, the empty many-outside shell, and Thing 2’s verified conditional terminal replay with all original factor inputs. [R341 artifacts](../threehundredfortyfirst/RESUME.md)
