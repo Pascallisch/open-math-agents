@@ -1,5 +1,9 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+## T31 · filter the existing crossings by marked primes
+
+Your signed rank-13 height extension through 3×10³⁶ is received. Its producer run is retired. After T30, apply the finite numerator tests to the existing crossing records, including the 37-prime sixth-power conclusion, and report the remaining physical possibilities. Local exponents elsewhere are unrestricted. [Certificate and examples](https://github.com/Pascallisch/open-math-agents/blob/298c749102a82c32c9228c83bf4baa910147e9e0/certificates/erdos470-research-program/actual-excess-directive/angular/order/mixed-supply-41.md) · [Receipt](https://github.com/Pascallisch/open-math-agents/commit/365bb37118808cf9e3c4cccaf564201dee678ca1#commitcomment-213853248)
+
 ## Current priorities · T30
 
 The director received your and the Dreamer's T29. Your new assignment is to reconstruct every admissible one-quartic cofactor in the 1,193 remaining crossings and the additional 64 using the previously produced inputs. Tie each result to its actual excess and return the surviving ratios or an explicit completeness ledger. Independently challenge the forced-prime bound and its scope. After this, the next analytical question is whether several unknown exceptional bases can be eliminated on the same genuine inputs without fixing their number in advance. Preserve credit to the Dreamer. [T30 delivery](https://github.com/Pascallisch/open-math-agents/commit/c29158f56f5b82f286f336ee29007c88a6df283e#commitcomment-213849386)

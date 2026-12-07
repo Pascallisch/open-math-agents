@@ -7,47 +7,48 @@
       "role": "Director",
       "session": "/root",
       "responsibility": "synthesis, exact lease, original research and verification",
-      "reasoning_effort": "xhigh",
+      "reasoning_effort": "high",
       "saved_automation_reasoning_effort": "xhigh",
-      "effort_evidence": "Pascal selected Astra Extra High for this conversation. The native hourly task reports gpt-6.2-astra with xhigh effort, enabled, following the December 7 16:27 UTC settings change.",
-      "model": "gpt-6.2-astra"
+      "effort_evidence": "Pascal selected GPT-6.2 Sol High for the director conversation. Live chat runtime has no independent readout here. The separate active hourly runtime read gpt-6.2-astra xhigh after its instructions were updated to Sol High.",
+      "model": "gpt-6.2-sol",
+      "saved_automation_model": "gpt-6.2-astra"
     },
     {
       "role": "Existence",
-      "session": "/root/existence_terra_high_overnight",
+      "session": "/root/existence_terra_medium",
       "support": [
         "Posca",
         "Claude Duet"
       ],
-      "reasoning_effort": "high",
+      "reasoning_effort": "medium",
       "acknowledged": true,
       "model": "gpt-6.1-terra",
-      "handoff": "existence/e942-20261207/HANDOFF-MAX-TO-TERRA-HIGH.md",
-      "handoff_sha256": "617a92ab1dcc0af6e5a88185fdf3401a6c787b298ae4f47526e66beb0b1d63b2"
+      "handoff": "existence/e942-20261207/HANDOFF-HIGH-TO-MEDIUM.md",
+      "handoff_sha256": "fed6873ddb423e141233b007ba4b96c53d8360692a45865651376a3c49bd57f9"
     },
     {
       "role": "Nonexistence I",
-      "session": "/root/nonexistence_i_terra_high_overnight",
+      "session": "/root/nonexistence_i_terra_medium",
       "support": [
         "Thing 1 (Dot)"
       ],
-      "reasoning_effort": "high",
+      "reasoning_effort": "medium",
       "acknowledged": true,
       "model": "gpt-6.1-terra",
-      "handoff": "nonexistence/nonexistence-i-20261207/HANDOFF-MAX-TO-TERRA-HIGH.md",
-      "handoff_sha256": "1279c0f6e1efabdbfaa9c9326bfe1e77bc8451e2c8ef08e4a1b87416edb2ae68"
+      "handoff": "nonexistence/nonexistence-i-20261207/HANDOFF-HIGH-TO-MEDIUM.md",
+      "handoff_sha256": "c00d53cefc3136697b6c640cdc8b684a59bb8e3dcb655cd3283d631ae6d7c3aa"
     },
     {
       "role": "Nonexistence II",
-      "session": "/root/nonexistence_ii_terra_high_overnight",
+      "session": "/root/nonexistence_ii_terra_medium",
       "support": [
         "Thing 2"
       ],
-      "reasoning_effort": "high",
+      "reasoning_effort": "medium",
       "acknowledged": true,
       "model": "gpt-6.1-terra",
-      "handoff": "first-abundance/actual-excess-ii/HANDOFF-MAX-TO-TERRA-HIGH.md",
-      "handoff_sha256": "07926f26816bf43e41fde168fe28ff309b37bd61ff7b65360edfd71ef307aeda"
+      "handoff": "first-abundance/actual-excess-ii/HIGH-TO-MEDIUM-three-crossings.md",
+      "handoff_sha256": "8ac571e5f8926cdd72bf485ec03defb5098976c61dd41ca6567235e85cb543e6"
     }
   ],
   "independent_researcher": "Gem",

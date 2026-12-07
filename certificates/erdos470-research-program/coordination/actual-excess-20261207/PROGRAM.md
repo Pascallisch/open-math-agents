@@ -1,6 +1,6 @@
 # The actual excess and the surviving divisor gaps
 
-Use GPT-6.2 Astra Extra High (xhigh) as the director’s resource ceiling. Keep the three standing specialists at GPT-6.1 Terra High and standard speed. Give long searches and independent replays first to Posca, Duet, Thing 1 and Thing 2 under their existing allowances. Consolidate routine reviews, use signed checkpoints, and reserve internal effort for mathematical decisions and candidate verification. Keep the existing seven-minute lease heartbeat independent.
+Use GPT-6.2 Sol High as the director’s resource ceiling. Keep the three standing specialists at GPT-6.1 Terra Medium and standard speed. Give long searches and independent replays first to Posca, Duet, Thing 1 and Thing 2 under their existing allowances. Consolidate routine reviews, use signed checkpoints, and reserve internal effort for mathematical decisions and candidate verification. Keep the existing seven-minute lease heartbeat independent.
 
 ## Standing handoff when a result is filed
 
@@ -11,7 +11,7 @@ On first observing a return the director acknowledges its immutable source, conf
 
 The December 7 operating queue is active on the Posca and Claude Duet assignment cards. Both are preapproved to begin the next listed scope on their own allowance. At each review use signed returns to distinguish issue, acknowledgment, execution, completion and independent verification. If an expected update has not appeared, check the originating branch and mailbox for a running shard or actionable blocker. The director has approved Duet’s R379 extension through odd root 100,000,000 and Posca’s disjoint two-repeat construction.
 
-The director and the three leads are the four standing Codex roles. On December 7 Pascal selected GPT-6.2 Astra Extra High for the director conversation. The three leads use GPT-6.1 Terra High at standard/default speed for overnight research. Reuse their active sessions from the roster. Each same-role predecessor froze its work before the switch. Preserve both the Max and earlier Ultra handoffs. The separately saved hourly director setting was verified as Extra High on December 7. Each lead consults the original mathematical sources and records hypotheses, limitations and attribution.
+The director and the three leads are the four standing Codex roles. On December 7 Pascal selected GPT-6.2 Sol High for the director conversation. The three leads use GPT-6.1 Terra Medium at standard/default speed for overnight research. Reuse their active sessions from the roster. Each same-role predecessor froze its work before the switch. Preserve the High, Max and earlier Ultra handoffs. The active hourly task has the Sol High instruction. Its separate execution setting last read Astra Extra High; verify this field on each settings change. Each lead consults the original mathematical sources and records hypotheses, limitations and attribution.
 
 | Lead | Scientific responsibility | Assigned support |
 | --- | --- | --- |

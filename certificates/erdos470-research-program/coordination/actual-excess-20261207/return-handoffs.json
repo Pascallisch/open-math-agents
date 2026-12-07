@@ -1449,6 +1449,20 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/5aa8fb964886aca2ae268511407b647df6080d7d#commitcomment-213849421",
       "issued_at": "2026-12-07T17:44:27Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "365bb37118808cf9e3c4cccaf564201dee678ca1",
+      "received": "Signed rank-13 height band through 3×10^36 received and frozen with audit output and complete producer archive.",
+      "next_assignment": "Finish T30 and take T31: apply finite local numerator obstruction for unrestricted quartic counts at the actual crossings; retire completed rank-13 band.",
+      "recipient_status": "Source-authored completion of rank-13 band; T31 newly issued, T30 previously delivered.",
+      "review": "Director checked archive integrity and the N inequality, independent review of claimed exhaustive coverage remains open.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/365bb37118808cf9e3c4cccaf564201dee678ca1/certificates/erdos470-research-program/coordination/returns/thing2-20261207T173800Z-height3e36-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/365bb37118808cf9e3c4cccaf564201dee678ca1#commitcomment-213853248",
+      "issued_at": "2026-12-07T18:06:56Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }
