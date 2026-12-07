@@ -9764,6 +9764,34 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "four-rough-G-upper-strip-closed-by-short-row-translates",
+      "status": "independently audited all-height theorem and literal bitset controls",
+      "statement_and_hypotheses": "For four rough fresh prime powers over a large deficiency-six two-hole G core, weirdness requires E=2A+k, 180≤k<ρA, 12|k, the exact three-prime affine menu and t>E. The entire former upper excess strip is excluded.",
+      "attribution": "Director parity-specific short translate using only the core, proper p-row, and q and 3q; Team Nonexistence complete independent proof audit",
+      "source": "../threehundredsixtysixth/two-row-short-translates.md",
+      "depends_on": [
+        "four-rough-G-disjoint-excess-strips"
+      ],
+      "candidate_scope_and_significance": "Replaces the additive upper-strip obstacle by one growing-offset exact equality problem, at arbitrary heights.",
+      "open_obligation": "Low affine triple at growing offset and other cores and ranks remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-row-quadratic-support-full-proper-center-and-low-menu",
+      "status": "independently audited conditional arbitrary-rank theorem",
+      "statement_and_hypotheses": "For a large deficiency-six two-hole core A, rough least p≤4A/3−5, second q<3A/2, third r with 2r≤M+T(p+q)−14p and exterior support below p², all abundant weird completions satisfy 2A≤E≤5A−12. In 2A≤E≤p+M there is a separate exact arbitrary-rank bare-prime menu, even without those upper prime bounds.",
+      "attribution": "Director short-row seed, whole-size coin append and exact low criterion; Team Nonexistence independent audit; literature scout collective predecessor inequality",
+      "source": "../threehundredsixtysixth/two-row-short-translates.md",
+      "depends_on": [
+        "four-rough-G-upper-strip-closed-by-short-row-translates"
+      ],
+      "candidate_scope_and_significance": "Eliminates excess above a linear threshold without an upper cofactor abundancy or rank hypothesis; characterizes residual support locally at low excess.",
+      "open_obligation": "Prime-size and third-row fit restrictions, growing offsets, and large primes invisible to the low additive sum remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "dot-r345-dominant-mod16-and-five-successor",
       "status": "genuine external referee return, independently verified new congruences and corroborated earlier counts",
       "statement_and_hypotheses": "For a dominant complete p^a in an odd weird number of exact E=5, a≡6 mod 16 and 5∤a+1. For E=7, a≡8 mod16 or 0 mod16 according as p≡1 or 9 mod16. Dot also reports an independent exact replay matching the two 10^46 exclusions.",
