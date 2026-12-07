@@ -10343,6 +10343,22 @@
         "adjacent-D6-two-targets-and-315-E942-witness"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "three-singleton-actual-excess-quantization",
+      "status": "exact conditional expansion independently reconstructed by director",
+      "statement_and_hypotheses": "For D=h, odd S=σ(K)/h=2K/h−1 and three exterior singleton primes 3S+c_i with bounded offsets in one residue class mod 3, as S→∞ and E>0 the integer j=3−Σc_i is eventually a positive odd multiple of 3. E²/(hN)=2j²/3+O(1/S), with smallest permitted limiting value six.",
+      "attribution": "Nonexistence I; director independent algebra and endpoint check",
+      "source": "../actual-excess-directive/early-checks.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Provides an explicit sharp target for the additive overlap test with identical exponents, core and actual excess.",
+      "open_obligation": "No realization is asserted; construct the j=3 overlap or force a strict constant below six for a miss.",
+      "combine_with": [
+        "actual-excess-shared-gap"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
