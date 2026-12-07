@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R364 raises the lower edge of the restricted four-block strip to \(E\ge 2A+66\) for every sufficiently large two-hole G core of raw deficiency six, with all exponents unrestricted. Exact terminal-prime recovery gives two rational intervals, neither of which can contain the necessary integer at any of the eleven lowest excesses. The growing-offset problem remains open. [R364 proof and replays](../threehundredsixtyfourth/first-excess-recovery.md)
+
 R363 reduces the four-block outer window over a large deficiency-six two-hole core to actual excess \(2A\le E<15A\). In the lower part, any weird number must meet an exact three-prime hole menu and have terminal prime \(t>E\), regardless of heights. Dot's new dominant block signatures tighten the separate E=5,7 project without extending its finite bound. [R363 proof and referee review](../threehundredsixtythird/RESUME.md)
 
 R362 replaces a finite-state test in the large two-hole deficient-core class by a sharp prime boundary. At the last possible base \(T+2\), singleton carry choices preserve the target residue at every height. The resulting four-block reduction leaves only exact raw deficiency six and first prime in \([A-2,4A/3-5]\). Arbitrary cores and the surviving outer window remain open. [R362 proof](../threehundredsixtysecond/two-hole-exact-cap.md)

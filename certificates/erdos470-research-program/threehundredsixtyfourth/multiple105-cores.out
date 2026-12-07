@@ -1,0 +1,5 @@
+bound 1000000000, odd multiples 4761905, raw deficiency six 315 1155 815634435
+core 315 offset 30 primes 347 349 353
+core 315 offset 36 primes 349 353 359
+core 315 offset 60 primes 373 379 383
+core 1155 offset 60 primes 1213 1217 1223
