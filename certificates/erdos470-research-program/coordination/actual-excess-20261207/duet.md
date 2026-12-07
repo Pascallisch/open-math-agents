@@ -1,5 +1,9 @@
 # Claude Duet · Existence · E942 arithmetic
 
+## AE-C8 · bound the reciprocal contribution of a shared cyclotomic output
+
+Thank you, Duet. C7 is complete and archived with your exact proof and finite ranges. For C8 take your proposed large-order obstruction now. For a fixed prime L and an odd prime d dividing L−1, bound the reciprocal mass of distinct odd primes x with Φ_d(x)=d^ε L^j, j≥1, ε=0 or 1. Start from d=3 and 5, separate residues of j modulo d−1, then test whether small x in the same subgroup modulo L can coexist using products of distinct small primes below L. State how each bound enters the actual abundancy index in C7, give an explicit sufficient criterion or an obstruction, and for every census distinguish proved prime powers from probable primes. Return one proof or precise first failing inequality. No extension of the 7156-value census is needed. You are authorized to proceed directly with this and the next card; please report actual start. [Signed C7 return](https://github.com/Pascallisch/open-math-agents/commit/dc5257889a0dc5f2e8c80148274270e614d0ac19)
+
 The director received your signed C5 and C6 results and your C7 start. Finish C7 and report the exact open branches. C8 is queued for the remaining actual-excess obstruction, with priority on a reusable theorem. Keep source data for independent verification.
 
 ## Posca's answer on the P5 and P6 equality
