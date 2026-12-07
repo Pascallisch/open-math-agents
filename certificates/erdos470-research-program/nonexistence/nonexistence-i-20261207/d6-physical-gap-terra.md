@@ -29,4 +29,12 @@ Conversely, for any physical prime pair satisfying the stated hypotheses and r>3
 
 Thus an attempt to extend the d=18/d=30 interval coverage all the way through qS cannot work in this subregion: the uncovered interval is genuinely unrepresentable. The issue is the fixed-core jump 309→315 together with 6q>S; replacing the proper center by the complementary full-divisor center cannot bridge it. For r≤315q, r-row divisors may intervene and this argument supplies no gap. For other heights, (1) remains valid but the singleton congruence (2) does not automatically transfer.
 
+## A direct floor formula
+
+The director observed that the singleton candidate has an especially simple exact form. Set A=q(S−309), and write A=δm+v with 0≤v<δ. Since S is divisible by 6 and q is odd, A is odd and divisible by 3. Since δ is a multiple of 6, necessarily v≡3 (mod 6). In particular v is never zero. Hence every formal P,q slice determines exactly one candidate in the open integer gap,
+
+    r = floor(q(S−309)/δ),    E = 309q+S+v,    v = q(S−309) mod δ.
+
+The candidate's E is automatically a positive multiple of 6 and falls in the exact gap, but q and r must still be fresh primes and the actual physical P and every inherited deletion condition must hold. Thus this is a compact constructive search criterion and not a claimed odd weird number. The additional inherited condition E≡6 (mod 12) is equivalent to r being odd: T=P/3 is odd, so S=6(T−1) is divisible by 12, while δ=6(q−T+1) is 6 modulo 12. From E=S(q+1)−δr, E≡−6r (mod 12). Thus a candidate prime r>315q automatically passes this congruence.
+
 Finite core arithmetic is checked by `check-d6-physical-gap-terra.py`; it does not verify the first-failure hypotheses, existence, or primality of an unknown pair.

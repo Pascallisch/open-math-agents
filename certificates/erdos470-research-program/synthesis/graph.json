@@ -13969,6 +13969,20 @@
       "open_obligation": "Produce an actual qualifying P and primes or prove one of the strict-deficiency and primality conditions impossible.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-h-d6-singleton-gap-floor",
+      "status": "director exact consequence of Terra I intrinsic gap; independent formal arithmetic controls",
+      "statement_and_hypotheses": "For d=6 fixed-H first-failure P with S=σ(P), fresh odd q and larger singleton r>315q, let δ=6q−S. The unique actual excess candidate inside (309q+S,315q) is E=309q+S+v where v=q(S−309) mod δ is 3 modulo 6; its larger prime must be r=floor(q(S−309)/δ). If the physical hypotheses and prime tests are satisfied, this E certifies weirdness.",
+      "attribution": "Terra Nonexistence I intrinsic gap; director floor, parity and target residue deduction",
+      "source": "../nonexistence/nonexistence-i-20261207/d6-physical-gap-terra.md",
+      "depends_on": [
+        "fixed-h-d6-genuine-gap-and-singleton-inverse"
+      ],
+      "candidate_scope_and_significance": "Gives one exact prime candidate per (P,q), and its target v cannot be zero.",
+      "open_obligation": "Find a qualifying P and prime pair or prove a general obstruction; external verification needed.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
