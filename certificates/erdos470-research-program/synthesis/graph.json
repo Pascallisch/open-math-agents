@@ -10524,6 +10524,80 @@
         "adjacent-D6-two-targets-and-315-E942-witness"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rough-output-valuation-binary-part",
+      "status": "director proof independently checked by Nonexistence I; elementary order antecedents documented",
+      "statement_and_hypotheses": "For any odd N=∏p^v, write v+1=2^b m separately at each p and form N₂=∏p^(2^b−1). If every m is coprime to q(q−1) for the odd prime q then v_qσ(N)=v_qσ(N₂), equal to the sum of v_q(p+1) over odd v when q≡3 mod4. In a strictly primitive N a square-core supplier requires (3^d−1)/2<σ(N)/E for d the least odd prime factor of q(q−1).",
+      "attribution": "Director valuation aggregation and actual-excess synthesis; earlier square-core supplier work, primitive component bound and standard orders; Nonexistence I verified.",
+      "source": "../actual-excess-directive/angular/order/supplier-bounds.md",
+      "depends_on": [
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "A restriction on entire prime classes independent of input rank or size, with exact valuation consequences.",
+      "open_obligation": "Force an incompatible output factor at unrestricted actual excess and rank.",
+      "combine_with": [
+        "primitive-singleton-core-inverse"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "mixed-width-thirty-first-10000-primitive",
+      "status": "full independent reconstruction and separate Lucas-certified tree replay",
+      "statement_and_hypotheses": "In the v=4, skew −16 width-30 family, all 44 genuine singleton prime triples produced by 1≤t≤10000 and e>0 are excluded from every strictly primitive abundant completion with the stated exact core index, without any digit coverage premise.",
+      "attribution": "Nonexistence II parametrization and t=19 high supplier; director order and forced-output certificates; Nonexistence I independent schedule, arithmetic search and second replay of the short trees.",
+      "source": "../actual-excess-directive/angular/order/supplier-bounds.md",
+      "depends_on": [
+        "rough-output-valuation-binary-part"
+      ],
+      "candidate_scope_and_significance": "Covers arbitrary core sizes and ranks in this window; 19 order contradictions and 25 finite forced-prime contradictions.",
+      "open_obligation": "Develop an obstruction persisting as t→∞. Semiperfection of general nonprimitive completions is distinct.",
+      "combine_with": [
+        "mixed-width-thirty-first-triple-closed"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "prime-factor-bound-excess-two",
+      "status": "director exact analytic inequality; internally reviewed; external referee pending",
+      "statement_and_hypotheses": "If odd N has σ(N)=2N+2, then (4q+1)(2q−5)≤5N for every odd prime q|N+1. Neither minimality nor a size, rank or exponent restriction is required.",
+      "attribution": "Director supplier congruence and mod-three elimination; Nonexistence I independent audit of supplier method and investigation of extremal shapes.",
+      "source": "../actual-excess-directive/angular/order/excess-two.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Uniform necessary condition for a direct weird witness at actual excess two, for every prime factor including a factor of multiplicity one.",
+      "open_obligation": "Control admissible factorizations of N+1 on or below the bound.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "safe-output-bound-actual-excess",
+      "status": "director theorem independently verified by Nonexistence II; external referee pending",
+      "statement_and_hypotheses": "For odd weird N and safe q≥23 dividing σ(N), if q>E=σ(N)−2N, let k be the least positive integer with E+kq≡2 mod4. Then N≥(4q−1)(E+kq)/2. At E=2, N>8q².",
+      "attribution": "Director large-order or minus-one supplier split; Nonexistence II checked all cases including a perfect cofactor.",
+      "source": "../actual-excess-directive/angular/order/excess-two.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Controls a single prime factor of the divisor sum with actual excess and no primitivity assumption.",
+      "open_obligation": "Output prime factors not satisfying the stated size or safe-prime conditions.",
+      "combine_with": [
+        "rough-output-valuation-binary-part",
+        "prime-factor-bound-excess-two"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "paired-physical-divisor-interval",
+      "status": "wide-interval transfer derived by Nonexistence II and checked by director; narrower maximum-gap sufficient test added by director",
+      "statement_and_hypotheses": "For physically disjoint proper K rows 1,h,x,y, n|gcd(K,E), a known hk digit and any available unit interval, define L,U,g as in the proof. When 1≤L≤U and U≥2L−2, the specified matched-row hit exists iff the divisors of (K/n)g through U have total at least L. A second sufficient criterion works at any width.",
+      "attribution": "Thing 2 translated interval methods; Nonexistence II matched physical rows and wide-interval test; director proof check and maximum-gap extension.",
+      "source": "../actual-excess-directive/angular/order/paired-divisors.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Tests infinitely many distinct gaps and supports under the same physical mass criterion, with just one unit interval.",
+      "open_obligation": "No deduction from odd abundance alone provides a usable positive window. At E=2 the basic paired rows can already give U=0.",
+      "combine_with": [
+        "mixed-width-thirty-first-triple-closed",
+        "actual-excess-shared-gap"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

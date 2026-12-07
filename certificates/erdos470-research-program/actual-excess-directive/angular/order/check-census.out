@@ -1,0 +1,4 @@
+Positive normalized excess, three distinct primes, 1 <= t <= 10000: 44
+Immediate order exclusions: 19
+Forced prime-power exclusions: 25
+Every compatible core is excluded from a least odd weird number.
