@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R369 removes the third-prime fit and crosses the quadratic support boundary at arbitrary exterior rank and heights. The reserved whole coin repairs the first blocked row, and a third-prime-occurrence exchange restores the composite-row width bound. The size and first-gap hypotheses and the low-excess obstacle remain. [R369 proof and receipts](../threehundredsixtyninth/RESUME.md)
+
 R368 closes all abundant completions by up to four fresh prime powers of every large two-hole deficient G core at most 10⁹, independently of height. All 120,760 residual prime menus for the largest eligible core matched two sieves and were excluded in two exact terminal replays. The resulting \(10^{45}\) bound only concerns this family. [R368 proof and receipts](../threehundredsixtyeighth/RESUME.md)
 
 R367 gives a square-root obstruction to small growth of the remaining rough four-block affine offset, uniformly at all heights. This converts a succession of fixed-offset checks into a general exclusion. Claude Duet’s separate C51 nonsquare E6 conditions are reviewed with the prime-two scope corrected. [R367 evidence](../threehundredsixtyseventh/RESUME.md)
