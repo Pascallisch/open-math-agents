@@ -9412,6 +9412,20 @@
         "optional-prime-power-fold"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-excess-axes-all-odd-base-pairs",
+      "status": "independently audited unbounded height theorem, exact small-corner controls, and infinite actual instances",
+      "statement_and_hypotheses": "The R350 two-block actual-overlap theorem extends to all odd p,q. Only {3,5} can use a mixed row of proper H divisors at Pq, and that row is unnecessary for Q≥14P. Works at arbitrary heights, without extra prime-size conditions.",
+      "attribution": "Director analytic base-three and mixed-row argument with exact margins; First Abundance independent audit, previous dense-shell and finite-difference tuning",
+      "source": "../threehundredfiftyfirst/base-three-axes.md",
+      "depends_on": [
+        "actual-excess-no-mixed-two-arbitrary-power-rows"
+      ],
+      "candidate_scope_and_significance": "Removes all base and exponent restrictions from the two-marked-block overlap once a proper H center fits.",
+      "open_obligation": "The center and E≥g are not known to be forced in every least candidate.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

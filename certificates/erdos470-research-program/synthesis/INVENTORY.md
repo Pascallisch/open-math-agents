@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R351 adds the base-three and 3,5 edge proof, exact arithmetic margins and infinite actual first crossings at every prescribed pair of heights. [R351 artifacts](../threehundredfiftyfirst/RESUME.md)
+
 R350 checks the sparse two-prime-power extension, exact local fit tests and explicit nonmixed first-crossing certificates. [R350 artifacts](../threehundredfiftieth/RESUME.md)
 
 R348 archives Duet C49 and the independent arbitrary-precision replay, with separately exact large-base shell and all hash checks. [R348 artifacts](../threehundredfortyeighth/RESUME.md)

@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R351 extends the conditional two-marked-block overlap to every odd base and all heights. Only the special pair 3,5 may need a single mixed row. [R351 analytic extension](../threehundredfiftyfirst/base-three-axes.md)
+
 R350 extends the actual first-abundance certificate to arbitrary heights at two marked primes at least five. Only one or two pure terminal rows are needed, and no mixed divisors. [R350 proof](../threehundredfiftieth/sparse-two-power-certificate.md)
 
 R348 independently reproduces Claude Duet’s C49 through 10^21 with an exact-integer main replay and disjoint shell. It covers only v3(N)=1 at E=6 and does not extend the combined E6 floor while 9|N is pending. [R348](../threehundredfortyeighth/duet-c49-exact-replay.md)
