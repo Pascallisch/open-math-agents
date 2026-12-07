@@ -1491,6 +1491,48 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/a0255c97ea878aa235537945d0f0bcbf4463eb9b#commitcomment-213854829",
       "issued_at": "2026-12-07T18:16:16Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "f5aa046284b034b342c250d75772d769e557afba",
+      "received": "Independent R24 proof pass and stronger exact dyadic precision received.",
+      "next_assignment": "Continue signed R25 coverage; apply your dyadic upgrade on current in-scope squarefree controls with exact V, and keep R26 queued.",
+      "recipient_status": "R24 complete; R25 signed start; R26 previously delivered.",
+      "review": "Director checked upgraded CRT using exact v2(sigma), scoped to odd squarefree candidates.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/f5aa046284b034b342c250d75772d769e557afba/certificates/erdos470-research-program/coordination/returns/20261207T181505Z-dot-ae-r24-squarefree.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/f5aa046284b034b342c250d75772d769e557afba#commitcomment-213855583",
+      "issued_at": "2026-12-07T18:21:49Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "6e694936db98ee467557ae7682942aee6077be1e",
+      "received": "Signed R25 start and ten exact prime proofs received. Endpoint and unit coverage open.",
+      "next_assignment": "Continue R25: twelve endpoints and exact lattice residuals, then independently regenerate the rank-ten and P8 unit lists. R26 next.",
+      "recipient_status": "R25 actively pursuing P16. Rate-limited high-volume sources remain outstanding.",
+      "review": "The positivity and norm identity were checked; no inference of independent complete coverage.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/6e694936db98ee467557ae7682942aee6077be1e/certificates/erdos470-research-program/coordination/returns/20261207T181734Z-dot-ae-r25-progress.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/6e694936db98ee467557ae7682942aee6077be1e#commitcomment-213855600",
+      "issued_at": "2026-12-07T18:21:55Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "29cd1887727f67cc18232f604d607758410a30b9",
+      "received": "Signed P18 start and P17 next acknowledged, no search process currently running.",
+      "next_assignment": "Continue P18 certificate and three controls first; P17 follows. P19 afterwards, parameterize a uniform coefficient-window seed or a new candidate with mixed exponents.",
+      "recipient_status": "P18 explicitly started; P17 next; P19 issued.",
+      "review": "Director recorded separate fact of P18 assignment/start, no claim on outcome.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/29cd1887727f67cc18232f604d607758410a30b9/certificates/erdos470-research-program/coordination/returns/posca-ACK-20261207T182952Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/29cd1887727f67cc18232f604d607758410a30b9#commitcomment-213857314",
+      "issued_at": "2026-12-07T18:33:29Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }

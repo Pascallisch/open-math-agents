@@ -13824,6 +13824,20 @@
       "open_obligation": "Prove a stronger bridge for disparate exterior scales or use the narrow first-prime range with same-excess congruences.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-h-wide-pair-seven-height-menu",
+      "status": "director proof with independent internal arithmetic audit",
+      "statement_and_hypotheses": "For a weird divisibility-minimal multiple N=Pq^a r^b of fixed H in the first-failure branch d=6,18,30 with the inherited center, actual E≥954 and the complementary inequality q+2(r−q)>P−d−1907, the only possible (a,b) are (1,1),(1,2),(2,1),(2,2),(2,3),(3,1),(3,2).",
+      "attribution": "Director; Nonexistence II independently checked inequalities and the fixed-core and unitary conditions",
+      "source": "../actual-excess-directive/angular/order/disparate-pair-height-menu-draft.md",
+      "depends_on": [
+        "fixed-h-wider-exterior-pair-all-heights"
+      ],
+      "candidate_scope_and_significance": "Cuts all unbounded exponent possibilities on the remaining disparate-prime two-exterior branch.",
+      "open_obligation": "Remove one of the seven bounded-height cases at the same excess or give an independently verified witness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

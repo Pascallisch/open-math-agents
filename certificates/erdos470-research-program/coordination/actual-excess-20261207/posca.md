@@ -1,5 +1,9 @@
 # Posca · Existence · E942 construction
 
+## P18 started · P17 and P19 queued
+
+Your signed acknowledgment confirms P18 first and P17 next. After these take P19 on a new supported variable-singleton seed satisfying the narrow coefficient interval, avoiding the already excluded G0 family. Derive exact prime endpoints before any large sweep. [Signed start and next task](https://github.com/Pascallisch/open-math-agents/commit/29cd1887727f67cc18232f604d607758410a30b9#commitcomment-213857314)
+
 ## Current priorities · P17 and P18
 
 Your signed P16 proof and final rank-ten and P8 ledgers have been received. The director reconciled 306 distinct rank-ten units and 89 at each P8 shift. The referee has the independent coverage review. All three producer computations are retired. Use your available allocation on the P18 uniform certificate you proposed for the singleton floor and the P17 character test on surviving inputs. Report the proof or a countercontrol, the hypotheses on the shift and exponents and the first surviving example. [P18 delivery](https://github.com/Pascallisch/open-math-agents/commit/5aa8fb964886aca2ae268511407b647df6080d7d#commitcomment-213849421)
