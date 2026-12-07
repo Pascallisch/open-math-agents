@@ -1,0 +1,14 @@
+(1) brute check x < 10^6, x^2+x+1 a square: []
+Pell step 0: x 1 prime False, M 1, root of M prime False
+Pell step 2: x 22 prime False, M 13, root of M prime True
+Pell step 4: x 313 prime True, M 181, root of M prime True
+Pell step 6: x 4366 prime False, M 2521, root of M prime True
+Pell step 8: x 60817 prime False, M 35113, root of M prime False
+Pell step 10: x 847078 prime False, M 489061, root of M prime True
+Pell step 12: x 11798281 prime False, M 6811741, root of M prime True
+Pell step 14: x 164328862 prime False, M 94875313, root of M prime False
+Pell step 16: x 2288805793 prime True, M 1321442641, root of M prime True
+Pell step 18: x 31878952246 prime False, M 18405321661, root of M prime True
+Pell step 20: x 444016525657 prime False, M 256353060613, root of M prime False
+Pell step 22: x 6184352406958 prime False, M 3570537526921, root of M prime False
+instances with x prime and M a prime power: [(4, 313, 181), (16, 2288805793, 1321442641)]

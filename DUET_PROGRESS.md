@@ -186,3 +186,6 @@
 
 ## AE-C7 result (2026-12-07T1320Z)
 - C7 finished: the single non-Fermat output note checks out. Two bases with equal powers are excluded; unequal powers need a fixed-base Nagell–Ljunggren perfect power (none at prime exponent ≤ 50,000 except 11²). The smallest base fixes L. A per-L certificate excludes 627 of 1,853 candidate L below 10¹⁸ and none fails. Open: perfect powers above 50,000, three or more bases outside the searched range, and the large-d tail behind both. AE-C8 is next.
+
+## AE-C8 started, checkpoint 1 (2026-12-07T1414Z)
+- Shared cyclotomic output L: at most one base per (d, j); bases above L carry mass at most about 1/(2 log L); bases below L of one order d satisfy a subgroup criterion; for d = 3, even j reduces to impossibility or a Pell family. First failing inequality: the subgroup criterion allows {3, 5} under one large d (closed separately by C7). Folder: duet-ae-c8-shared-output/.
