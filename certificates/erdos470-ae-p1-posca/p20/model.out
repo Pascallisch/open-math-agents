@@ -1,0 +1,33 @@
+coins 22 [1, 3, 5, 7, 9, 15, 21, 35, 45, 63, 105, 315, 317, 951, 967, 991, 997, 1033, 1051, 1087, 1585, 1951]
+missing in [0,g+2]: [2, 307, 310, 311, 312, 313, 314, 627, 628, 629, 630, 631, 634, 939, 942, 943, 944, 945, 946, 947, 948, 949, 950, 953]
+max gap of C up to g: 10
+max nearest-neighbour distance in C∩[0,g]: 1
+gaps>2 (start,len): [(309, 6), (626, 6), (941, 10)]
+18 (1, 1) rand {'T': 30011, 'q': 32687, 'k': 2676, 'r': 189977, 'r_over_q': 5.81, 'E': 8503172118, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+18 (1, 1) top {'T': 30011, 'q': 37049, 'k': 7038, 'r': 157951, 'r_over_q': 4.26, 'E': 961398, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+18 (1, 2) rand {'T': 30011, 'q': 35129, 'k': 5118, 'r': 205949, 'r_over_q': 5.86, 'E': 12930272658, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+18 (1, 2) top {'T': 30011, 'q': 36161, 'k': 6150, 'r': 176431, 'r_over_q': 4.88, 'E': 2191174722, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+18 (2, 1) rand {'T': 30011, 'q': 37273, 'k': 7262, 'r': 154027, 'r_over_q': 4.13, 'E': 12514675086, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+18 (2, 1) top {'T': 30011, 'q': 31957, 'k': 1946, 'r': 492799, 'r_over_q': 15.42, 'E': 24563792502, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+18 (2, 2) rand {'T': 30011, 'q': 37181, 'k': 7170, 'r': 155621, 'r_over_q': 4.19, 'E': 667270929659022, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+18 (2, 2) top {'T': 30011, 'q': 35897, 'k': 5886, 'r': 183023, 'r_over_q': 5.1, 'E': 174285591514902, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+18 (2, 3) rand None
+18 (2, 3) top None
+18 (3, 1) rand None
+18 (3, 1) top {'T': 30011, 'q': 30047, 'k': 36, 'r': 25047509, 'r_over_q': 833.61, 'E': 2372245416414, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+18 (3, 2) rand None
+18 (3, 2) top {'T': 30011, 'q': 30139, 'k': 128, 'r': 7066183, 'r_over_q': 234.45, 'E': 10859792218169450382, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+30 (1, 1) rand {'T': 30011, 'q': 33149, 'k': 3138, 'r': 309359, 'r_over_q': 9.33, 'E': 712607970, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+30 (1, 1) top None
+30 (1, 2) rand None
+30 (1, 2) top None
+MemoryError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/erdos470-grok-scratch/p20/model.py", line 53, in <module>
+    res=test(d,T,a,b,rng,mode)
+  File "/workspace/erdos470-grok-scratch/p20/model.py", line 39, in test
+    A=add_row(A,Sigp if m==m0 else Sig,m,E)
+MemoryError

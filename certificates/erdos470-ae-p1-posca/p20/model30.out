@@ -1,0 +1,19 @@
+coins 22 [1, 3, 5, 7, 9, 15, 21, 35, 45, 63, 105, 315, 317, 951, 967, 991, 997, 1033, 1051, 1087, 1585, 1951]
+missing in [0,g+2]: [2, 307, 310, 311, 312, 313, 314, 627, 628, 629, 630, 631, 634, 939, 942, 943, 944, 945, 946, 947, 948, 949, 950, 953]
+max gap of C up to g: 10
+max nearest-neighbour distance in C∩[0,g]: 1
+gaps>2 (start,len): [(309, 6), (626, 6), (941, 10)]
+30 (1, 1) rand {'T': 30011, 'q': 32687, 'k': 2676, 'r': 364699, 'r_over_q': 11.16, 'E': 140029710, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+30 (1, 1) top None
+30 (1, 2) rand None
+30 (1, 2) top None
+30 (2, 1) rand {'T': 30011, 'q': 30029, 'k': 18, 'r': 49029613, 'r_over_q': 1632.74, 'E': 16788833942310, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+30 (2, 1) top {'T': 30011, 'q': 32749, 'k': 2738, 'r': 358931, 'r_over_q': 10.96, 'E': 43624922370, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+30 (2, 2) rand {'T': 30011, 'q': 34273, 'k': 4262, 'r': 241327, 'r_over_q': 7.04, 'E': 325511971675770, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+30 (2, 2) top {'T': 30011, 'q': 32531, 'k': 2520, 'r': 387403, 'r_over_q': 11.91, 'E': 854110021666530, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+30 (2, 3) rand None
+30 (2, 3) top None
+30 (3, 1) rand None
+30 (3, 1) top {'T': 30011, 'q': 30059, 'k': 48, 'r': 18793133, 'r_over_q': 625.21, 'E': 5583521589690, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}
+30 (3, 2) rand None
+30 (3, 2) top {'T': 30011, 'q': 30139, 'k': 128, 'r': 7066183, 'r_over_q': 234.45, 'E': 18099653696949083970, 'covered_g_to_E': True, 'E_rep': True, 'n_holes_below_E': 0, 'first_hole': None}

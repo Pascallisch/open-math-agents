@@ -1,0 +1,6 @@
+33705 (1, 2) [{'q': 3797, 'k': 52, 'r': 268297, 'E': 115903782, 'interval_g_to_E': True, 'E_represented': True}, {'q': 3803, 'k': 58, 'r': 241393, 'E': 208563354, 'interval_g_to_E': True, 'E_represented': True}]
+33705 (1, 1) [{'q': 3767, 'k': 22, 'r': 613363, 'E': 774, 'interval_g_to_E': True, 'E_represented': True}, {'q': 3769, 'k': 24, 'r': 564593, 'E': 990, 'interval_g_to_E': True, 'E_represented': True}]
+34335 (1, 2) [{'q': 2381, 'k': 92, 'r': 58603, 'E': 52740810, 'interval_g_to_E': True, 'E_represented': True}, {'q': 2447, 'k': 158, 'r': 35227, 'E': 95110830, 'interval_g_to_E': True, 'E_represented': True}]
+34335 (1, 1) [{'q': 2309, 'k': 20, 'r': 251677, 'E': 1890, 'interval_g_to_E': True, 'E_represented': True}, {'q': 2311, 'k': 22, 'r': 229981, 'E': 8790, 'interval_g_to_E': True, 'E_represented': True}]
+449295 (1, 2) [{'q': 30113, 'k': 160, 'r': 5602327, 'E': 7058928450, 'interval_g_to_E': True, 'E_represented': True}, {'q': 30539, 'k': 586, 'r': 1558321, 'E': 11219900790, 'interval_g_to_E': True, 'E_represented': True}]
+449295 (1, 1) [{'q': 30091, 'k': 138, 'r': 6484267, 'E': 74130, 'interval_g_to_E': True, 'E_represented': True}, {'q': 30097, 'k': 144, 'r': 6217177, 'E': 138930, 'interval_g_to_E': True, 'E_represented': True}]

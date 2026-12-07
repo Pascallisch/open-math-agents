@@ -1,0 +1,43 @@
+PASS C max gap on [0,g] is 10
+PASS C gaps >2 are exactly (309,6),(626,6),(941,10)
+PASS every element of C∩[0,g] has a neighbour at distance 1 (with centre start g)
+--- d=6: T>=T0=2447644153352891499688282628848526186103299076920518410368355 (P>=H), q<u*T with u=7/4, 2<=k<(u-1)T
+PASS d=6 (B) q<=W0 at q=uT
+   chain gap 2: l*q<=S-2g+1 for all q<uT: True
+   chain gap 6: l*q<=S-2g+1 for all q<uT: False
+   chain gap 10: l*q<=S-2g+1 for all q<uT: False
+   chain gap 6: l*q<=S-2g+1 for all q<uT: False
+   d=6 (iii) global 10r<=|A| for all k>=2: False (expected False; d=6 uses the piece condition, residual R6)
+PASS d=6 (iv) d q^2<=S(1+q+r)-2g+1 at q=T + 2
+PASS d=6 (iv) d q^2<=S(1+q+r)-2g+1 at q=7*T/4
+PASS d=6 (v) T(q-1)/2 <= (T-1)q
+PASS d=6 every q-row hole length < r*S (r>T)
+--- d=18: T>=T0=815881384450963833229427542949508728701099692306839470122785 (P>=H), q<u*T with u=5/4, 2<=k<(u-1)T
+PASS d=18 (B) q<=W0 at q=uT
+   chain gap 2: l*q<=S-2g+1 for all q<uT: True
+   chain gap 6: l*q<=S-2g+1 for all q<uT: True
+   chain gap 10: l*q<=S-2g+1 for all q<uT: True
+   chain gap 18: l*q<=S-2g+1 for all q<uT: False
+PASS d=18 (iii) 18r<=|A1|=|A2| for all k>=2 (convex in k, f(2)>0, f'(2)>0)
+PASS d=18 (iv) d q^2<=S(1+q+r)-2g+1 at q=T + 2
+PASS d=18 (iv) d q^2<=S(1+q+r)-2g+1 at q=5*T/4
+PASS d=18 (v) T(q-1)/2 <= (T-1)q
+PASS d=18 every q-row hole length < r*S (r>T)
+--- d=30: T>=T0=489528830670578299937656525769705237220659815384103682073671 (P>=H), q<u*T with u=8/7, 2<=k<(u-1)T
+PASS d=30 (B) q<=W0 at q=uT
+   chain gap 2: l*q<=S-2g+1 for all q<uT: True
+   chain gap 6: l*q<=S-2g+1 for all q<uT: True
+   chain gap 10: l*q<=S-2g+1 for all q<uT: True
+   chain gap 30: l*q<=S-2g+1 for all q<uT: False
+PASS d=30 (iii) 30r<=|A1|=|A2| for all k>=2 (convex in k, f(2)>0, f'(2)>0)
+PASS d=30 (iv) d q^2<=S(1+q+r)-2g+1 at q=T + 2
+PASS d=30 (iv) d q^2<=S(1+q+r)-2g+1 at q=8*T/7
+PASS d=30 (v) T(q-1)/2 <= (T-1)q
+PASS d=30 every q-row hole length < r*S (r>T)
+d=6: shortest q-row piece (runs of length 309 in Y) has length 309q+S-2g+1; r-row lemma needs 10r <= that.
+PASS d=6 (c4) 6q^2<=S(1+q+r)-2g+1 at q=T + 2 (only 10-gaps leave q^2-row holes)
+PASS d=6 (c4) 6q^2<=S(1+q+r)-2g+1 at q=7*T/4 (only 10-gaps leave q^2-row holes)
+PASS d=6 outside R6: S-2g+1 < 6q (so r<31.5q)
+PASS d=6 10*31.5 <= 941 (qr-row pieces long enough after q^2-row)
+PASS d=6 r<=31.5q <= 0.6(T-1)q (q^{i-1}r rows)
+ALL PASS

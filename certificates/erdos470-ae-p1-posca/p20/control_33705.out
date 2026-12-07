@@ -1,0 +1,8 @@
+P=33705 d=18 T=3745 S=67392 tau=24 centre g'=3 Sigma_P intervals=6 max gap=18
+(1, 1) [{'q': 4297, 'r': 28319, 'k': 552, 'E': 7763490, 'interval_g_to_E': True, 'E_represented': True}, {'q': 4007, 'r': 35569, 'k': 262, 'E': 101723490, 'interval_g_to_E': True, 'E_represented': True}, {'q': 4229, 'r': 27073, 'k': 484, 'E': 48720870, 'interval_g_to_E': True, 'E_represented': True}]
+(1, 2) no admissible (q,r) found in tries
+(2, 1) [{'q': 4651, 'r': 19207, 'k': 906, 'E': 987973938, 'interval_g_to_E': True, 'E_represented': True}, {'q': 4111, 'r': 41969, 'k': 366, 'E': 2288626830, 'interval_g_to_E': True, 'E_represented': True}, {'q': 3761, 'r': 862913, 'k': 16, 'E': 18577723374, 'interval_g_to_E': True, 'E_represented': True}]
+(2, 2) [{'q': 4637, 'r': 19463, 'k': 892, 'E': 1333363142142, 'interval_g_to_E': True, 'E_represented': True}, {'q': 4621, 'r': 19751, 'k': 876, 'E': 33675308478, 'interval_g_to_E': True, 'E_represented': True}, {'q': 4637, 'r': 19463, 'k': 892, 'E': 1333363142142, 'interval_g_to_E': True, 'E_represented': True}]
+(2, 3) no admissible (q,r) found in tries
+(3, 1) no admissible (q,r) found in tries
+(3, 2) no admissible (q,r) found in tries

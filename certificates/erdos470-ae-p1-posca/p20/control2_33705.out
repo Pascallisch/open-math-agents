@@ -1,0 +1,8 @@
+P=33705 d=18 T=3745 g'=3 maxgap=18
+(1, 2) none
+(2, 3) none
+(3, 1) [{'q': 3761, 'k': 16, 'J': 96, 'r': 880069, 'E': 20358617670, 'interval_g_to_E': True, 'E_represented': True}, {'q': 3769, 'k': 24, 'J': 144, 'r': 587959, 'E': 30681207090, 'interval_g_to_E': True, 'E_represented': True}]
+(3, 2) none
+(1, 1) none
+(2, 1) [{'q': 3761, 'k': 16, 'J': 288, 'r': 880057, 'E': 2645118, 'interval_g_to_E': True, 'E_represented': True}, {'q': 3767, 'k': 22, 'J': 416, 'r': 641057, 'E': 15251022, 'interval_g_to_E': True, 'E_represented': True}]
+(2, 2) [{'q': 3793, 'k': 48, 'J': 96, 'r': 295853, 'E': 384041249118, 'interval_g_to_E': True, 'E_represented': True}, {'q': 3853, 'k': 108, 'J': 72, 'r': 133571, 'E': 355015663758, 'interval_g_to_E': True, 'E_represented': True}]

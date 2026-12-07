@@ -1,0 +1,8 @@
+P=449295 d=30 T=29953 g'=3 maxgap=30
+(1, 2) none
+(2, 3) none
+(3, 1) [{'q': 29959, 'k': 6, 'J': 72, 'r': 149555317, 'E': 1772706088230, 'interval_g_to_E': True, 'E_represented': True}, {'q': 29983, 'k': 30, 'J': 36, 'r': 29935027, 'E': 160924696890, 'interval_g_to_E': True, 'E_represented': True}]
+(3, 2) [{'q': 30259, 'k': 306, 'J': 36, 'r': 2961823, 'E': 2928644267980865910, 'interval_g_to_E': True, 'E_represented': True}, {'q': 30341, 'k': 388, 'J': 32, 'r': 2342201, 'E': 2069823618241897530, 'interval_g_to_E': True, 'E_represented': True}]
+(1, 1) none
+(2, 1) [{'q': 29959, 'k': 6, 'J': 5160, 'r': 149554469, 'E': 146679690, 'interval_g_to_E': True, 'E_represented': True}, {'q': 29983, 'k': 30, 'J': 1836, 'r': 29934967, 'E': 727382670, 'interval_g_to_E': True, 'E_represented': True}]
+(2, 2) [{'q': 30109, 'k': 156, 'J': 312, 'r': 5780927, 'E': 631857486237810, 'interval_g_to_E': True, 'E_represented': True}, {'q': 30139, 'k': 186, 'J': 228, 'r': 4853351, 'E': 298265782191090, 'interval_g_to_E': True, 'E_represented': True}]
