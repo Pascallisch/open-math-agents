@@ -11718,6 +11718,34 @@
       "open_obligation": "Find a prime satisfying it or exclude the equality at arbitrary size.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "formal-dominant-twelve-witness",
+      "status": "Lean kernel-checked with separate director compilation at the stable source",
+      "statement_and_hypotheses": "For p=a+5 prime, p>12, H=pa+1 and σ(H)=2((a+4)a+1), the Lean theorem proves Odd(p²H) and Nat.Weird(p²H). Its assumptions expand to H=p²−5p+1 and σ(H)=2(p²−6p+6).",
+      "attribution": "Director and Existence mathematical criterion; Nonexistence II wrote Lean; director rebuilt the final source.",
+      "source": "DominantTwelve.lean",
+      "depends_on": [
+        "dominant-even-twelve-equation"
+      ],
+      "candidate_scope_and_significance": "Reduces construction to the exact divisor sum with no extra support hypotheses.",
+      "open_obligation": "Find a qualifying prime or exclude all of them.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dominant-twelve-split-prime-rank",
+      "status": "Existence and director exact saturation checks and independent sizing",
+      "statement_and_hypotheses": "For the unrestricted dominant E12 precursor, H has at least 176 distinct prime bases and p at least 509 decimal digits. At least 175 non-Fermat prime factors counted with multiplicity occur in σ(H)/2.",
+      "attribution": "Existence split-prime calculation and multiplicity; director’s separate rank and prime-size calculation.",
+      "source": "../existence/e942-20261207/terra-e12-character-and-rank.md",
+      "depends_on": [
+        "dominant-even-twelve-equation"
+      ],
+      "candidate_scope_and_significance": "Avoids all small-rank or short-prime attempts at this exact construction.",
+      "open_obligation": "The unrestricted exact divisor-sum equation remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

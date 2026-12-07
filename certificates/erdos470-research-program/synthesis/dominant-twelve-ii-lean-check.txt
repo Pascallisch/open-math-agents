@@ -1,0 +1,11 @@
+warning: plausible: repository '/workspace/work/erdos470/reviews/rejoin-formal/mathlib/.lake/packages/plausible' has local changes
+warning: LeanSearchClient: repository '/workspace/work/erdos470/reviews/rejoin-formal/mathlib/.lake/packages/LeanSearchClient' has local changes
+warning: importGraph: repository '/workspace/work/erdos470/reviews/rejoin-formal/mathlib/.lake/packages/importGraph' has local changes
+warning: proofwidgets: repository '/workspace/work/erdos470/reviews/rejoin-formal/mathlib/.lake/packages/proofwidgets' has local changes
+warning: aesop: repository '/workspace/work/erdos470/reviews/rejoin-formal/mathlib/.lake/packages/aesop' has local changes
+warning: Qq: repository '/workspace/work/erdos470/reviews/rejoin-formal/mathlib/.lake/packages/Qq' has local changes
+warning: batteries: repository '/workspace/work/erdos470/reviews/rejoin-formal/mathlib/.lake/packages/batteries' has local changes
+warning: Cli: repository '/workspace/work/erdos470/reviews/rejoin-formal/mathlib/.lake/packages/Cli' has local changes
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'DominantTwelve.odd_weird_of_dominant_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiled DominantTwelve.lean
