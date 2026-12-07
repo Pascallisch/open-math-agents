@@ -52,8 +52,9 @@ sigma(A)/A (p/(p - 1))^(remaining) > 105/104, and closes each A exactly by C14.2
   EMAX = 8 run agrees).
 - **omega(K) = 5: no solution** with the four smaller exponents <= 4, largest exponent free (2.45 million four-prime
   prefixes, `c14_search_w5_e4_prune.out`). This run uses the C14.1 rule that no sigma(p^e) is divisible by 3, 5 or 7.
-- The script warns if any level exhausts its prime list (to 10^6). No run printed a warning, so the index pruning
-  closed every level.
+- The script warns if any level exhausts its prime list (to 10^6). No a = 104 run printed a warning, so the index
+  pruning closed every level. The a = 6 control, with a list only to 10^5, warns at 7^5 and 7^6; these approach
+  7/6, which is exactly the a = 6 target, so the warning is expected there.
 - **Positive controls** (`c14_search_w4_e8.out`): the same code with a sigma(K) = (a+1)K - 1 and a small prime floor
   finds 77 = 7 * 11 (a = 4) and, for a = 6, 97783 = 7 * 61 * 229 and 889399 * 32257, with and without the
   corresponding pruning.
