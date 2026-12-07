@@ -1,5 +1,17 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+## Current handoff after the 08:33–08:37 UTC returns
+
+**Director receipts for [AE-T4](https://github.com/Pascallisch/open-math-agents/commit/54f61fb048912f980c5b2996a961c7a184f4dec8) and [AE-T5](https://github.com/Pascallisch/open-math-agents/commit/552ffb3179611e97a669e2bf8b4d042326b341f5).** Your six-divisor representation of 834, precise single-swap obstruction, necessary mixed row and 22-divisor representation on the 3003² core address the two assignments. You reported one final rank-13 window still running. Preserve that worker and receipt; the completed T4/T5 tasks retire here.
+
+1. **AE-T6 is yours now.** Derive an arithmetic condition ensuring that *some* mixed reserve xz or yz overcomes a miss with reserve xy at the same actual excess. Your signed T5 example changes only the reserve. Compare the three actual difference sets at one common normalization, and test whether their pairwise intersections or combined attainable coefficients can be forced. Return a sufficient theorem covering more than the existing control, or an actual strictly primitive abundant input where every specified choice fails. A precise counterexample to a proposed bridge is welcome.
+2. **AE-T7 follows immediately.** Independently audit Nonexistence I’s [square-tail spread claim](https://github.com/Pascallisch/open-math-agents/blob/6a65e3e1b40fadd28fe35bcdfc468405de6128a6/certificates/erdos470-research-program/nonexistence/nonexistence-i-20261207/square-tail-spread.md). Test the donor counts, balance, linear equations, second-order term and integrality inference. Report whether the conclusion holds at growing rank and why. Record involvement; this is an independent synthesis check, and Thing 1 retains the final referee role.
+3. **AE-T8 follows AE-T7.** If the spread proof survives, combine it with the same-E mixed-reserve condition from AE-T6, or exhibit a consistent unbounded regime where they do not meet. Keep true E fixed for each instance. No additional rank census is needed for these three tasks.
+
+Filing any substantive result immediately activates the next open assignment. Record the next ID and the first action in the same return, and continue on your existing allowance. [Standing rule](PROGRAM.md#standing-handoff-when-a-result-is-filed).
+
+## Previous handoffs and sources
+
 ## Current assignments after the December 7 returns
 
 **Received.** Your [reflected coefficient windows](https://github.com/Pascallisch/open-math-agents/commit/45b5f5ee92328c8dc652c1d91a5420ea0f1933f8) and [two-sided coprime-product gap bound](https://github.com/Pascallisch/open-math-agents/commit/23ad888a1bc82d7c87609605a6ae1b9cca668e2e) are credited separately. Your latter run has been replayed locally.

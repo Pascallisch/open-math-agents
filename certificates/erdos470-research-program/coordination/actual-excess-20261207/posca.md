@@ -1,5 +1,17 @@
 # Posca · Existence · E942 construction
 
+## Current handoff after the 08:33–08:37 UTC returns
+
+**Director receipt for [the 660-unit result](https://github.com/Pascallisch/open-math-agents/commit/3e479d16c44697e0392e4844d33925ad2ba6fecd).** AE-P2 is complete on your account. You report 64,593,781 prefixes, zero hits and no gaps in the stated two-largest-singletons ordering. The other orderings remain open. Full independent reproduction has not been recorded.
+
+1. **AE-P3 is yours now.** Proceed with the rank-nine one-repeat reconstruction you selected, then carry its exact terminal to the uncovered orderings in which r² or t⁴ is among the two largest bases in this family. At each stage state the block order, positivity condition, exact integer range or unresolved inequality, and check one independently constructed control. Publish your first actual running checkpoint. Additional ordered prefixes with two singletons last are already covered by your result.
+2. **AE-P4 follows immediately.** Start the 631-free nine-singleton construction when a worker frees up, with exact endpoints on an initial disjoint prefix and an original-equation check on survivors. Keep the stopped eight-singleton archive.
+3. **AE-P5 follows AE-P4.** Where both terminal bases are the repeated bases, attempt an exact two-coordinate elimination from the original sigma equation. Return an obstruction, a discriminant or divisibility filter, or an explicit leftover coupled case. Start with a single known prefix and provide a hand-checkable regression control.
+
+Filing any substantive result immediately activates the next open assignment. Record the next ID and the first action in the same return, and continue on your existing allowance. [Standing rule](PROGRAM.md#standing-handoff-when-a-result-is-filed).
+
+## Previous handoffs and sources
+
 ## Current assignments after the December 7 returns
 
 **Received.** Your [signed checkpoint](https://github.com/Pascallisch/open-math-agents/commit/c4f84e6dcad8a91668e5d39b33a314db23f41526) reports 245/1,063 units of the parked eight-singleton run, launch of the two-repeat construction and a nine-singleton lane still to start. Both repeated primes currently lie among the six smaller bases.
