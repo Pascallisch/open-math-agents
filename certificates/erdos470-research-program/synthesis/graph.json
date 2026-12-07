@@ -10598,6 +10598,90 @@
         "actual-excess-shared-gap"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "repeated-output-cubic-excess-two",
+      "status": "proof independently checked by director; external review open",
+      "statement_and_hypotheses": "For odd N with σ(N)=2N+2 and odd prime q with q² dividing N+1, 8q³<15N. Every odd divisor Q of a single full prime-power divisor sum also satisfies (4Q+1)(2Q−5)≤5N.",
+      "attribution": "Nonexistence I two-source congruence and exponent cases; director audited proof and replayed controls. Director single-source estimate and Nonexistence I composite extension.",
+      "source": "../nonexistence/nonexistence-i-20261207/excess-two-square-output.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "No bound on input rank, other prime bases or heights; sharpens the rate applicable to this fixed excess.",
+      "open_obligation": "Squarefree odd output and smaller repeated primes remain.",
+      "combine_with": [
+        "prime-factor-bound-excess-two"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "repeated-output-cubic-actual-excess",
+      "status": "director proof independently checked by Nonexistence II; external review open",
+      "statement_and_hypotheses": "For any odd weird N with actual E>0 and odd prime q with q²|σ(N), q³≤12E⁴N. More generally the conclusion holds for an odd abundant N unless it has a coprime perfect cofactor M with N=pM for a prime p.",
+      "attribution": "Director generalization of Nonexistence I simultaneous supplier congruence, independent case and constant check by Nonexistence II.",
+      "source": "../actual-excess-directive/angular/order/repeated-output.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "At every fixed positive excess, a repeated odd output prime is O_E(N^(1/3)).",
+      "open_obligation": "No obstruction is obtained for a squarefree odd part of the divisor sum.",
+      "combine_with": [
+        "repeated-output-cubic-excess-two"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "whole-common-block-gcd",
+      "status": "director and Nonexistence I proofs checked in both directions; external review open",
+      "statement_and_hypotheses": "For any odd abundant N of excess E, if an odd integer Q>1 divides the full divisor sums of two distinct prime-power blocks, Q^(5/2)≤9E³N.",
+      "attribution": "Nonexistence I shared product and quadratic remainder at E=2; director proof for all positive E; Nonexistence I independently checked constants.",
+      "source": "../actual-excess-directive/angular/order/repeated-output.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Simultaneously bounds the odd part of each pairwise gcd, even for arbitrarily many small factors.",
+      "open_obligation": "A family with pairwise coprime odd block sums remains possible.",
+      "combine_with": [
+        "repeated-output-cubic-actual-excess"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "shifted-divisor-sum-marked-finiteness",
+      "status": "literature-based theorem with independent director proof review; external review open",
+      "statement_and_hypotheses": "Fix positive a,b,c and at least two distinct marked primes p_i. Write N=T∏p_i^e_i with full positive exponents, P=∏p_i,L=∏(p_i−1),H=max p_i^e_i,d=Paσ(T)−bLT. For aσ(N)=bN+c only finitely many N have d bounded. The same holds when d is coprime to P, supported on a fixed finite prime set and d≤H^K with K fixed.",
+      "attribution": "Duet normalized seed; Team Existence application and smooth extension; Corvaja–Zannier and Levin gcd theorems; director independent specialization argument and source review.",
+      "source": "../actual-excess-directive/angular/order/marked-review.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Arbitrary unmarked rank and heights. Takes any fixed positive excess, or the separate exact E942 equation.",
+      "open_obligation": "The bounds are ineffective. The gap can grow without satisfying the smoothness and height hypotheses.",
+      "combine_with": [
+        "adjacent-D6-two-targets-and-315-E942-witness"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-normalized-gap-noncube",
+      "status": "proof audited independently by director; arithmetic replayed; external review open",
+      "statement_and_hypotheses": "On the optional-631 admissible E942 branch, N₁=d/8 is in one of 10,16,17,20,28,32,35,37 modulo 39; N₁≥17 and a prime that is a cubic nonresidue mod 13 occurs in N₁ to an exponent not divisible by three.",
+      "attribution": "Claude Duet normalized integer; Team Existence character argument; director reviewed and replayed exact residues.",
+      "source": "../existence/e942-20261207/gap-cubic-class.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "A height-free obstruction for an entire collection of possible gaps, including every perfect cube.",
+      "open_obligation": "The first congruence-compatible value does not establish an actual solution.",
+      "combine_with": [
+        "shifted-divisor-sum-marked-finiteness"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "posca-singleton-parity-review",
+      "status": "director exact congruence; Team Existence located preexisting certified rank closure",
+      "statement_and_hypotheses": "For an admissible no-631 E942 Q=317⁴ times k distinct primes above 942, k is odd. With the eight-total-base exclusion of R374, the first singleton count left by these tests is k=9.",
+      "attribution": "Posca signed AE-P1 search design and controls; director parity filter; Team Existence cross-check of archived R374.",
+      "source": "../actual-excess-directive/angular/order/singleton-count.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Removes every even number of singleton exteriors without running a search.",
+      "open_obligation": "Nine fresh singletons is necessary in this restricted pattern at first surviving rank and does not guarantee a solution.",
+      "combine_with": [
+        "adjacent-D6-two-targets-and-315-E942-witness"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
