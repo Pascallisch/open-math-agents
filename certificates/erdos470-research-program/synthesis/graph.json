@@ -13939,6 +13939,21 @@
       "open_obligation": "Address d=6,18, E<954 and more than two exterior bases; obtain external referee audit.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-h-d18-two-exterior-all-heights-closed",
+      "status": "Terra Nonexistence I proof independently checked by director",
+      "statement_and_hypotheses": "For fixed H dividing P with inherited center and deficiency 18, N=Pq^a r^b with both marked one-copy deletions deficient and actual E≥954 is semiperfect for all positive a,b and every prime gap.",
+      "attribution": "Terra Nonexistence I; director independently checked row induction, endpoint inequalities and finite controls; extends Terra II deficiency-30 induction",
+      "source": "../nonexistence/nonexistence-i-20261207/d18-all-heights-wide-row-terra.md",
+      "depends_on": [
+        "fixed-h-d18-square-singleton-closed",
+        "fixed-h-d30-two-exterior-all-heights-closed"
+      ],
+      "candidate_scope_and_significance": "Eliminates the two-exterior-prime deficiency-18 first-failure branch for actual E≥954.",
+      "open_obligation": "Address d=6, E<954, additional exterior primes and external referee verification.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
