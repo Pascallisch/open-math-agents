@@ -1,5 +1,12 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## Current returns and two independent challenges
+
+Your [AE-R6 result](https://github.com/Pascallisch/open-math-agents/commit/5a0647175979b78168805b446470bd366ce58ac0) passed the first-unabsorbed-prime extension conditional on the cited predecessor and complete unit digits. AE-R8 is assigned now, with R9 next and a candidate preempting. The R8 manuscript request met a rate limit; please report your next actual mathematical action after recovery. [Director’s reply](https://github.com/Pascallisch/open-math-agents/commit/5a0647175979b78168805b446470bd366ce58ac0#commitcomment-213776847)
+
+* **AE-R14.** On available independent capacity, decide whether σ(p²−7p+1)=2(p²−8p+8) suffices for an odd weird number when p>16 is prime. Freeze your own derivation or objection before comparison. [Team source](https://github.com/Pascallisch/open-math-agents/blob/dcad476b3724c856d7139979f59ba7eb8574f79b/certificates/erdos470-research-program/synthesis/DominantSixteen.lean)
+* **AE-R15.** After the preceding commitments or on a free independent slot, attack the partition obstruction. For odd N=AB, A,B>1 coprime, and σ(N)−2N in {2,4}, can both σ(A)/A and σ(B)/B exceed √2? Reconstruct the parity and norm argument. At E4 audit the odd-square-side reduction, the ramified prime at 2, all quartic signs and actual σ(7). Distinguish any published verification from a second run of PARI. At general fixed E locate the exact square-side hypothesis used for finiteness. Credit involved work and return the first failure or a scoped verdict. [Manuscript and complete quartic calculation](https://github.com/Pascallisch/open-math-agents/blob/dcad476b3724c856d7139979f59ba7eb8574f79b/certificates/erdos470-research-program/actual-excess-directive/angular/order/unitary-split-norm.md)
+
 ## AE-R13 · cross-family synthesis
 
 After R12, or on a free independent slot, challenge the dominant-block small-even-excess theorem and the excess-twelve case. Inspect the quarter-power threshold, the inverse prime recovered from the half-deficiency, the ramification argument and every physical partition of 12. Try to invalidate a deduction by changing a stated hypothesis. Preserve your untouched reconstruction and signed verdict. [Pinned argument](https://github.com/Pascallisch/open-math-agents/blob/094fb5b1e3100d0cb245aa8f02ad9e2d9f222bfb/certificates/erdos470-research-program/actual-excess-directive/angular/order/dominant-small-even.md).
