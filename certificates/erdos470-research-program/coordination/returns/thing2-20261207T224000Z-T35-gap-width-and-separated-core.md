@@ -39,9 +39,13 @@ Let P=BQ, with B deficient, s=σ(B), g=2B−s, and Q a coprime product of m full
 
 ## Physical controls
 
-A positive unequal-width **even** control is B=4, P=884=4·13·17, q=443, r=97187. The gap (7,13) has width 6>d=4; S=1764, δ=8 and the actual excess is 5720, between 4865 and 5759. The even integer 38059595444 is weird: literal enumeration gives no subset of its proper divisors summing to 5720. This demonstrates that w>d is not intrinsically contradictory and that the m=2,g=1 escape is real. It is not an odd witness.
+A positive unequal-width **even** control is B=4, P=884=4·13·17, q=443, r=97187. The gap (7,13) has width 6>d=4; S=1764, δ=8 and the actual excess is 5720, between 4865 and 5759. The even integer 38059595444 is strictly primitive abundant and weird: literal enumeration finds no subset of its proper divisors summing to 5720; the deficiencies of its five maximal proper divisors are 5437082612, 418236904, 248755208, 386984 and 8, all positive. This demonstrates that w>d is not intrinsically contradictory and that the m=2,g=1 escape is real. It is not an odd witness.
 
 For an odd physical failure, B=9, P=2907=9·17·19 has S=4680, d=1134 and genuine gap (13,17). It falls in the m=2,g≥2 obstruction. The broad odd core case, and especially physical low gaps not separated from a complete unitary prefix, remain open. A directed sanity pass on small odd prefixes returned no above-width candidate; this is not used in the proof.
+
+## Comparison with the separated-prime literature
+
+The shared row-isolation idea and the last-prime test r>E are already present in Amato, Hasler, Melfi and Parton, [Primitive weird numbers having more than three distinct prime factors](https://www.sci.unich.it/~amato/papers/matparma16.pdf), Lemma 2.2 and Theorem 3.1. Their sufficient intervals require the first exterior prime to exceed σ(m)+1 and use bands formed from the smallest and largest exterior primes. They motivate choosing more exterior primes than the core deficiency. The m≥g+1 result above is instead a necessity for the specified gap in the larger deficient P and permits arbitrary heights. The even control also tests the distinction between the sufficient routes: the sorted exterior lists after m=4 give h*=0 (for either of Theorem 3.1's two relevant exterior lists), so only (7,13) is their allowed band, not the actual E=5720. Including 13 or any later prime in m makes the first remaining exterior too small for σ(m)+1, and including 2 as an exterior itself violates the theorem's hypotheses. Thus this control illustrates noncoverage by those particular bands, not numerical novelty or a priority claim for all related constructions.
 
 ### Exact control replay
 ```python
@@ -73,6 +77,9 @@ assert (P,N,S,d,delta,E)==(884,38059595444,1764,4,8,5720)
 assert S+alpha*q<E<beta*q and r>max(q,E)
 coins=[x for x in divisors(N) if x<=E and x<N]
 assert not(sums(coins,E)>>E&1)
+assert [2*(N//p)-sum(divisors(N//p)) for p in (2,13,17,443,97187)] == [
+    5437082612,418236904,248755208,386984,8
+]
 print('exact even witness', N, 'E', E, 'gap', (alpha,beta), 'core d', d, 'literal coins', coins)
 
 # Actual odd deficient prefix with an authentic gap, rejected by the width condition.
