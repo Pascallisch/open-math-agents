@@ -1,0 +1,18 @@
+route-W control [947, 953, 967, 971, 977, 983]+(12781,38351) planted alpha,beta found=True {'prefixes': 0, 'W': 1, 'Wints': 9586, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+route-F control [947, 953, 967, 971, 977, 983]+(12781,38351) (104,105,c0=-41735416576199884294154542665294291) found=True {'prefixes': 0, 'W': 0, 'Wints': 0, 'F': 1, 'Fdivs': 96, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+route-W control [947, 953, 967, 971, 977, 1009, 1013]+(5077,35543) planted alpha,beta found=True {'prefixes': 0, 'W': 1, 'Wints': 4443, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+route-F control skipped (prefix not deficient for 104/105) [947, 953, 967, 971, 977, 1009, 1013]
+route-W control [1019, 1021, 1031, 1033, 1039, 1049]+(2099,4201) planted alpha,beta found=True {'prefixes': 0, 'W': 1, 'Wints': 1400, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+route-F control [1019, 1021, 1031, 1033, 1039, 1049]+(2099,4201) (104,105,c0=1311359013246019535378408180176635) found=True {'prefixes': 0, 'W': 0, 'Wints': 0, 'F': 1, 'Fdivs': 216, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+route-W control [2003, 3001, 4001, 5003, 6007, 7001]+(77017,1309291) planted alpha,beta found=True {'prefixes': 0, 'W': 1, 'Wints': 72738, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+route-F control [2003, 3001, 4001, 5003, 6007, 7001]+(77017,1309291) (104,105,c0=-2593253947462436146110309217973833052960589) found=True {'prefixes': 0, 'W': 0, 'Wints': 0, 'F': 1, 'Fdivs': 96, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+route-W control [947, 1103, 1201, 1301, 1409, 1511]+(4547,22739) planted alpha,beta found=True {'prefixes': 0, 'W': 1, 'Wints': 3789, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+route-F control [947, 1103, 1201, 1301, 1409, 1511]+(4547,22739) (104,105,c0=-461669996865541708676878326831187335) found=True {'prefixes': 0, 'W': 0, 'Wints': 0, 'F': 1, 'Fdivs': 216, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+route-W control [953, 967, 1009, 1213, 1427, 1601]+(11213,22433) planted alpha,beta found=True {'prefixes': 0, 'W': 1, 'Wints': 7477, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+route-F control [953, 967, 1009, 1213, 1427, 1601]+(11213,22433) (104,105,c0=-724118927338933333781183184431148285) found=True {'prefixes': 0, 'W': 0, 'Wints': 0, 'F': 1, 'Fdivs': 576, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+completion controls passed: 11
+small divisors of 315*317 up to 942 sum to 941 < 942
+CONTROL OK
+tree control head=[1019, 1021, 1031] planted [1019, 1021, 1031, 1033, 1039, 1049]+(2099,4201) found=True stats={'prefixes': 49476, 'W': 49326, 'Wints': 15035067, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 150}
+tree control head=[947, 1103, 1201, 1301] planted [947, 1103, 1201, 1301, 1409, 1511]+(4547,22739) found=True stats={'prefixes': 17360, 'W': 17347, 'Wints': 21540199, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 13}
+TREE CONTROL OK (2 tree controls; a third, head=[953,967,1009,1213], was dropped after exceeding the 700 s control budget)
