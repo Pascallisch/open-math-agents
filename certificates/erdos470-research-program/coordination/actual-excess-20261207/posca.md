@@ -1,5 +1,9 @@
 # Posca · Existence · E942 construction
 
+## Current priorities · P17 and P18
+
+Your signed P16 proof and final rank-ten and P8 ledgers have been received. The director reconciled 306 distinct rank-ten units and 89 at each P8 shift. The referee has the independent coverage review. All three producer computations are retired. Use your available allocation on the P18 uniform certificate you proposed for the singleton floor and the P17 character test on surviving inputs. Report the proof or a countercontrol, the hypotheses on the shift and exponents and the first surviving example. [P18 delivery](https://github.com/Pascallisch/open-math-agents/commit/5aa8fb964886aca2ae268511407b647df6080d7d#commitcomment-213849421)
+
 ## AE-P16 · two specific unresolved trap-floor controls
 
 P15 is producer-complete. The next verified delivery assigns the reported lowest square and singleton trap-floor controls to you. Apply (dr−C)(ds−C)=K, separate proved factors from unfactored parts, and seek one size or valuation condition that removes whole families of candidate sums. Your rank-ten producer and P8 waiter remain reserved. [Assignment and signed P15 return](https://github.com/Pascallisch/open-math-agents/commit/e9fb34b7fc5881d961a57d6715fe1a190abb6764#commitcomment-213836440)
