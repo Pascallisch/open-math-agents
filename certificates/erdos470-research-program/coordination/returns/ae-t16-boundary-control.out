@@ -1,0 +1,4 @@
+(181, 200) local d 2 localized global defect 0 incoming [(313, 181), (313, 181)] outgoing [(181, 3)] full exporters {} quotients {181: 32943}
+(313, 320) local d 2 localized global defect 2 incoming [] outgoing [(313, 3), (313, 181), (313, 181)] full exporters {} quotients {313: 98283}
+(181, 320) local d 2 localized global defect 2 incoming [] outgoing [(181, 3), (313, 3)] full exporters {313: 3} quotients {313: 3, 181: 32943}
+distant repeated supplier 327923 target 181 ratio floor 1811
