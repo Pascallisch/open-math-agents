@@ -13796,6 +13796,20 @@
       "open_obligation": "The finite traversal budget, depth, and partial factorizations are separate from mathematical caps.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-h-two-close-exterior-primes-all-heights",
+      "status": "director proof with an independent internal mathematical check",
+      "statement_and_hypotheses": "For a proper prefix P containing the fixed H, d in {6,18,30}, with center [954,P−d−954], take abundant N=Pq^a r^b with both one-copy deletions deficient and q+1951(r−q)≤P−d−1907. Every a,b≥1 with actual E≥954 gives a semiperfect N. Scaled disjoint rows represent the true excess through the marked deletion bound.",
+      "attribution": "Director derivation; Terra Nonexistence II independently checked all heights and the prior disjoint rows",
+      "source": "../actual-excess-directive/angular/order/gap-close-pair-all-heights.md",
+      "depends_on": [
+        "fixed-h-two-close-exterior-primes"
+      ],
+      "candidate_scope_and_significance": "Removes the singleton assumption for the entire close-prime region at all three deficiencies, unrestricted height and prefix size.",
+      "open_obligation": "Large prime separation and actual E below 954 remain distinct obligations.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
