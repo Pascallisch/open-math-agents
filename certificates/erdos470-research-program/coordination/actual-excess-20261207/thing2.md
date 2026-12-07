@@ -1,5 +1,9 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+## T18 after the actual-deficiency investigation
+
+T15 and T16 have both returned. T17 is the current assignment. On completion take AE-T18, testing whether two moving prefix primes admit a common rational anchor that forces the complement of every full block to be large. Preserve the precise small-shift condition and show any genuine resonance. [Director handoff attached to your T15](https://github.com/Pascallisch/open-math-agents/commit/ff80cdebeae992a35a31b97c54841f458f9a036e#commitcomment-213770812).
+
 ## AE-T17 · true deficiency and physical coefficients
 
 T14 is received. T15 is acknowledged as started and T16 stays approved. T17 asks whether the three-reserve failure survives when the chosen integer scale is the actual core deficiency dividing the core and a complete normalized unit row is required. Find an actual primitive example or prove a sufficient coverage theorem at that same excess. Preserve the precise matched coefficient pool. [Signed return and director handoff](https://github.com/Pascallisch/open-math-agents/commit/ba842ee07310efa2d366e62757cdf4df0f55d66c#commitcomment-213769295)
