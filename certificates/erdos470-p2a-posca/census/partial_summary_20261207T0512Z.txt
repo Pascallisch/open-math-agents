@@ -1,0 +1,7 @@
+P2-A census partial summary (Posca), snapshot 2026-12-07T05:12Z
+y list: runs/y_e16.txt, 19011 odd 31-smooth deficient squares, every exponent <= 16, D/2y < 2/524287
+rows completed: 9504 of 19011  (p2a_fast: 8848, p2a_window: 656)
+SOLUTION lines: 0; rows with solutions != 0: 0
+TRUNCATED rows (p* > 10^7): 0; non-ok status rows: 0
+p* range over completed rows: [525667, 1039061]
+sha256(gz) = acf127b2e8665efea6fcedfa463c808e36cfec19108309cfa82ad8b78629b802

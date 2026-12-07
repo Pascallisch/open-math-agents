@@ -1,0 +1,8 @@
+control 524309 1 600011 1 E0 = 875478884948379399710181338054902483578 found [(524309, 1, 600011, 1)] {'status': 'ok', 'pstar': 593258, 'primes': 1, 'qcand': 1, 'fallback': 1, 'cells': 1}
+control 524309 2 524341 1 E0 = 877136806192606205334036551790122358663194812 found [(524309, 2, 524341, 1)] {'status': 'ok', 'pstar': 593258, 'primes': 1, 'qcand': 158778, 'fallback': 2, 'cells': 2, 'per_a': 1}
+control 530017 1 560017 3 E0 = 384929663572177023974851673846184652645748710286662 found [(530017, 1, 560017, 3)] {'status': 'ok', 'pstar': 593258, 'primes': 1, 'qcand': 287236, 'fallback': 3, 'cells': 3, 'per_a': 1}
+control 524309 1 524341 2 E0 = 877190339351619702807771489819958979062357788 found [(524309, 1, 524341, 2)] {'status': 'ok', 'pstar': 593258, 'primes': 1, 'qcand': 158778, 'fallback': 2, 'cells': 2, 'per_a': 1}
+control 524309 5 524341 7 E0 = 2627336777332931292386371326528658479789866216290351736579720267996922063320393818952933430348318 found [(524309, 5, 524341, 7)] {'status': 'ok', 'pstar': 593258, 'primes': 1, 'qcand': 1587789, 'fallback': 11, 'cells': 11, 'per_a': 1}
+synthetic small-E window-path controls: 40/40 recovered (no fallback)
+synthetic small-E per-a-path controls: 40/40 recovered (no fallback)
+CONTROL OK

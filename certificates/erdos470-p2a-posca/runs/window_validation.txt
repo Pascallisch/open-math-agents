@@ -1,0 +1,1 @@
+120 rows already finished by p2a_fast re-solved by p2a_window: 0 solutions both, identical pstar; secs/row 1.122 {'fallback': 0, 'per_a': 0, 'qcand': 1613238, 'primes': 2969451}
