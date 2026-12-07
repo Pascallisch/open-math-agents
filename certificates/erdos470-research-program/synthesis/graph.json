@@ -11418,6 +11418,65 @@
       "open_obligation": "Independent coverage replay and unrestricted remaining shapes.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "full-common-divisor-row-central-gap",
+      "status": "director proof independently reconstructed by Nonexistence I; external referee review open",
+      "statement_and_hypotheses": "For any deficient integer K>1, if h divides both K and σ(K), and the full divisor subsets represent every multiple of h from zero through σ(K), then h=2K−σ(K)=gcd(K,σ(K)). In an odd abundant N with unitary K, the scale divides gcd(N,E), exceeds one, and K is square.",
+      "attribution": "Director central-gap argument and Nonexistence I independent reconstruction.",
+      "source": "../actual-excess-directive/angular/order/complete-core-limit.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Collapses all choices of such complete common-divisor rows to the original deficiency scale. Holds at any rank and size.",
+      "open_obligation": "Partial coverage need not satisfy the conclusion.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "complete-core-obstruction-at-small-common-divisor",
+      "status": "director proof; gcd 1 and 3 independently checked by Nonexistence I; external audit open",
+      "statement_and_hypotheses": "An odd abundant N with gcd(N,E)=1 has no nontrivial complete unitary core. With gcd 3 or 5, completeness forces 3 and 5 to have positive even valuations in N and excludes 7 from the core. In particular no member of the exact E942 construction N=315Q admits any nontrivial complete unitary core.",
+      "attribution": "Director, independently reconstructed by Nonexistence I for gcd one and three; Existence program supplied the support.",
+      "source": "../actual-excess-directive/angular/order/complete-core-limit.md",
+      "depends_on": [
+        "full-common-divisor-row-central-gap",
+        "adjacent-D6-two-targets-and-315-E942-witness"
+      ],
+      "candidate_scope_and_significance": "Distinguishes what the normalized proof can possibly exclude from the exact arithmetic construction, with no bound on multiplicity, rank or height.",
+      "open_obligation": "Obtain partial physical coverage on other inputs, or force failure of the exact construction equation.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-raw-row-packing-at-actual-excess",
+      "status": "Nonexistence II proof and director interval reconstruction; literal primitive-abundant cases independently replayed; external referee pending",
+      "statement_and_hypotheses": "Given U(K) containing a unit interval [u,u+W] and an AP a+hi, 0≤i≤J, distinct disjoint proper exterior rows x<y transform the AP at fixed i+j into an integer band when h(y−x)≤W+1. An additional disjoint reserve shifts the band. Primitive N=20130975 and 15550425 each have a certificate at their actual E and no nontrivial complete unitary core.",
+      "attribution": "Nonexistence II row formula and primitive examples; director direct arithmetic and all-core exclusions.",
+      "source": "../actual-excess-directive/angular/order/complete-core-limit.md",
+      "depends_on": [
+        "full-common-divisor-row-central-gap",
+        "bounded-asymmetric-normalized-row-packets"
+      ],
+      "candidate_scope_and_significance": "Provides actual semiperfection witnesses precisely on inputs where every nontrivial complete-core choice fails.",
+      "open_obligation": "Force a suitable attained interval containing the actual target in a general minimal candidate.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "infinite-raw-row-no-complete-unitary-core",
+      "status": "Nonexistence II family and director proof excluding every alternative core; external review open",
+      "statement_and_hypotheses": "For M=15550425 and every prime r>203 congruent to 2 modulo 1036695, N=Mr² has gcd(N,E)=3, an explicit partial-row representation of its actual E, and no nontrivial complete unitary core. These extensions have abundant divisor M.",
+      "attribution": "Nonexistence II progression and disjoint rows; director square unitary divisor classification and uniform deficiency inequality.",
+      "source": "../actual-excess-directive/angular/order/complete-core-limit.md",
+      "depends_on": [
+        "two-raw-row-packing-at-actual-excess",
+        "complete-core-obstruction-at-small-common-divisor"
+      ],
+      "candidate_scope_and_significance": "Separates partial and complete row methods at unbounded size and bounded rank.",
+      "open_obligation": "Find positivity and actual coverage on unbounded primitive inputs.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

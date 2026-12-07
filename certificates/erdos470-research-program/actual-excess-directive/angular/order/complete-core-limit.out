@@ -1,0 +1,5 @@
+N=15550425, actual E=81678, all five maximal deletions deficient.
+Both primitive controls have exactly four square unitary divisors; only 1 can be complete.
+Core 315 has open gap (309,315); target 942 misses both permitted small-divisor sets.
+Core 225: every integer from 69550 through 71104 is represented with the reserve.
+N=20130975, actual E=70290, 12 distinct proper divisors, every maximal deletion deficient.
