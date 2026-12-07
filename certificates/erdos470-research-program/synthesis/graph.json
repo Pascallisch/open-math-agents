@@ -9821,6 +9821,21 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "four-rough-G-small-core-census-closed",
+      "status": "complete prime-menu enumeration independently reproduced, terminal arithmetic separately replayed and audited",
+      "statement_and_hypotheses": "For any large odd deficient two-hole G core A≤10^9, every abundant completion by at most four fresh prime powers is semiperfect at every height. In the remaining four-power family A>10^9 and N>10^45. The external A077374 bound through 10^24 gives conditional stronger bounds only.",
+      "attribution": "Director segmented sieve and two distinct exact terminal replays; Team Existence independent progression census; Team Nonexistence terminal logic and scope audit",
+      "source": "../threehundredsixtyeighth/known-core-closure.md",
+      "depends_on": [
+        "four-rough-G-upper-strip-closed-by-short-row-translates",
+        "four-rough-G-first-offsets-terminal-lattice-excluded"
+      ],
+      "candidate_scope_and_significance": "Closes the full four-power lane for all eligible small cores, including the 815634435 seed, not merely a finite bound in overall size.",
+      "open_obligation": "Unknown larger D6 G cores and unrestricted exterior rank remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "dot-r345-dominant-mod16-and-five-successor",
       "status": "genuine external referee return, independently verified new congruences and corroborated earlier counts",
       "statement_and_hypotheses": "For a dominant complete p^a in an odd weird number of exact E=5, a≡6 mod 16 and 5∤a+1. For E=7, a≡8 mod16 or 0 mod16 according as p≡1 or 9 mod16. Dot also reports an independent exact replay matching the two 10^46 exclusions.",

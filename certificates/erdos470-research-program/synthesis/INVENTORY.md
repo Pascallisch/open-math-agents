@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R368 independently reproduces the 120,760 admissible prime triples byte-for-byte and excludes both terminal cases for all 15,095,000 prefix height boxes with two exact replays. Team Nonexistence audited scope and interval parity. [R368 evidence](../threehundredsixtyeighth/RESUME.md)
+
 R367 combines a uniform analytic tail, a short congruence for the recovery denominator, and a separately replayed 500-mask exact certificate. Signed Duet C51 is frozen and independently checked. [R367 record](../threehundredsixtyseventh/RESUME.md)
 
 R366 is a director proof independently audited by Team Nonexistence. The reserved-coin seed is tested against exact divisor bitsets for 1,349 prime pairs, and the full-size coin append extends the collective interval directly to the full proper sumset. [R366 evidence](../threehundredsixtysixth/RESUME.md)
