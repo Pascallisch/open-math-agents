@@ -113,3 +113,10 @@
 - Nonsquare branch: the odd-exponent count is k ≤ v₂(M+1) − 2, with an odd number of them ≡ 3 (mod 4). The bound is tight at 15. M = 147455 (k = 4) shows it cannot be made free of v₂(M+1). Exact mod-3 ledger for M ≡ 1 and M ≡ 2 (mod 3).
 - Square branch: σ(m²) = 3(m²+1)/2, so every prime of σ(m²) except a single 3 is ≡ 1 (mod 4). This gives block rules (carrier ℓ ≡ 1 mod 12; non-carrier ℓ ≡ 1 mod 4 needs all primes of 2a+1 ≡ 1 mod 4). An exact DFS with this rule finds no square-branch solution with N ≤ 10^50 (none ≤ 10^40 even with 5 | m). The rule-free run agrees to 10^40, and 13 of 13 controls are reproduced.
 - Counterexamples showing 5 ∤ M is needed: 2975 and 147455 are 3-free, coprime to σ, and solve the shifted equation. Folder: certificates/erdos470-gcd-three/c2b-excess-six-v3-one-structure/.
+
+## Checkpoint 51 (2026-12-07T0251Z): nonsquare branch of v₃(N) = 1, with corrections to checkpoint 50
+- Corrections (the C50 folder is left byte-identical): 147455 refutes only k ≤ 3, so whether k is bounded independently of v₂(M+1) stays open; in T3(v), d is odd and > 1.
+- T4, rank-free: write M = Q·n² with Q squarefree. Then M + 1 = Norm(1 + n√−Q), every prime of M + 1 splits in Q(√−Q) (for 2 this means Q ≡ 7 mod 8), and every prime ≥ 5 of σ(M) divides M + 1. This gives a Jacobi rule for each block: the 6-free part of σ(ℓ^a) has (−Q | ·) = +1. T4 is T3(i) when Q = 1.
+- T4b links the odd-exponent primes through p + 1. P1: for one odd-exponent prime with a = 1, p = (2s − 3)/(3n² − 2s) and p ≡ 7 (mod 8). T5 gives the 5-adic ledger.
+- All 8 controls pass. 1207359 shows that p + 1 need not be {2,3}-smooth. No infinite nonsquare profile is closed.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-six-v3-one-nonsquare/.
