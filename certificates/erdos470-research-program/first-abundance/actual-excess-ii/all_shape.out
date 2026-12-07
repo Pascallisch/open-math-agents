@@ -1,0 +1,6 @@
+Variance, smallest row, residue of C1, and all endpoint bounds verified symbolically.
+mixed remainder target 201947005 count 256 residue 390269 max reached 656513
+physical normalized digits: mixed pu=1, p= 173 z= 83 unit= 262615
+singleton omission target 203003398 count 257 residue 659331 max reached 658051
+Prime triple 787331 788867 788869 S 262785 exact e 621301390982 F 269267202 C1 mod p 262269
+Both formal seam remainders have leading term 3h³/2, between the two original interval bounds.

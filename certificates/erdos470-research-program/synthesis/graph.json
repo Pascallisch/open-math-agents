@@ -10682,6 +10682,49 @@
         "adjacent-D6-two-targets-and-315-E942-witness"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-source-shared-unique-linear-excess",
+      "status": "proof independently checked by director; external review open",
+      "statement_and_hypotheses": "Let F=σ(x^a), G=σ(y^b) be the divisor sums of two distinct full prime powers in any odd abundant N. For their common divisor Q>1 and L=FG/Q² one has 75EN>8 Q^(5/2)L^(2/3), E=σ(N)−2N. This permits the full gcd including its 2-part.",
+      "attribution": "Nonexistence I core-deficiency and remainder argument, director independent proof check.",
+      "source": "../nonexistence/nonexistence-i-20261207/shared-unique-outputs.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Bounds all common factors at once and retains a contribution from the unshared parts.",
+      "open_obligation": "No proof forces large overlap between any pair of block sums.",
+      "combine_with": [
+        "whole-common-block-gcd"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sublinear-three-exterior-excess-window",
+      "status": "Nonexistence II theorem and director quantitative extension with reciprocal independent proof checks; external review open",
+      "statement_and_hypotheses": "On any sequence of weird N=Kpuz, deficient odd K with D=2K−σ(K)|K, S=σ(K)/D→∞ and all Dj, 0≤j≤S, attainable by core divisors, and fresh distinct singleton primes p<u<z, w=z−p=o(S), one eventually has S<E/D<p ceil((p−S−1)/w). Consequently limsup E²w²/(DN)≤8/3.",
+      "attribution": "Nonexistence II complementary-remainder proof; Thing 2 joining and location reductions; literature scout finite cone; director wide-span and quantitative statements.",
+      "source": "../actual-excess-directive/angular/order/three-prime-window.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Removes all gap-ratio and prime-residue restrictions inside the stated span; at w comparable to √S gives an O(√S) band for the quadratic form of the two gaps.",
+      "open_obligation": "Small excess in the allowed bands, incomplete core coefficients, non-sublinear spans and repeated exterior powers remain open.",
+      "combine_with": [
+        "actual-excess-shared-gap",
+        "paired-physical-divisor-interval"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "complementary-two-remainder-finite-test",
+      "status": "director finite transfer independently checked by Nonexistence II; external review open",
+      "statement_and_hypotheses": "In the physical disjoint-row setup of the linked proof, two complementary residuals e−V,C−e and the specified locally attainable coefficient slices suffice for semiperfection if 2(B−A)+(t_X+t_Y)w+2 exceeds p+((C−V−2A) mod p).",
+      "attribution": "Nonexistence II coupled residues; director finite version with incomplete index and unit sets; Nonexistence II independent review.",
+      "source": "../actual-excess-directive/angular/order/complement-residues.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Makes part of the complementary-remainder contradiction usable with incomplete physical rows.",
+      "open_obligation": "Abundance alone does not currently establish its local coefficient conditions.",
+      "combine_with": [
+        "sublinear-three-exterior-excess-window"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
