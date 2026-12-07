@@ -649,6 +649,34 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/df50416e7b8c0ee48f1fb159f36daa94782595c0#commitcomment-213781761",
       "issued_at": "2026-12-07T11:48:41Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "9fb1bc0c1b94265aa8b12d254817110731802692",
+      "received": "T17 three affordable reserve rows miss at the actual excess with full unit-row coverage; unmatched repair reported",
+      "next_assignment": "AE-T19 independent unmatched-row central-gap criterion",
+      "recipient_status": "Signed preceding task completed; new task issued, acknowledgment outstanding",
+      "review": "Director intake; substantive claims under review",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/9fb1bc0c1b94265aa8b12d254817110731802692/certificates/erdos470-research-program/coordination/returns/thing2-20261207T114240Z-ae-t17-actual-deficiency.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/9fb1bc0c1b94265aa8b12d254817110731802692#commitcomment-213782038",
+      "issued_at": "2026-12-07T11:51:04Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "8ea76a700c6667f33ce822788480ababd641b1d6",
+      "received": "T18 common rational anchor and moving-shell bound, rank-13 windows resumed as reported",
+      "next_assignment": "AE-T20 nonlinear moving-tail extension after T19; existing rank-13 replay continues",
+      "recipient_status": "Signed preceding task completed; new task issued, acknowledgment outstanding",
+      "review": "Director intake; substantive claims under review",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/8ea76a700c6667f33ce822788480ababd641b1d6/certificates/erdos470-research-program/coordination/returns/thing2-20261207T114300Z-ae-t18-moving-primes.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/8ea76a700c6667f33ce822788480ababd641b1d6#commitcomment-213782045",
+      "issued_at": "2026-12-07T11:51:09Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }
