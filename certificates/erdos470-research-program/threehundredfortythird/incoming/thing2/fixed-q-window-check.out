@@ -3,3 +3,4 @@ completed weaker-floor receipt 5843 {'empty': 2, 'factored': 635, 'divisors': 49
 5827 upper third-prime cap 3640085 exact high/low windows [47802, 47819]
 completed weaker-floor receipt 5827 {'empty': 12, 'factored': 950, 'divisors': 6243, 'exact': '276630027'}
 5821 upper third-prime cap 4634675 exact high/low windows [59874, 59915]
+completed weaker-floor receipt 5821 {'empty': 37, 'factored': 1700, 'divisors': 14514, 'exact': '421412161'}

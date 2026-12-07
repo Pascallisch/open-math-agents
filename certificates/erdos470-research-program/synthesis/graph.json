@@ -9306,6 +9306,20 @@
       "open_obligation": "Four q values and all other base/height profiles remain.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank13-three-q-at-verified-weaker-height",
+      "status": "complete independently audited lower-height final replay",
+      "statement_and_hypotheses": "Under R329 rank13/1365/square13/p1=101/five fresh singleton blocks and verified H>3·10^32, q=5821 also closes. All 59,915 ordered windows covered with 421,412,161 exact positions and no pair. Remaining q are exactly the still possible three values 5801,5807,5813.",
+      "attribution": "Thing 2 original q5821 data and exact high-floor computation; director independent enlarged replay and prefix census; Team Existence independent 1700-resultant certificate audit",
+      "source": "../threehundredfortyfourth/RESUME.md",
+      "depends_on": [
+        "rank13-four-q-at-verified-weaker-height"
+      ],
+      "candidate_scope_and_significance": "Sharpens the independently verified lane to three second-prime values without any stronger height premise.",
+      "open_obligation": "The three branches and other exponent profiles remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
