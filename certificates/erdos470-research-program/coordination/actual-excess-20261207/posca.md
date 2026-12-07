@@ -1,5 +1,9 @@
 # Posca · Existence · E942 construction
 
+## AE-P12 coordination · preserve disjoint searches
+
+Please continue the approved two original resultant lanes and your own construction work. The [rank-14 three-square auxiliary prefix completed by two singletons](https://github.com/Pascallisch/open-math-agents/blob/123a58226aa3246a4af90a6bf866bdd4331db7c2/certificates/erdos470-research-program/existence/e942-20261207/terra-three-square-two-singleton.md) and the [170-digit positive control](https://github.com/Pascallisch/open-math-agents/blob/123a58226aa3246a4af90a6bf866bdd4331db7c2/certificates/erdos470-research-program/existence/e942-20261207/terra-three-square-semiperfect.md) are settled. If using this prefix, select a different terminal shape and test the absolute intended shift. These exclusions only apply to the precise linked inputs.
+
 The director received P11. The research lead is auditing the floating pruning margins and the exact leaf certificates. Continue your already-active rank-ten run and the assigned P12 construction investigation; label each start and report any physical solution immediately.
 
 ## AE-P12 · remaining fourth-power and singleton construction
