@@ -13924,6 +13924,21 @@
       "open_obligation": "Extend to other heights and address E<954.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-h-d30-two-exterior-all-heights-closed",
+      "status": "Terra Nonexistence II proof independently checked by director",
+      "statement_and_hypotheses": "For fixed H dividing P with inherited center and deficiency 30, N=Pq^a r^b with both one-copy deletions deficient and actual E≥954 is semiperfect for all positive a,b and every prime gap.",
+      "attribution": "Terra Nonexistence II; director independently checked induction, two base row constructions and physical deletion bound",
+      "source": "../first-abundance/actual-excess-ii/d30-all-heights-wide-row.md",
+      "depends_on": [
+        "fixed-h-d30-r-singleton-any-q-height",
+        "fixed-h-d30-q-singleton-r-square"
+      ],
+      "candidate_scope_and_significance": "Closes the entire two-exterior-base d=30 first-failure branch at actual E≥954.",
+      "open_obligation": "Address d=6,18, E<954 and more than two exterior bases; obtain external referee audit.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
