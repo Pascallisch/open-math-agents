@@ -1,0 +1,9 @@
+base_sigma_mod3=2 square_seed_sigma_mod3=2
+singletons=0 sigma_mod3=2 defect_mod3=2 target_possible=True
+singletons=1 sigma_mod3=1 defect_mod3=1 target_possible=False
+singletons=2 sigma_mod3=2 defect_mod3=2 target_possible=True
+singletons=3 sigma_mod3=1 defect_mod3=1 target_possible=False
+singletons=4 sigma_mod3=2 defect_mod3=2 target_possible=True
+singletons=5 sigma_mod3=1 defect_mod3=1 target_possible=False
+singletons=6 sigma_mod3=2 defect_mod3=2 target_possible=True
+Repeated terminal output 1 mod 3 iff p=1 mod 3,e=0 mod 3 or p=2 mod 3,e even.

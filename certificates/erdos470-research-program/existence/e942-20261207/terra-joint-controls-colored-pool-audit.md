@@ -1,0 +1,9 @@
+# Independent audit of the joint finite-state controls
+
+Internal audit, 2026-12-07; director proof, historical source credits and scope are as in actual-excess-directive/angular/order/joint-excess-two-controls.md. No Dot approval claimed.
+
+The previously raised global gcd concern is resolved by the cited colored pool, not by the residue 1 mod M alone. After a finite conflict-free seed, future primes in the fixed reduced progression additionally avoid −1 modulo every existing seed prime. In a block [X,X^(3/2)] with X beyond those fixed primes, a candidate q has at most one smaller candidate prime p with p|(q+1): two such p would have product >=X²>q+1. Two-color the directed forest by giving each vertex a color different from its possible earlier neighbor; each color is mutually conflict-free. The cited coprime-extension.md proves the fixed-progression density and positive reciprocal mass, and primitive-congruences.md supplies the fixed-count dyadic reserve.
+
+The total number of tail primes since the seed, including preliminary extensions and the early crossing subpool, must be counted modulo K=lcm(L,ord_m(2)), with ord_1(2)=1. The final reserve size k is chosen in a window of K consecutive values, and swaps keep that count unchanged. The odd part of sigma is preserved because 2^K=1 mod m; its 2^v part remains 0 once the requested seed output has that divisibility. Every extra base is 1 mod M.
+
+The shifted crossing also checks: δ=1/(16Y²) is smaller than 2w(2Y)−w(Y), so the log overshoot lies in [δ,w(2Y)). Deleting any input prime loses at least w(2Y), giving strict primitivity. The dense reserve has enough primes for the cited dyadic shell, E>=N/(8Y²)>5Y³ eventually, and the arbitrary coprime-cofactor fold applies to the actual excess. No claim of a universal output-splitting condition or an effective modulus-uniform bound is introduced.
