@@ -148,3 +148,8 @@
 - Failed: no exponent-free exclusion of small N₁, because congruences never remove an admissible exponent pair.
 - Exact sweep extended to all 151,182 admissible pairs with e, f ≤ 1000. That gives 118,535,760 distinct candidates, 0 hits and 0 unresolved, with exact per-pair endpoints. A second stage with primes up to 10⁶ was needed for the largest cofactors.
 - Folder: certificates/erdos470-actual-excess/duet-ae-c1-optional631-cp2/.
+
+## AE-C1 queue item 1 and checkpoint 3 (2026-12-07T0830Z)
+- R379 square cores through odd root 10⁸ (director-approved): 50M odd m, one survivor (3003², 3 | a), none in 3·10⁷ < m ≤ 10⁸. So no admissible square core exists for A ≤ 10¹⁶. Folder: certificates/erdos470-actual-excess/duet-r379-square-cores-1e8/.
+- The director's mod-39 sieve on N₁ is confirmed independently: 8 classes, so N₁ ≥ 17 and Δ ≥ 136.
+- Audit of the joint-smooth marked-gap theorem: no error found. Folder: certificates/erdos470-actual-excess/duet-ae-c1-optional631-cp3/.
