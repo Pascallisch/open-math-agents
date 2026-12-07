@@ -341,6 +341,48 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/3f4745d7e775b623b7e4bd65f2bb91de073ab607#commitcomment-213760928",
       "issued_at": "2026-12-07T09:42:18Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "caee0555b5d468b013f839e01e4c1e10553aee47",
+      "received": "P6 closure reported, 367 units and 268 open nodes; rank-ten launch receipt",
+      "next_assignment": "AE-P7",
+      "recipient_status": "P7 derivation and separate one-repeat job personally reported in progress",
+      "review": "P6 producer coverage; separate numerical replay open",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/caee0555b5d468b013f839e01e4c1e10553aee47/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T094801Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/caee0555b5d468b013f839e01e4c1e10553aee47#commitcomment-213763176",
+      "issued_at": "2026-12-07T09:57:39Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "2626938b5c3a74f49c021f767d206af94a969ec3",
+      "received": "Variable-width compact-tail denominator estimate and actual doubled edge at 181,313",
+      "next_assignment": "AE-T16",
+      "recipient_status": "T14/T15 already issued; new disjoint T16 open on next capacity",
+      "review": "Director checked rank calculation and direct σ(313²)=3·181² identity; no full refereeing claimed",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/2626938b5c3a74f49c021f767d206af94a969ec3/certificates/erdos470-research-program/coordination/returns/thing2-20261207T094500Z-ae-t10-width-addendum.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/2626938b5c3a74f49c021f767d206af94a969ec3#commitcomment-213763181",
+      "issued_at": "2026-12-07T09:57:42Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "4871218b12e32eda91675fd0abd718a590907d87",
+      "received": "P6 signed activation plus eleven main planted checks, open-node controls and rank-ten plants",
+      "next_assignment": "AE-P7",
+      "recipient_status": "Later source confirms completed P6 and P7 started",
+      "review": "Acknowledgment contained real control results; subsequent P6 final supersedes provisional job state",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/4871218b12e32eda91675fd0abd718a590907d87/certificates/erdos470-research-program/coordination/returns/posca-ACK-20261207T094605Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/4871218b12e32eda91675fd0abd718a590907d87#commitcomment-213763189",
+      "issued_at": "2026-12-07T09:57:46Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }

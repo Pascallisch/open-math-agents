@@ -11336,6 +11336,88 @@
       "open_obligation": "Verify terminal stabilization and numerical coverage; optional-631 support assigned separately.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exact-five-block-index-neighbors",
+      "status": "director and Existence independent programs and extremizer checks; external referee open",
+      "statement_and_hypotheses": "For G=317⁴·631, fresh primes >942, H supported on at most five fresh bases at arbitrary positive heights, the exact nearest realizable or limiting indices on both sides of X=105G/(104σ(G)) are as tabulated, with or without gcd(σ(H),105G)=1. In the coprime case |104σ(GH)−105GH|>16000H.",
+      "attribution": "Director index enclosures and extremizers; Terra Existence independent traversal and attainability checks; shared bounding argument.",
+      "source": "../existence/e942-20261207/five-index-gap.md",
+      "depends_on": [
+        "e942-shift-minus-one-constructive-route"
+      ],
+      "candidate_scope_and_significance": "Rules out both signs for all such supports and gives a sharp gap for use at unrestricted rank.",
+      "open_obligation": "Six and more fresh factors can enter the gap.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "all-rank-residual-prime-mass",
+      "status": "director and construction lead separately checked signed estimates; independent referee review open",
+      "statement_and_hypotheses": "For either Bσ(M)=CM+157 or CM−1, with C=105G, B=104σ(G), G=317⁴·631 and fresh primes >942, at least six fresh bases occur. After removing any five full blocks the remaining reciprocal prime mass exceeds 1/41034601544. In ascending order p₆<41034601544(k−5) where k is the count of fresh prime bases.",
+      "attribution": "Director extremal-index to reciprocal-mass argument; Existence checked filtered endpoints and arbitrary-rank bound.",
+      "source": "../existence/e942-20261207/five-index-gap.md",
+      "depends_on": [
+        "exact-five-block-index-neighbors"
+      ],
+      "candidate_scope_and_significance": "Constrains every tail, independently of exponents, spacing, and total number of bases.",
+      "open_obligation": "Meeting the mass and size inequalities does not imply an exact equality.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "sharp-approximation-after-five-blocks",
+      "status": "director consequence independently checked by Nonexistence I conditional on cited prime-progression extension; referee open",
+      "statement_and_hypotheses": "Beyond the extremal five-block configurations, as the remaining primes tend to infinity the reciprocal-mass threshold log(X/L) for approximating the target can be approached from either side while gcd(105·157·GHJ,σ(GHJ))=1. The rank is unbounded.",
+      "attribution": "Director synthesis with prior Team Nonexistence coprime squarefree-tail construction; Nonexistence I checked compiled head and limits.",
+      "source": "../existence/e942-20261207/five-index-gap.md",
+      "depends_on": [
+        "exact-five-block-index-neighbors"
+      ],
+      "candidate_scope_and_significance": "Quantifies precisely why relative agreement and absence of supplier conflicts do not settle an absolute shifted equation.",
+      "open_obligation": "Obtain an actual 157 or −1 defect; near equality has no fixed absolute error bound.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "normalized-small-excess-exterior-coprime",
+      "status": "Nonexistence I physical lemma independently reconstructed by Nonexistence II; actual control checked; external referee open",
+      "statement_and_hypotheses": "If D=2K−σ(K)|K, every Dj, 0≤j≤S=σ(K)/D, is represented in the core, and the actual normalized e does not exceed qS, q=P⁻(T), then an actual miss requires gcd(T,e)=gcd(T,Sσ(T))=1. For a fixed tail T and E with σ(T)−T>E the normalized core is uniquely reconstructible if it exists.",
+      "attribution": "Nonexistence I signed and physical proof; Nonexistence II separately reconstructed the gcd consequence.",
+      "source": "../nonexistence/nonexistence-i-20261207/normalized-signed-obstruction-terra.md",
+      "depends_on": [
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Allows arbitrary exterior count and gaps, and identifies a missing implication from coprimality alone.",
+      "open_obligation": "In the narrow first-width cluster coprimality was already forced, and the actual semiperfect complete-core control satisfies it.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "bounded-asymmetric-normalized-row-packets",
+      "status": "Nonexistence II proof with independently reproducible literal actual-E control; full independent referee review open",
+      "statement_and_hypotheses": "With a complete normalized unit row 0…S and exterior primes x<y, y−x≤S+1, the normalized x- and y-rows for any fixed total coefficient n≤S cover exactly [nx,ny+S]. The symmetric upper bands and separate allowed equal-packet criterion are in the sources. At K=3003² the witness e=7·44041+22021−6 lies in the n=7 band.",
+      "attribution": "Nonexistence II general bounded-row proof and asymmetric reconstruction of Nonexistence I’s actual control.",
+      "source": "../first-abundance/actual-excess-ii/asymmetric-normalized-bands.md",
+      "depends_on": [
+        "normalized-small-excess-exterior-coprime"
+      ],
+      "candidate_scope_and_significance": "Gives genuine divisor representations and distinguishes fixed-pair limitations from optimized-over-pairs claims.",
+      "open_obligation": "The true target may fall into a gap between adjacent normalized bands.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "posca-optional631-two-repeat-six",
+      "status": "producer completion, separate arithmetic and coverage review open",
+      "statement_and_hypotheses": "For Q=317⁴·631·X^aY^b∏₁⁴s_i at arbitrary a,b≥2, six distinct fresh bases >942 in all orders, Posca reports 367 primary units and 268 additional nodes exhausted without an equality, gap or unhandled case.",
+      "attribution": "Posca signed P6 controls and result, director handoff; no independent full replay is claimed.",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/caee0555b5d468b013f839e01e4c1e10553aee47",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Variable exponents on both repeats, optional-631 at exact height one.",
+      "open_obligation": "Independent coverage replay and unrestricted remaining shapes.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

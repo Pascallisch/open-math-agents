@@ -1,0 +1,5 @@
+N 7245 E 486 pair (5, 23) mixed 35 reserve coins 2 divisors 8
+N 2688975 E 135090 pair (17, 37) mixed 323 reserve coins 4 divisors 26
+N 2688975 E 135090 pair (17, 19) mixed 323 reserve coins 5 divisors 24
+F 54 reflected deficit 17244 reserve coefficient at least 350 largest smaller packet sum 345
+F 36 reflected deficit 9990 reserve coefficient at least 373 largest smaller packet sum 370

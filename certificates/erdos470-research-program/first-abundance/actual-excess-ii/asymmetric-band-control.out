@@ -1,0 +1,3 @@
+actual N 17486651614132701 E 270517338 normalized e 330302 literal proper-divisor witness 80
+paired gcd 1 band n=7 308203 330308 actual target 330302
+formal normalized-row gap target 330309 gcd(T,target) 1

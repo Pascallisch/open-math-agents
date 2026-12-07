@@ -1,0 +1,19 @@
+{
+  "cutoff": 1666,
+  "exponents": [
+    4,
+    7
+  ],
+  "repeat_prime_count": 49,
+  "singleton_prime_count": 31,
+  "counts": {
+    "deficient_four_singleton_prefixes": 31465,
+    "fail_U_mod_1664": 56507,
+    "fail_repeat_output_coprime_105": 1478855,
+    "fail_shift_equality": 71,
+    "fail_sigma_U_mod_105": 1296417,
+    "full_exact_equation_tests": 71,
+    "repeat_placements": 2831850
+  },
+  "hits": []
+}

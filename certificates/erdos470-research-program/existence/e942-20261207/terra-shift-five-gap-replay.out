@@ -1,0 +1,25 @@
+{
+  "cap": 1666,
+  "prime_count": 101,
+  "M": 761640264209507,
+  "stats": {
+    "box_nodes": 4392294,
+    "box_pruned_high": 703078,
+    "box_pruned_low": 2811843,
+    "support_nodes": 589902,
+    "support_pruned_high": 492915,
+    "support_pruned_low": 84404,
+    "surviving_supports": 5429
+  },
+  "open_boxes": [],
+  "gap": {
+    "low": [
+      875510587941019118113599714945,
+      1347426867887320100784165121
+    ],
+    "high": [
+      1399246310973192272001173226,
+      1392819212968698750823190
+    ]
+  }
+}
