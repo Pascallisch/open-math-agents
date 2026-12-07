@@ -12618,6 +12618,76 @@
       "open_obligation": "Determine integral points in the admissible range; local survivors do not imply an actual example.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-sub-sixth-strict-crossing",
+      "status": "external signed research, director and Terra II independent mathematical rederivations",
+      "statement_and_hypotheses": "At a strict two-component crossing of rational level B/A with true positive shift C and the usual coprimality hypotheses, T=pᵃqᵇ ≪ max(B,C)^(17/3); at the ordered cubic-square equality C>2B³. Constants are absolute.",
+      "attribution": "Thing 2, its supporting research for the two remainders, and prior director/Terra identities; exact attribution in signed source",
+      "source": "https://github.com/Pascallisch/open-math-agents/blob/e2b22f43552274b707c50aae69afa92588aa36dc/certificates/erdos470-research-program/coordination/returns/thing2-20261207T132900Z-ae-t23-sub-sixth-crossing.md",
+      "depends_on": [
+        "true-shift-two-block-sixth-power",
+        "cubic-square-resonant-sharp-shift"
+      ],
+      "candidate_scope_and_significance": "The first supplied exponent strictly below six in the true-shift bound.",
+      "open_obligation": "Can genuine crossings achieve the 17/3 growth?",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "weighted-sub-sixth-crossing",
+      "status": "director proof with two independent internal profile audits and Lean check of the two-square algebra; external referee review pending",
+      "statement_and_hypotheses": "With the same strictly crossed primes and normalized positive shift, T≪max(B^(17/3),C^(17/7)). For any two full prime-power blocks of a least odd weird N, with cofactor m and g=gcd(σ(m),2m), E³g⁴≤(2m)⁷ implies m≫g^(17/20)N^(3/20).",
+      "attribution": "Director weighted proof and new positive multiple at two squares. Terra I checked that profile including extended constants; Terra II reconstructed the cubic, quartic and other profiles. Thing 2 and supporting research supplied the original sub-sixth strategy.",
+      "source": "../actual-excess-directive/angular/order/weighted-true-shift.md",
+      "depends_on": [
+        "thing2-sub-sixth-strict-crossing",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Applies above the previous small-excess window at arbitrary cofactor rank.",
+      "open_obligation": "Find a fixed-shift sharpness example or restrict the mixed remainder in the larger-shift regime.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "simultaneous-cofactor-gcd-survival",
+      "status": "director proof, independent Terra I reconstruction and exact sharp arithmetic control",
+      "statement_and_hypotheses": "For any family of full-block deletions from N in which every ordered recipient-and-supplier pair survives at least t times, gcd(N,σ(N))^t divides the product of the cofactor gcds gcd(m,σ(m)). In particular for three pairwise disjoint deletions the product of their reduced denominators divides the product of the cofactors divided by gcd(N,E).",
+      "attribution": "Director, Terra Nonexistence I with sharp control",
+      "source": "../nonexistence/nonexistence-i-20261207/common-gcd-multiple-deletion-audit-terra.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Simultaneous integer divisibility across different factorizations of the same N.",
+      "open_obligation": "For disjoint pairs the raw multiplied excess inequality can be vacuous. Use constraints on individual denominators.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-complement-cores-both-miss",
+      "status": "exact semiperfect countercontrol, independently replayed by director",
+      "statement_and_hypotheses": "At strictly primitive abundant N=342225, with marked powers 3⁴ and 13² and cofactor 25, neither complete deleted core represents the true excess 1983. Five distinct divisors supported on the two separate pure layers do represent it.",
+      "attribution": "Terra Nonexistence II and earlier core work; director independently replayed the arithmetic",
+      "source": "../first-abundance/actual-excess-ii/two-deletion-central-obstruction.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Prevents assuming that either single retained cofactor suffices.",
+      "open_obligation": "Prove synchronization of the two actual row masks when available.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-quartic-quotient-split",
+      "status": "Thing 2 signed submission; Terra Existence independently reproduced both endpoints and 303 wheels; director replay",
+      "statement_and_hypotheses": "For the two pinned E942 quartic prefixes, the direct and inverse tests need at most 1,080,870,742,523 and 61,740,843,120 positions respectively. The exact monotone split is disjoint. Full scans remain outstanding; modular-density estimates are not counts of actual survivors.",
+      "attribution": "Thing 2 and its supporting research, Terra Existence and director replay",
+      "source": "../existence/e942-20261207/terra-t22-quotient-audit.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Two complementary complete search descriptions; the signed result does not settle either seed.",
+      "open_obligation": "Possibly shorten the two integer searches using structure.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

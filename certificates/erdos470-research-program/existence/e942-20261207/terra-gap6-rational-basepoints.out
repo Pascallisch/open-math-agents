@@ -1,0 +1,12 @@
+trap v2_A=27 H_mod8=1 H_legendre13=-1 Tzero_disc_v3=1 tminus1_disc_mod5=3 tplus1_disc_v3=1
+  r_mod13_allowed=[1, 6, 8, 9, 11, 12] r_mod840=[31,271,451,691] four_square_roots_mod_2^27=True
+  p=3 point_t_r=(2,1) derivative_t_r=(2,1) nonsingular=True
+  p=5 point_t_r=(1,1) derivative_t_r=(2,0) nonsingular=True
+  p=7 point_t_r=(6,3) derivative_t_r=(4,0) nonsingular=True
+  p=13 point_t_r=(4,1) derivative_t_r=(7,3) nonsingular=True
+rank14 v2_A=27 H_mod8=1 H_legendre13=-1 Tzero_disc_v3=1 tminus1_disc_mod5=3 tplus1_disc_v3=1
+  r_mod13_allowed=[1, 6, 8, 9, 11, 12] r_mod840=[31,271,451,691] four_square_roots_mod_2^27=True
+  p=3 point_t_r=(2,1) derivative_t_r=(2,1) nonsingular=True
+  p=5 point_t_r=(1,1) derivative_t_r=(2,0) nonsingular=True
+  p=7 point_t_r=(6,3) derivative_t_r=(4,0) nonsingular=True
+  p=13 point_t_r=(2,1) derivative_t_r=(1,3) nonsingular=True
