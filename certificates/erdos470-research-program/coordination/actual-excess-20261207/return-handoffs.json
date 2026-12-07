@@ -607,6 +607,48 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/a6e230931f039e426864100a8dd3a5fb058a07ee#commitcomment-213778683",
       "issued_at": "2026-12-07T11:21:48Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "54b9970a23922bd858f2e257f3cfb0f3b022d9a8",
+      "received": "P10 two-shift index bounds and two explicit controls",
+      "next_assignment": "AE-P11 symbolic certification of seven-block boundary, P8 at free worker, rank ten continues",
+      "recipient_status": "P10 mathematical result returned",
+      "review": "Scoped analytic return under director review; no witness",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/54b9970a23922bd858f2e257f3cfb0f3b022d9a8/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T113152Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/54b9970a23922bd858f2e257f3cfb0f3b022d9a8#commitcomment-213781305",
+      "issued_at": "2026-12-07T11:44:33Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "df50416e7b8c0ee48f1fb159f36daa94782595c0",
+      "received": "P10 amended line-by-line P5/P6/open5 clarification",
+      "next_assignment": "AE-P11 symbolic certification of seven-block boundary, P8 at free worker, rank ten continues",
+      "recipient_status": "Amendment received; source scopes distinguished",
+      "review": "Scoped analytic return under director review; no witness",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/df50416e7b8c0ee48f1fb159f36daa94782595c0/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T113152Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/df50416e7b8c0ee48f1fb159f36daa94782595c0#commitcomment-213781743",
+      "issued_at": "2026-12-07T11:48:34Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "df50416e7b8c0ee48f1fb159f36daa94782595c0",
+      "received": "Rank-ten 24/306 units; four workers active, P8 waiter only",
+      "next_assignment": "AE-P11 symbolic certification of seven-block boundary, P8 at free worker, rank ten continues",
+      "recipient_status": "Rank ten running as reported; P8 queued",
+      "review": "Scoped analytic return under director review; no witness",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/df50416e7b8c0ee48f1fb159f36daa94782595c0/certificates/erdos470-research-program/coordination/returns/posca-PROGRESS-20261207T113246Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/df50416e7b8c0ee48f1fb159f36daa94782595c0#commitcomment-213781761",
+      "issued_at": "2026-12-07T11:48:41Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }

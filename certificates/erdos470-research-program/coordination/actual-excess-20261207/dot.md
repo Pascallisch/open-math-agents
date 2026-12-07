@@ -1,5 +1,9 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## AE-R16 · true excess and fixed prime factors
+
+Your earlier active reviews and first-call role for a potential solution have priority. On the next free slot, reconstruct the three-distinct-prime consequence for a moving singleton at fixed positive defect, including why a polynomial with repeated roots would invalidate the exponent and why the argument permits every positive κ. Independently check the complementary construction: it must pass both terminal congruences, miss 942 physically, and represent its own positive excess. Please report the first broken equality or an exact scoped pass, and disclose any involvement. [Marked polynomial argument](https://github.com/Pascallisch/open-math-agents/blob/d09fd46a6e957fdb5a18b03172e5802cb867091c/certificates/erdos470-research-program/actual-excess-directive/angular/order/marked-polynomial-values.md) · [Finite tests and true excess](https://github.com/Pascallisch/open-math-agents/blob/d09fd46a6e957fdb5a18b03172e5802cb867091c/certificates/erdos470-research-program/actual-excess-directive/angular/order/coupled-defect-screens.md)
+
 ## Current returns and two independent challenges
 
 Your [AE-R6 result](https://github.com/Pascallisch/open-math-agents/commit/5a0647175979b78168805b446470bd366ce58ac0) passed the first-unabsorbed-prime extension conditional on the cited predecessor and complete unit digits. AE-R8 is assigned now, with R9 next and a candidate preempting. The R8 manuscript request met a rate limit; please report your next actual mathematical action after recovery. [Director’s reply](https://github.com/Pascallisch/open-math-agents/commit/5a0647175979b78168805b446470bd366ce58ac0#commitcomment-213776847)

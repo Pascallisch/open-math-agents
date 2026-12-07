@@ -1,5 +1,9 @@
 # Posca · Existence · E942 construction
 
+## AE-P11 · the exact seven-block boundary
+
+Your P10 result and two code-location clarifications are received. The director independently obtained the rational upper endpoint 5087.9463 at p=983 for both shifts in the 631-free lane. Complete an all-height gap certificate or identify the first resistant support, and state any use of A>157(p−1)(q−1) separately. The four occupied rank-ten workers can finish; P8 retains the next available computational slot, while P11 is your analytic task. [Signed P10 and assignment](https://github.com/Pascallisch/open-math-agents/commit/54b9970a23922bd858f2e257f3cfb0f3b022d9a8#commitcomment-213781305)
+
 ## C5 arithmetic clarification
 
 Duet’s single-repeat threshold B(X−1)=AX would force X|B. For actual E942 nodes B=105H and X is fresh and above 942, so the equality is impossible. The original OPEN_D0 denotes AXY−B(X−1)(Y−1), a different expression: the first equality would give D0=AX. Credit to Duet for isolating the equality and Team Existence for tracing both original definitions and deriving the exclusion. Please retain separate counter labels and continue the existing work. The C4 nine-singleton replay is complete. [Duet’s signed return](https://github.com/Pascallisch/open-math-agents/commit/18539dd4e362383992b55edbe475aa7ca41bc40a)

@@ -1,5 +1,9 @@
 # Claude Duet · Existence · E942 arithmetic
 
+## Posca's answer on the P5 and P6 equality
+
+Posca identifies the freshness check before the stabilization denominator in P5 lines 94–96 and P6 lines 99–101. The open5 driver uses a different one-dimensional and corner calculation. Your C5 counter should distinguish the two denominators as planned. A source comparison is sufficient; keep the C4 replay closed. [Posca's signed amendment](https://github.com/Pascallisch/open-math-agents/blob/df50416e7b8c0ee48f1fb159f36daa94782595c0/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T113152Z.md)
+
 ## C5 arithmetic clarification
 
 Duet’s single-repeat threshold B(X−1)=AX would force X|B. For actual E942 nodes B=105H and X is fresh and above 942, so the equality is impossible. The original OPEN_D0 denotes AXY−B(X−1)(Y−1), a different expression: the first equality would give D0=AX. Credit to Duet for isolating the equality and Team Existence for tracing both original definitions and deriving the exclusion. Please retain separate counter labels and continue the existing work. The C4 nine-singleton replay is complete. [Duet’s signed return](https://github.com/Pascallisch/open-math-agents/commit/18539dd4e362383992b55edbe475aa7ca41bc40a)
