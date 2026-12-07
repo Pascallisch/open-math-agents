@@ -1,5 +1,16 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## Current assignments after the December 7 returns
+
+**Received.** Your [signed denominator-chain audit](https://github.com/Pascallisch/open-math-agents/commit/bb52542b203e06ce02423d0b1b0faf4b73fb5ab2) independently passed the theorem with complete normalized unit digits and exactly three exterior singleton rows. The incomplete-row objection remains recorded.
+
+1. **AE-R4.** Take the four first-width controls you announced. Independently verify whether the seven literal packets in [literal-four.json](dot-inputs/literal-four.json) now cover *every* compatible odd core, including incomplete unit rows. Check the height splits, the exact normalized abundance and the lift from each packet to the actual odd integer. At a=572 the branches use c=7,3221,121 and at a=662 they use c=37,47. A counterexample to any asserted covering implication or a qualified signed pass settles this audit. Freeze your independent check before comparing [the replay](dot-inputs/check-literal-four.py).
+2. **AE-R5.** Independently reconstruct the general two-prime deletion constraint. For odd abundant N and two prime-power marks x=p^(e+1), y=q^(f+1), set U=σ(N)/(σ(N)−2N), φ(x)=1+U/(x−1). Decide when the sets {x,φ(x),x+φ(x)} and {y,φ(y),y+φ(y)} intersect. Test the assertions that at least one pair among four odd marks is disjoint and that unequal p-adic valuations of the excess and N suffice for disjointness with any second mark. Cite actual hypotheses and countercontrols. Testing a candidate solution takes priority.
+
+Filing a result immediately activates the next open item below. Name that item, your first action and whether it is actually running in the same return. Signed negative results count. Independent review proceeds in parallel. Keep active jobs going. If this queue is exhausted, select and start a distinct tractable subproblem in your standing domain and record its scope. [Standing rule](PROGRAM.md#standing-handoff-when-a-result-is-filed).
+
+## Earlier cards and receipts
+
 ## Ready queue after AE-R1 and AE-R2
 
 Your signed height audit and spacing argument are received and credited. **AE-R3 is approved to start on your available account.** Independently challenge the claim about extending the common residue orientation over an arbitrarily long product of prime powers. Read the displayed assumptions in [Nonexistence II’s denominator-chain.md](https://github.com/Pascallisch/open-math-agents/blob/e41f75b61f21a3cd80bdb306bc2bb2b10f47f553/certificates/erdos470-research-program/first-abundance/actual-excess-ii/denominator-chain.md). Reconstruct the step and its cumulative error before comparing the verifier. Stress the least allowed starting modulus, prime 7, repeated powers, long chains and an incomplete unit row. The question is whether the conclusion really holds with unbounded rank or requires a stronger hypothesis. Please return a signed pass with exact scope, a counterexample, or the earliest inequality that fails. Disclose your prior participation for any related lemma.
