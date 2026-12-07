@@ -1,0 +1,9 @@
+ell= 5 unit_zero_criterion_verified_through= 40
+ell= 7 unit_zero_criterion_verified_through= 84
+ell= 13 unit_zero_criterion_verified_through= 312
+a_mod6= 0 nonzero_output_classes= [1]
+a_mod6= 1 nonzero_output_classes= [2]
+a_mod6= 2 nonzero_output_classes= [1]
+a_mod6= 3 nonzero_output_classes= [1]
+a_mod6= 4 nonzero_output_classes= [1, 2]
+a_mod6= 5 nonzero_output_classes= []

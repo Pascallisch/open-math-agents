@@ -13196,6 +13196,49 @@
       "open_obligation": "Prove interval supply for a broad family.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "r22-external-prime-exponent-pass",
+      "status": "independent external referee PASS; director recorded signed scope",
+      "statement_and_hypotheses": "For every exact prime power p^a in an odd strictly primitive abundant N, a+1≤τ(N/p^a). Dot independently reconstructed the unrestricted proof including p=3. The theorem alone gives no subset-sum witness.",
+      "attribution": "Director and Terra leads mathematical work; independent referee Thing 1 (Dot)",
+      "source": "../actual-excess-directive/evidence/dot-7863e18130f9-20261207T161420Z-dot-ae-r22-result.md",
+      "depends_on": [
+        "all-prime-balanced-exponent"
+      ],
+      "candidate_scope_and_significance": "Externally verifies the previously internally checked necessary condition at any rank or true excess.",
+      "open_obligation": "Bridge from prime powers to a hit at the actual E.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "arbitrary-repeated-local-height-classification",
+      "status": "director proof and independent Terra Existence reconstruction; external referee pending",
+      "statement_and_hypotheses": "For either fixed E942 seed and any prescribed finite height list, there is a choice of fixed fresh repeated bases admitting actual prime terminals at every modulus with both gcds iff the stated fixed-prime unit tests and modulo-3 sign test hold.",
+      "attribution": "Director and Terra Existence",
+      "source": "../actual-excess-directive/angular/order/repeated-blocks-local-classification.md",
+      "depends_on": [
+        "terminal-mobius-all-moduli"
+      ],
+      "candidate_scope_and_significance": "Classifies a fixed-modulus sieve for arbitrary finite height patterns before imposing abundance.",
+      "open_obligation": "Require actual positive excess and the integer equality.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "positive-two-terminal-modulus",
+      "status": "director and independent Terra I proof; external referee requested",
+      "statement_and_hypotheses": "For fixed integers 0<k<C<D, two terminals 2≤r≤s, s prime, and R=C(r+1)(s+1)−Drs>0, one finite modulus detects equality R=k. Locally at r the modulus S(S+1), S=C(r+1)−k, suffices. For the physical locally soluble prefix there is a modulus at which every prime survivor is deficient.",
+      "attribution": "Director; independent reconstruction and adversarial controls by Terra Nonexistence I",
+      "source": "../actual-excess-directive/angular/order/positive-two-terminal-congruence.md",
+      "depends_on": [
+        "terminal-global-sum-and-size",
+        "terminal-mobius-all-moduli"
+      ],
+      "candidate_scope_and_significance": "Relates modular feasibility to the sign of the true excess on the same integer.",
+      "open_obligation": "Obtain useful bounds uniform in the variable deficient core or further terminals.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

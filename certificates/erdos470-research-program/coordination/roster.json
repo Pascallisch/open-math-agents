@@ -8,8 +8,8 @@
       "session": "/root",
       "responsibility": "synthesis, exact lease, original research and verification",
       "reasoning_effort": "xhigh",
-      "saved_automation_reasoning_effort": "ultra",
-      "effort_evidence": "Pascal reports selecting Extra High for the director conversation. The existing hourly task still reports Ultra in its separately saved setting.",
+      "saved_automation_reasoning_effort": "xhigh",
+      "effort_evidence": "Pascal selected Astra Extra High for this conversation. The native hourly task reports gpt-6.2-astra with xhigh effort, enabled, following the December 7 16:27 UTC settings change.",
       "model": "gpt-6.2-astra"
     },
     {

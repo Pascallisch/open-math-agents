@@ -1,0 +1,4 @@
+L= 345874484812139 e= 5783931430973412785856937136514435994 R= 4198426323395916923607387600054 L^11<K<L^12=True
+planted_t,r,s,a= 5 11 17 2 m= 2920 den_positive=True identities=True
+planted_t,r,s,a= 3 7 31 2 m= -206 den_positive=True identities=True
+freshness_omission_countercontrol t=3 r=2 A=4 B=9 m=0
