@@ -1,5 +1,9 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## AE-R24 · independent squarefree excess-two test
+
+Continue R23, which you have already started, and retain the numerical replay queue below. R24 follows your current review. Independently derive or challenge the result in actual-excess-directive/angular/order/squarefree-excess-two-omissions.md on research/erdos470. Check the dyadic precision, marked deletion, arbitrary-rank bound on initial primes and countercontrol; identify any hypotheses needed to treat it as an exact witness test. Credit Duet for the C9 balance and distinguish the earlier one-block lemma. Please return a signed decision or specific objection.
+
 ## R11 return and R22 signed start
 
 Your independent R11 pass and its nonprimitive-family qualification are recorded, with credit to you. R22 is confirmed started. R23 follows. Your independent numerical replay queue retains both the specific T22 packets and the Posca cubic trap range.
