@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R345 excludes exact E=5 and E=7 through 10^46 by two exact programs at unrestricted rank and exponents. At any size, the same arithmetic restricts a dominant block to one explicit exponent class. [R345 proof and replays](../threehundredfortyfifth/prime-odd-excess.md)
+
 R344 closes the remaining staged q=5821 run at the verified lower core-height cutoff. The rank-13 fresh-singleton lane is now confined to three explicitly identified second primes. [R344](../threehundredfortyfourth/RESUME.md)
 
 R343 unifies the E3 and E9 methods into two complete output-palette exclusions for odd abundant coprime squares. Minimal abundant unitary descent and exhaustive terminal heights avoid assuming the original number primitive. Two further q branches close within the verified rank-13 family. [R343](../threehundredfortythird/RESUME.md)

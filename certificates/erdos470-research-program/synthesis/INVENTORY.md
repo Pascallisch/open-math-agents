@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R345 adds the odd prime excess reduction, two full exact and independently implemented replays, and a size-free dominant block congruence. [R345 artifacts](../threehundredfortyfifth/RESUME.md)
+
 R344 certifies 59,915 exact q=5821 windows including the full expanded direct wheel, distinct from the already-audited factor subsection. [R344 artifacts](../threehundredfortyfourth/RESUME.md)
 
 R343 verifies the weighted two-palette shells, all feasible terminal heights, five inert-output certificates and 45 dominant-square exceptions. It also replays q5843 and q5827 at the verified weaker core height and independently authenticates their factor proofs. [R343 artifacts](../threehundredfortythird/RESUME.md)

@@ -1,0 +1,2 @@
+E 5 B 10000000000000000000000000000000000000000000000 cut 200000 outside cap 4 shell cap 6250000000000000000000000 shell visits 238 survivors [] 0
+exact main receipt {'shell visited': 238, 'main nodes': 20517, 'gcd': 3678, 'nondeficient': 4237, 'index': 5716} max final-prime cap 202262 residual []
