@@ -85,10 +85,11 @@ def pair_solve(A, B, c, X, Y, stats, log, tag):
     for a, b in out:     # exact re-check
         assert A * sig(X, a) * sig(Y, b) == B * X**a * Y**b + c
     return out
-def terminal(hs, A, B, c, stats, hits, log, alpha, beta):
+def terminal(hs, A, B, c, stats, hits, log, alpha, beta, only_X=None):
     used = set(hs) | {317}; tag = f"prefix={hs}"
-    X = 947
+    X = 947 if only_X is None else only_X
     while A * X * X > B * (X - 1)**2:
+        if only_X is not None and X != only_X: break
         stats['X'] += 1
         if X in used: X = nextp(X); continue
         num, den = B * (X - 1), B * (X - 1) - A * X      # Yinf = num/den when den > 0 (L < 1)
