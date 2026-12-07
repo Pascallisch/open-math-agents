@@ -14080,6 +14080,62 @@
       "open_obligation": "Show whether the same actual E can land there; minimum-tail-prime bound cannot simply be removed.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e4-square-terminal-inverse",
+      "status": "conditional witness route, internally reconstructed",
+      "statement_and_hypotheses": "For odd 3-free square H with D=2H−σ(H)>0 and a fresh prime t, E(Ht)=4 iff D divides H−2 and t=2(H−2)/D−1. A qualifying Ht is odd weird.",
+      "attribution": "Terra Existence; Terra Nonexistence I and II independent audits; existing E=4 project work",
+      "source": "../existence/e942-20261207/terra-e4-square-terminal.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "An exact unbounded-size witness criterion for a singleton terminal prime.",
+      "open_obligation": "No qualifying H is known; higher terminal exponents and other excesses are not covered.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e4-square-terminal-support",
+      "status": "conditional necessary theorem, internally reconstructed",
+      "statement_and_hypotheses": "Under the E=4 square-terminal hypotheses, m=(t+1)/2 divides H−2, every prime of m is 1 or 7 mod8, ω(H)≥7, and t=13 implies ω(H)≥10.",
+      "attribution": "Terra Nonexistence I; Terra II and director checked",
+      "source": "../nonexistence/nonexistence-i-20261207/e4-terminal-m-factor-terra.md",
+      "depends_on": [
+        "e4-square-terminal-inverse"
+      ],
+      "candidate_scope_and_significance": "Exact character and prime-support restrictions without a height bound.",
+      "open_obligation": "No exclusion of the full lane at arbitrary rank; coarse tests admit unbounded-rank controls.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e4-fixed-prefix-finite-decision",
+      "status": "fixed-prefix finiteness theorem, internally reconstructed",
+      "statement_and_hypotheses": "Given a fixed eligible odd square G, all E=4 completions Ht with H=G p^(2a), fresh odd p,t and a≥1 can be decided by a finite base bound and finite exact height tests.",
+      "attribution": "Terra Existence; Terra Nonexistence II and director independent checks",
+      "source": "../existence/e942-20261207/terra-e4-fixed-prefix-all-height.md",
+      "depends_on": [
+        "e4-square-terminal-inverse"
+      ],
+      "candidate_scope_and_significance": "Removes an artificial height cutoff for each fixed prefix.",
+      "open_obligation": "No practical runtime bound and no closure as G varies; use reduced defect for even-D generalizations.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-c13-conditional-row-chain",
+      "status": "conditional theorem internally checked; general source lemma corrected",
+      "statement_and_hypotheses": "For actual E=2+2jR in the stated C13 range, the explicit R-subset interval and overlap inequalities yield a proper-divisor representation using p-power rows that omit Q.",
+      "attribution": "Claude Duet; director properness correction; Terra Nonexistence II independent audit",
+      "source": "../first-abundance/actual-excess-ii/duet-c13-independent-audit.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Conditional bridge for a class of actual translated excesses.",
+      "open_obligation": "The general all-row source lemma is false without a properness restriction; full interval hypotheses do not follow from primitivity.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
