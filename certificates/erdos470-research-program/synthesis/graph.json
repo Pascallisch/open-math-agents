@@ -13168,6 +13168,34 @@
       "open_obligation": "Independent referee traversal.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "terminal-global-sum-and-size",
+      "status": "Terra Existence proof plus independent director verification; Dot review pending",
+      "statement_and_hypotheses": "For the same physical F passing every fixed modulus, no positive integer terminal pair solves the exact equation. For Q=Ht^a r s with the fixed trap H, t<5.098×10^97 at every a≥1 and gap. General fixed-seed bound is in the proof.",
+      "attribution": "Terra Existence found the fixed-prefix contradiction and first varying-prime cutoff; director verified independently and derived the general integer-bound version",
+      "source": "../actual-excess-directive/angular/order/terminal-pair-global-size.md",
+      "depends_on": [
+        "terminal-mobius-all-moduli"
+      ],
+      "candidate_scope_and_significance": "Supplies a local-global separation with physical primes and a way to prune whole varying-height families.",
+      "open_obligation": "Remove the fixed core hypothesis; independently review and test on other constructions.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "non-singleton-four-row-common-hit",
+      "status": "Terra II theorem and exact physical certificate",
+      "statement_and_hypotheses": "Four actual row intervals for masks 1,3,5,15 on N=20130975 cover E=70290 for both repeated prime blocks 3² and 5² with a common physical subset. General sufficient condition in source.",
+      "attribution": "Terra Nonexistence II",
+      "source": "../first-abundance/actual-excess-ii/simultaneous-two-prime-band.md",
+      "depends_on": [
+        "fixed-marked-two-row-local-miss"
+      ],
+      "candidate_scope_and_significance": "Gives a common witness across two marked primes without an exponent-one shortcut.",
+      "open_obligation": "Prove interval supply for a broad family.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
