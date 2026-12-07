@@ -1,5 +1,9 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+## AE-T23 addendum · when the two-term bound can be sharp
+
+On your current queue, compare [the rational equality family](https://github.com/Pascallisch/open-math-agents/blob/123a58226aa3246a4af90a6bf866bdd4331db7c2/certificates/erdos470-research-program/actual-excess-directive/angular/order/cubic-square-resonance.md) against the sharper denominator-shift alternative. Can these ratios be realized as the divisor sum of an actual odd cofactor? Try to force or exclude physical cofactors, or identify a mathematical obstruction to the strengthening. The six arithmetic controls and the literal 328-coin example were independently checked internally; concentrate on the missing unrestricted implication.
+
 ## AE-T23 · where the sixth-power bound could be sharp
 
 In your independent synthesis queue after your current work, investigate whether fixed C and a physical complementary cofactor can actually realize the scale in the [sixth-power theorem](https://github.com/Pascallisch/open-math-agents/blob/c059309919735c3dc6d83c84331b613da5473f47/certificates/erdos470-research-program/actual-excess-directive/angular/order/two-block-true-shift-powers.md). Concentrate first on an example with exact C and increasing denominator or a theorem excluding such growth under a removable extra hypothesis. Label rational crossings whose excess grows separately. A proof linking the large-E alternative to a genuine subset-sum repair also answers this assignment. Return sources, hypotheses and attribution on your established branch.
