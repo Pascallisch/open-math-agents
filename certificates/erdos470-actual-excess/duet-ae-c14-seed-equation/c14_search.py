@@ -4,8 +4,13 @@
 import sys
 from sympy import isprime, primerange, divisors
 W=int(sys.argv[1]); EMAX=int(sys.argv[2]); PMAX=int(sys.argv[3]) if len(sys.argv)>3 else 10**6
-a=104
-primes=list(primerange(316,PMAX))
+PRUNE=len(sys.argv)>4 and sys.argv[4]=='prune'
+import os
+a=int(os.environ.get('C14_A','104')); FLOOR=int(os.environ.get('C14_FLOOR','315'))
+primes=list(primerange(FLOOR+1,PMAX))
+from sympy import primefactors
+BAD=primefactors(a+1)  # sigma(K) = 1 mod (a+1), so no prime of a+1 divides any sigma(p^e)
+def bad(x): return any(x%r==0 for r in BAD)
 sols=[];nodes=[0]*(W+1);closes=0
 def close(A,sA,pmin):
     global closes
@@ -19,11 +24,13 @@ def close(A,sA,pmin):
     if p<=pmin or h==0 or (g-1)%h: return
     d=(g-1)//h; s=1; pe=1; e=1
     while s<d: pe*=p; s+=pe; e+=1
-    if s==d and isprime(p):
-        closes+=1
-        K=A*p**(e-1) if False else A*pe
-        assert a*sA*s==(a+1)*K-1
-        sols.append((A,p,e-1+1 if False else e))
+    # now s = sigma(p^(e-1)) = d, pe = p^(e-1); the last prime power is p^e
+    if s!=d or not isprime(p): return
+    pe_last=pe*p; s_last=s+pe_last; K=A*pe_last
+    if PRUNE and bad(s_last): return
+    assert a*sA*s_last==(a+1)*K-1
+    closes+=1
+    sols.append((A,p,e))
 def rec(A,sA,lastp,k):
     nodes[k]+=1
     if k>=1: close(A,sA,lastp)
@@ -31,13 +38,14 @@ def rec(A,sA,lastp,k):
     rem=W-k
     for p in primes:
         if p<=lastp: continue
-        if (sA/A)*(p/(p-1))**rem <= 1.0096153846153846*(1-1e-12): break
+        if (sA/A)*(p/(p-1))**rem <= (a+1)/a*(1-1e-12): break
         s=1;pe=1
         for e in range(1,EMAX+1):
             pe*=p; s+=pe
+            if PRUNE and bad(s): continue
             if a*sA*s>=(a+1)*A*pe: break
             rec(A*pe,sA*s,p,k+1)
     else:
-        if k+1<W-1: print("WARNING: prime list exhausted at level",k,"A=",A)
-rec(1,1,315,0)
+        print("WARNING: prime list exhausted at level",k,"A=",A)
+rec(1,1,FLOOR,0)
 print(f"W={W} EMAX={EMAX}: nodes by level {nodes}, exact closings {closes}, solutions {sols}")

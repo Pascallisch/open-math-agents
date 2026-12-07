@@ -41,22 +41,27 @@ every solution, such as 77 for a = 4 and 97783 for a = 6).
 whenever p = 104 sigma(K) + 1 is prime. From K = 1 this gives p = 105, which is not prime, so no solution is a single
 prime power. Any solution found would generate an infinite family K p^e, e >= 1, when 104 sigma(K) + 1 is prime.
 
-## C14.3. Exclusion for at most four distinct primes
+## C14.3. Exclusion for at most five distinct primes (exponent caps stated)
 
 `c14_search.py W EMAX` enumerates all prime-power products A with every prime > 315, prunes by the index bound
 sigma(A)/A (p/(p - 1))^(remaining) > 105/104, and closes each A exactly by C14.2.
 
 - omega(K) <= 3: impossible, by the index bound alone (no nodes survive).
 - **omega(K) = 4: no solution** with the exponents of the three smaller primes <= 20 and any exponent on the largest
-  prime. 17.5 million three-prime prefixes, 0 exact closings (`c14_search_w4_e20.out`; the EMAX = 8 run agrees).
-
-The prefixes used are all primes > 315, not only those allowed by C14.1, so the congruences are a cross-check, not
-used.
+  prime. 17.5 million three-prime prefixes, 0 exact closings, over all primes > 315 (`c14_search_w4_e20.out`; the
+  EMAX = 8 run agrees).
+- **omega(K) = 5: no solution** with the four smaller exponents <= 4, largest exponent free (2.45 million four-prime
+  prefixes, `c14_search_w5_e4_prune.out`). This run uses the C14.1 rule that no sigma(p^e) is divisible by 3, 5 or 7.
+- The script warns if any level exhausts its prime list (to 10^6). No run printed a warning, so the index pruning
+  closed every level.
+- **Positive controls** (`c14_search_w4_e8.out`): the same code with a sigma(K) = (a+1)K - 1 and a small prime floor
+  finds 77 = 7 * 11 (a = 4) and, for a = 6, 97783 = 7 * 61 * 229 and 889399 * 32257, with and without the
+  corresponding pruning.
 
 ## Not claimed
 
 - No exclusion of omega(K) = 4 with a non-largest exponent above 20. The C14.2 parametrisation does not yet bound
   those exponents.
-- Nothing about omega(K) >= 5. **Announced next computation:** the same exact search for omega(K) = 5, with the four
-  smaller exponents <= 4 (largest exponent unrestricted), before any larger range.
+- Nothing about omega(K) = 5 with a smaller exponent above 4, or omega(K) >= 6. **Announced next computations:**
+  omega(K) = 5 with the smaller exponents <= 12, and omega(K) = 6 with the smaller exponents <= 2.
 - No statement about the later floor and primality steps of the construction.

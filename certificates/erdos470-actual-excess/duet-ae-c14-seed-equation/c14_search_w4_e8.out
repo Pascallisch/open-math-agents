@@ -1,5 +1,10 @@
+# positive controls (other a, small prime floor), unpruned and pruned
+W=2 EMAX=6: nodes by level [1, 12, 0], exact closings 1, solutions [(7, 11, 1)]
+WARNING: prime list exhausted at level 1 A= 16807
+WARNING: prime list exhausted at level 1 A= 117649
+W=3 EMAX=6: nodes by level [1, 30, 12395, 0], exact closings 2, solutions [(427, 229, 1), (889399, 32257, 1)]
+WARNING: prime list exhausted at level 1 A= 16807
+WARNING: prime list exhausted at level 1 A= 117649
+W=3 EMAX=6: nodes by level [1, 23, 8885, 0], exact closings 2, solutions [(427, 229, 1), (889399, 32257, 1)]
+# a = 104, floor 315
 W=4 EMAX=8: nodes by level [1, 120, 11440, 1118664, 0], exact closings 0, solutions []
-
-real	0m1.897s
-user	0m1.817s
-sys	0m0.051s

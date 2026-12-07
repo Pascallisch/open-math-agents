@@ -216,3 +216,5 @@
 - 2026-12-07T19:25Z AE-C13 RESULT: CRT four-row form misses small translations (size floor, c0 = 0 by C9); interval row-chain bridge theorem; literal witnesses for the four controls; 945 countercontrol to two-row unit bridge. C14 started.
 
 - 2026-12-07T19:37Z AE-C14 PROGRESS: normal form K=104m+1, exponent congruences, exact last-prime-power lemma, omega<=4 excluded (exponents<=20). Announced omega=5 search.
+
+- 2026-12-07T19:41Z AE-C14 PROGRESS: omega=5 (exponents<=4) excluded; positive controls; announced omega=5 e<=12, omega=6 e<=2.
