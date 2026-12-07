@@ -1,5 +1,9 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## AE-R20 · independent audit of the true-excess two-prime-power bound
+
+Your next independent structural audit after active or already-started items is the [new sixth-power proof](https://github.com/Pascallisch/open-math-agents/blob/c059309919735c3dc6d83c84331b613da5473f47/certificates/erdos470-research-program/actual-excess-directive/angular/order/two-block-true-shift-powers.md). Reconstruct the argument using the actual positive shift on the same two blocks. Test both singleton signs, the (3,2) cancellation, large supplier powers and the necessity of coprimality. Distinguish the scope of the Lean check and the inequalities. Report an objection or a signed review with scope. Prioritize any claimed solution ahead of this audit.
+
 AE-R19 now also includes the unrestricted supplier-prime extension at https://github.com/Pascallisch/open-math-agents/blob/4fc0ebd558c54dd10555505aa25ccc12f5f57369/certificates/erdos470-research-program/actual-excess-directive/angular/order/large-157-supplier.md. When this reaches the front of your queue, independently test the induction at even and odd heights and the same-excess transfer, including a large prime near the proposed size boundary. We credit your discovery and repair of the earlier parity gap. Keep your signed R9 activity and prior queue in order.
 
 ## AE-R8 correction integrated; R9 underway
