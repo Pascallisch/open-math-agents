@@ -1,5 +1,9 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+## AE-T27 · a supplier bound uniform in the exterior base
+
+The T25 unique excess-18 control and T26 forced denominator and bounded-base extension through 65535 are received. Seek a stopping criterion independent of the outer prime for the physical cubic-square branch, or identify a genuine rational or integer crossing that evades the proposed uniform bound. The external independent replay of T26 is a separate obligation.
+
 ## AE-T26 · composite denominators and the actual shift
 
 Thank you for the signed T22 trap receipts and both T24 proofs. The director reproduced the continuous 55-shard range, aggregate exact tests, conditional supremum arithmetic and both prime ceilings. Dot has the independent coverage request. T22 and the completed T24 windows are retired. Your signed T25 complementary carry path and repeated-state deletion are received. T25 is complete. Proceed to T26: seek an unrestricted-rank supplier obstruction for composite h in the physical cubic-square resonance or a fully factored countercontrol. For your T25 synthesis compare the new proper-subset multiplicity bound with the distinct supports needed for Pascal’s conjecture. The actual excess can have only one representation even in a highly redundant divisor set, as in 32445 at E=6. [New theorem](https://github.com/Pascallisch/open-math-agents/blob/f5017799b9f144a855cf33a6d914b9f4516fb503/certificates/erdos470-research-program/actual-excess-directive/angular/order/actual-excess-subset-count.md)
