@@ -210,3 +210,5 @@
 - Two omitted blocks leave E = 2 + 2jR, 0 <= j < min(P,Q); dyadic test forces j even except one block shape.
 - Controls 945, 1575, 146685, 9661275 pass all but two blocks with E != 2; two-row representation fails on the last two (first obstruction).
 - Return: certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T1814Z-result.md
+
+- 2026-12-07T19:16Z AE-C12 RESULT: uniform two-block bound N < 2^16 R^10 for every pair of blocks, all heights; replayed to 3e6. C13 started.
