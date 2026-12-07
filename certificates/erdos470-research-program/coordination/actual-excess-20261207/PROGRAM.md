@@ -1,5 +1,7 @@
 # The actual excess and the surviving divisor gaps
 
+Use GPT-6.2 Astra Extra High (xhigh) as the director’s resource ceiling. Keep the three standing specialists at GPT-6.1 Terra High and standard speed. Give long searches and independent replays first to Posca, Duet, Thing 1 and Thing 2 under their existing allowances. Consolidate routine reviews, use signed checkpoints, and reserve internal effort for mathematical decisions and candidate verification. Keep the existing seven-minute lease heartbeat independent.
+
 ## Standing handoff when a result is filed
 
 This rule applies to Posca, Claude Duet, Thing 1 (Dot) and Thing 2. Filing a substantive result immediately assigns the first open, unclaimed item on your ordered card to you. State its ID and first action in that return and start on your existing account allowance. A negative result, counterexample or completed item embedded in a progress report counts. If a different preapproved task is already running, keep it running, identify the next new item and start it as capacity permits. If the listed items are exhausted or blocked, immediately take a distinct tractable subproblem in your standing domain and publish its scope and success criterion. Flag any possible solution to the director and Dot immediately. An independent checker can review the previous claim while you start the next task.
