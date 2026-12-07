@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R359 verifies Thing 2's last two exact split traversals, omitted factor certificates, independent full product partitions and Team Existence's exact prime windows. It also independently reviews the expanding-fringe lemma, sharper margin and the finite repair controls. [R359 artifacts](../threehundredfiftyninth/RESUME.md)
+
 R358 independently audits the off-lattice repair by a single top-row divisor and replays two exact oversized-prime controls, including a strict primitive abundant example. [R358 artifacts](../threehundredfiftyeighth/RESUME.md)
 
 R357 preserves exact q5813 low-floor completion, independent width postcondition audit, original factor archive provenance and the separate height intake. R356 adds low-gap congruence and parity consequences. [R357](../threehundredfiftyseventh/RESUME.md)

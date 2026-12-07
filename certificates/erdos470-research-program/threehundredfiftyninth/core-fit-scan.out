@@ -1,0 +1,28 @@
+limit 2000000
+(2, 'fit failures') 40
+(2, 'lattice cores') 52
+(2, 'new failures') 0
+(2, 'old failures recovered') 40
+(2, 'p bases') 13523
+(2, 'repair failures') 0
+(2, 'saturable cores') 52
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (315, 3, 2, 157, 163, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (315, 3, 2, 163, 167, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (315, 3, 2, 167, 173, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (315, 3, 2, 173, 179, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (315, 3, 2, 179, 181, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (315, 3, 2, 181, 191, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (315, 3, 2, 191, 193, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (315, 3, 2, 193, 197, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (315, 3, 2, 197, 199, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (315, 3, 2, 199, 211, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (1155, 3, 2, 577, 587, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (1155, 3, 2, 587, 593, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (1155, 3, 2, 593, 599, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (1155, 3, 2, 599, 601, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (1155, 3, 2, 601, 607, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (1155, 3, 2, 607, 613, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (1155, 3, 2, 613, 617, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (1155, 3, 2, 617, 619, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (1155, 3, 2, 619, 631, 3, 2, False, True, True)
+old failure A,h,d,p,q,g,Delta,center,coin,new pass (1155, 3, 2, 631, 641, 3, 2, False, True, True)

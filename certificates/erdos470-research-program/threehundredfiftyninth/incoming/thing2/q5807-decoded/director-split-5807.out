@@ -1,0 +1,16 @@
+{
+  "target": 5807,
+  "remove": 128,
+  "skipped": 128,
+  "active": 155546,
+  "empty": 3133,
+  "ranked": 0,
+  "direct": "282754825",
+  "product": "283017940",
+  "stats": {
+    "directExact": 26973745,
+    "productExact": 32243
+  },
+  "hits": [],
+  "ms": 19904
+}

@@ -9562,6 +9562,37 @@
         "normalized-lattice-unscaled-low-gap-congruence"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "five-singleton-rank13-1365-core-case-closed",
+      "status": "attributable independent return, exact dual replay, independent complete coverage and factor proofs",
+      "statement_and_hypotheses": "In the established rank-13 odd weird multiple of 1365 reduction, the five fresh prime powers of the deficiency-six core cannot all be singly powered. The two residual q=5801,5807 are excluded at H>3·10^32, using 1185523 and 158807 total windows and respectively 1998 and 128 independently checked factorizations.",
+      "attribution": "Thing 2 genuine body-signed ec12a26c exact split and factoring inputs; Team Existence independent literal sieve, order/height and omitted-key audit; director complete exact weaker-floor replay, independent full product census and Lucas divisor verification",
+      "source": "../threehundredfiftyninth/singleton-case-closure.md",
+      "depends_on": [
+        "rank13-two-q-at-verified-weaker-height"
+      ],
+      "candidate_scope_and_significance": "Closes the entire five-singleton exponent pattern in this rank-13 reduction.",
+      "open_obligation": "Repeated fresh-exponent cases and general odd weird existence remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "expanding-ordinary-fringe-gap-free-lattice-bridge",
+      "status": "independently audited structural theorem and finite control scan",
+      "statement_and_hypotheses": "On a complete proper h-lattice with ordinary proper center [g,hs−g], put W=hs−2g, D=S−p+1≥0 and C=g+ceil(max(0,g−hD)/(p−1)). If p≤W+1, pW≥A, and a proper divisor c satisfies h(d−1)+C≤cp≤h(s+1)−C, it stays complete at every p-height, so every abundant terminal fresh prime power is semiperfect. No global maximum-gap fit is used.",
+      "attribution": "Director expanding-fringe argument, control scan and exact bitsets; First Abundance independent proof audit, sharper D-dependent margin and 157,163 control",
+      "source": "../threehundredfiftyninth/expanding-fringe-bridge.md",
+      "depends_on": [
+        "oversized-prime-lattice-bridge-reflect-toggle"
+      ],
+      "candidate_scope_and_significance": "Captures ordinary-fit failures at unlimited heights and excess through a growing fringe.",
+      "open_obligation": "Forcing a center or suitable residue fragment in arbitrary small-deficiency complete-lattice cores, and handling at least three escaping bases, remain open.",
+      "combine_with": [
+        "actual-excess-axes-all-odd-base-pairs",
+        "two-escaped-prime-normalized-deficiency-at-most-three"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

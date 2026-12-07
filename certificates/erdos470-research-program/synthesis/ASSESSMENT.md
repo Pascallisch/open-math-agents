@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R359 closes the five-singleton pattern in the established rank-13 odd weird multiple-of-1365 core lane. Both residual branches close at the verified weaker height, not by assuming a stronger independent bound. Separately, R359 shows that allowing the ordinary fringe to grow removes the old maximum-gap condition from the lattice bridge. The general proof still needs a forced seed interval or a residue-specific substitute. [R359 evidence](../threehundredfiftyninth/RESUME.md)
+
 R358 combines the ordinary center with a complete normalized lattice. A single proper divisor in the new top row repairs the middle gap, even when the new prime exceeds the normalized row size. This removes all heights and excesses in a two-escape lane when the center and adjustment fit. The strategically useful next question is whether those fits are forced at normalized deficiencies two and three. [R358 proof](../threehundredfiftyeighth/oversized-lattice-bridge.md)
 
 R357 closes q=5813 on the independently established weaker core floor, leaving q=5801 and 5807 in the scoped singleton lane. The separate reported higher general height floor is not assumed. R356 constrains the low normalized excess gaps by an exact exterior-product congruence. [R357 evidence](../threehundredfiftyseventh/RESUME.md)
