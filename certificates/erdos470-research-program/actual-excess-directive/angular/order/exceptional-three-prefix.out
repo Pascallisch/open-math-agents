@@ -1,0 +1,18 @@
+5 1 roughness cutoff 20 virtual blocks 2 possible rows [(11, [], 1), (13, [], 1), (17, [], 1), (19, [], 1)]
+5 2 roughness cutoff 29 virtual blocks 2 possible rows [(17, [1, 2], None), (19, [2], None), (23, [2, 4, 6], None)]
+5 3 roughness cutoff 16 virtual blocks 1 possible rows []
+7 1 roughness cutoff 0 virtual blocks 0 possible rows []
+7 2 roughness cutoff 16 virtual blocks 2 possible rows [(13, [2], None)]
+7 3 roughness cutoff 11 virtual blocks 1 possible rows []
+7 4 roughness cutoff 16 virtual blocks 2 possible rows []
+7 5 roughness cutoff 11 virtual blocks 1 possible rows []
+7 6 roughness cutoff 16 virtual blocks 2 possible rows []
+closed 5 1 17 1 81/85 81 22
+closed 5 2 17 1 837/850 729 66
+closed 5 2 17 2 28551/28900 19683 83
+closed 5 2 19 2 35433/36100 19683 55
+closed 5 2 23 2 51429/52900 19683 36
+closed 5 2 23 4 27208173/27984100 14348907 37
+closed 5 2 23 6 14393125749/14803588900 10460353203 37
+closed 7 2 13 2 31293/33124 19683 19
+Every terminal prefix closed. Sharp control 945=3^3*35: 3+1=tau(35).

@@ -1,0 +1,23 @@
+# Independent audit: exceptional 3-block prefixes
+
+7 December 2026. The director supplied `actual-excess-directive/angular/order/exceptional-three-prefix.py`, the q=5,b=1 virtual 401/127 split, and the mixed-height convex envelope; Nonexistence I independently audited the general envelope in `nonexistence/nonexistence-i-20261207/p3-mixed-envelope-audit-terra.md`. This review checks their scope and arithmetic. The companion `p3-prefix-audit-terra.py` independently checks the small exact rational inequalities below. It claims no Erdős 470 conclusion.
+
+Write N=3^a M strictly primitive odd abundant, 3∤M, and D=τ(M). Under hypothetical a≥D, every frozen unitary divisor R with reduced α/β=3σ(R)/(4R) must fail the reset α+1≤3^τ(R). If the frozen index is below 4/3, the same failure holds for every prefix of the physical tail through its saturation crossing, in the order of its actual convex slopes. This is the director's convex-reset lemma, previously audited. All frozen blocks must be complete; in contrast a positive crossing in a mere divisor of M can use the N/3-deficiency bound.
+
+## Script replay and mathematical checks
+
+Running the cited director script exactly reproduces its output: q=5,b=1 lists r=11,13,17,19 with an open-from marker; q=5,b=2 lists (r,c)=(17,1),(17,2),(19,2),(23,2),(23,4),(23,6); q=7,b=2 lists (13,2); the other inspected first blocks close. No false exclusion was found under the earlier proven reduction to q∈{5,7}, the listed b ranges, and absence of both 5 and 7. The open-from marker is an overinclusive necessary range: in particular c=1 is already excluded for r=11,13,19; it is not a claim that all displayed heights are feasible inputs.
+
+For the virtual-envelope step, let the first h virtual bases equal L and put z=3^τ(R). Actual bases are at least L and dominate these virtual blocks termwise. If α(L+1)^h≤z^(2^h) and L+1≤z^(2^(h−1)), increasing any positive tail height maintains α(L+1)^(sum of heights)≤z^(product of height-plus-one values). Beyond these h blocks use virtual base z^(Dprev)−1. The failure of all actual prefix resets then makes each actual log-sigma prefix at least the reference prefix, while the actual slope ordering and convexity yield the index comparison by Abel summation. The virtual tail is bounded by (Z−1)/(Z−3), Z=z^(2^h), because its successive bases are at least Z^(2^j)−1. This includes arbitrary actual heights, not merely singletons. If fewer than h tail blocks exist before crossing, their index is bounded by (L/(L−1))^h and cannot cross whenever the script's stronger test passes.
+
+The remaining script branches have the following monotonic meaning. For r<z, the bound α r^(c+1)<(r−1)z^(c+1) forces the reset for this c and all larger c. Once a two-block prefix crosses, n/(n−d), with n=ασ(r^c), d=βr^c, strictly decreases as c increases; its comparison to z^(c+1) therefore closes all higher heights. The r≥z saturation test marks unresolved heights; it does not exclude them.
+
+## q=5,b=1: unrestricted r-height
+
+The director's split now leaves only r=17,c=1. First use the replay's r∈{11,13,17,19}. If c=1, the reduced α values are 54,63,81,18, respectively, while 3^τ(5r)=81. Thus all but r=17 reset.
+
+For c≥2, write 5 r^c||M and z=9^(c+1). The frozen ratio to the saturated-3 threshold is at least 100/99 for r=11 and at least 40/39 for r=13,17,19. If every additional prime were at least 401 in the first case, or at least 127 in the other cases, apply the h=3 virtual envelope. The companion exact rational checks verify the base cost, the increment condition and the resulting index contradiction at c=2; larger c improve the cost because the upper bound α≤9σ(r^c) grows by less than a factor 19 while z^8 grows by 9^8. The tail-index bound also improves as c grows. Thus a further physical prime s is ≤397 for r=11 and <127 for the other r. If fewer than three additional blocks exist, the same envelope without a virtual tail already contradicts crossing.
+
+Use the complete blocks R0=5 r^c s^e. Its reduced α is at most 9σ(r^c)σ(s^e), since the physical gcd is at least 2. For c=2,e=1, the worst exact products are 9σ(11²)·398=476406<9^6 and 9σ(19²)·127=435483<9^6. For increasing c, σ(r^c) grows by less than r≤19 while the right side for e=1 grows by 81. For increasing e, σ(s^e)≤(s+1)^e and s+1≤398<9^3≤9^(c+1). Therefore the reset holds for every c≥2 and e≥1. All claims concern complete actual blocks and preserve any other rank or height.
+
+The reduction is conditional on the previously audited convex-reset lemma. The independent exact receipt here does not itself audit the later one-virtual-base closure of the eight residual profiles, so it does not assert the proposed global bound without that separate result.

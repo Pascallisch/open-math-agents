@@ -12927,6 +12927,50 @@
       "open_obligation": "Prove incompatibility or supply a genuine strictly primitive control with a≥τ(M).",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dominant-three-eight-prefixes",
+      "status": "director and Terra II independently verified the root classification; Terra I independently checked all eight terminal certificates; external referee pending",
+      "statement_and_hypotheses": "For odd strictly primitive abundant N=3^aM, assuming a≥τ(M) forces one of the eight exact full-block prefixes specified in the manuscript. A single virtual-base inequality and the small-prime reset exclude every continuation of each. Every remaining exponent and the total rank are unrestricted.",
+      "attribution": "Director, Terra Nonexistence I and II",
+      "source": "../actual-excess-directive/angular/order/exceptional-three-envelope.md",
+      "depends_on": [
+        "mixed-convex-crossing",
+        "dominant-three-unitary-crossing"
+      ],
+      "candidate_scope_and_significance": "Disposes of the sole exceptional prime left by the general weight comparison.",
+      "open_obligation": "External reconstruction and prior-art review.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "all-prime-balanced-exponent",
+      "status": "director proof and independent in-house checks by complementary Terra leads; external referee pending",
+      "statement_and_hypotheses": "Every odd strictly primitive abundant N=p^a M, with p prime and p not dividing M, satisfies a+1≤τ(M), or (a+1)²≤τ(N). Applies to every full block in any smallest odd weird number at every actual excess. Equality occurs at 945.",
+      "attribution": "Director, Terra Nonexistence I and II",
+      "source": "../actual-excess-directive/angular/order/exceptional-three-envelope.md",
+      "depends_on": [
+        "all-rank-balanced-exponent",
+        "dominant-three-eight-prefixes"
+      ],
+      "candidate_scope_and_significance": "Every full prime power supplies at most as many divisor choices as the entire complementary factor.",
+      "open_obligation": "Does this balance yield a representation of the true excess? Squarefree profiles still pass the condition.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-mixed-four-square-control",
+      "status": "Terra Existence construction with exact arithmetic source; director replay of certified prefix",
+      "statement_and_hypotheses": "For either pinned seed, an admissible E942 completion by one singleton plus repeated blocks needs an odd number of repeated blocks with base and height both 1 mod 3. The displayed Hp⁴q² physical prefix passes the support checks, but the forced singleton is nonintegral.",
+      "attribution": "Terra Existence; comparison with director’s earlier condition modulo three",
+      "source": "../existence/e942-20261207/terra-e942-mixed-four-square.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Gives a concretely admissible mixed starting profile and a fixed-base finite interval.",
+      "open_obligation": "Find an exact integral prime terminal or a uniform obstruction.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
