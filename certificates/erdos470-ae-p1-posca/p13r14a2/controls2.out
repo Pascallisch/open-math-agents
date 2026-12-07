@@ -1,0 +1,9 @@
+plant t0=53 r0=101: y=27 rlo=50 c=103 u=52; python hits [('r', 53, 101)]; C hits ['HIT r-arm t=53 r=101']; found-by-both True
+plant t0=59 r0=1543: y=55 rlo=106 c=216 u=108; python hits [('t', 59, 1543)]; C hits ['HIT t-arm t=59 r=1543']; found-by-both True
+plant t0=97 r0=151: y=44 rlo=83 c=170 u=85; python hits [('r', 97, 151)]; C hits ['HIT r-arm t=97 r=151']; found-by-both True
+plant t0=1009 r0=103: y=52 rlo=98 c=201 u=100; python hits [('r', 1009, 103)]; C hits ['HIT r-arm t=1009 r=103']; found-by-both True
+plant t0=4999 r0=151: y=77 rlo=149 c=303 u=151; python hits [('r', 4999, 151)]; C hits ['HIT r-arm t=4999 r=151']; found-by-both True
+plant t0=10007 r0=227: y=115 rlo=225 c=454 u=227; python hits [('r', 10007, 227)]; C hits ['HIT r-arm t=10007 r=227']; found-by-both True
+plant t0=101 r0=2011: y=92 rlo=180 c=364 u=182; python hits [('t', 101, 2011)]; C hits ['HIT t-arm t=101 r=2011']; found-by-both True
+plant t0=20011 r0=1013: y=497 rlo=988 c=1981 u=990; python hits [('r', 20011, 1013)]; C hits ['HIT r-arm t=20011 r=1013']; found-by-both True
+planted controls found by both Python and C: 8/8

@@ -1,0 +1,23 @@
+8 r 2 t 4 match director projection
+9 r 3 t 3 match director projection
+25 r 5 t 2 match director projection
+49 r 8 t 8 match director projection
+13 r 6 t 6 match director projection
+11 r 5 t 6 match director projection
+17 r 7 t 7 match director projection
+19 r 9 t 10 match director projection
+23 r 11 t 12 match director projection
+29 r 14 t 14 match director projection
+31 r 15 t 16 match director projection
+37 r 22 t 24 match director projection
+41 r 21 t 22 match director projection
+43 r 27 t 27 match director projection
+47 r 22 t 23 match director projection
+53 r 28 t 28 match director projection
+59 r 36 t 35 match director projection
+61 r 30 t 30 match director projection
+67 r 27 t 27 match director projection
+71 r 31 t 32 match director projection
+tab_r.txt M ok classes 484090992000 expected 484090992000 masks [43, 47, 53, 59, 61, 67, 71]
+tab_t.txt M ok classes 31213486080 expected 31213486080 masks [41, 43, 47, 53, 59, 61, 67, 71]
+ALL OK 0

@@ -1,0 +1,14 @@
+trap a=2: empty local projections []  -> locally open
+trap a=3: empty local projections []  -> locally open
+trap a=4: empty local projections [25]  -> closed locally
+trap a=5: empty local projections [9]  -> closed locally
+trap a=6: empty local projections [25]  -> closed locally
+trap a=7: empty local projections [9]  -> closed locally
+trap a=8: empty local projections []  -> locally open
+rank14 a=2: empty local projections []  -> locally open
+rank14 a=3: empty local projections []  -> locally open
+rank14 a=4: empty local projections [25]  -> closed locally
+rank14 a=5: empty local projections [9]  -> closed locally
+rank14 a=6: empty local projections [25, 13]  -> closed locally
+rank14 a=7: empty local projections [9]  -> closed locally
+rank14 a=8: empty local projections []  -> locally open

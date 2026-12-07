@@ -1,0 +1,4 @@
+r-arm target [719366954525680,1438733909051364] = 719366954525685 integers; 8 shards; CRT candidates 2725191603, strong slots tested 22338961; union exact, contiguous, disjoint: True gaps/overlaps []
+t-arm target [359683477262843,719366954525683] = 359683477262841 integers; 8 shards; CRT candidates 3602187949, strong slots tested 16628380; union exact, contiguous, disjoint: True gaps/overlaps []
+shards checked 16/16, bad 0, hits 0, cpu secs 134.0
+AE-P13 rank-14 a=2 CLOSED
