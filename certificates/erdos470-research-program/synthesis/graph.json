@@ -13112,6 +13112,62 @@
       "open_obligation": "Determine whether any admissible support meets the full equation.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "terminal-mobius-all-moduli",
+      "status": "director proof, explicit seed replay; exterior referee pending",
+      "statement_and_hypotheses": "For the certified F=Ht² and any fixed modulus m, arbitrarily large distinct fresh primes r,s satisfy 104σ(Frs)≡105Frs+157 mod m, gcd(Frs,σ(Frs))=gcd(σ(Frs),105·157)=1. The pair depends on m, with no global equality or Archimedean restriction asserted.",
+      "attribution": "Terra Existence physical prefix and first local lifts; director unrestricted fractional-linear proof and Dirichlet extension",
+      "source": "../actual-excess-directive/angular/order/terminal-pair-all-moduli.md",
+      "depends_on": [
+        "p13-quotient-all-heights"
+      ],
+      "candidate_scope_and_significance": "Identifies a complete local obstruction to a fixed-modulus exclusion strategy for one physical square prefix.",
+      "open_obligation": "Exploit global factorization, size, or simultaneous arithmetic constraints to test the exact equation.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "t25-interval-entry",
+      "status": "Terra I sufficient condition; director proof review",
+      "statement_and_hypotheses": "Intervals of real cofactor divisor sums propagate by exact endpoint ceilings and floors; an intersection with the terminal set suffices. This certifies the odd E=6 control and fails on even weird 70.",
+      "attribution": "Terra Nonexistence I, based on Thing 2",
+      "source": "../nonexistence/nonexistence-i-20261207/t25-interval-reachability-terra.md",
+      "depends_on": [
+        "t25-carry-width-bound"
+      ],
+      "candidate_scope_and_significance": "An interval criterion supplies an independently checkable witness on genuine inputs.",
+      "open_obligation": "Prove adequate starting intervals on a strategically significant unrestricted family.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-marked-two-row-local-miss",
+      "status": "Terra II proof, director exact reproduction",
+      "statement_and_hypotheses": "For N=23082885 at E=246 and marked prime 3 the two lowest rows miss E even though their eligible divisors total 319. The third row restores 246=127+105+9+5.",
+      "attribution": "Terra Nonexistence II, original director control",
+      "source": "../first-abundance/actual-excess-ii/true-e-two-row-fiber.md",
+      "depends_on": [
+        "actual-excess-unique-low-window"
+      ],
+      "candidate_scope_and_significance": "Falsifies a simple local mass sufficiency implication at the true target.",
+      "open_obligation": "Seek a general across-prime or mixed-row repair.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "posca-trap-cubic-full-scan",
+      "status": "Posca signed producer completion; director independently checked all 40 shard receipts, endpoints and totals; independent traversal pending",
+      "statement_and_hypotheses": "For H the specified trap seed the gap-six cubic form Ht³r(r+6) at shift +157 has no survivor in the reported complete traversal.",
+      "attribution": "Posca; director verified ledger; Terra Existence verified split and all-height oracle",
+      "source": "../actual-excess-directive/evidence/posca-864aeda1a579-posca-RESULT-20261207T150022Z.md",
+      "depends_on": [
+        "p13-quotient-all-heights"
+      ],
+      "candidate_scope_and_significance": "A completed physical candidate family; exact counts and first and last integers known.",
+      "open_obligation": "Independent referee traversal.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

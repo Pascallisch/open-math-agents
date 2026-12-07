@@ -1,0 +1,4 @@
+prefix_deficient=True project_gcds=1,1 repeated_t_certified=True
+moduli_primes= 38 power_each=3 all_Mobius_units_and_equations=True
+CRT_k_digits= 290 CRT_k_sha256= 9f55978c83bd902273c90f8ea7d0c8b20935cdbd9ece03fee14cb9613ed62c6e
+global_discriminant_digits= 727 nonsquare=True physical_terminal_pair=False

@@ -1,0 +1,5 @@
+input_prime= 1000000000000000079 X_mod_t= 208859090148017752 legendre_X=1 square_classes_nonzero_Y= 500000000000000039
+gcd(X,D)=gcd(Y,C)=1 for all CRT translations: True
+local_prime_count= 17 precision_exponent=5 k_digits= 312
+k_sha256= 07b180a3c2cd632491cf097ca38b3bb3567b7215bb6eda82bf5bdf73dffe2e80 delta_digits= 772 global_delta_nonsquare=True
+all_local_equations_and_units=True bulk_gcds=1,1 actual_candidate=False
