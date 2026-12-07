@@ -1,0 +1,5 @@
+W=4 EMAX=8: nodes by level [1, 120, 11440, 1118664, 0], exact closings 0, solutions []
+
+real	0m1.897s
+user	0m1.817s
+sys	0m0.051s

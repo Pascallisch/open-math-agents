@@ -1,0 +1,43 @@
+# AE-C14: exhaustive search of 104 sigma(K) = 105 K - 1 with every prime of K > 315 and omega(K) <= W,
+# exponents of all but the largest prime <= EMAX; the largest prime power is solved exactly by the
+# last-prime-power lemma (unique p, exponent from sigma(p^(e-1)) = (g-1)/h), so its exponent is unrestricted.
+import sys
+from sympy import isprime, primerange, divisors
+W=int(sys.argv[1]); EMAX=int(sys.argv[2]); PMAX=int(sys.argv[3]) if len(sys.argv)>3 else 10**6
+a=104
+primes=list(primerange(316,PMAX))
+sols=[];nodes=[0]*(W+1);closes=0
+def close(A,sA,pmin):
+    global closes
+    g=(a+1)*A-a*sA
+    if g<1: return
+    if g==1:
+        p=a*sA+1
+        if p>pmin and isprime(p): sols.append((A,p,'any e'))
+        return
+    p=1+(a*sA)//g; h=(a*sA)%g
+    if p<=pmin or h==0 or (g-1)%h: return
+    d=(g-1)//h; s=1; pe=1; e=1
+    while s<d: pe*=p; s+=pe; e+=1
+    if s==d and isprime(p):
+        closes+=1
+        K=A*p**(e-1) if False else A*pe
+        assert a*sA*s==(a+1)*K-1
+        sols.append((A,p,e-1+1 if False else e))
+def rec(A,sA,lastp,k):
+    nodes[k]+=1
+    if k>=1: close(A,sA,lastp)
+    if k+1>=W: return
+    rem=W-k
+    for p in primes:
+        if p<=lastp: continue
+        if (sA/A)*(p/(p-1))**rem <= 1.0096153846153846*(1-1e-12): break
+        s=1;pe=1
+        for e in range(1,EMAX+1):
+            pe*=p; s+=pe
+            if a*sA*s>=(a+1)*A*pe: break
+            rec(A*pe,sA*s,p,k+1)
+    else:
+        if k+1<W-1: print("WARNING: prime list exhausted at level",k,"A=",A)
+rec(1,1,315,0)
+print(f"W={W} EMAX={EMAX}: nodes by level {nodes}, exact closings {closes}, solutions {sols}")
