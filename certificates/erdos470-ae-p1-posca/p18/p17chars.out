@@ -1,0 +1,14 @@
+p=317 h=4 sigma=10129994941
+   q=11^1 lambda=3 prime k excluded: [5]
+   q=311^1 lambda=97 prime k excluded: [2, 5, 31]
+   q=2961121^1 lambda=1249658 prime k excluded: [3, 5, 31, 199]
+   exponents k<60 not excluded (controls): [7, 11, 13, 17, 19, 23, 29, 37, 41, 43, 47, 49, 53, 59]
+p=631 h=1 sigma=632
+   q=2^3 lambda=1 prime k excluded: []
+   q=79^1 lambda=3 prime k excluded: [2, 3, 13]
+   exponents k<60 not excluded (controls): [5, 7, 11, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47, 49]
+p=631 h=3 sigma=251638384
+   q=2^4 lambda=1 prime k excluded: []
+   q=79^1 lambda=3 prime k excluded: [2, 3, 13]
+   q=199081^1 lambda=101432 prime k excluded: [2, 3, 5, 7, 79]
+   exponents k<60 not excluded (controls): [11, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59]

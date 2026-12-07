@@ -1,0 +1,6 @@
+schedule valid for every shift c in [-157,157] (Kmax at c=-157): True  sqrt(Kmax_c) <= last B_hi: True
+planted frac 0.001 r0 recovered: True
+planted frac 0.3 r0 recovered: True
+planted frac 0.97 r0 recovered: True
+planted recovered 3 /3
+P17 control: smallest prime M>942 with 105*317*M^7 = -157 mod sigma(317^4): 270404874371  check True

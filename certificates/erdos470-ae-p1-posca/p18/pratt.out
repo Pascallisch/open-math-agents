@@ -1,0 +1,5 @@
+P16 square K small factors Pratt-certified: [37, 173, 199, 587, 81943973]
+P16 singleton K small factors Pratt-certified: [1109, 1366291, 154062182763899]
+P16/P18 floor t Pratt-certified: [345874484812139, 345874484812141, 345874485812161, 345874584811141]
+P17 primes of sigma(317^4), sigma(631^h) Pratt-certified: [11, 311, 2961121, 79, 199081]
+re-verified 17 certificates from file
