@@ -1,0 +1,4 @@
+653 patterns independently reconstructed from ordered block cuts; 927 endpoints and clean receipts; exact N bound checked.
+{'nodes': 53978829, 'pairPositions': 263663885, 'pairIntegral': 0, 'productPrefixes': 22308945, 'productTests': 5945946, 'mixedProductPrefixes': 3685892, 'mixedProductTests': 631311, 'forwardProductPrefixes': 8748639, 'forwardProductTests': 1648563, 'forwardProductIntegral': 0, 'reversedPositions': 5068427781, 'reversedIntegral': 0}
+274 all-singleton windows covered by the separate singleton-case impossibility theorem.
+[(2, '11121', 101, 107, 0, 0), (2, '11122', 101, 211, 0, 0)] windows discharged by scoped terminal replays.
