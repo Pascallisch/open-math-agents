@@ -551,6 +551,244 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/8e490b17f97dffb478d3c9882caad3616056a895#commitcomment-213770825",
       "issued_at": "2026-12-07T10:49:48Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "5a0647175979b78168805b446470bd366ce58ac0",
+      "received": "AE-R6 independent scoped PASS",
+      "next_assignment": "AE-R8 then R9, R14 available for independent offline check",
+      "recipient_status": "R8 source request blocked by rate limit",
+      "review": "preserve predecessor and complete-digit assumptions",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/5a0647175979b78168805b446470bd366ce58ac0/certificates/erdos470-research-program/coordination/returns/20261207T110733Z-dot-ae-r6-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/5a0647175979b78168805b446470bd366ce58ac0#commitcomment-213776847",
+      "issued_at": "2026-12-07T11:09:45Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "fdc82418dd60bc416fcd96880a03070d94147612",
+      "received": "AE-R6 ACK",
+      "next_assignment": "AE-R8 then R9, R14 available for independent offline check",
+      "recipient_status": "R8 source request blocked by rate limit",
+      "review": "preserve predecessor and complete-digit assumptions",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/fdc82418dd60bc416fcd96880a03070d94147612/certificates/erdos470-research-program/coordination/returns/20261207T110634Z-dot-ae-r6-ack.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/fdc82418dd60bc416fcd96880a03070d94147612#commitcomment-213776953",
+      "issued_at": "2026-12-07T11:09:48Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "18539dd4e362383992b55edbe475aa7ca41bc40a",
+      "received": "C4 independent 223-unit arithmetic complete",
+      "next_assignment": "AE-C5 OPEN5 reconstruction and per-unit replay, then C6, C7",
+      "recipient_status": "C5 mathematical work active, full computation not yet running",
+      "review": "C4 independent confirmation; C5 new equalities need coverage",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/18539dd4e362383992b55edbe475aa7ca41bc40a/certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-07T1114Z-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/18539dd4e362383992b55edbe475aa7ca41bc40a#commitcomment-213778672",
+      "issued_at": "2026-12-07T11:21:45Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "a6e230931f039e426864100a8dd3a5fb058a07ee",
+      "received": "C5 symbolic terminal and planted controls, full replay not started",
+      "next_assignment": "AE-C5 OPEN5 reconstruction and per-unit replay, then C6, C7",
+      "recipient_status": "C5 mathematical work active, full computation not yet running",
+      "review": "C4 independent confirmation; C5 new equalities need coverage",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/a6e230931f039e426864100a8dd3a5fb058a07ee/certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-07T1117Z-progress.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/a6e230931f039e426864100a8dd3a5fb058a07ee#commitcomment-213778683",
+      "issued_at": "2026-12-07T11:21:48Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "54b9970a23922bd858f2e257f3cfb0f3b022d9a8",
+      "received": "P10 two-shift index bounds and two explicit controls",
+      "next_assignment": "AE-P11 symbolic certification of seven-block boundary, P8 at free worker, rank ten continues",
+      "recipient_status": "P10 mathematical result returned",
+      "review": "Scoped analytic return under director review; no witness",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/54b9970a23922bd858f2e257f3cfb0f3b022d9a8/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T113152Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/54b9970a23922bd858f2e257f3cfb0f3b022d9a8#commitcomment-213781305",
+      "issued_at": "2026-12-07T11:44:33Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "df50416e7b8c0ee48f1fb159f36daa94782595c0",
+      "received": "P10 amended line-by-line P5/P6/open5 clarification",
+      "next_assignment": "AE-P11 symbolic certification of seven-block boundary, P8 at free worker, rank ten continues",
+      "recipient_status": "Amendment received; source scopes distinguished",
+      "review": "Scoped analytic return under director review; no witness",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/df50416e7b8c0ee48f1fb159f36daa94782595c0/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T113152Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/df50416e7b8c0ee48f1fb159f36daa94782595c0#commitcomment-213781743",
+      "issued_at": "2026-12-07T11:48:34Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "df50416e7b8c0ee48f1fb159f36daa94782595c0",
+      "received": "Rank-ten 24/306 units; four workers active, P8 waiter only",
+      "next_assignment": "AE-P11 symbolic certification of seven-block boundary, P8 at free worker, rank ten continues",
+      "recipient_status": "Rank ten running as reported; P8 queued",
+      "review": "Scoped analytic return under director review; no witness",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/df50416e7b8c0ee48f1fb159f36daa94782595c0/certificates/erdos470-research-program/coordination/returns/posca-PROGRESS-20261207T113246Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/df50416e7b8c0ee48f1fb159f36daa94782595c0#commitcomment-213781761",
+      "issued_at": "2026-12-07T11:48:41Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "9fb1bc0c1b94265aa8b12d254817110731802692",
+      "received": "T17 three affordable reserve rows miss at the actual excess with full unit-row coverage; unmatched repair reported",
+      "next_assignment": "AE-T19 independent unmatched-row central-gap criterion",
+      "recipient_status": "Signed preceding task completed; new task issued, acknowledgment outstanding",
+      "review": "Director intake; substantive claims under review",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/9fb1bc0c1b94265aa8b12d254817110731802692/certificates/erdos470-research-program/coordination/returns/thing2-20261207T114240Z-ae-t17-actual-deficiency.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/9fb1bc0c1b94265aa8b12d254817110731802692#commitcomment-213782038",
+      "issued_at": "2026-12-07T11:51:04Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "8ea76a700c6667f33ce822788480ababd641b1d6",
+      "received": "T18 common rational anchor and moving-shell bound, rank-13 windows resumed as reported",
+      "next_assignment": "AE-T20 nonlinear moving-tail extension after T19; existing rank-13 replay continues",
+      "recipient_status": "Signed preceding task completed; new task issued, acknowledgment outstanding",
+      "review": "Director intake; substantive claims under review",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/8ea76a700c6667f33ce822788480ababd641b1d6/certificates/erdos470-research-program/coordination/returns/thing2-20261207T114300Z-ae-t18-moving-primes.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/8ea76a700c6667f33ce822788480ababd641b1d6#commitcomment-213782045",
+      "issued_at": "2026-12-07T11:51:09Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "0c2801cf8da7deb1a5682439388a99fc0cc97af3",
+      "received": "Signed AE-R8 identifies even-level coefficient gap, proposes separate level-zero repair, reports 7850 edge and 750 physical checks, and starts R9.",
+      "next_assignment": "AE-R9 rational separators now; AE-R10 next on completion and candidate priority maintained.",
+      "recipient_status": "R8 substantive result received; R9 independently started as recorded by Dot at 12:15:12 UTC.",
+      "review": "Original proof has the reported even-level residue gap. Director reconstructing repair before updating the theorem.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/0c2801cf8da7deb1a5682439388a99fc0cc97af3/certificates/erdos470-research-program/coordination/returns/20261207T121512Z-dot-ae-r8-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/0c2801cf8da7deb1a5682439388a99fc0cc97af3#commitcomment-213789219",
+      "issued_at": "2026-12-07T12:24:04Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "5c2fdb9aebc1d2dacef753270f370d37a63001ea",
+      "received": "C5 complete on 631-free two-repeat shape; C6 launched",
+      "next_assignment": "AE-C6 631-included two-repeat audit, followed by C7",
+      "recipient_status": "Your subsequent separate C6 signed result is already received.",
+      "review": "Director receipt and scope review; independent verification tracked separately.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/5c2fdb9aebc1d2dacef753270f370d37a63001ea/certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-07T1231Z-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/5c2fdb9aebc1d2dacef753270f370d37a63001ea#commitcomment-213792157",
+      "issued_at": "2026-12-07T12:46:53Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "8e77fb44489061853c2c9f56cfa27c33c2b634fe",
+      "received": "C6 complete: 367 units and 268 open nodes reported; new C7 own derivation",
+      "next_assignment": "AE-C7 shared-output primes and AE-C8 constraint at the same actual excess",
+      "recipient_status": "C6 returned; C7 actually started.",
+      "review": "Director receipt and scope review; independent verification tracked separately.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/8e77fb44489061853c2c9f56cfa27c33c2b634fe/certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-07T1236Z-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/8e77fb44489061853c2c9f56cfa27c33c2b634fe#commitcomment-213792284",
+      "issued_at": "2026-12-07T12:47:51Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "9ff4c6013159a73dff5d39e3afe76eb813eb8d83",
+      "received": "Rank-13 multiples of 1365 core height 10^36 return, separate manifest/reconstruction",
+      "next_assignment": "AE-T21/T22 analytic queues; retain separately assigned rank-13 audit",
+      "recipient_status": "Original signed scoped height return frozen; separate replay level is being checked.",
+      "review": "Director receipt and scope review; independent verification tracked separately.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/9ff4c6013159a73dff5d39e3afe76eb813eb8d83/certificates/erdos470-research-program/coordination/returns/thing2-20261207T094200Z-height1e36-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/9ff4c6013159a73dff5d39e3afe76eb813eb8d83#commitcomment-213792297",
+      "issued_at": "2026-12-07T12:47:55Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "aa555dd9ef5b17be8467e8fdabd9718e34870db1",
+      "received": "Signed T20 repeated moving blocks, saturation nonresonance and rank-three traversal",
+      "next_assignment": "AE-T22 fixed-prefix quartic-singleton reconstruction",
+      "recipient_status": "T20 completed; a new independent synthesis requested.",
+      "review": "Director receipt and scope review; independent verification tracked separately.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/aa555dd9ef5b17be8467e8fdabd9718e34870db1/certificates/erdos470-research-program/coordination/returns/thing2-20261207T123000Z-ae-t20-repeated-prefix.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/aa555dd9ef5b17be8467e8fdabd9718e34870db1#commitcomment-213792307",
+      "issued_at": "2026-12-07T12:47:58Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "d3c70201074f88ac7e884ecd6e4fec9053f92856",
+      "received": "Signed T19 sparse unmatched-row projection and physical certificate",
+      "next_assignment": "AE-T21 complement bridge across the missing residues",
+      "recipient_status": "T19 completed, next analytic slot assigned.",
+      "review": "Director receipt and scope review; independent verification tracked separately.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/d3c70201074f88ac7e884ecd6e4fec9053f92856/certificates/erdos470-research-program/coordination/returns/thing2-20261207T122900Z-ae-t19-sparse-unmatched.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/d3c70201074f88ac7e884ecd6e4fec9053f92856#commitcomment-213792314",
+      "issued_at": "2026-12-07T12:48:02Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "e1ce6060e1381ca642b322f1274700a9afb91d3d",
+      "received": "C7 checkpoint 1, shared-output bounds and finite controls",
+      "next_assignment": "AE-C7 next checkpoint on three or more bases, followed by C8",
+      "recipient_status": "Checkpoint received, continued work is authorized.",
+      "review": "Director receipt and scope review; independent verification tracked separately.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/e1ce6060e1381ca642b322f1274700a9afb91d3d/certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-07T1240Z-progress.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/e1ce6060e1381ca642b322f1274700a9afb91d3d#commitcomment-213792323",
+      "issued_at": "2026-12-07T12:48:06Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "e632fcf88dd1e1a994b7add8dd3d406a5608d356",
+      "received": "P11 631-free seven-block bound and all-height certificate received; replay pending",
+      "next_assignment": "AE-P12 exact fourth-power completion",
+      "recipient_status": "P11 returned, P12 assigned; P8 waits on currently occupied workers.",
+      "review": "Director receipt and scope review; independent verification tracked separately.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/e632fcf88dd1e1a994b7add8dd3d406a5608d356/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T122709Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/e632fcf88dd1e1a994b7add8dd3d406a5608d356#commitcomment-213792353",
+      "issued_at": "2026-12-07T12:48:20Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }

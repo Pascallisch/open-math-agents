@@ -12339,6 +12339,32 @@
       "open_obligation": "The constructed squares do not satisfy all exact E2 completion conditions.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "shifted-index-strict-proper-crossing",
+      "status": "director proof; Terra Nonexistence I independent reconstruction; Dot review outstanding",
+      "statement_and_hypotheses": "For odd Q with two or more prime bases, aσ(Q)−bQ=c and 0<c<4a, every proper divisor F has I(F)<b/a. At the exact 104,105,157 construction every full base satisfies p+157≤104σ(Q/p^e)<105Q/p^e, and pure powers give no solution.",
+      "attribution": "Director general prime deletion; Terra Nonexistence I independent reconstruction and explicit prime size corollary",
+      "source": "../actual-excess-directive/angular/order/moving-bases-and-proper-divisors.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Prunes every premature index crossing at any exponent and any rank in this construction.",
+      "open_obligation": "A primitive crossing can still satisfy the target equation.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "shifted-index-two-moving-bases",
+      "status": "Thing 2 source; director and Nonexistence I joint sharpening and mutual reconstruction; Dot review open",
+      "statement_and_hypotheses": "For an odd solution of 104σ(Q)=105Q+157 with Q=G₀Hp^b r^a in four pairwise coprime blocks, p<r primes and κ=105G₀/(104σ(G₀))=u/v>1 reduced, p<2uH and r<2u²H² for all positive exponents and at any total rank.",
+      "attribution": "Thing 2 repeated-block comparison; director small-base bound; Terra Nonexistence I refinement and saturation split; director independent review",
+      "source": "../actual-excess-directive/angular/order/moving-bases-and-proper-divisors.md",
+      "depends_on": [
+        "shifted-index-strict-proper-crossing"
+      ],
+      "candidate_scope_and_significance": "Bounds both moving primes by the size of what remains, including for nontrivial fixed starting blocks.",
+      "open_obligation": "Removing dependence on the residual H or closing the fourth-power construction remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

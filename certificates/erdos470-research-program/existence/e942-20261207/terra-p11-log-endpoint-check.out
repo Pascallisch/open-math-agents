@@ -1,0 +1,4 @@
+primes=646 table_log_intervals_checked=3230 target_log_checked=True tolerance=1e-23
+c=157 endpoint_numerator=9745001868218321586639340800 denominator=1915311462651429567079949 exact_5087_to_5088=True
+c=-1 endpoint_numerator=6656283022988504066174928630274591512381747632640 denominator=1308245533965491555872556041226680914926800927 exact_5087_to_5088=True
+p6=983 six_boxes=216 seventh_prime_trials=111024 interval_survivors=0 absolute_band=2e-9
