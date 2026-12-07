@@ -1,0 +1,9 @@
+last= 1087 G= 11385835826494228706595218569 sigma= 11489257767149218629199593472 window_n= 1896 t_floor= 16207634 physical_digits= 16769 gcds=1,1
+only_e_ge_2_base= 1897 composite=True
+last= 1093 G= 11448683126364482038922331091 sigma= 11552617644541585643698855936 window_n= 1878 t_floor= 16663073 physical_digits= 16769 gcds=1,1
+uniform_r_squared_coefficient= 1778022431768453257030216739572782 larger_than_n_shift=True
+only_e_ge_2_base= 1879 prime=True power_quotient= 2384 nonzero_remainder=True less_than_r_squared=True
+remainder_sha256= f0fdc522fc1cad08ea04eb1326b5203a49d16f2adcb0bb18418102e49dffa28b
+completed_exceptional_r_power=4 gcds=1,1 true_F_positive=True actual_E_gt_942=True
+F_sha256= 8ace63ae35754f20e8c59ca2bab0c849722dd882edd9c03c049b013994f6c1b2
+planted A=9778 B=14265 t=101 a=2 r=3 e=2 true_shift=157 exact=True

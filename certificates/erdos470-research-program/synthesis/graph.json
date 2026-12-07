@@ -13668,6 +13668,77 @@
       "open_obligation": "Handle arbitrary c when the residual ratio exceeds ℓ/(ℓ−1), and the remaining mixed-exponent profiles.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "mixed-prime-supply-rooted",
+      "status": "internally checked structural lemma and limitation",
+      "statement_and_hypotheses": "For odd square m with 1<I(m)=A/B<3 every prime divisor is reachable from a denominator prime along exact divisor-sum factor edges. Connected long formal models can obey mod-15 incidences without realizing the true factors.",
+      "attribution": "Terra Nonexistence I; antecedent in Pollack denominator peeling",
+      "source": "../nonexistence/nonexistence-i-20261207/t29-mixed-supply-obstruction-terra.md",
+      "depends_on": [
+        "unlocated-square-exception-finite-inversion"
+      ],
+      "candidate_scope_and_significance": "Separates what residue-degree information can show from consequences of actual factors.",
+      "open_obligation": "Force a contradiction from actual cyclotomic factors at variable input roots.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "finite-marked-prime-41-input",
+      "status": "internally independently checked with deterministic prime certificates",
+      "statement_and_hypotheses": "For any integer m>0 divisible by 41, at least one of 213 explicit primes divides the reduced numerator of σ(m)/m or has full exponent outside {0,2,4} in m. All unmarked primes have unrestricted exponents and m may be even. A complementary 228-prime tree excludes the local valuation profile of 71/41 under its listed height tests.",
+      "attribution": "Director; independent audit by Terra Nonexistence II; independent 71/41 hand tree by Terra I after the Dreamer and Thing 2 T29",
+      "source": "../actual-excess-directive/angular/order/mixed-supply-41.md",
+      "depends_on": [
+        "mixed-prime-supply-rooted",
+        "thing2-t29-fixed-exceptional-blocks"
+      ],
+      "candidate_scope_and_significance": "No height, size or rank restrictions away from the listed primes; no magnitude bound on the target ratio.",
+      "open_obligation": "Extend to unrestricted marked heights and more possible denominator primes.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "mixed-crossing-37-marked-sixth-power",
+      "status": "internally independently checked conditional theorem and exact prime controls",
+      "statement_and_hypotheses": "Any odd square m of reduced index A/B<34789093/16936075 with 41|B and A coprime to the stated 44 primes must contain p⁶ for some one of 37 specified primes. At strict D=3 cubic-square crossings p=3581,14897,25229, any physical odd cofactor satisfies these hypotheses.",
+      "attribution": "Director; independent Terra Nonexistence II proof, branch restoration check and parameter validation",
+      "source": "../actual-excess-directive/angular/order/mixed-supply-41.md",
+      "depends_on": [
+        "finite-marked-prime-41-input"
+      ],
+      "candidate_scope_and_significance": "Controls the location of an exceptional sixth power at the same crossing, regardless of unmarked heights or rank.",
+      "open_obligation": "Use the marked base in the cofactor deletion or output valuation; the existence of a compatible cofactor remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-two-prime-coefficient-window",
+      "status": "internally checked true-shift lemma and controls",
+      "statement_and_hypotheses": "For the two supported G in the manuscript, Q=Gt^a r^e cannot satisfy 104σ(Q)=105Q+157 at any positive heights a,e when the fresh t is at least 16207634 or 16663073, respectively, and r is a distinct fresh prime. A one-division converse applies for a prime terminal base under the stated coefficient window.",
+      "attribution": "Terra Existence; director checked both thresholds and derived the second uniform bound",
+      "source": "../existence/e942-20261207/terra-e942-coefficient-window.md",
+      "depends_on": [
+        "e942-one-block-full-height-power-obstructions"
+      ],
+      "candidate_scope_and_significance": "Regime where both unknown full heights disappear from the candidate test.",
+      "open_obligation": "Seek an actually integral prime-power quotient on a seed in the narrow permitted coefficient interval.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "gap-six-two-supplier-coverage",
+      "status": "internally checked sufficient actual-excess bands",
+      "statement_and_hypotheses": "In the first gap-ten failure on the physical H, if the prefix P has deficiency 6 and two exterior bases q<r remain, the three disjoint rows cover explicit bands of the actual excess, including every positive integer from 954 through P+306q−960 under the stated midpoint condition on r.",
+      "attribution": "Terra Nonexistence II with earlier fixed-core, director and Terra I interval work",
+      "source": "../first-abundance/actual-excess-ii/d6-two-supplier-bands.md",
+      "depends_on": [
+        "physical-core-first-failed-gap-ten-fold"
+      ],
+      "candidate_scope_and_significance": "Covers intervals uniformly in both terminal heights with the same actual excess.",
+      "open_obligation": "The uncovered gaps and other deficits 18 and 30 remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

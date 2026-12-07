@@ -1,0 +1,385 @@
+{
+  "3-2": {
+    "branches": {
+      "2": {
+        "branches": {
+          "2": {
+            "branches": {
+              "2": {
+                "branches": {
+                  "2": {
+                    "p": 3,
+                    "stop": "valuation"
+                  },
+                  "4": {
+                    "mandatory": [
+                      11,
+                      31,
+                      1723,
+                      262321
+                    ],
+                    "stop": "abundance"
+                  }
+                },
+                "p": 97
+              },
+              "4": {
+                "p": 5,
+                "stop": "valuation"
+              }
+            },
+            "p": 61
+          },
+          "4": {
+            "branches": {
+              "2": {
+                "branches": {
+                  "2": {
+                    "branches": {
+                      "2": {
+                        "branches": {
+                          "2": {
+                            "p": 3,
+                            "stop": "valuation"
+                          },
+                          "4": {
+                            "mandatory": [
+                              11,
+                              1693,
+                              1723,
+                              4271,
+                              8269,
+                              14083
+                            ],
+                            "stop": "abundance"
+                          }
+                        },
+                        "p": 37
+                      },
+                      "4": {
+                        "mandatory": [
+                          11,
+                          1723,
+                          1811,
+                          8269,
+                          14083,
+                          1768661
+                        ],
+                        "stop": "abundance"
+                      }
+                    },
+                    "p": 433
+                  },
+                  "4": {
+                    "mandatory": [
+                      11,
+                      31,
+                      433,
+                      1723,
+                      14083,
+                      1793161
+                    ],
+                    "stop": "abundance"
+                  }
+                },
+                "p": 157
+              },
+              "4": {
+                "p": 5,
+                "stop": "valuation"
+              }
+            },
+            "p": 30941
+          }
+        },
+        "p": 13
+      },
+      "4": {
+        "p": 5,
+        "stop": "valuation"
+      }
+    },
+    "p": 41
+  },
+  "3-4": {
+    "branches": {
+      "2": {
+        "mandatory": [
+          7,
+          19,
+          41
+        ],
+        "stop": "abundance"
+      },
+      "4": {
+        "p": 5,
+        "stop": "valuation"
+      }
+    },
+    "p": 11
+  },
+  "5-2": {
+    "branches": {
+      "2": {
+        "p": 3,
+        "stop": "valuation"
+      },
+      "4": {
+        "branches": {
+          "2": {
+            "mandatory": [
+              7,
+              19,
+              41,
+              17351
+            ],
+            "stop": "abundance"
+          },
+          "4": {
+            "branches": {
+              "2": {
+                "branches": {
+                  "2": {
+                    "p": 3,
+                    "stop": "valuation"
+                  },
+                  "4": {
+                    "branches": {
+                      "2": {
+                        "p": 3,
+                        "stop": "valuation"
+                      },
+                      "4": {
+                        "p": 5,
+                        "stop": "valuation"
+                      }
+                    },
+                    "p": 67231
+                  }
+                },
+                "p": 21787
+              },
+              "4": {
+                "p": 5,
+                "stop": "valuation"
+              }
+            },
+            "p": 17351
+          }
+        },
+        "p": 11
+      }
+    },
+    "p": 31
+  },
+  "5-4": {
+    "branches": {
+      "2": {
+        "branches": {
+          "2": {
+            "p": 3,
+            "stop": "valuation"
+          },
+          "4": {
+            "mandatory": [
+              19,
+              41,
+              2801
+            ],
+            "stop": "abundance"
+          }
+        },
+        "p": 7
+      },
+      "4": {
+        "branches": {
+          "2": {
+            "branches": {
+              "2": {
+                "p": 3,
+                "stop": "valuation"
+              },
+              "4": {
+                "branches": {
+                  "2": {
+                    "p": 3,
+                    "stop": "valuation"
+                  },
+                  "4": {
+                    "branches": {
+                      "2": {
+                        "p": 3,
+                        "stop": "valuation"
+                      },
+                      "4": {
+                        "branches": {
+                          "2": {
+                            "branches": {
+                              "2": {
+                                "p": 3,
+                                "stop": "valuation"
+                              },
+                              "4": {
+                                "branches": {
+                                  "2": {
+                                    "p": 3,
+                                    "stop": "valuation"
+                                  },
+                                  "4": {
+                                    "branches": {
+                                      "2": {
+                                        "p": 3,
+                                        "stop": "valuation"
+                                      },
+                                      "4": {
+                                        "p": 5,
+                                        "stop": "valuation"
+                                      }
+                                    },
+                                    "p": 31
+                                  }
+                                },
+                                "p": 3340822321
+                              }
+                            },
+                            "p": 2887
+                          },
+                          "4": {
+                            "branches": {
+                              "2": {
+                                "p": 3,
+                                "stop": "valuation"
+                              },
+                              "4": {
+                                "p": 5,
+                                "stop": "valuation"
+                              }
+                            },
+                            "p": 211
+                          }
+                        },
+                        "p": 57041
+                      }
+                    },
+                    "p": 241562563680036301
+                  }
+                },
+                "p": 33151
+              }
+            },
+            "p": 10378063
+          },
+          "4": {
+            "branches": {
+              "2": {
+                "p": 3,
+                "stop": "valuation"
+              },
+              "4": {
+                "branches": {
+                  "2": {
+                    "branches": {
+                      "2": {
+                        "p": 3,
+                        "stop": "valuation"
+                      },
+                      "4": {
+                        "branches": {
+                          "2": {
+                            "p": 3,
+                            "stop": "valuation"
+                          },
+                          "4": {
+                            "branches": {
+                              "2": {
+                                "branches": {
+                                  "2": {
+                                    "p": 3,
+                                    "stop": "valuation"
+                                  },
+                                  "4": {
+                                    "p": 5,
+                                    "stop": "valuation"
+                                  }
+                                },
+                                "p": 31
+                              },
+                              "4": {
+                                "p": 5,
+                                "stop": "valuation"
+                              }
+                            },
+                            "p": 6101
+                          }
+                        },
+                        "p": 1445413861
+                      }
+                    },
+                    "p": 1723
+                  },
+                  "4": {
+                    "branches": {
+                      "2": {
+                        "branches": {
+                          "2": {
+                            "p": 3,
+                            "stop": "valuation"
+                          },
+                          "4": {
+                            "p": 5,
+                            "stop": "valuation"
+                          }
+                        },
+                        "p": 331
+                      },
+                      "4": {
+                        "p": 5,
+                        "stop": "valuation"
+                      }
+                    },
+                    "p": 579281
+                  }
+                },
+                "p": 41
+              }
+            },
+            "p": 1957650063931
+          }
+        },
+        "p": 3221
+      }
+    },
+    "p": 11
+  },
+  "none": {
+    "branches": {
+      "2": {
+        "branches": {
+          "2": {
+            "p": 3,
+            "stop": "valuation"
+          },
+          "4": {
+            "branches": {
+              "2": {
+                "p": 3,
+                "stop": "valuation"
+              },
+              "4": {
+                "p": 5,
+                "stop": "valuation"
+              }
+            },
+            "p": 1445413861
+          }
+        },
+        "p": 1723
+      },
+      "4": {
+        "p": 5,
+        "stop": "valuation"
+      }
+    },
+    "p": 41
+  }
+}

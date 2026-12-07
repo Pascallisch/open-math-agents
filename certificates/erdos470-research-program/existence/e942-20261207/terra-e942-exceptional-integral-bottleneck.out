@@ -1,0 +1,13 @@
+recorded D3 p= 29 h= 43 hmod41= 2
+recorded D3 p= 107 h= 160 hmod41= 37
+recorded D3 p= 1019 h= 1528 hmod41= 11
+recorded D3 p= 10061 h= 15091 hmod41= 3
+recorded D3 p= 100343 h= 150514 hmod41= 3
+recorded D3 p= 1000253 h= 1500379 hmod41= 25
+recorded D3 p= 59453 h= 89179 hmod41= 4
+recorded D3 p= 8573 h= 12859 hmod41= 26
+G= 11448683126364482038922331091 A= 1201472235032324906944681017344 B= 1202111728268270614086844764555 r= 1879 coefficient= 1778022431768453257030216739572782 coefficient_positive=True
+k= 1879 integer_t=False floor_t= 16663071
+k= 2000 integer_t=False floor_t= 23322395
+k= 2384 integer_t=False floor_t= 63905436854
+no candidate grid run; large cofactor in displayed identity not certified prime
