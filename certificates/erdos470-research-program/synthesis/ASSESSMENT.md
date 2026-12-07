@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R377 uses the exact E942 equality to bound a dominant coefficient, excludes dominance at 317 for every kernel and at 631 and 1171 for kernel 1171, and obtains four disjoint sieve fibres for height-uniform dominant even bases. The nondominant region remains open. [R377 proof and evidence](../threehundredseventyseventh/RESUME.md)
+
 R376 constructs arbitrarily large strictly primitive, semiperfect E942-shaped controls satisfying any preassigned finite arithmetic screens and exact excess congruences with mixed large prime successors. Their actual excess is unbounded, isolating the need for absolute-excess or global output arguments. [R376 proof and evidence](../threehundredseventysixth/RESUME.md)
 
 R375 fixes the parity shadow, not all exponents. An initially unknown shared prime order then lies among the factors of four explicit integers. The inherited norm sieve and new uniform compact abundance gap bound each fixed sequence of initial fresh bases, even at unbounded final rank. Unrelated orders remain open. [R375 proof and evidence](../threehundredseventyfifth/RESUME.md)

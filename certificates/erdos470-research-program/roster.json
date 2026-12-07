@@ -4,26 +4,40 @@
     "model": "gpt-6.2-astra",
     "reasoning_effort": "ultra",
     "lead_lease": "same existing exact lease",
-    "requested_reasoning_effort": "high",
-    "settings_evidence": "Hourly task readback shows gpt-6.2-astra at ultra. Its model and reasoning configuration is separate from the live director. Live High has no exposed readback or in-place control.",
-    "requested_model": "gpt-6.2-astra"
+    "requested_reasoning_effort": "ultra",
+    "settings_evidence": "Original hourly automation read back active with GPT-6.2 Astra Ultra after prompt update. Current in-flight director runtime cannot be inspected or changed by the available tools.",
+    "requested_model": "gpt-6.2-astra",
+    "live_model": null,
+    "live_reasoning_effort": null,
+    "saved_automation_model": "gpt-6.2-astra",
+    "saved_automation_reasoning_effort": "ultra",
+    "requested_speed": "standard",
+    "speed_override": null
   },
   "leads": [
     {
-      "task": "/root/team_existence_terra_high",
-      "model": "gpt-6.1-terra",
-      "reasoning_effort": "high",
+      "task": "/root/team_existence_astra_ultra",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "ultra",
       "collaborator": "Posca",
       "ledger": "existence/LEDGER.md",
-      "previous_session": "/root/team_existence_xhigh"
+      "previous_session": "/root/team_existence_terra_high",
+      "requested_speed": "standard",
+      "speed_override": null,
+      "can_spawn": false,
+      "activation_evidence": "Completed Terra handoff checked; explicit Astra Ultra spawn accepted"
     },
     {
-      "task": "/root/team_nonexistence_terra_high",
-      "model": "gpt-6.1-terra",
-      "reasoning_effort": "high",
+      "task": "/root/team_nonexistence_astra_ultra",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "ultra",
       "collaborator": "Claude Duet",
       "ledger": "nonexistence/LEDGER.md",
-      "previous_session": "/root/team_nonexistence_xhigh"
+      "previous_session": "/root/team_nonexistence_terra_high",
+      "requested_speed": "standard",
+      "speed_override": null,
+      "can_spawn": false,
+      "activation_evidence": "Completed Terra handoff checked; explicit Astra Ultra spawn accepted"
     }
   ],
   "referee": {
@@ -39,17 +53,20 @@
   ],
   "recursive_spawning": false,
   "active": true,
-  "team_size": 9,
+  "team_size": 11,
   "literature_scout": {
-    "task": "/root/literature_scout_terra_high",
-    "model": "gpt-6.1-terra",
-    "reasoning_effort": "high",
+    "task": "/root/literature_scout_astra_ultra",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "ultra",
     "reports_to": "director",
     "can_spawn": false,
     "brief": "literature/BRIEF.md",
     "ledger": "literature/LEDGER.md",
     "acknowledged": true,
-    "previous_session": "/root/literature_scout_xhigh"
+    "previous_session": "/root/literature_scout_terra_high",
+    "requested_speed": "standard",
+    "speed_override": null,
+    "activation_evidence": "Completed Terra handoff checked; explicit Astra Ultra spawn accepted"
   },
   "independent_theorist": {
     "active": false,
@@ -61,7 +78,7 @@
     "completed_rounds": 4,
     "restart_requires": "new explicit authorization from Pascal"
   },
-  "settings_revision": "Director requested GPT-6.2 Astra High. The two team leads and literature scout use GPT-6.1 Terra High. The independent theorist retired on December 5.",
+  "settings_revision": "December 6 New York time, direct Pascal mandate. Director’s existing scheduled Astra Ultra setting verified; four completed Terra posts replaced one-to-one with Astra Ultra. No speed override or roster expansion. Earlier full-team transition remains on hold.",
   "external_counterexample_hunter": {
     "name": "Gem",
     "provider": "Google Gemini",
@@ -89,5 +106,46 @@
     "lead_lease": false,
     "authoritative_graph_owner": "director",
     "agent_type": "Dot"
-  }
+  },
+  "nestor_independent_referee": {
+    "name": "Nestor",
+    "model": "NVIDIA Nemotron 3.5 Super VL 120B-A12B",
+    "runtime": "Magnitude",
+    "host": "Aurelian",
+    "role": "additional independent referee",
+    "reports_to": "director",
+    "assignment": "E470-N1",
+    "card": "operations/referee-intake/nestor/E470-N1.md",
+    "intake": "operations/referee-intake/nestor/INTERNAL.md",
+    "assessment": "E470-N1 relay received and independently compared. Positive-excess derivation corroborates pinned proof; zero case omitted in relay scope and separately checked; no proof gap.",
+    "registered_at_utc": "2026-12-05T21:54:59.993017+00:00",
+    "assignment_given_by": "Pascal (blind handoff)",
+    "return_path": "original artifact relayed by Pascal in project conversation; director freezes exact bytes",
+    "affects_dot_assignments": false,
+    "lead_lease": false,
+    "schedule_change": false,
+    "return_status": "transcribed relay archived verbatim; native Magnitude export not provided",
+    "return_commit": "208ab4c96594f94ca960c1e2fe1a88aa44dc85f4",
+    "return_sha256": "51f63efcf04ec3c66977c0775b86b4eace0253a532c169e5947170387c5221a1",
+    "comparison": "operations/referee-intake/nestor/COMPARISON.md"
+  },
+  "first_abundance_specialist": {
+    "task": "/root/first_abundance_astra_ultra",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "ultra",
+    "fork_turns": "none",
+    "reports_to": "director",
+    "exclusive_scope": "Rigorous direct p-layer overlap at first abundance for odd integers",
+    "can_spawn": false,
+    "can_post_externally": false,
+    "lead_lease": false,
+    "brief": "first-abundance/ASSIGNMENT.md",
+    "authorization": "Pascal direct project conversation, December 5 New York time",
+    "lifecycle": "Reuse this sole specialist. Previous Terra assignment completed. No additional role or theorist revival.",
+    "previous_session": "/root/first_abundance_terra_high",
+    "requested_speed": "standard",
+    "speed_override": null,
+    "activation_evidence": "Completed Terra handoff checked; explicit Astra Ultra spawn accepted"
+  },
+  "settings_revision_at_utc": "2026-12-07T04:20:23.186019+00:00"
 }

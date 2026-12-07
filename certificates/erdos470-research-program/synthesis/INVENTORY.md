@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R377 includes independently audited exact coefficient and small-base CRT tables, 120 nonsquare norm checks, and the analytically proved four-fibre sieve. [R377 proof and evidence](../threehundredseventyseventh/RESUME.md)
+
 R376 contains the audited two-block CRT tuning, strict first crossing and semiperfection, plus 255 prime-power controls and literal coprime tuner/padding examples. [R376 proof and evidence](../threehundredseventysixth/RESUME.md)
 
 R375 contains the audited four-integer reduction, rank-free height-uniform initial-support proof, 13,200 exact modular controls, certified example factors and two rational gap certificates. [R375 proof and evidence](../threehundredseventyfifth/RESUME.md)

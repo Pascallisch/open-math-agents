@@ -10066,6 +10066,20 @@
         "common-order-height-uniform-fresh-prefix-bounds"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-exact-dominant-coefficient-and-four-fibre-sieve",
+      "status": "independently audited exact exclusions and conditional analytic count",
+      "statement_and_hypotheses": "In E942 Q=p^eW has Kσ(p^e)=105W+157p and Kp^e=104σ(W)+157(p−1). If p=317 then W>5p^e. In kernel 1171 neither 631 nor 1171 can dominate. At any fixed admissible R, possible dominant even bases count O_R(X/(log X)^3) uniformly in heights by the order 2,3,4,8 fibres.",
+      "attribution": "Director exact coefficient and four-fibre proof; Team Nonexistence independent CRT, mod-1171, norm and sieve audit; inherited R346 fixed-field method",
+      "source": "../threehundredseventyseventh/exact-dominant-blocks.md",
+      "depends_on": [
+        "e942-reverse-valuation-and-norm-tests"
+      ],
+      "candidate_scope_and_significance": "Applies actual E942 magnitude at all heights and imposes a height-uniform sparse support condition without a shared-order hypothesis.",
+      "open_obligation": "Does not constrain balanced nondominant blocks or give uniform constants in R.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

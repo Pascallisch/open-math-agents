@@ -1,0 +1,4 @@
+317 full residue table: [(0, 524), (4, 6764), (6, 4052), (10, 10292)]
+631 permitted dominant (e mod 420,K): [(46, 86), (225, 82), (306, 46)] ; both even classes fail 13/13 tests at 1171
+1171 minimum positive odd-height coefficient: (286, 21) and singleton (10166, 1)
+norm nonsquare tests: 120 ; odd relative coefficients: 24
