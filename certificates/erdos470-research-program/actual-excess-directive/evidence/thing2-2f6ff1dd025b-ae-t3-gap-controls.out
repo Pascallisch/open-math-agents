@@ -1,0 +1,7 @@
+literal max-gap checks: 645
+442365 6 {3: 1, 5: 1, 7: 1, 11: 1, 383: 1} [73726, 29490, 15798, 6702, 6] physical witness (1, 5)
+8415 18 {3: 2, 5: 1, 11: 1, 17: 1} [426, 558, 126, 54] physical witness (1, 17)
+6435 234 {3: 2, 5: 1, 11: 1, 13: 1} [258, 390, 78, 54] physical witness (39, 195)
+6435: nonempty unit window [11,11], mass 13, exact miss, max gap 5
+785655 1170 {3: 2, 5: 1, 13: 1, 17: 1, 79: 1} [39930, 52182, 8550, 5070, 234] physical witness (1, 3, 5, 9, 15, 237, 13, 65, 117, 195, 17, 85, 153, 255)
+785655: [30,31] meets size-2 gap bound; normalized unit digits x=1 or 11 available.

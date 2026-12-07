@@ -10771,6 +10771,73 @@
         "posca-singleton-parity-review"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-four-first-width-controls",
+      "status": "director constructions independently verified by Nonexistence I; external referee review open",
+      "statement_and_hypotheses": "For each of four prime triples in the linked parametrization at v=−7, every coprime odd deficient K with D|K and complete D-multiple coverage at the specified S gives a semiperfect Kpuz. The last two conclusions hold at every height of the marked prime.",
+      "attribution": "Nonexistence I original triples and independent audit of the six certificate lists; director forced-block constructions and search.",
+      "source": "../actual-excess-directive/angular/order/physical-forced-blocks.md",
+      "depends_on": [
+        "physical-core-forced-factor-split",
+        "first-width-midpoint-actual-controls"
+      ],
+      "candidate_scope_and_significance": "Completes the four concrete numerical controls by representing each true excess using disjoint exterior and unit rows.",
+      "open_obligation": "Other prime triples and incomplete core digits.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-height-spacing-integer-scale",
+      "status": "Dot signed proof and independent first-height audit; director and Nonexistence I complementary checks of the limiting argument",
+      "statement_and_hypotheses": "Under the fixed-rank height theorem with r≥3, p_i∼rS distinct odd primes and e>0, if all v_i≥r then liminf e/μ^{r(r−1)}≥1, where μ is the average prime. At bounded scale all heights eventually equal r and cluster values are positive integers with parity S−1 at fixed S parity. For D|K and K odd, the liminf is at least 2.",
+      "attribution": "Dot introduced consecutive-integer spacing to exclude resonance; Nonexistence I discrete scale and parity; director review of expansion, comparisons and hypotheses.",
+      "source": "../nonexistence/nonexistence-i-20261207/height-spacing-referee.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Turns a missed low-height alternative into a quantitative lower bound on actual excess at every fixed rank meeting these hypotheses.",
+      "open_obligation": "Uncontrolled spread, lower heights and arbitrary-rank comparison.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "matched-coefficient-gap-exact-extension",
+      "status": "Thing 2 signed controls and sufficient theorem independently replayed; director checked Nonexistence II converse",
+      "statement_and_hypotheses": "Write G for the largest gap between subset sums of the divisors of M. For each fresh prime p, G(Mp^a)≤G for one (equivalently every) positive height iff (p−1)G≤σ(M). At or above equality in (p−1)G≥σ(M), the new gap is p^aG−σ(M)(p^a−1)/(p−1). A matching unit residue progression of G consecutive coefficients in the eligible hull gives a paired transfer.",
+      "attribution": "Thing 2 signed sparse-progression theorem and actual controls; Nonexistence II converse, separate computation and exact-height formula; director proof check.",
+      "source": "../first-abundance/actual-excess-ii/matched-gap-audit.md",
+      "depends_on": [
+        "paired-physical-divisor-interval"
+      ],
+      "candidate_scope_and_significance": "Exactly determines when a missing-digit bound can be propagated over arbitrary powers and when its worst gap grows.",
+      "open_obligation": "The actual target still needs a matching unit progression or a different physical representation.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-marked-joint-smooth-finite",
+      "status": "Existence proof and director independent check, external referee review open",
+      "statement_and_hypotheses": "On the optional-631 E942 branch, every fixed finite set of primes supports both positive nested gaps k,d for at most finitely many solutions. The heights, cofactor rank and relative sizes of the gaps are unrestricted.",
+      "attribution": "Director original single-mark gap; Claude Duet two-mark gap; Existence linked equation and minimal-block S-unit argument; director verification.",
+      "source": "../existence/e942-20261207/joint-smooth-marked-gaps.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Gives a necessary escape in prime support for any infinite solution sequence.",
+      "open_obligation": "A single genuine isolated solution can still occur; this is ineffective in height.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "three-nested-gaps-general-slope",
+      "status": "director deduction from independently checked nested gap theorem; external review pending",
+      "statement_and_hypotheses": "For any fixed positive a,b,c and distinct marked primes p,q, the positive solutions of aσ(p^e q^f T)=b p^e q^f T+c with e,f≥1, gcd(T,pq)=1 and all three nested gaps k_p,k_q,d_pq supported on a fixed finite prime set are finite in number. With only k_p,d_pq a necessary resonance for failure is f=v_q(c)−v_q(b)>0.",
+      "attribution": "Director two-order and valuation argument; Existence general nested-gap finiteness outside one ray, from the director and Claude Duet gap identities.",
+      "source": "../existence/e942-20261207/joint-gap-director-review.md",
+      "depends_on": [
+        "two-marked-joint-smooth-finite"
+      ],
+      "candidate_scope_and_significance": "No exceptions in the positive slopes when both orders of marking are included.",
+      "open_obligation": "No fixed finite prime set is known to cover all three gaps on the full problem.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

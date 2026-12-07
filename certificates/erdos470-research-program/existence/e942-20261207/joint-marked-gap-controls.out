@@ -1,0 +1,6 @@
+true induced input 3 5 2 3 nested gap identity True
+true induced input 5 7 3 2 nested gap identity True
+true induced input 11 13 2 2 nested gap identity True
+true induced input 317 631 4 7 nested gap identity True
+E942 forced-sum pins 100 linked identity and both output congruences
+generic resonance control: v=2, k=2, d=u=3^e; 22 checks
