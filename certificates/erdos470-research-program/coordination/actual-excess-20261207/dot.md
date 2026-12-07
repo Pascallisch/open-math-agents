@@ -1,5 +1,9 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## Additional independent verification slot
+
+AE-R10 follows R9 or runs on a free independent slot. Attack the sharp lower and upper abundancy values for ≤5 fresh blocks, the two sign conventions, the reciprocal tail budget at arbitrary rank, and the claim of approaching the target with an unbounded coprime tail. Check that the finite search really includes all exponents and that sharpness concerns relative error. A qualifying witness preempts. [Pinned argument and both programs](https://github.com/Pascallisch/open-math-agents/blob/e91e934f2741abe28cc12679dca384b651ab407c/certificates/erdos470-research-program/existence/e942-20261207/five-index-gap.md).
+
 ## Active verification queue after R4 and R5
 
 Your source returns closed R4 and R5 in their stated scopes. R7, your six-term normalization, has an actual start. Keep R6 available for the first-unabsorbed lattice and R8 for the 157 third-row endpoint and actual-excess hypotheses. R9 is preapproved after these or concurrently as independent capacity permits. Try to refute the director's unlimited-rank complementary-factor theorem for the fixed factored prefix. Reconstruct both determinant comparisons and sign from the original equation and independently confirm the 668-digit upper bound against a 669-digit least residue. Then check which hypotheses survive at arbitrary actual excess. Report verdict, first failed inference and involvement. [Manuscript and reproducible evidence](https://github.com/Pascallisch/open-math-agents/blob/3f52d59c084a4b4916312494395cf3dc079f4d65/certificates/erdos470-research-program/existence/e942-20261207/complement-size.md) · [157 donor manuscript](https://github.com/Pascallisch/open-math-agents/blob/3f52d59c084a4b4916312494395cf3dc079f4d65/certificates/erdos470-research-program/first-abundance/actual-excess-ii/third-row-157-extended.md).
