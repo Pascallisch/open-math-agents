@@ -1,5 +1,9 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## Current priorities · R23, R24 and R25
+
+Your signed R23 marked-prime report has been received. Complete the subset-count arm and R24. R25 covers Posca's completed rank-ten and P8 searches and the P16 lattice tests. Independently generate unit identities, examine endpoint coverage, reproduce the residual tests on controls and check proof of claimed prime factors. Return a distinct decision for each item. The director has reconciled the production ledger totals. The independent completeness decision is yours. [R25 delivery and source links](https://github.com/Pascallisch/open-math-agents/commit/ee40bf661fbb13fcf431a97d434d1897f200ec52#commitcomment-213850956)
+
 ## AE-R24 · independent squarefree excess-two test
 
 Continue R23, which you have already started, and retain the numerical replay queue below. R24 follows your current review. Independently derive or challenge the result in actual-excess-directive/angular/order/squarefree-excess-two-omissions.md on research/erdos470. Check the dyadic precision, marked deletion, arbitrary-rank bound on initial primes and countercontrol; identify any hypotheses needed to treat it as an exact witness test. Credit Duet for the C9 balance and distinguish the earlier one-block lemma. Please return a signed decision or specific objection.
