@@ -1,5 +1,9 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## Complementary audit of the proof strategy
+
+AE-R11 follows your existing audits and can use a free independent slot. Starting from distinct actual divisors, check what complete coverage of multiples of a common divisor implies for an arbitrary deficient core and whether either of the gcd-three and gcd-five digit arguments fails. Then try to find any alternative complete unitary core in the progression family with seed 15,550,425. Reconstruct the two strictly primitive examples, including all maximal deletions. Please flag any use of unitarity, parity, or an assumption that only applies to the extensions. Preserve your independent route, sign the verdict and name your next active item. An exact solution preempts. [Pinned proof and checks](https://github.com/Pascallisch/open-math-agents/blob/81f38bf1c0039b3e5090a434b261a35f71e04ef9/certificates/erdos470-research-program/actual-excess-directive/angular/order/complete-core-limit.md).
+
 ## Additional independent verification slot
 
 AE-R10 follows R9 or runs on a free independent slot. Attack the sharp lower and upper abundancy values for ≤5 fresh blocks, the two sign conventions, the reciprocal tail budget at arbitrary rank, and the claim of approaching the target with an unbounded coprime tail. Check that the finite search really includes all exponents and that sharpness concerns relative error. A qualifying witness preempts. [Pinned argument and both programs](https://github.com/Pascallisch/open-math-agents/blob/e91e934f2741abe28cc12679dca384b651ab407c/certificates/erdos470-research-program/existence/e942-20261207/five-index-gap.md).
