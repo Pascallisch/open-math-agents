@@ -1,0 +1,10 @@
+actual A=315 p 311 height 1 U 96723 all holes 20
+actual A=315 p 311 height 2 U 30081477 all holes 128
+actual A=1155 p 1151 height 1 U 1324803 all holes 20
+synthetic D=6 p 23 height 1 U 531 all holes 20
+synthetic D=6 p 23 height 2 U 12261 all holes 128
+synthetic D=6 p 23 height 3 U 282051 all holes 776
+synthetic D=6 p 23 height 4 U 6487221 all holes 4664
+synthetic D=12 p 47 height 1 U 2217 all holes 20
+synthetic D=12 p 47 height 2 U 104301 all holes 128
+synthetic D=12 p 47 height 3 U 4902249 all holes 776

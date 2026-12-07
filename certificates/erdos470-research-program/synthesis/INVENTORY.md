@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R370 is an independently audited full semiperfection theorem in the separated-pair D|2A region. Dot’s independently received R362 audit and exact missing-target census are frozen and reproduced. [R370 record](../threehundredseventieth/RESUME.md)
+
 R369 verifies the reserved whole-coin bridge and a structural extension to arbitrary G-core deficiencies and bounded-factor-beyond-quadratic support. Independent audit covers the beyond-quadratic replacement, with literal controls for both prime and composite first obstacles. [R369 evidence](../threehundredsixtyninth/RESUME.md)
 
 R368 independently reproduces the 120,760 admissible prime triples byte-for-byte and excludes both terminal cases for all 15,095,000 prefix height boxes with two exact replays. Team Nonexistence audited scope and interval parity. [R368 evidence](../threehundredsixtyeighth/RESUME.md)

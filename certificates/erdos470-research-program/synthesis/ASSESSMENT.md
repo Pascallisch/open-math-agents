@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R370 closes an entire arbitrary-rank completion family when the two-hole core deficiency divides twice the core, including D6. Under the separated-pair and slightly-beyond-quadratic support hypotheses, the only remaining weird excesses for other deficiencies are in the exact central gap. Dot’s sharp-endpoint omission recurrence is now independently verified. [R370 evidence](../threehundredseventieth/RESUME.md)
+
 R369 removes the third-prime fit and crosses the quadratic support boundary at arbitrary exterior rank and heights. The reserved whole coin repairs the first blocked row, and a third-prime-occurrence exchange restores the composite-row width bound. The size and first-gap hypotheses and the low-excess obstacle remain. [R369 proof and receipts](../threehundredsixtyninth/RESUME.md)
 
 R368 closes all abundant completions by up to four fresh prime powers of every large two-hole deficient G core at most 10⁹, independently of height. All 120,760 residual prime menus for the largest eligible core matched two sieves and were excluded in two exact terminal replays. The resulting \(10^{45}\) bound only concerns this family. [R368 proof and receipts](../threehundredsixtyeighth/RESUME.md)

@@ -9850,6 +9850,49 @@
       "target": "Erdos470.erdos_470.parts.i"
     },
     {
+      "id": "large-G-core-central-gap-iff-and-divisibility-exclusion",
+      "status": "previous independently established theorem with exact scope",
+      "statement_and_hypotheses": "For odd coprime extensions of a large deficient G core A with core total M, a weird excess E≤M occurs iff T<E<A and every outside prime exceeds E. This central gap is arithmetically impossible when D|2A.",
+      "attribution": "Director and Team Nonexistence earlier central-gap and first-excess classification; Duet deficient step retained",
+      "source": "../nonexistence/deficient-six-kernels.md",
+      "depends_on": [
+        "large-two-hole-G-sharp-three-lattice-cap"
+      ],
+      "candidate_scope_and_significance": "Completely settles the low central case for cores with D|2A, without a rank limit.",
+      "open_obligation": "No automatic exclusion when D does not divide 2A.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "separated-first-pair-G-completion-central-iff",
+      "status": "independently audited rank-free conditional theorem and literal controls",
+      "statement_and_hypotheses": "With the explicit R370 first-pair and βp² support conditions, an abundant completion is weird iff its actual excess lies strictly between T and A. In that region D|2A implies every abundant completion is semiperfect.",
+      "attribution": "Director separated-pair above-core and high-center synthesis; Team Nonexistence independent proof audit",
+      "source": "../threehundredseventieth/separated-first-pair.md",
+      "depends_on": [
+        "reserved-whole-coin-bridge-beyond-quadratic-support",
+        "large-G-core-central-gap-iff-and-divisibility-exclusion"
+      ],
+      "candidate_scope_and_significance": "Closes this infinite prime-support and height class fully at D6 and whenever deficiency divides twice the core.",
+      "open_obligation": "D12 and later central exact equations, other first-pair regimes and wider support remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-sharp-cap-exact-hole-recursion",
+      "status": "body-attested referee proof independently verified with literal actual and synthetic bitsets",
+      "statement_and_hypotheses": "At the R362 endpoint p=T+2 each new proper-sum hole is a low or reflected high hole or one of six disjoint affine images of an old hole. Consequently there are exactly (18·6^j−8)/5 proper holes at height j.",
+      "attribution": "Dot 42aae2de exact recurrence; director independent boundary audit, separate bitset replays, and ordinary shift corollary",
+      "source": "../threehundredseventieth/incoming/dot/INTAKE.md",
+      "depends_on": [
+        "large-two-hole-G-sharp-three-lattice-cap"
+      ],
+      "candidate_scope_and_significance": "Gives the precise hole distribution at all heights, not just the three-lattice.",
+      "open_obligation": "No general theorem that an arbitrary abundance crossing has adequate ordinary interval width.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
       "id": "dot-r345-dominant-mod16-and-five-successor",
       "status": "genuine external referee return, independently verified new congruences and corroborated earlier counts",
       "statement_and_hypotheses": "For a dominant complete p^a in an odd weird number of exact E=5, a≡6 mod 16 and 5∤a+1. For E=7, a≡8 mod16 or 0 mod16 according as p≡1 or 9 mod16. Dot also reports an independent exact replay matching the two 10^46 exclusions.",
