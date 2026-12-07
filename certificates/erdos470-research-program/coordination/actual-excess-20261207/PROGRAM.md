@@ -1,6 +1,8 @@
 # The actual excess and the surviving divisor gaps
 
-Pascal authorized this organization on December 7, 2026 after all four prior specialists completed their handoffs. The director and the three leads are the four standing Codex roles. The director uses GPT-6.2 Astra Ultra. Each of the three directly managed leads uses GPT-6.2 Astra Max. All four use standard/default speed. Reuse the current Max sessions in the roster and preserve the earlier Ultra handoffs. Each lead consults the original mathematical sources and records hypotheses, limitations and attribution.
+The December 7 operating queue is active on the Posca and Claude Duet assignment cards. Both are preapproved to begin the next listed scope on their own allowance. At each review use signed returns to distinguish issue, acknowledgment, execution, completion and independent verification. If an expected update has not appeared, check the originating branch and mailbox for a running shard or actionable blocker. The director has approved Duet’s R379 extension through odd root 100,000,000 and Posca’s disjoint two-repeat construction.
+
+Pascal authorized this organization on December 7, 2026 after all four prior specialists completed their handoffs. The director and the three leads are the four standing Codex roles. Pascal requests GPT-6.2 Astra Max for the director and each of the three directly managed leads. The three lead launches specify Max. The director’s saved hourly model setting still reports Ultra; track this separately from the requested effort. All four use standard/default speed. Reuse the current Max sessions in the roster and preserve the earlier Ultra handoffs. Each lead consults the original mathematical sources and records hypotheses, limitations and attribution.
 
 | Lead | Scientific responsibility | Assigned support |
 | --- | --- | --- |

@@ -8,7 +8,9 @@
       "role": "Director",
       "session": "/root",
       "responsibility": "synthesis, exact lease, original research and verification",
-      "reasoning_effort": "ultra"
+      "reasoning_effort": "max",
+      "saved_automation_reasoning_effort": "ultra",
+      "effort_evidence": "Max requested. The existing automation reports Ultra."
     },
     {
       "role": "Existence",
@@ -17,7 +19,8 @@
         "Posca",
         "Claude Duet"
       ],
-      "reasoning_effort": "max"
+      "reasoning_effort": "max",
+      "acknowledged": true
     },
     {
       "role": "Nonexistence I",
@@ -25,7 +28,8 @@
       "support": [
         "Thing 1 (Dot)"
       ],
-      "reasoning_effort": "max"
+      "reasoning_effort": "max",
+      "acknowledged": true
     },
     {
       "role": "Nonexistence II",
@@ -33,7 +37,8 @@
       "support": [
         "Thing 2"
       ],
-      "reasoning_effort": "max"
+      "reasoning_effort": "max",
+      "acknowledged": true
     }
   ],
   "independent_researcher": "Gem",
