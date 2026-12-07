@@ -24,7 +24,7 @@ I therefore treat the census below as an *independent partial replay* of that ex
 
 ## Speed obstacle and fix
 - **What happened.** Per row, p2a_fast loops over every (p, a, E) cell: about 1.3–1.8 million cells and roughly 8 s for the large-y rows, which have p\* ≈ 1.04·10⁶. The box also ran only about 3.3 h of the 46 h wall-clock since launch: the job's process age is 3 h 17 m and uptime advanced about 4 h. It shares that time with other workloads (load 5–7 of 8). My 06:50Z ETA ignored both.
-- **The fix, , exact.** For fixed y, p and E, write u_a = σ(y)σ(p^a)/(2y·p^a) and B_a = 2y·p^a. Any solution (a, q, b) satisfies q^b·T = A + E(q−1), where T = B − (B−A)q ≥ 1 and T ≤ (A+Eq)/q. This gives
+- **The fix, p2a_window.py, exact.** For fixed y, p and E, write u_a = σ(y)σ(p^a)/(2y·p^a) and B_a = 2y·p^a. Any solution (a, q, b) satisfies q^b·T = A + E(q−1), where T = B − (B−A)q ≥ 1 and T ≤ (A+Eq)/q. This gives
   - (1 − 1/p − E/B_a)/(1 − u_a) < q < 1/(1 − u_a).
   - **a = 1:** that window, each q tested directly for every b.
   - **a ≥ 2:** the union of the windows, using u_2 and the supremum of u_a. Each prime q in it goes to the exact pair solver (CX − sq)(CY − sp) = M, which covers all a and b.
