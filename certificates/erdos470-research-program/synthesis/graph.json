@@ -11282,6 +11282,60 @@
         "e942-complement-size-unrestricted"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "least-weird-separator-low-deficiency-barrier",
+      "status": "Nonexistence I independently reconstructed transfer; director checked two-denominator barrier",
+      "statement_and_hypotheses": "For X=(B+d)/B in lowest terms and proposed cap L≥1, the two rational separators in the complementary-factor test require d>8L²−4L. In particular the test is unavailable for D=2K−σ(K) dividing an odd core K, where d=1.",
+      "attribution": "Nonexistence I bound and full audit, director comparison.",
+      "source": "../nonexistence/nonexistence-i-20261207/actual-excess-transfer-audit-terra.md",
+      "depends_on": [
+        "e942-complement-size-unrestricted"
+      ],
+      "candidate_scope_and_significance": "Separates the viable high reduced deficit regime from the normalized-core obstruction at any rank and excess.",
+      "open_obligation": "Find another test when d is small.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-shift-minus-one-constructive-route",
+      "status": "director factor identity and Terra Existence certified small-residue countercontrol; external review open",
+      "statement_and_hypotheses": "Given T of admissible support with 105T−104σ(T)=1, a fresh prime 105T−158 gives an E942 witness. An explicitly certified pair of primes reaches the least congruence residue but fails the signed equation.",
+      "attribution": "Team Existence produced the symbolic prefix and certified prime example. Director identified the unit-shift specialization of ordinary prime extension.",
+      "source": "../existence/e942-20261207/terra-small-residue-shift.md",
+      "depends_on": [
+        "adjacent-D6-two-targets-and-315-E942-witness"
+      ],
+      "candidate_scope_and_significance": "Gives the construction team a precise escape from the fixed-prefix denominator obstruction.",
+      "open_obligation": "An actual solution to the shifted equation with qualifying last prime.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-mixed-reserve-cardinality",
+      "status": "Thing 2 explicit inputs; director independently enumerated physical choices at three specified integers. Whole finite census awaits independent replay.",
+      "statement_and_hypotheses": "At N=7245, E=486 the equal-pair and one mixed reserve model needs two reserve divisors. At N=2688975, E=135090 it needs four. At N=3465 a single coin suffices. In the 3278 qualifying splits below 20 million Thing 2 reports minima counts 2666,541,66,5.",
+      "attribution": "Thing 2 signed returns; director independent single-input minimality checks.",
+      "source": "../actual-excess-directive/angular/order/dec7-separator-synthesis.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Defeats a uniform three-coin sufficiency guess even on genuine primitive odd inputs.",
+      "open_obligation": "A general mechanism with multi-coin or changing reserve rows.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "posca-two-repeat-rank-nine-all-orders",
+      "status": "producer full computation and symbolic terminal; independent full coverage audit assigned to Duet",
+      "statement_and_hypotheses": "The producer reports no solutions of 104σ(Q)=105Q+157 with Q=317⁴X^aY^b∏₁⁶s_i, 631 absent, all eight new prime bases distinct and >942, a,b≥2 and every relative placement.",
+      "attribution": "Posca primary and open-class computations; director coordinated disjoint audit and next job.",
+      "source": "https://github.com/Pascallisch/open-math-agents/commit/f3f8f480e3c38d99bb1cf8485d4777247f39a345",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Closes two variable exponents in this specific support if independently reproduced.",
+      "open_obligation": "Verify terminal stabilization and numerical coverage; optional-631 support assigned separately.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

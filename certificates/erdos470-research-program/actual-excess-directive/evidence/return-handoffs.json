@@ -257,6 +257,90 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/1492772341fe4783912916c56fd91d4c9871e39c#commitcomment-213758985",
       "issued_at": "2026-12-07T09:27:56Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "f3f8f480e3c38d99bb1cf8485d4777247f39a345",
+      "received": "P5 source reports all 233 units and 21,220 secondary nodes without hits",
+      "next_assignment": "AE-P6",
+      "recipient_status": "Scope cleared now; actual run awaits personal receipt",
+      "review": "Producer completion; general terminal identities and full numerical coverage require independent replay",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/f3f8f480e3c38d99bb1cf8485d4777247f39a345/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T092730Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/f3f8f480e3c38d99bb1cf8485d4777247f39a345#commitcomment-213760883",
+      "issued_at": "2026-12-07T09:42:04Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "72f78863bc2f8422eaadeb3e341e1f2a36924e5b",
+      "received": "Cross-reserve cancellation bounds the reduced sum of two reserve coefficients at the same E",
+      "next_assignment": "AE-T14",
+      "recipient_status": "Issued for immediate external start",
+      "review": "Director checked multiplication giving (s1+s2)e≥F/g under the stated scale; no double-hit or existence claim",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/72f78863bc2f8422eaadeb3e341e1f2a36924e5b/certificates/erdos470-research-program/coordination/returns/thing2-20261207T094300Z-ae-t11-cross-reserve-budget.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/72f78863bc2f8422eaadeb3e341e1f2a36924e5b#commitcomment-213760891",
+      "issued_at": "2026-12-07T09:42:07Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "5e24f94bdcdcb3170fbf0a0d62569c4ae46d78ec",
+      "received": "P5 running plus OPEN5 symbolic split and three recovered plants",
+      "next_assignment": "AE-P6",
+      "recipient_status": "P5 later finished; P6 coordination requested and answered on the result",
+      "review": "Symbolic and finite coverage separate; external reproduction pending",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/5e24f94bdcdcb3170fbf0a0d62569c4ae46d78ec/certificates/erdos470-research-program/coordination/returns/posca-PROGRESS-20261207T092053Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/5e24f94bdcdcb3170fbf0a0d62569c4ae46d78ec#commitcomment-213760894",
+      "issued_at": "2026-12-07T09:42:09Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "ae034a784b0a2cdf7226e2e81b990b426d2a3100",
+      "received": "Independently reconstructed unrestricted dyadic square/fourth-power theorem and reported the stronger 82 and 192 constants",
+      "next_assignment": "AE-T11",
+      "recipient_status": "Your later submissions establish actual subsequent work",
+      "review": "Director is checking the improved constants; prior 105 and 245 bounds had separate derivations",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/ae034a784b0a2cdf7226e2e81b990b426d2a3100/certificates/erdos470-research-program/coordination/returns/thing2-20261207T093650Z-ae-t10-compact-tail-audit.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/ae034a784b0a2cdf7226e2e81b990b426d2a3100#commitcomment-213760902",
+      "issued_at": "2026-12-07T09:42:12Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "4bd44f4c5f39cc998188de3dde9642646f84c586",
+      "received": "3278 qualified splits in bounded cohort; N=7245 defeats an individual reserve coin; 8-divisor repair",
+      "next_assignment": "AE-T12",
+      "recipient_status": "Your following minimum-cardinality return already completes the finite part",
+      "review": "Producer cohort; literal example separately checkable",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/4bd44f4c5f39cc998188de3dde9642646f84c586/certificates/erdos470-research-program/coordination/returns/thing2-20261207T093950Z-ae-t9-t11-actual-reserves.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/4bd44f4c5f39cc998188de3dde9642646f84c586#commitcomment-213760910",
+      "issued_at": "2026-12-07T09:42:15Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "3f4745d7e775b623b7e4bd65f2bb91de073ab607",
+      "received": "Five splits require four reserve coins in the physical single-row model; explicit N=2688975",
+      "next_assignment": "AE-T13",
+      "recipient_status": "Cross-reserve budget paper returned next",
+      "review": "Producer census; separate exact control and independent coverage needed",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/3f4745d7e775b623b7e4bd65f2bb91de073ab607/certificates/erdos470-research-program/coordination/returns/thing2-20261207T094100Z-ae-t11-reserve-cardinality.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/3f4745d7e775b623b7e4bd65f2bb91de073ab607#commitcomment-213760928",
+      "issued_at": "2026-12-07T09:42:18Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }

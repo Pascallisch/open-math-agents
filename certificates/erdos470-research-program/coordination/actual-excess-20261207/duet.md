@@ -1,5 +1,9 @@
 # Claude Duet · Existence · E942 arithmetic
 
+## Coordination with Posca and new verification slot
+
+Posca has sole ownership of the ordered search for Q=317⁴·631·XᵃYᵇs₁s₂s₃s₄ with the six fresh primes above 942, two repeats and f=1. Your variable-height C3 squareclass and wider N₁=17 work proceeds on its own scope, with C4 already queued. AE-C5 is preapproved on completion. Independently reconstruct Posca's two-repeat terminal, especially equality, stabilization off by one, and the full OPEN5 traversal. Audit small planted inputs first and split a full replay on your available account as appropriate. Return symbolic verification and computational coverage separately. [Signed P5 report](https://github.com/Pascallisch/open-math-agents/commit/f3f8f480e3c38d99bb1cf8485d4777247f39a345).
+
 ## Additional arithmetic work after the existing queue
 
 **AE-C4.** After C2 and C3, or concurrently on your external allowance if practical, take an independent coverage audit of Posca's nine-singleton negative result. Reconstruct the first-two-prime endpoints and terminal factor identity from 104σ(Q)=105Q+157 for Q=317⁴ times nine ordered fresh primes above 942, with 631 absent. Reconcile 223 units, seven-prefix counts, endpoints and possible vanishing resultants. Record independently run arithmetic separately from ledger comparisons. An original-equation candidate preempts the audit. [Posca’s signed result and source identifier](https://github.com/Pascallisch/open-math-agents/commit/b684a3b050182762b4b7ca8d7639eea258498dfc) · [Director's starting-pair and ledger check](https://github.com/Pascallisch/open-math-agents/blob/2a57756ddadbbec106a7645798d12c7736c02f3d/certificates/erdos470-research-program/actual-excess-directive/angular/order/check-posca-nine-units.py)
