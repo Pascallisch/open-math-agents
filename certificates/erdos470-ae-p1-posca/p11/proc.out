@@ -1,0 +1,2 @@
+{'boxes': 926664, 'finite': 22329, 'fin_cert': 22329, 'tail': 904335, 'below': 451185, 'above': 453150, 'splits': 0, 'maxdepth': 0, 'resistant': 0, 'mindev_fin': (745062703715239212371519093, [(953, 2, False), (991, 1, False), (997, 1, False), (1087, 1, False), (1093, 1, False), (1213, 1, False), (1447, 1, False)])} secs 20.6
+resistant: []

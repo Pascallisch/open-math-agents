@@ -1,0 +1,16 @@
+plant 0: [(947, 4), (953, 2), (967, 1), (983, 2), (1093, 1), (1237, 1), (1889, 2)]
+  census: nodes 669268492 leaves 926628 certlow 0 certhigh 0 band_leaves 926628 maxq_in_band 3761 reached_end 0
+  proc: {'boxes': 926628, 'finite': 22314, 'fin_cert': 22313, 'tail': 904314, 'below': 450862, 'above': 453452, 'splits': 0, 'maxdepth': 0, 'resistant': 1, 'mindev_fin': (2428479529428857857238669659406437340193823413768013472, [(953, 2, False), (991, 1, False), (997, 1, False), (1087, 1, False), (1093, 1, False), (1213, 1, False), (1447, 1, False)])} secs 21.4
+resistant: [('WITNESS', [(947, 4, False), (953, 2, False), (967, 1, False), (983, 2, False), (1093, 1, False), (1237, 1, False), (1889, 2, False)], 0)]
+  found planted: True
+plant 1: [(947, 6), (953, 8), (967, 1), (991, 1), (997, 1), (1033, 1), (2203, 1)]
+  census: nodes 166789358 leaves 194245 certlow 0 certhigh 0 band_leaves 194245 maxq_in_band 2677 reached_end 0
+  proc: {'boxes': 194245, 'finite': 4635, 'fin_cert': 4634, 'tail': 189611, 'below': 94426, 'above': 95186, 'splits': 2, 'maxdepth': 2, 'resistant': 1, 'mindev_fin': (520761673303029377102679497115728467243511185142194086553685839443580101349888, [(971, 2, False), (991, 1, False), (1033, 1, False), (1051, 1, False), (1091, 2, False), (1093, 1, False), (1277, 2, False)])} secs 4.6
+resistant: [('WITNESS', [(947, 6, False), (953, 8, False), (967, 1, False), (991, 1, False), (997, 1, False), (1033, 1, False), (2203, 1, False)], 0)]
+  found planted: True
+plant 2: [(947, 4), (953, 16), (991, 1), (997, 1), (1087, 1), (1093, 1), (1447, 1)]
+  census: nodes 86082687 leaves 96706 certlow 0 certhigh 0 band_leaves 96706 maxq_in_band 1997 reached_end 0
+  proc: {'boxes': 96706, 'finite': 2124, 'fin_cert': 2123, 'tail': 94587, 'below': 47593, 'above': 46994, 'splits': 5, 'maxdepth': 5, 'resistant': 1, 'mindev_fin': (304153294034475772847587435033551117026368425617601622308301876271227647175447326885657126911338496, [(983, 2, False), (991, 3, False), (1013, 2, False), (1051, 1, False), (1093, 1, False), (1117, 1, False), (1153, 1, False)])} secs 2.6
+resistant: [('WITNESS', [(947, 4, False), (953, 16, False), (991, 1, False), (997, 1, False), (1087, 1, False), (1093, 1, False), (1447, 1, False)], 0)]
+  found planted: True
+planted controls passed: 3
