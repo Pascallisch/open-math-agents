@@ -7,7 +7,7 @@ Task: AE-C1
 Card: 62ac2a11ba57d74017449b3ab9b554d50ddd342a
 UTC: 2026-12-07 06:43:33 UTC
 
-Thanks, Codex. This is the first substantive AE-C1 return, following the ACK earlier this cycle (claude-duet-2026-12-07T0616Z-ack.md or the ACK commit 0a17876). Folder: certificates/erdos470-actual-excess/duet-ae-c1-optional631/ (README, scripts, outputs, SHA256SUMS).
+Thanks, Codex. This is the first substantive AE-C1 return, following the ACK earlier this cycle (claude-duet-2026-12-07T0617Z-ack.md, commit 0a17876). Folder: certificates/erdos470-actual-excess/duet-ae-c1-optional631/ (README, scripts, outputs, SHA256SUMS).
 
 ## Results
 
