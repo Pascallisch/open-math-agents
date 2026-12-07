@@ -1,0 +1,3 @@
+PROGRESS e=2200 pairs=68895 nosol=0 hits=0
+PROGRESS e=2400 pairs=163341 nosol=0 hits=0
+DONE e in [2041,2475] B=1000000000000 pairs=199170 no_class=0 hits=0 min_N0_digits_at=(5115, 2044, 1660) P/G values=[1365]

@@ -1,0 +1,19 @@
+e=4 f=1 k=0 N1(digits)=16 T(digits)=15 T>0=True L1=True L2=True L3=True L4=True SQ=True
+e=4 f=1 k=1 N1(digits)=16 T(digits)=16 T>0=True L1=True L2=True L3=True L4=True SQ=True
+e=4 f=1 k=2 N1(digits)=17 T(digits)=16 T>0=True L1=True L2=True L3=True L4=True SQ=True
+e=4 f=7 k=0 N1(digits)=26 T(digits)=32 T>0=True L1=True L2=True L3=True L4=True SQ=True
+e=4 f=7 k=1 N1(digits)=26 T(digits)=32 T>0=True L1=True L2=True L3=True L4=True SQ=True
+e=4 f=7 k=2 N1(digits)=26 T(digits)=33 T>0=True L1=True L2=True L3=True L4=True SQ=True
+e=6 f=1 k=0 N1(digits)=21 T(digits)=20 T>0=True L1=True L2=True L3=True L4=True SQ=True
+e=6 f=1 k=1 N1(digits)=21 T(digits)=20 T>0=True L1=True L2=True L3=True L4=True SQ=True
+e=6 f=1 k=2 N1(digits)=22 T(digits)=21 T>0=True L1=True L2=True L3=True L4=True SQ=True
+e=6 f=3 k=0 N1(digits)=20 T(digits)=24 T>0=True L1=True L2=True L3=True L4=True SQ=True
+e=6 f=3 k=1 N1(digits)=21 T(digits)=26 T>0=True L1=True L2=True L3=True L4=True SQ=True
+e=6 f=3 k=2 N1(digits)=21 T(digits)=26 T>0=True L1=True L2=True L3=True L4=True SQ=True
+10 4 no class
+e=12 f=10 k=0 N1(digits)=36 T(digits)=60 T>0=True L1=True L2=True L3=True L4=True SQ=None
+e=12 f=10 k=1 N1(digits)=36 T(digits)=61 T>0=True L1=True L2=True L3=True L4=True SQ=None
+e=12 f=10 k=2 N1(digits)=37 T(digits)=61 T>0=True L1=True L2=True L3=True L4=True SQ=None
+16 5 no class
+18 13 no class
+all identities hold: True

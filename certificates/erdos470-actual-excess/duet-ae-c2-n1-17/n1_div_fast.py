@@ -1,5 +1,6 @@
 # AE-C2, fast sieve-mode version of n1_div_search.py: same necessary test G | N1 x y - K2 with the exact balance
 # window, but f is enumerated only in the classes mod 420 allowed by (A),(B) (n1_fixed_sieve.py), and the window
+# (v2: prints a PROGRESS line every 100 admissible e, so an interrupted shard can resume)
 # is located with float logs widened by 3 on each side, then checked exactly.  Usage: N1 EMIN EMAX
 import sys, math
 from math import gcd
@@ -16,6 +17,7 @@ tests = 0; hits = 0; e_done = 0
 for e in range(EMIN, EMAX + 1):
     if e % 2 or e % 3 == 2 or e < 4: continue
     e_done += 1
+    if e_done % 100 == 0: print('PROGRESS through e=%d admissible_e=%d tests=%d divisible_pairs=%d' % (e, e_done, tests, hits), flush=True)
     allowed = cls.get(e % 1260, set())
     if not allowed: continue
     lx = (e + 1) * l317

@@ -1,0 +1,10 @@
+PROGRESS through e=29142 admissible_e=100 tests=9164 divisible_pairs=0
+PROGRESS through e=29442 admissible_e=200 tests=18497 divisible_pairs=0
+PROGRESS through e=29742 admissible_e=300 tests=27941 divisible_pairs=0
+PROGRESS through e=30042 admissible_e=400 tests=37485 divisible_pairs=0
+PROGRESS through e=30342 admissible_e=500 tests=47105 divisible_pairs=0
+PROGRESS through e=30642 admissible_e=600 tests=56835 divisible_pairs=0
+PROGRESS through e=30942 admissible_e=700 tests=66672 divisible_pairs=0
+PROGRESS through e=31242 admissible_e=800 tests=76578 divisible_pairs=0
+PROGRESS through e=31542 admissible_e=900 tests=86587 divisible_pairs=0
+N1=17 e in [28845,31748] admissible_e=968 tests=93565 divisible_pairs=0

@@ -158,3 +158,10 @@
 - N₁ = 17 reduces exactly to 317^(e+1) + 631^(f+1) − 1 dividing 17·317^(e+1)·631^(f+1) − K₂. Congruences only pin f mod 420 by e, so they give no obstruction (a failed lemma, stated precisely).
 - Exact search: no solution for e ≤ 20000, so a solution with N₁ = 17 needs e ≥ 20002 and f ≥ 8933. Compatible integer controls show the residual equation is not vacuous. Folder: duet-ae-c2-n1-17/.
 - AE-C3 first lemma: the raw ratio's squareclass st must be a square mod every odd prime dividing N₁(4K₂ − N₁) to an odd power. For N₁ = 17 these primes are 223, 6011 and 13799. Folder: duet-ae-c3-ratio/. A search extending to e ≤ 34199 is running.
+
+## AE-C3 filed and AE-C4 started (2026-12-07T1036Z)
+- N₁ = 17 extended: no solution for e ≤ 34199 (620,885 tests in all), so a solution needs e ≥ 34200 and f ≥ 15274.
+- The gap ratio is not free: m_x(y−1) = 2612925·T·x + K₂ and m_y(x−1) = 2612925·T·y + K₂ fix it from (e, f, T). Integer solutions form one class N₁ ≡ N₀(e,f) mod 1365·G, so the escaping parameter is the pin index.
+- The cycle-1 squareclass lemma is implied by the norm identity alone (failed implication; 9 exact factored controls where it holds and σ(T) is wrong).
+- Uniform scan: no solution with e ≤ 3000 and N₁ ≤ 10¹² (921,100 height pairs). Folder: duet-ae-c3-ratio/.
+- AE-C4 started: an independent rebuild of Posca's nine-singleton lane reproduces the 223 units and unit (967,1087) exactly. The full replay is running. Folder: duet-ae-c4-nine-audit/.

@@ -45,6 +45,17 @@ G does not divide 17xy - K2. That is 212,692 tests and 0 divisible pairs.
 **Consequence: a solution of the branch with N1 = 17 (Delta = 136) needs e >= 20002 and f >= 8933.** For f, a
 solution with f <= 8932 has x <= 17y^2 + K2 and so e <= 20000, which is excluded.
 
+### 3a. Extension to e <= 34199 (cycle 10:10Z)
+
+The run started at 09:18Z was lost in a machine restart before it wrote output. It was restarted at 10:12Z with
+`n1_div_fast.py` v2, which is the same test and only adds a PROGRESS line every 100 admissible e. Shards
+`div17_20001_25198.out`, `div17_25199_28844.out`, `div17_28845_31748.out` and `div17_31749_34199.out` cover every
+admissible e with 20000 < e <= 34199 (4,733 admissible e). That is 408,193 tests and 0 divisible pairs.
+
+With section 3: 620,885 tests and 0 divisible pairs for 4 <= e <= 34199.
+**Consequence: a solution with N1 = 17 needs e >= 34200 and f >= 15274.** For f: at e = 34200 the least f with
+x <= 17y(y-1) + K2 - y + 1 is 15274, and the bound grows with e.
+
 ## 4. Compatible controls (`n1_control.py`)
 
 The residual system minus the prime-power condition is not vacuous. With c = 2729372615567 (the least c = 0 mod
@@ -56,5 +67,5 @@ c/2600351. With x = 317^5 or 317^7 fixed, no divisor of 17x(x-1) + K2 meets the 
 
 - Not achieved: an effective height bound for all e. Turning (R) into a bound would need a lower bound for
   |m_x * 631^(f+1) - 17 * 317^(2e+2)| with m_x free, or a p-adic estimate. I found neither.
-- The extension of section 3 to 20000 < e <= 34199 is RUNNING (4 workers, started 09:18Z).
+- Nothing is claimed for e >= 34200.
 - Nothing is claimed for other N1 values, beyond the residue computations of section 2.

@@ -1,0 +1,7 @@
+PROGRESS e=400 pairs=16798 nosol=0 hits=0
+PROGRESS e=600 pairs=37483 nosol=0 hits=0
+PROGRESS e=1000 pairs=102978 nosol=0 hits=0
+PROGRESS e=1200 pairs=148284 nosol=0 hits=0
+PROGRESS e=1600 pairs=262660 nosol=0 hits=0
+PROGRESS e=1800 pairs=332591 nosol=0 hits=0
+DONE e in [4,2040] B=1000000000000 pairs=426859 no_class=0 hits=0 min_N0_digits_at=(16, 4, 1) P/G values=[1365]
