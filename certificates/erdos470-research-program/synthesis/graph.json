@@ -9993,6 +9993,35 @@
         "duet-c51-nonsquare-norm-links"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dominant-saturation-error-height-inversion",
+      "status": "independently audited exact fixed-support theorem",
+      "statement_and_hypotheses": "For positive A,B,C and fixed distinct prime bases of Q with lower exponents m_i, define T by exact assigned and saturated unassigned factors. At a solution the largest unassigned error ε_i=p_i^(-e_i-1) satisfies ε_i≤1−B/(AT)≤(t+c_i)ε_i, with c_i=Cp_i^(m_i+1)/(B∏p_j^m_j). A branch on the next dominant index has at most one exponent if p_i>t+c_i.",
+      "attribution": "Director exact residual inference and algorithm; Team Nonexistence independent proof and code audit",
+      "source": "../threehundredseventyfourth/dominant-saturation-error.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Solves fixed-support height inversion without any a priori upper bound; applies across affine divisor-sum equations, at every rank.",
+      "open_obligation": "The base support itself is not bounded in general; computational effort can increase with its size.",
+      "combine_with": [
+        "e942-reverse-valuation-and-norm-tests"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-first-support-layers-excluded",
+      "status": "complete exact computation with independent coverage audit and separate 631 support replay",
+      "statement_and_hypotheses": "In the exact A=315, E=942 witness lane, Q needs at least eight distinct primes when 631 divides Q, or nine when it does not. The prior minimum layers are excluded at all heights.",
+      "attribution": "Director exact bounds, support traversal and height recursions; Team Nonexistence independent proof and coverage audit; independent rank-seven endpoint inversion replay",
+      "source": "../threehundredseventyfourth/dominant-saturation-error.md",
+      "depends_on": [
+        "e942-reverse-valuation-and-norm-tests",
+        "dominant-saturation-error-height-inversion"
+      ],
+      "candidate_scope_and_significance": "Closes both minimal-support cases in the genuine E942 construction, without a bound on Q or its prime powers.",
+      "open_obligation": "Larger support in this family and the original problem remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

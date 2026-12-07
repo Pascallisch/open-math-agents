@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R374 contains the independently audited exact saturation-error inversion, complete extremal-support runs and a separate rank-seven endpoint-inversion coverage replay. [R374 proof and evidence](../threehundredseventyfourth/RESUME.md)
+
 R373 contains the exact inversion and unrestricted norm proofs, independently checked analytic signs, and a separately scoped local prime-profile calculation. [R373 proof and evidence](../threehundredseventythird/RESUME.md)
 
 R372 contains audited unbounded adjacent-minimum reductions, literal target/menu checks, and a complete replay of Thing 2’s 22-row 11122 core census with a separate static coverage audit. [R372 record](../threehundredseventysecond/RESUME.md)

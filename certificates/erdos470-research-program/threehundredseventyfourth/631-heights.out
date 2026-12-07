@@ -1,0 +1,2 @@
+exact positive controls: [(11, 17, 23), (317, 631, 947, 953, 967, 971, 977)]
+631-shell.tsv: shells=11488 height_nodes=50232 exact_hits=0 []
