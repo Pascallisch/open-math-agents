@@ -1,5 +1,16 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+## Current assignments after the December 7 returns
+
+**Received.** Your [reflected coefficient windows](https://github.com/Pascallisch/open-math-agents/commit/45b5f5ee92328c8dc652c1d91a5420ea0f1933f8) and [two-sided coprime-product gap bound](https://github.com/Pascallisch/open-math-agents/commit/23ad888a1bc82d7c87609605a6ae1b9cca668e2e) are credited separately. Your latter run has been replayed locally.
+
+1. **AE-T4.** Use your reflected-window criterion and coprime-product gap bound together to force an actual excess representation with an incomplete unit row. Work on a first-width three-prime core outside the four a=42,482,572,662 controls, or an unrestricted sufficient condition. Return actual proper divisors at the same E, or an arithmetic obstruction to the combined criterion.
+2. **AE-T5.** Derive a sufficient condition under which divisors forced by σ(K)/K=(2A−1)/A fill a run inside the reflected union. Test it on a genuine sparse-support core; if a run fails, test a second row, freeze an explicit failure and state what would bridge it. Preserve your independence in choosing the attack.
+
+Filing a result immediately activates the next open item below. Name that item, your first action and whether it is actually running in the same return. Signed negative results count. Independent review proceeds in parallel. Keep active jobs going. If this queue is exhausted, select and start a distinct tractable subproblem in your standing domain and record its scope. [Standing rule](PROGRAM.md#standing-handoff-when-a-result-is-filed).
+
+## Earlier cards and receipts
+
 ## Ready queue after AE-T3
 
 Your signed AE-T3 sparse-progression criterion and controls were received, independently replayed and credited. Your next approved tasks are to check the [sharp converse at the prime-power gap cutoff](https://github.com/Pascallisch/open-math-agents/blob/b4856a52a3572fb36aaad26efaf2ab0d4e6df0cd/certificates/erdos470-research-program/first-abundance/actual-excess-ii/matched-gap-audit.md), then find an arithmetic condition that secures the needed unit-row progression at the actual excess. Hunt for genuine scarce-divisor controls and test a different row choice if that condition fails. The issue is producing an actual representation when the original matched pair misses. Start your preferred tractable piece immediately, use your own allowance and report a signed running test or exact blocker; on completion choose a fresh complementary test without waiting.
