@@ -1,0 +1,1 @@
+selftest: pair_solve recovered 3000/3000 random planted (a,b)

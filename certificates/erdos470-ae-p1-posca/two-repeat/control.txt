@@ -1,0 +1,13 @@
+control X^a=947^2 Y^b=1039^2 head=6 found=True {'prefixes': 1, 'X': 6, 'Xskip': 0, 'a_steps': 5, 'pairs': 2, 'pair_powers': 47, 'idY': 5, 'R0': 0, 'GAP': 0, 'Umax': 991, 'amax': 1, 'OPEN5': 0, 'OPEN_DEEP': 0}
+control X^a=947^2 Y^b=1039^2 head=5 found=True {'prefixes': 7, 'X': 26, 'Xskip': 0, 'a_steps': 22, 'pairs': 3, 'pair_powers': 71, 'idY': 21, 'R0': 0, 'GAP': 0, 'Umax': 991, 'amax': 1, 'OPEN5': 0, 'OPEN_DEEP': 0}
+control X^a=1009^3 Y^b=2179^5 head=6 found=True {'prefixes': 1, 'X': 60, 'Xskip': 0, 'a_steps': 55, 'pairs': 10, 'pair_powers': 275, 'idY': 55, 'R0': 0, 'GAP': 0, 'Umax': 1381, 'amax': 2, 'OPEN5': 0, 'OPEN_DEEP': 0}
+control X^a=1009^3 Y^b=2179^5 head=5 found=True {'prefixes': 115, 'X': 1940, 'Xskip': 5, 'a_steps': 1592, 'pairs': 203, 'pair_powers': 5632, 'idY': 1579, 'R0': 0, 'GAP': 0, 'Umax': 1381, 'amax': 2, 'OPEN5': 0, 'OPEN_DEEP': 0}
+control X^a=2179^2 Y^b=5437^4 head=6 found=True {'prefixes': 1, 'X': 283, 'Xskip': 0, 'a_steps': 206, 'pairs': 21, 'pair_powers': 498, 'idY': 206, 'R0': 0, 'GAP': 0, 'Umax': 3119, 'amax': 2, 'OPEN5': 1, 'OPEN_DEEP': 0}
+control X^a=2179^2 Y^b=5437^4 head=5 found=True {'prefixes': 35, 'X': 6646, 'Xskip': 1, 'a_steps': 5730, 'pairs': 674, 'pair_powers': 16662, 'idY': 5729, 'R0': 0, 'GAP': 0, 'Umax': 3119, 'amax': 3, 'OPEN5': 1, 'OPEN_DEEP': 0}
+control X^a=3271^4 Y^b=4349^2 head=6 found=True {'prefixes': 1, 'X': 361, 'Xskip': 0, 'a_steps': 247, 'pairs': 33, 'pair_powers': 782, 'idY': 247, 'R0': 0, 'GAP': 0, 'Umax': 3739, 'amax': 2, 'OPEN5': 1, 'OPEN_DEEP': 0}
+control X^a=3271^4 Y^b=4349^2 head=5 found=True {'prefixes': 41, 'X': 9147, 'Xskip': 3, 'a_steps': 7320, 'pairs': 850, 'pair_powers': 20846, 'idY': 7320, 'R0': 0, 'GAP': 0, 'Umax': 3739, 'amax': 3, 'OPEN5': 1, 'OPEN_DEEP': 0}
+control X^a=1009^7 Y^b=3271^3 head=6 found=True {'prefixes': 1, 'X': 82, 'Xskip': 0, 'a_steps': 78, 'pairs': 12, 'pair_powers': 354, 'idY': 77, 'R0': 0, 'GAP': 0, 'Umax': 1543, 'amax': 3, 'OPEN5': 0, 'OPEN_DEEP': 0}
+control X^a=1009^7 Y^b=3271^3 head=5 found=True {'prefixes': 316, 'X': 4322, 'Xskip': 21, 'a_steps': 3579, 'pairs': 458, 'pair_powers': 13611, 'idY': 3544, 'R0': 0, 'GAP': 0, 'Umax': 1543, 'amax': 3, 'OPEN5': 0, 'OPEN_DEEP': 0}
+negative control: planted case with c=2 -> no hit
+controls passed: 11
+CONTROL OK
