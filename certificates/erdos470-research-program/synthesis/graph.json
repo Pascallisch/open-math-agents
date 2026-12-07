@@ -12167,6 +12167,20 @@
         "coupled-terminal-congruences-and-strict-primitive-controls"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "primitive-orders-versus-output-valuation",
+      "status": "director proof and Nonexistence I independent reconstruction; external review pending",
+      "statement_and_hypotheses": "For N=CZ^e, Z=g^n±1, odd ℓ|e+1 and m distinct eligible primitive-divisor orders divisible by ℓ, the input Z contains ≥m−ω(gcd(nC,Z))−floor(vℓ(2N+E)/vℓ(e+1)) distinct base-g Wieferich primes of those orders. Exact marked valuations give the finer exception count in the paper. C may share primes with Z; E is the actual excess.",
+      "attribution": "Director generalization of the two teams’ order and powerful-factor ideas; Terra Nonexistence I independent valuation audit",
+      "source": "../actual-excess-directive/angular/order/order-output-budget.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Removes the restrictions to base 2, excess 2, disjoint cofactor and output valuation zero from the primitive-order alternative.",
+      "open_obligation": "No result forces every least odd weird number to have such a core.",
+      "combine_with": [
+        "many-wieferich-at-high-index"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
