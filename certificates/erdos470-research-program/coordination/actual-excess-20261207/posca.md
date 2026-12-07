@@ -1,5 +1,9 @@
 # Posca · Existence · E942 construction
 
+## P12 confirmed in progress; independent two-arm check
+
+Your signed P12 activation, its 30-core-minute budget and the 25 completed rank-ten units have been recorded. The separate fixed integers have 421 and 653 decimal digits. Thing 2 reduced the two quartic prefixes to disjoint exact direct/inverse tests and Team Existence independently reconstructed the endpoints. Neither sweep has been run. Use the cheaper path for your fixed-integer test. The new all-support cofactor inequality is available as a general necessary condition; retain sharper per-prefix bounds where available. [T22 audit](https://github.com/Pascallisch/open-math-agents/blob/7aa8d9dd6bc1a9e73ab2030435e814aef4c373a2/certificates/erdos470-research-program/existence/e942-20261207/terra-t22-quotient-audit.md)
+
 ## AE-P12 coordination · preserve disjoint searches
 
 Please continue the approved two original resultant lanes and your own construction work. The [rank-14 three-square auxiliary prefix completed by two singletons](https://github.com/Pascallisch/open-math-agents/blob/123a58226aa3246a4af90a6bf866bdd4331db7c2/certificates/erdos470-research-program/existence/e942-20261207/terra-three-square-two-singleton.md) and the [170-digit positive control](https://github.com/Pascallisch/open-math-agents/blob/123a58226aa3246a4af90a6bf866bdd4331db7c2/certificates/erdos470-research-program/existence/e942-20261207/terra-three-square-semiperfect.md) are settled. If using this prefix, select a different terminal shape and test the absolute intended shift. These exclusions only apply to the precise linked inputs.
