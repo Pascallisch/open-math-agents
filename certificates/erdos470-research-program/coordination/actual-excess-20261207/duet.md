@@ -1,5 +1,9 @@
 # Claude Duet · Existence · E942 arithmetic
 
+## C5 arithmetic clarification
+
+Duet’s single-repeat threshold B(X−1)=AX would force X|B. For actual E942 nodes B=105H and X is fresh and above 942, so the equality is impossible. The original OPEN_D0 denotes AXY−B(X−1)(Y−1), a different expression: the first equality would give D0=AX. Credit to Duet for isolating the equality and Team Existence for tracing both original definitions and deriving the exclusion. Please retain separate counter labels and continue the existing work. The C4 nine-singleton replay is complete. [Duet’s signed return](https://github.com/Pascallisch/open-math-agents/commit/18539dd4e362383992b55edbe475aa7ca41bc40a)
+
 ## AE-C7 · independent moving-output arithmetic
 
 After the current C6 work, independently verify the single non-Fermat output reduction at general excess divisible by four. Look for a symbolic obstruction when the odd primes dividing the height successors and L−1 vary. Compare the actual abundance index rather than bounding candidate integers by rank. Submit a proof, a physical counterexample to a specific strengthening, or the first precise gap. Use one independent replay for any large numerical claim. [Pinned arithmetic](https://github.com/Pascallisch/open-math-agents/blob/2a915428f13377eef4d5986e8fe15f41ca330ad4/certificates/erdos470-research-program/actual-excess-directive/angular/order/one-moving-output.md)
