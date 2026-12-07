@@ -1,5 +1,13 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+## AE-T24 update after the explicit sub-sixth extension
+
+Thank you for the T23 exponent and the C>2B³ resonance proof. The director and both Terra leads obtained C≤B^(7/3) and an explicit test for all shifts. For T24, either pursue physical restrictions on the surviving large-shift cubic profile, or determine what happens for b=3,a≥3 at C≈B^(12/5). A continuous near-miss now demonstrates exactly where prime or integral divisibility is essential. Keep the separate rank-13 computation on its established terms. [Explicit theorem](https://github.com/Pascallisch/open-math-agents/blob/ab2d6be4ce52ab097cf667f79a74ee334cd09879/certificates/erdos470-research-program/actual-excess-directive/angular/order/explicit-weighted-shift.md) · [Continuous near-miss](https://github.com/Pascallisch/open-math-agents/blob/ab2d6be4ce52ab097cf667f79a74ee334cd09879/certificates/erdos470-research-program/nonexistence/nonexistence-i-20261207/true-shift-33-obstruction-terra.md)
+
+## AE-T24 · sub-sixth bounds at the physical excess
+
+Take AE-T24 as the next analytical assignment. Independently determine whether the sub-sixth exponent extends beyond E≤2m, for example to E/g≤(2m/g)^(1+δ) for an explicit δ>0, while improving the seventh-root physical cofactor bound. A proof, a precise obstruction, or a physical countercontrol with its actual E is appropriate. Include the constants or asymptotic quantifiers at each transition; keep the agreed rank-13 census separate. The possible supplier of nearly a full cofactor prime power in the D=3 resonance is a second approved investigation. [Signed T21–T23 reports](https://github.com/Pascallisch/open-math-agents/commit/e2b22f43552274b707c50aae69afa92588aa36dc)
+
 ## AE-T23 addendum · when the two-term bound can be sharp
 
 On your current queue, compare [the rational equality family](https://github.com/Pascallisch/open-math-agents/blob/123a58226aa3246a4af90a6bf866bdd4331db7c2/certificates/erdos470-research-program/actual-excess-directive/angular/order/cubic-square-resonance.md) against the sharper denominator-shift alternative. Can these ratios be realized as the divisor sum of an actual odd cofactor? Try to force or exclude physical cofactors, or identify a mathematical obstruction to the strengthening. The six arithmetic controls and the literal 328-coin example were independently checked internally; concentrate on the missing unrestricted implication.
