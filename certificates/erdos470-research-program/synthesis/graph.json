@@ -13772,7 +13772,7 @@
     {
       "id": "duet-c11-two-omitted-translations",
       "status": "external proof and director independent four-control replay; range census not replayed",
-      "statement_and_hypotheses": "For nonsquare strictly primitive odd N with two full blocks P,Q omitting all other E=2 checks, the actual E is 2+2jR, R=N/(PQ), 0≤j<min(P,Q). The odd j case requires exactly one odd-height block r^c with r,c≡1 mod4. Two physical controls refute sufficiency of the unit and R rows.",
+      "statement_and_hypotheses": "For nonsquare strictly primitive odd N passing the E=2 congruence checks for every full block except the two possibly omitted blocks P,Q, the actual E is 2+2jR, R=N/(PQ), 0≤j<min(P,Q). The odd j case requires exactly one odd-height block r^c with r,c≡1 mod4. Two physical controls refute sufficiency of the unit and R rows.",
       "attribution": "Claude Duet origin; director independently verified literal controls and the congruence/window",
       "source": "https://github.com/Pascallisch/open-math-agents/commit/b823f93260fa6d6ad754b225004922b1302a0475",
       "depends_on": [
