@@ -13810,6 +13810,20 @@
       "open_obligation": "Large prime separation and actual E below 954 remain distinct obligations.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-h-wider-exterior-pair-all-heights",
+      "status": "director proof with independent structural audit and exact physical endpoint replay",
+      "statement_and_hypotheses": "Under the same fixed H, d in {6,18,30}, inherited center and deficient one-copy deletions, q+2(r−q)≤P−d−1907 suffices for semiperfection at actual E≥954 for all a,b≥1. Otherwise a weird N requires q/T<7/4,5/4,8/7 respectively, with T=2P/d.",
+      "attribution": "Director; Terra Nonexistence II checked the structure; director replayed both 22-coin endpoint sequences",
+      "source": "../actual-excess-directive/angular/order/gap-two-row-ordered-endpoints.md",
+      "depends_on": [
+        "fixed-h-two-close-exterior-primes-all-heights"
+      ],
+      "candidate_scope_and_significance": "Widens the permitted gap at fixed q by 1951/2 and confines the remaining first prime near the saturation threshold.",
+      "open_obligation": "Prove a stronger bridge for disparate exterior scales or use the narrow first-prime range with same-excess congruences.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
