@@ -1,0 +1,3 @@
+physical_t=359683477264373 Pocklington_factor=61438523 witness=2 t_mod105=38 t_mod11=9 t_mod13=2
+  output_m=129372203816991088483212347503 gcd_B_m=1 gcd_D_m=1 jacobi_D_m=-1 true_prefix_gcds=1,1 deficient=True
+planted_A=967 B=1385 t=5 r=11 s=17 exact_shift=157 jacobi=1

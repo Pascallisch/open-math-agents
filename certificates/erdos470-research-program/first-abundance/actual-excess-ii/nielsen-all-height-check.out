@@ -1,0 +1,6 @@
+p,a,M: 3 4 4225 sorted crossing blocks: [(5, 2, '-7/55'), (13, 2, '-5/117')]
+crossing R,tau, p^a, p sigmaR: 4225 9 81 17019
+p,a,M: 13 2 2025 sorted crossing blocks: [(3, 4, '-29/213'), (5, 2, '-7/55')]
+crossing R,tau, p^a, p sigmaR: 2025 15 169 48763
+heterogeneous-height reference-prefix and actual crossing controls pass
+p=3 sharp actual control N,M,a,tau,crossing numerator,denominator: 945 35 3 4 144 4

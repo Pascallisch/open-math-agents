@@ -12829,6 +12829,104 @@
       "open_obligation": "Test actual remaining cases and other gaps.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-coprime-spectrum-gap-105",
+      "status": "director qualitative proof with classical antecedents, and explicit bound by Terra I",
+      "statement_and_hypotheses": "For coprime-to-105 odd Q of rank at most k, the index distance from 105/104 is at least [104·2^(k+3)(k+1)]^(−4^k); squarefree rising-rank controls with large true shifts approach the target.",
+      "attribution": "Director and Terra Nonexistence I; Dickson, Pollack, Pomerance and prior project work",
+      "source": "../nonexistence/nonexistence-i-20261207/105-104-effective-gap-terra.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Effective for arbitrary heights and gaps at each chosen rank.",
+      "open_obligation": "Does not exclude the exact shift 157 at unbounded rank.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-singletons-free-gap-height",
+      "status": "director proof and Existence independent reconstruction",
+      "statement_and_hypotheses": "For Ht^a r s with the two fixed construction seeds and two arbitrary fresh singleton primes r<s, a≥2 is at most 12 on the trap and 26 on rank-14; a≡1,5 mod 6 is impossible. The negative signed remainder gives caps 5 and 12.",
+      "attribution": "Director, Terra Existence; complementary terminal factorization from Terra Nonexistence II",
+      "source": "../existence/e942-20261207/terra-arbitrary-gap-heights.md",
+      "depends_on": [
+        "gap6-all-exponent-cap"
+      ],
+      "candidate_scope_and_significance": "Removes the prime-gap restriction on two specific construction inputs via a separate argument.",
+      "open_obligation": "Decide surviving exponent and prime configurations.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "positive-L-factor-pair",
+      "status": "exact algebra with independent constructions",
+      "statement_and_hypotheses": "On the stated two-singleton construction at positive L, two integer remainders obey dh=CBr+157L with all the physical coprimality checks; one fixed prime pair admits no integer terminal at any height.",
+      "attribution": "Terra Nonexistence II; Terra Existence exact fixed-pair control",
+      "source": "../first-abundance/actual-excess-ii/positive-L-two-remainders.md",
+      "depends_on": [
+        "two-singletons-free-gap-height"
+      ],
+      "candidate_scope_and_significance": "Encodes the all-height terminal as a fixed-integer divisor test at a chosen pair.",
+      "open_obligation": "Test moving pairs without assuming divisibility or primality.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "primitive-height-first-crossing",
+      "status": "director and both proof leads independently reconstructed",
+      "statement_and_hypotheses": "Distinguished odd prime p^a in strictly primitive abundant N=p^a M satisfies p^a<(2k p)^τ(M)/(2k), k=ω(M)≥1. For p≥4k(k+1), a+1≤τ(M).",
+      "attribution": "Director and Terra Nonexistence I and II",
+      "source": "../actual-excess-directive/angular/order/primitive-height-divisor-count.md",
+      "depends_on": [
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Depends on complementary divisor count, with no restriction on E or heights.",
+      "open_obligation": "Use convex comparison for the rank-uniform strengthening.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "mixed-convex-crossing",
+      "status": "director proof, independently reconstructed by both Terra proof leads; external referee pending",
+      "statement_and_hypotheses": "At the first crossing β/α by arbitrary integer prime-power-style factors S_b(r)/r^b ordered by actual log-slope, α∏S_b(r)<(α+1)^∏(b+1). Allows different exponents and repeated integer bases.",
+      "attribution": "Director; Nielsen/Cook antecedent for unit factors identified by Terra Nonexistence I; independent reconstructions by both proof leads",
+      "source": "../actual-excess-directive/angular/order/convex-prime-block-crossing.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Convex tangents and prefix summation extend the integral product comparison to arbitrary degrees.",
+      "open_obligation": "Independent referee and priority checks; look for strengthened constants at the exceptional threshold.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "all-rank-balanced-exponent",
+      "status": "director and both Terra proof leads independently checked; external review pending",
+      "statement_and_hypotheses": "For every odd strictly primitive abundant N=p^a M with D=τ(M), a+1≤D for p≥5. For p=3, 2·3^a<4^D. No excess, rank, base-size or cofactor-height restriction.",
+      "attribution": "Director, Terra Nonexistence I and II; extra factor 2 at three from Terra II",
+      "source": "../actual-excess-directive/angular/order/convex-prime-block-crossing.md",
+      "depends_on": [
+        "primitive",
+        "mixed-convex-crossing"
+      ],
+      "candidate_scope_and_significance": "Only 3 can contribute more divisor choices than its entire complement in a least odd weird number.",
+      "open_obligation": "Determine whether a≥D can occur at three; balanced and squarefree inputs remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dominant-three-unitary-crossing",
+      "status": "director consequence of the checked crossing theorem",
+      "statement_and_hypotheses": "If a≥τ(M) at N=3^a M, any J|M with 3σ(J)>4J satisfies 4^τ(J)>2·3^τ(M). Every complete deletion, and every one-step deletion at height at most 3, makes the index smaller than 4/3. Moreover 3^τ(M) divides σ(M)+2E.",
+      "attribution": "Director using Terra II’s denominator parity refinement",
+      "source": "../actual-excess-directive/angular/order/convex-prime-block-crossing.md",
+      "depends_on": [
+        "all-rank-balanced-exponent",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Reduces the only outstanding dominant block to a simultaneous 4/3 crossing and actual-excess power divisibility.",
+      "open_obligation": "Prove incompatibility or supply a genuine strictly primitive control with a≥τ(M).",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

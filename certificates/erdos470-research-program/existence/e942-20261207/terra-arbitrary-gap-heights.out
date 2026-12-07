@@ -1,0 +1,8 @@
+trap y=345874484812139 R=4198426323395916923607387600054 R_Lnegative=2099213161697958461803693800026 a_Lnegative<=5 a_Lpositive<=12
+  mod3_possible_heights_cap 5 [2, 3, 4]
+  mod3_possible_heights_cap 12 [2, 3, 4, 6, 8, 9, 10, 12]
+rank14 y=359683477262843 R=321882673747560580737016179804 R_Lnegative=160941336873780290368508089901 a_Lnegative<=12 a_Lpositive<=26
+  mod3_possible_heights_cap 12 [2, 3, 4, 6, 8, 9, 10, 12]
+  mod3_possible_heights_cap 26 [2, 3, 4, 6, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 22, 24, 26]
+planted t=5 r=11 s=17 a=2 A=967 B=1385 C=11604 L=2920 sign=positive
+planted t=3 r=7 s=31 a=2 A=1429 B=2435 C=11432 L=-206 sign=negative
