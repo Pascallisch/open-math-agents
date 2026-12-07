@@ -13909,6 +13909,21 @@
       "open_obligation": "Resolve remaining b≥2 heights and small E.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-h-d18-square-singleton-closed",
+      "status": "Terra Nonexistence I proof independently checked by director",
+      "statement_and_hypotheses": "For fixed H dividing P with inherited center, deficiency 18, N=Pq²r with both marked one-copy deletions deficient and actual E≥954 is semiperfect at all prime separations.",
+      "attribution": "Terra Nonexistence I; director checked rows, corrected a size comparison and ran exact finite control",
+      "source": "../nonexistence/nonexistence-i-20261207/square-singleton-d18-wide-row-terra.md",
+      "depends_on": [
+        "fixed-h-d18-two-singletons-closed",
+        "fixed-h-d30-square-singleton-closed"
+      ],
+      "candidate_scope_and_significance": "Eliminates the d=18 (2,1) cell using the complementary center to bridge the 951q² digit.",
+      "open_obligation": "Extend to other heights and address E<954.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
