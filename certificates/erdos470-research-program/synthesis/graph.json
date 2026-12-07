@@ -9593,6 +9593,36 @@
         "two-escaped-prime-normalized-deficiency-at-most-three"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "nested-residue-lattice-bridge",
+      "status": "independently audited structural theorem and strict primitive abundant controls",
+      "statement_and_hypotheses": "For odd deficient A with complete proper h-lattice, an inner proper j-strip for j|h propagates in units j through every height of a fresh p under the R360 width, whole-coin and sharp margin tests with j|c. Reflection repairs the outer h-lattice. At h=3j, normalized d=2 or 3, s≥4 and g≤floor((s−d+1)/2), any abundant two-escaped-prime extension is semiperfect at every height.",
+      "attribution": "Director nested repair, index-three corollary and two independent exact controls; First Abundance proof audit",
+      "source": "../threehundredsixtieth/nested-lattice-bridge.md",
+      "depends_on": [
+        "expanding-ordinary-fringe-gap-free-lattice-bridge"
+      ],
+      "candidate_scope_and_significance": "Removes the ordinary center as a premise, including strict examples with no ordinary center and with a genuine hole in the finer divisor lattice.",
+      "open_obligation": "Forcing even the finer strip at arbitrary cores and bridging more than two escaped blocks remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "mixed-terminal-affine-remainder-coupled",
+      "status": "attributable result independently audited, reproduced exact controls and verified two-height extension",
+      "statement_and_hypotheses": "In the rank-13 deficiency-six normalization t u^b v^c−s σ(u^b)σ(v^c)=1 with t odd composite, s even, let D=t−s, F_u=σ(u^(b−1)), η_u=Du−t, A=η_uF_u+D. Then (tsF_v−η_u)/A and its symmetric counterpart are even integers ≥2. A singleton v yields 2A≤t(s+1)−Du and A|t[t(s+1)]^b+D^b. The larger base always has η>0.",
+      "attribution": "Thing 2 body-attested efa3ccbc singleton affine proof and 1200 controls; director replay, two-repeat extension, sign split and 2500 alternate exact controls; Team Nonexistence analytic audit",
+      "source": "../threehundredsixtieth/coupled-affine.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Gives necessary affine and fixed-divisor screens for fresh repeated profiles without treating a bound as an exclusion.",
+      "open_obligation": "Full mixed/repeated traversal or stronger height-independent elimination remains unproved.",
+      "combine_with": [
+        "mixed-terminal-singleton-square-conic",
+        "five-singleton-rank13-1365-core-case-closed",
+        "signed-positive-quotient-repeated-blocks"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

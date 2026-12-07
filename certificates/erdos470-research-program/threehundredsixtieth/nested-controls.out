@@ -1,0 +1,7 @@
+ordinary midpoint absent: 643 644 normalized 17 28 11 6 g,W,C 1 31 1
+height 0 proper total 1287 inner fringe 39 both strip and lattice verified
+height 1 proper total 27729 inner fringe 780 both strip and lattice verified
+primitive abundant N 188955 excess 15210 certificate [9, 13, 17, 19, 39, 51, 117, 153, 221, 247, 323, 663, 741, 12597]
+height 2 proper total 530127 inner fringe 14859 both strip and lattice verified
+partial inner lattice, A,h,j,p,g: 7155 135 5 47 25 missing inner term: 120
+primitive abundant N 3699135 excess 66690 certificate [1, 5, 9, 15, 27, 45, 47, 53, 135, 141, 159, 235, 265, 423, 477, 705, 795, 1269, 1431, 2115, 2491, 6345, 7155, 7473, 12455, 22419]

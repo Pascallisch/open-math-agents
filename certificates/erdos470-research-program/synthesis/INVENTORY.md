@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R360 independently verifies nested-lattice strip propagation, its index-three two-escape corollary and two strict controls outside the old certificate. Thing 2's exact mixed-terminal affine remainder, original control replay and the independent two-repeat extension are recorded separately. [R360 source review](../threehundredsixtieth/RESUME.md)
+
 R359 verifies Thing 2's last two exact split traversals, omitted factor certificates, independent full product partitions and Team Existence's exact prime windows. It also independently reviews the expanding-fringe lemma, sharper margin and the finite repair controls. [R359 artifacts](../threehundredfiftyninth/RESUME.md)
 
 R358 independently audits the off-lattice repair by a single top-row divisor and replays two exact oversized-prime controls, including a strict primitive abundant example. [R358 artifacts](../threehundredfiftyeighth/RESUME.md)

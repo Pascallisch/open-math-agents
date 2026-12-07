@@ -1,0 +1,6 @@
+('signs', True, True) 2458
+both repeated 2011
+one singleton 458
+both singleton 31
+('signs', False, True) 24
+('signs', True, False) 18
