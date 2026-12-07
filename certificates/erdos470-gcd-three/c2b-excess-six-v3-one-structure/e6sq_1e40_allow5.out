@@ -1,0 +1,1 @@
+square branch, v3(N) in [1], E=6, N <= 10000000000000000000000000000000000000000, table 1000000, allow5=True, rule=True: {'nodes': 43373, 'gcd_cut': 2010, 'excess_cut': 15749, 'index_cut': 6111, 'rule_cut': 201675, 'term_power': 326, 'uncovered': 0}, solutions 0

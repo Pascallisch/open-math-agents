@@ -1,0 +1,26 @@
+square branch, v3(N) in [1], E=20454, N <= 120000000000, table 10000, allow5=True, rule=False: {'nodes': 54, 'gcd_cut': 1, 'excess_cut': 19, 'index_cut': 6, 'rule_cut': 0, 'term_power': 14, 'uncovered': 0}, solutions 1
+1944075 {3: 1, 5: 2, 7: 2, 23: 2}
+square branch, v3(N) in [1], E=39558, N <= 120000000000, table 10000, allow5=True, rule=False: {'nodes': 57, 'gcd_cut': 2, 'excess_cut': 21, 'index_cut': 6, 'rule_cut': 0, 'term_power': 20, 'uncovered': 0}, solutions 1
+1326675 {3: 1, 5: 2, 7: 2, 19: 2}
+square branch, v3(N) in [1], E=45726, N <= 120000000000, table 10000, allow5=True, rule=False: {'nodes': 54, 'gcd_cut': 2, 'excess_cut': 19, 'index_cut': 6, 'rule_cut': 0, 'term_power': 23, 'uncovered': 0}, solutions 1
+1062075 {3: 1, 5: 2, 7: 2, 17: 2}
+square branch, v3(N) in [1], E=50694, N <= 120000000000, table 10000, allow5=True, rule=False: {'nodes': 54, 'gcd_cut': 1, 'excess_cut': 19, 'index_cut': 6, 'rule_cut': 0, 'term_power': 26, 'uncovered': 0}, solutions 1
+444675 {3: 1, 5: 2, 7: 2, 11: 2}
+square branch, v3(N) in [1], E=51294, N <= 120000000000, table 10000, allow5=True, rule=False: {'nodes': 54, 'gcd_cut': 2, 'excess_cut': 19, 'index_cut': 6, 'rule_cut': 0, 'term_power': 39, 'uncovered': 0}, solutions 1
+621075 {3: 1, 5: 2, 7: 2, 13: 2}
+square branch, v3(N) in [2], E=921, N <= 360000000000, table 10000, allow5=True, rule=False: {'nodes': 61, 'gcd_cut': 6, 'excess_cut': 22, 'index_cut': 3, 'rule_cut': 0, 'term_power': 6, 'uncovered': 0}, solutions 1
+11025 {3: 2, 5: 2, 7: 2}
+square branch, v3(N) in [2], E=27471, N <= 360000000000, table 10000, allow5=True, rule=False: {'nodes': 77, 'gcd_cut': 6, 'excess_cut': 37, 'index_cut': 3, 'rule_cut': 0, 'term_power': 17, 'uncovered': 0}, solutions 1
+275625 {3: 2, 5: 4, 7: 2}
+square branch, v3(N) in [2], E=48353, N <= 360000000000, table 10000, allow5=True, rule=False: {'nodes': 56, 'gcd_cut': 9, 'excess_cut': 21, 'index_cut': 3, 'rule_cut': 0, 'term_power': 18, 'uncovered': 0}, solutions 1
+540225 {3: 2, 5: 2, 7: 4}
+square branch, v3(N) in [3], E=1570, N <= 1080000000000, table 10000, allow5=True, rule=False: {'nodes': 64, 'gcd_cut': 10, 'excess_cut': 27, 'index_cut': 4, 'rule_cut': 0, 'term_power': 3, 'uncovered': 0}, solutions 1
+81675 {3: 3, 5: 2, 11: 2}
+square branch, v3(N) in [3], E=4530, N <= 1080000000000, table 10000, allow5=True, rule=False: {'nodes': 86, 'gcd_cut': 7, 'excess_cut': 39, 'index_cut': 6, 'rule_cut': 0, 'term_power': 12, 'uncovered': 0}, solutions 1
+33075 {3: 3, 5: 2, 7: 2}
+square branch, v3(N) in [3], E=13170, N <= 1080000000000, table 10000, allow5=True, rule=False: {'nodes': 86, 'gcd_cut': 7, 'excess_cut': 39, 'index_cut': 6, 'rule_cut': 0, 'term_power': 19, 'uncovered': 0}, solutions 1
+2851875 {3: 3, 5: 4, 13: 2}
+square branch, v3(N) in [3], E=69490, N <= 1080000000000, table 10000, allow5=True, rule=False: {'nodes': 64, 'gcd_cut': 10, 'excess_cut': 27, 'index_cut': 4, 'rule_cut': 0, 'term_power': 16, 'uncovered': 0}, solutions 1
+327921075 {3: 3, 5: 2, 17: 2, 41: 2}
+square branch, v3(N) in [3], E=71170, N <= 1080000000000, table 10000, allow5=True, rule=False: {'nodes': 66, 'gcd_cut': 10, 'excess_cut': 29, 'index_cut': 4, 'rule_cut': 0, 'term_power': 17, 'uncovered': 0}, solutions 1
+2041875 {3: 3, 5: 4, 11: 2}

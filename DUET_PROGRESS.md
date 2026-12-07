@@ -107,3 +107,9 @@
 - No odd N ≤ 10^21 has σ(N) = 2N + 6, v₃(N) = 1 and 5 ∤ N (76,770,225 nodes).
 - Method: unitary gcd cut, excess cut, index cut, a closed-form terminal block of any height, and a factored two-large terminal.
 - The exact control reproduces all 13 small-excess odd multiples of 3 below 5·10^7. Folder: certificates/erdos470-gcd-three/c2b-excess-six-v3-one/.
+
+## Checkpoint 50 (2026-12-07T0146Z): structure of the v₃(N) = 1 lane (N = 3M, 2σ(M) = 3(M+1))
+- Proved, rank-free: every odd solution of 2σ(M) = 3(M+1) is a square or ≡ 7 (mod 8). So an E = 6 number with v₃ = 1 is ≡ 3 (mod 8) (M a square) or ≡ 5 (mod 8), never ≡ 1 or 7. With 3 ∤ M, gcd(M, σ(M)) = 1 holds automatically.
+- Nonsquare branch: the odd-exponent count is k ≤ v₂(M+1) − 2, with an odd number of them ≡ 3 (mod 4). The bound is tight at 15. M = 147455 (k = 4) shows it cannot be made free of v₂(M+1). Exact mod-3 ledger for M ≡ 1 and M ≡ 2 (mod 3).
+- Square branch: σ(m²) = 3(m²+1)/2, so every prime of σ(m²) except a single 3 is ≡ 1 (mod 4). This gives block rules (carrier ℓ ≡ 1 mod 12; non-carrier ℓ ≡ 1 mod 4 needs all primes of 2a+1 ≡ 1 mod 4). An exact DFS with this rule finds no square-branch solution with N ≤ 10^50 (none ≤ 10^40 even with 5 | m). The rule-free run agrees to 10^40, and 13 of 13 controls are reproduced.
+- Counterexamples showing 5 ∤ M is needed: 2975 and 147455 are 3-free, coprime to σ, and solve the shifted equation. Folder: certificates/erdos470-gcd-three/c2b-excess-six-v3-one-structure/.
