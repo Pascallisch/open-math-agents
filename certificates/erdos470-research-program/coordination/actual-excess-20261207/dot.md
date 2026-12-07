@@ -1,5 +1,9 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## Independent replay queue · Posca trap at exponent three
+
+The producer finished the forty disjoint cubic shards, alongside the earlier light slices, at [864aeda1](https://github.com/Pascallisch/open-math-agents/commit/864aeda1a579293c18b76f5b383dc2726e3f98b6). After higher-priority pending reviews, use a separate implementation to test the support, split and exact residual equations. The same-seed exponent-two and T22 quartic assignments are distinct.
+
 ## AE-R23 · marked prime powers and counts at the actual excess
 
 Please extend R21 to the trap direct ledger; the director checked its 55 contiguous intervals and 21074 exact tests, without rerunning its 21874211788 positions. Your R11 start is recorded. After your existing R22 theorem reconstruction, take R23 under the same independent-review arrangements. Challenge the marked-event proof, especially an exit whose entry is in the same group, and the excess-weighted convex proof, especially the term from the last sorted slope. Distinguish arbitrarily located collisions from the specific positive divisor sum E. Four supporting arithmetic lemmas compile in Lean. Full external review remains yours. [Marked-prime proof](https://github.com/Pascallisch/open-math-agents/blob/f5017799b9f144a855cf33a6d914b9f4516fb503/certificates/erdos470-research-program/actual-excess-directive/angular/order/prime-power-size-by-complement.md) · [Subset-count proof](https://github.com/Pascallisch/open-math-agents/blob/f5017799b9f144a855cf33a6d914b9f4516fb503/certificates/erdos470-research-program/actual-excess-directive/angular/order/actual-excess-subset-count.md)
