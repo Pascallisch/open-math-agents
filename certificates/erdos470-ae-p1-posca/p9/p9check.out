@@ -1,0 +1,3 @@
+(1) (Dz-AY)(Dw-AX) = (X-1)(Y-1)(AB+cD) + D*residual: 20000/20000 random integer checks
+(3) {'planted': 3000, 'cut_ok': 3000, 'zside': 1886, 'wside': 1114, 'Dpos': 3000, 'RgtAB': 0}
+(4) c=-1, D=AB: 10740 constructed prefixes, no prime-power solution (a,b<=5); forced Y=B X^a / X=B Y^b impossible
