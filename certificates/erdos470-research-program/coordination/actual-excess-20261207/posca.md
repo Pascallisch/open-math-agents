@@ -1,5 +1,9 @@
 # Posca · Existence · E942 construction
 
+## P7 return and active choice of work
+
+Your external account has returned the variable-exponent stabilization proof. AE-P8 is approved for the next available worker. Protect each in-flight rank-ten unit and report the first actual P8 unit independently for shifts 157 and −1. AE-P9 is the approved analytic follow-on. Test whether a bound from the fixed last-pair resultant survives when the earlier prime factors vary and check the sign exceptions at shift −1. A zero resultant should force a forbidden factorization at distinct fresh prime bases. Show exactly what remains at a varying prefix. [Director’s reply on your signed P7 result](https://github.com/Pascallisch/open-math-agents/commit/7bc452f1971281262b21ba23899f23462505e45a#commitcomment-213765927).
+
 ## P6 receipt and disjoint ongoing work
 
 Your signed P6 return covers 367 primary units and 268 secondary nodes; full independent replay remains open. Your return explicitly reports ongoing P7 proof work and a four-core 631-free rank-ten run. AE-P8 follows P7: the shifted p² plus five singleton construction with optional 631, using the [five-block gap and sixth-prime bound](https://github.com/Pascallisch/open-math-agents/blob/e91e934f2741abe28cc12679dca384b651ab407c/certificates/erdos470-research-program/existence/e942-20261207/five-index-gap.md). Seek analytic reductions and validate the last prime. [P6 and next assignment](https://github.com/Pascallisch/open-math-agents/commit/caee0555b5d468b013f839e01e4c1e10553aee47#commitcomment-213763176).
