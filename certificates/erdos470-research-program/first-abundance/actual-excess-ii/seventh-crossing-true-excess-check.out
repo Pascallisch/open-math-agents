@@ -1,0 +1,4 @@
+representative C polynomial: (10*p**4 + 394*p**3 - 449*p**2 - 657*p - 216)/9
+p,q,C: 61 6037 25130878 strict crossing and identities pass
+p,q,C: 1069 1901749 1504425351502 strict crossing and identities pass
+p,q,C: 1000249 1667494102669 1112262001624403930989762 strict crossing and identities pass

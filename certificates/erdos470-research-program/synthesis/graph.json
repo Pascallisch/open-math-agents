@@ -12365,6 +12365,60 @@
       "open_obligation": "Removing dependence on the residual H or closing the fourth-power construction remains open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "all-block-physical-crossing-multiplier-correction",
+      "status": "corrected by author; director derived identities; Lean-checked algebra",
+      "statement_and_hypotheses": "For N=Hq^a with q prime, q∤H and actual E=σ(N)−2N, the multiplier T=2H−q(2H−σ(H)) satisfies Tq^a=σ(H)+(q−1)E and Tσ(q^a)=2H+qE. At E=2 all per-block T=2,3,5 deductions in the corrected source retain their displayed identities.",
+      "attribution": "Pomerance prime deletion and earlier project work; Terra Nonexistence I found the erroneous expression; director audit and Lean check",
+      "source": "../actual-excess-directive/angular/order/crossing-multiplier-correction.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Restores the exact multiplier at the shared excess and links every exponent to a measurable valuation.",
+      "open_obligation": "Use the restrictions on all primes simultaneously at the same excess.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "strict-rational-two-component-denominator-bound",
+      "status": "prior project theorem with rational control families; exact-shift now refined",
+      "statement_and_hypotheses": "Under the hypotheses in the linked proof, two prime-power components of a strict crossing of rational level 2X/A have product below 4096X^8 and, outside the ordered (4,2) case, below (8X)^7.",
+      "attribution": "Original director and literature team accounts and verification in the source",
+      "source": "../literature/two-block-denominator-eighth.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Tracks denominator-only strict crossings for arbitrarily many primes inside the cofactor.",
+      "open_obligation": "Impose the actual excess on rational extremal configurations.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "true-shift-two-block-sixth-power",
+      "status": "director proof and specialist mathematical reconstructions; the algebraic kernels compiled in Lean; Dot independent review outstanding",
+      "statement_and_hypotheses": "For 0<A<B, gcd(B,pq)=1 and odd primes p<q, P=p^a,R=q^b, if Aσ(PR)=BPR+C with C>0 and both immediate exponent deletions have ratio strictly below B/A, then PR<(16 max(B,C))^6. Also PR<max((8B)^7,9C^2); the ordered (4,2) case obeys PR<max(96B^6,9C^2).",
+      "attribution": "Director (4,2), uniform (3,2) assembly and all-height case proof; Terra II exact (3,2) integer obstruction and high-q-exponent divisibility; Terra I and Existence independent reviews. Posca previously used fixed-base divisibility and bilinear factorization.",
+      "source": "../actual-excess-directive/angular/order/two-block-true-shift-powers.md",
+      "depends_on": [
+        "strict-rational-two-component-denominator-bound"
+      ],
+      "candidate_scope_and_significance": "Uniform two-component product estimate at fixed true shift, with no input-height or remaining-rank bound.",
+      "open_obligation": "Bound the true shift or residual cofactor using same-E additive constraints.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-two-block-seventh-root-core",
+      "status": "director physical transfer, independently checked prerequisite under active external review",
+      "statement_and_hypotheses": "In a least odd weird N with N=MPR for two full prime powers and E≤2M, g=gcd(σ(M),2M), the remaining factor obeys M>(g^6 N/32^6)^(1/7). For every exact 104σ(Q)=105Q+157, take Q=MPR and g=gcd(104σ(M),105M); PR<[16 max(105M,157)/g]^6.",
+      "attribution": "Director, three current Terra leads, Thing 2 repeated-block and previous strict-crossing work; exact roles in manuscripts",
+      "source": "../actual-excess-directive/angular/order/two-block-true-shift-powers.md",
+      "depends_on": [
+        "true-shift-two-block-sixth-power",
+        "shifted-index-strict-proper-crossing",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Gives a rank-free minimum size on the rest of a candidate at controlled actual excess, for every pair of full components.",
+      "open_obligation": "The other prime factors and the large-excess alternative remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

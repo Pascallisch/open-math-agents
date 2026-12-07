@@ -4,7 +4,9 @@
 
 Let N be odd with actual excess 2. Every proper divisor is deficient, so for *any* order of complete prime-power blocks, the first abundant prefix is N itself. For a selected q^a||N write H=N/q^a, F=σ(q^a), D=2H−σ(H)>0 and
 
-    T=2H−(q−1)D.
+    T=qσ(H)−2(q−1)H=2H−qD.
+
+Correction: the original draft wrote 2H−(q−1)D; the identities below and their subsequent uses require the corrected expression above.
 
 Then the same-E equation gives the exact positive integer multiplier
 
