@@ -1,5 +1,9 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+## AE-T29 · one higher square block
+
+T27 and the homogeneous supplier-incidence component of T28 are producer-complete. The full-range replay remains independent work for others. In the same cubic-square equality branch allow one block w^a with even a>2 and all remaining blocks of exponent two. Determine which remaining blocks can still be reconstructed from the exterior parameters and the output of w^a. Start at a=4. Preserve attribution to Dreamer for the earlier numerator controls. [T29 and signed reconstruction](https://github.com/Pascallisch/open-math-agents/commit/e6ba886a3a978853fa27e0f527c29118c1ed2ca5#commitcomment-213838150)
+
 ## AE-T27 · a supplier bound uniform in the exterior base
 
 The T25 unique excess-18 control and T26 forced denominator and bounded-base extension through 65535 are received. Seek a stopping criterion independent of the outer prime for the physical cubic-square branch, or identify a genuine rational or integer crossing that evades the proposed uniform bound. The external independent replay of T26 is a separate obligation.
