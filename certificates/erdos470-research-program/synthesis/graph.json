@@ -12688,6 +12688,34 @@
       "open_obligation": "Possibly shorten the two integer searches using structure.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "explicit-weighted-shift-filter",
+      "status": "director explicit proof; both Nonexistence leads independently checked the stated profile estimates; Lean verifies two-square algebra; external referee pending",
+      "statement_and_hypotheses": "Let X=max(2^360,B,C^(3/7)) at a strict crossing as in the preceding result. Then T<4096X^(17/3). For every pair of full blocks in the E942 construction Q=MPR, either PR<2^2052 or 2^36·105^17·M^20>g^17·Q³ with g=gcd(104σ(M),105M). At arbitrary physical excess E³g⁴≤(2m)⁷ the respective alternative is PR<2^2052 or 2^53 m^20>g^17 N³.",
+      "attribution": "Director explicit constants; Thing 2 sub-sixth result, Terra I two-square audit, and Terra II exceptional-exponent audit",
+      "source": "../actual-excess-directive/angular/order/explicit-weighted-shift.md",
+      "depends_on": [
+        "weighted-sub-sixth-crossing"
+      ],
+      "candidate_scope_and_significance": "A usable exact integer filter for a construction or a least odd candidate with no limit on unmarked prime support.",
+      "open_obligation": "How large can the exponent be improved for all shifts, and which surviving numbers have a divisor representation?",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-t21-sparse-reserve-controls",
+      "status": "Thing 2 signed counterexamples and exact independent director reconstruction",
+      "statement_and_hypotheses": "At N=3465 with actual E=558 and N=8085 with actual E=246, the specified reserve 55 fails for every allowed positive choice of the three row digits even though some fibers have positive disjoint projections whose sizes sum to every available slot. Replacing the reserve yields explicit semiperfection certificates.",
+      "attribution": "Thing 2 and supporting research; director independently enumerated the physical subsets and the repairs",
+      "source": "../actual-excess-directive/angular/order/check-t21-actual-reserves.py",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Demonstrates why strict overlap or a justified change of reserve is needed in this subset-sum test.",
+      "open_obligation": "Can two independently chosen reserves be synchronized in general?",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
