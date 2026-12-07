@@ -9488,6 +9488,34 @@
         "recovered-rank-free-last-prime"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "normalized-lattice-terminal-certificate",
+      "status": "independently audited structural theorem and exact controls",
+      "statement_and_hypotheses": "For h dividing A and σ(A), odd deficient A with complete proper h-lattice gives semiperfection of every abundant fresh prime-power Aq^b. A centered partial lattice gives the same at a strict terminal crossing if A/h≥20gΔ, normalized d≥2 and E≥hg. The lattice may persist through any number of fitted blocks.",
+      "attribution": "Director normalization, reflection extension and exact controls; First Abundance independent audit, earlier common-divisor gap and terminal-window antecedents",
+      "source": "../threehundredfiftyfifth/normalized-terminal-lattice.md",
+      "depends_on": [
+        "one-terminal-reflection-large-centered-core"
+      ],
+      "candidate_scope_and_significance": "Lifts the ordinary seed from integers to an inherited lattice and removes the entire remaining height range at a complete lattice.",
+      "open_obligation": "Forcing the lattice or enough of the low residue class in arbitrary hypothetical candidates is open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-escaped-prime-normalized-deficiency-at-most-three",
+      "status": "independently audited rank-free saturated inequality",
+      "statement_and_hypotheses": "Let odd deficient A have h|gcd(A,σ(A)), normalized s≥4, d>0. If odd fresh p<q are both greater than s+1 and Ap^e q^f is abundant, then d≤3. At d=4 the only relaxed saturated pair would include q=A/h, which divides A.",
+      "attribution": "Director normalized saturated inequality and exact freshness exclusion; First Abundance independent audit",
+      "source": "../threehundredfiftyfifth/normalized-terminal-lattice.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "When combined with a folded complete lattice, removes an escaped pair at every normalized deficiency d≥4, with no rank or height bound.",
+      "open_obligation": "Two escaped blocks at d≤3 and at least three escaped blocks are open.",
+      "combine_with": [
+        "normalized-lattice-terminal-certificate"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R355 covers complete and partial normalized lattice transfer, arbitrary intervening fitted blocks and the escaped-pair deficiency bound, with independent proof review. [R355 artifacts](../threehundredfiftyfifth/RESUME.md)
+
 R354 independently checks the terminal reflection, core-size synthesis and exact controls. R352 adds exact general terminal-wheel phase counts. [R354 artifacts](../threehundredfiftyfourth/RESUME.md)
 
 R353 independently audits the native completion, verifies the exact shell and combines the four excess-six cases. [R353 evidence](../threehundredfiftythird/RESUME.md)
