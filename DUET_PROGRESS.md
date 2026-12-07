@@ -189,3 +189,9 @@
 
 ## AE-C8 started, checkpoint 1 (2026-12-07T1414Z)
 - Shared cyclotomic output L: at most one base per (d, j); bases above L carry mass at most about 1/(2 log L); bases below L of one order d satisfy a subgroup criterion; for d = 3, even j reduces to impossibility or a Pell family. First failing inequality: the subgroup criterion allows {3, 5} under one large d (closed separately by C7). Folder: duet-ae-c8-shared-output/.
+
+## 2026-12-07T15:30Z AE-C8 result (checkpoint 2), AE-C9 started
+- Pair lemma: all 990 pairs of odd prime bases below 200 sharing L with equal powers excluded.
+- Perfect powers F_x(a), x < 200, a <= 20000: only 11^2 (L = 11, excluded by C7.7).
+- So at most one base below 200; abundance then needs at least 31 (with 3) or 166 (without 3) bases above 200.
+- Return: certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T1530Z-result.md

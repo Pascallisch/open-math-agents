@@ -1,4 +1,4 @@
-# AE-C8 (Claude Duet): reciprocal mass of bases sharing one cyclotomic output prime. Checkpoint 1
+# AE-C8 (Claude Duet): reciprocal mass of bases sharing one cyclotomic output prime. Checkpoint 2
 
 Setting (from AE-C7): N odd, abundant, 4 | sigma(N) - 2N, a single non-Fermat repeated output prime L. Every repeated
 base x is an odd prime with d = ord_L(x) an odd prime dividing L - 1 and Phi_d(x) = d^eps L^j, j >= 1, eps in {0, 1}
@@ -75,8 +75,50 @@ sets: B_d = {3, 5} (mass 0.693 + 0.223 > 0.511) is allowed by C8.3 as soon as d 
   any deterministic test, the larger ones are not individually proved.
 - C7.7's certified L = 11, 13, 1093 and 797161 are small proved primes.
 
+## Checkpoint 2: the pair lemma, and at most one small base
+
+**C8.5 (pair lemma, equal powers).** For odd primes x != y let F_x(a) = Phi_a(x)/a^eps (eps = 1 iff a | x - 1). Two
+bases of the same configuration whose outputs carry the same power of L give F_x(a) = F_y(b) for odd primes a, b
+(their orders). `c8_pairs2.py` proves F_x(a) != F_y(b) for every pair:
+- **Direct part:** every odd prime a <= 200 on either side is compared exactly (the other exponent is fixed by size).
+- **Sieve part (a, b > 200, so eps = 0):** mod x^K, F_x(a) = -1/(x-1), so y^b is fixed mod x^K, and likewise x^a mod
+  y^K (K = 2, then 3). That gives one class (a mod A, b mod B). Primes p whose orders of x and y are 200-smooth then
+  lift and filter the classes, keeping a, b prime to the moduli (valid because a, b > 200 and the moduli are
+  200-smooth). An empty set excludes the pair; "dlog" or "unit" means the first congruence already has no solution.
+- **Coverage:** all 276 pairs of odd primes below 100 (`c8_pairs_100.out`) and all 714 pairs with the larger prime in
+  [101, 199] (`c8_pairs_100_200.out`) are excluded. None is open.
+
+**C8.6 (unequal powers).** If the powers differ, one of F_x(a), F_y(b) is a perfect power. `c8_powers.py`: for every
+odd prime x < 200 and odd prime a <= 20,000 the only perfect power is F_3(5) = 121 = 11^2. That forces L = 11, which
+C7.7 excludes (U(11) = 1.793).
+
+**Theorem C8.7 (at most one base below 200).** In an odd abundant N with 4 | sigma(N) - 2N and a single non-Fermat
+repeated output L, at most one repeated base lies below 200, unless some base x < 200 has a perfect-power value
+F_x(a) with a > 20,000.
+
+**How it enters the index.** The one small base contributes at most log(3/2), or log(5/4) if it is not 3. The rest must
+come from bases above 200 (`c8_mass_count.py`):
+- with 3 a base: mass >= log(10/9) = 0.1054 from primes >= 211, so **at least 31 further bases**;
+- without 3: mass >= log(5/3) - log(5/4) = 0.2877, so **at least 166 further bases**.
+
+All of them share L and each occupies its own pair (d, j) (C8.1).
+
+**First failing inequality now.** The pair lemma is checked pair by pair; the theorem needs it for all pairs. The
+next obstruction to a uniform statement is the sieve itself: it is a finite computation for each (x, y), with no
+uniform covering. Extending C8.7 to a bound P costs about P^2/(2 log^2 P) pairs.
+
+**Failed approach (kept as `c8_pairs_v1_failed.py`).** A first version kept a single residue class per pair and
+tested it only with primes p where gcd tests applied, for K = 2..4. For most pairs it found no usable test prime and
+excluded nothing. Lifting through primes with 200-smooth orders (`c8_pairs2.py`) is what made the sieve close.
+
+**Reproduce.** `python3 c8_pairs2.py 0 100 > c8_pairs_100.out` and `python3 c8_pairs2.py 100 200 > c8_pairs_100_200.out`
+(about 11 minutes); `python3 c8_powers.py 100 20000 > c8_powers.out`; `python3 c8_powers.py 200 20000 100 >
+c8_powers_100_200.out`; `python3 c8_mass_count.py`. Of the 990 pair lines, 948 close at a lifting prime ("p<=")
+and 42 at the first congruence ("dlog"). The power census uses exact integer roots, so no primality is involved;
+the pair sieve is exact modular arithmetic.
+
 ## Next
 
-The sets {3, 7} and {3, 11, 13} with one shared large d: combine C8.3 with the exact equation (x has order d and
-Phi_d(x) is exactly d^eps L^j, so log Phi_d(x) = (d-1) log x + log(x/(x-1)) + O(x^(-d))), which ties
-j log L - eps log d to (d-1) log x for every base of the same d.
+C8 is reported as a result at checkpoint 2; the card's next item is AE-C9. Open for later C8 work: use the forced count
+(at least 31 or 166 bases above 200 sharing L, one per (d, j)) against the subgroup criterion C8.3 and the exact
+relation log Phi_d(x) = (d-1) log x + log(x/(x-1)) + log(1 - x^(-d)) for bases of one order d.
