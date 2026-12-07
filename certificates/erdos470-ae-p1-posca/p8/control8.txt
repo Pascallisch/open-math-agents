@@ -1,0 +1,27 @@
+control pattern=111112 c=+1 planted [967, 991, 997, 1033]+(3181^1,6389^2) head=4 found=True {'prefixes': 1, 'u': 263, 'idhits': 1, 'GAP': 0, 'Umax': 4253, 'vmax': mpz(6389)}
+control pattern=111112 c=+1 planted [967, 991, 997, 1033]+(3181^1,6389^2) head=2 found=True {'prefixes': 549, 'u': 45556, 'idhits': 1, 'GAP': 0, 'Umax': 4253, 'vmax': mpz(6389)}
+control pattern=111112 c=-1 planted [967, 991, 997, 1033]+(3181^1,6389^2) head=4 found=True {'prefixes': 1, 'u': 263, 'idhits': 1, 'GAP': 0, 'Umax': 4253, 'vmax': mpz(6389)}
+control pattern=111112 c=-1 planted [967, 991, 997, 1033]+(3181^1,6389^2) head=2 found=True {'prefixes': 549, 'u': 45556, 'idhits': 1, 'GAP': 0, 'Umax': 4253, 'vmax': mpz(6389)}
+control pattern=111121 c=+1 planted [967, 991, 997, 1033]+(3137^2,6277^1) head=4 found=True {'prefixes': 1, 'u': 258, 'idhits': 1, 'GAP': 0, 'Umax': 4201, 'vmax': mpz(6277)}
+control pattern=111121 c=+1 planted [967, 991, 997, 1033]+(3137^2,6277^1) head=2 found=True {'prefixes': 542, 'u': 44519, 'idhits': 1, 'GAP': 0, 'Umax': 4201, 'vmax': mpz(6277)}
+control pattern=111121 c=-1 planted [967, 991, 997, 1033]+(3137^2,6277^1) head=4 found=True {'prefixes': 1, 'u': 258, 'idhits': 1, 'GAP': 0, 'Umax': 4201, 'vmax': mpz(6277)}
+control pattern=111121 c=-1 planted [967, 991, 997, 1033]+(3137^2,6277^1) head=2 found=True {'prefixes': 542, 'u': 44519, 'idhits': 1, 'GAP': 0, 'Umax': 4201, 'vmax': mpz(6277)}
+control pattern=111211 c=+1 planted [967, 991, 997, 1013]+(3061^1,6133^1) head=4 found=True {'prefixes': 1, 'u': 253, 'idhits': 1, 'GAP': 0, 'Umax': 4091, 'vmax': mpz(6133)}
+control pattern=111211 c=+1 planted [967, 991, 997, 1013]+(3061^1,6133^1) head=2 found=True {'prefixes': 590, 'u': 47656, 'idhits': 1, 'GAP': 0, 'Umax': 4091, 'vmax': mpz(6133)}
+control pattern=111211 c=-1 planted [967, 991, 997, 1013]+(3061^1,6133^1) head=4 found=True {'prefixes': 1, 'u': 253, 'idhits': 1, 'GAP': 0, 'Umax': 4091, 'vmax': mpz(6133)}
+control pattern=111211 c=-1 planted [967, 991, 997, 1013]+(3061^1,6133^1) head=2 found=True {'prefixes': 590, 'u': 47656, 'idhits': 1, 'GAP': 0, 'Umax': 4091, 'vmax': mpz(6133)}
+control pattern=112111 c=+1 planted [967, 991, 1013, 1033]+(3181^1,6367^1) head=4 found=True {'prefixes': 1, 'u': 262, 'idhits': 1, 'GAP': 0, 'Umax': 4243, 'vmax': mpz(6367)}
+control pattern=112111 c=+1 planted [967, 991, 1013, 1033]+(3181^1,6367^1) head=2 found=True {'prefixes': 593, 'u': 46408, 'idhits': 1, 'GAP': 0, 'Umax': 4243, 'vmax': mpz(6367)}
+control pattern=112111 c=-1 planted [967, 991, 1013, 1033]+(3181^1,6367^1) head=4 found=True {'prefixes': 1, 'u': 262, 'idhits': 1, 'GAP': 0, 'Umax': 4243, 'vmax': mpz(6367)}
+control pattern=112111 c=-1 planted [967, 991, 1013, 1033]+(3181^1,6367^1) head=2 found=True {'prefixes': 593, 'u': 46408, 'idhits': 1, 'GAP': 0, 'Umax': 4243, 'vmax': mpz(6367)}
+control pattern=121111 c=+1 planted [967, 971, 991, 997]+(3001^1,6007^1) head=4 found=True {'prefixes': 1, 'u': 248, 'idhits': 1, 'GAP': 0, 'Umax': 4003, 'vmax': mpz(6007)}
+control pattern=121111 c=+1 planted [967, 971, 991, 997]+(3001^1,6007^1) head=2 found=True {'prefixes': 511, 'u': 41161, 'idhits': 1, 'GAP': 0, 'Umax': 4003, 'vmax': mpz(6007)}
+control pattern=121111 c=-1 planted [967, 971, 991, 997]+(3001^1,6007^1) head=4 found=True {'prefixes': 1, 'u': 248, 'idhits': 1, 'GAP': 0, 'Umax': 4003, 'vmax': mpz(6007)}
+control pattern=121111 c=-1 planted [967, 971, 991, 997]+(3001^1,6007^1) head=2 found=True {'prefixes': 511, 'u': 41161, 'idhits': 1, 'GAP': 0, 'Umax': 4003, 'vmax': mpz(6007)}
+control pattern=211111 c=+1 planted [953, 967, 991, 997]+(3001^1,6007^1) head=4 found=True {'prefixes': 1, 'u': 248, 'idhits': 1, 'GAP': 0, 'Umax': 4003, 'vmax': mpz(6007)}
+control pattern=211111 c=+1 planted [953, 967, 991, 997]+(3001^1,6007^1) head=2 found=True {'prefixes': 511, 'u': 41161, 'idhits': 1, 'GAP': 0, 'Umax': 4003, 'vmax': mpz(6007)}
+control pattern=211111 c=-1 planted [953, 967, 991, 997]+(3001^1,6007^1) head=4 found=True {'prefixes': 1, 'u': 248, 'idhits': 1, 'GAP': 0, 'Umax': 4003, 'vmax': mpz(6007)}
+control pattern=211111 c=-1 planted [953, 967, 991, 997]+(3001^1,6007^1) head=2 found=True {'prefixes': 511, 'u': 41161, 'idhits': 1, 'GAP': 0, 'Umax': 4003, 'vmax': mpz(6007)}
+negative control: inadmissible first prime for 111112 -> 0 prefixes
+controls passed: 25
+CONTROL OK
