@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R347 combines First Abundance’s original separated-row and infinite-family result with the director’s two whole-core coin strengthening, independent review and two replayed exact controls. [R347 artifacts](../threehundredfortyseventh/RESUME.md)
+
 R346 verifies dominant-block shift and cyclotomic constraints, fixed-field averaging, and a direct upper-sieve proof. Duet C49 and a first-abundance separated-row construction await complementary audits. [R346 artifacts](../threehundredfortysixth/RESUME.md)
 
 R345 adds the odd prime excess reduction, two full exact and independently implemented replays, and a size-free dominant block congruence. [R345 artifacts](../threehundredfortyfifth/RESUME.md)

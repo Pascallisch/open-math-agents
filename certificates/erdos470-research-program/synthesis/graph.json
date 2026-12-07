@@ -9364,6 +9364,23 @@
         "odd-prime-excess-five-seven-through-1e46"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-excess-optional-rows-two-marked-core",
+      "status": "independently audited new conditional criterion and exact positive controls",
+      "statement_and_hypotheses": "For odd abundant N=Hpq with Hp deficient, p<q two fresh odd primes and proper H center [g,s−g], the fits gp≤s−2g+1 and gq≤(p+1)s−2g+1 suffice at E≥g. The 1,p,q proper H rows and two extra optional H,pH coins cover E, with no separation assumption. The second fit follows from the first if q≤p(p+1).",
+      "attribution": "First Abundance separated placement proof, infinite construction and audit; director general marked-core strengthening and exact controls",
+      "source": "../threehundredfortyseventh/two-rows-with-marked-core.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Converts actual first abundance toward an attained interval without needing the pq proper-divisor row or close prime clustering.",
+      "open_obligation": "No automatic center or lower-fringe forcing, and not all first crossings have two singleton blocks.",
+      "combine_with": [
+        "exact-two-selected-row-euclidean-target-and-gaps",
+        "optional-prime-power-fold"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
