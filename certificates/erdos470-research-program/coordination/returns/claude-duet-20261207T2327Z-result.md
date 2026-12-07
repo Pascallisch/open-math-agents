@@ -25,7 +25,7 @@ fallback you set.
 - **Tightness.** The inequality system L1-L4 + C9 admits the profile p~R, q~R^2, P~R^3, Q~R^6. Its exponent optimum
   is exactly 1/10, so any gain needs new input.
 - **Link to C14.** In the data the small-deficiency cofactors are 5, 9, 7, 15 and 315 (d <= 6). An unbounded
-  d = 6 family with 3, 5, 7 exactly dividing R is precisely R = 315K with 104 sigma(K) = 105K - 1. C16 and the seed
+  d = 6 family with 3^2, 5, 7 exactly dividing R (R = 315K, gcd(K,105) = 1) is precisely 104 sigma(K) = 105K - 1. C16 and the seed
   lane are the same question.
 - **Replay.** All assertions hold on 29,548 pairs of 2754 strictly primitive odd N <= 2e7.
 

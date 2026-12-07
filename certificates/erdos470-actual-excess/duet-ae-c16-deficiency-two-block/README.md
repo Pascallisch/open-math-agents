@@ -43,7 +43,7 @@ input outside this system or a lower bound on the deficiency of the relevant cof
 strictly primitive abundant N <= 2*10^7), the small deficiencies are d = 4 (R = 5), d = 5 (R = 9), and d = 6 (R = 7,
 15 and 315).
 - R = 315 alone gives 635 pairs, the family N = 315 p^a q^b.
-- An unbounded family with d = 6 and 3, 5, 7 all dividing R exactly once would be R = 315K with
+- An unbounded family with d = 6 and 3^2, 5, 7 exactly dividing R (so R = 315K, gcd(K, 105) = 1) would have
   sigma(315K) = 2*315K - 6, that is, the C14 seed equation 104 sigma(K) = 105K - 1.
 - C18/C19 exclude it whenever omega(K) <= 3, and whenever omega(K) = 4 with every prime > 200.
 
