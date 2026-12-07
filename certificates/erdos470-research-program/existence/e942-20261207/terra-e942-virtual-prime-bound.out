@@ -1,0 +1,5 @@
+h2 p_min=317 z= 241 lower_Z_cross_margin= 1002577230046408
+h3 p= 11017 z= 50 lower_Z_cross_margin= -3747352457643775160
+h3 p= 11018 z= 50 lower_Z_cross_margin= 7333623238906683152
+p317 improved L=631 h=3 z= 42 cross_margin= 113954247104326252045976
+h4 L317 asymptotic_tail_already_fails=True

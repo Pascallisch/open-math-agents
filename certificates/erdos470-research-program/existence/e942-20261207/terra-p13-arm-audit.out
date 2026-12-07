@@ -1,0 +1,10 @@
+negative derivative at y, r= 691748969624274
+negative derivative at y, r= 743630142346097
+new_cut= 743630142346097 correct_u= 4957534282307065 division_candidate= 4957534282307065
+r_max= 4198426323395916923607387599435 endpoint_signs=verified
+old_cut= 864686212030345 old_floor= 1729372424060672 old_t_upper= 346343068070999 recut_gap= 1383029355989673
+physical_root_at_old_t_upper_between= 511291122643746906 and 511291122643746907
+toy a,t,r,A,B,n,remainder= 2 5 11 967 1385 4 8380 checks=True
+toy a,t,r,A,B,n,remainder= 3 5 11 342 493 4 596 checks=True
+toy a,t,r,A,B,n,remainder= 4 11 17 1118745 1359653 10 33010 checks=True
+toy zero remainder rejects=True

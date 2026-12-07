@@ -12971,6 +12971,91 @@
       "open_obligation": "Find an exact integral prime terminal or a uniform obstruction.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank-free-marked-event-size",
+      "status": "director proof and two independent internal proof reviews; external referee pending",
+      "statement_and_hypotheses": "If N is strictly primitive above κ=B/A and gcd(N,B)=1, each full block p^a satisfies p^a<[2(B+1)]^(2τ(N/p^a)). For a smallest odd weird number the base is 36 to the complementary divisor count. For the exact 105/104 construction it is 44944.",
+      "attribution": "Director; independent proof reviews by Terra Nonexistence I and II; classical saturation and the prior event method are antecedents",
+      "source": "../actual-excess-directive/angular/order/prime-power-size-by-complement.md",
+      "depends_on": [
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Rank-free upper bound on the full prime power at any actual excess, uniform over all other prime values and heights.",
+      "open_obligation": "External proof review and implications for actual-excess representation.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "overshoot-weighted-convex-crossing",
+      "status": "director proof with two independent internal reconstructions; external referee pending",
+      "statement_and_hypotheses": "At first crossing, α∏S·(I/(β/α))^(−1/s_last)<(α+1)^D, where s_last is the final actual slope in increasing-slope order. For odd strictly primitive abundant N, number of unordered pairs of equal proper-divisor subset sums is at least (P−1)E/2, P the largest prime, E the actual excess.",
+      "attribution": "Director; Terra Nonexistence I obtained the explicit pair count; both Nonexistence leads audited the argument; connection to Pascal’s first-abundance proposal",
+      "source": "../actual-excess-directive/angular/order/actual-excess-subset-count.md",
+      "depends_on": [
+        "mixed-convex-crossing",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Shows a same-integer subset count exceeding the entire possible sum range by an actual-excess-dependent margin.",
+      "open_obligation": "Force distinct values in the required rows at the particular excess; global multiplicity alone does not do this.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-unrestricted-height-transfer",
+      "status": "director and both Terra I and Existence checked",
+      "statement_and_hypotheses": "At 104σ(Q)=105Q+157 with every prime at least 317, all marked blocks p^a obey p^a<ceil((104p·318²)^(1/4))^τ(Q/p^a). On the actual support with at most the two exceptional bases 317 and 631, the six-block version has exponent 1/64 for p≥10000 as detailed.",
+      "attribution": "Director, Terra Nonexistence I and Terra Existence",
+      "source": "../actual-excess-directive/angular/order/e942-exponent-transfer.md",
+      "depends_on": [
+        "mixed-convex-crossing"
+      ],
+      "candidate_scope_and_significance": "Acts directly on the construction without the extra twelve divisor choices of 315.",
+      "open_obligation": "Apply to surviving mixed constructions; exact equality remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-pure-blocks-insufficient-countercontrol",
+      "status": "Terra II proof, director checked finite strictly primitive input",
+      "statement_and_hypotheses": "There is a strictly primitive odd control with true E=944348085822146 greater than σ(A)+σ(B) for a full coprime split with τ(A)=32, τ(B)=80. At least four mixed divisors are required, and a single mixed row suffices. A signed dense-shell construction gives an unbounded pure-block count obstruction in its stated scope.",
+      "attribution": "Terra Nonexistence II; director finite reconstruction",
+      "source": "../first-abundance/actual-excess-ii/mixed-row-coin-certificate.md",
+      "depends_on": [
+        "all-prime-balanced-exponent"
+      ],
+      "candidate_scope_and_significance": "Separates the number of mixed coins from the number of occupied rows.",
+      "open_obligation": "Obtain uniform positive mixed-row coverage at the specific true E.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "t22-trap-t24-conditional",
+      "status": "original signed returns; director verified receipt tiling, counts, candidate supremum value and derived ceilings; independent full runs pending",
+      "statement_and_hypotheses": "Two specific T22 quartic packets reported closed. In the separate T24 cubic-square equality branch no physical cofactor at rank≤4 is reported, and the rank≤5 prime-h subcase is reported closed. The complete independent replays are outstanding.",
+      "attribution": "Thing 2 and supporting research; director receipt and endpoint checks",
+      "source": "../actual-excess-directive/angular/order/collaborator-review-1450.md",
+      "depends_on": [
+        "thing2-quartic-quotient-split"
+      ],
+      "candidate_scope_and_significance": "Retires producer-complete windows and records remaining referee obligations.",
+      "open_obligation": "Independent referee replays; physical composite reduced denominators.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "p13-quotient-all-heights",
+      "status": "Terra Existence found false monotonicity and repaired cubic case; director generalized to every height; independent controls",
+      "statement_and_hypotheses": "On the positive-deficiency arm Tt^a−P(1+…+t^(a−1))+157=0, a≥2, P>157, dividing P=Tn+u forces 0<u<T, t=n+1 and u·t^a=P+157n, equivalently before primality tests. P13’s endpoint and recut survive; the original cubic need not increase everywhere.",
+      "attribution": "Posca original computation, Terra Existence scope correction, director all-height inversion",
+      "source": "../existence/e942-20261207/terra-p13-arm-audit.md",
+      "depends_on": [
+        "positive-L-factor-pair"
+      ],
+      "candidate_scope_and_significance": "Exact constant-number-of-divisions candidate filter for each row of the ongoing external search.",
+      "open_obligation": "Full P14 traversal or exact candidate.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

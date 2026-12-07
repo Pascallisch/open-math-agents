@@ -1,0 +1,7 @@
+J= 160874991688526987/159438124735908480 target_minus_J= 1250495207947969/2072695621566810240
+K= 75488946289787437056 p0= 10000 z0= 3 tail_margin= 893199511850377086843111663286266942353/1778018277858346881484604962659202084056000
+control_p= 359683477262617 z= 4 certified_bound_applies_only_to_exact_solution=True
+control_p= 1000000000000000079 z= 4 certified_bound_applies_only_to_exact_solution=True
+control_p= 2571094601391230315899098709 z= 6 certified_bound_applies_only_to_exact_solution=True
+control_p= 2571094601391230315899096481 z= 6 certified_bound_applies_only_to_exact_solution=True
+seven_same_saturation_bound_exceeds_target= True
