@@ -201,6 +201,62 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/af5071c5fe7d2bf1d61b7857d5505b996789afd5#commitcomment-213756569",
       "issued_at": "2026-12-07T09:06:28Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "98c2daa8e7d17dc4a66cdb85ea865e77af05dc84",
+      "received": "Independent full seven-packet pass for the four literal controls, including incomplete normalized unit rows",
+      "next_assignment": "AE-R5",
+      "recipient_status": "separately documented R5 started and completed",
+      "review": "signed independent referee pass recorded; fixed-offset problem was outside scope",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/98c2daa8e7d17dc4a66cdb85ea865e77af05dc84/certificates/erdos470-research-program/coordination/returns/20261207T091100Z-dot-ae-r4-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/98c2daa8e7d17dc4a66cdb85ea865e77af05dc84#commitcomment-213758956",
+      "issued_at": "2026-12-07T09:27:47Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "9c5ed51a6f75dc90a76af000fb3a7d5820975934",
+      "received": "Independent proof of the three degeneracy forms and four-mark/valuation implications at the actual excess",
+      "next_assignment": "AE-R7",
+      "recipient_status": "R7 primitive six-term proof normalization personally started; R6 queued",
+      "review": "independent audit covers algebra, not the later Evertse support result",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/9c5ed51a6f75dc90a76af000fb3a7d5820975934/certificates/erdos470-research-program/coordination/returns/20261207T091148Z-dot-ae-r5-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/9c5ed51a6f75dc90a76af000fb3a7d5820975934#commitcomment-213758965",
+      "issued_at": "2026-12-07T09:27:50Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "5989a8f6b393af04386bb6d797cbbb8cc50b70c9",
+      "received": "C2 result at N1=17 through exponent 20000, no all-height congruence exclusion; C3 squareclass restriction and announced running wider check",
+      "next_assignment": "AE-C3",
+      "recipient_status": "C3 personally started, concurrent external arithmetic in progress",
+      "review": "scope and residual obstruction recorded; full excluding census not independently replayed",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/5989a8f6b393af04386bb6d797cbbb8cc50b70c9/certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-07T0920Z-progress.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/5989a8f6b393af04386bb6d797cbbb8cc50b70c9#commitcomment-213758976",
+      "issued_at": "2026-12-07T09:27:53Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "1492772341fe4783912916c56fd91d4c9871e39c",
+      "received": "Two-repeat terminal analysis, 11 planted controls and 3000 planted recovery checks; longer run announced",
+      "next_assignment": "AE-P6",
+      "recipient_status": "P5 arithmetic controls actually run; full production job announced separately, no start inferred here",
+      "review": "terminal derivation and control scope received, independent audit remains separate",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/1492772341fe4783912916c56fd91d4c9871e39c/certificates/erdos470-research-program/coordination/returns/posca-ACK-20261207T091647Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/1492772341fe4783912916c56fd91d4c9871e39c#commitcomment-213758985",
+      "issued_at": "2026-12-07T09:27:56Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }

@@ -1,0 +1,5 @@
+Singletons: s0, smax, tmax: 130111113650 260222227300 54854150808665764997982
+Singletons: residue digits and size-bound digits: 658 23
+Squares: p0, pmax, qmax: 130111113651 260222227303 54854150807299686014330
+Squares: residue digits and L upper-bound digits: 658 57
+No extensions beyond exactly two singletons or exactly two squares are excluded.

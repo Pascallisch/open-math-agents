@@ -11205,6 +11205,83 @@
       "open_obligation": "Other prefixes and multiple additional square blocks remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-two-terminal-all-heights",
+      "status": "director proof with independently reconstructed Team Existence constants and arithmetic; external review open",
+      "statement_and_hypotheses": "For the explicit G=V(tW)² in the Terra handoff, there are no odd primes p<q coprime to G and positive i,j such that Q=Gp^i q^j solves 104σ(Q)=105Q+157. The one-base case at all heights also fails.",
+      "attribution": "Team Existence Max factored prefix, Terra exact parametrization and one-base proof, director modular and rational separation, Terra independent reconstruction.",
+      "source": "../existence/e942-20261207/two-terminal-heights.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Excludes all single and double fresh prime-power completions of a locally soluble prefix, irrespective of exponent or size.",
+      "open_obligation": "Other prefixes and more fresh bases.",
+      "combine_with": [
+        "existence-fixed-670-prefix-no-one-square"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-complement-size-unrestricted",
+      "status": "director proof with independent construction-lead reconstruction of the fixed-prefix application; external review open",
+      "statement_and_hypotheses": "For the same G, any exact Q=GM with gcd(G,M)=1 and every p^a exactly dividing M satisfy M/p^a>10^133 without any bound on rank or exponents. A two-separator condition transfers with explicit constants to the actual E of a least odd weird N.",
+      "attribution": "Director method and actual-excess extension; Terra Existence independent fixed-prefix replay.",
+      "source": "../existence/e942-20261207/complement-size.md",
+      "depends_on": [
+        "e942-two-terminal-all-heights"
+      ],
+      "candidate_scope_and_significance": "Obstructs concentration of any exact continuation in a dominant prime power with small complement.",
+      "open_obligation": "Dispersed continuations, a moving prefix, or small least residue.",
+      "combine_with": [
+        "primitive",
+        "deletion"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "first-width-3-adic-mandatory-suppliers",
+      "status": "Nonexistence I proof submission; Nonexistence II independently reconstructed orientation polynomials and checked the two cases of divisibility; full external review open",
+      "statement_and_hypotheses": "In the first-width, small-skew, complete-core mixed three-singleton branch, supplier primes q dividing σ(3^(2h)) force a square residue when q|S or an orientation polynomial zero when q|D and the physical lift fits. At fixed 3-adic depth, CRT and the stated 3-adic nonsquare hypothesis conditionally eliminate endpoint progressions for sufficiently large smooth head.",
+      "attribution": "Terra Nonexistence I supplier-height argument; director and Nonexistence II prior physical orientation; Nonexistence II partial cross-check.",
+      "source": "../nonexistence/nonexistence-i-20261207/supplier-synchronization-terra.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Eliminates parameter classes at the same actual excess without bounding core rank.",
+      "open_obligation": "Saturated 3-adic cancellation, small smooth head, larger skew, incomplete core.",
+      "combine_with": [
+        "physical-safe-supplier-prime-handoff"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-157-composite-donor",
+      "status": "Nonexistence II proof and own direct reconstruction; independent full review open",
+      "statement_and_hypotheses": "In the 157 branch with the full specified actual-core and slot hypotheses, any unitary R of A₀ meeting the two explicit interval inequalities supplies all needed bank values and retains the q layer. A miss requires a first prime beyond the moving threshold for every ordering. The existence of an arbitrary donor prime alone is insufficient.",
+      "attribution": "Terra Nonexistence II donor theorem and countercontrols, earlier physical-core work and Thing 2 matched rows.",
+      "source": "../first-abundance/actual-excess-ii/third-row-density-criterion.md",
+      "depends_on": [
+        "physical-safe-supplier-prime-handoff"
+      ],
+      "candidate_scope_and_significance": "Handles composite donors and records the precise remaining forcing problem.",
+      "open_obligation": "A qualifying independent donor is not yet forced, nor must the unabsorbed prime have the hypothesized supplier.",
+      "combine_with": [
+        "first-width-3-adic-mandatory-suppliers"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "primitive-saturated-deletion-height",
+      "status": "Nonexistence I submission; director algebra and reciprocal-sum check; independent external review open",
+      "statement_and_hypotheses": "For strictly primitive odd abundant N=K∏p_i^a_i with deficient unitary K, put C=σ(K)∏p_i, J=C−2K∏(p_i−1). The actual excess gives min_i p_i^a_i<2.31 C/J in any nonempty exterior support, as proved with a sharper K,q-dependent factor.",
+      "attribution": "Nonexistence I combines primitive deletion and rational saturation, with classical determinant antecedents.",
+      "source": "../nonexistence/nonexistence-i-20261207/rank-adaptive-deletion-terra.md",
+      "depends_on": [
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Gives a computable obstruction at unrestricted rank and heights.",
+      "open_obligation": "On the surviving three-singleton first-width branch the ratio C/J remains too large; compare actual rows or congruences.",
+      "combine_with": [
+        "e942-complement-size-unrestricted"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
