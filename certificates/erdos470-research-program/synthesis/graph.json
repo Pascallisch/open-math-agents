@@ -9855,9 +9855,7 @@
       "statement_and_hypotheses": "For odd coprime extensions of a large deficient G core A with core total M, a weird excess E≤M occurs iff T<E<A and every outside prime exceeds E. This central gap is arithmetically impossible when D|2A.",
       "attribution": "Director and Team Nonexistence earlier central-gap and first-excess classification; Duet deficient step retained",
       "source": "../nonexistence/deficient-six-kernels.md",
-      "depends_on": [
-        "large-two-hole-G-sharp-three-lattice-cap"
-      ],
+      "depends_on": [],
       "candidate_scope_and_significance": "Completely settles the low central case for cores with D|2A, without a rank limit.",
       "open_obligation": "No automatic exclusion when D does not divide 2A.",
       "combine_with": [],
@@ -9889,6 +9887,33 @@
       ],
       "candidate_scope_and_significance": "Gives the precise hole distribution at all heights, not just the three-lattice.",
       "open_obligation": "No general theorem that an arbitrary abundance crossing has adequate ordinary interval width.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "deficient-105-no-deficiency-twelve",
+      "status": "independently audited analytic restriction",
+      "statement_and_hypotheses": "An odd deficient multiple A of 105 has 4|σ(A), because otherwise 3² and 7² divide A and the abundant 2205 divides it. In particular a large G core has D≡6 mod12, not D=12.",
+      "attribution": "Director proof for arbitrary deficient multiples of 105; Team Nonexistence independent audit; earlier stronger G-starter valuation credited",
+      "source": "../threehundredseventyfirst/central-d18.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Removes the formal D12 central case before any outside search.",
+      "open_obligation": "First remaining raw D18 branch with 3 exactly dividing the core.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rough-central-D18-core-and-tail-rank-signs",
+      "status": "independently audited rank-free structural restriction and two exact bounded-core replays",
+      "statement_and_hypotheses": "For a rough central D18 candidate, 3∥A=105B, 13|B, 32σ(B)=35B−3, there are at least six core and ten outside primes. Only E=A−3 or A−15 remain, with Q≡5 or 11 mod16 and signed congruence mod16σ(B). Verified core ceiling forces A>10^9 and N>10^99 only in this family.",
+      "attribution": "Director exact core bracket, central signs and rank synthesis, plus factor and independent divisor-sieve replays; Team Nonexistence independent analytic audit; older G starters/reduced central congruences retained",
+      "source": "../threehundredseventyfirst/central-d18.md",
+      "depends_on": [
+        "deficient-105-no-deficiency-twelve",
+        "large-G-core-central-gap-iff-and-divisibility-exclusion"
+      ],
+      "candidate_scope_and_significance": "Replaces formal D12 by a sharply specified two-sign D18 system; the rank restriction is not a search cutoff.",
+      "open_obligation": "The unbounded two-sign system and general central gaps remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
     },

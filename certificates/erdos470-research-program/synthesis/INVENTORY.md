@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R371 is an independently audited D18 core-and-tail reduction. The factor-sieve and literal quotient-divisor sieve match on all 3,174,603 eligible inputs; the complementary rank and mod-16 restrictions hold without a size cap. [R371 evidence](../threehundredseventyfirst/RESUME.md)
+
 R370 is an independently audited full semiperfection theorem in the separated-pair D|2A region. Dot’s independently received R362 audit and exact missing-target census are frozen and reproduced. [R370 record](../threehundredseventieth/RESUME.md)
 
 R369 verifies the reserved whole-coin bridge and a structural extension to arbitrary G-core deficiencies and bounded-factor-beyond-quadratic support. Independent audit covers the beyond-quadratic replacement, with literal controls for both prime and composite first obstacles. [R369 evidence](../threehundredsixtyninth/RESUME.md)

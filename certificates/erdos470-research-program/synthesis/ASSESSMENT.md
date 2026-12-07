@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R371 shows that deficiency twelve cannot occur at any deficient odd multiple of 105. The first genuine rough central D18 case requires six core and ten exterior primes and only two signed residue profiles. Two small-core replays close A≤10⁹ only in that family. [R371 proof and receipts](../threehundredseventyfirst/RESUME.md)
+
 R370 closes an entire arbitrary-rank completion family when the two-hole core deficiency divides twice the core, including D6. Under the separated-pair and slightly-beyond-quadratic support hypotheses, the only remaining weird excesses for other deficiencies are in the exact central gap. Dot’s sharp-endpoint omission recurrence is now independently verified. [R370 evidence](../threehundredseventieth/RESUME.md)
 
 R369 removes the third-prime fit and crosses the quadratic support boundary at arbitrary exterior rank and heights. The reserved whole coin repairs the first blocked row, and a third-prime-occurrence exchange restores the composite-row width bound. The size and first-gap hypotheses and the low-excess obstacle remain. [R369 proof and receipts](../threehundredsixtyninth/RESUME.md)
