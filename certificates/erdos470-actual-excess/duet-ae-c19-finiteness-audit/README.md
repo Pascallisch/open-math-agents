@@ -103,3 +103,16 @@ I switch to C16.
 - Nothing about rank >= 5.
 - Nothing about rank >= 3 for prime a+1.
 - No literature priority.
+
+## C19.4. Addendum (23:30 UTC): rank four with every prime > 200
+
+`c19_a104_floor200_r4.out` reports the same code unchanged, on all 48,762 prefix states:
+- 435 M nodes;
+- 401,832,585 leaves, each closed exactly;
+- branch counts 656,415 / 4,828,850 / 27,716,493;
+- prefix exponents up to 38;
+- run time 8 min 41 s on 4 cores.
+
+It finds **no solution of 104 sigma(K) = 105K - 1 with omega(K) = 4 and every prime > 200.** This supersedes the
+>315 run for rank four. With C19.2, the only open rank-four cases have a prime in 107..199. Prefix states grow quickly
+below this floor: 0.52 M at floor 160, 1.56 M at 120 and 16.6 M at 104.

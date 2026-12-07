@@ -1,0 +1,5 @@
+d 4 R 5 {5: 1} pairs 2 e.g. N 945
+d 5 R 9 {3: 2} pairs 2 e.g. N 1575
+d 6 R 7 {7: 1} pairs 2 e.g. N 945
+d 6 R 15 {3: 1, 5: 1} pairs 3 e.g. N 8085
+d 6 R 315 {3: 2, 5: 1, 7: 1} pairs 635 e.g. N 3673845

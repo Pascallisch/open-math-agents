@@ -1,0 +1,4 @@
+X 20000000 primitive odd 2754 pairs 29548 kappa_p<0 pairs 17188 bottleneck pairs 1 all assertions passed
+smallest log R/log N in the bottleneck combination: (0.2525, 15178995, {3: 5, 5: 1, 13: 1, 31: 2}, (243, 961), 'd', 46, 'k', 8)
+pairs by deficiency d of R (9 = 9 or more): {4: 2, 5: 2, 6: 640, 9: 28904}
+real	0m20.710s
