@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R380 includes the director’s unrestricted size proof, the square and quartic sieve arguments with their literature comparisons, two independently replayed all-height core inversions, Dot’s original D12 report, and the director’s algebraic and numerical checks. Dot’s audit of the unrestricted size theorem remains open. [Sources and attribution](../threehundredeightieth/RESUME.md)
+
 R379 preserves two independent cube eliminations, a Lean-checked odd-gap polynomial specialization, two reproductions of the negative Pell orbit closure, independent forward/reverse residual parameter lists, and the scout’s fifth-root proof and controls. [R379 proofs](../threehundredseventyninth/RESUME.md)
 
 R378 preserves the corrected R356 source, the director-checked two-escape row construction, the three independent D18 arithmetic routes, the scout and director terminal count, and the exact return and matching 360-pair referee replay. [R378 proofs and evidence](../threehundredseventyeighth/RESUME.md)

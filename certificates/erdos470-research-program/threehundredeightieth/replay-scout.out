@@ -1,0 +1,3 @@
+through 100000 [('all formal', 106)]
+row sha256 0a12cd5f3e5ce0fc60a7c29e8177f5236ad41ad02862d295eae0171f6af42b2e
+synthetic strict-boundary controls [((3, 9), (5, 25))]

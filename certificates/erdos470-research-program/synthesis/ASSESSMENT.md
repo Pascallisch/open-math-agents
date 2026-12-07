@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R380 bounds the size of every odd n in terms of its largest full prime power and its reduced abundancy numerator. Small numerators therefore force large prime powers. The main obstruction is that the reduced numerator can grow with n. Two independent inversions also closed all 106 primitive deficiency-three exterior profiles through normalized denominator 100000. Dot supplied a separate all-height terminal inverse. [Proofs and remaining cases](../threehundredeightieth/RESUME.md)
+
 R379 eliminates every repeated exterior exponent in the normalized deficiency-three two-prime route. Only two singleton primes and one exact low excess survive; every square normalizer is now excluded on this route. A separate unrestricted-height theorem gives a fifth-root count for exact inputs at fixed kernel in two constructor equations. [R379 proofs](../threehundredseventyninth/RESUME.md)
 
 R378 reopens the square-h odd gap after a sign correction. A direct three-row proof covers the high excess under the two-prime hypotheses, and two affine construction lanes admit a unified radical-based search with repeated exponent successors. The D18 size bound here applies only to the rough central family. [R378 proofs and evidence](../threehundredseventyeighth/RESUME.md)

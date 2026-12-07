@@ -1,0 +1,3 @@
+blocks, W, Z, exceptional square/quartic inputs: {3: 10, 5: 2, 31: 2, 47: 4} 318091 54109557631 [5, 31] [47]
+blocks, W, Z, exceptional square/quartic inputs: {5: 2, 11: 4, 17: 6, 31: 2, 47: 4, 61: 4} 318091 301965334471 [5, 31] [47, 61]
+two independent root counts and three sharp singleton caps verified

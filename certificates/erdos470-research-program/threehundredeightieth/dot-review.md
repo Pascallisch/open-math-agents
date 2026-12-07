@@ -1,0 +1,9 @@
+# Dot’s terminal-prime recovery at normalized deficiency twelve
+
+Dot returned a new result on the exact central equation 2(a−2)σ(Q)=2aQ+a−ε for actual eligible cores A=3a, ε=1 or 3, a≥105, and all exterior primes at least 3a−2. The R378 valuation predicates remain hypotheses for the square-lane count. [Dot's original](dot-original.md) · [Previous referee analysis](../threehundredseventyeighth/incoming/dot/ORIGINAL.md)
+
+Write Q=UP^f with P fresh, c=a−ε, b=2a, D=bU−2(a−2)σ(U) and G=1+P+⋯+P^(f−1). Then D is positive and even. The exact identity (bU−DP)G=D+c gives a unique possible exponent after the base is chosen. For f=1 the base must be (bU−c)/D−1. For f≥2 the rough lower bound implies 0<bU/D−P<1/5 and, for ε=3, <1/6. Thus there is at most one repeated terminal per U, recovered by a floor and an exact geometric-sum test. In the square lane choose the unique block with P≡1 mod 3 and v₃(f+1)=1, giving at most floor(sqrt(X)/(3a−2)) possible retained square U for Q≤X. This counts possible terminals rather than operations.
+
+The director rederived the normalization and the refined residue in the square lane. From a(2Q+1)≡0 mod 9 and 2(a−2)≡2 mod 3 one gets σ(Q)/3≡1 mod 3. As P≡1 mod 3, grouping the supplier sum in triples gives σ(P^f)/3≡(f+1)/3 mod 3. Hence (f+1)/3≡σ(U) mod 3.
+
+**A further balance bound.** Put R=bU−DP. It is a positive even integer. Eliminating D yields Rσ(P^f)=bU+cP. When f≥2, c≤(P−1)/3 and cP<σ(P^f)/3. Consequently σ(P^f)<6aU/5 and P^(2f)<6aQ/5. Also D=RG−c>5G/3 so 0<bU/D−P<6/(5G). These inequalities strengthen the residue and height tests without imposing a size cutoff on Q. The elementary base/exponent identities were checked against actual small solutions to the affine equation, and the improved residue bound against planted arithmetic controls. No rough completion of the actual core was found. [Checked arithmetic](dot-inverse-audit.py) · [Receipt](dot-inverse-audit.out)

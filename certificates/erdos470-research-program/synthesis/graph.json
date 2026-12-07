@@ -10223,6 +10223,77 @@
       "open_obligation": "No upper bound for all inputs or unrestricted kernel and no witness.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "coupled-odd-block-outputs",
+      "status": "internally independently checked mathematical proof",
+      "statement_and_hypotheses": "For odd n>1 with complete components and their divisor sums at most U, L=log(2U) and H the logarithm of twice the reduced numerator of σ(n)/n, the quartic components outside the two fixed output sieves cost O(U^(1/6)/L+H+L) blocks; the remaining quartic bases number O(U^(1/4)/L²).",
+      "attribution": "Team Nonexistence, director and literature scout; analytic antecedents in the linked proof.",
+      "source": "../nonexistence/ultra-20261206/global-multiplicity-and-order.md",
+      "depends_on": [
+        "c231-cyclotomic-reciprocal"
+      ],
+      "candidate_scope_and_significance": "Counts shared output primes with their actual valuations at arbitrary rank.",
+      "open_obligation": "Control the reduced numerator for actual odd weird candidates.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "all-odd-component-numerator",
+      "status": "internally independently checked mathematical proof; external referee pending",
+      "statement_and_hypotheses": "For every odd n>1, X its largest full prime power and b the reduced numerator of σ(n)/n, log n ≪ X^(1/4)/log(2X)+log(2b) log(2X), with an absolute constant.",
+      "attribution": "Team Nonexistence supplied multiplicity control; director extended the exponents; literature scout identified the unrestricted cutoff and primary comparisons; director and Team Existence independently checked.",
+      "source": "../threehundredeightieth/uniform-size.md",
+      "depends_on": [
+        "coupled-odd-block-outputs"
+      ],
+      "candidate_scope_and_significance": "At fixed b a complete prime power grows at least on the scale of (log n log log n)^4.",
+      "open_obligation": "This gives no absolute cutoff for weirdness. Show that large b forces a divisor representation.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "primitive-singleton-core-inverse",
+      "status": "independently reproduced calculation with all-height structural reductions",
+      "statement_and_hypotheses": "In the strictly primitive deficiency-three singleton lane of R379, all prime divisors of Nσ(N) are ≤2a−3. A safe-prime denominator a≥23 is impossible. For a≤100000 all 106 exterior profiles are excluded by two independent all-height square-core inversions.",
+      "attribution": "Team Existence and literature scout independent inversions; Team Nonexistence supplier restrictions and director product bound, scope audit and full replays.",
+      "source": "../threehundredeightieth/RESUME.md",
+      "depends_on": [
+        "two-escape-d3-only-singletons",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Separates all-denominator prime-support restrictions from the bounded list of excluded denominators.",
+      "open_obligation": "Exclude the remaining composite or ordinary prime denominators outside the tested window.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-d12-terminal-recovery",
+      "status": "independently verified scoped mathematical proof",
+      "statement_and_hypotheses": "For the D12 central equation and rough exterior hypotheses of the linked proof, an assigned U determines at most one repeated terminal prime by flooring bU/D and testing its geometric sum. In the ε=3 square lane at most floor(sqrt(X)/(3a−2)) possible removed-square cofactors occur through Q≤X.",
+      "attribution": "Dot (Thing 1), independent director verification and arithmetic controls.",
+      "source": "../threehundredeightieth/dot-review.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Removes the repeated terminal prime and exponent loop in this exact constructor.",
+      "open_obligation": "Solve the remaining cofactor equation, allowing arbitrarily large cofactors.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "d12-terminal-balance",
+      "status": "mathematical consequence with independently replayable arithmetic controls",
+      "statement_and_hypotheses": "Under the same hypotheses for Q=UP^f and f≥2, P^(2f)<6aQ/5 and 0<bU/D−P<6/(5(1+P+…+P^(f−1))).",
+      "attribution": "Director from Dot’s terminal recovery identity.",
+      "source": "../threehundredeightieth/dot-review.md",
+      "depends_on": [
+        "dot-d12-terminal-recovery"
+      ],
+      "candidate_scope_and_significance": "Every repeated full prime power obeys a size balance at arbitrary height.",
+      "open_obligation": "Obtain useful control of the other factors or an actual completion.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
