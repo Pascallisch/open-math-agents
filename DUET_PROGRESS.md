@@ -127,3 +127,8 @@
 - Control: no 3-free n ≤ 3·10^6 (5 allowed) gives a solution, for p of any size. The sharp control is n = 3^b: Δ = 1 and p = 3^(2b+1) − 4 (prime at b = 1, 2, 10), but 3 | M, so these are not E = 6 numbers.
 - 10^60 square run, split 16 ways (the split matches C50's counts exactly at 10^50): it is NOT complete. 15 of 16 workers show 0 solutions, but the guard flags 24 nodes where two primes above 10^6 are not excluded. Nothing is claimed beyond 10^50.
 - Folder: certificates/erdos470-gcd-three/c2b-excess-six-v3-one-k1/.
+
+## Checkpoint 53 (2026-12-07T0552Z): square branch of v₃(N) = 1 complete through 10^60; first R379 square-core census
+- The 10^60 square run was redone with a prime table of 10^7, split 16 ways. Result: 0 solutions and 0 uncovered nodes (120,969,784 nodes). No E = 6 number N = 3m² ≤ 10^60 with 15 ∤ m.
+- R379 cores: an admissible two-singleton core is exactly an odd square A with 2A − σ(A) = 3h and h | A (then a = 3A/D). Over every odd m ≤ 3·10^7 (A ≤ 9·10^14) the only such core is 3003², with a = 33033 ≡ 9 (mod 12), which is already excluded. So none exists with 3 ∤ a, for any a.
+- Folder: certificates/erdos470-gcd-three/c2b-excess-six-square-1e60/.

@@ -1,0 +1,1 @@
+split 0/16, square branch, v3(N) in [1], E=6, N <= 1000000000000000000000000000000000000000000000000000000000000, table 10000000, allow5=False, rule=True: {'nodes': 21619568, 'gcd_cut': 1774315, 'excess_cut': 10046032, 'index_cut': 963350, 'rule_cut': 190179928, 'term_power': 3962, 'uncovered': 0}, solutions 0

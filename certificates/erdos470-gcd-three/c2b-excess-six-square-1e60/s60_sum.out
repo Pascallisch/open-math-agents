@@ -1,0 +1,2 @@
+10^60 square branch, SD=3, 16 workers, table 10^7, all finished; summed counts {'nodes': 120969784, 'gcd_cut': 9578689, 'excess_cut': 55460123, 'index_cut': 5333754, 'rule_cut': 887863493, 'term_power': 45849, 'uncovered': 0}; solutions 0 in every worker; every .err empty
+COMPLETE
