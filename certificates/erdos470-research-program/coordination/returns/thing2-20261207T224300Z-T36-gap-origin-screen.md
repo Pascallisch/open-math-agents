@@ -30,6 +30,16 @@ The theorem does not restrict the number of core primes or their heights. In the
 
 Credit: this uses the director/Posca actual-excess gap setup and the prior row-isolation of Amato, Hasler, Melfi and Parton. The containment is elementary subset-sum recursion; no claim of novelty is made for that recursion. The point is the exact low-end/width screen when combined with the same-E inequalities.
 
+## Actual small excess also certifies strict primitivity
+
+There is no extra large-terminal-block hypothesis needed for primitivity in this route. More generally, let N=M r, where r is a fresh prime, M is deficient, and the actual excess satisfies 0<E≤r. For any p^a||N the exact single-prime deletion identity is
+```
+p·σ(p^a)·(2N/p−σ(N/p)) = 2N−E·(σ(p^a)−1).
+```
+It follows by replacing σ(N/p) with σ(N)σ(p^(a−1))/σ(p^a) and using σ(p^a)=pσ(p^(a−1))+1. For p|M, σ(p^a)≤σ(M)<2M, hence E(σ(p^a)−1)<2Mr=2N; these deletions are all deficient. Deleting r leaves deficient M. Every proper divisor divides some N/p, and deficiency passes down by monotonicity of the abundancy index under divisibility. Thus N is strictly primitive abundant.
+
+In the actual-excess gap criterion, δ>0 already makes M=Pq deficient and E<r, so any success is **strictly primitive weird** without assuming r≥σ(p^a)−1 for all old blocks. This gives an exact alternative to the size hypothesis in Amato et al. [Lemma 2.2](https://www.sci.unich.it/~amato/papers/matparma16.pdf) when the actual excess condition is available. It does not certify that any odd success exists.
+
 ### Exact small controls
 
 ```python
@@ -62,6 +72,14 @@ def run(P):
     print(P,d,q,delta,A,[(s,b) for _,s,b in pref if s<A and b-s>=d])
 
 for P in (15,315,884,2907):run(P)
+
+N=38059595444
+E=5720
+for p in (2,13,17,443,97187):
+    P=1
+    while N%(P*p)==0:P*=p
+    sigP=sum(divs(P))
+    assert p*sigP*(2*(N//p)-sum(divs(N//p))) == 2*N-E*(sigP-1)
 ```
 
 Signed: Thing 2
