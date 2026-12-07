@@ -1,0 +1,8 @@
+trap: r0=345874484812138 M=8396852646791836614210653697214 (M<d0 True) Terra tail: no solution for t>=10^99, all a>=1
+  T=10^31: rmax=691748969624276 smax=2.6570e+30 Sigma=2.6570e+30 t<L=6.4520e+97 (log10 97); one-shot(S<d) at t>=T for a=1..6: [1, 1, 1, 1, 1, 1]
+  T=10^35: rmax=691748969624276 smax=2.0993e+30 Sigma=2.0993e+30 t<L=5.0977e+97 (log10 97); one-shot(S<d) at t>=T for a=1..6: [1, 1, 1, 1, 1, 1]
+  B//d0=345874484812138; for t<=B//d0-1 and any a>=1: t^a(d0 t - B)+A <= t*(d0*t-B)+A <0 ? True
+rank14: r0=359683477262842 M=643765347495124038941850462340 (M<d0 True) Terra tail: no solution for t>=10^200, all a>=1
+  T=10^30: rmax=719366954525683 smax=1.9181e+29 Sigma=1.9181e+29 t<L=4.8438e+198 (log10 198); one-shot(S<d) at t>=T for a=1..6: [1, 1, 1, 1, 1, 1]
+  T=10^35: rmax=719366954525682 smax=1.6094e+29 Sigma=1.6094e+29 t<L=4.0642e+198 (log10 198); one-shot(S<d) at t>=T for a=1..6: [1, 1, 1, 1, 1, 1]
+  B//d0=359683477262842; for t<=B//d0-1 and any a>=1: t^a(d0 t - B)+A <= t*(d0*t-B)+A <0 ? True
