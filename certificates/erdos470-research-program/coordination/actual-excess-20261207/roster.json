@@ -2,38 +2,38 @@
   "current_directive": "actual-excess-20261207/PROGRAM.md",
   "standing_codex_count": 4,
   "configured_model": "gpt-6.2-astra",
-  "reasoning_effort": "ultra",
   "speed": "standard/default",
   "standing_codex": [
     {
       "role": "Director",
       "session": "/root",
-      "responsibility": "synthesis, exact lease, original research and verification"
+      "responsibility": "synthesis, exact lease, original research and verification",
+      "reasoning_effort": "ultra"
     },
     {
       "role": "Existence",
-      "session": "/root/team_existence_astra_ultra",
+      "session": "/root/team_existence_astra_max",
       "support": [
         "Posca",
         "Claude Duet"
       ],
-      "acknowledged": true
+      "reasoning_effort": "max"
     },
     {
       "role": "Nonexistence I",
-      "session": "/root/team_nonexistence_astra_ultra",
+      "session": "/root/team_nonexistence_astra_max",
       "support": [
         "Thing 1 (Dot)"
       ],
-      "acknowledged": true
+      "reasoning_effort": "max"
     },
     {
       "role": "Nonexistence II",
-      "session": "/root/first_abundance_astra_ultra",
+      "session": "/root/first_abundance_astra_max",
       "support": [
         "Thing 2"
       ],
-      "acknowledged": true
+      "reasoning_effort": "max"
     }
   ],
   "independent_researcher": "Gem",
