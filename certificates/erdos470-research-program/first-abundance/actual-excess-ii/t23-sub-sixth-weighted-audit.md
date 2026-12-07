@@ -70,3 +70,35 @@ For N=mPQ physically, put g=gcd(σ(m),2m), B=2m/g, C=E/g. The inequality C≤B^(
 Under it X=B and (1) gives m≫g^(17/20) N^(3/20). The square-cofactor resonance's C>2B³ implies E>16m³/g²; its squarefree-factor consequence remains as in T23. The general E³g⁴>(2m)⁷ region remains open to this cofactor transfer.
 
 The accompanying `t23-sub-sixth-audit-check.py` verifies the symbolic identities, positivity polynomial and exponent arithmetic; `t23-sub-sixth-audit-check.out` records its result. These checks do not replace the asymptotic comparison or constitute a Lean kernel proof.
+
+## Director's explicit large-X constants
+
+The director's subsequent quantitative version also checks. Put X=max(2^360,B,C^(3/7)), and suppose T≥4096 X^(17/3). In the cubic branch, p>X^(11/15), q>4X^(4/3), J<4X^(8/15) give
+
+    H₀/p³ < 8X^(−1/5)+4X^(−1/15)+8X^(−2/3),
+    λU/p³ < 1/16+X^(−1/15).
+
+At X≥2^360 their sum is below 1, forcing the integral resonance. The old bound T<(8B)^7 then gives B>2^(−9/7)X^(17/21). Thus C>2B³>2^(−20/7)X^(17/7)>X^(7/3), a contradiction; the last strict inequality already holds for X>2^30.
+
+In the quartic branch the constants
+
+    D≤2X^(7/18), λ≤2X^(1/6), J≤4X^(1/6),
+    U≤34X^(3/2), p>X^(11/18)
+
+are conservative. For e=D²−λJp, expanding (2) yields
+
+    |e−2D²/p| ≤ 4X^(−1/9)+52X^(−4/9)+68X^(−1/6).
+
+Using D≤2X/p and D²/p=λJ+e/p gives the explicit integrality margin
+
+    |e−2λJ| ≤ 8X^(−1/9)+120X^(−4/9)+136X^(−1/6) <1.
+
+The lower-degree terms in (4) are at most 91X^(−5/36)Dλp² in absolute value, and U/(Dp²)≤59X^(−1/36). Both factors are below 1 at X≥2^360; hence the exact equality (4)=λU is impossible. The remaining exponent-case bounds are far below 4096X^(17/3), and Nonexistence I's (2,2) bound is <128X^(17/3). Consequently the stated hypotheses give the explicit, floored bound
+
+    T < 4096·max(2^360,B,C^(3/7))^(17/3).                     (5)
+
+When the physical condition E³g⁴≤(2m)⁷ holds and B=2m/g≥2^360, (5) yields
+
+    m > 2^(−53/20) g^(17/20) N^(3/20).
+
+For all B≥1 under the same physical condition, absorbing the floor by max(2^360,B)≤2^360B gives the weaker but unconditional explicit constant 2^(−6173/20). The finite asymptotic cutoff and constants are very large; neither formula asserts that the physical condition always holds. The updated rational checker verifies the displayed margins at X=2^360; all powers decrease thereafter.

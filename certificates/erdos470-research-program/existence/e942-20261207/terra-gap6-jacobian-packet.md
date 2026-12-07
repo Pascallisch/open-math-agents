@@ -22,3 +22,17 @@ There is an additional coupled input restriction independent of the curve model.
 The two singleton bases have opposite quadratic characters modulo 13; their gap cannot be divisible by 13. Together with the necessary multiple-of-six gap, this excludes h=0 mod 78 for arbitrary U, without restricting rank or the even-power heights. For h=6 it gives r mod13 in {1,6,8,9,11,12}. This is necessary, not a global exclusion; the earlier replay supplies nonsingular local points at 2,3,5,7,13.
 
 The present exact inputs make a certified genus-one solver the next concrete method. We did not run such a solver or assert that the curves have or lack global rational or integral points.
+
+## Every odd prime dividing A has a unit local point
+
+For both physical seeds gcd(A,3·157·B)=1. Let ell be any odd prime divisor of A; then ell>=5 and ell does not divide 6·157·B. Modulo ell, the full coupled equation becomes
+
+    t² r(r+6)=−157/B.
+
+For nonzero r,r+6 the quadratic-character sum over F_ell satisfies sum_r chi(r(r+6))=−1. Indeed substituting u=r+3 reduces it to the standard count for u²−9, or equivalently to counting (u−v)(u+v)=9. Therefore (ell−3)/2 eligible r have positive character and (ell−1)/2 have negative character. Both counts are positive. One can choose r so the right side divided by r(r+6) is a square, then choose nonzero t. The derivative of the original equation with respect to t is −2B t r(r+6), a unit, and Hensel lifts to a Q_ell point with t,r,r+6 units.
+
+Thus **every odd prime divisor of A** is locally soluble in this way, without factoring the potentially huge A. This eliminates one natural source of local obstruction, but says nothing about primes outside A, the real place, or a global rational point. The independent terra-gap6-A-primes-local.py checks the character counts and explicit nonsingular residue controls at ell=11,13,79,311 for both seeds; the proof covers all odd prime factors.
+
+## Irreducible quartic fields
+
+The two normalized quartics are irreducible over Q, an additional certified input for a quartic-field or 2-cover computation. The trap polynomial modulo 31 has ascending coefficients [16,4,15,2,7]; the rank-14 polynomial modulo 29 has [7,13,10,15,18]. In each case the exact finite-field replay checks that the degree-four reduction has gcd 1 with both X^ell−X and X^(ell²)−X. Any reducible quartic over a finite field has a factor of degree one or two, so these reductions are irreducible. The leading coefficients remain nonzero modulo the respective primes; Gauss's lemma then gives irreducibility over Q. This is a field certificate, not evidence that the genus-one torsor has or lacks rational points.

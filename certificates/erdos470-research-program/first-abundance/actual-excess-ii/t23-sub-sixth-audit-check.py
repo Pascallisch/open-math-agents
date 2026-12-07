@@ -27,3 +27,11 @@ assert s.Rational(3,2)-s.Rational(55,36)==-s.Rational(1,36)
 assert s.Rational(17,7)>s.Rational(7,3)
 assert s.Rational(3,7)*s.Rational(17,3)==s.Rational(17,7)
 print('weighted 7/3 scaling: b>=3, cubic error, quartic dominance, resonance and C exponent pass')
+from fractions import Fraction
+cubH=Fraction(8,2**72)+Fraction(4,2**24)+Fraction(8,2**240)
+cubU=Fraction(1,16)+Fraction(1,2**24)
+quartE=Fraction(8,2**40)+Fraction(120,2**160)+Fraction(136,2**60)
+assert cubH+cubU<1 and quartE<1
+assert Fraction(91,2**50)<1 and Fraction(59,2**10)<1
+assert 2*360>60
+print('explicit X>=2^360 cubic, quartic integrality, positivity and resonance margins pass')

@@ -1,0 +1,2 @@
+trap ell=31 coeff_ascending=[16, 4, 15, 2, 7] gcd_Xp_minus_X_degree=0 gcd_Xp2_minus_X_degree=0 irreducible=True
+rank14 ell=29 coeff_ascending=[7, 13, 10, 15, 18] gcd_Xp_minus_X_degree=0 gcd_Xp2_minus_X_degree=0 irreducible=True

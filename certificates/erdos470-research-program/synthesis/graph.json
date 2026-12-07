@@ -12716,6 +12716,34 @@
       "open_obligation": "Can two independently chosen reserves be synchronized in general?",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "true-shift-pure-rows-inheritance-obstruction",
+      "status": "general criterion and demonstrative infinite family; working proofs from Terra II, director replay of arithmetic",
+      "statement_and_hypotheses": "For actual N=Mpᵃqᵇ the three unmixed rows represent E exactly when E=u+px+qy with u in U(M), x in U(Mp^(a−1)), y in U(Mq^(b−1)). In the infinite semiperfect family 342225r² with prime r>686433 these three masks miss E. Those inherited integers are nonprimitive.",
+      "attribution": "Terra II and previous matched-row research; director verified the stated coins and residue examples",
+      "source": "../first-abundance/actual-excess-ii/pure-row-residue-and-inheritance.md",
+      "depends_on": [
+        "two-complement-cores-both-miss"
+      ],
+      "candidate_scope_and_significance": "Separates full semiperfection from any proof restricted to the pure masks.",
+      "open_obligation": "Determine which primitive candidates require mixed layers.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "gap-six-quartic-local-descent",
+      "status": "construction-lead certification; director replay of binary quartic invariants, local controls and irreducibility",
+      "statement_and_hypotheses": "The two specified gap-six binary quartics have nonsquare leading coefficients over Q and are irreducible by reduction modulo 31 and 29 respectively. The associated Jacobians are given explicitly. Unit solutions lift at all odd primes of the specified A using a quadratic-character count.",
+      "attribution": "Terra Existence with independently replayed arithmetic; standard binary quartic theory",
+      "source": "../existence/e942-20261207/terra-gap6-jacobian-packet.md",
+      "depends_on": [
+        "gap-six-coupled-quartic"
+      ],
+      "candidate_scope_and_significance": "Specifies the exact preliminary input for a genus-one descent on the construction.",
+      "open_obligation": "Rational and admissible integral points remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
