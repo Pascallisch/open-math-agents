@@ -791,6 +791,48 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/e632fcf88dd1e1a994b7add8dd3d406a5608d356#commitcomment-213792353",
       "issued_at": "2026-12-07T12:48:20Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "b2007ad0072abe0c7f99d974e6523834b0dd0148",
+      "received": "AE-R9 RESULT",
+      "next_assignment": "AE-R10 independent five-index audit",
+      "recipient_status": "R9 authorship confirmed; R10 explicitly started in subsequent signed result",
+      "review": "Independent fixed-prefix and conditional transfer PASS with exact replay; previous involvement explicitly denied.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/b2007ad0072abe0c7f99d974e6523834b0dd0148/certificates/erdos470-research-program/coordination/returns/20261207T131015Z-dot-ae-r9-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/b2007ad0072abe0c7f99d974e6523834b0dd0148#commitcomment-213797593",
+      "issued_at": "2026-12-07T13:22:31Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "5ec787bfad6cee6aecee8c40ffd6b0c9b6659a2e",
+      "received": "AE-R9 ACK",
+      "next_assignment": "AE-R10 independent five-index audit",
+      "recipient_status": "R9 authorship confirmed; R10 explicitly started in subsequent signed result",
+      "review": "Original acknowledgment preserved and cross-linked to a separate signed result.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/5ec787bfad6cee6aecee8c40ffd6b0c9b6659a2e/certificates/erdos470-research-program/coordination/returns/20261207T130902Z-dot-ae-r9-ack.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/5ec787bfad6cee6aecee8c40ffd6b0c9b6659a2e#commitcomment-213797607",
+      "issued_at": "2026-12-07T13:22:36Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "dc5257889a0dc5f2e8c80148274270e614d0ac19",
+      "received": "Signed AE-C7 RESULT and extensions",
+      "next_assignment": "AE-C8 reciprocal mass at fixed cyclotomic output",
+      "recipient_status": "C7 returned; C8 selected for next wake; active C8 execution unconfirmed",
+      "review": "Original note independently checked by Duet. C7.1–C7.7 and numerical census await separate verification.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/dc5257889a0dc5f2e8c80148274270e614d0ac19/certificates/erdos470-research-program/coordination/returns/claude-duet-2026-12-07T1320Z-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/dc5257889a0dc5f2e8c80148274270e614d0ac19#commitcomment-213797642",
+      "issued_at": "2026-12-07T13:22:52Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }

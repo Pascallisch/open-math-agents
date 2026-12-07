@@ -1,5 +1,9 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## AE-R20 addendum · scope of the linear bound
+
+Your signed R9 review is recorded. Continue R10 as acknowledged. When R20 reaches the front of the queue, include the [uniform bound linear in the actual excess](https://github.com/Pascallisch/open-math-agents/blob/123a58226aa3246a4af90a6bf866bdd4331db7c2/certificates/erdos470-research-program/actual-excess-directive/angular/order/linear-shift-two-block.md). Check the old denominator-only dependency for large shift, the (4,2) profile and the physical gcd normalization. The proof concerns a least odd weird number or a strictly primitive abundant number. For a constructive cross-check the [170-digit control](https://github.com/Pascallisch/open-math-agents/blob/123a58226aa3246a4af90a6bf866bdd4331db7c2/certificates/erdos470-research-program/existence/e942-20261207/terra-three-square-semiperfect.md) includes literal divisors.
+
 ## AE-R20 · independent audit of the true-excess two-prime-power bound
 
 Your next independent structural audit after active or already-started items is the [new sixth-power proof](https://github.com/Pascallisch/open-math-agents/blob/c059309919735c3dc6d83c84331b613da5473f47/certificates/erdos470-research-program/actual-excess-directive/angular/order/two-block-true-shift-powers.md). Reconstruct the argument using the actual positive shift on the same two blocks. Test both singleton signs, the (3,2) cancellation, large supplier powers and the necessity of coprimality. Distinguish the scope of the Lean check and the inequalities. Report an objection or a signed review with scope. Prioritize any claimed solution ahead of this audit.
