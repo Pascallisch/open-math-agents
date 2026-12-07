@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R354 replaces the last-prime fit by the size condition A≥12gΔ on a centered deficient core. This holds for arbitrary rank and height, and one explicit reflected divisor repairs the large-q gap. [R354 proof](../threehundredfiftyfourth/terminal-reflection-large-core.md)
+
 R353 combines the completed 9-divisible search with Duet’s independently replayed C49 and the 3-free result to exclude all odd weird numbers of exact excess six through 10^21. The 9-divisible lane alone closes through 10^24. [R353 proof](../threehundredfiftythird/excess-six-complete-1e21.md)
 
 R351 extends the conditional two-marked-block overlap to every odd base and all heights. Only the special pair 3,5 may need a single mixed row. [R351 analytic extension](../threehundredfiftyfirst/base-three-axes.md)

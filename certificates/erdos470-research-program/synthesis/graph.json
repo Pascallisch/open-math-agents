@@ -9457,6 +9457,37 @@
       "open_obligation": "All other excesses and an arbitrary-size proof remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "terminal-product-wheel-phase-count-all-odd-primes",
+      "status": "exact algebraic local count with exhaustive representative controls",
+      "statement_and_hypotheses": "For normalized tZ−s(Z+Y+1)=c, Z=uv and Y=u+v, the exact admissible odd-prime phase count on product stride 4s is supplied for arbitrary auxiliary odd ℓ, with special formulas for ℓ|s,d,K and optional successor residues.",
+      "attribution": "Director complete local character counts and 112266 literal affine controls, builds on Thing 2 product progression and Team Existence earlier core-prime masks",
+      "source": "../threehundredfiftysecond/terminal-product-wheel.md",
+      "depends_on": [
+        "terminal-core-prime-mask-product-density"
+      ],
+      "candidate_scope_and_significance": "Allows exact phase-volume forecasting and switching wheel coordinates without the special restriction to a core prime.",
+      "open_obligation": "No new terminal interval excluded by the count alone.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "one-terminal-reflection-large-centered-core",
+      "status": "independently audited arbitrary-rank conditional overlap and exact controls",
+      "statement_and_hypotheses": "For odd deficient A with d≥2 and proper center [g,s−g] of maximal gap Δ, A≥12gΔ implies every abundant fresh prime-power Aq^b with deficient N/q and E≥g is semiperfect. No restriction on terminal base or height.",
+      "attribution": "Director reflection, exact one-coin arithmetic and examples; First Abundance independent synthesis audit",
+      "source": "../threehundredfiftyfourth/terminal-reflection-large-core.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "A size-only core test that replaces a terminal prime-size fit for all heights in the right-hand part of a first-abundance analysis.",
+      "open_obligation": "Forcing a suitable center and E≥g, and the deficient-perfect d=1 case, remain open.",
+      "combine_with": [
+        "actual-excess-axes-all-odd-base-pairs",
+        "recovered-rank-free-last-prime"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

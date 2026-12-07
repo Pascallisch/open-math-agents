@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R354 independently checks the terminal reflection, core-size synthesis and exact controls. R352 adds exact general terminal-wheel phase counts. [R354 artifacts](../threehundredfiftyfourth/RESUME.md)
+
 R353 independently audits the native completion, verifies the exact shell and combines the four excess-six cases. [R353 evidence](../threehundredfiftythird/RESUME.md)
 
 R351 adds the base-three and 3,5 edge proof, exact arithmetic margins and infinite actual first crossings at every prescribed pair of heights. [R351 artifacts](../threehundredfiftyfirst/RESUME.md)

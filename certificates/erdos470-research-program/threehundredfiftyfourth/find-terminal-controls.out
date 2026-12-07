@@ -1,0 +1,4 @@
+limit 300000 cases satisfying the center 3 resonant widths before center check 0
+middle cases []
+Repeated-height positive controls [(41265, 509, 162, 36558, 347), (91455, 1451, 126, 121842, 1325), (96915, 659, 294, 55146, 365)]
+Singleton one-coin cases, E not attainable entirely inside A: [(26325, 193, 136, 12, 26266, 26073), (35595, 659, 54, 3, 35550, 34891), (55335, 709, 78, 15, 55290, 54581)]
