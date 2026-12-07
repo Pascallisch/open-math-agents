@@ -1,0 +1,1327 @@
+[
+  {
+    "e": 1,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [],
+    "ms": 0
+  },
+  {
+    "e": 2,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 2231,
+      "thirds": 1182688,
+      "positivePrefix": 1167972,
+      "modGate": 19273,
+      "heightBand": 14074,
+      "noPlan": 0,
+      "inverseSplits": 7046
+    },
+    "positions": {
+      "direct": "88174627",
+      "inverse": "9107"
+    },
+    "hits": [],
+    "byFirst": [
+      {
+        "p": 101,
+        "thirds": 944631,
+        "heightBands": 10246
+      },
+      {
+        "p": 107,
+        "thirds": 107885,
+        "heightBands": 1529
+      },
+      {
+        "p": 113,
+        "thirds": 40444,
+        "heightBands": 648
+      },
+      {
+        "p": 127,
+        "thirds": 17892,
+        "heightBands": 465
+      },
+      {
+        "p": 131,
+        "thirds": 14025,
+        "heightBands": 248
+      },
+      {
+        "p": 137,
+        "thirds": 13891,
+        "heightBands": 211
+      },
+      {
+        "p": 151,
+        "thirds": 6301,
+        "heightBands": 107
+      },
+      {
+        "p": 157,
+        "thirds": 7663,
+        "heightBands": 116
+      },
+      {
+        "p": 163,
+        "thirds": 10528,
+        "heightBands": 139
+      },
+      {
+        "p": 173,
+        "thirds": 5223,
+        "heightBands": 114
+      },
+      {
+        "p": 191,
+        "thirds": 4719,
+        "heightBands": 79
+      },
+      {
+        "p": 193,
+        "thirds": 3986,
+        "heightBands": 76
+      },
+      {
+        "p": 197,
+        "thirds": 3341,
+        "heightBands": 61
+      },
+      {
+        "p": 211,
+        "thirds": 2159,
+        "heightBands": 35
+      }
+    ],
+    "ms": 55156
+  },
+  {
+    "e": 3,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [],
+    "ms": 1
+  },
+  {
+    "e": 4,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 1814,
+      "thirds": 530187,
+      "positivePrefix": 523531,
+      "modGate": 9004,
+      "heightBand": 5573,
+      "noPlan": 2,
+      "inverseSplits": 2758
+    },
+    "positions": {
+      "direct": "13513315",
+      "inverse": "3833"
+    },
+    "hits": [],
+    "byFirst": [
+      {
+        "p": 107,
+        "thirds": 345940,
+        "heightBands": 2589
+      },
+      {
+        "p": 113,
+        "thirds": 81072,
+        "heightBands": 1031
+      },
+      {
+        "p": 127,
+        "thirds": 24027,
+        "heightBands": 676
+      },
+      {
+        "p": 131,
+        "thirds": 18577,
+        "heightBands": 295
+      },
+      {
+        "p": 137,
+        "thirds": 13678,
+        "heightBands": 190
+      },
+      {
+        "p": 151,
+        "thirds": 9640,
+        "heightBands": 146
+      },
+      {
+        "p": 157,
+        "thirds": 8321,
+        "heightBands": 103
+      },
+      {
+        "p": 163,
+        "thirds": 6000,
+        "heightBands": 123
+      },
+      {
+        "p": 173,
+        "thirds": 6530,
+        "heightBands": 112
+      },
+      {
+        "p": 191,
+        "thirds": 4490,
+        "heightBands": 77
+      },
+      {
+        "p": 193,
+        "thirds": 4151,
+        "heightBands": 85
+      },
+      {
+        "p": 197,
+        "thirds": 4731,
+        "heightBands": 87
+      },
+      {
+        "p": 211,
+        "thirds": 3030,
+        "heightBands": 59
+      }
+    ],
+    "ms": 16678
+  },
+  {
+    "e": 5,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [],
+    "ms": 0
+  },
+  {
+    "e": 6,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 1335,
+      "thirds": 164191,
+      "positivePrefix": 162631,
+      "modGate": 3074,
+      "heightBand": 2111,
+      "noPlan": 0,
+      "inverseSplits": 1029
+    },
+    "positions": {
+      "direct": "2334656",
+      "inverse": "1342"
+    },
+    "hits": [],
+    "byFirst": [
+      {
+        "p": 107,
+        "thirds": 12411,
+        "heightBands": 0
+      },
+      {
+        "p": 113,
+        "thirds": 60866,
+        "heightBands": 559
+      },
+      {
+        "p": 127,
+        "thirds": 19582,
+        "heightBands": 459
+      },
+      {
+        "p": 131,
+        "thirds": 16301,
+        "heightBands": 253
+      },
+      {
+        "p": 137,
+        "thirds": 11565,
+        "heightBands": 167
+      },
+      {
+        "p": 151,
+        "thirds": 8488,
+        "heightBands": 110
+      },
+      {
+        "p": 157,
+        "thirds": 6949,
+        "heightBands": 101
+      },
+      {
+        "p": 163,
+        "thirds": 6027,
+        "heightBands": 115
+      },
+      {
+        "p": 173,
+        "thirds": 6120,
+        "heightBands": 85
+      },
+      {
+        "p": 191,
+        "thirds": 4506,
+        "heightBands": 79
+      },
+      {
+        "p": 193,
+        "thirds": 4169,
+        "heightBands": 73
+      },
+      {
+        "p": 197,
+        "thirds": 4175,
+        "heightBands": 61
+      },
+      {
+        "p": 211,
+        "thirds": 3032,
+        "heightBands": 49
+      }
+    ],
+    "ms": 3248
+  },
+  {
+    "e": 7,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [],
+    "ms": 0
+  },
+  {
+    "e": 8,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 1000,
+      "thirds": 79344,
+      "positivePrefix": 78662,
+      "modGate": 1613,
+      "heightBand": 989,
+      "noPlan": 0,
+      "inverseSplits": 489
+    },
+    "positions": {
+      "direct": "465946",
+      "inverse": "627"
+    },
+    "hits": [],
+    "byFirst": [
+      {
+        "p": 107,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 113,
+        "thirds": 7984,
+        "heightBands": 0
+      },
+      {
+        "p": 127,
+        "thirds": 13416,
+        "heightBands": 266
+      },
+      {
+        "p": 131,
+        "thirds": 11870,
+        "heightBands": 121
+      },
+      {
+        "p": 137,
+        "thirds": 9408,
+        "heightBands": 91
+      },
+      {
+        "p": 151,
+        "thirds": 6657,
+        "heightBands": 84
+      },
+      {
+        "p": 157,
+        "thirds": 5935,
+        "heightBands": 60
+      },
+      {
+        "p": 163,
+        "thirds": 5353,
+        "heightBands": 89
+      },
+      {
+        "p": 173,
+        "thirds": 4395,
+        "heightBands": 68
+      },
+      {
+        "p": 191,
+        "thirds": 3946,
+        "heightBands": 52
+      },
+      {
+        "p": 193,
+        "thirds": 3826,
+        "heightBands": 59
+      },
+      {
+        "p": 197,
+        "thirds": 3572,
+        "heightBands": 50
+      },
+      {
+        "p": 211,
+        "thirds": 2982,
+        "heightBands": 49
+      }
+    ],
+    "ms": 1305
+  },
+  {
+    "e": 9,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [],
+    "ms": 0
+  },
+  {
+    "e": 10,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 710,
+      "thirds": 31586,
+      "positivePrefix": 31162,
+      "modGate": 576,
+      "heightBand": 205,
+      "noPlan": 0,
+      "inverseSplits": 96
+    },
+    "positions": {
+      "direct": "35493",
+      "inverse": "132"
+    },
+    "hits": [],
+    "byFirst": [
+      {
+        "p": 107,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 113,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 127,
+        "thirds": 1384,
+        "heightBands": 0
+      },
+      {
+        "p": 131,
+        "thirds": 2193,
+        "heightBands": 0
+      },
+      {
+        "p": 137,
+        "thirds": 3161,
+        "heightBands": 0
+      },
+      {
+        "p": 151,
+        "thirds": 4030,
+        "heightBands": 21
+      },
+      {
+        "p": 157,
+        "thirds": 3783,
+        "heightBands": 18
+      },
+      {
+        "p": 163,
+        "thirds": 3569,
+        "heightBands": 35
+      },
+      {
+        "p": 173,
+        "thirds": 3151,
+        "heightBands": 31
+      },
+      {
+        "p": 191,
+        "thirds": 2714,
+        "heightBands": 30
+      },
+      {
+        "p": 193,
+        "thirds": 2672,
+        "heightBands": 25
+      },
+      {
+        "p": 197,
+        "thirds": 2615,
+        "heightBands": 21
+      },
+      {
+        "p": 211,
+        "thirds": 2314,
+        "heightBands": 24
+      }
+    ],
+    "ms": 428
+  },
+  {
+    "e": 11,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [],
+    "ms": 0
+  },
+  {
+    "e": 12,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 145,
+      "thirds": 1533,
+      "positivePrefix": 1530,
+      "modGate": 25,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [
+      {
+        "p": 107,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 113,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 127,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 131,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 137,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 151,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 157,
+        "thirds": 22,
+        "heightBands": 0
+      },
+      {
+        "p": 163,
+        "thirds": 72,
+        "heightBands": 0
+      },
+      {
+        "p": 173,
+        "thirds": 156,
+        "heightBands": 0
+      },
+      {
+        "p": 191,
+        "thirds": 290,
+        "heightBands": 0
+      },
+      {
+        "p": 193,
+        "thirds": 301,
+        "heightBands": 0
+      },
+      {
+        "p": 197,
+        "thirds": 325,
+        "heightBands": 0
+      },
+      {
+        "p": 211,
+        "thirds": 367,
+        "heightBands": 0
+      }
+    ],
+    "ms": 18
+  },
+  {
+    "e": 13,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [],
+    "ms": 0
+  },
+  {
+    "e": 14,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [
+      {
+        "p": 107,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 113,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 127,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 131,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 137,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 151,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 157,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 163,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 173,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 191,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 193,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 197,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 211,
+        "thirds": 0,
+        "heightBands": 0
+      }
+    ],
+    "ms": 0
+  },
+  {
+    "e": 15,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [],
+    "ms": 0
+  },
+  {
+    "e": 16,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [
+      {
+        "p": 107,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 113,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 127,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 131,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 137,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 151,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 157,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 163,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 173,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 191,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 193,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 197,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 211,
+        "thirds": 0,
+        "heightBands": 0
+      }
+    ],
+    "ms": 0
+  },
+  {
+    "e": 17,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [],
+    "ms": 0
+  },
+  {
+    "e": 18,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [
+      {
+        "p": 107,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 113,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 127,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 131,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 137,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 151,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 157,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 163,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 173,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 191,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 193,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 197,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 211,
+        "thirds": 0,
+        "heightBands": 0
+      }
+    ],
+    "ms": 0
+  },
+  {
+    "e": 19,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [],
+    "ms": 0
+  },
+  {
+    "e": 20,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [
+      {
+        "p": 107,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 113,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 127,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 131,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 137,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 151,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 157,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 163,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 173,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 191,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 193,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 197,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 211,
+        "thirds": 0,
+        "heightBands": 0
+      }
+    ],
+    "ms": 0
+  },
+  {
+    "e": 21,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [],
+    "ms": 0
+  },
+  {
+    "e": 22,
+    "scope": [
+      11,
+      211
+    ],
+    "band": [
+      "0",
+      "30000000000000000000000000000000000"
+    ],
+    "count": {
+      "pairs": 0,
+      "thirds": 0,
+      "positivePrefix": 0,
+      "modGate": 0,
+      "heightBand": 0,
+      "noPlan": 0,
+      "inverseSplits": 0
+    },
+    "positions": {
+      "direct": "0",
+      "inverse": "0"
+    },
+    "hits": [],
+    "byFirst": [
+      {
+        "p": 107,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 113,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 127,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 131,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 137,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 151,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 157,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 163,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 173,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 191,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 193,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 197,
+        "thirds": 0,
+        "heightBands": 0
+      },
+      {
+        "p": 211,
+        "thirds": 0,
+        "heightBands": 0
+      }
+    ],
+    "ms": 0
+  }
+]

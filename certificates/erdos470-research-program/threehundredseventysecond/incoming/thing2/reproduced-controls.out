@@ -1,0 +1,15 @@
+{
+  "planted": 5898,
+  "liveWindows": 17694,
+  "checked": 79673,
+  "exclusion": 3792
+}
+{
+  "plants": 2447,
+  "forward": 1544,
+  "reverse": 903,
+  "direct": 1385,
+  "inverseCases": 1062,
+  "positions": 250668,
+  "strict": 1347
+}

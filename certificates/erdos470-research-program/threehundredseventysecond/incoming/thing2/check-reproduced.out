@@ -1,0 +1,4 @@
+All 22 per-seed and per-first records match except wall times.
+{'pairs': 7235, 'thirds': 1989529, 'positivePrefix': 1965488, 'modGate': 33565, 'heightBand': 22952, 'noPlan': 2, 'inverseSplits': 11418}
+{'direct': 104524037, 'inverse': 15041}
+exact seed-height bound and size conversion checked

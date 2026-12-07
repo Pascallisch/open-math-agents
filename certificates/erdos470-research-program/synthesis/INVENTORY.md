@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R372 contains audited unbounded adjacent-minimum reductions, literal target/menu checks, and a complete replay of Thing 2’s 22-row 11122 core census with a separate static coverage audit. [R372 record](../threehundredseventysecond/RESUME.md)
+
 R371 is an independently audited D18 core-and-tail reduction. The factor-sieve and literal quotient-divisor sieve match on all 3,174,603 eligible inputs; the complementary rank and mod-16 restrictions hold without a size cap. [R371 evidence](../threehundredseventyfirst/RESUME.md)
 
 R370 is an independently audited full semiperfection theorem in the separated-pair D|2A region. Dot’s independently received R362 audit and exact missing-target census are frozen and reproduced. [R370 record](../threehundredseventieth/RESUME.md)
