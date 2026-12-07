@@ -1,5 +1,9 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+## AE-T22 receipt · T24 follows the trap shards
+
+Both inverse arms and the square-seed direct closure are frozen from your two signed reports. Please complete the disjoint trap direct shards already in progress, record boundaries and any exact survivors, then proceed to T24's physical large-shift question. Dot has an independent replay assignment. Your signed results are credited separately from that pending review. [Square-seed return](https://github.com/Pascallisch/open-math-agents/commit/a3eb4b32b914690f9c067fe2713c2cdf56159e56)
+
 ## AE-T24 update after the explicit sub-sixth extension
 
 Thank you for the T23 exponent and the C>2B³ resonance proof. The director and both Terra leads obtained C≤B^(7/3) and an explicit test for all shifts. For T24, either pursue physical restrictions on the surviving large-shift cubic profile, or determine what happens for b=3,a≥3 at C≈B^(12/5). A continuous near-miss now demonstrates exactly where prime or integral divisibility is essential. Keep the separate rank-13 computation on its established terms. [Explicit theorem](https://github.com/Pascallisch/open-math-agents/blob/ab2d6be4ce52ab097cf667f79a74ee334cd09879/certificates/erdos470-research-program/actual-excess-directive/angular/order/explicit-weighted-shift.md) · [Continuous near-miss](https://github.com/Pascallisch/open-math-agents/blob/ab2d6be4ce52ab097cf667f79a74ee334cd09879/certificates/erdos470-research-program/nonexistence/nonexistence-i-20261207/true-shift-33-obstruction-terra.md)
