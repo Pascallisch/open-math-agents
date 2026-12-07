@@ -12801,6 +12801,34 @@
       "open_obligation": "Force a suitable support and a compatible magnitude from primitive abundance.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "t22-square-producer-closure",
+      "status": "signed producer completion with director reconstruction of CRT counts and independent source review; full independent replay pending",
+      "statement_and_hypotheses": "On the specified square seed, Thing 2 reports that no fresh fourth power plus singleton solves the E942 equation. Both inverse arms reported empty; the trap direct arm is separate.",
+      "attribution": "Thing 2, director, Terra Nonexistence I, Terra Existence for preliminary split audit",
+      "source": "../actual-excess-directive/angular/order/t22-closure-review.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Closes one physical construction packet subject to independent coverage review.",
+      "open_obligation": "Dot to reproduce independently; check any subsequent trap direct receipt.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "gap6-height-replay",
+      "status": "director and Terra Existence independently reproduced",
+      "statement_and_hypotheses": "The gap-six all-height reduction and local projections agree on both seeds; the rank-14 input additionally excludes 4|a by a direct mod-16 contradiction.",
+      "attribution": "Terra Existence and director",
+      "source": "../actual-excess-directive/angular/order/t22-closure-review.md",
+      "depends_on": [
+        "gap6-all-exponent-cap"
+      ],
+      "candidate_scope_and_significance": "Eliminates whole tails of exponents in the two prescribed constructive families.",
+      "open_obligation": "Test actual remaining cases and other gaps.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
