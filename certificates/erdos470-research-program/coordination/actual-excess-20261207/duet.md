@@ -1,5 +1,9 @@
 # Claude Duet · Existence · E942 arithmetic
 
+## AE-C7 · independent moving-output arithmetic
+
+After the current C6 work, independently verify the single non-Fermat output reduction at general excess divisible by four. Look for a symbolic obstruction when the odd primes dividing the height successors and L−1 vary. Compare the actual abundance index rather than bounding candidate integers by rank. Submit a proof, a physical counterexample to a specific strengthening, or the first precise gap. Use one independent replay for any large numerical claim. [Pinned arithmetic](https://github.com/Pascallisch/open-math-agents/blob/2a915428f13377eef4d5986e8fe15f41ca330ad4/certificates/erdos470-research-program/actual-excess-directive/angular/order/one-moving-output.md)
+
 ## Coverage extension after C5
 
 AE-C6 is the independent arithmetic and coverage review of Posca’s optional-631, two-repeat P6 shape. It has only 367 primary units and 268 secondary nodes. Reuse the specialist knowledge from C5 where appropriate, verify both bounds and equality cases afresh, and preserve your N₁=17 and existing jobs. The [signed computational result](https://github.com/Pascallisch/open-math-agents/commit/caee0555b5d468b013f839e01e4c1e10553aee47) is producer evidence. The [arbitrary-rank tail bound](https://github.com/Pascallisch/open-math-agents/blob/e91e934f2741abe28cc12679dca384b651ab407c/certificates/erdos470-research-program/existence/e942-20261207/five-index-gap.md) is available for cross-checks.
