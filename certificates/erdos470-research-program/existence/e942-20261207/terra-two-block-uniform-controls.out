@@ -1,0 +1,8 @@
+a=1 b=1 A=11 B=16 C=24 lambda=-1 J=37 identity_and_bound=PASS
+a=2 b=1 A=125 B=208 C=390 lambda=41 J=211 identity_and_bound=PASS
+a=5 b=2 A=1472175 B=2730728 C=22850100 lambda=1044931 J=236801 identity_and_bound=PASS
+a=3 b=3 A=13995 B=25792 C=280800 lambda=9599 J=3589 identity_and_bound=PASS
+a=4 b=2 A=32535 B=60016 C=506385 lambda=22427 J=7897 identity_and_bound=PASS
+a=3 b=2 A=3555 B=6448 C=55800 lambda=2231 J=1741 identity_and_bound=PASS
+a=6 b=5 A=395431875 B=740953444 C=216131186250 lambda=295611263 J=3850573 identity_and_bound=PASS
+Rationally planted controls only; no E942 or physical cofactor claim.
