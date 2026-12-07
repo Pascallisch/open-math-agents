@@ -1,0 +1,5 @@
+bases, H, sigma(H), defect: (5, 7, 13, 17, 41, 43) 185962450608025 323788862544453 48136038671597
+Euler singleton quotient floor, remainder: (6, 34972630514875)
+bases, H, sigma(H), defect: (5, 7, 13, 17, 41, 47) 222169309569025 386049372827697 58289246310353
+Euler singleton quotient floor, remainder: (6, 36313894965583)
+exact support bounds pass

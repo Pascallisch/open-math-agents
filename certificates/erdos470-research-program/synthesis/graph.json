@@ -14024,6 +14024,62 @@
       "open_obligation": "Does not exclude other gaps, other witnesses, or unbounded cores.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-c12-uniform-two-block-bound",
+      "status": "Duet theorem internally reconstructed twice; external referee pending",
+      "statement_and_hypotheses": "If an odd abundant N is strictly primitive, P and Q are distinct full prime-power blocks, and R=N/(PQ), then N<2^16 R^10 at all prime heights and rank.",
+      "attribution": "Claude Duet theorem; director and Terra Nonexistence I independent algebraic audits",
+      "source": "../actual-excess-directive/angular/order/duet-c12/director-audit.md",
+      "depends_on": [
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "A uniform all-height two-block size restriction for a least odd weird number.",
+      "open_obligation": "Obtain Dot audit; no general nonexistence follows. Prior height exponent ties at h=3 and is improved at heights 1 and 2.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "gap-d4-five-supported-core",
+      "status": "conditional witness route; producer and two internal reviews",
+      "statement_and_hypotheses": "If odd P has 5|P, 3∤P, σ(P)=2P−4 and prime q>5 yields prime r=floor(q(2P−5)/(4q−σ(P)))>5q with positive denominator, then Pqr is odd weird. Except P=5, such a core has at least seven distinct prime bases.",
+      "attribution": "Terra Existence; Terra Nonexistence II and director independent checks",
+      "source": "../existence/e942-20261207/terra-gap-d4-five-core.md",
+      "depends_on": [
+        "general-row-gap-witness"
+      ],
+      "candidate_scope_and_significance": "A concrete unrestricted-height alternative to the d=6 construction.",
+      "open_obligation": "Find an actual core and primes or prove impossibility; P=5 fails the required large-r condition.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "rank-free-three-row-overlap",
+      "status": "internally checked theorem; external referee pending",
+      "statement_and_hypotheses": "For N=Pq^aT with fresh q and prime r|T, if [g,h] lies in the P-divisor subset sums, r≤h−g+1, α is another subset sum and E(N) lies in [qα+(r+1)g,qα+(r+1)h], then N is semiperfect.",
+      "attribution": "Terra Nonexistence II; Terra Nonexistence I and director independent reconstruction",
+      "source": "../first-abundance/actual-excess-ii/general-overlap-and-terminal-gap.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Proves semiperfection for actual E with no rank or exponent bound on T.",
+      "open_obligation": "Does not apply when intervals are too narrow or E outside this row band.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "arbitrary-tail-literal-gap",
+      "status": "internally checked theorem; external referee pending",
+      "statement_and_hypotheses": "For N=Pq^aT with coprime core, prime q, arbitrary T>1, and consecutive P-subset sums α<β, if q>β, least prime of T>βq, and (β−α)q>σ(P), the interval (αq+σ(P),βq) is unattainable.",
+      "attribution": "Terra Nonexistence II; director independent reconstruction",
+      "source": "../first-abundance/actual-excess-ii/general-tail-gap-and-edges.md",
+      "depends_on": [
+        "general-literal-row-gap"
+      ],
+      "candidate_scope_and_significance": "Extends row isolation to unbounded tail rank and heights.",
+      "open_obligation": "Show whether the same actual E can land there; minimum-tail-prime bound cannot simply be removed.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
