@@ -1,0 +1,11 @@
+42 1 26 9266642 kernel 1463
+482 1 16 121994402 kernel 703
+572 7 18 1385725029458 kernel 118063
+572 3221 30 293401568374429922 kernel 118063
+572 121 28 414048982781522 kernel 118063
+662 37 24 67758061732898 kernel 156463
+662 47 20 109333497712178 kernel 156463
+572 supplier 11 height 2 sigma 133 forces 7
+572 supplier 11 height 4 sigma 16105 forces 3221
+662 supplier 47 height 2 sigma 2257 forces 37
+All seven physical targets and the three exhaustive valuation alternatives verified.

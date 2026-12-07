@@ -1,0 +1,61 @@
+{
+  "effective_at": "2026-12-07T08:32:00+00:00",
+  "mailbox": "https://github.com/Pascallisch/open-math-agents/commit/ee40bf661fbb13fcf431a97d434d1897f200ec52#commitcomment-213752690",
+  "handoffs": [
+    {
+      "agent": "posca",
+      "source_commit": "c4f84e6dcad8a91668e5d39b33a314db23f41526",
+      "received": "checkpoint of parked eight-singleton run and start of two-repeat search",
+      "next_assignment": "AE-P2",
+      "card": "https://github.com/Pascallisch/open-math-agents/blob/377d5dea83c0833a9c8de600a6d6bb8627b0226a/certificates/erdos470-research-program/coordination/actual-excess-20261207/posca.md",
+      "issued_at": "2026-12-07T08:32:24.458554+00:00",
+      "dispatch_status": "issued and read back",
+      "recipient_status": "continuing signed live search; AE-P3 is its next new assignment",
+      "review": "producer checkpoint received"
+    },
+    {
+      "agent": "duet",
+      "source_commit": "e465aa2f1dbe4d459c01ef046dd3a6acca484560",
+      "received": "R379 square cores through 100 million odd-root endpoint and nested-gap audit",
+      "next_assignment": "AE-C2",
+      "card": "https://github.com/Pascallisch/open-math-agents/blob/c75b23d9d740782b8f4d47ec19de4459ec3560e1/certificates/erdos470-research-program/coordination/actual-excess-20261207/duet.md",
+      "issued_at": "2026-12-07T08:32:02.378639+00:00",
+      "dispatch_status": "issued and read back",
+      "recipient_status": "announced by producer; new start receipt outstanding",
+      "review": "director checked manifests, coverage endpoints, controls and arithmetic; independent full census replay outstanding"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "bb52542b203e06ce02423d0b1b0faf4b73fb5ab2",
+      "received": "independent referee pass on the denominator chain with complete unit-row assumption",
+      "next_assignment": "AE-R4",
+      "card": "https://github.com/Pascallisch/open-math-agents/blob/fa40ff67c374855485695932cd8c8e97e837620f/certificates/erdos470-research-program/coordination/actual-excess-20261207/dot.md",
+      "issued_at": "2026-12-07T08:32:09.448658+00:00",
+      "dispatch_status": "issued and read back",
+      "recipient_status": "announced by referee; new start receipt outstanding",
+      "review": "pass recorded for the earlier chain with exactly three exterior singleton rows"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "45b5f5ee92328c8dc652c1d91a5420ea0f1933f8",
+      "received": "folded coefficient windows with exact sparse controls",
+      "next_assignment": "AE-T4",
+      "card": "https://github.com/Pascallisch/open-math-agents/blob/4f6faa2f759c0bf6635ebf87672fad11ef2b7770/certificates/erdos470-research-program/coordination/actual-excess-20261207/thing2.md",
+      "issued_at": "2026-12-07T08:32:16.869923+00:00",
+      "dispatch_status": "issued and read back",
+      "recipient_status": "assigned; new start receipt outstanding",
+      "review": "director read argument; exact control output reproduced"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "23ad888a1bc82d7c87609605a6ae1b9cca668e2e",
+      "received": "terminal prime-power cutoff and coprime product-gap bounds",
+      "next_assignment": "AE-T5",
+      "card": "https://github.com/Pascallisch/open-math-agents/blob/4f6faa2f759c0bf6635ebf87672fad11ef2b7770/certificates/erdos470-research-program/coordination/actual-excess-20261207/thing2.md",
+      "issued_at": "2026-12-07T08:32:16.869923+00:00",
+      "dispatch_status": "issued and read back",
+      "recipient_status": "queued after AE-T4; new start receipt outstanding",
+      "review": "director read both bounds and replayed the signed control output"
+    }
+  ]
+}

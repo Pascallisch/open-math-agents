@@ -25,3 +25,14 @@ For fixed positive \(a,b,c\) and marked primes \(p_i\), in \(a\sigma(N)=bN+c\) u
 Take a prime \(s\mid(\ell-1)\) with \(s\mid b,\ s\nmid ac\). In \(\mathbb F_\ell^\times/(\mathbb F_\ell^\times)^s\) suppose one marked base \(p_j\equiv1\bmod s\) has a nontrivial class; all other marked powers have trivial class; and \([cL/g]=[p_j]^{-1}\). Since \(s\nmid\sigma(N)\), one has \(s\nmid e_j+1\). Therefore \([d']=[p_j]^{-(e_j+1)}\ne1\). This gives a height-free prime-factor obstruction for every allowable \(T\), including gaps of unrestricted size on a prescribed set of \(s\)-th power residue primes. For E942 use \(g=8,\ell=13,s=3,p_j=631\).
 
 The lead derived the character coupling from Duet's exact normalized gap. This is an effective congruence conclusion, independent of the ineffective S-unit finiteness theorem. [Exact residue check](gap-cubic-class.py) · [Receipt](gap-cubic-class.out)
+
+## Absolute witness floor from the completed AE-C1 ranges
+
+For each of the 540 admissible pairs through 60, insert the first unchecked \(T=T_0+JM\) from the [audited Duet coverage](duet-checkpoint-review.md). At a fixed pair both \(Q=Tuv\) and the forced \(N_1\) strictly increase with \(j\). Each minimum over the 540 pairs occurs at \((4,1)\). Outside the rectangle \(e\ge64\) or \(f\ge61\); either \(\,317^{64}\) or \(631^{61}\) alone exceeds the minimum \(Q\) inside. Consequently every optional-631 witness, with no exponent limits, has
+\[
+ Q\ge42425413778974704899536624996624747,\qquad
+ 315Q\ge13364005340377032043354036873936795305 .
+\]
+This floor uses the producer's zero-hit runs and the independently checked bounds and arithmetic. It does not concern the 631-free family or other mechanisms for odd weird numbers.
+
+Write \(K=43694728889093877571229\), the minimum first-unchecked \(N_1\) in the rectangle. If \(N_1<K\), at least one exponent is outside the rectangle, and in fact both \(e\ge30\) and \(f\ge25\). The positive divisor \(F=317u+631v-1\) divides \(N_1v(631v-1)+317\cdot3906945\) and \(N_1u(317u-1)+631\cdot3906945\). If \(e\ge64\), the first of these upper bounds for \(F\) is insufficient for every admissible \(f<25\) even at \(N_1=K-1\). The second similarly rules out \(e<30\) when \(f\ge61\). [Exact endpoints and resultant checks](optional-witness-floor.py) · [Receipt](optional-witness-floor.out)

@@ -1,0 +1,6 @@
+N=70 W=36 actual_abundancy_equation=True zero_pairs=[]
+N=945 W=64 actual_abundancy_equation=True zero_pairs=[]
+N=1575 W=1612/37 actual_abundancy_equation=True zero_pairs=[]
+N=35 W=1152 actual_abundancy_equation=False zero_pairs=[(5, 7)]
+N=35 W=552 actual_abundancy_equation=False zero_pairs=[(5, 7)]
+N=35 W=2352 actual_abundancy_equation=False zero_pairs=[(5, 7)]

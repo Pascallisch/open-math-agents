@@ -1,0 +1,5 @@
+marks=5^1,7^1 T=2^1 shift=4 split_output_primes=[]
+marks=317^4,631^1 T=1061^1 shift=157 split_output_primes=[59]
+marks=317^6,631^3 T=1009^2 shift=157 split_output_primes=[37, 9181]
+marks=317^4,631^4 T=1051^1 shift=157 split_output_primes=[263]
+Both parities: coincident pairs (2,157) and (158,12403); three contrasting pairs have distinct fields.

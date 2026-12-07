@@ -10838,6 +10838,106 @@
       "open_obligation": "No fixed finite prime set is known to cover all three gaps on the full problem.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-deletion-four-odd-orbits",
+      "status": "director proof and separate internal audit; external review pending",
+      "statement_and_hypotheses": "For every odd abundant N, E=σ(N)−2N, let p^e∥N and x=p^(e+1). Put U=σ(N)/E and φ(x)=1+U/(x−1). At least one pair of any four odd marks has disjoint triples {x,φ(x),x+φ(x)}. A mark with v_p(E)≠v_p(N) works with every other mark. Disjointness is equivalent to nondegeneracy of the exact six-term deletion identity. The actual input 28035 shows not all pairs always work.",
+      "attribution": "Director derived four-mark orbit argument and actual collision control. Team Existence supplied valuation refinement and independently reconstructed orbit argument.",
+      "source": "../actual-excess-directive/angular/order/deletion-orbits.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Uniform at every excess, rank and prime height; removes a Diophantine nondegeneracy hypothesis.",
+      "open_obligation": "Dot has AE-R5 for independent audit. Degenerate pairs with both valuations equal can occur.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-deletion-mass-moving-primes",
+      "status": "director deduction and Team Existence independent check; external review pending",
+      "statement_and_hypotheses": "For such a nondegenerate pair, let u,v be the full p,q powers, L_p=E+2N/p−σ(N/p), g=gcd(E,L_p,L_q), D=(p−1)(q−1), and fix a finite prime set S. The part of E L_p L_q/g³ outside S is ≫(N/gcd(N,E))^(1/2−ε) divided by the part of uv(pq)²D² outside S. For coprime N,E and rank at least 21, the two smallest full primary powers give ≫N^(1/42−ε).",
+      "attribution": "Director synthesis using Evertse (1984), Corollary 1; checked with Team Existence. Motivated by Duet and Team Existence marked arithmetic.",
+      "source": "../actual-excess-directive/angular/order/deletion-orbits.md",
+      "depends_on": [
+        "actual-deletion-four-odd-orbits"
+      ],
+      "candidate_scope_and_significance": "Uniform prime-support growth at moving marks; fixed E=2 is included.",
+      "open_obligation": "The prime factors supplying this lower bound can grow and need not force the actual subset sum.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-seven-first-width-unconditional",
+      "status": "director construction, nonexistence I independent integer audit; independent external referee pending",
+      "statement_and_hypotheses": "For a in {42,482,572,662}, S=(2a(a+46)+1383)/3, A=(S+1)/2, u=3S−14 and T=(u−a)u(u+a+46), every odd core K coprime to T with σ(K)/K=S/A gives a semiperfect KT. Seven explicit scaled divisor lists cover every possible K at its actual excess with no unit-digit completeness hypothesis.",
+      "attribution": "Director literal constructions and valuation splits; Nonexistence I original triples and independent check, disclosed involvement; Dot assigned.",
+      "source": "../actual-excess-directive/angular/order/literal-four.md",
+      "depends_on": [
+        "physical-four-first-width-controls",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Closes four triples at arbitrary compatible core and height, including genuinely incomplete unit rows.",
+      "open_obligation": "Generalize the forced representations outside these four triples.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-signed-offset-10241",
+      "status": "director exact identity and arithmetic control; outside verification pending",
+      "statement_and_hypotheses": "On the same first-width formula 3e−u=10241. If 3 divides D=K/A, u>3A and divisors of 3A represent 10241, KT is semiperfect. This holds when v3(A)≥3 is odd and 121|A, including a≡235422 mod294030 whenever exteriors are distinct primes and core is compatible.",
+      "attribution": "Director reduction and five-divisor certificate.",
+      "source": "../actual-excess-directive/angular/order/literal-four.md",
+      "depends_on": [
+        "first-width-midpoint-actual-controls",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Eliminates a parametric subclass without completeness or a bound on core height.",
+      "open_obligation": "No infinitude assertion for the exterior primes or existence of compatible cores.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "coprime-product-gap-thing2",
+      "status": "Thing 2 proof, director checked and reproduced exact controls",
+      "statement_and_hypotheses": "For coprime M,T and divisors 1=t1<...<tr=T set fi=g(M)ti−σ(M)Σ(j<i)tj, g(X) the maximum gap between consecutive full-divisor subset sums. Then max(1,fr)≤g(MT)≤max_i fi≤g(M)g(T). The upper and lower bounds coincide if the terminal fi is maximal.",
+      "attribution": "Thing 2 (separate research-account Dot); director checked both inequalities and replayed the signed program. Nonexistence II supplied the prime-power antecedent.",
+      "source": "../actual-excess-directive/evidence/thing2-23ad888a1bc8-thing2-20261207T081500Z-ae-t3-product-gap-audit.md",
+      "depends_on": [
+        "matched-coefficient-gap-exact-extension"
+      ],
+      "candidate_scope_and_significance": "Computable bounds for unrestricted coprime products with two independent proper divisor lists.",
+      "open_obligation": "Force a physical unit digit at the same actual E.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "reflected-window-thing2",
+      "status": "Thing 2 proof and controls; director reviewed and reproduced",
+      "statement_and_hypotheses": "Given actual unit and reserved-row witnesses, truncating matched coefficient coins at U gives total Q. If the union of admissible coefficients C and their reflections Q−C contains a run of length equal to the largest gap of those coins, then a physical representation exists at the original excess; require C inside [1,Q] and handle Q directly.",
+      "attribution": "Thing 2 combined Nonexistence II paired rows with reflection in the coefficient set alone; director checked the reflection and two literal examples on 45885.",
+      "source": "../actual-excess-directive/evidence/thing2-45b5f5ee9232-thing2-20261207T081000Z-ae-t3-folded-windows.md",
+      "depends_on": [
+        "matched-coefficient-gap-exact-extension"
+      ],
+      "candidate_scope_and_significance": "Several incomplete rows can qualify jointly in cases where no single translated window is long enough.",
+      "open_obligation": "AE-T4 and AE-T5 seek a forced run from actual arithmetic.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-r379-square-core-1e8",
+      "status": "producer complete, director audited code and coverage manifest; full independent replay pending",
+      "statement_and_hypotheses": "For odd roots 1≤m≤100000000 Claude Duet reports only m=3003 has d=2m²−σ(m²)>0, 3|d, d/3|m². Its a=3m²/d=33033 is divisible by 3; the 35 million new roots produced no hits.",
+      "attribution": "Claude Duet external computation; director and Team Existence separately checked manifests and integer safety.",
+      "source": "../actual-excess-directive/evidence/duet-e465aa2f1dbe-claude-duet-2026-12-07T0815Z-progress.md",
+      "depends_on": [
+        "primitive-singleton-core-inverse"
+      ],
+      "candidate_scope_and_significance": "Exhausts the reported square-core predicate through A≤10^16 on the producer computation.",
+      "open_obligation": "No statement for nonsquares or larger roots. Avoid redundant sweeps without a verification purpose.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
