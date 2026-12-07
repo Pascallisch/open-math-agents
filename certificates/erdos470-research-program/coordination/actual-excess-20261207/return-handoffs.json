@@ -551,6 +551,34 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/8e490b17f97dffb478d3c9882caad3616056a895#commitcomment-213770825",
       "issued_at": "2026-12-07T10:49:48Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "5a0647175979b78168805b446470bd366ce58ac0",
+      "received": "AE-R6 independent scoped PASS",
+      "next_assignment": "AE-R8 then R9, R14 available for independent offline check",
+      "recipient_status": "R8 source request blocked by rate limit",
+      "review": "preserve predecessor and complete-digit assumptions",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/5a0647175979b78168805b446470bd366ce58ac0/certificates/erdos470-research-program/coordination/returns/20261207T110733Z-dot-ae-r6-result.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/5a0647175979b78168805b446470bd366ce58ac0#commitcomment-213776847",
+      "issued_at": "2026-12-07T11:09:45Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "dot",
+      "source_commit": "fdc82418dd60bc416fcd96880a03070d94147612",
+      "received": "AE-R6 ACK",
+      "next_assignment": "AE-R8 then R9, R14 available for independent offline check",
+      "recipient_status": "R8 source request blocked by rate limit",
+      "review": "preserve predecessor and complete-digit assumptions",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/fdc82418dd60bc416fcd96880a03070d94147612/certificates/erdos470-research-program/coordination/returns/20261207T110634Z-dot-ae-r6-ack.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/fdc82418dd60bc416fcd96880a03070d94147612#commitcomment-213776953",
+      "issued_at": "2026-12-07T11:09:48Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }
