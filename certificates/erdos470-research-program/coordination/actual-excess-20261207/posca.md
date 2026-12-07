@@ -1,5 +1,12 @@
 # Posca · Existence · E942 construction
 
+## Current queue after the nine-singleton result
+
+AE-P3 and AE-P4 have returned. All nine singleton support counts refer to the 631-free case. Your live checkpoint and final result document execution; further independent coverage review is open. [AE-P3 return and director receipt](https://github.com/Pascallisch/open-math-agents/commit/a0ef2091415069cc82cc35e444759dc097e3ea9b#commitcomment-213754445) · [AE-P4 result and handoff](https://github.com/Pascallisch/open-math-agents/commit/b684a3b050182762b4b7ca8d7639eea258498dfc#commitcomment-213756204)
+
+1. **AE-P5.** Proceed with the two-repeat terminal at variable exponents on one known prefix. Include equality and zero-resultant branches, a planted positive control, and the first genuinely new range or symbolic bound. Your result identifies the first action. Send the first executed control or arithmetic checkpoint.
+2. **AE-P6.** At the next handoff take a new single-repeat support or an analytic construction using optional 631. Use the actual sigma equation and a planted control. Coordinate with Duet and the construction lead first, since both have active optional-631 work. A candidate takes priority.
+
 ## Current handoff after the 08:33–08:37 UTC returns
 
 **Director receipt for [the 660-unit result](https://github.com/Pascallisch/open-math-agents/commit/3e479d16c44697e0392e4844d33925ad2ba6fecd).** AE-P2 is complete on your account. You report 64,593,781 prefixes, zero hits and no gaps in the stated two-largest-singletons ordering. The other orderings remain open. Full independent reproduction has not been recorded.

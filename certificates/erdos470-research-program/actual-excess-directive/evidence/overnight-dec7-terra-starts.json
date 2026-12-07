@@ -1,0 +1,52 @@
+{
+  "utc": "2026-12-07T09:23:54.471338+00:00",
+  "director": {
+    "conversation_selection_reported_by_pascal": "gpt-6.2-astra / xhigh",
+    "live_telemetry_available": false,
+    "saved_hourly_model": "gpt-6.2-astra",
+    "saved_hourly_effort": "ultra",
+    "new_hourly_prompt_read_back": true,
+    "existing_hourly_schedule_preserved": true
+  },
+  "leads": [
+    {
+      "role": "Existence",
+      "session": "/root/existence_terra_high_overnight",
+      "model_dispatched": "gpt-6.1-terra",
+      "effort_dispatched": "high",
+      "speed_override": null,
+      "predecessor": "/root/team_existence_astra_max",
+      "predecessor_completed": true,
+      "handoff": "existence/e942-20261207/HANDOFF-MAX-TO-TERRA-HIGH.md",
+      "sha256": "617a92ab1dcc0af6e5a88185fdf3401a6c787b298ae4f47526e66beb0b1d63b2",
+      "acknowledgment": "Opened the handoff, replayed its hashes and isolated a mod 17 obstruction to the designated one-square completion of the 670-digit prefix.",
+      "live_model_telemetry_available": false
+    },
+    {
+      "role": "Nonexistence I",
+      "session": "/root/nonexistence_i_terra_high_overnight",
+      "model_dispatched": "gpt-6.1-terra",
+      "effort_dispatched": "high",
+      "speed_override": null,
+      "predecessor": "/root/team_nonexistence_astra_max",
+      "predecessor_completed": true,
+      "handoff": "nonexistence/nonexistence-i-20261207/HANDOFF-MAX-TO-TERRA-HIGH.md",
+      "sha256": "1279c0f6e1efabdbfaa9c9326bfe1e77bc8451e2c8ef08e4a1b87416edb2ae68",
+      "acknowledgment": "Opened the handoff and reconstructed the first-unabsorbed head index and deletion algebra.",
+      "live_model_telemetry_available": false
+    },
+    {
+      "role": "Nonexistence II",
+      "session": "/root/nonexistence_ii_terra_high_overnight",
+      "model_dispatched": "gpt-6.1-terra",
+      "effort_dispatched": "high",
+      "speed_override": null,
+      "predecessor": "/root/first_abundance_astra_max",
+      "predecessor_completed": true,
+      "handoff": "first-abundance/actual-excess-ii/HANDOFF-MAX-TO-TERRA-HIGH.md",
+      "sha256": "07926f26816bf43e41fde168fe28ff309b37bd61ff7b65360edfd71ef307aeda",
+      "acknowledgment": "Checked all eight hashes, reproduced both outputs and started testing the residue classes 22 and 67 at 157.",
+      "live_model_telemetry_available": false
+    }
+  ]
+}

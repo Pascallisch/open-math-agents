@@ -1,0 +1,62 @@
+{
+  "current_directive": "actual-excess-20261207/PROGRAM.md",
+  "standing_codex_count": 4,
+  "speed": "standard/default",
+  "standing_codex": [
+    {
+      "role": "Director",
+      "session": "/root",
+      "responsibility": "synthesis, exact lease, original research and verification",
+      "reasoning_effort": "xhigh",
+      "saved_automation_reasoning_effort": "ultra",
+      "effort_evidence": "Pascal reports selecting Extra High for the director conversation. The existing hourly task still reports Ultra in its separately saved setting.",
+      "model": "gpt-6.2-astra"
+    },
+    {
+      "role": "Existence",
+      "session": "/root/existence_terra_high_overnight",
+      "support": [
+        "Posca",
+        "Claude Duet"
+      ],
+      "reasoning_effort": "high",
+      "acknowledged": true,
+      "model": "gpt-6.1-terra",
+      "handoff": "existence/e942-20261207/HANDOFF-MAX-TO-TERRA-HIGH.md",
+      "handoff_sha256": "617a92ab1dcc0af6e5a88185fdf3401a6c787b298ae4f47526e66beb0b1d63b2"
+    },
+    {
+      "role": "Nonexistence I",
+      "session": "/root/nonexistence_i_terra_high_overnight",
+      "support": [
+        "Thing 1 (Dot)"
+      ],
+      "reasoning_effort": "high",
+      "acknowledged": true,
+      "model": "gpt-6.1-terra",
+      "handoff": "nonexistence/nonexistence-i-20261207/HANDOFF-MAX-TO-TERRA-HIGH.md",
+      "handoff_sha256": "1279c0f6e1efabdbfaa9c9326bfe1e77bc8451e2c8ef08e4a1b87416edb2ae68"
+    },
+    {
+      "role": "Nonexistence II",
+      "session": "/root/nonexistence_ii_terra_high_overnight",
+      "support": [
+        "Thing 2"
+      ],
+      "reasoning_effort": "high",
+      "acknowledged": true,
+      "model": "gpt-6.1-terra",
+      "handoff": "first-abundance/actual-excess-ii/HANDOFF-MAX-TO-TERRA-HIGH.md",
+      "handoff_sha256": "07926f26816bf43e41fde168fe28ff309b37bd61ff7b65360edfd71ef307aeda"
+    }
+  ],
+  "independent_researcher": "Gem",
+  "as_available": [
+    "local models including Nestor"
+  ],
+  "retired": [
+    "standing literature scout",
+    "independent theorist"
+  ],
+  "verification": "Director and Thing 1, disclose involvement and arrange an uninvolved reconstruction where necessary. Resolve all objections."
+}

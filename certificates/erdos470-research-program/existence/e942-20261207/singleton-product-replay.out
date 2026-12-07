@@ -1,0 +1,6 @@
+Mersenne terminal, singleton factors and all local square roots checked
+Q digits 3337, F sign +1, |F|/Q < 10^-572, full singleton output divides formal sigma; first and last square gcds 1
+Q digits 3337, F sign -1, |F|/Q < 10^-571, full singleton output divides formal sigma; first and last square gcds 1
+953 square output has inert prime 5023; positive candidate remains abundant after one deletion
+norm prime t = 39191150621196283748708160418337560643544422962656715289292925131322473003882089869747857745993515263487151043677692385299987474111345240763271771060515375536660786850081282486009000599028258853950676125523579
+norm square output digits 418, Gaussian witness 2, all seven compatible small squares and the 670-digit modulus verified

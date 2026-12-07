@@ -11141,6 +11141,70 @@
       "open_obligation": "Audit constants, nonvanishing and the role of fixed support. The fully varying equation remains open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "effective-mean-finite-actual-excess",
+      "status": "director synthesis, Nonexistence I independent verification and exact controls",
+      "statement_and_hypotheses": "For every deficient core and r≥2 distinct odd exterior primes of arbitrary positive heights, set b_i=p_i−1+1/σ(p_i^(v_i−1)), Y=(Σb_i−binom(r,2))/r² and C=max b_i. If Y≤S=σ(K)/(2K−σ(K)), actual E/N>(r−1)(r−2)(3r+1)/(6(C+1)^3). The full signed-mean inequality is in the proof.",
+      "attribution": "Director combines the literature scout’s convex singleton comparison, Dot’s consecutive spacing and Nonexistence I’s effective bases. Nonexistence I independently checked the effective-mean version.",
+      "source": "../actual-excess-directive/angular/order/centered-excess.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Constrains arbitrarily many prime powers of arbitrary height and span at the candidate’s actual excess.",
+      "open_obligation": "The region Y>S remains possible; membership in an excluded inequality is required for a candidate.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "affine-singleton-centered-variance",
+      "status": "exact algebraic identity and asymptotic, independently reconstructed by Nonexistence I",
+      "statement_and_hypotheses": "In the affine singleton expansion at rank r≥2, after the leading two coefficients vanish, the next equals (∏α/s²)[Var_ω(ω_i(β_i+1/2))−(1−Σω_i³)/12]. For common varying intercepts this yields the sharp lower bound in the proof under rational subpower-height hypotheses.",
+      "attribution": "Director generalizes Nonexistence I’s unequal-intercept step. Nonexistence I independently reconstructed the centered identity and the sharp rank-two control.",
+      "source": "../actual-excess-directive/angular/order/affine-excess-variance.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Handles general independent intercepts and unequal limiting scales in one coefficient test.",
+      "open_obligation": "A general candidate need not admit such a low arithmetic height affine parameterization.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dyadic-quantitative-sixth-density",
+      "status": "proof and marking counts checked internally; formal modulo 105 control and external audit standing",
+      "statement_and_hypotheses": "For dyadic prime blocks with heights 2,4,6 and q≥83, t=ω(R), k=Ω(R/gcd(R,σ(R))), V=Ω(R), and m sixth-power bases give 4t≤165k+82m and V≤110k+60m. The finite balanced control tests local conditions at both density endpoints.",
+      "attribution": "Nonexistence I quantitative refinement, founded on the director’s allocation and parity. Director checked incidence bounds and constants.",
+      "source": "../nonexistence/nonexistence-i-20261207/weighted-sixth-powers.md",
+      "depends_on": [
+        "dyadic-square-quartic-denominator"
+      ],
+      "candidate_scope_and_significance": "Includes arbitrary sixth powers and rigorously quantifies how much density a large rank requires.",
+      "open_obligation": "Higher heights or upper density above threshold; the balanced formal graph does not establish prime existence.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "physical-safe-supplier-prime-handoff",
+      "status": "Nonexistence II submission and Terra successor reconstruction under stated assumptions; external referee pending",
+      "statement_and_hypotheses": "On the specified mixed first-width j=1 safe-prime supplier and small-excess hypotheses, an actual miss in the construction with a small supplier forces a prime in the remaining coprime part exceeding the moving threshold in the source. The 157 extension for q≤107 uses the same q layer and has the weaker ordinary threshold.",
+      "attribution": "Nonexistence II Max proof, Terra High replay and 157 finite repair; director holds the handoff.",
+      "source": "../first-abundance/actual-excess-ii/arbitrary-safe-suppliers.md",
+      "depends_on": [
+        "physical-225-two-prime-sieve"
+      ],
+      "candidate_scope_and_significance": "Produces a conditional restriction on a whole prime factor using literal rows at the same excess.",
+      "open_obligation": "A sufficient criterion for all q or a distinct row for the 157 repair.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "existence-fixed-670-prefix-no-one-square",
+      "status": "Existence Terra proof; director independently checked full fixed prefix and the modulo 17 certificate",
+      "statement_and_hypotheses": "Let G be the exact factored prefix in the handoff, with 104σ(G) of 670 digits. No fresh prime r makes Q=Gr² a solution. Modulo 17 the quadratic for r has discriminant 12, a nonsquare.",
+      "attribution": "Team Existence Max constructed the prefix. Team Existence Terra found the obstruction. Director independently calculated the discriminant and every square class.",
+      "source": "../existence/e942-20261207/terra-square-obstruction.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Closes the whole one-square completion of G at every prime size before further search.",
+      "open_obligation": "Other prefixes and multiple additional square blocks remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

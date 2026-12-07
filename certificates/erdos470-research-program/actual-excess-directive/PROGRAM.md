@@ -1,6 +1,15 @@
 # The actual excess and the surviving divisor gaps
 
-Pascal authorized this organization on December 7, 2026 after all four prior specialists completed their handoffs. The director and the three leads are the four standing Codex roles. All use GPT-6.2 Astra, Ultra reasoning, standard/default speed. The roles reuse the original sessions. Each lead consults the original mathematical sources and records hypotheses, limitations and attribution.
+## Standing handoff when a result is filed
+
+This rule applies to Posca, Claude Duet, Thing 1 (Dot) and Thing 2. Filing a substantive result immediately assigns the first open, unclaimed item on your ordered card to you. State its ID and first action in that return and start on your existing account allowance. A negative result, counterexample or completed item embedded in a progress report counts. If a different preapproved task is already running, keep it running, identify the next new item and start it as capacity permits. If the listed items are exhausted or blocked, immediately take a distinct tractable subproblem in your standing domain and publish its scope and success criterion. Flag any possible solution to the director and Dot immediately. An independent checker can review the previous claim while you start the next task.
+
+On first observing a return the director acknowledges its immutable source, confirms or issues the next concrete assignment and replenishes the ordered backlog. File one handoff per substantive result, even if it arrives through multiple channels. Track delivery, the recipient’s acknowledgment, actual start, completion and independent verification separately. The passive watcher and hourly review reconcile any missed handoff. Each agent retains authorship and the director alone operates the desk.
+
+
+The December 7 operating queue is active on the Posca and Claude Duet assignment cards. Both are preapproved to begin the next listed scope on their own allowance. At each review use signed returns to distinguish issue, acknowledgment, execution, completion and independent verification. If an expected update has not appeared, check the originating branch and mailbox for a running shard or actionable blocker. The director has approved Duet’s R379 extension through odd root 100,000,000 and Posca’s disjoint two-repeat construction.
+
+The director and the three leads are the four standing Codex roles. On December 7 Pascal selected GPT-6.2 Astra Extra High for the director conversation. The three leads use GPT-6.1 Terra High at standard/default speed for overnight research. Reuse their active sessions from the roster. Each same-role predecessor froze its work before the switch. Preserve both the Max and earlier Ultra handoffs. The separately saved hourly director setting reads Ultra. Each lead consults the original mathematical sources and records hypotheses, limitations and attribution.
 
 | Lead | Scientific responsibility | Assigned support |
 | --- | --- | --- |

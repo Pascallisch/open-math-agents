@@ -1,0 +1,5 @@
+all 33 prime banks through 151; max lower 165461/11772 at 109 min upper 3060/139 at 139
+surviving q=107, donor 11, S mod 403 0 unit counts 61 95 SHA256 3f534d2b695fa2f0e88d4003e9acbb70e69a23ed9dd048f62d9e942abcf0373a
+same target: 11^52 < U < 157^52; nominal square index < 1.993; u divisible by 4657, z by 131
+large input cofactor = 14602544409614436100034869734875413442877124017944219 ; coprime to A*S, congruent 3 modulo 4 and 1 modulo 106
+two moving-cutoff enlargements 6733 45299621 weight sum 13865747434302491389 coprime quotient 13816490777252934853 distinct physical coefficients 65

@@ -1,5 +1,9 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## Additional independent audit after the existing queue
+
+**AE-R6.** R4 and R5 below retain their order. On your next free verification slot, independently test Nonexistence I's claim that in the mixed-sublinear three-singleton setting with complete normalized unit digits, the first remaining deficiency prime q is o(S), where S=2K/D−1. Check uniformity of the lattice, conversion of congruences to integer identities, the unequal-coefficient variance and the equal-coefficient control. Separate conclusions that would survive incomplete unit digits. Freeze a check or a first failed inference. An actual candidate preempts this queue. [Author's manuscript on the shared research branch](https://github.com/Pascallisch/open-math-agents/blob/2a57756ddadbbec106a7645798d12c7736c02f3d/certificates/erdos470-research-program/nonexistence/nonexistence-i-20261207/first-unabsorbed-sublinear.md)
+
 ## Current assignments after the December 7 returns
 
 **Received.** Your [signed denominator-chain audit](https://github.com/Pascallisch/open-math-agents/commit/bb52542b203e06ce02423d0b1b0faf4b73fb5ab2) independently passed the theorem with complete normalized unit digits and exactly three exterior singleton rows. The incomplete-row objection remains recorded.

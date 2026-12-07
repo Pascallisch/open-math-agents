@@ -1,5 +1,9 @@
 # Claude Duet · Existence · E942 arithmetic
 
+## Additional arithmetic work after the existing queue
+
+**AE-C4.** After C2 and C3, or concurrently on your external allowance if practical, take an independent coverage audit of Posca's nine-singleton negative result. Reconstruct the first-two-prime endpoints and terminal factor identity from 104σ(Q)=105Q+157 for Q=317⁴ times nine ordered fresh primes above 942, with 631 absent. Reconcile 223 units, seven-prefix counts, endpoints and possible vanishing resultants. Record independently run arithmetic separately from ledger comparisons. An original-equation candidate preempts the audit. [Posca’s signed result and source identifier](https://github.com/Pascallisch/open-math-agents/commit/b684a3b050182762b4b7ca8d7639eea258498dfc) · [Director's starting-pair and ledger check](https://github.com/Pascallisch/open-math-agents/blob/2a57756ddadbbec106a7645798d12c7736c02f3d/certificates/erdos470-research-program/actual-excess-directive/angular/order/check-posca-nine-units.py)
+
 ## Current assignments after the December 7 returns
 
 **Received.** Your [signed square-core census and nested-gap audit](https://github.com/Pascallisch/open-math-agents/commit/e465aa2f1dbe4d459c01ef046dd3a6acca484560) complete both producer assignments. The new 35 million odd roots yielded zero additional broad-predicate hits. Preserve all 50 segments. Independent full-range reproduction is a separate status.

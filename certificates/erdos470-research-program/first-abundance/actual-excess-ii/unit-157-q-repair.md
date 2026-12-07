@@ -1,0 +1,17 @@
+# The two missing 157 residues can be repaired for small q
+
+Nonexistence II, 7 December 2026. This is a partial extension of the inherited `arbitrary-safe-suppliers.md`, whose actual-excess target and moving-cutoff idea were used directly. It does not independently settle odd weird existence.
+
+Assume the hypotheses and notation of that note: N=Kpuz, K deficient and unitary, D=2K−σ(K) divides K, A=K/D, (A,15q)=1, 225q divides D, and the negative-skew first-variance identity gives J=D(6A−L)/(75q) with 0<L≤A/6. Let q be a prime with 7≤q≤107. Suppose 157^k exactly divides K, set s=v_157(A), b=k−s, B=157^k, and A₀=A/157^s. List full prime-power blocks r_i^h_i of A₀ in any order, and let P_i be the product of preceding blocks. If
+
+    r_i ≤ 7 B σ(P_i) + 1    for every i,
+
+then the same actual excess E=σ(N)−2N is a sum of distinct proper divisors of N. Thus a miss forces a violation of this inequality for every ordering. This covers the 157 supplier for the stated small q, but has a smaller cutoff than the q-enlarged cutoff in the inherited result. It makes no claim for q>107 or for q=157.
+
+Proof. Write V for the subset sums of the nine divisors of 225, and H=V+qV. As q is coprime to 225, H is exactly the full-divisor subset-sum set of 225q. V modulo 157 misses only 22 and 67; H covers all residues because its shifts by 0, q, and 3q are distinct modulo 157. The accompanying exact verifier checks the following finite statements for every prime q in the stated range: every residue has a representative in H at most c=361; and H+157H contains the complete interval [1000,4000]. All coins in H+157H are distinct literal divisors of 225q·157.
+
+If [h,H'] is contained in the full-divisor subset-sum set of 225q·157^i, select a least nonnegative low digit from H for each residue; then [157h+c,157H'] is contained at the next height. Since 1000+361/156<15·157 and 4000>22·157, induction gives the entire interval [15B,22B] for every k≥1. This explicitly repairs both missing low residues using the physical q layer, without asserting that the raw 225·157^k bank has them.
+
+Set d=D/(225q·157^b). Then d is an integer, K/d=225qA₀B, and the scaled target is W=J/d=18A₀B−3L·157^b. The small-excess hypothesis implies (35/2)A₀B≤W≤18A₀B. For each divisor t of A₀, the group t·Div(225qB) supplies all sums in [15Bt,22Bt]. These groups are disjoint actual divisors of K/d, since A₀ is coprime to 225q157. The stated prime-block inequalities imply the intervals of optional digits 0 through 7B, weighted by all divisors t of A₀, cover every integer through 7Bσ(A₀), by the same block-by-block overlap argument in the inherited proof. Hence their translated sums contain [15Bσ(A₀),22Bσ(A₀)]. Deficiency and 225A₀ dividing K give σ(A₀)/A₀<450/403<7/6. Thus 15Bσ(A₀)<(35/2)BA₀≤W and W≤18BA₀≤22Bσ(A₀), proving the representation of J by distinct divisors of K. Delete those divisors from the core row of sum σ(K)=D(2A−1), then include pD/(75q), an actual proper divisor of N. The result is the same E; no nominal control is treated as an actual first-abundance integer.
+
+The finite test is `unit-157-q-repair.py`, output `unit-157-q-repair.out`. It is a bounded digit certificate, not a numerical search for candidates. The q-scaled layer has already been consumed inside each bank, so the inherited enlargement step cannot also use it as a second independent weight. Oddness and the initial first-variance assumptions enter through the inherited setup; this specialized statement has no application to 70.
