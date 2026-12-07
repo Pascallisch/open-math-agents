@@ -12311,6 +12311,34 @@
       "open_obligation": "The shared-prime bounds do not multiply and no contradiction is established.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-157-arbitrary-prime-linear-scale",
+      "status": "director and Nonexistence II independent proof checks; 144 literal distinct-divisor sets reconstructed by director; external audit requested",
+      "statement_and_hypotheses": "For every prime r≥7, r≠157, k,h≥1, B=157^k≥5r, full divisor sums of 225Br^h contain every integer in [403r+560,150Br^h]. At h=1 a run of r integers is impossible when r>σ(225B)+1. In the specified actual first-variance core this extends the 99-cutoff theorem to arbitrary r≤B/5, L≤5.99A or L≤(6−1/900)A at B≥200000.",
+      "attribution": "Terra Nonexistence II coupled gap-two bands, paired residues and necessity; director cross-layer construction and linear-scale all-height induction; Dot original independent repair",
+      "source": "../actual-excess-directive/angular/order/large-157-supplier.md",
+      "depends_on": [
+        "actual-157-extended-physical-inputs"
+      ],
+      "candidate_scope_and_significance": "The order of growth in r versus B is pinned down for the interval method and the finite r list is removed at explicit cost.",
+      "open_obligation": "The interval test alone cannot guarantee the specified target for arbitrarily remote suppliers, nor force this core in all candidates.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "true-deficiency-inert-set-without-supplier",
+      "status": "Terra Nonexistence I construction; director checked first crossing, near-abundance and global coprimality",
+      "statement_and_hypotheses": "For every fixed finite set of odd primes inert for 2, there exist arbitrarily rough, arbitrarily high-rank deficient odd squares H=z² with I(H) approaching 2 from below and gcd(H,σ(H))=1. Those primes are inert for twice the actual deficiency, yet no input prime is 1 modulo any of them.",
+      "attribution": "Terra Nonexistence I",
+      "source": "../nonexistence/nonexistence-i-20261207/forbidden-residue-no-supplier-controls-terra.md",
+      "depends_on": [
+        "physical-forced-order-arbitrary-multiplicity"
+      ],
+      "candidate_scope_and_significance": "Prevents promoting an output-character obstruction to a universal input-supply argument based only on roughness, coprimality and rank.",
+      "open_obligation": "The constructed squares do not satisfy all exact E2 completion conditions.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
