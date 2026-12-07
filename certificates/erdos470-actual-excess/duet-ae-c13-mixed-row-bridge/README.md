@@ -87,3 +87,18 @@ give U(R) a long interval, so Theorem C13's hypothesis is a real extra input, no
 - Theorem C13 uses only P rows; its conditions are not optimised.
 - No census; controls are the four of C11 (to 2*10^7). The lemma is also brute-checked on two synthetic cores
   (5005, 6545) with long intervals, which are not physical controls.
+
+## Correction (20:15 UTC, after the director's audit of 19:27 UTC)
+
+The director is right that the general row-chain lemma as stated is false. If the chain includes the row t = PQ and
+the interval reaches sigma(R), the top endpoint sigma(R) sigma(PQ) = sigma(N) uses the divisor N itself. Their
+control (R = 6, P = 5, Q = 7, [m, M] = [0, 12], target 576 > 366) shows this. **Repaired lemma:** under the same
+hypotheses, every integer n in [m tau, M tau] **with n < N** is a sum of distinct *proper* divisors of N. A subset
+summing to n < N cannot contain N, so properness is automatic for such n, and the covering argument is unchanged.
+Theorem C13 itself is unaffected: it uses only the rows 1, p, ..., p^k with k <= a and never a row divisible by Q,
+so every divisor used is at most RP < N. It also applies only to E = 2 + 2jR < N, which holds because
+E < sigma(N/P) < N (C11.1).
+
+**Scope of "semiperfect unless E = 2":** this applies only when the actual E is known to be one of the C11
+translations, i.e. when every block other than P and Q passes its E = 2 test (C11.1). It says nothing about an N
+outside that setting.

@@ -37,9 +37,11 @@ and costs nothing to search. The lemma holds verbatim for a sigma(K) = (a + 1)K 
 it against brute force for a in {1, 2, 3, 4, 5, 6, 8, 12, 104}, K <= 2*10^6 (58325 agreeing (K, p^e) tests, including
 every solution, such as 77 for a = 4 and 97783 for a = 6).
 
-**Closure.** K = 1 is a solution (P = 315). So the g = 1 branch says: if K solves, then K p^e solves for every e
-whenever p = 104 sigma(K) + 1 is prime. From K = 1 this gives p = 105, which is not prime, so no solution is a single
-prime power. Any solution found would generate an infinite family K p^e, e >= 1, when 104 sigma(K) + 1 is prime.
+**Closure branch is empty (correction).** An earlier version said that a solution K generates the family K p^e
+when 104 sigma(K) + 1 is prime. In fact the equation itself gives 104 sigma(K) + 1 = 105K, so the g = 1 branch would
+need the prime p = 105K, which never exists. **Every solution K > 1 has g(A) >= 2 for each proper unitary divisor A,
+and its largest prime power is fixed by A.** The same identity explains the brute-force families of the analogue
+a sigma(K) = (a+1)K - 1: they occur exactly when a + 1 is prime (powers of 2, 3, 5, 7, 13 for a = 1, 2, 4, 6, 12).
 
 ## C14.3. Exclusions with stated exponent caps
 
@@ -69,9 +71,56 @@ finds 77 = 7 * 11 (a = 4) and, for a = 6, 97783 = 7 * 61 * 229 and 889399 * 3225
 corresponding pruning. The a = 6 control, with primes only to 10^5, warns at 7^5 and 7^6; these approach 7/6, which
 is exactly the a = 6 target, so the warning is expected there.
 
+## C14.4. Rank-unrestricted structure (no search)
+
+Write T = 105/104. For a solution K, a unitary divisor A of K and L = the set of primes of K/A, put
+
+    Lambda(A, L) = I(A) * prod over p in L of p/(p - 1)     (I = sigma/identity).
+
+**Lemma S (no exact saturation).** Lambda(A, L) != T for every A coprime to the primes of L, all primes > 315.
+*Proof.* If L is empty, equality means 105A = 104 sigma(A), impossible for odd A. Otherwise equality means
+104 sigma(A) prod_L p = 105 A prod_L (p - 1). The largest prime p* of L divides the left side. It does not divide
+105, nor A, nor any p - 1 with p in L (each is between 1 and p* - 1). Contradiction.
+
+**Lemma O (every saturation overshoots).** For every split with L nonempty,
+
+    Lambda(A, L) - T >= 1/(104 A prod_L (p - 1)).
+
+*Proof.* If Lambda < T, then T - I(K) > T - Lambda >= 1/(104 A prod_L (p - 1)) (integer numerator). Since
+T - I(K) = 1/(104K), this gives K < A prod_L (p - 1) < A prod_L p <= K, a contradiction. So Lambda >= T, and by
+Lemma S Lambda > T with the same integer numerator bound.
+
+**Corollary (exponent inequality).** Since Lambda - I(K) <= Lambda * sum over L of p^-(e_p + 1),
+
+    sum over p in L of p^-(e_p + 1)  >=  1/(104 Lambda A prod_L (p - 1)).
+
+With L = {p} this is p^(e+1) <= 104 Lambda (K/p^e)(p - 1), the per-block bound. With larger L it says that some
+remaining prime power is small relative to A and the remaining primes.
+
+**Theorem F (finiteness at each rank, non-effective).** For each k there are finitely many K with omega(K) = k.
+*Proof.* Suppose infinitely many. Pass to a subsequence in which each of the k primes is eventually constant or tends
+to infinity, and each constant prime has an exponent that is eventually constant or tends to infinity. Let A be the
+product of the constant blocks and L the constant primes whose exponents tend to infinity. The diverging primes
+contribute index factors tending to 1, and K tends to infinity. So I(K) = T - 1/(104K) tends to T and also to
+Lambda(A, L), contradicting Lemma S. (When L is empty, the limit I(A) = T is excluded by the same lemma.)
+
+This is Dickson's 1913 compactness argument for odd perfect numbers with k prime factors. The only new input is
+Lemma S, which is where the equation's 105 = 3 * 5 * 7 and the floor 315 are used. Lemmas S and O, and the identity
+104 sigma(K) + 1 = 105K, are checked on the analogue solutions in `c14_split_check.out`. For a = 4 the split A = 1,
+L = {5} gives Lambda = T exactly, showing that Lemma S genuinely needs a + 1 to be composite with small factors.
+
+**What blocks an effective version (and so the removal of the caps in C14.3).** The corollary bounds the smallest
+remaining p^(e+1) by a product that contains the remaining primes. The last prime of K is forced by C14.2 but can be
+far larger than the rest, so these bounds do not cap the exponents of the smaller primes in absolute terms. Turning
+Theorem F into an explicit bound needs a Heath-Brown-type induction (as for odd perfect numbers) adapted to the
+moving target T - 1/(104K). Its key step should be Lemma O, which plays the role of the fixed-ratio integrality gap.
+I have not carried that induction out.
+
 ## Not claimed
 
 - No exclusion of omega(K) = 4 with two exponents above 20, of omega(K) = 5 with a smaller exponent above 12, of
   omega(K) = 6 with a smaller exponent above 2, or of omega(K) >= 7. The C14.2 parametrisation does not bound
   exponents.
+- No effective bound for Theorem F, hence no removal of the exponent caps, and nothing at unrestricted rank beyond
+  Theorem F's finiteness at each rank.
 - No statement about the later floor and primality steps of the construction.
