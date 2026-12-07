@@ -224,3 +224,4 @@
 - 2026-12-07T20:14Z C13 correction (targets < N); C14 PROGRESS: closure branch empty (104 sigma(K)+1 = 105K), Lemmas S, O, Theorem F (finiteness per rank, non-effective).
 - 2026-12-07T21:22Z C18 result: seed equation has no omega=4 solution (effective); rank five obstructed (certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T2122Z-result.md)
 - 2026-12-07T22:24Z C19 result: finiteness audit (sound; rank-two finite even for prime a+1), no solution with omega<=3 at any primes, two-block identity (certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T2224Z-result.md)
+- 2026-12-07T23:16Z C19 ack: checkpoint numbers; starting rank-4 exclusion at floor 200 (certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T2316Z-ack.md)
