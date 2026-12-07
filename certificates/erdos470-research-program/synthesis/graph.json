@@ -12419,6 +12419,104 @@
       "open_obligation": "The other prime factors and the large-excess alternative remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "linear-true-excess-two-block",
+      "status": "proved by director; independent Terra I/II reconstructions; external adjudication pending",
+      "statement_and_hypotheses": "For coprime 0<A<B, odd primes p<q prime to B, and positive exponents a,b giving a strict rational crossing in both immediate deletions, let C=Aσ(pᵃqᵇ)−Bpᵃqᵇ>0. Then pᵃqᵇ<16⁶ max(B⁶,B⁴C).",
+      "attribution": "Director and both Terra Nonexistence leads; denominator-only and exact-shift predecessors credited in the manuscript",
+      "source": "../actual-excess-directive/angular/order/linear-shift-two-block.md",
+      "depends_on": [
+        "true-shift-two-block-sixth-power",
+        "strict-rational-two-component-denominator-bound"
+      ],
+      "candidate_scope_and_significance": "Uniform in both exponents and linear in the true shift at fixed B.",
+      "open_obligation": "Study additive repairs at a large positive shift.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "seventh-root-or-large-true-excess",
+      "status": "director physical transfer; hypotheses independently audited by Terra I",
+      "statement_and_hypotheses": "For any two full prime-power components of a least odd weird N with complementary m, E=σ(N)−2N and g=gcd(σ(m),2m), N<16⁶ max(64m⁷/g⁶,16m⁵E/g⁵). In particular gE≤4m² implies m>(g⁶N/32⁶)^(1/7).",
+      "attribution": "Director with Terra I and II arithmetic reconstructions",
+      "source": "../actual-excess-directive/angular/order/linear-shift-two-block.md",
+      "depends_on": [
+        "linear-true-excess-two-block",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "No remaining-rank or exponent bound, with an explicit alternative when the cofactor inequality fails.",
+      "open_obligation": "Control the actual excess for the surviving cofactor choices.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "cubic-square-resonant-sharp-shift",
+      "status": "director result checked by the two Nonexistence leads in their stated scopes; physical cutoff from Terra I; six exact rational prime controls reproduced",
+      "statement_and_hypotheses": "At a strict ordered (3,2) crossing with D=B−A, λ=Dp−B>0, J=Apq−B(p−1)(q−1) and λJ=D², λ=1, J=D² and C≥1746326, sharp at (29,2399,83/86). Odd physical cofactors must be square and have E>5674525. In the high-product low-shift nonresonant region the manuscript gives T<8B³C.",
+      "attribution": "Director, Terra Nonexistence II and Terra Nonexistence I",
+      "source": "../actual-excess-directive/angular/order/cubic-square-resonance.md",
+      "depends_on": [
+        "linear-true-excess-two-block"
+      ],
+      "candidate_scope_and_significance": "Excludes the entire equality at odd reduced B, including the 942 construction.",
+      "open_obligation": "Is there any physical realization at large E?",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "three-squared-primes-crossing-semiperfect",
+      "status": "explicit finite arithmetic certificate with independent director replay",
+      "statement_and_hypotheses": "The fixed 170-digit positive N=315Q in this certificate has 18 distinct prime divisors and is semiperfect. Its exact excess has a representation by 328 distinct proper divisors. Its nearby negative control is deficient.",
+      "attribution": "Terra Existence constructed and certified the inputs and their divisor sum; director independently checked both signs and verified all 328 coins",
+      "source": "../existence/e942-20261207/terra-three-square-semiperfect.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Closes the actual positive input passing the support filters.",
+      "open_obligation": "Controls do not produce an exact 942 crossing.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-singleton-after-three-square-prefix",
+      "status": "exact finite-prefix proof rechecked by director",
+      "statement_and_hypotheses": "From the fixed 14-base auxiliary prefix, two fresh singleton blocks cannot reach the construction target or either of the two listed positive defects. The extremal upper bound on the sum of the two bases is below the least simultaneous residue.",
+      "attribution": "Terra Existence derivation and exact replay by director",
+      "source": "../existence/e942-20261207/terra-three-square-two-singleton.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Excludes every pair of new singleton primes on this specific prefix.",
+      "open_obligation": "Other terminal multiplicities and other prefixes remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-row-true-excess-short-q",
+      "status": "conditional representation theorem and independently replayed physical example",
+      "statement_and_hypotheses": "For a physical N=Kq², if proper-divisor subset sums of K contain δ and t=(E−q²δ)/(q+1) with E the actual excess, then t+qt+q²δ represents E. An interval and one residue suffice as specified; 342225 has an explicit seven-coin certificate at E=1983.",
+      "attribution": "Terra Nonexistence II, earlier team control and director replay; related matched-row work by Thing 2",
+      "source": "../first-abundance/actual-excess-ii/short-q-two-repair.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Available even when σ(q²) does not divide 2K.",
+      "open_obligation": "Fully unmatched digits may be necessary.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-r9-complement-size-independent-pass",
+      "status": "independent external referee PASS on the pinned theorem and its conditional transfer",
+      "statement_and_hypotheses": "Dot reconstructed both determinant estimates, certified the 209-digit prime and reproduced the separation M/z>10¹³³ for each full block z in the fixed-prefix equation, with unrestricted residual rank. The physical transfer retains strict deficiency and the specified separator hypotheses.",
+      "attribution": "Dot (Thing 1), no previous involvement, reporting an independent reconstruction",
+      "source": "https://github.com/Pascallisch/open-math-agents/blob/b2007ad0072abe0c7f99d974e6523834b0dd0148/certificates/erdos470-research-program/coordination/returns/20261207T131015Z-dot-ae-r9-result.md",
+      "depends_on": [
+        "e942-complement-size-unrestricted"
+      ],
+      "candidate_scope_and_significance": "External review of a finite-prefix restriction valid at arbitrary remaining rank.",
+      "open_obligation": "The global odd weird problem remains open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
