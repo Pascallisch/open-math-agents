@@ -1,0 +1,3 @@
+X 3000000 primitive odd 557 pairs 5285
+max over pairs of min(P,Q)/((p+q) sigma(R)): 0.723214
+min over N>=1e5 of R sqrt(p+q)/N^(1/4): (1.9304286292289818, 131625, {3: 4, 5: 3, 13: 1}, 3, 5, 1014)

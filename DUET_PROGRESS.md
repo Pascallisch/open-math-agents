@@ -200,3 +200,8 @@
 - E = 2 forces exact exponents a = v_3(sigma(M)+4) and b = v_p(sigma(M_p)+2p-2), a two-adic balance, and blocks below sqrt(2N)+p.
 - Four strictly primitive odd controls show each is not implied by S1 and S2; mod-3 rule and no-supplier identified as consequences.
 - Return: certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T1623Z-result.md
+
+## 2026-12-07T17:16Z AE-C10 result, AE-C11 started
+- Two blocks: min(P,Q) < (p+q)sigma(R) + DE/max(P,Q); cofactor R > N^(1/4)/(2^(7/4) sqrt(p+q)) for N >= 2(r-1)^2E^2, effective.
+- Director's all-but-one claim checked (needs N nonsquare). C9 single-odd-block corollary credited to cyclotomic-order.md.
+- Return: certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T1716Z-result.md
