@@ -195,3 +195,8 @@
 - Perfect powers F_x(a), x < 200, a <= 20000: only 11^2 (L = 11, excluded by C7.7).
 - So at most one base below 200; abundance then needs at least 31 (with 3) or 166 (without 3) bases above 200.
 - Return: certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T1530Z-result.md
+
+## 2026-12-07T16:23Z AE-C9 result, AE-C10 started
+- E = 2 forces exact exponents a = v_3(sigma(M)+4) and b = v_p(sigma(M_p)+2p-2), a two-adic balance, and blocks below sqrt(2N)+p.
+- Four strictly primitive odd controls show each is not implied by S1 and S2; mod-3 rule and no-supplier identified as consequences.
+- Return: certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T1623Z-result.md

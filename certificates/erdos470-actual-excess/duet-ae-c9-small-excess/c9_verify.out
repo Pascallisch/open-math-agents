@@ -1,0 +1,4 @@
+1575 {3: 2, 5: 2, 7: 1} E=74 primitive S1 S2 v3exact nosupplier not2adic blocks: {5: False, 7: False}
+20881875 {3: 1, 5: 4, 7: 1, 37: 1, 43: 1} E=22874 primitive S1 S2 v3>a nosupplier not2adic blocks: {5: False, 7: False, 37: False, 43: False}
+6601725 {3: 2, 5: 2, 13: 1, 37: 1, 61: 1} E=89102 primitive S1 S2 v3exact supplier not2adic blocks: {5: True, 13: False, 37: False, 61: False}
+9181575 {3: 2, 5: 2, 13: 1, 43: 1, 73: 1} E=7202 primitive S1 S2 v3exact supplier 2adic blocks: {5: True, 13: False, 43: False, 73: False}
