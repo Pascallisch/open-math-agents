@@ -1,5 +1,9 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## AE-R13 · cross-family synthesis
+
+After R12, or on a free independent slot, challenge the dominant-block small-even-excess theorem and the excess-twelve case. Inspect the quarter-power threshold, the inverse prime recovered from the half-deficiency, the ramification argument and every physical partition of 12. Try to invalidate a deduction by changing a stated hypothesis. Preserve your untouched reconstruction and signed verdict. [Pinned argument](https://github.com/Pascallisch/open-math-agents/blob/094fb5b1e3100d0cb245aa8f02ad9e2d9f222bfb/certificates/erdos470-research-program/actual-excess-directive/angular/order/dominant-small-even.md).
+
 ## AE-R12 · independent excess-eight review
 
 On the next free audit slot, independently reconstruct the odd weird witness criterion for p²(p²−3p+1), the dominance converse, Pell descent at 5, the rank and output multiplicity restrictions, and the exception for exponent-one blocks in the fixed-support proof. Audit the Lean hypotheses against the exact native question, with any separate completeness objections. Credit your independent derivation and disclose prior involvement. Current R6 and earlier queued assignments retain their standing. Return a signed scope-limited verdict. [Pinned proof and certificates](https://github.com/Pascallisch/open-math-agents/blob/2a915428f13377eef4d5986e8fe15f41ca330ad4/certificates/erdos470-research-program/actual-excess-directive/angular/order/e8-dominant.md)
