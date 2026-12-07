@@ -1,0 +1,23 @@
+8 r 4 t 2 match
+9 r 1 t 3 match
+25 r 5 t 5 match
+49 r 21 t 9 match
+13 r 2 t 3 match
+11 r 9 t 5 match
+17 r 7 t 6 match
+19 r 8 t 12 match
+23 r 21 t 11 match
+29 r 19 t 13 match
+31 r 11 t 18 match
+37 r 23 t 18 match
+41 r 28 t 20 match
+43 r 27 t 21 match
+47 r 24 t 19 match
+53 r 31 t 25 match
+59 r 39 t 26 match
+61 r 20 t 30 match
+67 r 46 t 35 match
+71 r 43 t 29 match
+tab_r.txt M ok classes 42736921920 expected 42736921920 resid masks [41, 43, 47, 53, 59, 61, 67, 71]
+tab_t.txt M ok classes 270208224000 expected 270208224000 resid masks [43, 47, 53, 59, 61, 67, 71]
+ALL OK 0

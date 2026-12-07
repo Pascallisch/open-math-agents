@@ -1,0 +1,4 @@
+python strong slots arm=r lo=719366954525680 hi=719386954525679: 3167
+python strong slots arm=t lo=359683477262843 hi=359703477262842: 185
+SHARD arm=r lo=719366954525680 hi=719386954525679 crt_candidates=274311 slots=3167 hits=0 secs=0.03 us_per_slot=10.717
+SHARD arm=t lo=359683477262843 hi=359703477262842 crt_candidates=42046 slots=185 hits=0 secs=0.04 us_per_slot=199.259

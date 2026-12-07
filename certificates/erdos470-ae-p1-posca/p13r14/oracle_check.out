@@ -1,0 +1,2 @@
+trap: r tested 200004 (incl. r_lo, r_lo+1, c-2, c-1), oracle==r_arm 200004, crossing in (n,n+2) 200004
+rank14: r tested 200004 (incl. r_lo, r_lo+1, c-2, c-1), oracle==r_arm 200004, crossing in (n,n+2) 200004

@@ -1,0 +1,5 @@
+r(u) = 899208693157103 >= c: True ; r(u+1) = 899208693157102 < c: True
+r-arm target [719366954525680,899208693157102] = 179841738631423 integers; 8 shards; CRT candidates 2466024279, strong slots tested 28464389; union exact, contiguous, disjoint: True gaps/overlaps []
+t-arm target [359683477262843,1798417386314190] = 1438733909051348 integers; 8 shards; CRT candidates 3042278220, strong slots tested 13103729; union exact, contiguous, disjoint: True gaps/overlaps []
+shards checked 16/16, bad 0, hits 0, cpu secs 125.6
+AE-P13 rank-14 a=3 CLOSED
