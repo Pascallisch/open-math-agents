@@ -9426,6 +9426,37 @@
       "open_obligation": "The center and E≥g are not known to be forced in every least candidate.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e6-nine-divisible-complete-through-1e24",
+      "status": "exact full main receipt and independently replayed shell",
+      "statement_and_hypotheses": "No odd N≤10^24 with E=6, 5∤N and 9|N. Exact GMP main at cutoff 10^6 tested all 49 possible full 3-heights and 1647507803 nodes, no formal candidate. Independently replayed shell found two cores and excluded both factor pairs.",
+      "attribution": "Director long GMP main, exact shell and synthesis; Team Nonexistence independent mathematical and coverage audit",
+      "source": "../threehundredfiftythird/excess-six-complete-1e21.md",
+      "depends_on": [
+        "e6-nine-upper-height-and-two-large-shell"
+      ],
+      "candidate_scope_and_significance": "Closes the larger 3-height lane across every other prime, multiplicity and rank within the stated size.",
+      "open_obligation": "Larger sizes and other excesses are open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "all-odd-weird-excess-six-through-1e21",
+      "status": "independent exact case synthesis",
+      "statement_and_hypotheses": "Every odd weird N at exact E=6 exceeds 10^21. Cases: 5|N implies semiperfect, 3-free through 10^60, v3=1 through 10^21, and v3≥2 through 10^24.",
+      "attribution": "Director exact four-case synthesis, Duet original signed results 3-free and v3=1 with independent replays, Team Nonexistence audit",
+      "source": "../threehundredfiftythird/excess-six-complete-1e21.md",
+      "depends_on": [
+        "e6-nine-divisible-complete-through-1e24",
+        "duet-c49-exact-vthree-one-e6-1e21",
+        "e6-free35-unconditional-prime-rank-height-floor",
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Raises the bound for exact excess six from 10^19 to 10^21 without extra hypotheses.",
+      "open_obligation": "All other excesses and an arbitrary-size proof remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

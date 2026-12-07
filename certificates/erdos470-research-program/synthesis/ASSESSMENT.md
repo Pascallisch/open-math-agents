@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R353 combines the completed 9-divisible search with Duet’s independently replayed C49 and the 3-free result to exclude all odd weird numbers of exact excess six through 10^21. The 9-divisible lane alone closes through 10^24. [R353 proof](../threehundredfiftythird/excess-six-complete-1e21.md)
+
 R351 extends the conditional two-marked-block overlap to every odd base and all heights. Only the special pair 3,5 may need a single mixed row. [R351 analytic extension](../threehundredfiftyfirst/base-three-axes.md)
 
 R350 extends the actual first-abundance certificate to arbitrary heights at two marked primes at least five. Only one or two pure terminal rows are needed, and no mixed divisors. [R350 proof](../threehundredfiftieth/sparse-two-power-certificate.md)
