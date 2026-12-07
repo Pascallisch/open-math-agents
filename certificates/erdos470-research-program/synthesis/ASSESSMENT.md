@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R357 closes q=5813 on the independently established weaker core floor, leaving q=5801 and 5807 in the scoped singleton lane. The separate reported higher general height floor is not assumed. R356 constrains the low normalized excess gaps by an exact exterior-product congruence. [R357 evidence](../threehundredfiftyseventh/RESUME.md)
+
 R355 replaces ordinary centers by lattices inherited from a common divisor of a core and its divisor sum. Complete lattices close every one-prime-power extension, and an exact saturation argument limits two large escaping primes to normalized deficiency at most three. [R355 proof](../threehundredfiftyfifth/normalized-terminal-lattice.md)
 
 R354 replaces the last-prime fit by the size condition A≥12gΔ on a centered deficient core. This holds for arbitrary rank and height, and one explicit reflected divisor repairs the large-q gap. [R354 proof](../threehundredfiftyfourth/terminal-reflection-large-core.md)

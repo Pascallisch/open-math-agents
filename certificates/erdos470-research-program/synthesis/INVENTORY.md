@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R357 preserves exact q5813 low-floor completion, independent width postcondition audit, original factor archive provenance and the separate height intake. R356 adds low-gap congruence and parity consequences. [R357](../threehundredfiftyseventh/RESUME.md)
+
 R355 covers complete and partial normalized lattice transfer, arbitrary intervening fitted blocks and the escaped-pair deficiency bound, with independent proof review. [R355 artifacts](../threehundredfiftyfifth/RESUME.md)
 
 R354 independently checks the terminal reflection, core-size synthesis and exact controls. R352 adds exact general terminal-wheel phase counts. [R354 artifacts](../threehundredfiftyfourth/RESUME.md)

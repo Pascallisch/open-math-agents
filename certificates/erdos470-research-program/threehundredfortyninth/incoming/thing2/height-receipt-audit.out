@@ -1,0 +1,2 @@
+563 patterns independently reconstructed from ordered block cuts; 834 endpoints and clean receipts; exact N bound checked.
+{'nodes': 54363602, 'pairPositions': 2056708691, 'pairIntegral': 0, 'productPrefixes': 20222942, 'productTests': 5230283, 'mixedProductPrefixes': 2915782, 'mixedProductTests': 288860, 'forwardProductPrefixes': 6900861, 'forwardProductTests': 1504131, 'forwardProductIntegral': 0, 'reversedPositions': 4024699528, 'reversedIntegral': 0}
