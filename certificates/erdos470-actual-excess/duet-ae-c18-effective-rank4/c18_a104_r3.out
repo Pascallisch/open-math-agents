@@ -1,0 +1,9 @@
+a=104 FLOOR=315 r=3: 0 prime prefixes of length 2
+nodes 0 leaves 0 empty-L leaves closed 0
+branch signs: Lam>T 0  Lam<T 0  x_r fixed 0
+largest prefix exponent on any branch: 0  per-prefix maxima: {}
+solutions: []
+
+real	0m0.370s
+user	0m0.338s
+sys	0m0.033s

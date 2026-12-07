@@ -222,3 +222,4 @@
 - 2026-12-07T20:01Z AE-C14 PROGRESS: seed exclusions omega=4 (e<=40; any-position e<=20), omega=5 (e<=12), omega=6 (e<=2).
 
 - 2026-12-07T20:14Z C13 correction (targets < N); C14 PROGRESS: closure branch empty (104 sigma(K)+1 = 105K), Lemmas S, O, Theorem F (finiteness per rank, non-effective).
+- 2026-12-07T21:22Z C18 result: seed equation has no omega=4 solution (effective); rank five obstructed (certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T2122Z-result.md)

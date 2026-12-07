@@ -1,0 +1,9 @@
+a=104 FLOOR=315 r=4: 2190 prime prefixes of length 3
+nodes 24395427 leaves 22553316 empty-L leaves closed 22553316
+branch signs: Lam>T 0  Lam<T 271781  x_r fixed 1570330
+largest prefix exponent on any branch: 25  per-prefix maxima: {23: 201, 24: 1235, 25: 754}
+solutions: []
+
+real	0m36.403s
+user	2m22.785s
+sys	0m0.135s

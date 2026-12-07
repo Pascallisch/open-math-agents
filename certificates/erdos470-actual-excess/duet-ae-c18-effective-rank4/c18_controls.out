@@ -1,0 +1,42 @@
+# positive controls: a sigma(K) = (a+1)K - 1, primes > FLOOR >= largest prime of a+1
+# omega=2 lists match a direct sigma-sieve of all K <= 2*10^7 (find_controls.py)
+a=4 FLOOR=5 r=2: 1 prime prefixes of length 1
+nodes 7 leaves 5 empty-L leaves closed 5
+branch signs: Lam>T 0  Lam<T 1  x_r fixed 1
+largest prefix exponent on any branch: 3  per-prefix maxima: {3: 1}
+solutions: [(77, 7, 11, 11)]
+a=10 FLOOR=11 r=2: 3 prime prefixes of length 1
+nodes 20 leaves 14 empty-L leaves closed 14
+branch signs: Lam>T 0  Lam<T 3  x_r fixed 3
+largest prefix exponent on any branch: 3  per-prefix maxima: {2: 1, 3: 2}
+solutions: [(611, 13, 47, 47)]
+a=16 FLOOR=17 r=2: 4 prime prefixes of length 1
+nodes 26 leaves 18 empty-L leaves closed 18
+branch signs: Lam>T 0  Lam<T 4  x_r fixed 4
+largest prefix exponent on any branch: 3  per-prefix maxima: {2: 2, 3: 2}
+solutions: [(1073, 29, 37, 37), (2033, 19, 107, 107)]
+a=40 FLOOR=41 r=2: 9 prime prefixes of length 1
+nodes 60 leaves 42 empty-L leaves closed 42
+branch signs: Lam>T 0  Lam<T 9  x_r fixed 9
+largest prefix exponent on any branch: 3  per-prefix maxima: {2: 3, 3: 6}
+solutions: [(25241, 43, 587, 587)]
+a=100 FLOOR=101 r=2: 20 prime prefixes of length 1
+nodes 133 leaves 93 empty-L leaves closed 93
+branch signs: Lam>T 0  Lam<T 20  x_r fixed 20
+largest prefix exponent on any branch: 3  per-prefix maxima: {2: 7, 3: 13}
+solutions: [(165101, 107, 1543, 1543), (357101, 103, 3467, 3467), (40301, 191, 211, 211), (49901, 139, 359, 359), (51101, 137, 373, 373), (99101, 113, 877, 877)]
+a=16 FLOOR=17 r=3: 105 prime prefixes of length 2
+nodes 10061 leaves 8280 empty-L leaves closed 8280
+branch signs: Lam>T 146  Lam<T 494  x_r fixed 1141
+largest prefix exponent on any branch: 14  per-prefix maxima: {0: 27, 1: 2, 3: 5, 4: 4, 5: 1, 8: 5, 9: 18, 10: 35, 11: 4, 12: 3, 14: 1}
+solutions: []
+a=30 FLOOR=31 r=3: 233 prime prefixes of length 2
+nodes 22688 leaves 18715 empty-L leaves closed 18715
+branch signs: Lam>T 301  Lam<T 1085  x_r fixed 2587
+largest prefix exponent on any branch: 12  per-prefix maxima: {0: 66, 1: 2, 4: 5, 5: 1, 6: 2, 8: 29, 9: 68, 10: 39, 11: 16, 12: 5}
+solutions: []
+a=40 FLOOR=41 r=3: 621 prime prefixes of length 2
+nodes 54432 leaves 44525 empty-L leaves closed 44525
+branch signs: Lam>T 966  Lam<T 2687  x_r fixed 6254
+largest prefix exponent on any branch: 15  per-prefix maxima: {0: 195, 1: 5, 3: 36, 4: 11, 5: 5, 8: 46, 9: 135, 10: 45, 11: 137, 12: 1, 13: 4, 15: 1}
+solutions: [(175300121, 27821, 6301, 6301), (360564761, 26359, 13679, 13679)]
