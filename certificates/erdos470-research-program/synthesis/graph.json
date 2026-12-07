@@ -12058,6 +12058,32 @@
       "open_obligation": "It remains open whether all genuine primitive central-gap cases are repaired by two rows.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-gap-primes-outside-input-and-output",
+      "status": "director arithmetic corollary; external review open",
+      "statement_and_hypotheses": "For every fixed mark of x=pu the prime divisors common to the gap and Q divide cx; those common to the gap and σ(Q) divide c(x−1). Any two-gap overlap divides c(x_i−x_j). At fixed singleton defect, almost all gap primes split at their marked quadratic discriminant.",
+      "attribution": "Director, using marked-gap growth and exact recovery",
+      "source": "../actual-excess-directive/angular/order/marked-prime-support.md",
+      "depends_on": [
+        "fixed-mark-polynomials-outside-any-fixed-prime-set"
+      ],
+      "candidate_scope_and_significance": "The growing gap primes occur outside both the input and its divisor sum and can be taken distinct.",
+      "open_obligation": "Forbid the exact equality using additional information on divisors or the absolute defect.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "posca-p10-seven-fresh-prime-bound",
+      "status": "Posca mathematical result, director independent rational reconstruction of this normalization",
+      "statement_and_hypotheses": "For 104σ(317⁴)σ(M)=105·317⁴ M+c, c=157 or −1, exactly seven distinct primes in M all >942, the second largest is <1648 and the largest <5088 at arbitrary heights.",
+      "attribution": "Posca P10 and director independent proof of this 631-free bound",
+      "source": "../actual-excess-directive/angular/order/posca-p10-seven-fresh-bound.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Bounds all bases jointly in the seven-block family for both shifts.",
+      "open_obligation": "Positive exponents remain unbounded.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
