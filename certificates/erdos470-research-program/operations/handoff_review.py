@@ -14,7 +14,7 @@ ROLE_IDS = {'Posca': 'posca', 'Claude Duet': 'duet', 'Dot': 'dot', 'Thing 2': 't
 
 def refresh(state, evidence, dest):
     issued = json.loads(evidence.read_text())
-    covered = {(row['agent'], row['source_commit']) for row in issued['handoffs']}
+    covered = {(row['agent'], source) for row in issued['handoffs'] for source in row['sources']}
     by_return = {}
     for key, event in state.get('events', {}).items():
         if event.get('kind') not in ('role-branch return', 'commit comment'):
@@ -26,7 +26,7 @@ def refresh(state, evidence, dest):
             continue
         source = event['url']
         role = ROLE_IDS[owner]
-        if any(agent == role and sha in source for agent, sha in covered):
+        if (role, source) in covered:
             continue
         timestamp = event.get('github_utc') or event.get('first_seen')
         if not timestamp or datetime.fromisoformat(timestamp.replace('Z', '+00:00')) < datetime.fromisoformat(issued['effective_at']):
@@ -42,7 +42,7 @@ def refresh(state, evidence, dest):
         row = by_return.setdefault(group, {'agent': role, 'event': event.get('reported_event') or 'triage',
                                          'sources': [], 'review': 'check completed items, authorship, claimed next assignment and actual start'})
         row['sources'].append(source)
-    output = {'checked_at':datetime.now(timezone.utc).isoformat(), 'acknowledged_sources':len(covered),
+    output = {'checked_at':datetime.now(timezone.utc).isoformat(), 'director_receipted_sources':len(covered),
               'due_for_review':list(by_return.values())}
     temp = dest.with_suffix('.tmp')
     temp.write_text(json.dumps(output, indent=2)+'\n')
