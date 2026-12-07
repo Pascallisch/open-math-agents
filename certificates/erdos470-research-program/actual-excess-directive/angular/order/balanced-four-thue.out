@@ -1,0 +1,20 @@
+k=0 a=3 b=1 irreducible=1
+rhs=-1 solutions=[]
+rhs=1 solutions=[[-1, 0], [1, 0]]
+  root=1 positive sigma required=3
+  root=1 positive sigma required=3
+k=1 a=45 b=17 irreducible=1
+rhs=-1 solutions=[]
+rhs=1 solutions=[[-2, 1], [2, -1]]
+  root=3 positive sigma required=13
+  root=3 positive sigma required=13
+k=2 a=717 b=271 irreducible=1
+rhs=-1 solutions=[[-5, 2], [5, -2]]
+  root=3 positive sigma required=13
+  root=3 positive sigma required=13
+rhs=1 solutions=[]
+k=3 a=11427 b=4319 irreducible=1
+rhs=-1 solutions=[[-8, 3], [8, -3]]
+  root=1 positive sigma required=3
+  root=1 positive sigma required=3
+rhs=1 solutions=[]

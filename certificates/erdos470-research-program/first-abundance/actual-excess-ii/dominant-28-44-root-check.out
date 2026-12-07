@@ -1,0 +1,4 @@
+g 14 raw root primes and classes {3: (2,), 5: (4,), 7: (2, 4), 11: (1,), 13: (5, 8), 23: (17, 19)}
+candidate small-divisor menu [1, 7, 13, 23] misses actual excess 28
+g 22 raw root primes and classes {19: (1,), 23: (22,), 37: (2, 19)}
+candidate small-divisor menu [1, 19, 23, 37] misses actual excess 44

@@ -1,0 +1,3 @@
+even g=6..1000: four exact polynomial identities, nonsquare intervals, gcd|15
+g=6,p=281: H=77557, U=109*709; both output characters split
+actual sigma(H)=77558 differs from required 154562; not a solution

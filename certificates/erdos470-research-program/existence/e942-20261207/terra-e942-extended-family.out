@@ -1,0 +1,4 @@
+gcd(sample, class modulus)=1; class modulus digits: 139
+fixed prefix deficiency C-B: 2847118069459499918121410840697565904839 sample terminal gcd: 2
+11 integer representatives checked; only prime representatives have sigma(t)=t+1
+Dirichlet and exact congruences supply infinitely many prime representatives

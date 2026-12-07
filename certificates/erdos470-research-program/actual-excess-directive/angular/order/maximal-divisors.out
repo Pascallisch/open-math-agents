@@ -1,0 +1,13 @@
+E=4: physical=[1, 3], under equality subset of [1]; physical witness (1, 3) filtered witness None
+E=8: physical=[1, 5], under equality subset of [1, 5]; physical witness None filtered witness None
+E=12: physical=[1, 3, 5, 7], under equality subset of [1, 5]; physical witness (5, 7) filtered witness None
+E=16: physical=[1, 3, 5, 9, 11, 15], under equality subset of [1, 11]; physical witness (5, 11) filtered witness None
+E=20: physical=[1, 7, 11, 13, 17, 19], under equality subset of [1, 13, 17, 19]; physical witness (7, 13) filtered witness (1, 19)
+E=24: physical=[1, 3, 9, 13, 17, 23], under equality subset of [1, 3, 9, 17, 23]; physical witness (1, 23) filtered witness (1, 23)
+E=28: physical=[1, 3, 5, 7, 11, 13, 15, 21, 23], under equality subset of [1, 7, 13, 23]; physical witness (3, 5, 7, 13) filtered witness None
+E=32: physical=[1, 5, 7, 11, 13, 17, 25, 31], under equality subset of [1, 5, 7, 11, 25, 31]; physical witness (1, 7, 11, 13) filtered witness (7, 25)
+E=36: physical=[1, 3, 5, 13, 15, 17, 19, 23, 29], under equality subset of [1, 13, 17, 23, 29]; physical witness (3, 5, 13, 15) filtered witness (13, 23)
+E=40: physical=[1, 3, 7, 11, 17, 21, 23, 29, 31, 33], under equality subset of [1, 11, 23, 29, 31]; physical witness (1, 7, 11, 21) filtered witness (11, 29)
+E=44: physical=[1, 19, 23, 37], under equality subset of [1, 37]; physical witness None filtered witness None
+E=48: physical=[1, 3, 5, 7, 15, 17, 21, 25, 35, 37, 41, 43, 47], under equality subset of [1, 5, 17, 25, 37, 41, 43, 47]; physical witness (1, 3, 5, 7, 15, 17) filtered witness (1, 5, 17, 25)
+Direct modular root enumeration agrees for every even g from 2 to 80.

@@ -1,0 +1,25 @@
+# Which small divisors can occur together at a prescribed excess?
+
+Director, 7 December 2026. Nonexistence I independently reconstructed the first theorem and the infinite family below. Nonexistence II independently checked the implications at excesses 28 and 44. Dot’s independent audit of the excess-16 implication is outstanding.
+
+Let g be a positive even integer, E=2g, p>E prime, H=p²+(1−g)p+1 and U=p²−gp+g. The original construction asks for σ(H)=2U. Since H≡1 modulo p, multiplication gives σ(p²H)−2p²H=E in that event. Then p²H is weird precisely when no distinct positive divisors sum to E. All divisors eligible for this sum divide H. The facts below hold without any bound on p or the number and heights of primes in H.
+
+## Simultaneous realization
+
+Put Δ=(g−1)²−4. Form the list M of odd positive integers d≤E for which Δ is a square modulo d, including zero squares and d=1. For every p the actual eligible divisors form a subset of M. There is a single reduced arithmetic progression of primes p on which the actual list is **all of M**.
+
+Indeed, (2p+1−g)²=4H+Δ. For an odd modulus any square root gives a root p of H, and a root is a unit since H(0)=1. For each prime r dividing lcm(M) choose a root modulo the highest r-power dividing that lcm. Such a root exists by projection from the member of M achieving that height. The Chinese remainder theorem gives a reduced class for their product, and Dirichlet supplies arbitrarily large prime representatives. Every member of M now divides H. Conversely the displayed identity is necessary even for composite d. The empty set of prime moduli gives modulus 1.
+
+Consequently a distinct-divisor representation of the *target* E occurs for some prime parameter if and only if E is a subset sum of M. This quantifies the geometry before imposing the divisor-sum equation. If E is absent the bare equation would give an odd weird number for every p>E. If E is present the progression above realizes a representation; it makes no assertion about σ(H). On a different progression H has no small prime factor at all, as proved in the [previous paper](dominant-small-even.md).
+
+For example, for every nonnegative even x, set E=x²+16 and g=E/2. Modulo d=E−1 one has 4Δ≡−15≡x². Thus d is in M and 1+d realizes E on an infinite prime progression. The alternative progression with only 1 gives a miss at the very same E. This supplies infinitely many target excesses at which a proof has to use more information than the mere possibility of small divisors.
+
+## Filtering by the actual divisor sum
+
+Let r be an odd prime, k=v_r(Δ). If Δ has no r-adic square root, then an actual block r^c exactly dividing H has c≤k. Also each c<k is even. Indeed 4H=(2p+1−g)²−Δ: if the valuations differ, the smaller controls. If c>k, cancellation forces k even and the leading unit of Δ to be square modulo r, which for odd r lifts to an r-adic square root. The r-adic square case can conservatively be left unrestricted.
+
+For each possible finite c test the following necessary conditions. The divisor sum σ(r^c) divides 2U. Since U is odd, the 2-adic valuation of σ(r^c) is at most one. Each odd prime power l^v dividing σ(r^c) divides U and requires g(g−4) square modulo l^v, by (2p−g)²=4U+g(g−4). In addition l cannot divide g: otherwise p=l, impossible since p>2g. Discard r^a from the available powers only if every c≥a permitted by the first paragraph fails these conditions. Delete each small divisor involving a discarded power. This gives an upper bound on the small-divisor list **under the equality**. A miss proves a sufficient construction criterion. A hit in this filtered list may still fail the exact equation or simultaneous realization under that equation.
+
+The [executable calculation](check-maximal-divisors.py) implements these tests, and independently enumerates all roots modulo each candidate d for its small controls. The [output](maximal-divisors.out) shows why adding excesses is uneven. At E=20 the first remaining two-part sum is 1+19. At E=28 the entire filtered list is contained in {1,7,13,23} and misses 28. At E=44 even the unfiltered list {1,19,23,37} misses 44. Therefore either bare equation at g=14 or g=22 suffices to produce an odd weird number. No prime satisfying either equation is known from this argument.
+
+For E=16 the conditional list is contained in {1,11}. If 3 divides H then p=2+3k and H=9(k²−k−1) with exact 3-height two. The forced factor σ(9)=13 cannot divide U because 32 is nonsquare modulo 13. If 5 divides H then p=1+5k and H=5(5k²−5k−1) with exact 5-height one. The forced 3 from σ(5)=6 cannot divide U since U≡(p−1)²+1 mod 3. The resulting weirdness implication has a [Lean proof](../../../synthesis/DominantSixteen.lean) by Nonexistence II and a [separate director compilation](../../../synthesis/dominant-sixteen-director-check.txt). Nonexistence I identified the 3-block, the director supplied the 5-block and partition argument, and Existence checked them. The algebra of input and output primes applies across even g. [Independent reconstruction](../../../existence/e942-20261207/terra-general-character-audit.md)

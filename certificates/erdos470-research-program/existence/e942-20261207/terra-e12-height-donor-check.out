@@ -1,0 +1,5 @@
+input residue 1 allowed odd d mod12 [1, 11]
+input residue 5 allowed odd d mod12 [1, 5, 9]
+input residue 7 allowed odd d mod12 [1, 7]
+input residue 11 allowed odd d mod12 [1, 3, 5, 7, 9, 11]
+sigma(151^6)=1499*7960598843; each output is a nonresidue mod151, product 1
