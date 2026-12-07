@@ -1,0 +1,7 @@
+planted t0=53 r0=101: y=27 rlo=50 c=65 u=112 -> found [('t-arm', 53, 101)] (all integer hits 1)
+planted t0=59 r0=1543: y=55 rlo=106 c=135 u=254 -> found [('t-arm', 59, 1543)] (all integer hits 1)
+planted t0=97 r0=151: y=44 rlo=83 c=106 u=199 -> found [('t-arm', 97, 151)] (all integer hits 1)
+planted t0=1009 r0=103: y=52 rlo=98 c=126 u=231 -> found [('r-arm', 1009, 103)] (all integer hits 1)
+planted t0=4999 r0=151: y=77 rlo=149 c=189 u=363 -> found [('r-arm', 4999, 151)] (all integer hits 1)
+planted t0=10007 r0=227: y=115 rlo=225 c=284 u=549 -> found [('r-arm', 10007, 227)] (all integer hits 1)
+planted controls passed: 6
