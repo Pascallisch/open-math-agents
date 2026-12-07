@@ -1,0 +1,4 @@
+Phi_5(101): 105101005 =5*31*491*1381
+Phi_10(101): 103040201 =11*9367291
+31 and 491 have order 5 but are 3 mod 4
+Bare order is insufficient; actual E8 quadratic character excludes q=101 with 5|(b+1)/2

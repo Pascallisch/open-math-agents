@@ -453,6 +453,34 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/ac7ce1205d63c6e3f4a5dfe3059e7217accdc201#commitcomment-213765956",
       "issued_at": "2026-12-07T10:15:22Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "9befb8f96433139517d3360c95d4037f5e4e3375",
+      "received": "AE-P9 corrected proof and exact resultant",
+      "next_assignment": "AE-P10, and AE-P8 on next available worker",
+      "recipient_status": "P9 corrected; P8 waiting; rank ten active",
+      "review": "Director independently expanded the resultant, the two signs and the normalized inequality under its written hypotheses. Matched the corrected sign in the affine solution. Absolute moving-prefix bounds remain open.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/9befb8f96433139517d3360c95d4037f5e4e3375/certificates/erdos470-research-program/coordination/returns/posca-RESULT-20261207T102533Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/9befb8f96433139517d3360c95d4037f5e4e3375#commitcomment-213769289",
+      "issued_at": "2026-12-07T10:38:52Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "ba842ee07310efa2d366e62757cdf4df0f55d66c",
+      "received": "AE-T14 physical counterexample to the third-reserve implication and sufficient rectangle condition",
+      "next_assignment": "AE-T15 then AE-T16; AE-T17 on normalized case",
+      "recipient_status": "T15 personally reported started",
+      "review": "Director independently reproduced E=8550, all three physical misses, strict primitivity and the missing matched coefficient 15. The chosen normalization is 171, not the deficiency 82.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/ba842ee07310efa2d366e62757cdf4df0f55d66c/certificates/erdos470-research-program/coordination/returns/thing2-20261207T103650Z-ae-t14-third-reserve.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/ba842ee07310efa2d366e62757cdf4df0f55d66c#commitcomment-213769295",
+      "issued_at": "2026-12-07T10:38:55Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }

@@ -1,0 +1,109 @@
+{
+  "bootstrap": [
+    {
+      "palette_condition": "none",
+      "rounds": [
+        {
+          "p_lower": 11,
+          "rank_lower": 8,
+          "largest_relaxed_base": 31,
+          "next_p_lower": 69107
+        },
+        {
+          "p_lower": 69107,
+          "rank_lower": 11,
+          "largest_relaxed_base": 43,
+          "next_p_lower": 17649215
+        },
+        {
+          "p_lower": 17649215,
+          "rank_lower": 11,
+          "largest_relaxed_base": 43,
+          "next_p_lower": 17649215
+        }
+      ],
+      "nonfermat_omega_lower": 5
+    },
+    {
+      "palette_condition": "5",
+      "rounds": [
+        {
+          "p_lower": 47,
+          "rank_lower": 25,
+          "largest_relaxed_base": 109,
+          "next_p_lower": 1154153981675910018587
+        },
+        {
+          "p_lower": 1154153981675910018587,
+          "rank_lower": 27,
+          "largest_relaxed_base": 127,
+          "next_p_lower": 138262637230622933737703
+        },
+        {
+          "p_lower": 138262637230622933737703,
+          "rank_lower": 27,
+          "largest_relaxed_base": 127,
+          "next_p_lower": 138262637230622933737703
+        }
+      ],
+      "nonfermat_omega_lower": 13
+    },
+    {
+      "palette_condition": "5*11",
+      "rounds": [
+        {
+          "p_lower": 167,
+          "rank_lower": 40,
+          "largest_relaxed_base": 197,
+          "next_p_lower": 130260458611045100497759276701260134271
+        },
+        {
+          "p_lower": 130260458611045100497759276701260134271,
+          "rank_lower": 41,
+          "largest_relaxed_base": 199,
+          "next_p_lower": 1837549898216208696596105411763213875087
+        },
+        {
+          "p_lower": 1837549898216208696596105411763213875087,
+          "rank_lower": 41,
+          "largest_relaxed_base": 199,
+          "next_p_lower": 1837549898216208696596105411763213875087
+        }
+      ],
+      "nonfermat_omega_lower": 20
+    },
+    {
+      "palette_condition": "5*11*13",
+      "rounds": [
+        {
+          "p_lower": 2147,
+          "rank_lower": 61,
+          "largest_relaxed_base": 331,
+          "next_p_lower": 14608464169002231569829551881194334087727885267400220105242235595
+        },
+        {
+          "p_lower": 14608464169002231569829551881194334087727885267400220105242235595,
+          "rank_lower": 62,
+          "largest_relaxed_base": 337,
+          "next_p_lower": 268175753848211330574908826760636583352113505876717976442869091207
+        },
+        {
+          "p_lower": 268175753848211330574908826760636583352113505876717976442869091207,
+          "rank_lower": 62,
+          "largest_relaxed_base": 337,
+          "next_p_lower": 268175753848211330574908826760636583352113505876717976442869091207
+        }
+      ],
+      "nonfermat_omega_lower": 31
+    }
+  ],
+  "identity_controls": [
+    11,
+    23,
+    47,
+    59,
+    71,
+    83,
+    107
+  ]
+}

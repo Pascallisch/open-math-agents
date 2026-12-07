@@ -11506,6 +11506,133 @@
       "open_obligation": "A factorwise estimate or uniform control for S growing with each input does not follow.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dominant-even-eight-equation",
+      "status": "constructive implication kernel-checked in Lean; converse and primitive deletion independently reconstructed internally",
+      "statement_and_hypotheses": "For prime p>7 with H=p²−3p+1, σ(H)=2(p−2)² implies that p²H is strictly primitive odd weird. Every odd excess-eight N with an even exponent block p^a≥N/p^a arises this way with a=2.",
+      "attribution": "Director, both Nonexistence leads, and Existence lead; primitivity by Nonexistence II.",
+      "source": "../actual-excess-directive/angular/order/e8-dominant.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "A single prime suffices as a witness without auxiliary support assumptions.",
+      "open_obligation": "Find such a prime or exclude the equality at arbitrary p.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dominant-even-eight-residues",
+      "status": "internal independent reconstruction of Pell descent and congruences; Dot review open",
+      "statement_and_hypotheses": "For the dominant E8 equation the only possible pairs of prime bases (p,q), where q has odd exponent b in H, lie in (23,41) or (47,29) modulo 60. All H-primes are ±1 mod5 and 5∤H.",
+      "attribution": "Director and Nonexistence I reconstructed the Pell exclusion; both Nonexistence leads independently obtained the modulo-three restriction.",
+      "source": "../nonexistence/nonexistence-i-20261207/e8-dominant-even-review-terra.md",
+      "depends_on": [
+        "dominant-even-eight-equation"
+      ],
+      "candidate_scope_and_significance": "Transfers a restricted prime set to the whole dominant E8 branch.",
+      "open_obligation": "Both classes still allow local arithmetic configurations.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dominant-eight-rank-output-multiplicity",
+      "status": "two separately implemented exact prime-product computations; internal proof; external audit open",
+      "statement_and_hypotheses": "The E8 cofactor H requires at least 1370 distinct primes, p has at least 5354 digits, and p−2 has at least 685 non-Fermat prime factors counted with multiplicity.",
+      "attribution": "Earlier quartic saturated palette; Existence derived the output count; director synthesized the result and Nonexistence I independently obtained the exact cutoff.",
+      "source": "../actual-excess-directive/angular/order/e8-dominant.md",
+      "depends_on": [
+        "dominant-even-eight-residues"
+      ],
+      "candidate_scope_and_significance": "Eliminates small-rank and bounded-output-multiplicity versions of this witness route at all exponents.",
+      "open_obligation": "Output primes may repeat or grow.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dominant-eight-euler-height-characters",
+      "status": "director and Existence reconstructed both character implications; external audit open",
+      "statement_and_hypotheses": "For Euler exponent b of H and n=(b+1)/2, every divisor of n is 1 mod4. The output p−2 has at least 1+2(τ(n)−1) distinct prime factors.",
+      "attribution": "Director derived the Jacobi test and full divisor quota; Existence derived the paired primitive-output count and independent reconstruction.",
+      "source": "../actual-excess-directive/angular/order/e8-dominant.md",
+      "depends_on": [
+        "dominant-even-eight-residues"
+      ],
+      "candidate_scope_and_significance": "Every successor length with a prime 3 mod4 is excluded without a size bound.",
+      "open_obligation": "Singleton Euler blocks remain possible.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-supported-square-output-polynomial",
+      "status": "effective S-unit theorem with independently reconstructed E8 singleton elimination; polynomial extension by director",
+      "statement_and_hypotheses": "For each fixed finite S and polynomial P with rational coefficients and nonzero linear term, there are effectively finitely many positive odd S-smooth t with odd positive integer H=P(t) and σ(H)=2t².",
+      "attribution": "Project fixed-output work; director and Team Existence; source theorem by Győry–Yu or Bérczes–Evertse–Győry.",
+      "source": "../actual-excess-directive/angular/order/e8-dominant.md",
+      "depends_on": [
+        "finite-output-input-label-cap"
+      ],
+      "candidate_scope_and_significance": "Applies without rank or size bound to H=t²+t−1.",
+      "open_obligation": "The output support may move.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "primitive-finite-repeated-output-and-singletons",
+      "status": "director proof and Nonexistence II independent reconstruction of effective bounds",
+      "statement_and_hypotheses": "At any excess, fixed finite prime support of repeated-block outputs and a fixed cap on the number of singleton input bases imply effective finiteness of strictly primitive odd abundant numbers. Only repeated-block outputs are restricted.",
+      "attribution": "Director and Nonexistence II, using earlier fixed-output block theorem and effective S-unit results.",
+      "source": "../first-abundance/actual-excess-ii/fixed-output-primitive-finiteness.md",
+      "depends_on": [
+        "primitive",
+        "finite-output-input-label-cap"
+      ],
+      "candidate_scope_and_significance": "Divisibility of the excess by four makes the singleton cap automatic.",
+      "open_obligation": "Neither the repeated output support nor the general 2-adic valuation is uniformly bounded.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "one-moving-nonfermat-output-abundance",
+      "status": "director analytic inequality; singleton and square-only case separately reconstructed by Nonexistence II; external review open",
+      "statement_and_hypotheses": "If an odd abundant N has 4|E and precisely one non-Fermat prime L among the outputs of repeated blocks, every repeated exponent is d−1 for an odd prime d|L−1 and L<(4k+3)^(D−1), where k counts the d used and D is their maximum. The all-square case is impossible even for a moving L.",
+      "attribution": "Nonexistence II isolated the one-output shape; director proved the moving-L inequality and geometric-tail reduction; both checked the square-only case.",
+      "source": "../actual-excess-directive/angular/order/one-moving-output.md",
+      "depends_on": [
+        "primitive-finite-repeated-output-and-singletons"
+      ],
+      "candidate_scope_and_significance": "For bounded allowed heights, even the moving prime is bounded. No size, rank, or primitivity hypothesis for the inequality.",
+      "open_obligation": "Unbounded heights or several non-Fermat output primes remain.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dominant-even-four-order-cycle",
+      "status": "director and Nonexistence I internal order reconstruction; explicit local control with primality proofs",
+      "statement_and_hypotheses": "At E=4 in the dominant even-block branch, each odd output has a distinct receiving input of order with 2-part at least 2^(v₂(c)+2). The Euler base has an exact order or a power-residue restriction depending on v₂(ℓ−1) and the minimum v₂ of the even heights. A certified deficient example realizes a local two-cycle.",
+      "attribution": "Director order and explicit control; Nonexistence I cycle argument and separate reconstruction.",
+      "source": "../actual-excess-directive/angular/order/e4-order-cycle.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Identifies a simultaneous all-output check and a limitation of local cycles.",
+      "open_obligation": "Realize or preclude the complete divisor-sum equality.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "thing2-third-reserve-physical-counterexample",
+      "status": "signed Thing 2 result with director direct subset and primitivity replay",
+      "statement_and_hypotheses": "N=1062765 and E=8550 defeat all three specified mixed-reserve choices although the third has a formal candidate with attained reserve digit. The chosen unit scale 171 differs from the core deficiency 82.",
+      "attribution": "Thing 2; director verified all three actual misses.",
+      "source": "../actual-excess-directive/evidence/thing2-ba842ee07310-thing2-20261207T103650Z-ae-t14-third-reserve.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Invalidates the proposed third-reserve forcing implication under the stated hypotheses.",
+      "open_obligation": "Can it fail at a complete row normalized by actual deficiency?",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
@@ -11544,6 +11671,10 @@
         [
           "adjacent-D6-two-targets-and-315-E942-witness",
           "an admissible exact solution of 104σ(Q)=105Q+157"
+        ],
+        [
+          "dominant-even-eight-equation",
+          "a prime p>7 with σ(p²−3p+1)=2(p−2)²"
         ]
       ]
     },

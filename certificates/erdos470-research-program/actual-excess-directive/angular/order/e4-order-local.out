@@ -1,0 +1,4 @@
+p = 91592848135862258449694024187361 q = 577 r = 193 Euler output 17^2, other output 1394714501
+q and r^4 are full blocks; the two marked odd outputs divide the prescribed target exactly.
+At 17 the r-block has base order 16; at the other output the Euler base is a nonresidue.
+All remaining prime bases exceed 50000; the full number is deficient.

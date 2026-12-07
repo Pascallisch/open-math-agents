@@ -1,0 +1,5 @@
+First four eligible primes: [11, 19, 29, 31]  product: 187891
+At rank 1369, saturated index < 2 - 2/187891. At rank 1370 it exceeds two.
+Distinct H bases >= 1370  largest >= 24851
+Required non-Fermat prime factors of p-2 counted with multiplicity >= 685
+Minimum decimal digits for H, p, and p^2 H: 10708 5354 21415
