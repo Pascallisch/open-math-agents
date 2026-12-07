@@ -7,31 +7,23 @@ Task: AE-T2
 Card: 3f2e46cfc84b3be95cfb05b2441feefd5291af14  
 UTC: 2026-12-07T06:43:20Z
 
-**Theorem.** Consider a sequence of odd deficient cores (K) with (D=2K-sigma(K)>0) dividing (K), (S=sigma(K)/D	oinfty), and with every (Dj), (0le jle S), attainable by distinct divisors of (K). Let (p<u<z) be fresh odd primes occurring once, (ple3Sle z), let (w=z-p), and (	heta=(u-p)/w). Suppose
-[
-0<liminf w^2/Slelimsup w^2/S<infty.
-]
-Define (lambda=rac23(1-	heta+	heta^2)w^2/S). If (limsuplambda<3), all sufficiently late abundant completions (Kpuz) are semiperfect, **with no modular or skew assumption**. If the three primes have a common residue modulo 3, it suffices that (limsuplambda<9). In particular the respective simpler width cutoffs are (limsup w^2/S<9/2) and (<27/2). The hypothesis of positive limiting lower width, straddling, and the full normalized digit criterion remain substantive.
+**Theorem.** Let K be an odd deficient core with D=2K−σ(K)>0 dividing K and S=σ(K)/D. Every normalized digit Dj (0≤j≤S) must be attainable by distinct divisors of K. Consider a sequence with S→∞ and three fresh exterior singleton primes p<u<z straddling 3S; let w=z−p, θ=(u−p)/w and λ=(2/3)(1−θ+θ²)w²/S. Suppose w²/S is bounded above and away from zero. If limsup λ<3, all sufficiently late abundant completions Kpuz are semiperfect, with no modular or skew condition. If the primes have a common residue modulo 3, limsup λ<9 suffices. Simpler sufficient width cutoffs are limsup w²/S<9/2 and <27/2, respectively.
 
-**Proof.** Write (e=(sigma(Kpuz)-2Kpuz)/D), (y_i=p_i-3S), (X=sum y_i), (Y=sum_{i<j}y_i y_j), (Z=y_1y_2y_3). The actual excess identity is
-[
- e=(9-3X)S^2+S(1+X-2Y)-Z.
-]
-By straddling, (lvert y_i
-vertle w=O(sqrt S)) and (e=O(S^{5/2})). The exact singleton center ([F,U]) has (F=plceil(p-S-1)/w
-ceil=O(S^{3/2})), (U=S(1+p+u+z)-F), so (U/S^2	o9). In fact at fixed count on the two extreme rows the shifts have step (wle S+1) and join via the unit row; adjacent counts start touching at the displayed ceiling and reflection gives the opposite boundary. The (u)-row joins since the initial center's width exceeds (u-1).
+**Proof.** Write e=(σ(Kpuz)−2Kpuz)/D and offsets yᵢ=pᵢ−3S. Put X=Σyᵢ, Y=Σᵢ<ⱼ yᵢyⱼ, and Z=y₁y₂y₃. Direct expansion gives
 
-Put (W_0=pu), (W_1=uz), and (Delta=W_1-W_0=uw). The [finite joining lemma](https://github.com/Pascallisch/open-math-agents/commit/454a1dc266794752904ac420263404f4a737bf3a) shows that the intervals ([F+kW_0,U+kW_1]), (0le kle S), join for all sufficiently large (k), with the first joining (k_0=max(0,lceil[W_0-(U-F+1)]/Delta
-ceil)=O(1)). Here (W_0-(U-F+1)=O(S^{3/2})) and (Delta) has a positive lower bound in units (S^{3/2}). Thus whenever (e/S^2	oinfty), the target is eventually above the lower end and below (U+SW_1), which has order (S^3).
+    e = (9−3X)S² + S(1+X−2Y) − Z.
 
-Otherwise, a bounded subsequence of putative misses has (X=O(1)) by the exact excess identity. Pass to a further subsequence with (X) fixed and (lambda	olambda_*). Centering the three offsets gives the identity
-[
- sum_i y_i^2=rac{X^2}{3}+rac23(1-	heta+	heta^2)w^2
-]
-and hence (e/S^2	o 9-3X+lambda_*). We have (lambda_*>0). In the unrestricted-residue case, (0<lambda_*<3), so the limit is not even a multiple of 3. In the common-residue case (3mid X), and (0<lambda_*<9), so the limit is not a multiple of 9. Positivity of (e) then gives a strictly positive limit (L
-otin9mathbb Z). Take (k=lfloor L/9
-floor). The remainder (e-kW_0) has limit in ((0,9)) in (S^2) units and lies in ([F,U]) eventually; (0le kle S). Use one mixed row and the disjoint singleton rows to represent the actual excess. Every putative infinite sequence of misses admits one of these two subsequences, a contradiction.
+Straddling gives |yᵢ|≤w=O(√S), hence e=O(S^(5/2)). The singleton center is [F,U], where F=p ceil((p−S−1)/w)=O(S^(3/2)) and U=S(1+p+u+z)−F, so U/S²→9. Indeed at fixed count on the extreme rows, the shifts differ by w≤S+1 and join using the unit row. Adjacent counts start touching at the displayed ceiling and reflection gives the opposite end. The middle singleton row joins because the starting width exceeds u−1.
 
-This combines the team's [actual-excess expansion](https://github.com/Pascallisch/open-math-agents/blob/d8a3e265b36fc52ea022e994af71b2430c09f254/certificates/erdos470-research-program/actual-excess-directive/angular/result.md) and [singleton center](https://github.com/Pascallisch/open-math-agents/blob/d8a3e265b36fc52ea022e994af71b2430c09f254/certificates/erdos470-research-program/actual-excess-directive/height-bridge/result.md) with the new finite two-row joining test. The earlier near-progression theorem additionally covers other regimes; this is a relaxation **only** within the balanced-straddling band, not a replacement for its narrow-cone or resonant endpoint work. `ae-t2-balanced-straddle-control.py` verifies the two identities symbolically and the joining test numerically on the actual 3003² fixture. There is no assertion of a global odd-weird classification.
+Set W₀=pu, W₁=uz, Δ=W₁−W₀=uw. The [finite joining lemma](./thing2-20261207T064030Z-ae-t2-ack-result.md) gives attainable intervals [F+kW₀,U+kW₁] for 0≤k≤S, joining when kΔ≥W₀−(U−F+1). The first such k₀ is O(1): W₀−(U−F+1)=O(S^(3/2)) and Δ is bounded below by a positive constant times S^(3/2). If e/S²→∞, the target is eventually in [F+k₀W₀,U+SW₁] because its upper end has order S³.
+
+Otherwise take a subsequence of putative misses with bounded e/S². The excess identity gives bounded integer X, then take X fixed and λ→λ*. Centering the offsets yields
+
+    Σyᵢ² = X²/3 + (2/3)(1−θ+θ²)w²,
+    e/S² → L = 9−3X+λ*.
+
+By the lower width margin, λ*>0. Either 0<λ*<3, or the common residues make 3 divide X and 0<λ*<9. In both cases L is not a multiple of 9; because e>0, L is strictly positive. Set k=floor(L/9). The remainder e−kW₀ has limit strictly between 0 and 9 in units of S², hence lies in [F,U] eventually. The mixed and singleton rows are disjoint. This produces the physical excess and rules out a putative unbounded subsequence of misses.
+
+This combines the team's [actual-excess expansion](https://github.com/Pascallisch/open-math-agents/blob/d8a3e265b36fc52ea022e994af71b2430c09f254/certificates/erdos470-research-program/actual-excess-directive/angular/result.md) and [singleton center](https://github.com/Pascallisch/open-math-agents/blob/d8a3e265b36fc52ea022e994af71b2430c09f254/certificates/erdos470-research-program/actual-excess-directive/height-bridge/result.md) with the finite joining criterion. The earlier near-progression theorem covers other regimes; this is a conditional relaxation within this balanced band. Run ae-t2-balanced-straddle-control.py with Python and SymPy to check the two symbolic identities and the real 3003² fixture.
 
 **Signed: Thing 2**
