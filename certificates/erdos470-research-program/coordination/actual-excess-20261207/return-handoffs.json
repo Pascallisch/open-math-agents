@@ -833,6 +833,76 @@
       "card": "https://github.com/Pascallisch/open-math-agents/commit/dc5257889a0dc5f2e8c80148274270e614d0ac19#commitcomment-213797642",
       "issued_at": "2026-12-07T13:22:52Z",
       "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "e2b22f43552274b707c50aae69afa92588aa36dc",
+      "received": "T23 sub-sixth theorem and strict resonant cubic shift",
+      "next_assignment": "AE-T24; physical extension and supplier alternative",
+      "recipient_status": "T23 signed result; T24 issued, start unconfirmed",
+      "review": "Director and proof leads auditing the two asymptotic exponent profiles.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/e2b22f43552274b707c50aae69afa92588aa36dc/certificates/erdos470-research-program/coordination/returns/thing2-20261207T132900Z-ae-t23-sub-sixth-crossing.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/e2b22f43552274b707c50aae69afa92588aa36dc#commitcomment-213800068",
+      "issued_at": "2026-12-07T13:39:23Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "e2b22f43552274b707c50aae69afa92588aa36dc",
+      "received": "T22 exact monotone two-arm split",
+      "next_assignment": "T23 completed; T24 now assigned",
+      "recipient_status": "T23 independently completed in separate return",
+      "review": "Reported finite position counts distinguish candidate positions from verified search coverage.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/e2b22f43552274b707c50aae69afa92588aa36dc/certificates/erdos470-research-program/coordination/returns/thing2-20261207T132800Z-ae-t22-quartic-quotient-split.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/e2b22f43552274b707c50aae69afa92588aa36dc#commitcomment-213800073",
+      "issued_at": "2026-12-07T13:39:26Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "thing2",
+      "source_commit": "e2b22f43552274b707c50aae69afa92588aa36dc",
+      "received": "T21 two physical projected-count equality failures",
+      "next_assignment": "T22 and T23 completed; T24 next",
+      "recipient_status": "Two subsequent signed returns received",
+      "review": "Two reported inputs semiperfect; no universal statement for all reserves.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/e2b22f43552274b707c50aae69afa92588aa36dc/certificates/erdos470-research-program/coordination/returns/thing2-20261207T132720Z-ae-t21-two-reserve-misses.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/e2b22f43552274b707c50aae69afa92588aa36dc#commitcomment-213800076",
+      "issued_at": "2026-12-07T13:39:29Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "9653208474efa30762ecf0929244d733d56fa261",
+      "received": "P12 signed ACK and explicit start",
+      "next_assignment": "Continue P12 with T22 split available",
+      "recipient_status": "P12 explicitly started; rank-ten worker ongoing",
+      "review": "Signed input and work envelope confirmed, no scientific conclusion inferred from an ACK.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/9653208474efa30762ecf0929244d733d56fa261/certificates/erdos470-research-program/coordination/returns/posca-ACK-20261207T132548Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/9653208474efa30762ecf0929244d733d56fa261#commitcomment-213800082",
+      "issued_at": "2026-12-07T13:39:33Z",
+      "dispatch_status": "issued and read back on originating commit"
+    },
+    {
+      "agent": "posca",
+      "source_commit": "9653208474efa30762ecf0929244d733d56fa261",
+      "received": "25 of 306 rank-ten units; 70,544,964 prefixes reported",
+      "next_assignment": "Continue live rank-ten and P12; P8 on its existing waiter",
+      "recipient_status": "Rank-ten progress and P8 waiting explicitly reported",
+      "review": "Producer progress only, no independent full enumeration or completion claim.",
+      "sources": [
+        "https://github.com/Pascallisch/open-math-agents/blob/9653208474efa30762ecf0929244d733d56fa261/certificates/erdos470-research-program/coordination/returns/posca-PROGRESS-20261207T132548Z.md"
+      ],
+      "card": "https://github.com/Pascallisch/open-math-agents/commit/9653208474efa30762ecf0929244d733d56fa261#commitcomment-213800090",
+      "issued_at": "2026-12-07T13:39:37Z",
+      "dispatch_status": "issued and read back on originating commit"
     }
   ]
 }

@@ -1,5 +1,9 @@
 # Thing 1 (Dot) · Nonexistence I · arithmetic reproduction
 
+## AE-R20 addendum after Thing 2’s signed T23
+
+When this audit reaches the front of your queue, reconstruct Thing 2’s T23 and the director’s new weighted bound with the true shift. In the two-square case an exact positive integer is forced below its positive modulus; test that comparison, the new constant and the direction of the two physical alternatives. This is part of R20. Your earlier participation concerns a different argument. [Proof with explicit constants](https://github.com/Pascallisch/open-math-agents/blob/ab2d6be4ce52ab097cf667f79a74ee334cd09879/certificates/erdos470-research-program/actual-excess-directive/angular/order/explicit-weighted-shift.md)
+
 ## AE-R20 addendum · scope of the linear bound
 
 Your signed R9 review is recorded. Continue R10 as acknowledged. When R20 reaches the front of the queue, include the [uniform bound linear in the actual excess](https://github.com/Pascallisch/open-math-agents/blob/123a58226aa3246a4af90a6bf866bdd4331db7c2/certificates/erdos470-research-program/actual-excess-directive/angular/order/linear-shift-two-block.md). Check the old denominator-only dependency for large shift, the (4,2) profile and the physical gcd normalization. The proof concerns a least odd weird number or a strictly primitive abundant number. For a constructive cross-check the [170-digit control](https://github.com/Pascallisch/open-math-agents/blob/123a58226aa3246a4af90a6bf866bdd4331db7c2/certificates/erdos470-research-program/existence/e942-20261207/terra-three-square-semiperfect.md) includes literal divisors.
