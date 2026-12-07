@@ -1,0 +1,5 @@
+singleton_control_bases= [967, 991, 997, 1033, 1051, 1087, 1093, 1117, 1123, 1153, 1171] h= 11 C= 1 j= 10
+f= 160773161672656940443271280986167 Z_nonzero_and_abs_lt_105J=True all_outputs_reject=True
+test_inverse_equivalence=True relative_primitive=True project_gcds=1,1
+overlap_control_sigma991=992 sigma3967=3968 lcm= 3968
+control lacks mandatory 317 and is not an E942 candidate

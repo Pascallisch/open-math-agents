@@ -13353,6 +13353,65 @@
       "open_obligation": "Check factors of specific remaining controls and independently review the producer evidence.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "wrong-excess-normalized-output-carry",
+      "status": "director proof, Terra Nonexistence II independent reconstruction, external referee pending",
+      "statement_and_hypotheses": "For odd strictly primitive abundant N, omit p*^a, set M=N/p*^a and C=M/J. For 0<e≤2M passing C|σ(N)−e, Z=(E−e)/C has |Z|<2J. Sᵢ|2N+e iff Sᵢ/gcd(Sᵢ,C)|Z. Every passing output of a wrong target divides the same nonzero integer gcd(C,e)|Z|.",
+      "attribution": "Director; Terra Nonexistence II; historical team input/output CRT and Claude Duet C9",
+      "source": "../actual-excess-directive/angular/order/sparse-output-crossing.md",
+      "depends_on": [
+        "omitted-block-equality",
+        "primitive"
+      ],
+      "candidate_scope_and_significance": "Distinguishes the actual excess from wrong targets on exactly the same input, without a rank, exponent, or separate dyadic hypothesis.",
+      "open_obligation": "Use the required arithmetic or additive data to force or exclude these tests in an open family.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "arbitrary-height-sparse-output-selection",
+      "status": "director proof and Terra Nonexistence II reconstruction, external review pending",
+      "statement_and_hypotheses": "For fixed j,d and all sufficiently large ranks h, omit a whole marked block and one digit in each of the first j other bases, where the mark is outside those first j bases. If gcd(C,e)≤h^d and 0<e≤2M, h^{o(1)} outputs at most can pass at a wrong target once the retained inputs pass. Any fixed t>j+d suffices for a deterministic choice of t outputs whose simultaneous passage detects exactness. Initial bounded heights allow full-block omissions at the cost of t>Aj+d.",
+      "attribution": "Director; Terra Nonexistence II; Team Nonexistence earlier deficiency gap",
+      "source": "../actual-excess-directive/angular/order/sparse-output-crossing.md",
+      "depends_on": [
+        "wrong-excess-normalized-output-carry",
+        "squarefree-excess-two-growing-omissions"
+      ],
+      "candidate_scope_and_significance": "Covers arbitrary multiplicities and all target sizes in the deletion window when the target is coprime to the inputs.",
+      "open_obligation": "The retained-input condition and selected output congruences still need to be established for a witness or contradicted for nonexistence.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-sparse-output-crossing",
+      "status": "director proof; both Terra II and Terra Existence checked mathematical ingredients; external review pending",
+      "statement_and_hypotheses": "On the E942 support, relative strict primitivity gives the corresponding sparse exact recognition of 104σ(Q)−105Q=157 over unbounded rank and heights. At all sufficiently large h, j+1 deterministically selected outputs suffice alongside the retained input congruence, with literal threshold 105J at every h.",
+      "attribution": "Director, Terra Existence, Terra Nonexistence II and earlier rational-gap contributors",
+      "source": "../actual-excess-directive/angular/order/sparse-output-crossing.md",
+      "depends_on": [
+        "arbitrary-height-sparse-output-selection",
+        "rational-largest-block-crossing-modulus"
+      ],
+      "candidate_scope_and_significance": "An explicit test on the very same constructive target, with no independent dyadic balance requirement.",
+      "open_obligation": "Produce actual admissible Q passing all necessary retained and selected congruences.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-physical-sparse-mixed-control",
+      "status": "director construction with prime proofs, all-deletion checks and a 26-divisor certificate; independent referee pending",
+      "statement_and_hypotheses": "A physical 12-base Q with mandatory 317⁴ passes the 317⁴ input test and precisely the outputs 968 and 998, both gcds, and all strict threshold deletions. Its N=315Q misses 942 but represents its actual excess with 26 proper divisors.",
+      "attribution": "Director",
+      "source": "../actual-excess-directive/angular/order/physical-sparse-output-control.md",
+      "depends_on": [
+        "e942-sparse-output-crossing"
+      ],
+      "candidate_scope_and_significance": "Tests the separation of target and actual excess with material constraints satisfied on one physical mixed-height example.",
+      "open_obligation": "Find a candidate passing a sufficient collection of tests or prove that none exists.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
