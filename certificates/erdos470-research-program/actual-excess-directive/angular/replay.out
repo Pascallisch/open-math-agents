@@ -1,0 +1,4 @@
+Signed angular division and both exceptional equations passed symbolically.
+Residue of the quotient by number of exterior primes 2 modulo 3: [(0, 1), (1, 1), (2, 2), (3, 1)]
+Formal exceptional prime patterns checked: 7 first: [(1, (13, 17, 19)), (5, (433, 449, 463))]
+64 tight-profile coefficient reconstructions through fourth order passed.

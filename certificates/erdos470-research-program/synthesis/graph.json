@@ -10406,6 +10406,51 @@
       "open_obligation": "Narrow and noncomparable supports and the small coprime excess window remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "small-actual-excess-balanced-height-profile",
+      "status": "director independent arithmetic audit; external referee pending",
+      "statement_and_hypotheses": "For fixed r≥3, integral S=σ(K)/D→∞, exterior pᵢ∼rS, and 0<e=E/D=o(S²), the sorted heights eventually satisfy vⱼ≤Σ_{i<j}vᵢ+r−j and total ≤(r−2)2ʳ+2. Only ten sorted triples remain at rank three.",
+      "attribution": "Nonexistence I advanced the R216 partial saturation approach; director checked expansion, lattice contradiction and recurrence.",
+      "source": "../actual-excess-directive/angular/height-review.md",
+      "depends_on": [
+        "actual-excess-prime-supply-identity"
+      ],
+      "candidate_scope_and_significance": "Eliminates all sufficiently large heights simultaneously in the balanced small-excess regime; the wide-support theorem supplies the premise for a weird input over its stated complete core.",
+      "open_obligation": "Handle the finitely many possible heights as the primes and core keep varying.",
+      "combine_with": [
+        "wide-prime-support-all-heights"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "skew-three-prime-progressions",
+      "status": "director and Nonexistence I checked small-excess calculation and physical repair; common-residue union internally reviewed; external review pending",
+      "statement_and_hypotheses": "With an odd complete normalized d=1 core and three comparable singleton primes p<u<z∼3S, put b=p+z−2u≤0. For |b|=o(S^(1/3)) and z−p=o(S^(2/3)), common nonzero residues modulo three force eventual semiperfection at any positive actual excess. The same holds if exactly one prime is 2 mod3 and 0<e=o(S²).",
+      "attribution": "Nonexistence I symmetric division and progression transfer; director skew identity and synthesis; director and Nonexistence I independent physical exceptional repair; previous additive intervals from Nonexistence II and literature scout.",
+      "source": "../actual-excess-directive/angular/result.md",
+      "depends_on": [
+        "wide-prime-support-all-heights",
+        "actual-excess-bounded-common-residue-closure"
+      ],
+      "candidate_scope_and_significance": "Removes infinite families with unequal prime spacings; one apparent normalized gap is filled by two physical divisors below its lattice spacing.",
+      "open_obligation": "Two negative residues, positive skew, larger width, incomplete core coverage and repeated heights are not settled here.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "dot-AE-R1-fourth-order-return",
+      "status": "externally reproduced coefficients on known offset profile; director and multiplicative lead verified",
+      "statement_and_hypotheses": "For actual E=2 at first tight triple q,q+2,q+6, all heights ≥2, the exact expansion through q⁻² of q²(3/q−D/(2K)) is given in the cited return, including +q²/(Kσ(T)).",
+      "attribution": "Thing 1 (Dot) disclosed exposure to offsets but independently derived the coefficients; director and Nonexistence I checked.",
+      "source": "../actual-excess-directive/angular/returns.md",
+      "depends_on": [
+        "actual-excess-first-tight-level"
+      ],
+      "candidate_scope_and_significance": "Strengthens the necessary tests on this profile and records the exact extent of independent review.",
+      "open_obligation": "Realizability at exact E=2 is open; separate integrality argument unaudited by Dot.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
