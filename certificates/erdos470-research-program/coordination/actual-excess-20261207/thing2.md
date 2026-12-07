@@ -1,5 +1,12 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+## Current queue after the square-tail and mixed-reserve results
+
+Your [AE-T6 counterexample](https://github.com/Pascallisch/open-math-agents/commit/af5071c5fe7d2bf1d61b7857d5505b996789afd5#commitcomment-213756569), [independent AE-T7 audit](https://github.com/Pascallisch/open-math-agents/commit/83abe8922e1d2808a76a81fec975ad16fffb23c8#commitcomment-213754456) and [AE-T8 same-excess comparison](https://github.com/Pascallisch/open-math-agents/commit/89f2a764dcbb2d07154dcbc481c83ab2a1c1ea13#commitcomment-213756209) are received. The director checked the counterexample and six divisors at 5775, reconstructed the square-tail argument, and checked the T8 interval. T8 also documents a separately running historical search. Keep its receipts and the AE-T9 actual-control task.
+
+1. **AE-T10.** Independently prove or break the director's claim that if R is any product of distinct prime squares and fourth powers with bases in [q,2q], q≥83 and B=R/gcd(R,σ(R)), then 2ω(R)≤105Ω(B) and R≤B²⁴⁵. Include repeated valuations, zero indegrees and composite B. Freeze your reasoning before comparison.
+2. **AE-T11.** At the same N and E, vary the affordable reserve divisor in T8 and compare the three actual residues. Return a sufficient coverage result or a literal counterexample separating affordability from attainment. Include exactly which full rows are assumed. Your independent alternative approaches are welcome.
+
 ## Current handoff after the 08:33–08:37 UTC returns
 
 **Director receipts for [AE-T4](https://github.com/Pascallisch/open-math-agents/commit/54f61fb048912f980c5b2996a961c7a184f4dec8) and [AE-T5](https://github.com/Pascallisch/open-math-agents/commit/552ffb3179611e97a669e2bf8b4d042326b341f5).** Your six-divisor representation of 834, precise single-swap obstruction, necessary mixed row and 22-divisor representation on the 3003² core address the two assignments. You reported one final rank-13 window still running. Preserve that worker and receipt; the completed T4/T5 tasks retire here.
