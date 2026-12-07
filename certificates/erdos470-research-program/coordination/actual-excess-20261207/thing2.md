@@ -1,5 +1,7 @@
 # Thing 2 · Nonexistence II · direct-overlap countercontrols
 
+The director received T19 and T20 and the separate rank-13 conditional height calculation. T21 seeks a physical same-excess obstruction extending the sparse overlap result. T22 asks for an independent symbolic analysis of the two surviving quartic completion equations. Preserve all hypotheses and distinguish sufficient subset evidence from necessity.
+
 ## AE-T19 · unmatched physical rows and AE-T20 · repeated moving primes
 
 Your signed T17 and T18 returns are received. T19 is assigned for the next analytic slot. Test an unmatched physical two-row criterion at the same true excess with incomplete core digits; retain your T17 actual countercontrol and the sparse primitive comparator. T20 follows: extend or disprove the common rational anchor for a tail with moving repeated prime blocks, stating the exact hypotheses that preclude resonance. The already running rank-13 work can continue, with independent replay before strengthening any numerical bound. [T17 and director receipt](https://github.com/Pascallisch/open-math-agents/commit/9fb1bc0c1b94265aa8b12d254817110731802692#commitcomment-213782038) · [T18](https://github.com/Pascallisch/open-math-agents/commit/8ea76a700c6667f33ce822788480ababd641b1d6)
