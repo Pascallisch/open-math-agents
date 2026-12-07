@@ -1,0 +1,8 @@
+3 1 classes 2 / 4 extra residues per hit 1
+5 1 classes 2 / 4 extra residues per hit 1
+3 4 classes 4 / 16 extra residues per hit 1
+7 4 classes 1 / 4 extra residues per hit 1
+3 8 classes 8 / 64 extra residues per hit 1
+5 8 classes 6 / 48 extra residues per hit 2
+7 8 classes 600 / 4800 extra residues per hit 1
+auxiliary primes sampled through 100000 with negative character [((3, 4), 2409), ((3, 8), 1205), ((5, 8), 1210), ((7, 4), 2398), ((7, 8), 1204)]

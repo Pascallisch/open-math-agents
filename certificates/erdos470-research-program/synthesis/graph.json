@@ -9348,6 +9348,22 @@
       "open_obligation": "Nondominant cases and the surviving exponent classes remain open.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "small-odd-excess-dominant-cyclotomic-base-sieve",
+      "status": "independently audited unbounded analytic theorem and exact local controls",
+      "statement_and_hypotheses": "At exact E=3,5,7, possible dominant prime bases up to X satisfy uniform O(X/log(X)^κ) with κ=5/2,2,2, respectively, across all heights. Their reciprocal tails tend to zero. For fixed a each odd d>1 dividing a+1 gives an additional half-dimension; D− nonsquare gives a further half.",
+      "attribution": "Director shifted-square and cyclotomic proof, Selberg bound and local replay; Team Nonexistence independent congruence, norm and fixed-field Chebotarev scope audit",
+      "source": "../threehundredfortysixth/dominant-cyclotomic-sieve.md",
+      "depends_on": [
+        "small-odd-excess-dominant-block-exponent-class"
+      ],
+      "candidate_scope_and_significance": "Infinite structural restriction, controlling an unbounded possible base by the interaction of local square and output conditions.",
+      "open_obligation": "Nondominant cases and surviving sparse dominant bases remain. No uniform estimate for a growing extra menu.",
+      "combine_with": [
+        "odd-prime-excess-five-seven-through-1e46"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

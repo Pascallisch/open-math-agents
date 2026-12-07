@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R346 shows that the possible dominant bases at exact E=3,5,7 have convergent reciprocal sums, with quantitative tails uniform over every exponent. Fixed order fibres supply exclusions jointly across all heights. This is not a bound on the density of all candidate integers. [R346 sieve](../threehundredfortysixth/dominant-cyclotomic-sieve.md)
+
 R345 excludes exact E=5 and E=7 through 10^46 by two exact programs at unrestricted rank and exponents. At any size, the same arithmetic restricts a dominant block to one explicit exponent class. [R345 proof and replays](../threehundredfortyfifth/prime-odd-excess.md)
 
 R344 closes the remaining staged q=5821 run at the verified lower core-height cutoff. The rank-13 fresh-singleton lane is now confined to three explicitly identified second primes. [R344](../threehundredfortyfourth/RESUME.md)

@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R346 verifies dominant-block shift and cyclotomic constraints, fixed-field averaging, and a direct upper-sieve proof. Duet C49 and a first-abundance separated-row construction await complementary audits. [R346 artifacts](../threehundredfortysixth/RESUME.md)
+
 R345 adds the odd prime excess reduction, two full exact and independently implemented replays, and a size-free dominant block congruence. [R345 artifacts](../threehundredfortyfifth/RESUME.md)
 
 R344 certifies 59,915 exact q=5821 windows including the full expanded direct wheel, distinct from the already-audited factor subsection. [R344 artifacts](../threehundredfortyfourth/RESUME.md)
