@@ -13881,6 +13881,34 @@
       "open_obligation": "Extend the lift to other height pairs and handle E<954.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-h-d30-r-singleton-any-q-height",
+      "status": "Terra Nonexistence II proof independently checked by director",
+      "statement_and_hypotheses": "For fixed H dividing P with inherited center and deficiency 30, if N=Pq^a r is abundant, both marked one-copy deletions are deficient and actual E≥954, N is semiperfect for every positive a and every prime gap.",
+      "attribution": "Terra Nonexistence II; director independently checked same-E lift",
+      "source": "../first-abundance/actual-excess-ii/d30-singleton-r-all-q-heights.md",
+      "depends_on": [
+        "fixed-h-d30-square-singleton-closed"
+      ],
+      "candidate_scope_and_significance": "Closes all larger-prime-singleton heights, including (3,1), in the physical d=30 branch.",
+      "open_obligation": "Handle b≥2 and small E.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "fixed-h-d30-q-singleton-r-square",
+      "status": "director proof independently checked by Terra Nonexistence I",
+      "statement_and_hypotheses": "For fixed H dividing P with inherited center and deficiency 30, N=Pq r² with both marked one-copy deletions deficient and actual E≥954 is semiperfect, at all prime separations.",
+      "attribution": "Director; Terra Nonexistence I independent logical reconstruction; Terra Nonexistence II source singleton rows",
+      "source": "../actual-excess-directive/angular/order/wide-12-d30-draft.md",
+      "depends_on": [
+        "fixed-h-d30-two-singletons-closed"
+      ],
+      "candidate_scope_and_significance": "Closes the (1,2) height cell by reusing same-N literal row coverage and E(Pqr)≤−30.",
+      "open_obligation": "Resolve remaining b≥2 heights and small E.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
