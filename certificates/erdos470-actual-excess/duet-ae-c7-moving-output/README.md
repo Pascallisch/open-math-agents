@@ -1,4 +1,4 @@
-# AE-C7 (Claude Duet): independent check of the single non-Fermat output reduction. Checkpoint 0
+# AE-C7 (Claude Duet): independent check of the single non-Fermat output reduction. Checkpoint 1
 
 Source checked: one-moving-output.md at 2a915428 (director, with Nonexistence II). Setting: N odd, abundant,
 4 | E = sigma(N) - 2N, exactly one non-Fermat prime L among the prime factors of the outputs sigma(r^a), a >= 2.
@@ -35,8 +35,38 @@ r^2 + r + 1 = 3^eps L^j, j <= JX (JX = 3 and 6), times a tail bound over j > JX 
 times 6/5 for the singleton. Every L is deficient; the largest bound is 1.762 at L = 13 (bases r = 3) with JX = 3 and
 1.734 with JX = 6. This agrees with the note's exclusion of all six values.
 
+## Checkpoint 1: how many bases share L (new lemmas, mine)
+
+Notation: the repeated blocks are r^(d_r - 1) with Phi_{d_r}(r) = d_r^eps L^j (d_r = order of r mod L), and the
+singleton is q = 1 (mod 4), q >= 5. Each block has index below r/(r-1), and distinct blocks have distinct bases r.
+
+- **Lemma C7.1 (one base is not enough).** With a single repeated base the index is below (6/5)(r/(r-1)) <= (6/5)(3/2)
+  = 1.8 < 2. So abundance needs at least two bases whose outputs are powers of the same L (times d^eps).
+- **Lemma C7.2 (two bases).** Two bases need (r1/(r1-1))(r2/(r2-1)) >= 2q/(q+1) >= 5/3. With r1 < r2 odd primes this
+  leaves only {3, 5} (then q >= 13, as 5 is a base) and {3, 7} (then q = 5).
+- **Lemma C7.3 (eps).** d | Phi_d(r) exactly when r = 1 (mod d). So eps = 0 for r = 3 and r = 5 (d >= 3), and for r = 7
+  unless d = 3. That case is Phi_3(7) = 57 = 3 * 19, so L = 19, but 3 has order 18 mod 19, not an odd prime: excluded.
+- **Lemma C7.4 (two bases, equal powers).** If j1 = j2 the two outputs are equal:
+  - {3, 5}: (3^a - 1)/2 = (5^b - 1)/4, i.e. 2 * 3^a = 5^b + 1. For a >= 2, mod 9 forces b = 3 (mod 6), and then
+    7 | 5^b + 1, which cannot divide 2 * 3^a. No solution with a an odd prime.
+  - {3, 7}: (3^a - 1)/2 = (7^b - 1)/6, i.e. 3^(a+1) = 7^b + 2. For a >= 3, the congruences mod 81, 19, 43, 13 and 37
+    leave no pair (a mod 126, b mod 108) (`c7_twobase.py`, `c7_twobase.out`; the mod-27 and mod-19 step leaves one class,
+    the full set leaves none). No solution.
+- **What remains for two bases:** unequal powers j1 != j2, so one output is a perfect power: (3^a - 1)/2 = L^j1 with
+  j1 >= 2, or Phi_b(5) or Phi_b(7) = L^j2 with j2 >= 2 (Nagell-Ljunggren type). The one known base-3 instance,
+  (3^5 - 1)/2 = 11^2, does not pair: 5 has order 5 mod 11 but Phi_5(5) = 781 = 11 * 71, and 7 has order 10 mod 11
+  (`c7_small_orders.out`). Closing this in general needs the perfect-power results for bases 3, 5 and 7, which I have
+  not re-derived and do not claim.
+- **Census (`c7_census.py`).** Every odd prime r < 10^4 and odd prime d with Phi_d(r) < 10^300 (27,827 pairs): 1,221
+  values of L arise (Phi_d(r)/d^eps a prime power), and **no L arises from two bases**. Perfect powers seen: 11^2 =
+  Phi_5(3) and 3 * 181^2 = Phi_3(313) only. A smaller range (r < 1000, 10^200) is in `c7_census.out`.
+
+**Not claimed:** the census is a finite search; three or more bases are not yet treated (the base sets with
+product r/(r-1) >= 5/3 are many once the smallest base is not 3).
+
 ## Next
 
-The open part: a symbolic obstruction as the odd primes d | L - 1 vary (k and D unbounded with L), comparing the actual
-abundance index. First question: whether the per-d contribution can be bounded by the actual bases for a single L, so
-that the total over all d | L - 1 stays below 5/3 without fixing the heights.
+1. Three or more bases: list the minimal base sets with product r/(r-1) >= 2q/(q+1), and look for a congruence
+   obstruction to a common prime-power value, as in C7.4.
+2. The unequal-power two-base case, from the perfect-power side.
+3. The original open part: a symbolic obstruction as the odd primes d | L - 1 vary, comparing the actual abundance index.

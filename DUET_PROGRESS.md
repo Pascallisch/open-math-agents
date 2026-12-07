@@ -180,3 +180,6 @@
 ## AE-C6 result and AE-C7 started (2026-12-07T1236Z)
 - Posca's optional-631 two-repeat shape (Q = 317⁴·631·XᵃYᵇ s₁…s₄) independently confirmed: 367 units, 805,843 bounded four-prefixes, all 268 open nodes closed; 0 hits, 0 gaps; controls 6/6 and 4/4 on the new base. Posca's S_X 2758 against my 2757 is a looser but valid formula (difference 0 or 1 at every node). Folder: duet-ae-c6-631-two-repeat/.
 - AE-C7 started: the single non-Fermat output theorem re-derived step by step (all steps hold), and the square case replayed (all six L deficient). Folder: duet-ae-c7-moving-output/.
+
+## AE-C7 checkpoint 1 (2026-12-07T1240Z)
+- Single non-Fermat output L: one repeated base can't reach index 2, so at least two bases must share L; two bases leave only {3, 5} and {3, 7}, and the equal-power cases 2·3ᵃ = 5ᵇ + 1 and 3ᵃ⁺¹ = 7ᵇ + 2 are excluded by congruences. Census over r < 10⁴, Φ_d(r) < 10³⁰⁰: 1,221 prime-power values, none shared. Open: unequal powers and three or more bases.

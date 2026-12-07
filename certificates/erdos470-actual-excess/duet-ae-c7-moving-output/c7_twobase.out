@@ -1,0 +1,6 @@
+(i) 2*3^a = 5^b + 1, a >= 2: allowed (a mod 6, b mod 6): []
+(ii) 3^(a+1) = 7^b + 2 mod [27, 19] : La 18 Lb 9 allowed pairs 1 [(1, 4)]
+(ii) 3^(a+1) = 7^b + 2 mod [27, 19, 43] : La 126 Lb 18 allowed pairs 1 [(1, 13)]
+(ii) 3^(a+1) = 7^b + 2 mod [81, 19, 43, 13] : La 126 Lb 108 allowed pairs 1 [(1, 49)]
+(ii) 3^(a+1) = 7^b + 2 mod [81, 19, 43, 13, 37] : La 126 Lb 108 allowed pairs 0 []
+(ii) 3^(a+1) = 7^b + 2 mod [243, 19, 43, 13, 37, 73] : La 252 Lb 648 allowed pairs 0 []
