@@ -34,8 +34,9 @@ PL = [int(p) for p in _P]
 import bisect
 def primes_from(lo):
     """admissible primes > lo, in increasing order (list, then next_prime beyond PMAX)"""
-    i = bisect.bisect_right(PL, lo)
-    for p in PL[i:]: yield p
+    i = bisect.bisect_right(PL, lo); n = len(PL)
+    while i < n:                     # index walk: no copy of the list (v2)
+        yield PL[i]; i += 1
     p = max(lo, PL[-1])
     while True:
         p = int(gmpy2.next_prime(p))
@@ -50,6 +51,8 @@ def children(a, b, last, m):
         if m >= 2 and d * s <= a: continue
         yield s
 
+K157 = 157   # the constant of the target; changed only by the planted control c4_control.py
+
 def run_unit(unit):
     s1, s2 = unit
     t0 = time.time()
@@ -61,7 +64,7 @@ def run_unit(unit):
         if depth == 7:
             st['prefixes'] += 1
             d = b - a
-            M = a * b - 157 * d
+            M = a * b - K157 * d
             if M <= 0: st['Mle0'] += 1; return
             lo = max(last, a // d)                 # p > s7 and d p > a
             hi = (a + isqrt(M)) // d
@@ -76,7 +79,7 @@ def run_unit(unit):
                     if r % d == 0:
                         q = r // d
                         if q > p and ok_prime(int(q)) and is_prime(q):
-                            if a * (p + 1) * (q + 1) == b * p * q + 157:
+                            if a * (p + 1) * (q + 1) == b * p * q + K157:
                                 st['hits'] += 1; hits.append((p, int(q)))
             st['primes_tested'] += j - i
             return
@@ -98,8 +101,20 @@ if __name__ == '__main__':
     sel = U[int(sys.argv[1]):int(sys.argv[2])] if len(sys.argv) > 2 else U
     nproc = int(sys.argv[3]) if len(sys.argv) > 3 else 4
     tot = dict(prefixes=0, empty=0, ints=0, primes_tested=0, big=0, Mle0=0, hits=0)
+    import os
+    os.makedirs('units', exist_ok=True)
+    done = set()
+    for fn in os.listdir('units'):
+        if fn.endswith('.out'): done.add(tuple(int(t) for t in fn[:-4].split('_')))
+    todo = [u for u in sel if u not in done]
+    print('units selected=%d already done=%d to run=%d' % (len(sel), len(sel) - len(todo), len(todo)), flush=True)
     with Pool(nproc) as pool:
-        for unit, st, bigs, hits, sec in pool.imap_unordered(run_unit, sel):
+        for unit, st, bigs, hits, sec in pool.imap_unordered(run_unit, todo):
+            with open('units/%d_%d.out.tmp' % unit, 'w') as fh:
+                fh.write('UNIT %d,%d secs=%.1f %s\n' % (unit[0], unit[1], sec, st))
+                for bg in bigs: fh.write('BIG %d,%d a=%d b=%d s7=%d lo=%d hi=%d\n' % ((unit[0], unit[1]) + bg))
+                for h in hits: fh.write('HIT %d,%d p=%d q=%d\n' % (unit[0], unit[1], h[0], h[1]))
+            os.replace('units/%d_%d.out.tmp' % unit, 'units/%d_%d.out' % unit)
             print('UNIT %d,%d secs=%.1f %s' % (unit[0], unit[1], sec, st), flush=True)
             for bg in bigs: print('BIG %d,%d a=%d b=%d s7=%d lo=%d hi=%d' % ((unit[0], unit[1]) + bg), flush=True)
             for h in hits: print('HIT %d,%d p=%d q=%d' % (unit[0], unit[1], h[0], h[1]), flush=True)

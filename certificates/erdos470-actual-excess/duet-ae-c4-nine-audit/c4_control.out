@@ -1,0 +1,2 @@
+prefix [967, 1087, 1093, 1117, 1123, 1153, 1171] planted p0, q0 = 27211 27253 C = 56061261249946961753278587074068871377
+stats {'prefixes': 315317, 'empty': 0, 'ints': 55, 'primes_tested': 1, 'big': 0, 'Mle0': 315316, 'hits': 1} hits [(27211, 27253)] planted found: True

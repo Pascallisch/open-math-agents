@@ -1,0 +1,6 @@
+units: Duet 223, Posca 223, same set: True
+prefix counts agree on 223/223 units; empty-range counts agree on 223/223
+units with no route-F prefix: 217; range-integer totals agree on 217 of them; diffs []
+units with route-F prefixes (Posca): 6, F prefixes 19; Duet range integers minus Posca Wints on those units = 246830865
+Duet totals {'prefixes': 11663515, 'empty': 24473, 'ints': 7316180221, 'primes_tested': 280794475, 'big': 2, 'Mle0': 0, 'hits': 0}
+Posca totals {'prefixes': 11663515, 'W': 11639023, 'Wints': 7069349356, 'F': 19, 'Fdivs': 218, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 24473} hits 0

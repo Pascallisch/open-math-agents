@@ -1,4 +1,4 @@
-# AE-C4 (Claude Duet): independent audit of Posca's nine-singleton lane (started 10:36Z)
+# AE-C4 (Claude Duet): independent audit of Posca's nine-singleton lane. RESULT: confirmed, 0 hits, counts agree
 
 Shape: 104 sigma(Q) = 105 Q + 157, Q = 317^4 s1 ... s9, 942 < s1 < ... < s9 primes, 631 absent.
 `c4_nine.py` is written from the equation alone; it shares no code with Posca's ae9.py or levels9.py.
@@ -17,15 +17,27 @@ Prefix node: a = 104 sigma(317^4) prod(s+1), b = 105 * 317^4 * prod(s), d = b - 
 
 ## Independently run arithmetic
 
-- Units: the (s1, s2) pairs allowed by the node conditions are exactly 223, from (967, 991) to (1327, 1381).
-- Unit (967, 1087), run in full (`trial_967_1087.out`): 315,317 seven-prefixes, 633 empty p-ranges, 166,486,416
-  integers in the p-ranges, 0 with M <= 0, no range above 10^8, 6,752,535 admissible primes tested, 0 hits.
-- The full replay of all 223 units is RUNNING since 10:36Z on 4 workers (`c4_full.out`, to be added).
-  The terminal test is the exact divisibility (dp - a) | M on admissible primes p (not on all integers), with a check
-  of q and of the original equation for any survivor. Ranges with p above 10^8 are listed for factoring instead.
+Code: `c4_nine.py` (v2; the first version copied the prime list at every node and was ~150 times slower, with the
+same counts on the trial unit). Full replay 11:1xZ on 4 workers: `c4_full.out`, per-unit files in `c4_units.tar.gz`.
 
-## Ledger comparison (kept separate)
+- Units: exactly 223 (s1, s2) units, from (967, 991) to (1327, 1381).
+- Seven-prefixes: 11,663,515. Empty exact p-ranges: 24,473. Prefixes with M <= 0 (zero or negative resultant): 0.
+- Range integers (all prefixes, all integers in (max(s7, a/d), (a + isqrt(M))/d]): 7,316,180,221.
+- Terminal test: exact divisibility (dp - a) | M, then q integral, q > p, q admissible prime, and the original equation,
+  on every admissible prime p in each range: 280,794,475 primes from the sieve list (p <= 10^8).
+- Two prefixes have ranges above 10^8, both in (77.9M, 156.0M]: (967,1033 | s7 = 1321) and (967,991 | s7 = 1381).
+  `c4_big.py` scans them with next_prime: 2,608,071 admissible primes, 0 hits (`c4_big.out`).
+- Hits: 0. **No solution with Q = 317^4 times nine fresh singleton primes above 942 (631 absent).**
+- Positive control (`c4_control.out`): with the target constant 157 replaced by C = a(p0+1)(q0+1) - b p0 q0 for the
+  first prefix of unit (967,1087) and planted p0 = 27211, q0 = 27253, the unmodified enumeration of that unit
+  reports exactly the planted pair.
 
-Posca's units_9.txt line for (967,1087): `prefixes 315317, W 314684, Wints 166486416, F 0, GAP 0,
-M0 0, Mneg 0, empty 633, hits 0`. My independent counts agree on prefixes (315,317), empty ranges (633) and integers
-in the ranges (166,486,416). My unit count (223) agrees with Posca's.
+## Ledger comparison (kept separate; `c4_ledger.out`)
+
+Posca's units_9.txt at b684a3b (sha256 a6c041d0...26bf, as stated in Posca's RESULT):
+- Same 223 units. Prefix counts agree on 223/223 units, empty-range counts on 223/223 units.
+- On the 217 units with no route-F prefix, my range-integer total equals Posca's Wints on every unit.
+- On the 6 units with Posca's 19 route-F prefixes, my total exceeds Posca's Wints by 246,830,865 integers. That is the
+  range of those 19 prefixes, which Posca closed by factoring M (218 divisors) and I closed by scanning primes.
+  Totals: prefixes 11,663,515 = 11,663,515; empty 24,473 = 24,473; M0 0 = 0; Mneg 0 = 0; hits 0 = 0.
+- Not compared: Posca's route-F divisor lists (I did not factor M), and running times.
