@@ -1,0 +1,58 @@
+part1 coupling identities verified on 19095 planted exact solutions
+[G=317^4*631 c=157] delta=T^-/L-1=2.436968e-11  Pstar=82069203086  Pfree=41034601543
+   p=41034601544: q < 1.896296e+21
+   p=61551902314: q < 1.231038e+11
+   p=82069203085: q < 8.206920e+10
+   region controls: 3000 pairs beyond Q*(p) or p>=Pstar fail, pairs below Q*(p) pass
+     all-heights closure: sup(b=1)-T=-1.478e-22  sup(a=1)-T=-1.478e-22  inf(a,b>=2)-T=1.411e-24  -> no exact solution at any heights: True
+     crossing heights a=2: b=1->2; eps(a,b)=2.4370e-11 vs Phi=1.5616e+01 ok=True; I-T before=-1.478e-22 after=1.411e-24
+     crossing heights a=3: b=1->2; eps(a,b)=1.2185e-11 vs Phi=1.5616e+01 ok=True; I-T before=-1.478e-22 after=1.411e-24
+     crossing heights a=4: b=1->2; eps(a,b)=1.2185e-11 vs Phi=1.5616e+01 ok=True; I-T before=-1.478e-22 after=1.411e-24
+   FIRST COMPATIBLE (min largest base q, then p): H*=[(953, 8), (971, 6), (1061, 6), (1091, 2), (1129, 6)] p=82068904807 q=82069501351  (q scanned 12401, 0.1s)
+     I(H*)=1.004838024727100 L-I(H*)=2.328e-21  max five-subset index - L = -2.328e-21
+     D>0: True  eps=2.000000 <= Phi=1.561623e+01: True  c(p-1)(q-1)<A: True
+     singleton index - T = -2.969659e-22;  saturated-pair index - T = 1.411290e-24
+     exact: B*sigma(M)-C*M at a=b=1 is -2670488469597118766757223965501702360361701502844428244331575054743179437717803098503961676822017959 (need 157);  exact solutions over heights: []
+[G=317^4*631 c=-1] delta=T^-/L-1=2.436968e-11  Pstar=82069203086  Pfree=41034601543
+   p=41034601544: q < 1.896296e+21
+   p=61551902314: q < 1.231038e+11
+   p=82069203085: q < 8.206920e+10
+   region controls: 3000 pairs beyond Q*(p) or p>=Pstar fail, pairs below Q*(p) pass
+     all-heights closure: sup(b=1)-T=-1.478e-22  sup(a=1)-T=-1.478e-22  inf(a,b>=2)-T=1.411e-24  -> no exact solution at any heights: True
+     crossing heights a=2: b=1->2; eps(a,b)=2.4370e-11 vs Phi=1.5616e+01 ok=True; I-T before=-1.478e-22 after=1.411e-24
+     crossing heights a=3: b=1->2; eps(a,b)=1.2185e-11 vs Phi=1.5616e+01 ok=True; I-T before=-1.478e-22 after=1.411e-24
+     crossing heights a=4: b=1->2; eps(a,b)=1.2185e-11 vs Phi=1.5616e+01 ok=True; I-T before=-1.478e-22 after=1.411e-24
+   FIRST COMPATIBLE (min largest base q, then p): H*=[(953, 8), (971, 6), (1061, 6), (1091, 2), (1129, 6)] p=82068904807 q=82069501351  (q scanned 12401, 0.1s)
+     I(H*)=1.004838024727100 L-I(H*)=2.328e-21  max five-subset index - L = -2.328e-21
+     D>0: True  eps=2.000000 <= Phi=1.561623e+01: True  c(p-1)(q-1)<A: True
+     singleton index - T = -2.969659e-22;  saturated-pair index - T = 1.411290e-24
+     exact: B*sigma(M)-C*M at a=b=1 is -2670488469597118766757223965501702360361701502844428244331575054743179437717803098503961676822017959 (need -1);  exact solutions over heights: []
+[G=317^4 c=157] delta=T^-/L-1=1.215112e-03  Pstar=1648  Pfree=823
+   p=983: q < 5.087946e+03
+   p=1235: q < 2.473731e+03
+   p=1647: q < 1.647878e+03
+   region controls: 3000 pairs beyond Q*(p) or p>=Pstar fail, pairs below Q*(p) pass
+     all-heights closure: sup(b=1)-T=-2.994e-07  sup(a=1)-T=-4.122e-07  inf(a,b>=2)-T=1.669e-08  -> no exact solution at any heights: True
+     crossing heights a=2: b=1->2; eps(a,b)=1.2423e-03 vs Phi=4.6512e-02 ok=True; I-T before=-2.997e-07 after=1.669e-08
+     crossing heights a=3: b=1->2; eps(a,b)=4.8208e-04 vs Phi=4.6512e-02 ok=True; I-T before=-2.994e-07 after=1.697e-08
+     crossing heights a=4: b=1->2; eps(a,b)=4.8158e-04 vs Phi=4.6512e-02 ok=True; I-T before=-2.994e-07 after=1.697e-08
+   FIRST COMPATIBLE (min largest base q, then p): H*=[(947, 6), (953, 8), (967, 9), (971, 6), (977, 6)] p=1531 q=1783  (q scanned 111, 0.0s)
+     I(H*)=1.005209036762585 L-I(H*)=3.890e-21  max five-subset index - L = -3.890e-21
+     D>0: True  eps=2.023263 <= Phi=4.651231e-02: False  c(p-1)(q-1)<A: True
+     singleton index - T = -7.288014e-07;  saturated-pair index - T = 1.714846e-08
+     exact: B*sigma(M)-C*M at a=b=1 is -554296817607924837561410868233581911766362776808363257794231085773821355538543053736415505682063027905187368024060387 (need 157);  exact solutions over heights: []
+[G=317^4 c=-1] delta=T^-/L-1=1.215112e-03  Pstar=1648  Pfree=823
+   p=983: q < 5.087946e+03
+   p=1235: q < 2.473731e+03
+   p=1647: q < 1.647878e+03
+   region controls: 3000 pairs beyond Q*(p) or p>=Pstar fail, pairs below Q*(p) pass
+     all-heights closure: sup(b=1)-T=-2.994e-07  sup(a=1)-T=-4.122e-07  inf(a,b>=2)-T=1.669e-08  -> no exact solution at any heights: True
+     crossing heights a=2: b=1->2; eps(a,b)=1.2423e-03 vs Phi=4.6512e-02 ok=True; I-T before=-2.997e-07 after=1.669e-08
+     crossing heights a=3: b=1->2; eps(a,b)=4.8208e-04 vs Phi=4.6512e-02 ok=True; I-T before=-2.994e-07 after=1.697e-08
+     crossing heights a=4: b=1->2; eps(a,b)=4.8158e-04 vs Phi=4.6512e-02 ok=True; I-T before=-2.994e-07 after=1.697e-08
+   FIRST COMPATIBLE (min largest base q, then p): H*=[(947, 6), (953, 8), (967, 9), (971, 6), (977, 6)] p=1531 q=1783  (q scanned 111, 0.0s)
+     I(H*)=1.005209036762585 L-I(H*)=3.890e-21  max five-subset index - L = -3.890e-21
+     D>0: True  eps=2.023263 <= Phi=4.651231e-02: False  c(p-1)(q-1)<A: True
+     singleton index - T = -7.288014e-07;  saturated-pair index - T = 1.714846e-08
+     exact: B*sigma(M)-C*M at a=b=1 is -554296817607924837561410868233581911766362776808363257794231085773821355538543053736415505682063027905187368024060387 (need -1);  exact solutions over heights: []
+P10 CHECK OK
