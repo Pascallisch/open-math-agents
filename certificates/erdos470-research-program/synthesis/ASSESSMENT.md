@@ -1,5 +1,7 @@
 # Chief Scientist’s assessment of Erdős 470(i) · Phase II
 
+R361 eliminates any centered-interval assumption from the exact fixed-core lattice decision and exhibits an actual first-power pass followed by a second-power failure. Separately, signed Duet C50 is independently verified through \(10^{50}\) for \(N=3m^2\), \(5\nmid N\), \(v_3(N)=1\), and exact excess six. Neither result closes unrestricted cores or the nonsquare excess-six branch. [R361 proof and replays](../threehundredsixtyfirst/RESUME.md)
+
 R360 shows that the off-lattice repair needs only a central strip in a finer divisor lattice, not an ordinary contiguous interval. Exact primitive-abundant controls separate the new certificate from the old hypotheses. Thing 2's mixed-terminal remainder gives a necessary arithmetic screen, now extended to two repeated heights without assuming which prime is repeated. Neither theorem forces the remaining hypotheses of an unrestricted proof. [R360 evidence](../threehundredsixtieth/RESUME.md)
 
 R359 closes the five-singleton pattern in the established rank-13 odd weird multiple-of-1365 core lane. Both residual branches close at the verified weaker height, not by assuming a stronger independent bound. Separately, R359 shows that allowing the ordinary fringe to grow removes the old maximum-gap condition from the lattice bridge. The general proof still needs a forced seed interval or a residue-specific substitute. [R359 evidence](../threehundredfiftyninth/RESUME.md)

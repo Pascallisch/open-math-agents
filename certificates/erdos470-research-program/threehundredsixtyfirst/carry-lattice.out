@@ -1,0 +1,9 @@
+315 3 157 complete True states 18 carry cap 4 shortest failure None
+1155 3 577 complete True states 18 carry cap 4 shortest failure None
+1989 117 19 complete True states 780 carry cap 182 shortest failure None
+7155 135 47 complete True states 733 carry cap 281 shortest failure None
+135 15 17 complete True states 88 carry cap 15 shortest failure None
+3 1 5 complete False states 3 carry cap 1 shortest failure (1, 2)
+315 3 223 complete True states 13 carry cap 2 shortest failure None
+315 3 313 complete False states 11 carry cap 2 shortest failure (1, 627)
+positive and negative controls 6 2

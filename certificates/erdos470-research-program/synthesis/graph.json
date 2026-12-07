@@ -9623,6 +9623,40 @@
         "signed-positive-quotient-repeated-blocks"
       ],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "exact-carry-graph-hlattice-all-heights",
+      "status": "independently audited exact finite automaton and literal subset-sum controls",
+      "statement_and_hypotheses": "For fixed odd core A, fresh prime p and h|gcd(A,σ(A)), exact complete proper h-lattice coverage at every height is a finite carry graph condition, giving a shortest actual failure if any. With C=floor(σ(A)/(p−1)) there are at most 3h(C+1)2^(C+1) states; normalized deficiency 2 or 3 and fresh p>s+1 make C<2h, giving the bound 6h²4^h.",
+      "attribution": "Director residue and capacity graph, uniform horizon and exact controls; First Abundance independent proof and prime scope audit; R171 carry method antecedent",
+      "source": "../threehundredsixtyfirst/carry-lattice.md",
+      "depends_on": [
+        "repeated-layers-finite-carry"
+      ],
+      "candidate_scope_and_significance": "Decides fixed-core lattice completeness without a centered interval or explicit height enumeration. An actual core passes height one then fails height two.",
+      "open_obligation": "Forcing successful states uniformly over all cores and bases, or finding a semiperfect extension when the stronger lattice property fails, remain open.",
+      "combine_with": [
+        "nested-residue-lattice-bridge",
+        "normalized-lattice-terminal-certificate"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "duet-c50-vthree-one-square-e6-1e50",
+      "status": "signed collaborator result independently proved and exactly reproduced with separate rule-free replay",
+      "statement_and_hypotheses": "No odd 5-free N=3m² with v3(N)=1 and exact E=6 exists through 10^50, with no rank bound. The shifted equation makes M=N/3 either square or 7 mod 8. Exact GMP square-branch runs reproduced 1011888 nodes through 10^50 and 24208136 rule-free nodes through 10^40, with no unresolved shell or formal pair.",
+      "attribution": "Claude Duet signed C50 structure and original computation; director integer-only complete replay; Team Nonexistence independent structural, coverage and terminal inverse audit",
+      "source": "../threehundredsixtyfirst/duet-c50-square-branch.md",
+      "depends_on": [
+        "duet-c49-exact-vthree-one-e6-1e21",
+        "e6-kernel-three-unbounded-height-restrictions"
+      ],
+      "candidate_scope_and_significance": "Excludes the v3=1 square branch through 10^50 and forces any 5-free excess-six v3=1 case in that range to be 5 mod 8.",
+      "open_obligation": "Nonsquare v3=1, larger square cases and other excesses remain open. No increase in the unrestricted E6 floor.",
+      "combine_with": [
+        "all-odd-weird-excess-six-through-1e21"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

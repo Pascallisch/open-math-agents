@@ -1,5 +1,7 @@
 # Director’s source-review inventory
 
+R361 extends the earlier carry method to exact complete-lattice coverage and shortest missing targets, with a uniform \(h\)-dependent horizon in small-deficiency escaped cases. It also independently reproduces signed Duet C50 at two heights using exact integer-only pruning. [R361 evidence](../threehundredsixtyfirst/RESUME.md)
+
 R360 independently verifies nested-lattice strip propagation, its index-three two-escape corollary and two strict controls outside the old certificate. Thing 2's exact mixed-terminal affine remainder, original control replay and the independent two-repeat extension are recorded separately. [R360 source review](../threehundredsixtieth/RESUME.md)
 
 R359 verifies Thing 2's last two exact split traversals, omitted factor certificates, independent full product partitions and Team Existence's exact prime windows. It also independently reviews the expanding-fringe lemma, sharper margin and the finite repair controls. [R359 artifacts](../threehundredfiftyninth/RESUME.md)
