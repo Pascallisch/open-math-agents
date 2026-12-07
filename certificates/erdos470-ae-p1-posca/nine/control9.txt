@@ -1,0 +1,10 @@
+tree control [967, 991, 997, 1033, 1051, 1087, 1093] planted (3301,9907) found=True {'prefixes': 1, 'W': 1, 'Wints': 2477, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+tree control [967, 991, 997, 1033, 1051] planted (3301,9907) found=True {'prefixes': 690, 'W': 690, 'Wints': 502049, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+tree control [991, 997, 1033, 1051, 1087, 1093, 1117] planted (2251,11257) found=True {'prefixes': 1, 'W': 1, 'Wints': 1876, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+tree control [991, 997, 1033, 1051, 1087] planted (2251,11257) found=True {'prefixes': 496, 'W': 495, 'Wints': 300496, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 1}
+tree control [1117, 1123, 1153, 1171, 1201, 1213, 1237] planted (4951,9907) found=True {'prefixes': 1, 'W': 1, 'Wints': 3302, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+tree control [1117, 1123, 1153, 1171, 1201] planted (4951,9907) found=True {'prefixes': 918, 'W': 917, 'Wints': 764229, 'F': 0, 'Fdivs': 0, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 1}
+route-F control [1117, 1123, 1153, 1171, 1201, 1213, 1237]+(4951,9907) found=True {'prefixes': 0, 'W': 0, 'Wints': 0, 'F': 1, 'Fdivs': 16, 'GAP': 0, 'M0': 0, 'Mneg': 0, 'empty': 0}
+negative control: s1 = 953 (= 2 mod 3) -> 0 prefixes
+controls passed: 8
+CONTROL OK
