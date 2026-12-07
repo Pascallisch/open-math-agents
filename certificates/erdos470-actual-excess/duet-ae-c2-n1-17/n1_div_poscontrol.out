@@ -1,0 +1,3 @@
+(4, 1) N1 = 3275686827571229 -> DIVISIBLE e=4 f=1 | N1=3275686827571229 e in [4,4] admissible_e=1 tests=1 divisible_pairs=1
+(6, 3) N1 = 14164400241870608056 -> DIVISIBLE e=6 f=3 | N1=14164400241870608056 e in [6,6] admissible_e=1 tests=1 divisible_pairs=1
+(10, 7) N1 = 676939279575618755992225792193 -> DIVISIBLE e=10 f=7 | N1=676939279575618755992225792193 e in [10,10] admissible_e=1 tests=1 divisible_pairs=1

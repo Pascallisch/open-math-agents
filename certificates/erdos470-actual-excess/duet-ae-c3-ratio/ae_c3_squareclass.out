@@ -1,0 +1,5 @@
+N1 = 17  N1(4K2 - N1) = 53141625150731 = {13: 2, 17: 1, 223: 1, 6011: 1, 13799: 1}
+  odd primes to an odd power (each forces (st | l) = +1 unless l | st): [17, 223, 6011, 13799]
+N1 = 37  N1(4K2 - N1) = 115661184150851 = {37: 1, 3125977950023: 1}
+  odd primes to an odd power (each forces (st | l) = +1 unless l | st): [37, 3125977950023]
+lemma holds on all 88 divisor-pair controls at c = 2729372615567 : True

@@ -153,3 +153,8 @@
 - R379 square cores through odd root 10⁸ (director-approved): 50M odd m, one survivor (3003², 3 | a), none in 3·10⁷ < m ≤ 10⁸. So no admissible square core exists for A ≤ 10¹⁶. Folder: certificates/erdos470-actual-excess/duet-r379-square-cores-1e8/.
 - The director's mod-39 sieve on N₁ is confirmed independently: 8 classes, so N₁ ≥ 17 and Δ ≥ 136.
 - Audit of the joint-smooth marked-gap theorem: no error found. Folder: certificates/erdos470-actual-excess/duet-ae-c1-optional631-cp3/.
+
+## AE-C2 filed and AE-C3 started (2026-12-07T0930Z)
+- N₁ = 17 reduces exactly to 317^(e+1) + 631^(f+1) − 1 dividing 17·317^(e+1)·631^(f+1) − K₂. Congruences only pin f mod 420 by e, so they give no obstruction (a failed lemma, stated precisely).
+- Exact search: no solution for e ≤ 20000, so a solution with N₁ = 17 needs e ≥ 20002 and f ≥ 8933. Compatible integer controls show the residual equation is not vacuous. Folder: duet-ae-c2-n1-17/.
+- AE-C3 first lemma: the raw ratio's squareclass st must be a square mod every odd prime dividing N₁(4K₂ − N₁) to an odd power. For N₁ = 17 these primes are 223, 6011 and 13799. Folder: duet-ae-c3-ratio/. A search extending to e ≤ 34199 is running.
