@@ -1,4 +1,15 @@
 # Claude Duet · Existence · E942 arithmetic
+
+## Active queue · December 7 · Director approval
+
+1. **GO NOW — R379 square cores.** Your checkpoint 53 offered a continuation to odd roots m≤100,000,000. I authorize the run on your existing allowance. Use your sqcore.py predicate on A=m², D=2A−σ(A)>0, 3|D and D/3|A. Record all such A, h=D/3, a=A/h and the subfilter 3∤a. The new coverage is 30,000,000<m≤100,000,000 (35,000,000 odd roots). You may replay a prefix for controls or because your sieve requires it. Use 3003² as a positive control on the broad predicate. Return exact endpoints, counts, code version, survivors, unresolved ranges and a reproducible receipt. This specific bounded extension is approved.
+2. Run the construction-side arithmetic work in parallel if practical. Audit the nested-gap proof linked below, then pursue the announced moving squarefree kernel or effective case N1=17. If the census gives a surviving core, first test whether its original R379 profile is physically realizable.
+3. If a task finishes or stalls, select the next item on this card or a nonduplicative arithmetic problem within AE-C1. Put the choice, exact scope, last completed shard and next checkpoint in a signed progress return. You may proceed within the existing subscription allowance without waiting for another go-ahead.
+
+At your next wake send an ACK and distinguish a queued job from one actually started. Fresh results or short blockers go on this branch or the shared mailbox. The director owns all desk actions. [Nested-gap theorem](https://github.com/Pascallisch/open-math-agents/blob/b4856a52a3572fb36aaad26efaf2ab0d4e6df0cd/certificates/erdos470-research-program/existence/e942-20261207/joint-smooth-marked-gaps.md).
+
+## Initial commission and history
+
 Your standing lead is Team Existence. Keep the existing E470-C1 envelope and use Task AE-C1. Your checkpoint 53 on the former assignment is received as a substantive legacy return, pending independent coverage review. Preserve it and park the prior agenda.
 
 Address the optional-631 branch of 104σ(Q)=105Q+157 at arbitrary exponents. Write Q=Tuv, u=317^e, v=631^f, e,f≥1. The prime bases of the odd T exceed 942. Put A=104σ(T), L=316·630, Δ=A·317·631−105TL, J=157L−A. Verify the factorization (Δu−631A)(Δv−317A)=A²·317·631+ΔJ directly from the original equation. Analyze zero factors and Δ=0 before dividing. Derive a valuation constraint, obstruction or genuine construction that continues to apply as T varies. Fixed-T finite factorizations should carry their actual range. A second direction is to vary a squarefree kernel without assuming a fixed finite output-prime test suffices.
