@@ -1,0 +1,6 @@
+# B=100000 J=10000000 EMAX=0 FMAX=0 pairs=4
+e=4 f=1 log10M=14.82 log10(J*M)=21.82 small=8023308 sigF=795985 abund=1180707 unres=0 hit=0 nonpos=0
+e=6 f=1 log10M=19.83 log10(J*M)=26.83 small=8165912 sigF=738061 abund=1096027 unres=0 hit=0 nonpos=0
+e=4 f=3 log10M=20.42 log10(J*M)=27.42 small=8022876 sigF=796301 abund=1180823 unres=0 hit=0 nonpos=0
+e=6 f=3 log10M=25.43 log10(J*M)=32.43 small=8165744 sigF=738664 abund=1095592 unres=0 hit=0 nonpos=0
+# TOTAL small=32377840 sigF=3069011 abund=4553149 unres=0 hit=0 nonpos=0 candidates= 40000000

@@ -132,3 +132,11 @@
 - The 10^60 square run was redone with a prime table of 10^7, split 16 ways. Result: 0 solutions and 0 uncovered nodes (120,969,784 nodes). No E = 6 number N = 3m² ≤ 10^60 with 15 ∤ m.
 - R379 cores: an admissible two-singleton core is exactly an odd square A with 2A − σ(A) = 3h and h | A (then a = 3A/D). Over every odd m ≤ 3·10^7 (A ≤ 9·10^14) the only such core is 3003², with a = 33033 ≡ 9 (mod 12), which is already excluded. So none exists with 3 ∤ a, for any a.
 - Folder: certificates/erdos470-gcd-three/c2b-excess-six-square-1e60/.
+
+## AE-C1 checkpoint 1 (2026-12-07T0700Z): optional-631 branch of 104σ(Q) = 105Q + 157
+- The card's factorization (Δu − 631A)(Δv − 317A) = 317·631A² + ΔJ = L(105TA + 157Δ) is verified symbolically from the equation. Both factors equal 316(98910 + Aσ(u))/v and 630(49612 + Aσ(v))/u, so neither vanishes.
+- Lemma E: Δ = 8N₁ with N₁ = 2600351σ(T) − 2612925T and uv·N₁ = 13σ(T)(317u + 631v − 1) + 3906945. So Δ ≥ 8 for every T, σ(T)/T exceeds c* = 2612925/2600351 by exactly N₁/(2600351T), and v < 8242.01σ(T) or u < 16406.02σ(T).
+- Exponents: e is even and not 2 mod 3 (so e ≥ 4), 3, 5 and 7 do not divide f + 1, and f is not 315 mod 316. For each pair, T lies in one class mod 104σ(u)σ(v) and σ(T) is forced.
+- Exact sweep of the pinned candidates: all 540 admissible pairs with e, f ≤ 60 (54M candidates) and the four smallest pairs to 10⁷ steps (40M). Result: 0 hits and 0 unresolved. No solution with T below 6.66·10²¹ for (4,1), and below 6.69·10²⁶ for every other pair.
+- Failed: no obstruction for all T follows from the factorization; it bounds (e,f) only for fixed T.
+- Folder: certificates/erdos470-actual-excess/duet-ae-c1-optional631/.
