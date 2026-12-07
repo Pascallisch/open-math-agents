@@ -12084,6 +12084,89 @@
       "open_obligation": "Positive exponents remain unbounded.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e2-deficiency-three-assignment-I-reduction",
+      "status": "director proof and Nonexistence I reconstruction",
+      "statement_and_hypotheses": "In the D=3 E2 singleton square-cofactor lane with oddpart(q+1)=p^β, p distinct from 3, take the half-neighbor assignment 2^s=3p^β+ε. The plus sign is impossible. The minus sign requires s prime congruent to 11 mod 12, with z=2^(s+1)+1 and σ(z²)=2z²−3.",
+      "attribution": "Director factorization and prime-exponent argument; Terra Nonexistence I independent reduction and input/output conditions",
+      "source": "../actual-excess-directive/angular/order/excess-two-wieferich.md",
+      "depends_on": [
+        "actual-e2-singleton-oddpart-prime-support"
+      ],
+      "candidate_scope_and_significance": "All exponents and moving bases in this assignment.",
+      "open_obligation": "The other assignment and the remaining minus subcase require separate arguments.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "two-adic-order-abundancy-envelope",
+      "status": "director order decomposition and independent Nonexistence II four-prime sharpening; exact rational director replay",
+      "statement_and_hypotheses": "Let 4|n. If the odd part of n has at most four distinct prime factors, every integer supported on primes dividing 2^n+1 has abundancy index less than 1.915, including arbitrary positive powers.",
+      "attribution": "Director, Terra Nonexistence II exact order-24 correction; rational log envelopes independently replayed by director",
+      "source": "../first-abundance/actual-excess-ii/power-two-plus-one-abundance-audit.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "An infinite support family excluded from abundance with no size or multiplicity cutoff.",
+      "open_obligation": "The general Euler-factor criterion remains available beyond the four-prime corollary.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "many-wieferich-at-high-index",
+      "status": "director synthesis; both nonexistence leads audited the twelve-prime count on the top 3-adic layer; all-layer extension by director",
+      "statement_and_hypotheses": "For 12|n=2^a3^b h with (h,6)=1, z=2^n+1 and positive e≡2 mod 3, if I(z^e)≥1.915 and 3∤σ(z^e), at least bτ(h)−ω(h)≥12 distinct base-2 Wieferich primes, all 1 mod 24, divide z. One has multiplicative order exactly 2n.",
+      "attribution": "Director synthesis, Terra Nonexistence I powerful factor, Terra Nonexistence II density improvement, Bang–Zsigmondy",
+      "source": "../actual-excess-directive/angular/order/excess-two-wieferich.md",
+      "depends_on": [
+        "two-adic-order-abundancy-envelope"
+      ],
+      "candidate_scope_and_significance": "The high-index and output hypotheses turn single-prime restrictions into simultaneous, distinct-prime necessities without assuming any list of Wieferich primes.",
+      "open_obligation": "Can the required orders or output valuations be disproved simultaneously?",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e2-assignment-I-wieferich",
+      "status": "director and both nonexistence leads checked; external review pending",
+      "statement_and_hypotheses": "In the surviving sign of the specified D=3 assignment, n≥60060 and one candidate needs at least twelve distinct base-2 Wieferich primes congruent to 1 mod 24, including one of order 2n. If β≥3 it also needs a different Wieferich prime congruent to 11 mod 24.",
+      "attribution": "Director and both Terra nonexistence leads; additional p in a distinct class from Nonexistence I",
+      "source": "../actual-excess-directive/angular/order/excess-two-wieferich.md",
+      "depends_on": [
+        "e2-deficiency-three-assignment-I-reduction",
+        "many-wieferich-at-high-index"
+      ],
+      "candidate_scope_and_significance": "Combines exact physical divisor sum, primitive divisors and an unrestricted-exponent abundance bound.",
+      "open_obligation": "No full contradiction and no upper bound on the total number of specified Wieferich primes.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "t17-physical-independent-row-repairs",
+      "status": "Thing 2 original countercontrol; Terra Nonexistence II independent replay and three new certificates; director replay of same program",
+      "statement_and_hypotheses": "At strictly primitive N=2601782227613041836363 of true E=11424366954 all three specified one-reserve matched rows miss despite a complete unit row. For each of the same three reserve coins there is an unmatched physical divisor certificate at that E.",
+      "attribution": "Thing 2, Terra Nonexistence II and director replay",
+      "source": "../first-abundance/actual-excess-ii/t17-unmatched-row-audit.md",
+      "depends_on": [
+        "excess"
+      ],
+      "candidate_scope_and_significance": "Shows exactly when identifying two physical digits loses a genuine repair.",
+      "open_obligation": "Obtain a general sufficient condition without digit completeness.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-physical-prime-power-descent-trap",
+      "status": "Terra Existence proof, director replay of the same exact checker; external review open",
+      "statement_and_hypotheses": "For the specific certified deficient prefix in the source, no single fresh prime power at any positive exponent strictly reduces its positive absolute defect while staying deficient. A genuine adjacent prime square nevertheless improves relative defect by more than 10^15.",
+      "attribution": "Terra Existence new construction and proof; director replay",
+      "source": "../existence/e942-20261207/terra-e942-prime-power-trap.md",
+      "depends_on": [],
+      "candidate_scope_and_significance": "Demonstrates a genuine local minimum for absolute defect in the one-block move set.",
+      "open_obligation": "A multi-block descent or other prefixes can still work.",
+      "combine_with": [
+        "coupled-terminal-congruences-and-strict-primitive-controls"
+      ],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [

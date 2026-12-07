@@ -1,0 +1,29 @@
+# Twelve distinct Wieferich primes forced by one excess-two construction
+
+7 December 2026. A Wieferich prime to base 2 means an odd prime r with r² dividing 2^(r−1)−1. The three parts of the argument have different origins. The director and Nonexistence I derived the factorization and prime-exponent reduction. Nonexistence I found the powerful cyclotomic factor. The director derived the prime-order bound on the abundancy index and the counting argument below. Nonexistence II independently checked the index bound and strengthened it from three to four distinct odd primes. Both nonexistence leads checked the resulting twelve-prime implication. External referee review is pending.
+
+## A statement independent of the construction
+
+Take 12|n and write n=2^a 3^b h, with gcd(h,6)=1. Put z=2^n+1. For any positive e≡2 mod 3 suppose that
+
+    σ(z^e)/z^e ≥ 1.915,         3 ∤ σ(z^e).
+
+Then h has at least four distinct prime factors. There are at least bτ(h)−ω(h) **distinct base-2 Wieferich primes** dividing z. Each is 1 mod 24. One has order of 2 exactly 2n and is at least 2n+1. In particular the number of required Wieferich primes is at least 12. Here τ counts divisors and ω counts distinct prime factors. The statement concerns a single integer. An unbounded sequence requires Wieferich primes of unbounded size.
+
+**Abundancy input.** Every prime r dividing z has ord_r(2)=2^(a+1)u for u dividing 3^b h. For d of this form the product of its distinct order-d primes divides 2^(d/2)+1. Since the jth such prime is at least 1+jd, there are at most d/6 of them for d≥8 and their total contribution to log I(z^e) is bounded above by (1+log(d/6))/d. This follows from log(r/(r−1))<1/(r−1) and (d+1)^(d/6)≥2^(d/2)+1. Sum the decreasing group bound over all monomials supported on the odd primes of n. Treat order 8 exactly (only 17) and order 24 exactly (only 241). The resulting upper bound for log I is below log(1.915) whenever the odd part of n has at most four distinct primes, at *arbitrary multiplicities*. The same bound applies to every integer supported on these primes of z, by saturation of its Euler factors. Thus 3^b h has at least five distinct primes, implying ω(h)≥4. [Full proof with all three envelopes](../../../first-abundance/actual-excess-ii/power-two-plus-one-abundance-audit.md) · [Exact rational bounds](check-power-order-envelope.py) · [Run output](power-order-envelope.out).
+
+**Divisor-sum input.** If r|z with r≡1 mod 3, write v=v_r(z). The prime-power factor σ(r^(ev)) of σ(z^e) is congruent to ev+1≡1−v mod 3. Consequently v≢1 mod 3; in particular r²|z. This applies to every input prime of order divisible by 3. In the deficiency-three case Nonexistence I first obtained it on the powerful factor (2^n+1)/(2^(n/3)+1). Using all the eligible orders gives the multiplier b in the count.
+
+**Count.** For each j=1,…,b and each u|h, choose a primitive prime divisor r of 2^d−1 for d=2^(a+1)3^j u. The Bang–Zsigmondy theorem supplies an odd r of exact order d: all d here are at least 24, beyond its exceptions for base 2. The d, and consequently the primes r, are pairwise distinct. The ratio 2n/d is odd, so r|2^n+1. Also r≡1 mod 24. The preceding paragraph gives r²|2^n+1. For r∤n, the divisibility r²|2^(2n)−1 and the valuation identity v_r(2^(2n)−1)=v_r(2^d−1)+v_r(2n/d) imply r²|2^d−1, hence r²|2^(r−1)−1. At most ω(h) of these selected primes can divide n. The one at d=2n is strictly larger than 2n and therefore is among the surviving Wieferich primes. This proves the stated count, since τ(h)−ω(h)≥2^k−k≥12 for k=ω(h)≥4. [Primitive divisor theorem, original paper](https://doi.org/10.1007/BF01692444).
+
+## Application to the exact excess-two precursor
+
+For odd N=qz² of actual excess 2, where q is a fresh prime and the square cofactor has deficiency 3, write oddpart(q+1)=p^β for a prime p distinct from 3. The coprime half-neighbors of z permit two different assignments. Here we treat the assignment in which the odd neighbor is 3p^β and the even one is 2^s, so 2^s=3p^β+ε, ε=±1, z=2^(s+1)−ε and q=8p^β·2^s−1. The alternative assignment remains open. [Reduction and residue conditions](../../../nonexistence/nonexistence-i-20261207/e2-two-prime-support-terra.md).
+
+For ε=+1, s is even and at least 4. The coprime odd integers 2^(s/2)±1 multiply to 3p^β, forcing the smaller one to equal 3 and the larger to equal 5. This gives q=639, composite.
+
+For ε=−1, s is odd, 2^s+1=3p^β and 3∤s by the valuation at 3. Here is an elementary proof that s is prime. If ℓ|s is prime and m=s/ℓ>1, both ℓ and m are at least 5. Write X=2^m. We have v₃(X+1)=1 and X+1>3, so p|X+1. The integer C=(X^ℓ+1)/(X+1) is greater than ℓ, is not divisible by 3, and is a power of p. Reduction modulo X+1 gives C≡ℓ, so p=ℓ. But v_p(C)=v_p(ℓ)=1 by the lifting-the-exponent identity. This contradicts C>ℓ. Thus s is prime. The residue conditions give s≡11 mod 12 and n=s+1 is divisible by 12. For clarity, primality of q>3 forces p^β≡2 mod 3, giving s≡5 mod 6; 5∤z and 2^n+1=z with even n give 4|n.
+
+The actual equality is σ(z²)=2z²−3. As z≡2 mod 3, the divisor sum is nonzero modulo 3. Since z≥17, I(z²)=2−3/z²>1.915. The preceding theorem applies with e=2. In this branch n≥4·3·5·7·11·13=60060. If β≥3, p itself is one further Wieferich prime: ord_p(2)=2s, and p²|2^s+1. Its class is 11 mod 24, distinct from every prime counted above. Thus this subcase needs at least thirteen in total. [Independent cyclotomic audit and source credits](../../../nonexistence/nonexistence-i-20261207/e2-two-support-director-closure-terra.md).
+
+No upper bound on the total number of Wieferich primes in these residue classes is used. A fixed finite list of known examples cannot settle the remaining branch. The result also leaves open other shapes of the square cofactor and every original candidate outside the hypotheses.

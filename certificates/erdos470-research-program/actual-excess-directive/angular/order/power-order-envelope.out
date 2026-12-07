@@ -1,0 +1,5 @@
+Log index upper bound 649505 millionths
+Log index upper bound 437643 millionths
+Log index upper bound 525857 millionths
+All three bounds imply I < 1.915. The deficiency-three target exceeds this at z >= 17.
+Local forced-lift alternatives replayed on five test exponents.
