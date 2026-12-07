@@ -11903,6 +11903,34 @@
       "open_obligation": "Find a substitute for missing unit digits and independently check any unaudited prerequisites.",
       "combine_with": [],
       "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "actual-balanced-e4-conjugate-replay",
+      "status": "independent algebraic reconstruction and second run of the same PARI Thue engine; external independent referee review open",
+      "statement_and_hypotheses": "The conjugate generators 3−√7 and 8−3√7 reduce the E4 balanced split to four sign-switched forms. A separate unconditional-data run gives only b=1,3, with B=9 forcing A=7 and the wrong divisor sum.",
+      "attribution": "Nonexistence II checked the director’s descent and performed its own input preparation and run.",
+      "source": "../first-abundance/actual-excess-ii/e4-conjugate-thue-ii.md",
+      "depends_on": [
+        "actual-balanced-unitary-e4"
+      ],
+      "candidate_scope_and_significance": "Same all-rank and all-size statement with a separate end-to-end reconstruction. Both calculations share a solver.",
+      "open_obligation": "Seek an independent source or toolchain and attack the unbalanced splits.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
+    },
+    {
+      "id": "e942-exact-two-singleton-selected-prefix",
+      "status": "producer complete exact search and director replay of the integer quotient",
+      "statement_and_hypotheses": "For V=317⁴·631·1423·1447·1453·1471·1531·1543·1319², no two distinct fresh singleton primes greater than 942 give an exact E942 completion Vrs. All 6531 possible smaller primes were checked with no bound on the second prime.",
+      "attribution": "Team Existence, director replay.",
+      "source": "../existence/e942-20261207/terra-e942-prefix-two-terminal.md",
+      "depends_on": [
+        "e942-prefix-moving-output-counterfamily"
+      ],
+      "candidate_scope_and_significance": "An exact exclusion for the selected formal-residue prefix.",
+      "open_obligation": "New support and repeated-exponent constructions remain open.",
+      "combine_with": [],
+      "target": "Erdos470.erdos_470.parts.i"
     }
   ],
   "routes": [
