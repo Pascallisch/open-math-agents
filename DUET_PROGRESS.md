@@ -239,3 +239,4 @@
 - 2026-12-08T05:17Z C16.7 R372: block rigidity at 105/104, 317-family, exact local menu, no-congruence-obstruction barrier (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0517Z-result.md)
 - 2026-12-08T06:16Z C16.8: C16.7 barrier corrected (Props A, C; fixed-rank claim retracted); C16.6 census replayed two ways, no discrepancies (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0616Z-result.md)
 - 2026-12-08T07:15Z ack/start C16.9 (sparse obstruction at E942, exact remainder) and errata E1/E2 for C16.7-C16.8 recorded (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0715Z-ack.md)
+- 2026-12-08T07:21Z C16.9: every-rank budget Lemma V at E942 (holds with huge room); wrong-target family with 317^4 input + 8 passing outputs at rank 13 (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0721Z-result.md)

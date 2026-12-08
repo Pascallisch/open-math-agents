@@ -1,0 +1,5 @@
+control: F-157 = 1391143552186110728329653757397794628500596327753464371339536 passing outputs [968, 998]
+control: min slack rhs/lhs over marked blocks = 2.547e+53
+family: Q tested 104573 with >=1 passing output 398 histogram #passing: {0: 104175, 1: 394, 2: 4}
+family: tightest slack rhs/lhs = 5.821e+30 passing outputs [1052]
+ALL ASSERTIONS PASSED

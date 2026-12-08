@@ -1,0 +1,5 @@
+p3 = 100088415977033527 ; A/D = 4.083e+33 ; outputs coprime to D: 11 of 11 exterior
+last prime q = 4079097765109888556433154375760263
+verified on Q = H3 q (rank 13): input modulus gcd(Q, F-157) = 10098039121 = 317^4; passing outputs [968, 992, 998, 1034, 1052, 1088, 1952, 68312] (8)
+F - 157 = 235549078907015894599114780998735851993466941497782294376242040323987872512
+Lemma V holds at all 13 deletions; tightest (104 sigma(M) - 157)/(G lcm) = 1.850e+48

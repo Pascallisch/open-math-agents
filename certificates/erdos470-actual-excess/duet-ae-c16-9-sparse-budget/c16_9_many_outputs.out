@@ -1,0 +1,6 @@
+H1 (director's prefix to 173592403) : A/D = 8.842e+13 ; outputs coprime to D: 10
+  last prime q = 15123512983993 ; forced passing outputs [968, 992, 1034, 1052, 1088, 1952]
+  verified on Q = H q: F - 157 = 22927758318021995777938699759428197658218243200 ; passing outputs [968, 992, 1034, 1052, 1088, 1952] ( 6 of 11 ) ; input modulus gcd(Q, F-157) = 1
+H2 (H1 times 88494327859513) : A/D = 1.001e+17 ; outputs coprime to D: 11
+  last prime q = 27101800077879361 ; forced passing outputs [968, 992, 998, 1034, 1052, 1088, 1952]
+  verified on Q = H q: F - 157 = 1784874522537854505726131944579405477194623928323502803679552 ; passing outputs [968, 992, 998, 1034, 1052, 1088, 1952] ( 7 of 12 ) ; input modulus gcd(Q, F-157) = 1
