@@ -233,3 +233,4 @@
 - 2026-12-08T02:13Z C16.4 Lemma T: b>=2 iff q = floor((2M-1)/delta), b unique (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0213Z-result.md)
 - 2026-12-08T03:15Z ack/start C16.5 exact b>=2 generator over 88 near-perfect R <= 3e7 (d<=90); director d<=6 derivations checked (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0315Z-ack.md)
 - 2026-12-08T03:20Z C16.5 Lemma U (kappa' sigma(M)^(b-2) < delta^(b-1)), two-block criterion, exact b>=2 census: best 0.16754, (3,3) only at 3*5^3*7^3*31 (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0320Z-result.md)
+- 2026-12-08T04:12Z ack/start C16.6 Lemma U at fixed E in {18,942}; exact census of rigid blocks with cofactor <= 2e8 (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0412Z-ack.md)
