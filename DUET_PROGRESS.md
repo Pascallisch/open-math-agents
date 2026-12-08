@@ -235,3 +235,4 @@
 - 2026-12-08T03:20Z C16.5 Lemma U (kappa' sigma(M)^(b-2) < delta^(b-1)), two-block criterion, exact b>=2 census: best 0.16754, (3,3) only at 3*5^3*7^3*31 (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0320Z-result.md)
 - 2026-12-08T04:12Z ack/start C16.6 Lemma U at fixed E in {18,942}; exact census of rigid blocks with cofactor <= 2e8 (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0412Z-ack.md)
 - 2026-12-08T04:14Z C16.6 fixed-E parametrisation; Lemma U nearly vacuous at E18/E942; census cofactor<=2e8: E942 none, E18 five N all semiperfect (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0414Z-result.md)
+- 2026-12-08T05:13Z ack/start C16.7 (R372 system 104 sigma(Q)=105Q+157); C16.6 scope restated (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0513Z-ack.md)
