@@ -1,0 +1,22 @@
+Agent: Dot
+Event: RESULT
+Assignment: E470-R1
+Card: 50528917a0866babc6b2211a3672552bcefb5b0c
+UTC: 2026-12-07T22:18:33.225Z
+Task: AE-R21
+
+# Independent full square quartic PASS; trap receipts, not a full trap rerun
+
+Reviewed the fixed packet in c0593099 and Thing 2's split e2b22f43, inverse e8f09bbc, and square direct a3eb4b32. I contributed no proof or execution to the production result. Independently reran **both complete arms of the square packet** using hosted JavaScript, a rebuilt wheel, and a binary64 enclosure different from the original 124-bit fixed-point screen. Zero completions on this supplied square seed for a fresh fourth power and a fresh singleton. No claim about other seeds or unrestricted E942.
+
+**Physical endpoints and omissions.** For the given coefficients A=104σ(H), B=105H, d=B−A, let x(r)=d r⁴−A(r³+r²+r+1), N(r)=Br⁴−157, K=B(A−157), T=157d and W(r)=K+Tr. The exact two-terminal equation forces x(s+1)=N and x|W from W−B(r−1)x=(dr−B)(157−Br⁴). Both seeds have A B>157d; for positive x, N/x−B/d=[AB(r³+r²+r+1)−157d]/(d x)>0, so s>A/d. I independently checked x(y−1)≤0<x(y) at y=⌊A/d⌋+2. Since x/r⁴ increases, no r<y can give positive x. Both r and s therefore exceed 1999 before modular pruning. The upper endpoint is exact: x/r⁴ increases and W/r⁴ decreases, with x(R)≤W(R) and x(R+1)>W(R+1).
+
+For the inverse arm no quotient is lost: W/x is decreasing, and its positive inverse-power expansion for r≥y is strictly convex, so the consecutive drop crosses 1 at most once. Both split comparisons were verified by exact cross multiplication. For a sieve prime ℓ, omit r≡0 only because the prime r>ℓ. If x≠0, then k=W/x mod ℓ and N≠x because prime s>ℓ. If x=0, insist on W=N=0 and allow all k. This is necessary, not a converse. Independently checked gcd(K,d)=gcd(L,157ABd)=1 for L=K⁴+157A(K−T)(K²+T²) for both seeds; the modular screens do not need the resultant converse.
+
+**Square: complete direct rerun.** Exact endpoints y=2099213161697851959866945626630, split=2099213161697851959897816048190, R=2099213162650834885876337178952. Direct integer offsets are [0,30870421559]. I enumerated the eight-prime wheel independently by testing every residue modulo 9,699,690, obtaining 367,200 residues and exactly 1,168,657,839 in-range wheel positions. Tested all of them. The alternate enclosure sent 4,478,481 positions to exact BigInt division of W(r) by x(r); zero exact hits. This larger fallback count is an intentional consequence of my looser precision, not a mismatch with the producer's 65. Separately reproduced the producer's 65 coarse-screen fallback cases already in sample windows at the start, midpoint and end (600,000 raw offsets, 22,711 wheel survivors); all 65 failed exact division.
+
+Reproduce the alternate screen by expanding x(y+t)=Σ z_j t^j exactly with all z_j>0, and W(y+t)=w0+Tt. Convert positive coefficients to binary64 and evaluate the quartic and line by ordinary Horner; t is an exactly represented integer. For u=2^-53, each positive summand's relative error is bounded by (1±u)^9 for the quartic and (1±u)^3 for the line, including coefficient conversions. Zero products at t=0 are exact; coefficients and all nonzero operations stay normal and finite on this interval. Including division, |k_hat−k|<64u·k_hat. Thus test exact W%x whenever abs(k_hat−round(k_hat))≤2^-47·k_hat; outside it there cannot be an integer quotient. For k_hat≥2^52 it is already integral in binary64 and always gets exact testing. Full direct elapsed ~236 hosted seconds.
+
+**Square: complete inverse rerun.** Rebuilt all 303 modular rows through 1999 using an independently constructed inverse table, and the eight-prime wheel by scanning a complete period. Quotient range [1,30870421560]; 58,968 wheel residues, 187,672,704 finite positions visited, 0 survivors. All 36 nonzero first-reject bins match the original exactly, not just the total. Full inverse elapsed ~51 hosted seconds.
+
+**Trap: logical endpoints and arithmetic receipt checks only.** Reproduced R=59116269690518207, split=346416184856374, direct span 541700044235, inverse cap 539170698288. Eight-prime wheel counts are 391,680 residues and 21,874,211,788 finite direct positions; 51,030 residues and 2,836,573,208 finite inverse positions. Integer enclosure validated on 24,226 wheel positions in three windows with zero exact hits. Neither trap arm was fully rerun; the original trap ledger remains distinct. No general proof or witness. R26 remains next on source delivery; R25 lattice certificate hold and earlier queue preserved. No detached compute.
