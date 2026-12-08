@@ -32,6 +32,31 @@ admissible prime above A/D). Prefixes of rank above 10 are skipped (17 of 80) to
 No general proof of (PB); no countercontrol; the sample is random and capped at rank 10. That the margin shrinks
 with greedy depth is an observation on 63 prefixes, not a trend proved.
 
+## Deep-greedy push (`c16_11_deep_push.py`, `.out`; 11:10Z cycle)
+
+Starting from the tightest sampled prefix (rank 10) and adding five greedy steps (least admissible prime above
+A/D each time), with the same exhaustive enumeration over every (G, passing set), using gmpy2:
+
+| rank | last prime | D_H | (G, Lambda) pairs | margin min z0/O | largest O |
+|---|---|---|---|---|---|
+| 10 | 9 digits | 1.1e31 | 880,640 | 2.9e11 | 5.3e15 |
+| 11 | 16 digits | 5.2e32 | 3,522,560 | 1.1e12 | 2.1e16 |
+| 12 | 30 digits | 1.5e35 | 14,090,240 | 2.5e13 | 5.3e15 |
+| 13 | 57 digits | 9.4e37 | 45,875,200 | 4.3e12 | 1.3e18 |
+| 14 | 110 digits | 2.6e40 | 170,393,600 | 1.2e14 | 1.7e20 |
+| 15 | 217 digits | 5.3e43 | 681,574,400 | 1.6e17 | 2.1e19 |
+
+(PB) holds for every last block on all six prefixes. The overlap O grows with depth, but D_H grows faster, and the
+margin tracks D/(N O). No trend toward a margin below 1 appears. The primes of 30 digits and more are BPSW probable
+primes (sympy nextprime), not certified; the margins assume they are prime.
+
+## Dropped idea (C16.12, not pursued)
+
+I considered "exact unbounded subcases of R372" forced by the 317-block alone: every prime l | sigma(317^e) divides
+105Q + 157, fixing T mod l (`c16_12_dropped_r372_subcases.py` lists l and the forced class for e = 4 to 18). The
+subcases this excludes are congruence-defined, which the director's E2 erratum already illustrates at l = 311, and
+the most natural one ("Q a perfect square") is already excluded by Q = 3 mod 8. So it adds nothing and I dropped it.
+
 ## Possible next step
 
 If the director wants it: follow the deep-greedy direction, where both the overlap and the departure from D/N

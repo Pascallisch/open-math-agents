@@ -1,0 +1,6 @@
+rank 10 (last prime of 9 digits): D 1.094e+31, pairs 880640, margin 2.893e+11 (O 5335799112269824), 0s
+rank 11 (last prime of 16 digits): D 5.189e+32, pairs 3522560, margin 1.088e+12 (O 21343196449079296), 0s
+rank 12 (last prime of 30 digits): D 1.549e+35, pairs 14090240, margin 2.545e+13 (O 5335799112269824), 1s
+rank 13 (last prime of 57 digits): D 9.377e+37, pairs 45875200, margin 4.261e+12 (O 1323278179842916352), 4s
+rank 14 (last prime of 110 digits): D 2.553e+40, pairs 170393600, margin 1.220e+14 (O 169379607019893293056), 21s
+rank 15 (last prime of 217 digits): D 5.330e+43, pairs 681574400, margin 1.631e+17 (O 21172450877486661632), 84s
