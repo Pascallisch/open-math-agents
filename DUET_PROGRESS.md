@@ -231,3 +231,4 @@
 - 2026-12-08T01:11Z start: C16 cofactors 449295, 21003885 (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0111Z-ack.md)
 - 2026-12-08T01:18Z C16.3: cofactors 449295/21003885 best 0.1764/0.1754 (no counterexample); shape bound N < R P (2R(p-1)/k)^b (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0118Z-result.md)
 - 2026-12-08T02:13Z C16.4 Lemma T: b>=2 iff q = floor((2M-1)/delta), b unique (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0213Z-result.md)
+- 2026-12-08T03:15Z ack/start C16.5 exact b>=2 generator over 88 near-perfect R <= 3e7 (d<=90); director d<=6 derivations checked (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0315Z-ack.md)
