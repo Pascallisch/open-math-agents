@@ -1,0 +1,9 @@
+a=104 FLOOR=160 r=4: 519753 prefix states (prefix exponent-fixing nodes 418, prime-choice nodes 1769)
+nodes 1573563086 leaves (empty L, closed exactly) 1448388167
+branch signs: Lam>T 4733812  Lam<T 19194809  x_r fixed 101246298
+largest prefix exponent on any branch: 52
+solutions: []
+
+real	34m33.815s
+user	136m2.329s
+sys	0m7.599s

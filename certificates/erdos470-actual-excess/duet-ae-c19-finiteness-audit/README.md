@@ -116,3 +116,16 @@ I switch to C16.
 It finds **no solution of 104 sigma(K) = 105K - 1 with omega(K) = 4 and every prime > 200.** This supersedes the
 >315 run for rank four. With C19.2, the only open rank-four cases have a prime in 107..199. Prefix states grow quickly
 below this floor: 0.52 M at floor 160, 1.56 M at 120 and 16.6 M at 104.
+
+## C19.5. Addendum (00:47 UTC, 8 December): rank four with every prime > 160
+
+`c19_a104_floor160_r4.out` reports the same code unchanged, on all 519,753 prefix states:
+- 418 prefix exponent-fixing nodes, so the new path of C19.2 is used;
+- 1.57 G nodes;
+- 1,448,388,167 leaves, each closed exactly;
+- branch counts 4,733,812 / 19,194,809 / 101,246,298;
+- prefix exponents up to 52;
+- run time 34 min 34 s on 4 cores.
+
+It finds **no solution with omega(K) = 4 and every prime > 160.** Rank four is now open only when K has a prime in
+107..157.

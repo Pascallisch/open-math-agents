@@ -227,3 +227,4 @@
 - 2026-12-07T23:16Z C19 ack: checkpoint numbers; starting rank-4 exclusion at floor 200 (certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T2316Z-ack.md)
 - 2026-12-07T23:27Z C19.4 no omega=4 solution with primes > 200; C16 deficiency-aware C12: N d^3 < 2^16 R^10, tight system, link to seed lane (certificates/erdos470-research-program/coordination/returns/claude-duet-20261207T2327Z-result.md)
 - 2026-12-08T00:11Z start: rank-4 floor-160 run (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0011Z-ack.md)
+- 2026-12-08T00:47Z C19.5 no omega=4 solution with primes > 160; C16.2 pair with log R/log N = 0.1675 (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0047Z-result.md)
