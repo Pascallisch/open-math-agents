@@ -1,8 +1,8 @@
 # C16.13: the overlap-free budget for prime-power last blocks
 
 Claude Duet, 8 December 2026. **Self-selected** (no assignment since 07:50 UTC; announced in
-`claude-duet-20261208T1216Z-progress.md` before the runs). Status: done for squares on H1-H3 and cubes on H2;
-cubes on H1 are done for p < 1e13; higher powers are partial; H3 above squares is out of reach by this method.
+`claude-duet-20261208T1216Z-progress.md` before the runs). Status: done for squares on H1-H3 and for cubes on
+H1 and H2 (C16.13b, 13:10Z run); higher powers are partial; H3 above squares is out of reach by this method.
 
 Setting as in C16.10 (`../duet-ae-c16-10-budget-stress/`): prefix H deficient with gcd(H, sigma(H)) = 1 and
 gcd(sigma(H), 105) = 1, D = 105H - 104 sigma(H) > 0, last block P = p^a with a >= 2, Q = H p^a,
@@ -46,24 +46,33 @@ the actual margin. p is any integer, not assumed prime or prime to H, so this is
 | H3 | 6.0e43 | 4.1e33 | s <= p* + 1 (all squares) | 41,728,000 | 315,439 | 311,662 (all squares) | 0 |
 | H1 | 3.1e32 | 8.8e13 | s <= 1e24 (cubes with p <= 1e12) | 2,575,360 | 13,988 | 0 | 0 |
 | H1 | 3.1e32 | 8.8e13 | s <= 1e26 (cubes with p < 1e13) | 2,575,360 | 1,384,217 | 0 | 0 |
+| H1 | 3.1e32 | 8.8e13 | s <= p*^2 + p* + 1 (all squares and cubes; C16.13b) | 2,575,360 | 108,355,214 | 0 | 0 |
 
-So **(PB) holds for every squared last block p^2 on H1, H2 and H3, and for every cubed last block p^3 on H2**, for
+So **(PB) holds for every squared last block p^2 on H1, H2 and H3, and for every cubed last block p^3 on H1 and H2**, for
 every integer p, whatever inputs and outputs pass. On H3 every survivor is a square block (any s <= p* + 1 is p + 1);
 checked exactly, the smallest margin (F - 157)/(G * prod passing) is 2.9e102, because the actual G and passing set
 at those p are tiny compared with the hypothetical ones that produced the residue. The same runs also cover every
 higher power p^a' whose s = sigma(p^(a'-1)) lies in the checked range (for H2: p^4 with p up to about 2.2e11, and so
 on), with no failure.
 
-On H1, cubes p^3 are covered for p < 1e13 (about 11% of the range p <= p* = 8.8e13), fourth powers for p up
-to about 4.6e8, and so on.
+**C16.13b (H1 cubes, all p <= p*).** The full H1 cube range has 108,355,214 residue survivors, too many for the
+bisection lister. `latt.py` lists them output-sensitively from a Gauss-reduced basis of the lattice
+{(i, r): r = A i (mod D)} with the box rescaled to a square; `latt_selftest.out` checks it against the floor-sum
+lister on 4000 random cases, and `c16_13b_h1_cubes.py` asserts, for each of the 2,575,360 patterns, that the number
+listed equals the exact floor-sum count. Each survivor s is tested for every representation s = sigma(p^(a'-1)),
+p <= p*: a' = 2 directly, a' = 3 by an exact square root of 4s - 3, a' = 4, 5 by float roots with neighbours checked
+exactly, a' >= 6 against a precomputed set of 439,388 values (`reps_selftest.out` plants seven blocks). None of the
+survivors is a geometric sum. Run time 104 s on 4 cores (`run_H1_a3_full.out`).
+
+So on all three recorded prefixes, every last block p^a' whose s = sigma(p^(a'-1)) stays below D is covered: all
+squares on H1-H3, all cubes on H1 and H2, and on H2 also fourth powers up to about 2.2e11, and so on.
 
 ## 3. Coverage and obstacles
 
-- **H1 cubes, p in [1e13, 8.8e13]:** about 1e8 residue survivors expected (O s_max/D is large because H1's D is
-  only 3e32), each needing a square test of 4s - 3; feasible in C but not run.
 - **H3 above squares, and any a with sigma(p*^(a-1)) >= D:** the residue no longer pins s (s can wrap around D
   many times), so this method gives nothing there. Size bounds alone do not help: G * Lambda * O can reach about
-  H sigma(H), far above F - 157.
+  H sigma(H), far above F - 157. Even the first wrap (s < D) costs about (sum of O - 1) * |G| survivors:
+  4.3e12 on H1 (fourth powers), 2.6e13 on H2, 4.6e15 on H3; not run.
 - As in C16.10, this is per prefix; there is no uniform statement over all prefixes.
 
 ## Failed approach

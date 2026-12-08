@@ -1,0 +1,16 @@
+H1, all s <= sigma(p*^2): D = 3.128e+32, p* = 88416153697030, s_max = 7.817e+27; |HIGH| = 439388
+  patterns: |G| 2560 x |Lambda with O>=2| 1006 = 2575360
+  ... 256/2560 G done, survivors so far 10838132, 12 s
+  ... 512/2560 G done, survivors so far 21675123, 22 s
+  ... 768/2560 G done, survivors so far 32511034, 32 s
+  ... 1024/2560 G done, survivors so far 43347965, 43 s
+  ... 1280/2560 G done, survivors so far 54183642, 53 s
+  ... 1536/2560 G done, survivors so far 65019048, 63 s
+  ... 1792/2560 G done, survivors so far 75855757, 73 s
+  ... 2048/2560 G done, survivors so far 86688502, 84 s
+  ... 2304/2560 G done, survivors so far 97522467, 93 s
+  ... 2560/2560 G done, survivors so far 108355214, 104 s
+  residue survivors (z < O with s in [3, s_max]), each pattern cross-checked against the floor-sum count: 108355214
+  survivors that are geometric sums sigma(p^(a'-1)), a' >= 2, p <= p*: 0
+  RESULT: (PB) holds on H1 for every last block p^a' with sigma(p^(a'-1)) <= sigma(p*^2) (all p^2, p^3 with p <= p*): True
+  time 104 s
