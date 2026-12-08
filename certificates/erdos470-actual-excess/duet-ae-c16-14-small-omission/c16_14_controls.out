@@ -1,0 +1,20 @@
+control chain1620, rank 9 (M) + last prime
+  M blocks: [(317, 4), (991, 1), (997, 1), (967, 1), (1051, 1), (1033, 1), (1087, 1), (2371, 1), (10243, 1)]
+  D_M = 225712567314633834486122767361401
+  p = 103843 (prime True); Q = M p; F = 104 sigma(Q) - 105 Q = 5595510005866794750086244005816055541; F - 157 = 5595510005866794750086244005816055384
+  G = gcd(M, F - 157) = 316049 = {317: 1, 997: 1}; J = M/G = 874921771355455299606591342593; 105 J <= D_M: True
+  z0 = (F - 157)/G = 17704564817059363421767649971416; check z0 = (105M - 157) G^-1 mod D_M: True
+  passing outputs [968, 1034], each = [{2: 3, 11: 2}, {2: 1, 11: 1, 47: 1}]; product 1000912, lcm 45496
+  R372 side conditions: p > 942, p != 631, p prime to M and sigma(M), gcd(p+1, 105*157*M) = 1, gcd(Q, sigma(Q)) = 1, gcd(sigma(Q), 105*157) = 1: True
+  relative primitivity at p (Q/p = M deficient): D_M > 0: True
+  Lemma V: G lcm <= F - 157: True;  (PB): G prod <= F - 157: True;  margin (F-157)/(G prod) = 1.769e+25
+control chain45730, rank 10 (M) + last prime
+  M blocks: [(317, 4), (1747, 1), (997, 1), (1087, 1), (1471, 1), (967, 1), (1033, 1), (1123, 1), (2917, 1), (829057, 1)]
+  D_M = 6412136177577619692827938904497534103
+  p = 912853 (prime True); Q = M p; F = 104 sigma(Q) - 105 Q = 2157605444505453029556564118862832491590493; F - 157 = 2157605444505453029556564118862832491590336
+  G = gcd(M, F - 157) = 1598977 = {1087: 1, 1471: 1}; J = M/G = 47714731432313663385630279381242623; 105 J <= D_M: True
+  z0 = (F - 157)/G = 1349366153800494334537997806636888768; check z0 = (105M - 157) G^-1 mod D_M: True
+  passing outputs [1748, 1472], each = [{2: 2, 19: 1, 23: 1}, {2: 6, 23: 1}]; product 2573056, lcm 27968
+  R372 side conditions: p > 942, p != 631, p prime to M and sigma(M), gcd(p+1, 105*157*M) = 1, gcd(Q, sigma(Q)) = 1, gcd(sigma(Q), 105*157) = 1: True
+  relative primitivity at p (Q/p = M deficient): D_M > 0: True
+  Lemma V: G lcm <= F - 157: True;  (PB): G prod <= F - 157: True;  margin (F-157)/(G prod) = 5.244e+29

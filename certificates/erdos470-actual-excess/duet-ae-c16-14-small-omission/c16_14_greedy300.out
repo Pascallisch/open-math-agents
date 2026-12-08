@@ -1,0 +1,16 @@
+stats: {'prefixes': 1324, 'G_small': 1647058, 'z0_ok': 2837, 'exact_G': 2828, 'p_ge_2': 2815, 'p_prime': 439, 'physical': 7, 'passing_any_p': 5}
+exact-G wrong targets (any integer p) with a passing output: 5
+  H[:11] G=110014749220346821 J=2.119e+41 D=2.45e+43 z0=15588746162726151707239740920247339713250064 p=29959417677454737 prime=False passing=[968]
+  H[:12] G=10527542671612104624981903611913751 J=2.216e+41 D=6.00e+43 z0=3121291234347179412572254487420325700631408 p=3535363497326324469952394851153079 prime=False passing=[1034]
+  T+3 G=184375826685153292556855762662309734940888474777677622301279156830078285951438318717965317995931757529050810451 J=1.671e+35 D=9.38e+37 z0=8538614823687271236128348107072580680 p=17715578429793826444917348975583358189549570655892939096011085046199189442191231805156929673043405002954401321 prime=False passing=[1034]
+  rand44[:10] G=2647 J=1.843e+37 D=1.48e+40 z0=566777417942630439976488478404058560732 p=243 prime=False passing=[2558]
+  rand47[:10] G=2011 J=1.768e+36 D=6.39e+38 z0=135435860567113322468925853523323254562 p=157 prime=True passing=[1934]
+prime p (all are genuine wrong targets Q = M p with omission exactly J; 'physical' = R372 side conditions):
+  H[:8]          rank  8  J 3.592e+25 (J=big)  D 3.42e+28  z0 364685579397515972003284940  p 61681 (5 digits)  physical True  passing []  out(p+1) False  PB True  LemmaV True
+  T[:9]          rank  9  J 8.627e+26 (J=big)  D 3.33e+29  z0 70736057067300924698964361566  p 70370347 (8 digits)  physical True  passing []  out(p+1) False  PB True  LemmaV True
+  H[:9]          rank  9  J 4.263e+27 (J=big)  D 9.18e+29  z0 204440369746618737262709278638  p 94308433 (8 digits)  physical True  passing []  out(p+1) False  PB True  LemmaV True
+  H[:9]          rank  9  J 7.740e+27 (J=big)  D 9.18e+29  z0 802507531218423231703116466854  p 2175553 (7 digits)  physical True  passing []  out(p+1) False  PB True  LemmaV True
+  rand126[:9]    rank  9  J 1.528e+29 (J=big)  D 2.42e+32  z0 2954240845611702715063551101268  p 22153 (5 digits)  physical True  passing []  out(p+1) False  PB True  LemmaV True
+  rand47[:10]    rank 10  J 1.768e+36 (J=big)  D 6.39e+38  z0 135435860567113322468925853523323254562  p 157 (3 digits)  physical False  passing [1934]  out(p+1) False  PB True  LemmaV True
+  H[:12]         rank 12  J 1.629e+41 (J=big)  D 6.00e+43  z0 5854809903022204494147795000283229210881852  p 2685070244663156032315388554777987 (34 digits)  physical True  passing []  out(p+1) False  PB True  LemmaV True
+  H[:11]         rank 11  J 1.737e+41 (J=big)  D 2.45e+43  z0 10379855596450662350592629731556032029650742  p 43114298616555547 (17 digits)  physical True  passing []  out(p+1) False  PB True  LemmaV True

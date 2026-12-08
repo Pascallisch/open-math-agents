@@ -1,0 +1,4 @@
+stats: {'prefixes': 3417, 'G_small': 6073887, 'z0_ok': 6766, 'exact_G': 6723, 'p_ge_2': 6697, 'p_prime': 1178, 'physical': 13, 'passing_any_p': 15}
+stats: {'prefixes': 3420, 'G_small': 6073011, 'z0_ok': 6769, 'exact_G': 6728, 'p_ge_2': 6703, 'p_prime': 1181, 'physical': 13, 'passing_any_p': 17}
+stats: {'prefixes': 3402, 'G_small': 6065154, 'z0_ok': 6744, 'exact_G': 6701, 'p_ge_2': 6676, 'p_prime': 1170, 'physical': 13, 'passing_any_p': 15}
+stats: {'prefixes': 3407, 'G_small': 6077105, 'z0_ok': 6747, 'exact_G': 6705, 'p_ge_2': 6680, 'p_prime': 1167, 'physical': 13, 'passing_any_p': 16}
