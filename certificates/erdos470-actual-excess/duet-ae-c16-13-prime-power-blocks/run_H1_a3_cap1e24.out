@@ -1,0 +1,7 @@
+H1, a = 3: D = 3.128e+32, p* = 88416153697030 (8.842e+13), s_max = 1.000e+24 (s_max/D = 3.20e-09)
+  patterns: |G| 2560 x |Lambda with O>=2| 1006 = 2575360
+  pairs scanned 2575360; residue survivors (z < O with s in [3, s_max]): 13988
+  distinct survivor values s: 13810
+  representations s = sigma(p^(a'-1)) with p <= p*: 0 (realizable R372 last blocks among them: 0); PB failures: 0
+  RESULT: (PB) holds for every last block p^a', a' >= 2, with sigma(p^(a'-1)) <= s_max, on H1: True
+  time 12 s

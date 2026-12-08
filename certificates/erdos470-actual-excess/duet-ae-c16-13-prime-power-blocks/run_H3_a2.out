@@ -1,0 +1,8 @@
+H3, a = 2: D = 6.000e+43, p* = 4083023592536289153928803780493442 (4.083e+33), s_max = 4.083e+33 (s_max/D = 6.81e-11)
+  patterns: |G| 10240 x |Lambda with O>=2| 4075 = 41728000
+  pairs scanned 41728000; residue survivors (z < O with s in [3, s_max]): 315439
+  distinct survivor values s: 311662
+  representations s = sigma(p^(a'-1)) with p <= p*: 311662 (realizable R372 last blocks among them: 0); PB failures: 0
+  smallest exact margin (F-157)/(G prod passing) among them: 2.947e+102 at p=13116509605893000867784906116071, a'=2
+  RESULT: (PB) holds for every last block p^a', a' >= 2, with sigma(p^(a'-1)) <= s_max, on H3: True
+  time 293 s
