@@ -1,0 +1,37 @@
+E=18 M=51 q=3 b=2: q divides M
+E=18 M=153 q=4 b=2: q not prime
+E=18 M=213 q=3 b=3: q divides M
+E=18 M=699 q=3 b=4: q divides M
+E=942 M=771 q=3 b=5: q divides M
+E=18 N=8415 = {3: 2, 5: 1, 11: 1, 17: 1} block 3^2 M=935 d=574 k=148 N/q deficient=True strictly primitive=True semiperfect=True
+E=18 N=351351 = {3: 3, 7: 1, 11: 1, 13: 2} block 13^2 M=2079 d=318 k=24 N/q deficient=True strictly primitive=True semiperfect=True
+E=18 M=2157 q=3 b=5: q divides M
+E=18 N=31815 = {3: 2, 5: 1, 7: 1, 101: 1} block 3^2 M=3535 d=2174 k=548 N/q deficient=True strictly primitive=True semiperfect=True
+E=942 M=5217 q=3 b=2: q divides M
+E=942 M=7005 q=5 b=3: q divides M
+E=18 M=8319 q=3 b=2: q divides M
+E=942 M=8961 q=3 b=2: q divides M
+E=18 M=9879 q=3 b=2: q divides M
+E=18 N=351351 = {3: 3, 7: 1, 11: 1, 13: 2} block 3^3 M=13013 d=8458 k=652 N/q deficient=True strictly primitive=True semiperfect=True
+E=942 M=18267 q=3 b=7: q divides M
+E=18 M=19653 q=3 b=7: q divides M
+E=18 M=22359 q=3 b=2: q divides M
+E=18 M=46815 q=5 b=4: q divides M
+E=942 M=57633 q=3 b=8: q divides M
+E=942 M=232005 q=5 b=5: q divides M
+E=942 M=518667 q=3 b=3: q divides M
+E=18 M=557013 q=3 b=3: q divides M
+E=18 N=159030135 = {3: 5, 5: 1, 11: 1, 73: 1, 163: 1} block 3^5 M=654445 d=435098 k=3596 N/q deficient=True strictly primitive=True semiperfect=True
+E=18 M=757191 q=3 b=4: q divides M
+E=942 M=1011345 q=5 b=2: q divides M
+E=18 M=1171815 q=5 b=6: q divides M
+E=942 M=1592907 q=3 b=11: q divides M
+E=18 M=1963335 q=9 b=2: q not prime
+E=18 N=20487159 = {3: 2, 7: 1, 11: 1, 17: 1, 37: 1, 47: 1} block 3^2 M=2276351 d=1400830 k=350212 N/q deficient=True strictly primitive=True semiperfect=True
+E=942 M=2348961 q=3 b=2: q divides M
+E=942 M=14347491 q=3 b=13: q divides M
+E=18 M=39569919 q=3 b=2: q divides M
+E=942 M=74587005 q=9 b=2: q not prime
+E=942 M=146482005 q=5 b=9: q divides M
+SUMMARY: rows 35 valid 6 strictly primitive 6 strictly primitive and weird 0
+E=18: strictly primitive hits 6; by (q,b): [(3, 2), (3, 3), (3, 5), (13, 2)] ; min d = 318 ; b>=3: [(351351, 3, 3), (159030135, 3, 5)]

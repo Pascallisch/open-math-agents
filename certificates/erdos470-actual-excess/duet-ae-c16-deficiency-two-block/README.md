@@ -285,3 +285,69 @@ The full census ran in about a second on 4 cores.
 - No statement beyond the stated finite scope.
 - Novelty of Lemma U and of the two-block criterion is unchecked. Lemma U resembles classical bounds on the largest
   prime power of multiperfect numbers.
+
+## C16.6. Lemma T and Lemma U at fixed actual excess: E = 18 and E = 942 (04:14 UTC, 8 December)
+
+Requested by the director at 03:50 UTC. Countercontrols 2205, 7425 and 351351 are the director's; 351351 was known
+before. The deletion identity E + h = k q^(b-1) is already recorded in base-three-axes-audit.md and
+deficient-seed-first-escape.md.
+
+**Exact parametrisation.** Let N = M q^b be odd and abundant with excess E, with q prime and coprime to M, b >= 2 and
+N/q deficient. Put d = 2M - sigma(M), k = 2M - qd, t = sigma(q^(b-1)) and Q = q^b. Then:
+
+    E + d = k t,   2M = k sigma(Q) - qE,   sigma(M) = kQ - (q-1)E,   0 < k < d  (i.e. k(t-1) > E).
+
+So at fixed E each triple (q, b, k) determines M, and the block exists exactly when this M has deficiency
+d = kt - E. Conversely, any odd M coprime to q with that deficiency gives sigma(Mq^b) - 2Mq^b = E. The check is one
+line: sigma(M) sigma(Q) - 2MQ = E(qQ - (q-1) sigma(Q)) = E.
+
+**Lemma U at fixed E is nearly vacuous.**
+- Substituting the parametrisation, Lemma U excludes only k just above E/(t-1).
+- For b = 2 it is the same as Lemma T.
+- For b >= 3, at large k it holds automatically, because t^(b-1) > Q^(b-2).
+- Exact table (): for every prime q < 60 and 2 <= b <= 6, it gives the least admissible
+  k and d under Lemma T alone, under Lemma T with d >= 7, and with Lemma U added. Only k with M a positive odd
+  integer coprime to q is counted.
+  - At E = 18, Lemma U removes nothing.
+  - At E = 942, it raises the least d only for (q, b) = (3, 3), (3, 5), (5, 3) and (7, 3): to d >= 215, 268, 174
+    and 141 respectively.
+  - The director's d >= 7 is already implied in this table by Lemma T plus integrality at E = 942, where the least d
+    is 18, but not at E = 18, where it is 6 at (5, 2).
+- **Failed approach:** Lemma U gives no general obstruction at fixed E.
+
+**Additive content of the symmetric identities.** They force congruences, not subset-sum structure:
+- E = -d mod t for each rigid block;
+- E = s kappa_p + t kappa_q - d mod st for each block pair, from E = stX + s kappa_p + t kappa_q - d (C16.5);
+- E = sigma(N/Q) mod q.
+
+None of these says anything about which divisor sums of N hit E.
+
+**Exact physical census (, ).**
+- **Scope:** every odd N with sigma(N) - 2N in {18, 942} having a block q^b with b >= 2 and N/q deficient, whose
+  cofactor M = N/q^b is <= 2*10^8. N itself and the rank of M are unrestricted.
+- **Method:** a full sigma sieve of odd M (10 s in C). By Lemma T, q = floor((2M-1)/d) is the only candidate. The
+  sieve tests (E + d)/k = sigma(q^(b-1)); Python then checks primality, coprimality, the exact E, strict primitivity
+  and semiperfection. 35 raw candidates come out; 29 fail with q not prime or q | M.
+- **E = 942: no hit.** No odd N with E = 942, a block of exponent >= 2 and cofactor <= 2*10^8 exists.
+- **E = 18:** six hits, five distinct N, all strictly primitive and all semiperfect:
+  - 8415 = 3^2*5*11*17 (block 3^2, d = 574);
+  - 31815 = 3^2*5*7*101 (3^2);
+  - 351351 = 3^3*7*11*13^2 (blocks 3^3 and 13^2, with d = 8458 and 318);
+  - 20487159 = 3^2*7*11*17*37*47 (3^2);
+  - 159030135 = 3^5*5*11*73*163 (block 3^5, d = 435098).
+- **Physical countercontrols to tempting forcing claims at E = 18:**
+  - "a rigid block forces q = 3" is false: 13^2 in 351351;
+  - "a block with b >= 3 has b = 3" is false: 3^5 in 159030135;
+  - "a rigid block forces small d" is false: the least d in scope is 318.
+- **First surviving case per family at E = 18, in k:**
+  - (3, 2): k = 148 (8415);
+  - (13, 2): k = 24 (351351);
+  - (3, 3): k = 652 (351351);
+  - (3, 5): k = 3596 (159030135).
+- **Coverage per family:** k <= (4*10^8 + qE)/sigma(q^b). Families with sigma(q^b) > 4*10^8 + qE are not reached.
+
+**Not claimed.**
+- No obstruction to E = 18 or E = 942 in general.
+- The E = 942 null result is finite and conditional on the cofactor bound and on b >= 2.
+- Blocks with b = 1 are outside Lemma T and not covered.
+- No literature check of the E = 18 list beyond 351351.
