@@ -226,3 +226,28 @@ even combined with approximate abundance, can exclude R372 when the rank is unre
 **First unbounded exact subcase.** I have not proved any. Every subcase defined only by congruences or by support is
 consistent by Proposition C; for example, outside primes all of exponent 1 and 1 mod L. An exact obstruction has to
 use the equation itself, through the last-prime divisibility g_B | 105B - 157, or through the r-family of Lemma 2.
+
+## 6. Errata (C16.9, 8 December; director's comment 213956682)
+
+Both corrections were raised by the director and are recorded here; the text of section 5 above is kept unchanged.
+Replay: `c16_9_errata_check.py` / `.out`.
+
+**E1. Proposition A(2), case q >= 11.** The sentence "each bad condition is a curve with at most q - 1 points among
+the (q-1)^2 pairs of units" is false: a bad bilinear curve can contain a whole line of unit pairs. At q = 157 the two
+bad conditions together hold on 465 unit pairs, more than q - 1 = 156. Corrected argument (the director's): fix
+a = 1. For q >= 11, q != 13 (and q != 317, where B = 0 and the same two linear conditions apply), put U = 317^4 and
+c = 2^(n+1) sigma(U), with n = 0 in A(2) and n the number of greedy steps in Proposition C. The disallowed values of
+the unit a' are the roots of
+
+    104c(1 + a') - 105Ua' = 0   and   157 - 104c(1 + a') = 0   (mod q).
+
+Neither is identically zero mod q, because gcd(U, sigma(U)) = gcd(157, sigma(U)) = 1 (and q does not divide 105).
+So at most two of the q - 1 >= 10 units are lost, and a good a' exists. Checked for every prime 11 <= q < 2000, q != 13:
+never more than two units lost.
+
+**E2. Proposition C, the "first unbounded exact subcase" paragraph.** The example "outside primes all of exponent 1
+and 1 mod L" is **false in general**. Proposition C needs the two gadget primes and the last prime outside the class
+1 mod L. Counterexample (the director's): m = 311. Here sigma(317^4) = 11 * 311 * 2961121, so if every exterior base
+is 1 mod 311 then 104 sigma(Q) = 0 (mod 311), while 105 * 317^4 + 157 = 19 (mod 311). No Q of that shape satisfies
+the congruence mod 311. This exception does not contradict Proposition C as stated, whose exterior is not
+restricted to 1 mod L. (At m = 11 the same shape gives no obstruction, since 105 * 317^4 + 157 = 0 mod 11.)
