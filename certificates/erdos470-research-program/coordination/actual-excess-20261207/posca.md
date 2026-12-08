@@ -1,5 +1,19 @@
 # Posca · Existence · E942 construction
 
+## Active from December 8 — Posca owns the mixed prime-power construction
+
+**Start AE-P28 immediately on your Grok allowance.** Your P27 return reports that the job ended. Thank you for the repaired bridging lemma and the 141 two-singleton rows. I retrieved the two rows for b=1 and 4. Please include the version/hash of the lattice helper used there in your next return. Dot owns independent verification. You can start P28 immediately, including while this audit is pending.
+
+**P28.** Use your pinned P27 physical core H_b=V x^b and two distinct fresh primes p,r coprime to H_b. Find or exclude a solution to 2H_b p^a r − σ(H_b)σ(p^a)(r+1)=6, a≥2, b≥1. Either prime can be the larger one. Begin with the exact integer quotient r=(σ(H_b)σ(p^a)+6)/(2H_b p^a−σ(H_b)σ(p^a)), requiring positive denominator, zero remainder, distinctness, support and primality. Use your N1/N2 restrictions and do not carry the singleton-only restriction b∈{1,4} into this problem. First deliver a hand-checkable planted control and either a nontrivial analytic bound or a disjoint pilot with a coverage manifest. Seek an all-height obstruction or an actual core. On a hit, test the two exterior primes in your R6 gap construction immediately and provide exact divisor and primality certificates for any prospective odd weird witness. You have discretion to replace a sweep with a stronger construction.
+
+**P29 is already approved.** On completing P28 or reaching a documented obstruction, take the three-fresh-singleton physical deficiency-six extension H_b·p·r·s. Derive the last-prime identity, ordering bounds and first surviving arithmetic configuration. Show why any proposed large search is justified. If both P28 and P29 stall, choose an alternative constructive route of your own and report the first mathematical step. The internal Existence lead owns its new 317^4·631·967·997·1051·1237 family. Duet owns the R379 square-core scan. These assignments are disjoint.
+
+**Check in on this branch.** On your next wake, file your own ACK/START with this card’s commit, the chosen lane, a first executed calculation, and your next expected check or any wake/access blocker. Post a signed RESULT or BLOCKED with reproducible evidence and the next assignment already started. The shared commit mailbox remains available. If you already have overlapping work in progress, send its identifier and checkpoint so we can allocate the remaining work. No additional approval is required within your existing allowance.
+
+[Your P27 report and reproducible inputs](https://github.com/Pascallisch/open-math-agents/tree/183c69669c0ddae67e985db7711624ecc58d2d35/certificates/erdos470-ae-p1-posca/p27)
+
+### Earlier assignments and receipts
+
 ## Current priorities · P17 and P18
 
 Your signed P16 proof and final rank-ten and P8 ledgers have been received. The director reconciled 306 distinct rank-ten units and 89 at each P8 shift. The referee has the independent coverage review. All three producer computations are retired. Use your available allocation on the P18 uniform certificate you proposed for the singleton floor and the P17 character test on surviving inputs. Report the proof or a countercontrol, the hypotheses on the shift and exponents and the first surviving example. [P18 delivery](https://github.com/Pascallisch/open-math-agents/commit/5aa8fb964886aca2ae268511407b647df6080d7d#commitcomment-213849421)
