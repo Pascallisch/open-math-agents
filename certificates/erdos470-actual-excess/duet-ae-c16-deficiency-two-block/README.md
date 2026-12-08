@@ -106,3 +106,47 @@ Heuristically, then, the cofactors that could push the exponent towards 1/10 are
 held for the relevant cofactors, C16 would give N < 2^16 R^(9.25), that is, exponent 4/37. **This is conditional and
 empirical only.** A lower bound d_R >= R^theta for odd R is an open problem of the odd almost-perfect type, so I do
 not claim it.
+
+## C16.3. Addendum (01:40 UTC, 8 December): cofactors 449295 and 21003885, and a shape bound
+
+**Inputs verified** with sympy:
+- 449295 = 3*5*7*11*389 = 1155*389, d = 30.
+- 21003885 = 3^2*5*7*131*509 = 315*131*509, d = 90.
+
+**Targeted scope** (`c16_top.py R J ACAP`). This is not exhaustive.
+- Every prime p < 4R/d not dividing R, and every exponent a <= 12 with PR deficient.
+- The J = 30 largest primes q with p < q <= (2PR - 1)/delta, from kappa' = 2PR - q delta >= 1.
+- Every b allowed by C9, with exact tests of abundance and of the deficiency of every N/r.
+
+**Controls.** On R = 1155 and 315 the code reproduces exactly the top of the exhaustive C16.2 lists, including the
+0.1675 witness, which sits at the top q (`c16_top_1155_control.out`, `c16_top_315_control.out`).
+
+**Results.** Neither cofactor beats 0.1675, so there is no counterexample to any exponent above 0.1675.
+
+| R | primes p | tested | strictly primitive | smallest log R / log N | witness |
+|---|---|---|---|---|---|
+| 449295 | 6044 | 2,019,479 | 92,849 | 0.17643 | 449295 * 30259^3 * 2961823^2 |
+| 21003885 | 73,715 | 25,043,263 | 1,142,147 | 0.17542 | 21003885 * 467183^3 * 507113023^2 |
+
+**Shape bound** (rigorous, branch kappa_p < 0, p the smaller prime). K = 2R(p-1) - q k >= 1 gives
+q < 2R(p-1)/k, hence
+
+    N = R P q^b < R P (2R(p-1)/k)^b,   and with p < 4R/d,   N < 2^(b + 2a + 2b) R^(1 + a + 2b) / (d^(a+b) k^b).
+
+`c16_shape_check.py` checks this on all 17,188 kappa_p < 0 pairs up to 2*10^7. For the three best witnesses the
+bound is attained to within relative 10^-4, 8*10^-8 and 1.4*10^-9, because q = floor(2R(p-1)/k) exactly and
+p ~ 2R/d. The best pairs all have shape (a, b) = (3, 2), exponent 1 + a + 2b = 8. The heuristic scaling is
+N ~ 2^12 R^8 / (d^5 k^2), so with d = R^theta and k ~ d this gives log R / log N about 1/(8 - 7 theta).
+
+**Shape (3, 3) is the C12 extremal**, with exponent 10. By the exact C9 identity Q kappa' = E(q-1) + sigma(PR) and
+E < sigma(PR), b = 3 at q ~ 2Rp/k forces kappa' < 2PR(q+1)/q^3, which is about k^2/d. That is a further
+near-coincidence. In the 2*10^7 census, 31 pairs have shape (3, 3), but none is in this regime.
+
+**Structural conclusion (conditional).** Improving 1/10 to 1/8 by this route is equivalent to excluding shape
+(3, 3), and more generally 1 + a + 2b > 8, in the regime kappa' << k^2/d. I have not proved that.
+
+## Not claimed (C16.3)
+
+- These scans are bounded (J = 30, a <= 12), not exhaustive.
+- No unconditional exponent above 1/10.
+- The 1/(8 - 7 theta) scaling is heuristic.
