@@ -39,3 +39,26 @@ Sizes (b=1): p ranges over ~(0.75 p0, ~s²/D), t over [1, ~D/2·(1+o(1))], F ove
 - Exploit N1 (all b) and the extra arithmetic restrictions: r ≡ 1 (mod 3) for a singleton (N1),
   v3 and gcd(P, σP) = 3 conditions on σ(p^a), and M ≡ M0_b (mod L_b) with M = p^a r (R1/R2 congruences).
 - Lattice on (r, t) using both p | G+6 and σ(p^{a−1}) | F−6 simultaneously (two unknown moduli). No bound proven yet.
+
+## 4:40 AM ET — K-reduction (all a, all branches)
+E_a(p) := 2A p^a − sσ(p^a) = D p^a − sσ(p^{a−1}) (same E as I1).
+Eliminating r: t·E_a(p) = N(p) := s(s+D+6) − 6D(p−1) = N0 − 6Dp, with N0 = s(s+D+6) + 6D.
+So 6Dp ≡ N0 (mod E). Substituting into (6D)^a·E(p) gives E_a(p) | K_{b,a} := D N0^a − s Σ_{j<a} N0^j (6D)^{a−j}
+  = D(2A N0^a + 6(6D)^a)/(2A+6)   [fixed nonzero integer].
+=> For each (b,a), solutions inject into divisors of K_{b,a} (E is increasing for p > 2A/D; the B1 candidate is handled separately).
+   A FINITE cover in principle. The gap is the complete factorization of K_{b,a} (b=1,a=2: ~288 digits).
+Test plan: p28r_K.py does a bounded partial factorization. If the cofactor is 1 or a prime (or a prime power), (b,a) closes by enumerating divisors.
+
+## ~5:10 AM ET — BREAKTHROUGH: certified complete per-(b,a) cover (p28r_hg.py, hg2.py)
+The K-reduction plus Howgrave-Graham on f(p) = 6Dp − N0 modulo K1 works because E1 ≥ E/Kbad, and Kbad is tiny (g1 = gcd(D, s(s+6)) = 6 for b ∈ {1,4,6,9,10,40}).
+Lemma: a prime q | gcd(E,D) ⇒ q | tE = N0 − 6Dp ≡ s(s+6) (mod D) ⇒ q | g1.
+- p range: [ceil(2A/D)−1, p_max], where p_max^{a−1}·j(p_max) < N0. It is empty from some a on, giving an independent bound on a.
+- b=1: a = 2..5 certified, 0 candidates, and a ≥ 6 is empty ⇒ **P28 closed for b=1** (both branches, all a).
+- b=4: a = 2..8 certified, 0 candidates; a ≥ 9 empty ⇒ **closed for b=4**.
+- Planted controls (plant_b1.jsonl): 11/11 valid plants found. Invalid plants (δ < p^{a−1}j/Kbad, unreachable by a real solution) are flagged as such.
+- Hypotheses: p > 5, F ≠ 6 (P27 core1 gives D ∤ s+6 for b ≤ 400), p and r fresh, and t ≥ 1 (shown in solve_R v2 docstring).
+Running: b ≤ 40 admissible, in hg.jsonl.
+
+## 5:56 AM ET checkpoint
+Closed: b = 1, 4, 6, 9, 10, 12. b=13 has a = 2..12 done; a=13 is running (PID 2101771, timeout ~6:04 AM ET); a = 13..15 pending.
+Resume with `p28r_hg.py 13 13 hg.jsonl`.
