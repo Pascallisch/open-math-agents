@@ -200,3 +200,88 @@ Write q = q_top - j with j >= 0, so that kappa' = kappa'_top + j delta, where ka
 - No exponent gain from Lemma T alone, since it restricts counts, not sizes.
 - Novelty is unchecked. Similar "largest prime power is determined" lemmas exist for multiperfect and primitive
   abundant numbers.
+
+## C16.5. Lemma U, the two-block criterion, and an exact census of the b >= 2 regime (03:20 UTC, 8 December)
+
+**Lemma U (exponent against deficiency).** Under the hypotheses of Lemma T, let the block Q = q^b have b >= 2, with
+M = N/Q, delta = 2M - sigma(M) and kappa' = 2M - q delta. Then:
+
+    kappa' * sigma(M)^(b-2) < delta^(b-1),   and consequently   Q^(b-1) < 2^b M^b.
+
+In particular, for b >= 3:
+- delta > sigma(M)^(1/2), so the cofactor's deficiency is at least the square root of sigma(M);
+- Q < (2M)^(3/2), and so Q < (2N)^(3/5).
+
+As b grows, Q < 2M (2M)^(1/(b-1)).
+
+*Proof.*
+- **q > sigma(M)/delta.** Exactly, q = (2M - kappa')/delta, and kappa' < delta by Lemma T, so
+  q > (2M - delta)/delta = sigma(M)/delta.
+- **The inequality.** The Lemma T window gives q^(b-1) kappa' < sigma(M). Substituting the bound on q gives
+  (sigma(M)/delta)^(b-1) kappa' < sigma(M), which is the inequality.
+- **The size bound.** Q < q sigma(M)/kappa' with q <= 2M/delta. The inequality gives
+  delta > (kappa' sigma(M)^(b-2))^(1/(b-1)). Together these give Q < 2M sigma(M)^(1/(b-1)) / kappa'^(b/(b-1)), so
+  Q^(b-1) < 2^b M^b.
+
+*Replay.* `c16_lemmaU_check.py`: Lemma U holds on all 3011 blocks with b >= 2 of the 2754 odd strictly primitive
+N <= 2*10^7. The worst ratios kappa' sigma(M)^(b-2) / delta^(b-1) are 0.978 for b = 2, 0.673 for b = 3 and 0.504 for
+b >= 4.
+
+**Symmetric two-block criterion (exact identities).** For any R coprime to P = p^a and Q = q^b, define:
+- d = 2R - sigma(R), s = sigma(p^(a-1)) and t = sigma(q^(b-1));
+- kappa_p = 2R - pd and kappa_q = 2R - qd;
+- X = 2R(p+q-1) - dpq;
+- delta_P = d - kappa_p s and delta_Q = d - kappa_q t, the deficiencies of PR and QR;
+- kappa' = 2PR - q delta_P and kappa'' = 2QR - p delta_Q.
+
+Then, with E = sigma(N) - 2N for N = RPQ:
+
+    kappa' = kappa_q + sX,   kappa'' = kappa_p + tX,   E = t kappa' - delta_P = s kappa'' - delta_Q.
+
+So the four conditions read:
+- N is abundant if and only if t kappa' > delta_P;
+- N/q is deficient if and only if t kappa' < 2PR;
+- N/p is deficient if and only if s kappa'' < 2QR.
+
+In the C16 regime kappa_p < 0 we have X = K, the C16.2 quantity. Lemma T adds 0 < kappa' < delta_P when b >= 2,
+and 0 < kappa'' < delta_Q when a >= 2. All identities and inequalities are replayed on all 59,096 ordered block pairs
+of the same 2754 N.
+
+**What this says about the C12 extremal shape (3, 3).** In the profile p ~ R, q ~ R^2, P ~ R^3, Q ~ R^6, Lemma U
+with b = 3 is attained up to constants. Q ~ R^6 = M^(3/2) requires kappa' = O(1), and K > 0 then forces k = O(1).
+Both rigidities and Lemma U are consistent with this profile, so the inequalities alone give no exponent gain. The
+regime is one residue condition, 2PR mod delta_P < sigma(PR)/q^2, together with q prime and p = 2R/d + O(1/d).
+
+*Heuristic only, not claimed.* The chance that one (R, p) meets both k = O(1) and kappa' = O(1) is about
+d^2/(R^2 log R), and the sum over R converges. So only finitely many near-extremal (3, 3) instances are expected, all
+at small R.
+
+**Exact census (`c16_gen.py`).** The scope was announced in the start receipt at commit 4c02993e.
+- **R:** all 88 odd R <= 3*10^7 with 1 <= d <= 90 (`sieve_d.c`, `R_d90_3e7.txt`).
+- **p:** every prime p < 4R/d with p not dividing R.
+- **a:** every a while PR is deficient and P < 2^16 R^9 / d^3.
+- **q:** the single candidate q = q_top(PR), which by Lemma T is the only q that can carry b >= 2.
+- **Exact test:** strict primitivity.
+
+The full census ran in about a second on 4 cores.
+- **Counts:** 157,886 primes p, 800,466 pairs (p, a), and 58,348 candidates with q_top prime. Every candidate has a
+  b >= 2 window, as Lemma T predicts. 10,931 are strictly primitive.
+- **Shapes (a, b):** (1,2) 5468, (2,2) 5419, (3,2) 33, (4,2) 6, (5,2) 2, (6,2) 1, (3,3) 1 and (4,3) 1.
+- **Best ratio:** log R / log N = 0.16754, at 1155 * 419^3 * 4733^2, the known C16 witness. Nothing in scope beats
+  shape (3, 2). The C16.3 witnesses 449295 * 30259^3 * 2961823^2 and 21003885 * 467183^3 * 507113023^2 are
+  recovered as controls.
+- **b >= 3:** exactly two hits, both at tiny R:
+  - 13 * 3^4 * 5^3 = 131625 (shape (4, 3), E = 1014, ratio 0.218);
+  - 93 * 5^3 * 7^3 = 3 * 5^3 * 7^3 * 31 = 3987375 (shape (3, 3), E = 12450, ratio 0.298).
+- **Physical witness.** The second is a strictly primitive odd abundant number with two rigid cubes. So the (3, 3)
+  residue condition can occur. What the census shows is that it is not near-extremal anywhere in scope.
+- **Completeness control (`c16_gen_control.py`).** The 54 decompositions N = R p^a q^b <= 2*10^7 in scope, found
+  independently from the full sigma sieve, are exactly the generator's 54 hits with N <= 2*10^7.
+
+**Not covered.** Blocks with b = 1; pairs whose smaller block prime is >= 4R/d; R > 3*10^7 or d > 90.
+
+**Not claimed.**
+- No improvement on the exponent 1/10; the true value for this route stays in [1/10, 0.1675].
+- No statement beyond the stated finite scope.
+- Novelty of Lemma U and of the two-block criterion is unchecked. Lemma U resembles classical bounds on the largest
+  prime power of multiperfect numbers.

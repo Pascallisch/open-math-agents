@@ -1,0 +1,7 @@
+X 20000000 strictly primitive odd N 2754 blocks with b>=2 3011 ordered block pairs 59096
+Lemma U holds on every block; max of kappa'*sigma(M)^(b-2)/delta^(b-1) by b (4 = 4+): {2: 0.977664, 3: 0.672735, 4: 0.503846}
+two-block identities and inequalities hold on every ordered pair
+
+real	0m28.116s
+user	0m27.082s
+sys	0m0.100s

@@ -1,0 +1,3 @@
+census N <= 20000000 : 54 decompositions; generator hits with N <= 20000000 : 54
+missing from generator: []
+generator hits not in census: []
