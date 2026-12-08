@@ -1,0 +1,54 @@
+{
+ "identity": "exact for 3000 random (F,G,a,p)",
+ "monotone_counterexample": "confirmed: F=10,G=32,a=200: f(4)>f(3)>0>f(5); f not monotone, statement in v1 docstring false",
+ "grid": {
+  "F": "1..40",
+  "G": "1..400",
+  "a": "1..8",
+  "p_brute": "2..G+59",
+  "roots": 2204,
+  "v2_mismatch": 0,
+  "v1_mismatch": 3,
+  "v1_mismatch_with_t_ge_1": 0,
+  "v1_examples": [
+   [
+    1,
+    2,
+    2,
+    [
+     4
+    ]
+   ],
+   [
+    2,
+    3,
+    2,
+    [
+     3
+    ]
+   ],
+   [
+    3,
+    2,
+    2,
+    [
+     2
+    ]
+   ]
+  ]
+ },
+ "physical_sample": {
+  "1": {
+   "r_tested": 300,
+   "v1_precondition_failures": 0
+  },
+  "4": {
+   "r_tested": 300,
+   "v1_precondition_failures": 0
+  },
+  "40": {
+   "r_tested": 300,
+   "v1_precondition_failures": 0
+  }
+ }
+}

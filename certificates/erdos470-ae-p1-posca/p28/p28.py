@@ -37,25 +37,47 @@ def solve_P(A,s,D,p,amax_hard=10**4):
         a+=1
     raise RuntimeError('a cap')
 
+def f_R(F,G,a,p): return p**a*(G-F*(p-1))-(G-6*(p-1))
+
+def root_R(F,G,a):
+    """All integer p>=2 with f_R(F,G,a,p)=0, for F,G>0, a>=1.  (v2, audit of comment 213966655)
+    Lemma: f(p) = -(p-1) p^a B(p), B(p)=F - G*sum_{j=1..a} p^-j - 6 p^-a, and B is strictly increasing
+    on p>1 (each subtracted term strictly decreases).  So on integers p>=2 the set {f>=0} = {B<=0} is an
+    initial segment and f has at most one zero.  Bisection keeps f(lo)>=0>f(hi); it does NOT need f monotone.
+    hi is doubled until f(hi)<0 (terminates: B(p)->F>0)."""
+    lo=mpz(2)
+    if f_R(F,G,a,lo)<0: return []
+    hi=max(mpz(3),G//F+2)
+    while f_R(F,G,a,hi)>=0: hi*=2
+    while hi-lo>1:
+        m=(lo+hi)//2
+        if f_R(F,G,a,m)>=0: lo=m
+        else: hi=m
+    return [lo] if f_R(F,G,a,lo)==0 else []
+
 def solve_R(A,s,D,r):
-    """fixed singleton r (F=Dr-s>0), all a>=2.  Root p satisfies 0<G-F(p-1)=(G-6(p-1))/p^a<G/p^a,
-    so p-1>3G/(4F) (a>=2,p>=2) and then p-1 >= (G - G//L^a)/F - 1 with L=3G/(4F); on that interval
-    f(p)=p^a(G-F(p-1))-(G-6(p-1)) is strictly decreasing, so integer bisection is exact.
-    Stop at the first a with L^a >= G (then p^a>G, impossible by B4)."""
+    """fixed singleton r (F=Dr-s>0), complete over all a>=2 (v2).
+    Write t=G-F(p-1); a root has p^a t = G-6(p-1).
+      t>=1: then t<=G/p^a<=G/4, so p-1>3G/(4F), p>=L:=max(2,3G//(4F)), and p^a<G; loop a while L^a<G.
+      t=0 : forces G=6(p-1) and F=6 -> a root for EVERY a (family 'F6'); reported separately.
+            (F=6 means D r = s+6, the P27 one-prime core equation; P27 core1 shows (s+6)%D != 0 for b<=400.)
+      t<0 : |t| p^a = 6(p-1)-G < 6p, so p^(a-1)<6: only p<=5 (a=2) or p=2 (a=3); checked directly.
+    Returns (hits, a_stop, family_F6_p or None)."""
     F=D*r-s; G=s*(r+1); assert F>0
-    hits=[]; a=2
+    hits=[]; fam=None
+    if F==6 and G%6==0: fam=int(1+G//6)
+    for a in (2,3):
+        for p in range(2,6):
+            if f_R(F,G,a,mpz(p))==0 and G-F*(p-1)<0:
+                hits.append(dict(r=int(r),a=a,p=p,p_prime=bool(is_prime(p)),distinct=bool(p!=r),case='t<0'))
+    a=2
     L=max(mpz(2),(3*G)//(4*F))
     while L**a < G:
-        lo=max(mpz(2),1+(G-G//(L**a))//F-1); hi=G//F+2
-        def f(p): return p**a*(G-F*(p-1))-(G-6*(p-1))
-        if f(lo)>=0 and f(hi)<0:
-            while hi-lo>1:
-                m=(lo+hi)//2
-                if f(m)>=0: lo=m
-                else: hi=m
-            if f(lo)==0: hits.append(dict(r=int(r),a=a,p=int(lo),p_prime=bool(is_prime(lo)),distinct=bool(lo!=r)))
+        for p in root_R(F,G,a):
+            if G-F*(p-1)>=1:
+                hits.append(dict(r=int(r),a=a,p=int(p),p_prime=bool(is_prime(p)),distinct=bool(p!=r)))
         a+=1
-    return hits,a
+    return hits,a,fam
 
 def regimeII(A,s,D,amax):
     p=(2*A-1)//D   # largest p with Dp<2A
@@ -74,7 +96,7 @@ def control():
     # p0=2A/D=2.5, j=Dp-2A=2>0 : branch P solver must find it
     hP,_=solve_P(A,s,D,p)
     F=D*7-s; G=s*8; assert p**a*(G-F*(p-1))==G-6*(p-1)
-    hR,_=solve_R(A,s,D,mpz(7))
+    hR,_,_=solve_R(A,s,D,mpz(7))
     return dict(toy='A=5,s=6,D=4,p=3,a=2,r=7',E=int(E),r=int(r),branchP_hits=hP,branchR_hits=hR)
 
 if __name__=='__main__':
