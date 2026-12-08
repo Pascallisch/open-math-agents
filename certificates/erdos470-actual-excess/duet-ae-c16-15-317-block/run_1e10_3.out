@@ -1,0 +1,17 @@
+C16.15 search: m <= 10000000000, bound primes < 200000
+e = 12: m0 = 131 (mod 5460); m on the CRT class 1831502; after small-prime sieve 324445; rejected by the sigma bound 324445; fully factored 0; of these admissible with all side conditions 0; HITS 0; time 72 s
+   covers every R372 solution with 317^12 || Q and R = Q/317^12 < 3.935e+38
+e = 28: m0 = 1691 (mod 5460); m on the CRT class 1831502; after small-prime sieve 330082; rejected by the sigma bound 330082; fully factored 0; of these admissible with all side conditions 0; HITS 0; time 90 s
+   covers every R372 solution with 317^28 || Q and R = Q/317^28 < 4.092e+78
+e = 36: m0 = 131 (mod 5460); m on the CRT class 1831502; after small-prime sieve 326525; rejected by the sigma bound 326525; fully factored 0; of these admissible with all side conditions 0; HITS 0; time 99 s
+   covers every R372 solution with 317^36 || Q and R = Q/317^36 < 4.172e+98
+e = 52: m0 = 1691 (mod 5460); m on the CRT class 1831502; after small-prime sieve 324654; rejected by the sigma bound 324654; fully factored 0; of these admissible with all side conditions 0; HITS 0; time 130 s
+   covers every R372 solution with 317^52 || Q and R = Q/317^52 < 4.338e+138
+e = 60: m0 = 131 (mod 5460); m on the CRT class 1831502; after small-prime sieve 324358; rejected by the sigma bound 324358; fully factored 0; of these admissible with all side conditions 0; HITS 0; time 141 s
+   covers every R372 solution with 317^60 || Q and R = Q/317^60 < 4.424e+158
+e = 76: m0 = 1691 (mod 5460); m on the CRT class 1831502; after small-prime sieve 347315; rejected by the sigma bound 347315; fully factored 0; of these admissible with all side conditions 0; HITS 0; time 170 s
+   covers every R372 solution with 317^76 || Q and R = Q/317^76 < 4.600e+198
+e = 84: m0 = 131 (mod 5460); m on the CRT class 1831502; after small-prime sieve 361603; rejected by the sigma bound 361603; fully factored 0; of these admissible with all side conditions 0; HITS 0; time 186 s
+   covers every R372 solution with 317^84 || Q and R = Q/317^84 < 4.691e+218
+e = 100: m0 = 1691 (mod 5460); m on the CRT class 1831502; after small-prime sieve 324383; rejected by the sigma bound 324383; fully factored 0; of these admissible with all side conditions 0; HITS 0; time 176 s
+   covers every R372 solution with 317^100 || Q and R = Q/317^100 < 4.877e+258

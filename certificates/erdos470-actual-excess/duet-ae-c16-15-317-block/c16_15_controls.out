@@ -1,0 +1,12 @@
+e = 10, m = 38063 (t = 6): R = 14905224064245242542064365987
+   sigma(317^e) | 105 Q + 157: True; support admissible; gcd(Q, sigma Q) = 1; gcd(sigma Q, 105*157) = 1
+   sigma(R)/R = 1.000000000000, required sigma*/R = 1.006430478039; F = 104 sigma(Q) - 105 Q = -1.0247e+53 (target 157)
+   317-adic side: 317^10 | 26 sigma(R) + 12403 ? False
+e = 12, m = 289511 (t = 53): R = 11392501328818999890124475916683371
+   sigma(317^e) | 105 Q + 157: True; support admissible; gcd(Q, sigma Q) = 1; gcd(sigma Q, 105*157) = 1
+   sigma(R)/R = 1.000000000000, required sigma*/R = 1.006430478039; F = 104 sigma(Q) - 105 Q = -7.8701e+63 (target 157)
+   317-adic side: 317^12 | 26 sigma(R) + 12403 ? False
+e = 16, m = 110891 (t = 20): R = 44064349906799861699172155388872778604242187
+   sigma(317^e) | 105 Q + 157: True; support admissible; gcd(Q, sigma Q) = 1; gcd(sigma Q, 105*157) = 1
+   sigma(R)/R = 1.000000000000, required sigma*/R = 1.006430478039; F = 104 sigma(Q) - 105 Q = -3.0739e+83 (target 157)
+   317-adic side: 317^16 | 26 sigma(R) + 12403 ? False

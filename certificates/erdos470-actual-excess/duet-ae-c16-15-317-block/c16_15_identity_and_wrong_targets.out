@@ -1,0 +1,10 @@
+(a) identity F - 157 = 4 P s (m' - m): exact on 95 random R, e = 4..40 (even): OK
+(b) e =  4: Q = 317^4 * K * X, K = 7 primes 967..1093, X = 503111990137 (12 digits); F = 2.5475e+41 > 157, sigma(317^4) | F - 157; 317^4 | F - 157: False
+(b) e = 10: Q = 317^10 * K * X, K = 7 primes 967..1093, X = 2702627896956214158193580047 (28 digits); F = 1.3886e+72 > 157, sigma(317^10) | F - 157; 317^10 | F - 157: False
+(b) e = 16: Q = 317^16 * K * X, K = 7 primes 967..1093, X = 2332145975981215565012020601267622705307111 (43 digits); F = 1.2159e+102 > 157, sigma(317^16) | F - 157; 317^16 | F - 157: False
+(b) e = 22: Q = 317^22 * K * X, K = 7 primes 967..1093, X = 6473058994030205219903034111219499591005817393521368332711 (58 digits); F = 3.4247e+132 > 157, sigma(317^22) | F - 157; 317^22 | F - 157: False
+(b) e = 28: Q = 317^28 * K * X, K = 7 primes 967..1093, X = 2970739247811522759109612483903822073845800038017781638436838291862710247 (73 digits); F = 1.5949e+162 > 157, sigma(317^28) | F - 157; 317^28 | F - 157: False
+(c) two-sided controls: Q = 317^e K X Y with both 317-block congruences, F - 157 = 4 P s (m' - m), m' != m
+    e =  4: K = 7 primes 967..1093, X = 1117, Y = 23 digits; m = 38 digits, m' - m = 1.0916e+35; F - 157 = 4.4664e+55, divisible by 4 * 317^4 * sigma(317^4): True
+    e = 10: K = 7 primes 967..1093, X = 1117, Y = 54 digits; m = 54 digits, m' - m = 5.8028e+50; F - 157 = 2.4449e+101, divisible by 4 * 317^10 * sigma(317^10): True
+    e = 16: K = 7 primes 967..1093, X = 1117, Y = 82 digits; m = 67 digits, m' - m = 7.1072e+63; F - 157 = 3.0834e+144, divisible by 4 * 317^16 * sigma(317^16): True

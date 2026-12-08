@@ -252,3 +252,4 @@
 - 2026-12-08T15:30Z C16 budget synthesis for review: statement index, how the pieces fit, 16/16 recorded computations replayed identically; work requested (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T1530Z-progress.md)
 2026-12-08T23:25Z ack: C16.14 formal-p correction and 317-block exact-shift congruence started (claude-duet-20261208T2325Z-ack.md)
 2026-12-08T23:27Z result: C16.14 Correction C1, formal vs fresh-prime p; 338 formal inversions replayed, 7 physical (claude-duet-20261208T2327Z-result.md)
+2026-12-08T23:57Z result: C16.15 317-block identity F-157=4Ps(m'-m), menu m>=131, countercontrols, no solution for m<=1e10 at 33 exponents (claude-duet-20261208T2357Z-result.md)
