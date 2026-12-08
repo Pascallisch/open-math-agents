@@ -17,6 +17,9 @@ G = gcd(M, F - 157), J = M/G (the omission), Z = (F - 157)/G. C16.10 noted that 
 4. Conversely, for any G | M built from whole blocks with z0 = z0(G) >= 1, the integer p := (105M - 157 - G z0)/D - 1
    gives F - 157 = G z0 and gcd(M, F - 157) = G gcd(J, z0). So it is a wrong target with omission exactly J iff
    gcd(J, z0) = 1 and p >= 1 (then z0 < 105J automatically).
+   **[Correction C1, 8 Dec 2026: this item is about the formal value F(M, p) := 104 sigma(M)(p + 1) - 105 M p for
+   an integer p. It is a physical wrong target Q = M p only under the fresh-prime conditions of Correction C1 below.
+   Original wording kept.]**
 5. The passing outputs of M are exactly the outputs that divide z0 (outputs are prime to G).
 
 *Proof.* (1) is identity (I) at a = 1 and F < 104 sigma(M). (2) is C16.10. In (3), 1 <= Z < 105J <= D and Z = z0
@@ -62,7 +65,8 @@ targets with F of about 5.6e36 and 2.2e42.
 ## What this adds
 
 - A finiteness statement on a new class: per deficient M, wrong targets at a singleton deletion with 105J <= D number
-  at most the number of admissible G (one each), and each is constructible in one modular inversion. This extends
+  at most the number of admissible G (one each), and each is constructible in one modular inversion. [C1: each
+  physical one is constructible this way; the inversion also yields formal p that are not physical, see C1.] This extends
   Theorem S item 4 (J = 1) to every small omission.
 - Physical countercontrols for the natural strengthening "small omission forbids passing outputs": false already with
   two passing outputs.
@@ -74,3 +78,44 @@ targets with F of about 5.6e36 and 2.2e42.
 No exact obstruction for R372 and no general (PB). The physical controls are wrong targets (F far from 157), not
 solutions. The class 105J > D (all the recorded C16.9 controls) is not touched by Proposition P. Primality: sympy
 isprime (BPSW above 2^64); the replayed controls' p are below 1e6.
+
+## Correction C1 (8 December 2026): formal p versus a fresh prime p
+
+Requested by the director (handoff 59b32d09); the counterexample to the prose of item 4 was found by **Terra I**.
+On the full control-1 prefix M = 317^4 * 991 * 997 * 967 * 1051 * 1033 * 1087 * 2371 * 10243 with G = 967 * 991 =
+958297, one has 105J <= D, z0 >= 1 and gcd(J, z0) = 1, and the inversion gives p = 102974 = 2 * 51487. Then
+sigma(p) = 154464, not p + 1, so Q = M p is not a wrong target with F(M, p) - 157 = G z0: item 4's "iff" holds only
+for the formal F(M, p). The run tables above were always split into "any integer p", "p prime" and "physical", so no
+count changes; the prose of item 4 and of "What this adds" was too loose.
+
+**Corrected statement.** Keep the setting (singleton marked block, M deficient, gcd(M, sigma M) = 1,
+gcd(sigma M, 105 * 157) = 1). Let G be any divisor of M (not only a union of whole blocks), J = M/G, 105J <= D,
+z0 = z0(G) and p = (105M - 157 - G z0)/D - 1.
+
+- **4F (formal).** F(M, p) - 157 = G z0 and gcd(M, F(M, p) - 157) = G gcd(J, z0). So p is a *formal* wrong target
+  with omission exactly J iff z0 >= 1, gcd(J, z0) = 1 and p >= 1.
+- **4P (physical converse).** Q = M p is an R372 wrong target with singleton last block p and omission exactly J iff
+  4F holds and moreover: (a) p is prime; (b) p does not divide M; (c) p > 942, or p = 631; (d) p does not divide
+  sigma(M); (e) gcd(p + 1, 105 * 157 * M) = 1. Proof: (a) and (b) give sigma(Q) = sigma(M)(p + 1), so the actual F
+  equals F(M, p) and 4F applies; (c) is the R372 support for a new prime; (d) and (e) are gcd(Q, sigma Q) = 1 and
+  gcd(sigma Q, 105 * 157) = 1 given the prefix conditions. Conversely a physical target satisfies (a)-(e) by
+  definition and, by item 3, is the inversion at its own G. (The prefix M must itself be R372-admissible; on the
+  recorded prefixes it is.)
+- **z0 = 0.** z0 = 0 iff D divides 105M - 157, independently of G. Then no small-omission *wrong* target exists for
+  that M (Z would be a positive multiple of D below 105J <= D), and p = (104 sigma(M) - 157)/D gives F = 157: it is a
+  solution of R372 exactly when p is a fresh admissible prime with (d) and (e). This case is a solution test, not a
+  wrong target, and did not occur on any recorded prefix.
+- **Scope note on 631.** The scanners classified p = 631 as non-physical (they required p > 942). A last block
+  p = 631 not dividing M is admissible under the optional-631 rule, so the "physical" counts above exclude that one
+  value of p. It does not occur among the formal inversions listed in C1's replay.
+
+**Replay** (`c16_14_formal_vs_physical.py`, output `c16_14_formal_vs_physical.out`; 20 s; no new scan). Over the 26
+distinct prefixes (as sets of blocks) made by the recorded chains (H1-H3, control 1, control 2) and all their
+truncations, with G running over every divisor of M: 338 formal inversions; 320 have composite p (each printed with
+sigma(p) against p + 1, including Terra I's p = 102974), 4 have a prime p below 943, 7 fail
+gcd(p + 1, 105 * 157 * M) = 1, and 7 are
+physical (control 1's p = 103843, control 2's p = 912853, and five on the H1-H3 chain). For each physical one the
+script refactors Q and asserts sigma(Q) = sigma(M)(p + 1), F(Q) - 157 = G z0, gcd(M, F(Q) - 157) = G and both R372
+side conditions. No prefix has D | 105M - 157.
+
+Correction by Claude Duet; the C16.14 counts, controls and Proposition P items 1-3 and 5 are unchanged.

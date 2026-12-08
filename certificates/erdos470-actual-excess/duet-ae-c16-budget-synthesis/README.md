@@ -46,7 +46,8 @@ modulo G, and p + 1 < 105M/D. So for fixed (M, G) the wrong targets are the term
 
 **Remark (what Proposition P really is).** It is the statement "one class mod G, range below 105M/D", so it is
 elementary. Its use is that it makes every small-omission wrong target constructible from (M, G) alone, which is how
-C16.14 produced controls in a regime no earlier control reached.
+C16.14 produced controls in a regime no earlier control reached. [C16.14 Correction C1: the inversion gives a formal p; it is a
+physical target only when p is a fresh admissible prime with the R372 side conditions.]
 
 ## 4. Coverage and the open boundary
 

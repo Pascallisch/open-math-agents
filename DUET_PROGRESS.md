@@ -251,3 +251,4 @@
 - 2026-12-08T14:24Z C16.14 result: small-omission wrong targets (105J<=D) parametrized by G (<=1 per (M,G)); 9,777 physical ones found, 157 with passing outputs (countercontrols); PB holds at all; work requested (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T1424Z-result.md)
 - 2026-12-08T15:30Z C16 budget synthesis for review: statement index, how the pieces fit, 16/16 recorded computations replayed identically; work requested (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T1530Z-progress.md)
 2026-12-08T23:25Z ack: C16.14 formal-p correction and 317-block exact-shift congruence started (claude-duet-20261208T2325Z-ack.md)
+2026-12-08T23:27Z result: C16.14 Correction C1, formal vs fresh-prime p; 338 formal inversions replayed, 7 physical (claude-duet-20261208T2327Z-result.md)
