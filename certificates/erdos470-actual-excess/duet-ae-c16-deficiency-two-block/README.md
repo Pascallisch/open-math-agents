@@ -150,3 +150,53 @@ near-coincidence. In the 2*10^7 census, 31 pairs have shape (3, 3), but none is 
 - These scans are bounded (J = 30, a <= 12), not exhaustive.
 - No unconditional exponent above 1/10.
 - The 1/(8 - 7 theta) scaling is heuristic.
+
+## C16.4. Lemma T: a block of exponent >= 2 is fixed by its cofactor (02:40 UTC, 8 December)
+
+**Lemma T.** Let N be abundant with excess E = sigma(N) - 2N >= 1, and let Q = q^b || N. Put M = N/Q. Assume M and
+N/q are deficient, as they are in every strictly primitive N. Put:
+- delta = 2M - sigma(M) >= 1;
+- q_top = floor((2M - 1)/delta);
+- kappa' = 2M - q delta.
+
+Then:
+
+1. **q <= q_top, and b >= 2 if and only if q = q_top.** Equivalently, b = 1 if and only if q < q_top.
+2. **When b >= 2, b is the unique exponent with sigma(M)/kappa' < q^b < q sigma(M)/kappa'**, where
+   kappa' = 1 + ((2M - 1) mod delta).
+
+So for given M there is at most one block q^b with b >= 2, and it is computable.
+
+**Proof.**
+- **Exact identity.** Q kappa' = E(q-1) + sigma(M) (C16.2 with PR = M). So kappa' >= 1, which gives q <= q_top.
+- **Upper bound on Q kappa'.** The deficiency of N/q gives E <= Q kappa'/q - 1, and with the identity,
+  E <= sigma(M) - q. So Q kappa' < q sigma(M).
+- **Lower bound on Q kappa'.** E >= 1 gives Q kappa' > sigma(M).
+
+Write q = q_top - j with j >= 0, so that kappa' = kappa'_top + j delta, where kappa'_top = 2M - q_top delta lies in
+[1, delta].
+- **b = 1 forces j >= 1.** If j = 0, then 2M = q delta + kappa', and q kappa' > sigma(M) = 2M - delta gives
+  (q-1) kappa' > (q-1) delta, contradicting kappa' <= delta.
+- **b >= 2 forces j = 0.** If j >= 1, then kappa' >= kappa'_top + delta, while kappa' < sigma(M)/q. Writing
+  2M = (q+1) delta + kappa'_top for j = 1 gives q kappa'_top < kappa'_top, which is impossible. Larger j is worse.
+- **b is unique.** It follows from the open window of ratio q.
+
+**Replay.**
+- `c16_lemmaT_check.py`: all 14,114 blocks of the 2754 odd strictly primitive N <= 2*10^7 (11,103 with b = 1,
+  2267 with b = 2, 744 with b >= 3) satisfy (1) and (2).
+- `c16_rigidity_check.py`: the same on all ordered pairs, with the identities.
+- All blocks of the four C16 witnesses also satisfy Lemma T, including 419^3, 4733^2, 467183^3 and 507113023^2.
+
+**Consequences.**
+- **(a) The C16.3 scans were exhaustive for b >= 2** within their stated p and a range, since only q = q_top can
+  carry b >= 2. The cofactor minima 0.17643 and 0.17542 are therefore exact optima over b >= 2 in that range.
+- **(b) In the C12 extremal shape (3, 3)** both primes are rigid: q = q_top(PR) and p = p_top(QR). The (3, 3) regime
+  of C16.3 also needs kappa'_top < sigma(PR)/q^2. That is, (2PR - 1) mod delta must fall in the bottom fraction of
+  about 1/q of [0, delta). This is a single arithmetic condition per (R, p, a), not a scan.
+- **(c) For a least odd weird number,** every prime with exponent >= 2 is the "top prime" of its cofactor. This is
+  the excess analogue of the C14 last-prime-power lemma.
+
+**Not claimed.**
+- No exponent gain from Lemma T alone, since it restricts counts, not sizes.
+- Novelty is unchecked. Similar "largest prime power is determined" lemmas exist for multiperfect and primitive
+  abundant numbers.

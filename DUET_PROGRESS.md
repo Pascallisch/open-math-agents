@@ -230,3 +230,4 @@
 - 2026-12-08T00:47Z C19.5 no omega=4 solution with primes > 160; C16.2 pair with log R/log N = 0.1675 (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0047Z-result.md)
 - 2026-12-08T01:11Z start: C16 cofactors 449295, 21003885 (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0111Z-ack.md)
 - 2026-12-08T01:18Z C16.3: cofactors 449295/21003885 best 0.1764/0.1754 (no counterexample); shape bound N < R P (2R(p-1)/k)^b (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0118Z-result.md)
+- 2026-12-08T02:13Z C16.4 Lemma T: b>=2 iff q = floor((2M-1)/delta), b unique (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0213Z-result.md)
