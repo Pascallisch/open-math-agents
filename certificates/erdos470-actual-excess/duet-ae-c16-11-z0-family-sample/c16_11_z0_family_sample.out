@@ -1,0 +1,83 @@
+skip rank 11
+rank  9 extra 1  D 2.10e+31  pairs   655360  margin 4.360e+21  margin*N/D 1.363e-04
+rank 10 extra 2  D 1.13e+32  pairs  2621440  margin 6.541e+22  margin*N/D 1.517e-03
+skip rank 11
+rank  9 extra 1  D 4.96e+30  pairs   655360  margin 1.184e+22  margin*N/D 1.566e-03
+rank  9 extra 2  D 2.00e+29  pairs   655360  margin 7.219e+15  margin*N/D 2.367e-08
+rank 10 extra 2  D 5.65e+30  pairs  2621440  margin 3.133e+21  margin*N/D 1.455e-03
+rank  9 extra 1  D 4.96e+30  pairs   655360  margin 1.184e+22  margin*N/D 1.566e-03
+rank  9 extra 1  D 9.55e+29  pairs   655360  margin 2.124e+22  margin*N/D 1.458e-02
+rank  8 extra 0  D 1.95e+30  pairs   163840  margin 4.530e+23  margin*N/D 3.804e-02
+skip rank 11
+rank  8 extra 0  D 1.18e+30  pairs   163840  margin 5.498e+23  margin*N/D 7.624e-02
+rank  9 extra 1  D 8.63e+28  pairs   655360  margin 3.805e+20  margin*N/D 2.888e-03
+rank  7 extra 0  D 8.55e+26  pairs    40960  margin 6.084e+18  margin*N/D 2.914e-04
+rank  8 extra 0  D 1.42e+30  pairs   163840  margin 2.454e+23  margin*N/D 2.825e-02
+rank 10 extra 3  D 7.26e+31  pairs  2621440  margin 1.471e+20  margin*N/D 5.312e-06
+rank  8 extra 1  D 4.36e+28  pairs   122880  margin 2.614e+18  margin*N/D 7.372e-06
+rank  8 extra 0  D 1.93e+30  pairs   163840  margin 5.725e+23  margin*N/D 4.861e-02
+rank  7 extra 0  D 7.75e+26  pairs    40960  margin 1.124e+19  margin*N/D 5.942e-04
+rank 10 extra 2  D 8.40e+31  pairs  2621440  margin 1.295e+22  margin*N/D 4.039e-04
+rank 10 extra 3  D 1.20e+31  pairs  2621440  margin 1.727e+17  margin*N/D 3.760e-08
+skip rank 11
+skip rank 11
+skip rank 11
+rank  8 extra 0  D 1.95e+30  pairs   163840  margin 4.530e+23  margin*N/D 3.804e-02
+rank 10 extra 2  D 1.43e+32  pairs  2621440  margin 1.932e+19  margin*N/D 3.554e-07
+skip rank 12
+rank 10 extra 3  D 1.20e+31  pairs  2621440  margin 1.727e+17  margin*N/D 3.760e-08
+rank  9 extra 2  D 2.31e+29  pairs   655360  margin 5.733e+19  margin*N/D 1.627e-04
+rank  8 extra 0  D 1.42e+30  pairs   163840  margin 2.454e+23  margin*N/D 2.825e-02
+rank 10 extra 3  D 1.82e+31  pairs  2621440  margin 7.619e+17  margin*N/D 1.097e-07
+skip rank 11
+rank 10 extra 2  D 3.95e+31  pairs  2621440  margin 4.978e+22  margin*N/D 3.300e-03
+rank  8 extra 0  D 6.10e+29  pairs   163840  margin 6.655e+22  margin*N/D 1.787e-02
+skip rank 11
+rank  8 extra 0  D 1.18e+30  pairs   163840  margin 5.498e+23  margin*N/D 7.624e-02
+rank  8 extra 1  D 4.36e+28  pairs   163840  margin 1.153e+20  margin*N/D 4.329e-04
+rank 10 extra 2  D 7.56e+33  pairs  2621440  margin 8.321e+24  margin*N/D 2.884e-03
+rank  9 extra 2  D 3.77e+29  pairs   532480  margin 3.312e+18  margin*N/D 4.678e-06
+skip rank 11
+skip rank 11
+rank  8 extra 0  D 2.27e+29  pairs   163840  margin 1.251e+22  margin*N/D 9.022e-03
+rank  9 extra 2  D 9.20e+29  pairs   655360  margin 9.884e+18  margin*N/D 7.041e-06
+rank  9 extra 1  D 4.04e+28  pairs   655360  margin 3.888e+21  margin*N/D 6.300e-02
+rank  9 extra 2  D 9.20e+29  pairs   655360  margin 9.884e+18  margin*N/D 7.041e-06
+rank  9 extra 2  D 1.60e+30  pairs   655360  margin 1.922e+19  margin*N/D 7.891e-06
+rank  8 extra 0  D 3.60e+29  pairs   163840  margin 1.625e+23  margin*N/D 7.402e-02
+rank  8 extra 0  D 7.57e+29  pairs   163840  margin 3.115e+22  margin*N/D 6.740e-03
+rank  9 extra 1  D 4.96e+30  pairs   655360  margin 1.184e+22  margin*N/D 1.566e-03
+skip rank 11
+rank  9 extra 1  D 1.08e+32  pairs   655360  margin 3.743e+24  margin*N/D 2.271e-02
+rank 10 extra 3  D 3.72e+31  pairs  2129920  margin 1.507e+18  margin*N/D 8.631e-08
+rank  8 extra 0  D 3.15e+29  pairs   163840  margin 3.105e+21  margin*N/D 1.612e-03
+rank  8 extra 0  D 5.80e+29  pairs   163840  margin 1.175e+22  margin*N/D 3.317e-03
+rank  8 extra 0  D 1.42e+30  pairs   163840  margin 2.454e+23  margin*N/D 2.825e-02
+rank  8 extra 0  D 1.18e+30  pairs   163840  margin 5.498e+23  margin*N/D 7.624e-02
+skip rank 11
+rank  9 extra 1  D 1.42e+31  pairs   655360  margin 1.314e+24  margin*N/D 6.057e-02
+rank  8 extra 1  D 2.39e+28  pairs   163840  margin 1.478e+19  margin*N/D 1.014e-04
+rank 10 extra 2  D 1.15e+33  pairs  2621440  margin 1.533e+23  margin*N/D 3.483e-04
+rank  8 extra 1  D 1.65e+28  pairs   163840  margin 9.391e+19  margin*N/D 9.335e-04
+rank 10 extra 3  D 3.72e+31  pairs  2129920  margin 1.507e+18  margin*N/D 8.631e-08
+skip rank 11
+skip rank 11
+rank 10 extra 3  D 6.03e+30  pairs  2621440  margin 5.871e+18  margin*N/D 2.551e-06
+rank  8 extra 0  D 5.80e+29  pairs   163840  margin 1.175e+22  margin*N/D 3.317e-03
+rank  9 extra 1  D 9.32e+30  pairs   655360  margin 1.496e+23  margin*N/D 1.052e-02
+rank  8 extra 0  D 3.15e+29  pairs   163840  margin 3.105e+21  margin*N/D 1.612e-03
+skip rank 11
+skip rank 11
+rank 10 extra 1  D 1.00e+34  pairs  2621440  margin 2.274e+24  margin*N/D 5.950e-04
+rank 10 extra 3  D 1.09e+31  pairs   880640  margin 2.893e+11  margin*N/D 2.329e-14
+rank  7 extra 0  D 1.07e+27  pairs    40960  margin 2.176e+19  margin*N/D 8.313e-04
+rank  8 extra 0  D 7.57e+29  pairs   163840  margin 3.115e+22  margin*N/D 6.740e-03
+rank  8 extra 1  D 3.41e+28  pairs   163840  margin 5.076e+19  margin*N/D 2.438e-04
+rank 10 extra 2  D 5.68e+32  pairs  2621440  margin 3.585e+24  margin*N/D 1.655e-02
+rank  8 extra 0  D 2.76e+30  pairs   163840  margin 3.133e+23  margin*N/D 1.858e-02
+rank  8 extra 0  D 7.57e+29  pairs   163840  margin 3.115e+22  margin*N/D 6.740e-03
+rank 10 extra 3  D 1.92e+31  pairs  2293760  margin 2.871e+20  margin*N/D 3.437e-05
+rank  8 extra 0  D 7.57e+29  pairs   163840  margin 3.115e+22  margin*N/D 6.740e-03
+tightest prefix: [(317, 4), (991, 1), (997, 1), (1033, 1), (1051, 1), (1087, 1), (1093, 1), (1597, 1), (49537, 1), (321167263, 1)]
+  argmin: G = 2835611666780682658516866681472 Lambda = 61870123539650958703573100864 O = 5335799112269824 z0 = 1543507414823896248970295950 D = 10937798992287882875499180789641
+prefixes: 63  min margin 2.893e+11  all margins >= 1: True
