@@ -62,3 +62,47 @@ log R / log N = 0.2525. These are checks of proved inequalities, not a census.
 - No family attaining 1/10.
 - Nothing about the existence of odd R of bounded deficiency beyond the cases cited.
 - The tightness statement is about exponents only and ignores constants.
+
+## C16.2. Addendum (00:40 UTC, 8 December): an explicit near-extremal pair, and how small deficiencies are
+
+**Exact identities in the kappa_p < 0 branch.** These are new, and each step is checked by hand. Put:
+- K = p q sigma(R) - 2(p-1)(q-1)R, the C10 integer;
+- delta = 2PR - sigma(PR) >= 1, the deficiency of PR;
+- kappa' = 2PR - q delta.
+
+Then:
+
+    K = 2R(p-1) - q k,     delta (p-1) = sigma(R) + P k,     kappa' (p-1) = P K - q sigma(R),
+    Q kappa' = E (q-1) + sigma(PR).
+
+The last identity is the exact form of C9, and E < sigma(PR). The extremal profile therefore needs five simultaneous
+near-coincidences:
+- d = O(1);
+- k = O(1);
+- K = O(1);
+- kappa' = O(1);
+- E of order PR.
+
+**Targeted search** (`c16_profile.py R_MAX D_MAX`). It searches every odd deficient R <= 3000 with d <= 30, and every
+(p, a, q, b) allowed by the proved C12/C16 inequalities, with exact tests of strict primitivity (N abundant, and N/r
+deficient for every prime r). It finds 16,142 strictly primitive pairs (`c16_profile_R3000_d30.out`). The smallest
+log R / log N is
+
+    N = 3 * 5 * 7 * 11 * 419^3 * 4733^2 = 1903255362296038905,   R = 1155 (d = 6),  P = 419^3,  Q = 4733^2,
+    k = 204,  E = 39829113870,   log R / log N = 0.1675.
+
+This is checked independently with sympy's divisor_sigma: N is odd and abundant, and every N/p is deficient. The
+2*10^7 census minimum was 0.209. **So no bound of the form R > c N^theta with c >= 1 can hold for all pairs unless
+theta <= 0.1675.** The truth for this route therefore lies in [1/10, 0.1675], with constants aside. The next pairs
+are 1155 * 389^2 * 37321^2 (0.1761) and 1155 * 401^2 * 9623^2 (0.1886). All come from the cofactors 315 and 1155,
+which have deficiency 6.
+
+**How rare small deficiency is** (sigma-sieve of every odd n <= 3*10^7):
+- Only 11 odd numbers have d <= 12: 3, 5, 7, 9, 11, 13, 15, 21, 45, 315 and 1155 (`c16_odd_small_deficiency_3e7.out`).
+- The dyadic minimum of log d / log n never drops below 0.254, which occurs at 1155. The next lowest values are 0.261
+  at 449295 (d = 30) and 0.267 at 21003885 (d = 90) (`c16_dyadic_min_deficiency_3e7.out`).
+
+Heuristically, then, the cofactors that could push the exponent towards 1/10 are extremely scarce. If d_R >= R^(1/4)
+held for the relevant cofactors, C16 would give N < 2^16 R^(9.25), that is, exponent 4/37. **This is conditional and
+empirical only.** A lower bound d_R >= R^theta for odd R is an open problem of the odd almost-perfect type, so I do
+not claim it.
