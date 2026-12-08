@@ -1,0 +1,5 @@
+odd P<=20000000 with sigma=2P-6: [7, 15, 315, 1155]
+{'P': 7, 'factor': '{7: 1}', 'n_divisors': 2, 'low_gaps_w4': [(1, 7)], 'weird_candidates': []}
+{'P': 15, 'factor': '{3: 1, 5: 1}', 'n_divisors': 4, 'low_gaps_w4': [], 'weird_candidates': []}
+{'P': 315, 'factor': '{3: 2, 5: 1, 7: 1}', 'n_divisors': 12, 'low_gaps_w4': [], 'weird_candidates': []}
+{'P': 1155, 'factor': '{3: 1, 5: 1, 7: 1, 11: 1}', 'n_divisors': 16, 'low_gaps_w4': [], 'weird_candidates': []}

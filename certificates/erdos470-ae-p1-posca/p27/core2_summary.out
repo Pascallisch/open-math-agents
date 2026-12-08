@@ -1,0 +1,24 @@
+I(H)<2: True  I(H)>1900/951: True
+fresh primes p <= 100088415977033524 are impossible (I(H)(1+1/p)>=2); check: True True
+  raise 3^2->3: I=ABUNDANT(frozen)
+  raise 5^1->2: I=ABUNDANT(frozen)
+  raise 7^1->2: I=ABUNDANT(frozen)
+  raise 317^4->5: I=ABUNDANT(frozen)
+  raise 967^1->2: I=ABUNDANT(frozen)
+  raise 991^1->2: I=ABUNDANT(frozen)
+  raise 997^1->2: I=ABUNDANT(frozen)
+  raise 1033^1->2: I=ABUNDANT(frozen)
+  raise 1051^1->2: I=ABUNDANT(frozen)
+  raise 1087^1->2: I=ABUNDANT(frozen)
+  raise 1951^1->2: I=ABUNDANT(frozen)
+  raise 68311^1->2: I=ABUNDANT(frozen)
+  raise 173592403^1->2: I=ABUNDANT(frozen)
+  raise 88494327859513^1->2: I=still deficient (can grow)
+H-divisors <=950: [1, 3, 5, 7, 9, 15, 21, 35, 45, 63, 105, 315, 317]  total = 941
+fresh primes <=950 compatible with I(P)<2: []
+=> divisors of P that are <=950 are exactly [1, 3, 5, 7, 9, 15, 21, 35, 45, 63, 105, 315, 317] ; all of their subset sums are <=941, so Sigma_P ∩ [942,950] is empty.
+b in 1..60 surviving the gcd/v3 test on sigma(x^b): [1, 4, 6, 9, 10, 12, 13, 16, 18, 21, 22, 24, 25, 28, 30, 33, 34, 36, 37, 40, 42, 45, 46, 48, 49, 52, 54, 57, 58, 60]
+excluded examples: {2: [3, 7], 3: [5], 5: [3, 7], 7: [5], 8: [3, 7], 11: [3, 5, 7]}
+max b solved 282 admissible b<=B: 141 solved: 141 missing: []
+total divisor hits: 0 solutions: 0
+max intervals 37 final m values [2]
