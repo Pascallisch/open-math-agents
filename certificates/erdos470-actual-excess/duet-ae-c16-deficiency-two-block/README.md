@@ -305,7 +305,7 @@ line: sigma(M) sigma(Q) - 2MQ = E(qQ - (q-1) sigma(Q)) = E.
 - Substituting the parametrisation, Lemma U excludes only k just above E/(t-1).
 - For b = 2 it is the same as Lemma T.
 - For b >= 3, at large k it holds automatically, because t^(b-1) > Q^(b-2).
-- Exact table (): for every prime q < 60 and 2 <= b <= 6, it gives the least admissible
+- Exact table (`fixedE_lemmaU_table.out`): for every prime q < 60 and 2 <= b <= 6, it gives the least admissible
   k and d under Lemma T alone, under Lemma T with d >= 7, and with Lemma U added. Only k with M a positive odd
   integer coprime to q is counted.
   - At E = 18, Lemma U removes nothing.
@@ -322,7 +322,7 @@ line: sigma(M) sigma(Q) - 2MQ = E(qQ - (q-1) sigma(Q)) = E.
 
 None of these says anything about which divisor sums of N hit E.
 
-**Exact physical census (, ).**
+**Exact physical census (`fixedE_sieve.c`, `fixedE_check.py`).**
 - **Scope:** every odd N with sigma(N) - 2N in {18, 942} having a block q^b with b >= 2 and N/q deficient, whose
   cofactor M = N/q^b is <= 2*10^8. N itself and the rank of M are unrestricted.
 - **Method:** a full sigma sieve of odd M (10 s in C). By Lemma T, q = floor((2M-1)/d) is the only candidate. The
