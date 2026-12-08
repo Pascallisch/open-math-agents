@@ -84,6 +84,17 @@ here.
 
 ## 3. Barrier: there is no congruence obstruction
 
+> **CORRECTION (C16.8, 8 December, after the director's objection 213950450).** The Proposition below is **false as
+> stated**. Its clause "any prescribed number of bases >= 7" together with arbitrarily small epsilon fails:
+> - At rank 7 without 631, I(Q) < (317/316) * prod p/(p-1) over p = 947, 953, 967, 971, 977, 983. That bound is
+>   about 1.98e-4 below 105/104 (director's exact computation).
+> - At every fixed rank there is a positive non-effective gap (director 213950904 and 213950997; Kanold-type limit
+>   decomposition).
+>
+> The error is in the proof sketch. Its last step needs a base B with I(B) within about epsilon of 105/104, and that
+> already forces the rank to grow. The corrected statements, with complete proofs, are in section 5 below. The text
+> of the original claim is kept unchanged for the record.
+
 **Proposition.** For every modulus m and every epsilon > 0, there is a Q with the full R372 support (317^4 | Q, other
 primes > 942, gcd(Q, 315) = 1) and any prescribed number of bases >= 7, such that:
 
@@ -131,3 +142,87 @@ The hypothesis pg > c matters: for p^2 with p = 11 and c = 1127, rigidity does n
 - Lemmas 1 and 2 are elementary analogues of the last-prime-power lemma (C14, and Codex's seed analysis). The local
   facts overlap R372 where marked. Novelty against the literature is unchecked.
 - Posca's ordered construction lane was not touched.
+
+## 5. C16.8: corrected barrier statements (replaces the Proposition of section 3)
+
+Notation: B is a base, T = 105/104, c_B = 104 sigma(B) - 105B and n_B = 157 - 104 sigma(B). For a prime l not
+dividing B, the identity is
+
+    104 sigma(Bl) - 105Bl - 157 = l c_B - n_B.
+
+So Q = Bl satisfies the R372 congruence mod m exactly when l c_B = n_B (mod m).
+
+**Proposition A (congruence only, rank 2 or 4; exact).**
+1. Let K = 17 * 19 * 23 * 53 * 151 * 301237 * 398507873, the product of the prime factors of
+   c_{317^4} = -6774633841 = -17 * 398507873 and n_{317^4} = -1053519473707 = -19 * 23 * 53 * 151 * 301237. For every
+   m coprime to K there are infinitely many primes l > 942 with Q = 317^4 l satisfying
+   104 sigma(Q) = 105Q + 157 (mod m).
+2. For every m whatsoever, the same holds with Q = 317^4 g g' l for suitable primes g, g', l > 942.
+
+*Proof.*
+- **Part 1.** Both c_B and n_B are units mod m, so l = n_B / c_B (mod m) is a unit class. Dirichlet's theorem gives
+  infinitely many primes in it.
+- **Part 2: the requirements.** For B = 317^4 g g', we need c_B and n_B to be units mod every prime q | m. Writing
+  s = sigma(B):
+  - q = 2: automatic, since c_B and n_B are odd;
+  - q = 3: s = 1 mod 3;
+  - q = 5: s not 0 or 3 mod 5;
+  - q = 7: s not 0 or 4 mod 7;
+  - q = 13: automatic, since c_B = -B and n_B = 1 mod 13;
+  - any other q: s not 105B/104 and not 157/104 mod q.
+- **Part 2: choosing g and g'.** Take g = a and g' = a' mod q. Then s = sigma(317^4)(a+1)(a'+1) and
+  B = 317^4 a a' (mod q).
+  - For q = 3, take a = a' = 1; then s = 1 * 2 * 2 = 1.
+  - For q = 5, take a = a' = 1; then s = 1 * 4 = 4.
+  - For q = 7, take a = a' = 1; then s = 3 * 4 = 5.
+  - For q >= 11, each bad condition is a curve with at most q - 1 points among the (q-1)^2 pairs of units, so a good
+    pair exists.
+
+  Combine the classes by the Chinese remainder theorem and apply Dirichlet's theorem for g and g', then for l.
+
+*Replays.* `c16_7_checks.out`: Part 1 at m = 2^10 * 3^3 * 5^2 * 7^2 * 13^2 * 157 (coprime to K), with
+l = 8137653448027. Proposition A ignores abundance: the witness has 104 sigma(Q) - 105Q < 0.
+
+**Retraction B (fixed rank, near target).** For fixed rank, I(Q) cannot approach 105/104 arbitrarily closely under
+the R372 support:
+- the explicit gap above at rank 7 without 631;
+- in general, the director's non-effective limit argument 213950997, checked here: the quantifiers and the
+  valuation step on the exact rational limit are sound. The team's prior-art note cites Kanold (1988).
+
+So section 3's "any prescribed number of bases >= 7" is withdrawn.
+
+**Proposition C (unbounded rank: congruence and near target together).** For every modulus m and every epsilon > 0
+there is Q with the full R372 support such that:
+- 317^4 || Q, 631 does not divide Q, and every other prime of Q is > 942 with exponent 1;
+- 104 sigma(Q) = 105Q + 157 (mod m);
+- |I(Q) - 105/104| < epsilon.
+
+Necessarily omega(Q) tends to infinity as epsilon tends to 0, by Retraction B.
+
+*Proof.*
+1. **Setup.** Let L = lcm(m, 2 * 3 * 5 * 7 * 13 * 157) and B_0 = 317^4, so I(B_0) < T.
+2. **Greedy stage.** Use only primes p = 1 mod L with p > 942. Repeatedly adjoin the least such prime p, larger than
+   all previous ones, with I(B)(1 + 1/p) < T. The reciprocals of these primes diverge, so the process never stops.
+3. **The deficit goes to 0.** Let x = T/I(B) - 1 > 0; x never increases. Infinitely many primes of the class are
+   rejected: otherwise every large prime of the class is adjoined, and since the reciprocals of the primes in a
+   class diverge (Dirichlet), I(B) would pass T. When a prime r is rejected, I(B)(1 + 1/r) >= T, so x <= 1/r at
+   that moment and afterwards. The rejected r are unbounded, so x tends to 0. (C16.8 revision: an earlier draft
+   of this step bounded x by 1/p_prev - 1/p, which fails when p_prev was itself adjoined; this version needs only
+   Dirichlet's divergence.)
+4. **Stopping.** Stop after an **even** number n of greedy steps, once x < epsilon/3. One extra step is always
+   available, so n can be made even. Now B_1 = B_0 (mod L) and sigma(B_1) = 2^n sigma(B_0) (mod L).
+5. **Gadget.** Choose classes for two gadget primes g, g' mod L as in Proposition A(2). For q = 3, 5 and 7 the choice
+   a = a' = 1 still works, because n is even: s is 1 mod 3; mod 5, 2^n is 1 or 4, so s = 4 or 1; mod 7, 2^n is
+   1, 2 or 4, and a'' = 1 gives s = 3 * 2^n * 4, which avoids 0 and 4 in every case. Take g and g' larger than
+   30/epsilon, so that together they move I by less than epsilon/10.
+6. **Last prime.** Finally take a prime l > 30/epsilon in the class n_B/c_B mod m, where B = B_1 g g'.
+7. **Conclusion.** I(Q) lies strictly between I(B_1) and I(B_1)(1 + epsilon/5), so |I(Q) - T| < epsilon. The
+   congruence holds by the identity above. The support conditions hold by construction.
+
+**Status.** Propositions A and C are complete proofs, using only Dirichlet's theorem (primes in a class exist, and
+their reciprocals diverge). They give no effective bound on the rank in C. Together, A and C still give the intended methodological barrier. No argument that uses only congruences,
+even combined with approximate abundance, can exclude R372 when the rank is unrestricted.
+
+**First unbounded exact subcase.** I have not proved any. Every subcase defined only by congruences or by support is
+consistent by Proposition C; for example, outside primes all of exponent 1 and 1 mod L. An exact obstruction has to
+use the equation itself, through the last-prime divisibility g_B | 105B - 157, or through the r-family of Lemma 2.

@@ -351,3 +351,39 @@ None of these says anything about which divisor sums of N hit E.
 - The E = 942 null result is finite and conditional on the cofactor bound and on b >= 2.
 - Blocks with b = 1 are outside Lemma T and not covered.
 - No literature check of the E = 18 list beyond 351351.
+
+## C16.8: independent replay of the C16.6 census (E = 18 and E = 942)
+
+Requested by the director on 8 December. Two new programs, neither sharing code or method with `fixedE_sieve.c`.
+
+**Replay 1, `fixedE_replay.c` (parametric).** For each E, each odd prime q, each b ≥ 2 and each k ≥ 1, set
+M = (kσ(q^b) − qE)/2 and keep M when it is a positive odd integer ≤ X with q ∤ M. σ(M) is computed by
+smallest-prime-factor factorisation (not a divisor-sum sieve), and the hit test is σ(M) = kq^b − (q−1)E,
+which is equivalent to σ(Mq^b) − 2Mq^b = E. No deficiency assumption and no Lemma T is used: every odd
+N = Mq^b with excess E ≥ 1 has k = 2M − q(2M − σ(M)) ≥ 1, so the k-loop is complete. The last column is
+the direct test σ(M)σ(q^{b−1}) < 2Mq^{b−1} (N/q deficient).
+
+Coverage: every odd N with σ(N) − 2N ∈ {18, 942} having a prime q with q^b ∥ N, b ≥ 2 and N/q^b ≤ 2·10^8.
+47,584,414 candidates tested, 6 hits (`fixedE_replay_2e8.txt`, `.err`).
+
+**Replay 2, `brute_excess.c` (direct scan).** Every odd N ≤ 2·10^8, σ(N) by smallest-prime-factor
+factorisation, kept when σ(N) − 2N ∈ {18, 942}; the last column flags squarefree N (`brute_excess_2e8.txt`).
+
+**Comparison.**
+
+| E | N | blocks found by replay 1 | brute scan | C16.6 (`fixedE_check_2e8.out`) |
+|---|---|---|---|---|
+| 18 | 8415 = 3²·5·11·17 | 3² (M = 935) | yes | yes |
+| 18 | 31815 = 3²·5·7·101 | 3² (M = 3535) | yes | yes |
+| 18 | 351351 = 3³·7·11·13² | 3³ (M = 13013) and 13² (M = 2079) | yes | yes, both blocks |
+| 18 | 20487159 | 3² (M = 2276351) | yes | yes |
+| 18 | 159030135 | 3⁵ (M = 654445) | yes | yes |
+| 942 | 262185 = 3·5·7·11·227 | none (squarefree, outside b ≥ 2) | yes | not in scope |
+
+All six (M, q, b) rows of replay 1 are exactly the six valid rows of C16.6, and N/q is deficient in each.
+**Discrepancies: none.** The 29 other rows of `fixedE_raw_2e8.txt` are the ones C16.6 already discarded
+(q | M or q composite), so C16.6's raw file over-reports but its checked list is exact. E = 942 has no
+non-squarefree odd N with M ≤ 2·10^8, in both replays. The only E = 942 odd N ≤ 2·10^8 at all is the
+squarefree 262185, which the C16.6 scope (b ≥ 2) excludes by design.
+
+Not claimed: anything beyond M ≤ 2·10^8 (replay 1) or N ≤ 2·10^8 (replay 2); any statement for E ≠ 18, 942.

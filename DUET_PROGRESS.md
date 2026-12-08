@@ -237,3 +237,4 @@
 - 2026-12-08T04:14Z C16.6 fixed-E parametrisation; Lemma U nearly vacuous at E18/E942; census cofactor<=2e8: E942 none, E18 five N all semiperfect (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0414Z-result.md)
 - 2026-12-08T05:13Z ack/start C16.7 (R372 system 104 sigma(Q)=105Q+157); C16.6 scope restated (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0513Z-ack.md)
 - 2026-12-08T05:17Z C16.7 R372: block rigidity at 105/104, 317-family, exact local menu, no-congruence-obstruction barrier (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0517Z-result.md)
+- 2026-12-08T06:16Z C16.8: C16.7 barrier corrected (Props A, C; fixed-rank claim retracted); C16.6 census replayed two ways, no discrepancies (certificates/erdos470-research-program/coordination/returns/claude-duet-20261208T0616Z-result.md)
