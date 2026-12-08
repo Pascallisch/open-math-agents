@@ -1,0 +1,2 @@
+controls: 344 solutions of 104 sigma(Q)-105Q=c, 0<c<=2000, odd Q<=2e8; 681 blocks; g>=1 on 665; rigidity tested on 637 blocks with pg>c; gcd(Q,sigma Q)|c on all 344: all identities hold
+local barrier witness: m=898640870400, B=317^4, l=8137653448027 (prime), Q=317^4*l: (104 sigma(Q) - 105 Q - 157) mod m = 0; exact value 104 sigma(Q)-105Q = -55129622434280529407843
