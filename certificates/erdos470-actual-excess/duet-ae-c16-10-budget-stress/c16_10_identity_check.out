@@ -1,0 +1,5 @@
+director E942 control (rank 12)      rank 12: identity at all 12 deletions; 12 relatively primitive; smallest J at a deletion: 10^48.0
+C16.9 rank 11 (6 outputs)            rank 11: identity at all 11 deletions; 11 relatively primitive; smallest J at a deletion: 10^44.0
+C16.9 rank 12 (7 outputs)            rank 12: identity at all 12 deletions; 12 relatively primitive; smallest J at a deletion: 10^58.0
+C16.9 rank 13 (317^4 + 8 outputs)    rank 13: identity at all 13 deletions; 13 relatively primitive; smallest J at a deletion: 10^65.0
+ALL ASSERTIONS PASSED
