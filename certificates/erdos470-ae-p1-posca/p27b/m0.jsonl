@@ -1,0 +1,65 @@
+{"b": 1, "c": 6, "L_digits": 61, "M0_digits": 60, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 431, "sec": 0.0}
+{"b": 4, "c": 6, "L_digits": 103, "M0_digits": 103, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 9, "c": 6, "L_digits": 172, "M0_digits": 172, "status": "excluded: factor < 1e8", "small_factor": 17793079, "sec": 0.3}
+{"b": 10, "c": 6, "L_digits": 186, "M0_digits": 186, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 7, "sec": 0.0}
+{"b": 12, "c": 6, "L_digits": 214, "M0_digits": 214, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 89, "sec": 0.0}
+{"b": 13, "c": 6, "L_digits": 228, "M0_digits": 228, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 5, "sec": 0.0}
+{"b": 16, "c": 6, "L_digits": 270, "M0_digits": 268, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 18, "c": 6, "L_digits": 298, "M0_digits": 298, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 21, "c": 6, "L_digits": 340, "M0_digits": 339, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 22, "c": 6, "L_digits": 354, "M0_digits": 354, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 24, "c": 6, "L_digits": 382, "M0_digits": 382, "status": "excluded: factor < 1e8", "small_factor": 1242487, "sec": 0.5}
+{"b": 25, "c": 6, "L_digits": 396, "M0_digits": 394, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 28, "c": 6, "L_digits": 437, "M0_digits": 437, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 5, "sec": 0.0}
+{"b": 30, "c": 6, "L_digits": 465, "M0_digits": 465, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 7, "sec": 0.0}
+{"b": 33, "c": 6, "L_digits": 507, "M0_digits": 505, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 34, "c": 6, "L_digits": 521, "M0_digits": 521, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 36, "c": 6, "L_digits": 549, "M0_digits": 548, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 37, "c": 6, "L_digits": 563, "M0_digits": 563, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 5, "sec": 0.0}
+{"b": 40, "c": 6, "L_digits": 605, "M0_digits": 604, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 6, "c": 6, "L_digits": 131, "M0_digits": 130, "status": "OPEN: no prime factor <= p* found by ECM (factor_smooth 57 bits); not certified", "sec": 2.4}
+{"b": 42, "c": 6, "L_digits": 633, "M0_digits": 633, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 45, "c": 6, "L_digits": 675, "M0_digits": 674, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 46, "c": 6, "L_digits": 688, "M0_digits": 687, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 971, "sec": 0.0}
+{"b": 48, "c": 6, "L_digits": 716, "M0_digits": 716, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 49, "c": 6, "L_digits": 730, "M0_digits": 730, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 40939, "sec": 0.0}
+{"b": 52, "c": 6, "L_digits": 772, "M0_digits": 770, "status": "excluded: ECM factor <= p*", "small_factor": 6020617, "sec": 40.1}
+{"b": 54, "c": 6, "L_digits": 800, "M0_digits": 799, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 57, "c": 6, "L_digits": 842, "M0_digits": 842, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 58, "c": 6, "L_digits": 856, "M0_digits": 856, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 5, "sec": 0.0}
+{"b": 60, "c": 6, "L_digits": 884, "M0_digits": 884, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 7, "sec": 0.0}
+{"b": 61, "c": 6, "L_digits": 898, "M0_digits": 898, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 1069, "sec": 0.0}
+{"b": 64, "c": 6, "L_digits": 940, "M0_digits": 939, "status": "excluded: ECM factor <= p*", "small_factor": 603765161, "sec": 54.4}
+{"b": 66, "c": 6, "L_digits": 967, "M0_digits": 967, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3547, "sec": 0.0}
+{"b": 69, "c": 6, "L_digits": 1009, "M0_digits": 1009, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 70, "c": 6, "L_digits": 1023, "M0_digits": 1022, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 72, "c": 6, "L_digits": 1051, "M0_digits": 1051, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 5, "sec": 0.0}
+{"b": 73, "c": 6, "L_digits": 1065, "M0_digits": 1065, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 76, "c": 6, "L_digits": 1107, "M0_digits": 1105, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 78, "c": 6, "L_digits": 1135, "M0_digits": 1135, "status": "excluded: ECM factor <= p*", "small_factor": 5043821, "sec": 75.1}
+{"b": 81, "c": 6, "L_digits": 1177, "M0_digits": 1176, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 5, "sec": 0.0}
+{"b": 82, "c": 6, "L_digits": 1191, "M0_digits": 1189, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 84, "c": 6, "L_digits": 1218, "M0_digits": 1218, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 85, "c": 6, "L_digits": 1232, "M0_digits": 1232, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 719, "sec": 0.0}
+{"b": 88, "c": 6, "L_digits": 1274, "M0_digits": 1274, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 90, "c": 6, "L_digits": 1302, "M0_digits": 1302, "status": "excluded: ECM factor <= p*", "small_factor": 44740714871, "sec": 98.0}
+{"b": 93, "c": 6, "L_digits": 1344, "M0_digits": 1344, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 563, "sec": 0.0}
+{"b": 94, "c": 6, "L_digits": 1358, "M0_digits": 1357, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 96, "c": 6, "L_digits": 1386, "M0_digits": 1385, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 97, "c": 6, "L_digits": 1400, "M0_digits": 1398, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 7, "sec": 0.0}
+{"b": 100, "c": 6, "L_digits": 1442, "M0_digits": 1441, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 102, "c": 6, "L_digits": 1470, "M0_digits": 1469, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 331, "sec": 0.0}
+{"b": 105, "c": 6, "L_digits": 1511, "M0_digits": 1511, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 106, "c": 6, "L_digits": 1525, "M0_digits": 1525, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 108, "c": 6, "L_digits": 1553, "M0_digits": 1553, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 863, "sec": 0.0}
+{"b": 109, "c": 6, "L_digits": 1567, "M0_digits": 1567, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 73, "sec": 0.0}
+{"b": 112, "c": 6, "L_digits": 1609, "M0_digits": 1609, "smooth_bits": 32, "status": "excluded: ECM factor <= p*", "small_factor": 6289463, "sec": 1.0}
+{"b": 114, "c": 6, "L_digits": 1637, "M0_digits": 1636, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 117, "c": 6, "L_digits": 1679, "M0_digits": 1678, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 43, "sec": 0.0}
+{"b": 118, "c": 6, "L_digits": 1693, "M0_digits": 1692, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 277, "sec": 0.0}
+{"b": 120, "c": 6, "L_digits": 1721, "M0_digits": 1721, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 121, "c": 6, "L_digits": 1735, "M0_digits": 1734, "smooth_bits": 32, "status": "OPEN: no prime factor <= p* found by ECM (factor_smooth, see smooth_bits); not certified", "sec": 1.0}
+{"b": 124, "c": 6, "L_digits": 1776, "M0_digits": 1776, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 29, "sec": 0.0}
+{"b": 126, "c": 6, "L_digits": 1804, "M0_digits": 1804, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
+{"b": 129, "c": 6, "L_digits": 1846, "M0_digits": 1846, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 9199, "sec": 0.0}
+{"b": 130, "c": 6, "L_digits": 1860, "M0_digits": 1859, "status": "excluded: M0 has a prime factor < 1e6", "small_factor": 3, "sec": 0.0}
