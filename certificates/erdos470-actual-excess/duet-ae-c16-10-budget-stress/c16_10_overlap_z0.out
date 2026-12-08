@@ -1,0 +1,6 @@
+H1: D = 3.128e+32; patterns (G, Lambda) = 2621440 (|G| 2560 x |Lambda| 1024); smallest z0/O = 1.036e+19 (z0 1.315e+27, O 126877696)
+   product budget G*prod(passing S) <= F - 157 holds for every last prime p: True
+H2: D = 2.445e+43; patterns (G, Lambda) = 10485760 (|G| 5120 x |Lambda| 2048); smallest z0/O = 9.543e+29 (z0 2.421e+38, O 253755392)
+   product budget G*prod(passing S) <= F - 157 holds for every last prime p: True
+H3: D = 6.000e+43; patterns (G, Lambda) = 41943040 (|G| 10240 x |Lambda| 4096); smallest z0/O = 4.136e+27 (z0 3.694e+38, O 89321897984)
+   product budget G*prod(passing S) <= F - 157 holds for every last prime p: True

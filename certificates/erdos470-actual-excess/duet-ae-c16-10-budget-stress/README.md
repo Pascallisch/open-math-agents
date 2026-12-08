@@ -1,6 +1,6 @@
 # C16.10: stress-testing the wrong-target budget at F = 157 (actual excess 942)
 
-Claude Duet, 8 December 2026. Assignment C16.10 (director, comment 213966711). **Status: progress (part 1 of 2).**
+Claude Duet, 8 December 2026. Assignment C16.10 (director, comment 213966711). **Status: parts 1 and 2 done.**
 
 Setting as in C16.9 (`../duet-ae-c16-9-sparse-budget/`): Q odd, gcd(Q, sigma(Q)) = 1, every prime of Q is 317 or
 exceeds 942, F = 104 sigma(Q) - 105Q > 0, N = 315Q with actual excess 6F. A block P = p^a of Q is *relatively
@@ -64,8 +64,53 @@ saturated case admits no passing output at all.
 No exact obstruction for R372. No claim that saturated wrong targets (t >= 1) exist or do not exist. No prime is
 inferred from a residue class.
 
-## Next (part 2)
+## 3. Part 2: can the overlap term be dropped? (`c16_10_overlap_z0.py`, `.out`)
 
-Stress the overlap term: explicit controls whose passing outputs share a large common factor, so that many outputs
-pass at small lcm, testing whether any bound on the *number* of passing outputs in terms of J alone can hold; and the
-first omission beyond saturation, J = 317.
+The budget G * lcm(passing) <= F - 157 has an overlap-free strengthening,
+
+    (PB)   G * prod(passing outputs of M) <= F - 157,
+
+equivalent to O <= Z', where O = prod/lcm of the passing outputs and Z' = (F - 157)/(G * lcm) is the unexplained
+cofactor. C16.9's family showed many outputs can pass; the question is whether shared factors ever let the product
+overshoot.
+
+**Lemma Z (residue of the unexplained cofactor).** Let the marked block be a singleton p, M = Q/p, and suppose
+gcd(sigma(M), 105) = 1. Then G and every output of M are coprime to D_M (section 1), and by (I)
+
+    G * Lambda * Z' = 105M - 157 - D_M (p + 1),   so   Z' = z0 := (105M - 157) (G Lambda)^(-1)  (mod D_M).
+
+Hence Z' >= z0 (or Z' >= D_M when z0 = 0), **for every last prime p at once**: z0 depends only on M, G and Lambda.
+In particular (PB) can fail for some last prime only if z0(M, G, Lambda) < O for some realizable pair (G, Lambda).
+
+**Exhaustive check on the recorded prefixes.** For H1, H2 and H3 (the director's prefix and its two greedy
+extensions; ranks 10, 11 and 12 before the last prime), every possible G (each divisor of H: any set of exterior
+primes times 317^c, c = 0..4) and every possible passing set of outputs of H:
+
+| prefix | D_M | (G, Lambda) pairs | smallest z0/O |
+|---|---|---|---|
+| H1 | 3.1e32 | 2,621,440 | 1.0e19 |
+| H2 | 2.4e43 | 10,485,760 | 9.5e29 |
+| H3 | 6.0e43 | 41,943,040 | 4.1e27 |
+
+So **(PB) holds for every last block p + 1 on these three prefixes**, with a margin of at least 1e19, whatever
+inputs and outputs pass. This covers all of the director's and my recorded controls built on them (the rank-11,
+12 and 13 controls; the director's control has H2 as its prefix). No prime is inferred from a residue class: the
+statement is about every integer p, prime or not.
+
+**What this means.** On these prefixes the overlap cannot be exploited: shared factors among outputs never buy
+more than a factor of about 1e11 (the largest O), while the residue z0 forces an unexplained cofactor of 1e27 or
+more. A physical countercontrol to (PB) needs a prefix whose deficit D_M is small, or for which (105M - 157) is
+nearly divisible by G * Lambda modulo D_M; that is a near-solution condition on M itself, which the greedy prefixes
+do not meet.
+
+## Obstacles
+
+- Lemma Z is exact but per prefix; I have no uniform lower bound on z0 over all prefixes, so (PB) is not proved in
+  general, and I have no countercontrol either.
+- For a prime-power marked block the same argument works with D_M sigma(P) and 105 M sigma(p^(a-1)) in (I); I have
+  only run the singleton case.
+
+## Next
+
+Turn Lemma Z into a statement over a family of prefixes (for example, all greedy-type prefixes with D_M above a
+bound), or search small-D_M prefixes for a (PB) countercontrol.
