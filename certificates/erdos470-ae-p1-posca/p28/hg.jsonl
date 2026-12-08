@@ -70,3 +70,7 @@
 {"b": 13, "a": 12, "p_range": [100088415978312720, 288980308786448776294], "brute": 100000, "hg_intervals": 25, "max_dim": 28, "candidates": 0, "gcd_hits": [], "K_digits": 5697, "K1_digits": 5467, "Kbad": 28430288029929701376, "solutions": [], "sec": 744.9}
 {"b": 12, "a": 14, "p_range": [100088415978312720, 100088453854075263], "brute": 100000, "hg_intervals": 9, "max_dim": 30, "candidates": 0, "gcd_hits": [], "K_digits": 6206, "K1_digits": 5987, "Kbad": 36845653286788892983296, "solutions": [], "sec": 403.4}
 {"b": 12, "a": 15, "p_range": "empty: pc^(a-1) j(pc) >= N0", "B1": false, "solutions": [], "sec": 0.0}
+{"b": 13, "a": 13, "p_range": [100088415978312720, 7715781616742972636], "brute": 100000, "hg_intervals": 23, "max_dim": 30, "candidates": 0, "gcd_hits": [], "K_digits": 6154, "K1_digits": 5922, "Kbad": 1023490369077469249536, "solutions": [], "sec": 851.0}
+{"b": 13, "a": 14, "p_range": [100088415978312720, 353351865348679492], "brute": 100000, "hg_intervals": 20, "max_dim": 31, "candidates": 0, "gcd_hits": [], "K_digits": 6611, "K1_digits": 6378, "Kbad": 36845653286788892983296, "solutions": [], "sec": 904.2}
+{"b": 13, "a": 15, "p_range": [100088415978312720, 100088416011801177], "brute": 100000, "hg_intervals": 4, "max_dim": 32, "candidates": 0, "gcd_hits": [], "K_digits": 7068, "K1_digits": 6833, "Kbad": 1326443518324400147398656, "solutions": [], "sec": 161.6}
+{"b": 13, "a": 16, "p_range": "empty: pc^(a-1) j(pc) >= N0", "B1": false, "solutions": [], "sec": 0.0}

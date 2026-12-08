@@ -62,3 +62,5 @@ Running: b ≤ 40 admissible, in hg.jsonl.
 ## 5:56 AM ET checkpoint
 Closed: b = 1, 4, 6, 9, 10, 12. b=13 has a = 2..12 done; a=13 is running (PID 2101771, timeout ~6:04 AM ET); a = 13..15 pending.
 Resume with `p28r_hg.py 13 13 hg.jsonl`.
+06:08 ET: b=13 job killed by timeout during a=14 (no record). Tail rerun: p28r_hg.py 13 14 (est <0.5 core-h).
+06:31 ET: b=13 CLOSED (a=14,15 certified, a=16 empty).
