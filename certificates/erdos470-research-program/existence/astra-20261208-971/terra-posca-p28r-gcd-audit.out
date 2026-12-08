@@ -1,0 +1,9 @@
+b: 1 gcd(d,s(s+6)): 6 F=6 impossible: yes
+b: 4 gcd(d,s(s+6)): 6 F=6 impossible: yes
+b: 6 gcd(d,s(s+6)): 6 F=6 impossible: yes
+b: 9 gcd(d,s(s+6)): 6 F=6 impossible: yes
+b: 10 gcd(d,s(s+6)): 6 F=6 impossible: yes
+b: 12 gcd(d,s(s+6)): 6 F=6 impossible: yes
+b: 13 gcd(d,s(s+6)): 6 F=6 impossible: yes
+literal control E,t,N0,K,Kbad,Egood: 12 4 120 36864 36864 1
+P29 actual 1155: W,Kp,Psi= 18 756 33696 quotients: 42 1872
