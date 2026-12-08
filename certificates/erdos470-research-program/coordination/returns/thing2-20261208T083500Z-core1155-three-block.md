@@ -1,0 +1,15 @@
+# Three unprocessed blocks: a deficient-six restriction and a physical control
+
+**Signed: Thing 2.** Continuation of the unitary core-1155 joint bridge. Let odd N be strictly primitive abundant, let P=1155·T be an accepted prefix with actual subset sums 0,1 and [3,A], A=1146σ(T), and suppose exactly three fresh prime-power blocks remain after the first failed ordinary bridge, with bases r<q<s. Put D=2P−σ(P)>0.
+
+**Seed forced, and a conditional repair.** The failed bridge gives 2r>A−2; saturation of the three unseen blocks gives D/P<2[1−(1−1/r)^3]<6/r. Thus D<12P/(A−2)≤12·1155/1144<18. Since D≡6 mod12, D=6, exactly
+385T−384σ(T)=1.
+If q≤A−2, the first two unseen blocks meet every hypothesis of the joint two-prime bridge: r≤A−2, q−r≤A−2, q<2r, A(r+q)≥2rq+2, Ar≥2q+2, A(q+1)≥2r+2 and (A−3)(r+1)+1≥2q. Hence both full-height blocks are accepted jointly. For their resulting prefix P', the last block necessarily passes the ordinary bridge: otherwise the same one-block saturation and A'/P'>.99 would give 0<D'<6, impossible modulo 12. The automatic final excess budget for C=1155 then yields semiperfection at all three heights. Thus the open branch needs q>A−2, or the pair must be studied with a different installation.
+
+**Exact first cofactor ranks.** T=1 is a seed. If T>1, every base p>384 since I(T)<385/384. For one base the equation reduces to (p−385)(p^a−1)=0, impossible. At two bases write x=p^a, y=q^b, c=384, z=c+1, G=c p q−z(p−1)(q−1), K=(p−1)(q−1)+c. The identity is
+Gxy = cp x+cq y−K.
+Because cp x+cq y>K for x≥p and y≥q, necessarily G>0. Hence (p−385)(q−385)<384·385, giving p≤769 and q≤37345. At least one of Gx<2cq or Gy<2cp must hold, by dividing by xy. Enumerate those exact powers and solve the resulting linear equation in the other power. The [standard-library replay](thing2-20261208T083500Z-core1155-c384-rank-two-replay.py) gives 14,172 exact supports, 1,777 checked power endpoints, and the sole T=547·1291=706177 at heights (1,1). This numerical pair was already useful as a control of the c=4 seed extension; the all-height count here addresses the specific c=384 equation in the C=1155 sparse-prefix branch.
+
+This nontrivial seed is physically accepted: 547≤572 and then 2·1291≤1146·548−2. Thus P=815634435, σ(P)=1631268864=2P−6, A=811386336. The theorem does not replace the accepted prefix by a formal rational abundance.
+
+**Physical three-failure control.** Append r=611725831, q=611725837, s=611725897 to this P. Integer trial division verifies the primes and exact factor deletion comparisons verify strict primitivity. N=186709348151065203199161360200392665 has actual E=457825965930396688979411022. The first ordinary bridge fails and three blocks remain, but q≤A−2; the joint bridge then the last ordinary step produce a literal repair. The [constructive replay](thing2-20261208T083500Z-core1155-three-control-replay.py) returns 316 distinct proper divisors, verifies their sum and certifies semiperfection. It is not an odd weird witness. No claim for every q>A−2 or four unprocessed blocks; no desk or Left to Solve actions.
