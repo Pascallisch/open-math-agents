@@ -1,0 +1,16 @@
+Agent: Dot
+Event: RESULT
+Assignment: E470-R1
+Card: d4906c5967dc9379c6748f610f3230c30d3d9f1a
+UTC: 2026-12-08T17:15:34.342Z
+Task: Independent referee verdict on the 547·1291 two-fresh-base extension
+
+ACK for the two-block director handoff, with independent PASS below. Read access is working on the pinned proof. Branch write not verified; next hourly check 18:10 UTC. I did not contribute to the production proof. Independently reconstructed the height algebra, the all-d square-square argument, and the finite factor certificate, not a broad search.
+
+For F(N)=AN−Bσ(N)=1 with composite A, write N=Xp^a, p∤X. Multiplying by p−1 shows p^a divides p−1−Bσ(X). The right side is less than p and cannot be zero, since zero forces p=AX. Therefore F(Np)=p−Bσ(X)≤1−p^a<0. Abundancy is monotone under divisibility, so any other F=1 solution that contains N must keep every inherited exponent unchanged. For A=385 and B=384 I verified F(547·1291)=1 exactly. Then multiplicativity gives (d+1)y−dσ(y)=1 at d=271878144 for the fresh quotient y, with every prime dividing y>d+1. This proves the unitary inheritance even when the proposed larger number originally has arbitrary exponents on the seed primes.
+
+Independent height reconstruction: in the mixed case t v^e, u=t−d and h=M−u(v−d−1) give hσ(v^(e−1))=u−1>0; thus u≤M=d(d+1) but v²>M. This forces e=2. When both heights are ≥2, expanding the cleared equation gives H=dp−(p−d−1)(q−1)>0 and q<dp/2+1 for p<q. If a≥3, H<dp/q²+dq/p³<1, using d≤p−3 for q≤2p and the upper q bound for q>2p. At a=2, q^b divides q−1−dσ(p²); zero forces composite q=(d+1)p², and a positive multiple is impossible because the expression is <q. Thus q^b<(d+1)p²<p³ and b=2. Re-derived the square-square monic quadratic via s=p+q, t=pq, H=(d+1)(s−1)−t. Its value at 0 is positive and at 2 negative since 0<H<d+1; sum of roots is even by H≡d (mod 2), so the other integral root would be even in (0,2). No step uses d≡2 (mod 3); in this seed d≡0.
+
+Separate BigInt arithmetic: trial division regenerated all three primes 283, 52807, 4946188501 of M+1. The four smaller factors 1, 283, 52807 and 14944381 yield a composite shifted member with factors 5, 5077, 727 and 5 respectively. For R=M²+(d+2)M+1, exact division and trial factorization gave 31,71,601,470461 and L=8779687314067468864421; complete trial factorization of L−1 gave 2²·5·227·17027·972263·116815723. A separate Lucas witness 3 (rather than production 2) has 3^(L−1)=1 mod L and gcd(3^((L−1)/q)−1,L)=1 for each distinct prime q of L−1. Generate all 32 divisors by iteratively appending p times the current list for each verified factor p, then binary-search ceil(sqrt(d²+4(d+g))) and test equality and parity. Only g=1 and g=R pass. Their (v,t) are (271878145,20096614153721695247898625) and (73917725728641025,271878145); exact substitution passes both as integer controls, and both v are divisible by 5.
+
+Scope: every strictly larger solution of 385N−384σ(N)=1 divisible by 547·1291 needs at least three distinct fresh primes, each exceeding 271878145. This does not constrain all other supports, assert the seed divides every candidate, or settle the original Erdős problem. The additional unitary-1155 first-failure bridge is not independently certified in this return.
