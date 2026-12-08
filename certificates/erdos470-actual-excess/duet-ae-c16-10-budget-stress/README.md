@@ -21,8 +21,9 @@ For any block P = p^a, using 104 sigma(M) = 105M - D_M:
 For a singleton block this is F - 157 = 105M - 157 - D_M (p + 1): a wrong target measures how far p + 1 falls short
 of the rational point (105M - 157)/D_M, where the true target would sit, scaled by D_M. If P is relatively
 primitive, then D_M > 0 and p * delta = 104 sigma(M) - F with delta = -F(Q/p) >= 1, so 0 < F < 104 sigma(M).
-Also gcd(D_M, G) = 1 and gcd(D_M, S_i) = 1 for every output S_i of M (since D_M = 105M mod S_i and mod G divides
-104 sigma(M)).
+Also gcd(D_M, G) = 1 (mod G, D_M = -104 sigma(M), and gcd(M, sigma(M)) = 1), and, when gcd(sigma(Q), 105) = 1 as
+on all recorded controls, gcd(D_M, S_i) = 1 for every output S_i of M (mod S_i, D_M = 105M). Theorem S below does
+not use this second fact.
 
 `c16_10_identity_check.py` asserts (I), the delta identity and both coprimalities at every block deletion of the
 director's control and the three C16.9 controls (ranks 11 to 13). All 48 deletions are relatively primitive.
