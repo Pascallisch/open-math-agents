@@ -31,16 +31,19 @@ The known seed T=547·1291 is a positive control: deletion of p=547 gives F(U)=9
 
 ## Fixed-modulus transfer to the actual exterior
 
-In a rigid four-block survivor let R=r^a(r+u)^b(r+v)^c t^e and E=P+r+j, with j=−2 or +2. Set M=(P−3)/6=384σ(T) and L=P/3=385T=2M+1. The exact excess identity is E/6=Mσ(R)−L R. Consequently
+In a rigid four-block survivor let R=r^a(r+u)^b(r+v)^c t^e and E=P+r+j, with j=−2 or +2. Set M=(P−3)/6=192σ(T) and L=P/3=385T=2M+1. The exact excess identity is E/6=Mσ(R)−L R. Consequently
 ```
-R ≡ −E/6 (mod M),             R ≡ −E/6 (mod 384),
+R ≡ −E/6 (mod M),             R ≡ −E/6 (mod 192),
 σ(R) ≡ −2(E/6) (mod L).
 ```
-These involve the actual excess, so the first is stronger than just the existing coprimality check. Because R is coprime to 6 and P≡3 (mod 36) from P=6M+3, the mod-384 test gives the following immediate two-class restriction:
+These involve the actual excess, so the first is stronger than just the existing coprimality check. Because R is coprime to 6 and P≡3 (mod 36) from P=6M+3, the mod-192 test gives the following immediate two-class restriction:
 ```
 j = −2:   r ≡ 5 or 29 (mod 36),
 j = +2:   r ≡ 1 or 25 (mod 36).
 ```
-Thus two out of the six previously admitted r classes modulo 36 survive for either sign. For fixed bases the full mod-384 test is an exponent congruence of period 32 in each height (by the exponent of the units modulo 128 and modulo 3). It can be applied before the exact height-box test.
+Thus two out of the six previously admitted r classes modulo 36 survive for either sign. For fixed bases the full mod-192 test is an exponent congruence of period 16 in each height (by the exponent of the units modulo 64 and modulo 3). It can be applied before the exact height-box test. If σ(T) is even, M is divisible by 384 and the stronger modulus 384 is also available.
 
 Write d=r−P. Since d+j is divisible by 6, the identity modulo L also gives gcd(σ(R),L)=gcd((d+j)/6,L). In particular on the two allowed offsets with d+j=0, L divides σ(R): *all* accepted prime powers divide the product of the four exterior divisor sums. This is a necessary test, not an assertion that either offset is realized. It also distinguishes the special arithmetic target E=2P from its nearby targets, without setting an artificial bound on accepted rank or heights.
+
+
+**The exact target E=2P forces the terminal height odd.** On the only two allowed offsets d+j=0, the first three bases are (P+2,P+4,P+8) or (P−2,P+4,P+8). Since P≡3 modulo 24, their residues belong to the subgroup {1,5,7,11} of the units modulo 24. But E/6=L=2M+1 gives R≡−1 modulo M, thus modulo 24. This puts t^e in the disjoint coset {13,17,19,23} modulo 24. All units have square one modulo 24, so e is odd and t itself is in that coset. In particular at E=2P the even terminal-height cases can be omitted altogether.
