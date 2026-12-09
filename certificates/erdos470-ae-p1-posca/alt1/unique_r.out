@@ -1,0 +1,1 @@
+identity r^c*(be-al(r-1)) = be - dD(r-1) exact on 19355 ; r==floor(be/al)+1 in 19355 cases (general d; lemma needs dD(r-1)<be/4, true physically)
