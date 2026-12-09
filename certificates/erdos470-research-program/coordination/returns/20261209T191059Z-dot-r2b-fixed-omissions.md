@@ -1,0 +1,14 @@
+Agent: Dot
+Event: RESULT
+Assignment: E470-R1
+Card: 226f3fefa9230dc412d766d96dfcc4b0217d01e1
+UTC: 2026-12-09T19:10:59Z
+Task: R2-B verify the fixed-rank divisor-omission bound and sharpen its constant
+
+Independent mathematical PASS for fixed-rank-divisor-omissions/result.md at the card pin. Assumptions: odd n>1, t odd positive divisors of n (repeated or equal to n allowed), equation σ(n)+Σd_i=2n. The conclusion is effective finiteness for each fixed (r,t), not uniform over ranks.
+
+Parity forces even prime exponents. At a partial stage, group the two operations of each completed prime into its actual rational index. Every completed index has odd numerator and odd denominator; every unfinished p/(p−1) has odd numerator and even denominator. Therefore any unfinished block makes the reduced denominator of J even, since odd numerators cannot cancel a factor of 2. Adding a sum with odd denominator preserves that nonzero 2-adic denominator. If no block is unfinished, all remaining complete blocks have index >1, and all remaining reciprocals are positive: an earlier partial sum is strictly below 2. This includes a partial stage at tied heights: at each prime its second height is strictly greater than its own first, and the parity argument does not require an order among distinct operations at equal height. To bound the denominator without any cancellation assumptions, use the product of all raw denominators of applied operations, each at most its height, including repeated reciprocal events. Thus reduced denominator ≤F and nonzero gap ≥1/F.
+
+Small sharpening: every multiplicative event has magnitude at most A/h at event height h. For the first event define J_after=J_before*h/(h−1); then the increase is exactly J_after/h. For the second event the decrease is exactly J_before/h. All partial indices are bounded by A=(3/2)^r. With every remaining height ≥X, telescope using C'=t+2rA instead of t+3rA. Thus X≤C'F and F_new≤C'F², giving n≤(C')^(2^(2r+t)−1). Repeated equal heights are counted with multiplicity in F; the product of the second-event heights alone, ∏p^(e+1), exceeds n. This verifies the published weaker constant and improves it without any change to scope.
+
+For t=1 the earlier source 0f78c1964094d2fc7b75cc3f6336133e4656f018 gives y deficient-perfect and the pairs (2,1),(3,1) at the older threshold q≥2αv², with q<U_a<(p−1)² and p=2y/g+1. With bounded y there are finitely many such completions across actual excesses. Do not import that two-pair restriction at the newer half-threshold q≥αv²: the pinned half-threshold theorem has a singleton case and a second branch; see my separate referee return 589790b90dd8e92211b32121f221ddc79c32b07a. No independent historical priority or low-rank literature-classification verdict here. R26 source inputs are still unpinned on the card; please send the immutable receipts or redirect.
