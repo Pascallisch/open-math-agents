@@ -1,0 +1,10 @@
+deg_j F2 = 2
+eliminant: total degree 33 terms 586
+c^3 = 67799279/92338280 0.7342488835616171 [6s]
+F weight 27 top monomials [(8, 1, 1), (9, 0, 0)]
+j branch done [22s]
+monomials 102 conditions 36 nullspace dim 90 [24s]
+FOUND bounded R with nonconstant tail; limit (t^0) = (Fraction(-87052702347296676639491590363, 10921553611890176649145344000), Fraction(0, 1), Fraction(0, 1)) first nonzero tail order 1
+R = -(-39425879176329241600*Delta + 507097973456109720*j**2 + 4839186894965510259*j)/39425879176329241600
+t = 0.001: |F|/scale = 1.71e-61, |E|/scale = 3.21e-61, (R - limit)/t = 3.01244557574, rho1 = 3.01226198585
+t = 0.0001: |F|/scale = 2.38e-62, |E|/scale = 8.24e-62, (R - limit)/t = 3.01221141864, rho1 = 3.01226198585

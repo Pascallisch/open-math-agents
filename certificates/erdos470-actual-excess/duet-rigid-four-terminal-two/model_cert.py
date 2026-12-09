@@ -30,6 +30,8 @@ xs = sum(sig.coeff(u, i)*x**(Mx - i) for i in range(8)) + e8*x**(Mx - 8)
 Dd = x - P; W = 3*Dd + d; T = L*W + 9*L*(L - 1) + j
 Fc = sp.expand(18*((L - 1)*xs*(T**2 + T*W + W**2) - x**Mx*L*T**2 - h*x**(Mx - N)*W**2*(L + Dd/6)))
 ok = True
+import os
+VERB = bool(os.environ.get('VERB'))
 # (3) F depth
 Fp = sp.Poly(Fc.subs(x, P + dl), P, dl, j)
 top = max(3*a + 2*b + c for (a, b, c), co in Fp.terms())
@@ -56,6 +58,15 @@ def check_E(Zf, label):
                 if Fraction(1, 2) <= sv <= 1: cands.add(sv)
     margin = min(max(a + sv*b for a, b in pts0) - max(a + sv*b for a, b in pts1) for sv in cands)
     print("%s: tail depth along (3,2) = %d (need >= 5); hull margin over 1/2 <= s <= 1 = %s (need > 0)" % (label, d1, margin))
+    if VERB:
+        sl = [sv for sv in sorted(cands) if max(a + sv*b for a, b in pts0) - max(a + sv*b for a, b in pts1) == margin]
+        print("   E has %d monomials, %d of them touched by the tail; model top weight along (3,2) = %d" % (len(pts0), len(pts1), top0))
+        first = [(a, b) for a, b in pts1 if top0 - (3*a + 2*b) == d1]
+        cof = dict(E.terms())
+        for a, b in first[:3]:
+            tailpart = sp.expand(cof[(a, b)] - cof[(a, b)].subs({e8: 0, h: 0}))
+            print("   first tail monomial P^%d Delta^%d (depth %d): tail part of its coefficient involves %s" % (a, b, d1, sorted(tailpart.free_symbols & {e8, h}, key=str)))
+        print("   smallest hull margin at slopes %s" % [str(v) for v in sl[:4]])
     ok &= d1 >= 5 and margin > 0
 Wz = 3*(x - P) + d
 Zk = sp.expand(Wz*(A3 - aa*P - bb*(x - P) - k2*j**2 - k1*j - k0) - cc*(P**2 - 3*P + j))
