@@ -96,8 +96,8 @@ def U_box(es,eb,lo,hi,Rlo,Rhi,kmax):
             if lo<=q<=hi and Rlo<=R<=Rhi and isF(q,R,es,eb): hits.append((q,R))
     return hits,len(pts)
 def Jb(a,c,Plo,Qhi): return (M*sg(Qhi,c-1)-6*Lf(Plo))//Ef(Plo,a)
-def jscan(a,c,Plo,Phi,J,role,es,eb):
-    hits=[]; n=0
+def jscan(a,c,Plo,Phi,J,role,es,eb,cap):
+    hits=[]; n=0; ivs=[]; tot=0
     for j in range(1,J+1):
         def ge(P,sh):
             e=Ef(P,a); T=s*sg(P,a)+sh*e
@@ -109,7 +109,11 @@ def jscan(a,c,Plo,Phi,J,role,es,eb):
                 if ge(m,sh): h=m
                 else: l=m+1
             return l
-        for P in range(first(0),first(1)):
+        a0,b0=first(0),first(1)
+        if b0>a0: ivs.append((a0,b0)); tot+=b0-a0
+        if tot>cap: return None,tot
+    for a0,b0 in ivs:
+        for P in range(a0,b0):
             n+=1; e=Ef(P,a); Q=cd(s*sg(P,a),e)
             q,R=(P,Q) if role==1 else (Q,P)
             if isF(q,R,es,eb): hits.append((q,R))
@@ -138,11 +142,15 @@ if __name__=='__main__':
             kap=min(k1,k2); kmax=cd(kap.numerator,kap.denominator)-1
             ucost=lg((hi-lo+1)+(Rhi-Rlo+1))+lg(kap)+2-lg(D) if kmax<D else 999
             c={'U':ucost,'DIRECT':lg(hi-lo+1)-5,'J1':lg(J1),'J2':lg(J2)}
-            m=min(c,key=c.get)
-            if m=='U' and c[m]<=UC: h,n=U_box(es,eb,lo,hi,Rlo,Rhi,kmax)
-            elif m=='DIRECT' and c[m]<=DC: h,n=direct(es,eb,lo,hi)
-            elif m=='J1' and c[m]<=JC: h,n=jscan(es,eb,lo,hi,J1,1,es,eb)
-            elif m=='J2' and c[m]<=JC: h,n=jscan(eb,es,Rlo,Rhi,J2,2,es,eb)
-            else: unc.append(dict(K=K,q=[lo,hi],R=[Rlo,Rhi],log2_cost=c)); continue
+            caps={'U':UC,'DIRECT':DC,'J1':JC,'J2':JC}; h=None; m=None; notes=[]
+            for mm in sorted(c,key=c.get):
+                if c[mm]>caps[mm]: continue
+                if mm=='U': h,n=U_box(es,eb,lo,hi,Rlo,Rhi,kmax)
+                elif mm=='DIRECT': h,n=direct(es,eb,lo,hi)
+                elif mm=='J1': h,n=jscan(es,eb,lo,hi,J1,1,es,eb,1<<(JC+4))
+                else: h,n=jscan(eb,es,Rlo,Rhi,J2,2,es,eb,1<<(JC+4))
+                if h is not None: m=mm; break
+                notes.append('%s intervals>2^%d'%(mm,JC+4))
+            if h is None: unc.append(dict(K=K,q=[lo,hi],R=[Rlo,Rhi],log2_cost=c,notes=notes)); continue
             how[K]=m; hits+=h
         print(json.dumps(dict(pair=[es,eb],status='HIT' if hits else ('COVERED' if not unc else 'UNCOVERED'),hits=hits,how=how,uncovered=unc,sec=round(time.time()-t0,1))),flush=True)

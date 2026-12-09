@@ -93,3 +93,14 @@ Gap: no fixed modulus. The dependence on r and p is bilinear, the same obstacle 
   ctl_replay: lat_enum = brute force 20000/20000.
 - ~12:05 PM ET: ctl_replay_real: 2314/2314 real-size planted (u,k) found by the replay lattice enumerator; must-fail window misses 2314/2314.
   Pushing an early PROGRESS (Lemma J + replay + controls + reply to 214345461). run_J still on (2,3).
+- ~12:20 PM ET: found j-scan cost bug (true cost = total interval length ≈ W_P·J/σ-scale, not J; role-2 near θ ~2^50). Two-phase capped scan in lemJ/replay; controls re-pass; run_J relaunched.
+- ~12:30 PM ET: run_J (DQ=22, JQ=18) done. CLOSED at b=1: (7,2) (per-box T, all 37 boxes); (4,3) (direct q-scan of 17 boxes K=1..17, no hit).
+  (4,4) left only K=5,6 (cost-model fallback bug: j' was picked over a cheap direct scan) → fix with fallback. No hits anywhere.
+- ~12:40 PM ET: fallback added (run_J, replay). (4,4) CLOSED (direct, 13 boxes). (3,5): K=39..41 j'-intervals > 2^22; K=42..45 open.
+  b=1 now 11 open: (2,2),(2,3),(2,4),(2,5),(3,2),(3,3),(3,4),(3,5),(4,2),(5,2),(6,2). Independent replay of all 48 pairs running (nohup).
+- ~12:50 PM ET: LEMMA_J.md written. run_Jb.py (b param) running for b=2..10 on 3 cores (DQ=20, JQ=14, IQ=20); replay on 1 core. lemV_cost.out: Lemma V would need ~2^25-2^29 enumerations per pair for (3,3),(3,4),(3,5),(6,2) (needs C + card); κ>=D everywhere for (2,x) => Coron.
+- ~1:00 PM ET: independent replay (replay_b1.out, 79 s): 37/48 COVERED, 11 UNCOVERED, no hits. Matches the production runs.
+  272 uncovered boxes are listed exactly in replay/UNCOVERED_b1.json.
+  Replay methods: EMPTY 1260, HG 524, U 324, DIRECT 195, T 140, J1 13, J2 8.
+  b=2..10 (run_Jb: DQ=20, JQ=14): b2 18->15, b3 21->19, b4 23->22, b5 26->20, b6 29->28, b7 32->30, b8 36->33, b9 37->36, b10 40->40.
+  Pushing RESULT. Round cost ≈ 1 core-h (incl. ~11 core-min lost in the stuck j'-scan before the cost-model fix).

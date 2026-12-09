@@ -18,8 +18,9 @@ def sr(x,c): return sum(x**i for i in range(c))
 def Jbound(A,s,D,a,c,d,Plo,Qhi):
     return (2*A*s*S(Qhi,c-1)-d*(D*Plo-2*A))//E(D,s,Plo,a)
 def test(A,s,D,es,eb,d,q,R): return q<R and 2*A*q**es*R**eb-s*S(q,es)*S(R,eb)==d
-def jscan(A,s,D,a,c,d,Plo,Phi,J,role,es,eb,jlo=1):
-    hits=[]; ncand=0; M=2*A*s
+def jscan(A,s,D,a,c,d,Plo,Phi,J,role,es,eb,jlo=1,cap=None):
+    """two-phase: intervals first; if cap and total length > cap: return None, total."""
+    hits=[]; ncand=0; M=2*A*s; ivs=[]; tot=0
     for j in range(jlo,J+1):
         def first(pred):
             lo,hi=Plo,Phi+1
@@ -33,6 +34,9 @@ def jscan(A,s,D,a,c,d,Plo,Phi,J,role,es,eb,jlo=1):
             return (j*Ep+d*(D*P-2*A))*Ep**(c-1) >= M*sum(T**i*Ep**(c-1-i) for i in range(c))
         Pa=first(lambda P: ge(P,0))
         Pb=first(lambda P: ge(P,1))
+        if Pb>Pa: ivs.append((Pa,Pb)); tot+=Pb-Pa
+        if cap is not None and tot>cap: return None, tot
+    for Pa,Pb in ivs:
         for P in range(Pa,Pb):
             ncand+=1; r=rho(s,D,P,a); Q=cdiv(r.numerator,r.denominator)
             q,R=(P,Q) if role==1 else (Q,P)
