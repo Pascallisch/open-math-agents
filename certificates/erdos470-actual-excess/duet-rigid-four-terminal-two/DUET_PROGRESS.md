@@ -4,3 +4,4 @@
 - 2026-12-09T20:20Z progress: jr_sharp (B-graded error bound): class 711 delta 1e-101 -> 1.3e-5, K 1e106 -> 3e9; sharp sweep running
 - 2026-12-09T20:26Z result: effective JR constants per class (711: delta 1.3e-5, K 3e9, P0 3.2e5); asked director about the effective band scope
 - 2026-12-09T21:25Z result: exact rounding in jr_sharp; band narrowed to Delta > 0.0178 P (P0* ~1e7, 6 classes sampled); remaining obligation R1/R2a/R2b with cost; asked director scope
+- 2026-12-09T22:15Z result: R2a per class (exact intervals): 711 j in [35,418] for P >= 1e8; r2a sweep running

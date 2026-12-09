@@ -1,0 +1,17 @@
+C 2,4,8 117 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 237.792 ; C2 = 67.8892 ; J(v) on band from 16.4293 to 196.5730 ; P_band (log10) = 7.63 ; integer j from 16 to 197 (182 values) ; PASS-R2A | 7s
+C 2,4,8 127 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 245.335 ; C2 = 67.8892 ; J(v) on band from 16.9504 to 202.7160 ; P_band (log10) = 7.63 ; integer j from 17 to 203 (187 values) ; PASS-R2A | 8s
+C 2,4,8 137 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 267.965 ; C2 = 67.8892 ; J(v) on band from 18.5139 to 221.1450 ; P_band (log10) = 7.63 ; integer j from 19 to 221 (203 values) ; PASS-R2A | 8s
+C 2,4,8 147 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 267.965 ; C2 = 67.8892 ; J(v) on band from 18.5139 to 221.1450 ; P_band (log10) = 7.63 ; integer j from 19 to 221 (203 values) ; PASS-R2A | 8s
+C 2,4,8 157 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 267.965 ; C2 = 67.8892 ; J(v) on band from 18.5139 to 221.1450 ; P_band (log10) = 7.63 ; integer j from 19 to 221 (203 values) ; PASS-R2A | 8s
+C 2,4,8 167 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 267.965 ; C2 = 67.8892 ; J(v) on band from 18.5139 to 221.1450 ; P_band (log10) = 7.63 ; integer j from 19 to 221 (203 values) ; PASS-R2A | 8s
+C 2,4,8 171 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 418.829 ; C2 = 67.8892 ; J(v) on band from 28.9372 to 344.0049 ; P_band (log10) = 7.88 ; integer j from 29 to 344 (316 values) ; PASS-R2A | 8s
+C 2,4,8 172 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 245.335 ; C2 = 67.8892 ; J(v) on band from 16.9504 to 202.7160 ; P_band (log10) = 7.63 ; integer j from 17 to 203 (187 values) ; PASS-R2A | 8s
+C 2,4,8 173 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 267.965 ; C2 = 67.8892 ; J(v) on band from 18.5139 to 221.1450 ; P_band (log10) = 7.63 ; integer j from 19 to 221 (203 values) ; PASS-R2A | 7s
+C 2,4,8 174 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 267.965 ; C2 = 67.8892 ; J(v) on band from 18.5139 to 221.1450 ; P_band (log10) = 7.63 ; integer j from 19 to 221 (203 values) ; PASS-R2A | 7s
+C 2,4,8 175 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 267.965 ; C2 = 67.8892 ; J(v) on band from 18.5139 to 221.1450 ; P_band (log10) = 7.63 ; integer j from 19 to 221 (203 values) ; PASS-R2A | 8s
+C 2,4,8 176 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 267.965 ; C2 = 67.8892 ; J(v) on band from 18.5139 to 221.1450 ; P_band (log10) = 7.63 ; integer j from 19 to 221 (203 values) ; PASS-R2A | 8s
+C 2,4,8 177 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 267.965 ; C2 = 67.8892 ; J(v) on band from 18.5139 to 221.1450 ; P_band (log10) = 7.63 ; integer j from 19 to 221 (203 values) ; PASS-R2A | 8s
+C 2,4,8 217 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 335.854 ; C2 = 67.8892 ; J(v) on band from 23.2044 to 276.4320 ; P_band (log10) = 7.75 ; integer j from 23 to 276 (254 values) ; PASS-R2A | 8s
+C 2,4,8 227 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 328.31 ; C2 = 67.8892 ; J(v) on band from 22.6833 to 270.2890 ; P_band (log10) = 7.75 ; integer j from 23 to 270 (248 values) ; PASS-R2A | 8s
+C 2,4,8 237 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 350.94 ; C2 = 67.8892 ; J(v) on band from 24.2468 to 288.7180 ; P_band (log10) = 7.75 ; integer j from 24 to 289 (266 values) ; PASS-R2A | 7s
+C 2,4,8 247 | c1 = 21.0945 ; c2 = 20.7259 ; C0 = 350.94 ; C2 = 67.8892 ; J(v) on band from 24.2468 to 288.7180 ; P_band (log10) = 7.75 ; integer j from 24 to 289 (266 values) ; PASS-R2A | 8s

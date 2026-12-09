@@ -4,3 +4,5 @@ RESULT -2,2,4 717 : P0* (log10) = 6.22 ; band left: Delta > delta_K P with delta
 RESULT -2,2,4 171 : P0* (log10) = 6.47 ; band left: Delta > delta_K P with delta_K = 1778279/100000000 (log10 -1.75) ; PASS-BAND
 RESULT -2,2,8 177 : P0* (log10) = 6.72 ; band left: Delta > delta_K P with delta_K = 1778279/100000000 (log10 -1.75) ; PASS-BAND
 RESULT -2,2,8 773 : P0* (log10) = 6.47 ; band left: Delta > delta_K P with delta_K = 1778279/100000000 (log10 -1.75) ; PASS-BAND
+RESULT -2,4,8 777 : P0* (log10) = 6.72 ; band left: Delta > delta_K P with delta_K = 1778279/100000000 (log10 -1.75) ; PASS-BAND
+RESULT -2,4,8 527 : P0* (log10) = 6.72 ; band left: Delta > delta_K P with delta_K = 1778279/100000000 (log10 -1.75) ; PASS-BAND

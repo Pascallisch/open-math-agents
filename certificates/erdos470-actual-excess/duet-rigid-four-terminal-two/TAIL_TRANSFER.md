@@ -272,3 +272,55 @@ Cost estimate (no run launched):
 - (R2a): analytic first, then per-class constants like jr_sharp. A few CPU-hours.
 - (R1): the dominant cost. It depends entirely on the sieve; without one it is infeasible. A design is needed before
   any estimate is meaningful.
+
+## 11. R2a: effective j-range in the positive-ratio band (added 2026-12-09 22:14Z; proposed)
+
+Director 21:39Z: option (b), establish or falsify R2a analytically. r2a.py proposes it, per class, uniformly in the
+members.
+
+Hypotheses (exact):
+- The band is delta_K <= v = Delta/P <= LMAX, with delta_K = 1778279/10^8 (section 10) and LMAX = 1805/10^4.
+- LMAX bounds the inherited R365 bound from above: (sqrt(37) - 5)/6 < LMAX, since (6 LMAX + 5)^2 = 37.0029 > 37.
+- The section 8 domain: P = 3L >= 6, Delta >= 2, offsets >= -2, t > 0, W > 0.
+- x >= 100, so that the tail bound |e| <= T = 8e6 holds (section 2).
+- The member/model identity of section 2.
+
+Derivation:
+1. The model's j-coefficients are a_k = M_k (l_k(v) + eta_k).
+   - l_k is the A = 0 part, a polynomial in v. The script checks that it is tail-free.
+   - eta_k is the A < 0 part. Every tail monomial has A <= -8, since the tails sit 8 or more total degrees below
+     the top.
+   - In the band, u = Delta^2/P = v^2 P >= delta_K^2 P, so |eta_k| <= e_k(P) = sum_A beta_A (delta_K^2 P)^A, with
+     beta_A = sum |c| T^tdeg LMAX^B. This decreases in P.
+   - Vertices for class 711: M0 = P^11, M1 = P^10 Delta, M2 = P^8 Delta. So M0/M1 = 1/v and
+     M0 M2/M1^2 = 1/(P Delta) <= 1/(delta_K P^2).
+2. Exact rational interval arithmetic on 2000 subintervals of the band. Since v >= 0, each monomial is monotone on a
+   subinterval. This gives:
+   - c1 = min |l1| > 0 and c2 = min |l2| > 0 (l1 and l2 do not vanish on the band);
+   - C0 = max |l0| and C2 = max |l2|;
+   - an enclosure [Jlo, Jhi] of J(v) = -l0/(v l1).
+3. Root selection.
+   - Section 8 (i) still applies: the T-roots are real with opposite signs, and the solution is the T > 0 root.
+   - For P large, the root of smaller modulus has T > 0, since T = j + L W + 9L(L - 1) and L W + 9L(L - 1) is at
+     least P(P - 3). So j_b is that root.
+   - Write j_b = -(a0/a1) f(rho), with rho = a0 a2/a1^2, f(rho) = 2/(1 + sqrt(1 - 4 rho)), and |f - 1| <= 2|rho|
+     for |rho| <= 1/8.
+4. Error bound. With e1 <= c1/2 and e2 <= c2/2:
+   - |(l0 + eta0)/(l1 + eta1) - l0/l1| <= 2 e0/c1 + 2 C0 e1/c1^2;
+   - |rho| <= (C0 + e0)(C2 + e2)/((c1 - e1)^2 delta_K P^2);
+   - |j_b - J(v)| <= [2 e0/c1 + 2 C0 e1/c1^2 + 4|rho|(C0 + e0)/c1]/delta_K =: Ej(P).
+   P_band is the first P0 on a grid of integers ceil(10^(k/8)) with e1 <= c1/2, e2 <= c2/2, 4|rho| <= 1/2 and
+   Ej <= 1/2. Every condition is monotone in P, so it holds for all P >= P_band.
+5. Conclusion. Every solution in the band with P >= P_band has integer j in [ceil(Jlo - 1/2), floor(Jhi + 1/2)].
+
+Class (2,4,8) 711:
+- c1 = 21.09, c2 = 20.73, C0 = 509.3, C2 = 67.9.
+- J(v) lies in [35.19, 417.72] on the band, so j is in [35, 418]: 384 values.
+- P_band = 1e8 (P_band is larger than section 10's P0* = 9.3e6, so (R1)'s finite box now runs to P < 1e8 in the band).
+
+The sweep over the 508 classes is r2a_sweep.py (sweeps/r2a_sweep_0.out).
+
+What remains of R2:
+- (R2b), per (class, j) in these ranges. That is about 200 to 400 j per class, roughly 1e5 to 2e5 pairs.
+- The large-lambda end is closed only by the inherited R365 bound.
+- (R1) is the finite box P < max(P0*, P_band).
