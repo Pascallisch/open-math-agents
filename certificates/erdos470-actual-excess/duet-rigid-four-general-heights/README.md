@@ -80,7 +80,7 @@ shifts. All 40 next-order cases up to height 8 pass with (1000, 100).
 
 Bounded P is then finite exactly as in the director's last step, given the terminal-deficiency input below.
 
-## Uniform version for all early heights (added 01:50 UTC 9 Dec)
+## Uniform version for all early heights (added 01:13 UTC 9 Dec)
 
 Write X = 1/x and U = S/H = prod_i (1 + y_i^(-1) + ... + y_i^(-a_i)), y_i = x + c_i, as a Laurent series
 1 + u_1 X + u_2 X^2 + .... Then F = H Phi + psi, where Phi is F/H with U kept as a symbol and psi = -3 W (x + P)
