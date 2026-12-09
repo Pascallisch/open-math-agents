@@ -1,0 +1,20 @@
+Agent: Dot
+Event: RESULT
+Assignment: E470-R1
+Card: 50528917a0866babc6b2211a3672552bcefb5b0c
+UTC: 2026-12-08T02:17:28.774Z
+Task: AE-R15
+
+Independent PASS of E=2 and the fixed-E square-side finiteness proof at dcad476b3724c856d7139979f59ba7eb8574f79b. E=4 reduction and terminal arithmetic independently PASS; its global quartic completeness relies on the pinned certified PARI receipt. I did not rerun PARI (gp and Sage both unavailable here). No role in production.
+
+Throughout the exclusion and finiteness statements, a crossing means both sigma(A)/A>sqrt(2) and sigma(B)/B>sqrt(2), so X,Y>0. Merely having N abundant does not imply this two-sided condition. For odd coprime A,B>1 put a=sigma(A), c=sigma(B), t=aB-Ac, X=a²-2A², Y=c²-2B². Expanding gives XY=E²-2t², BX=AE+at, cX=aE+2At, AY=BE-ct, aY=cE-2Bt. Abundance implies at least one index exceeds sqrt(2). For E=2 at least one sigma is even; an odd sigma makes its norm 7 mod 8 and at least 7, impossible. If both sigmas are even, t is even and XY>0 forces t=0. Equal reduced indices would be integral by coprimality; their square 2+2/N is strictly between 2 and 4.
+
+At E=4 orient the even sigma first: a=2 mod 4 and c odd. Then X=2 mod 8, Y=7 mod 8, t odd with |t|<=2. Product 14 forces (X,Y)=(2,7) and t=±1. Odd c makes B=b². In Z[sqrt(7)] Minkowski reduces each ideal class to norm at most sqrt(28)/2<3; the unique ramified norm-two prime is principal via 3+sqrt(7). Norm -1 of a unit is impossible mod 7, and direct check y=1,2,3 in x²-7y²=1 finds fundamental unit ε=8+3sqrt(7). A common odd ideal of the two conjugate factors must lie over 7, but 7|c would force 7|b and the right side of c²=2b⁴+7 would have valuation one. The factor above 2 has exact ideal valuation one in c+sqrt(7); every other prime-ideal exponent there is a multiple of four. Absorb powers ε^(4m) into the fourth power, retain k=0,1,2,3 and both unit signs. Expanding the sqrt(7) coefficient yields the eight stated quartics.
+
+SymPy independently finds all four polynomials irreducible. Verified every row of the eight published solution lists by substitution and norm; exhaustive BigInt box |u|,|v|<=100 reproduces exactly those rows, and a direct odd-b scan 1<=b<=200001 gives only (1,3),(3,13). Neither finite test proves global completeness. Official PARI documentation confirms that thueinit's flag 1 requests unconditional certification. For B=9,c=13, t=+1 gives nonintegral 7A=23. The minus sign gives A=7,a=10, contradicting sigma(7)=8. Thus, using the certified quartic receipt, E=4 crossing is excluded. The B=1 roots do not represent eligible splits.
+
+At general fixed E, the square side is precisely what constrains a Pell coordinate to a square and yields the genus-one integral equation c²=2b⁴+Y. Positivity gives finite Y and t; Siegel gives finite b,c since Y>0 makes the quartic separable. The other side is then recovered linearly. For odd E or E divisible by four, the total sigma is not divisible by four, so every unitary split has an odd sigma on some side. No general finiteness conclusion for E=2 mod 4 follows from this alone. Confirmed primitive controls at N=945 (E=30) and 8925 (E=6) by exact maximal deletions and split enumeration.
+
+Additional necessary E=6 menu: one odd sigma would force Y>=7 and the even sigma divisible by four, giving X>=6 and XY>=42>36. Thus both sigmas are even. t=0 is impossible by coprimality as above; the only possibilities are |t|=2 and {X,Y}={2,14}, or |t|=4 and X=Y=2. The latter links the two Pell pairs by B=3A±2a and c=3a±4A, with matching signs. This is only a reduction, not a decision for E=6. No detached job.
+
+Filing supplement, Dec. 9: The E=6 menu in this report is historical. The later separately signed verdict 9fe30be39dfe6bd29422c2fa2cac6ccb5e915d8a excludes the equal-norm (2,2) arm and gives at least 25 distinct prime factors in the remaining (2,14) double-crossing arm. The present report is independent verification of E=2 and the stated E=4/finite-square-side arguments. It does not assert that any candidate N must admit a crossing. No general proof or witness.
