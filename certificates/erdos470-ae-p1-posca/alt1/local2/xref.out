@@ -1,0 +1,24 @@
+G-closed b: [2, 3, 5, 7, 8, 11, 14, 15, 17, 19, 20, 23, 26, 27, 29, 31, 32, 35, 38, 39]
+N1-admissible b<=40: [1, 4, 6, 9, 10, 12, 13, 16, 18, 21, 22, 24, 25, 28, 30, 33, 34, 36, 37, 40]
+G == complement of N1-admissible (b<=40): True
+1 {'input': 11, 'v3s': 1, 'open': 2, 'M4': 4, 'N1v3': 3, 'other_m5': 2}
+4 {'input': 22, 'v3s': 1, 'open': 3, 'M4': 8, 'N1v3': 4, 'other_m9': 2, 'other_m5': 4, 'other_m13': 1}
+6 {'input': 28, 'v3s': 1, 'open': 2, 'M4': 10, 'other_m5': 7, 'N1v3': 4, 'other_m9': 3, 'other_m31': 2}
+9 {'input': 36, 'v3s': 1, 'open': 3, 'M4': 13, 'other_m9': 4, 'N1v3': 7, 'other_m5': 7, 'other_m7': 1, 'other_m31': 1}
+10 {'input': 40, 'v3s': 1, 'open': 3, 'M4': 15, 'other_m5': 10, 'N1v3': 7, 'other_m9': 3, 'other_m13': 2}
+12 {'input': 46, 'v3s': 1, 'open': 7, 'M4': 18, 'other_m9': 5, 'N1v3': 7, 'other_m5': 8, 'other_m7': 1}
+13 {'input': 49, 'v3s': 1, 'open': 6, 'M4': 18, 'N1v3': 8, 'other_m5': 8, 'other_m9': 4, 'other_m25': 2, 'other_m13': 3}
+16 {'input': 57, 'v3s': 1, 'open': 11, 'M4': 21, 'N1v3': 10, 'other_m9': 4, 'other_m5': 10, 'other_m13': 1}
+18 {'input': 64, 'v3s': 1, 'open': 3, 'M4': 23, 'other_m5': 16, 'N1v3': 11, 'other_m9': 6, 'other_m25': 2, 'other_m31': 3}
+21 {'input': 71, 'v3s': 1, 'open': 5, 'M4': 26, 'other_m9': 9, 'N1v3': 12, 'other_m5': 15, 'other_m7': 1, 'other_m31': 3}
+22 {'input': 75, 'v3s': 1, 'open': 8, 'M4': 28, 'other_m5': 18, 'N1v3': 12, 'other_m9': 5, 'other_m13': 4}
+24 {'input': 81, 'v3s': 1, 'open': 11, 'M4': 31, 'other_m9': 9, 'N1v3': 13, 'other_m5': 14, 'other_m7': 1, 'other_m31': 2}
+25 {'input': 83, 'v3s': 1, 'open': 9, 'M4': 31, 'N1v3': 14, 'other_m5': 17, 'other_m9': 5, 'other_m25': 2, 'other_m13': 5}
+28 {'input': 92, 'v3s': 1, 'open': 17, 'M4': 34, 'N1v3': 16, 'other_m9': 6, 'other_m5': 16, 'other_m13': 3}
+30 {'input': 97, 'v3s': 1, 'open': 8, 'M4': 36, 'other_m5': 22, 'N1v3': 16, 'other_m9': 9, 'other_m25': 2, 'other_m31': 4}
+33 {'input': 106, 'v3s': 1, 'open': 11, 'M4': 39, 'other_m9': 11, 'N1v3': 18, 'other_m5': 21, 'other_m7': 1, 'other_m31': 5}
+34 {'input': 109, 'v3s': 1, 'open': 12, 'M4': 41, 'other_m5': 24, 'N1v3': 18, 'other_m9': 10, 'other_m13': 4}
+36 {'input': 115, 'v3s': 1, 'open': 14, 'M4': 43, 'other_m9': 14, 'N1v3': 19, 'other_m5': 21, 'other_m7': 1, 'other_m31': 3}
+37 {'input': 117, 'v3s': 1, 'open': 16, 'M4': 44, 'N1v3': 19, 'other_m5': 22, 'other_m9': 9, 'other_m13': 7}
+40 {'input': 126, 'v3s': 1, 'open': 22, 'M4': 47, 'N1v3': 21, 'other_m9': 8, 'other_m5': 24, 'other_m13': 4}
+{'adm_M4': 530, 'adm_N1v3': 239, 'adm_other': 483, 'adm_input': 1425, 'adm_open': 173, 'inadmissible_b_pairs': 1384}
