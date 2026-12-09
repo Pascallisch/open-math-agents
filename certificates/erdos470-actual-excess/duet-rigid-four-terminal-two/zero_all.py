@@ -5,7 +5,8 @@
  (2) z = kappa0: factor E; for every factor that is not a polynomial in one variable, count Galois orbits of
      places at infinity from the Newton polygon (distinct edges, or distinct Q-irreducible factors of one edge
      polynomial, give distinct orbits). PASS-2 if every such factor has >= 2 orbits (Runge).
- (3) Groebner: no curve P = al D^2 + be D + ga, j = j1 D + j0 with al != 0 lies on F = 0. PASS-3 if al is in the ideal.
+ (3) Groebner: no curve P = al D^2 + be D + ga, j = j1 D + j0 with al != 0 lies on F = 0. PASS-3 if the basis of the
+     coefficient equations together with s*al - 1 is [1].
  (4) j as a quadratic on that curve: discriminant has even Delta-degree and leading coefficient a rational square
      times an even power of al. PASS-4.
 """
@@ -60,7 +61,7 @@ if half:
     for mon in half[0]:
         roots = sp.solve(pts[mon], z) if pts[mon].has(z) else []
         log("  vertex", mon, "coefficient zero at z =", roots)
-        if any(sp.nsimplify(rt) != k0 for rt in roots): ok1 = False
+        if any(sp.simplify(rt - k0) != 0 for rt in roots): ok1 = False
 else:
     log("  no s = 1/2 edge"); 
 log("PASS-1" if ok1 else "FAIL-1")
@@ -72,11 +73,10 @@ for fac, mult in fl[1]:
     fp = sp.Poly(fac, P, dl)
     if fp.degree(P) == 0 or fp.degree(dl) == 0:
         log("  factor in one variable (bounded P or Delta):", sp.factor(fac), "mult", mult); continue
-    if fp.total_degree() <= 2:
-        # conic in x = P + Delta only?
-        g = sp.factor(sp.expand(fac.subs(dl, x - P)))
-        if not sp.Poly(g, P, x).degree(P):
-            log("  factor depending on x only:", g, "mult", mult); continue
+    # a factor depending on x = P + Delta only (e.g. c3(x)) keeps x bounded
+    g = sp.factor(sp.expand(fac.subs(dl, x - P)))
+    if sp.Poly(g, P, x).degree(P) == 0:
+        log("  factor depending on x only:", g, "mult", mult); continue
     fpts = dict(fp.terms())
     orbits = 0; desc = []
     for sv, S in edges(fpts, Fraction(-60), Fraction(60)):
@@ -95,18 +95,30 @@ for fac, mult in fl[1]:
         % (fp.total_degree(), fp.degree(P), fp.degree(dl), mult, desc, vD, vP, orbits))
     if orbits < 2: ok2 = False
 log("PASS-2" if ok2 else "FAIL-2")
+import os
+if os.environ.get('SKIP3'):
+    sys.exit(0)
 # (3)
-D_, al, be, ga, j1, j0 = sp.symbols('D al be ga j1 j0')
+D_, al, be, ga, j1, j0, s_ = sp.symbols('D al be ga j1 j0 s')
 Pd = al*D_**2 + be*D_ + ga
 e = sp.Poly(sp.expand(F.subs({x: Pd + D_, j: j1*D_ + j0}).subs(P, Pd)), D_)
-G = sp.groebner([sp.expand(cf) for cf in e.all_coeffs()], j0, ga, be, j1, al, order='lex')
-ok3 = any(sp.expand(g - al) == 0 or sp.Poly(g, j0, ga, be, j1, al).as_expr() == al for g in G.exprs) or G.contains(al)
-log("Groebner basis size", len(G.exprs), "; al in ideal:", ok3)
+# Rabinowitsch: al != 0 is encoded by s*al = 1; the system is inconsistent iff the reduced Groebner basis is [1]
+G = sp.groebner([sp.expand(cf) for cf in e.all_coeffs()] + [s_*al - 1], s_, j0, ga, be, j1, al, order='grevlex')
+ok3 = G.exprs == [1]
+log("Groebner basis with s*al - 1 (grevlex):", G.exprs[:2], "; inconsistent:", ok3)
 log("PASS-3" if ok3 else "FAIL-3")
 # (4)
 Gq = sp.Poly(sp.expand(F.subs(x, P + D_).subs(P, Pd)), j)
 A_, B_, C_ = [sp.expand(Gq.coeff_monomial(j**i)) for i in (2, 1, 0)]
-disc = sp.Poly(sp.expand(B_**2 - 4*A_*C_), D_)
+pA, pB, pC = [sp.Poly(t_, D_) for t_ in (A_, B_, C_)]
+def cf(p_, i):
+    return p_.coeff_monomial(D_**i) if 0 <= i <= p_.degree() else 0
+top = max(2*pB.degree(), pA.degree() + pC.degree())
+for k_ in range(top, -1, -1):   # first nonzero coefficient of B^2 - 4AC from the top
+    lead_ = sp.expand(sum(cf(pB, i)*cf(pB, k_ - i) for i in range(k_ + 1)) - 4*sum(cf(pA, i)*cf(pC, k_ - i) for i in range(k_ + 1)))
+    if lead_ != 0: break
+class _D: pass
+disc = _D(); disc.degree = lambda: k_; disc.LC = lambda: lead_
 lc = sp.factor(disc.LC())
 num, dn = sp.fraction(lc)
 coef, fac_ = sp.factor_list(num)

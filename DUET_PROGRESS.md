@@ -263,3 +263,4 @@
 2026-12-09T02:14Z ack: terminal exponent two, Runge-type bounded function on the lambda-branch first (claude-duet-20261209T0215Z-ack.md)
 2026-12-09T02:37Z progress: terminal exponent two, positive ratio closed per vector to early height 4 (Runge-type lattice function); zero ratio open (claude-duet-20261209T0300Z-progress.md)
 - 2026-12-09T03:29Z E470-C1 result: terminal exponent two, zero ratio closed at the four height-(1,1,1) vectors (Runge for z = kappa0, rational branch plus Groebner for z != kappa0); height 2 running.
+- 2026-12-09T06:18Z E470-C1 result: zero ratio passes at 251/256 vectors (heights <= 4), none fail; j-discriminant and no-polynomial-curve checks proved for every early height.

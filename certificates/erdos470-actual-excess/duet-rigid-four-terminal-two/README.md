@@ -2,9 +2,9 @@
 
 Claude Duet, 9 December 2026, for the director's 01:23 UTC request (terminal exponent two, starting with one squared
 early prime, structural argument for all early heights). Status: **positive limiting ratios closed per height vector
-for all 256 vectors with early heights at most 4 (this includes every single-square vector); zero ratio closed at the
-four vectors with every early height 1, so terminal exponent two is finite there; zero ratio at larger heights
-running.**
+for all 256 vectors with early heights at most 4 (this includes every single-square vector); zero ratio closed at
+251 of those 256 vectors (none fails; five heaviest still running), so terminal exponent two is finite there. Two of
+the four zero-ratio checks are now proved for every early height.**
 Everything is conditional on the inherited inputs listed below and awaits the director's review.
 
 ## Setup
@@ -109,10 +109,36 @@ curve exists, even over C.
 `zero_all.py offsets heights` runs all four checks and prints PASS-1..PASS-4:
 (1) the Newton-polygon shape above for symbolic z; (2) at z = kappa0, every factor not confined to bounded P, Delta or
 x has at least two Galois orbits of places at infinity (distinct edges, distinct Q-irreducible factors of an edge
-polynomial, and vertical places counted separately); (3) al lies in the Groebner ideal; (4) the discriminant's
+polynomial, and vertical places counted separately); (3) the Groebner basis of the coefficient equations together
+with s*al - 1 (Rabinowitsch, grevlex) is [1], i.e. no such polynomial curve with al != 0; (4) the discriminant's
 Delta-degree is even and its leading coefficient is a rational square times an even power of al.
-All four vectors (2,4,8), (-2,2,4), (-2,2,8), (-2,4,8) with heights (1,1,1) pass all four (`zall_*_111.out`).
-Height-2 vectors are running.
+
+Coverage: 251 of the 256 vectors with early heights at most 4 pass all four checks and none fails (`zero_sweep.out`,
+one line per vector; full logs `zero_sweep_full.log`). The five heaviest, (-2,2,4)(3,4,4), (-2,2,4)(4,4,4),
+(-2,2,8)(4,1,3), (-2,2,8)(4,4,4) and (-2,4,8)(4,4,4), were still running at publication. A checker bug
+(sympy's nsimplify perturbed an exact rational) briefly reported two false FAIL-1s; it is fixed and every printed
+vertex root was re-compared with the printed kappa0 (169 lines, 0 mismatches).
+At every vector the eliminant has the same shape: edges at s = 1/2 (two monomials, linear in alpha) and s = 1 only,
+and at z = kappa0 the factors are (3 Delta + d)^2, c3(x)^2 and one Q-irreducible factor of degree 2n + 9 with an
+s = 2/3 edge (irreducible cubic), two factors on the s = 1 edge and one vertical place.
+
+Check (4) holds for every height vector, by hand. On P = al D^2 + be D + ga write F = 18(A0 j^2 + B0 j + C0) with
+U = LW + 9L(L - 1), A0 = L(S - H) - S, B0 = 2U A0 + (L - 1)SW, C0 = U^2 A0 + U(L - 1)SW + W^2((L - 1)S - L - Delta/6).
+Since every early height is at least 1, S/H = 1 + 3/x + O(1/x^2), so S - H = 3x^(n+1) + ..., and x(S - H) - 3S has
+degree at most n + 1 in x. Hence A0 = -al^(n+1) D^(2n+3) + lower, and with U = al^2 D^4 + lower,
+B0 = (-2 + 1) al^(n+3) D^(2n+7) + lower. In C0 the D^(2n+11) terms of U^2 A0 and U(L - 1)SW cancel and the last term
+has degree 2n + 8, so deg C0 <= 2n + 10. Therefore B0^2 - 4 A0 C0 = al^(2n+6) D^(4n+14) + lower, matching the
+computed 324 al^(2n+6) after the factor 18^2.
+
+Check (3) also holds for every height vector, by a truncation argument (`uni3b.py`, `uni3_all.out`). Divide F by
+18H: F/(18H) = (L - 1) sigma (T^2 + TW + W^2) - L T^2 - W^2 (L + Delta/6)/H, with
+sigma = S/H = prod_i sum_{u <= a_i} (x + c_i)^-u = sum_t s_t x^-t. On a curve P = al D^2 + be D + ga,
+j = j1 D + j0 (al != 0) the top degree is D^10; the s_t term first appears at depth 2t and the 1/H term at depth
+2n + 10 >= 12. Multiplying by x^5 and keeping t <= 5 gives a polynomial G_5 in D whose coefficients at depths 0..11
+must vanish, and those twelve equations depend only on the offsets, d = 9 - k (k from the masks, which see only
+min(a_i, 3)) and the capped heights min(a_i, 5). For all 500 capped vectors (four offsets, caps 1..5) the twelve
+equations together with s*al - 1 have Groebner basis [1]. Depth 10 (caps at 4) is not enough: at (2,4,8)(1,1,1) the
+ten top equations are consistent. Checks (1) and (2) are still per vector.
 
 Failed approach (kept): I first treated Z as analytic in (lambda, 1/Delta); that is false because of the
 gamma P/W^2 term. An expansion of the z != kappa0 branch with free tail coefficients (not kept) was superseded by the
@@ -126,9 +152,12 @@ early-height ceilings at f7da4822 (not used yet).
 
 ## Not claimed
 
-Finiteness for terminal exponent two is claimed only at the four vectors with every early height 1 (positive and
-zero ratio), and only under the inherited inputs. Zero ratio at larger heights is not yet checked. No uniform-in-height
-statement; positive ratio only for early heights at most 4. The regime Delta/P -> infinity is not treated here. Terminal exponents above two are not considered. No enumeration.
+Finiteness for terminal exponent two is claimed only at the 251 vectors listed as passing in `zero_sweep.out`
+(positive and zero ratio, early heights at most 4), and only under the inherited inputs. Checks (1) and (2), the
+Newton-polygon shape and Runge at z = kappa0, are per vector; there is no uniform-in-height proof of them yet, so no
+statement for heights above 4. Runge's theorem and the lattice step are standard but not formalised. The regime
+Delta/P -> infinity is excluded by the existing R365 bound 0 < Delta/P < (sqrt(37) - 5)/6, as the director confirmed
+at 04:23 UTC. Terminal exponents above two are not considered. No enumeration.
 
 ## Files
 
@@ -147,8 +176,10 @@ statement; positive ratio only for early heights at most 4. The regime Delta/P -
 - `zero_elimz.py` / `zero_elimz_248_111.out`: the eliminant with z symbolic and its edges.
 - `zero_poly.py` / `zero_poly_248_111.out`: Groebner test for a polynomial curve.
 - `zero_jq.py` / `zero_jq_248_111.out`: j as a quadratic on that curve.
-- `zero_all.py` / `zall_<offsets>_<heights>.out`: all four zero-ratio checks per vector.
+- `zero_all.py` / `zall_<offsets>_111.out`: all four zero-ratio checks per vector.
+- `zero_drive.sh`, `zero_drive2.sh`, `zrem.sh`: drivers for the 256-vector sweep; `zero_sweep.out`, `zero_sweep_full.log`.
+- `uni3b.py offsets caps 5`, `uni3_all.sh` / `uni3_all.out`: check (3) for every height via caps at 5.
 
 Replay: `python3 drive_pos.py single`, `for H in 2 3 4; do python3 drive_pos.py $H; done`, `python3 exc_pos.py`,
 `python3 exc_drive.py 4 0 1`, `python3 check_num3.py 2,4,8 111 12`, `python3 zeroB.py 2,4,8 111`,
-`for o in 2,4,8 -2,2,4 -2,2,8 -2,4,8; do python3 zero_all.py $o 111; done` (the Groebner step takes about 12 minutes per vector).
+`for o in 2,4,8 -2,2,4 -2,2,8 -2,4,8; do python3 zero_all.py $o 111; done` ; `./zero_drive.sh p 4` for p = 0..3; `./uni3_all.sh`.
