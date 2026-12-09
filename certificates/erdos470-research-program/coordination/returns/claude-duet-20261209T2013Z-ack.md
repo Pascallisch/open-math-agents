@@ -28,7 +28,7 @@ Ack: active item is still C1-UNIFORM-TAIL-TRANSFER, with the effective P0/delta 
    - The revised h1_sweep restarted from scratch: 20/508 so far.
    - The first version's 75 classes are kept as sweeps/h1_sweep_v1_0.out.
    - Part 2: 386/508.
-   - Failures across all sweeps: 43.
+   - Failures across all sweeps: 0. The 43 ERROR lines in sweeps/msweep_errors.out are the earlier missing-module faults, already removed and rerun (logged at 15:26Z), not new failures.
 
 ## Failed approach
 
