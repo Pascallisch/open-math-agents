@@ -49,8 +49,11 @@ everywhere (w^(N+2) >= w^11 in Lemma B, depth 3N - 11 >= 16 in E).
    coefficients, so E_member - E_model is a sum of (model coeff) x (tail term) and (tail term) x (tail term)
    contributions. Every tail term is the e8 term or the h term (at N = 9) times x^-r, r >= 0, with the same shape.
    Multiplying by x^-r lowers deg_s by r deg_s(x) > 0. So if the e8 and h contributions sit at depth >= 5 along (3,2)
-   and strictly under the model's upper hull for 1/2 <= s <= 1, so do all deeper ones. The factor H itself is
-   j-free and comes out of the resultant as H^2, which moves every edge by the same amount.
+   and strictly under the model's upper hull for 1/2 <= s <= 1, so do all deeper ones. The prefactor (18 H for a
+   member, 18 x^7 for the model) is j-free and comes out of the resultant squared. It is a polynomial in x = P + Delta
+   alone. For s < 1 its initial form is a power of P, so every edge just shifts. At s = 1 its initial form is
+   (P + Delta)^(2N) or (P + Delta)^14, a factor in x alone, which zero_all already splits off ("factor depending on
+   x only"); the remaining edge polynomial is the same.
    model_cert.py checks exactly this for e8 and h, symbolically: CERTIFIED (cert_248_711.out).
 4. Hence the zero-ratio data of every member equal the model's: the same Newton edges and edge polynomials of E at
    z = kappa0 and with z free, the same lag-0 solve, the same w0, l and rho1.
@@ -69,11 +72,20 @@ everywhere (w^(N+2) >= w^11 in Lemma B, depth 3N - 11 >= 16 in E).
 Sample agreement, labelled as such: the model reproduces the per-vector data of (7,1,1) and (8,1,1) exactly (stab.py
 digest, w0, l, rho1). This is a check on the pipeline, not part of the argument.
 
-## Spot-check of the x^-r step (running)
+## Spot-check of the x^-r step (done)
 
-model_cert_e9.py repeats the certificate with e8, e9 and h all symbolic at Mx = N = 10, and prints the first depth
-of each separately. The x^-r argument predicts e9 sits 3 deeper than e8 along (3,2) in E. The result will be
-added as cert_e9_248_711.out. This is a check of one step, not a replacement for it.
+model_cert_e9.py repeats the certificate with e8, e9 and h all symbolic at Mx = N = 10, and prints each one's first
+depth (cert_e9_248_711.out). The x^-r argument predicts each step k -> k+1 adds deg(x) = 3 along (3,2,1) and (3,2),
+and h at N = 10 enters E at depth 3N - 11 = 19. Observed:
+
+| | e8 | e9 | h (N = 10) |
+|---|---|---|---|
+| F, along (3,2,1) | 15 | 18 | 29 |
+| E at z = kappa0, along (3,2) | 5 | 8 | 19 |
+| E with z free, along (3,2) | 6 | 9 | 20 |
+
+Hull margins are unchanged: 5/3 at slope 2/3 (z = kappa0), 2 at slope 1/2 (z free). CERTIFIED at N = 10 as well.
+This checks one instance of the step; it does not replace the argument.
 
 ## Not claimed
 

@@ -1,0 +1,19 @@
+   F e8: first depth along (3,2,1) = 15
+   F e9: first depth along (3,2,1) = 18
+   F h: first depth along (3,2,1) = 29
+F: tail depth along (3,2,1) = 15 (need >= 4)
+   e8: first depth along (3,2) = 5
+   e9: first depth along (3,2) = 8
+   h: first depth along (3,2) = 19
+E at z = kappa0: tail depth along (3,2) = 5 (need >= 5); hull margin over 1/2 <= s <= 1 = 5/3 (need > 0)
+   E has 376 monomials, 316 of them touched by the tail; model top weight along (3,2) = 76
+   first tail monomial P^21 Delta^4 (depth 5): tail part of its coefficient involves [e8]
+   smallest hull margin at slopes ['2/3']
+   e8: first depth along (3,2) = 6
+   e9: first depth along (3,2) = 9
+   h: first depth along (3,2) = 20
+E with z free: tail depth along (3,2) = 6 (need >= 5); hull margin over 1/2 <= s <= 1 = 2 (need > 0)
+   E has 377 monomials, 316 of them touched by the tail; model top weight along (3,2) = 77
+   first tail monomial P^21 Delta^4 (depth 6): tail part of its coefficient involves [e8]
+   smallest hull margin at slopes ['1/2', '13/25', '12/23', '11/21']
+CERTIFIED

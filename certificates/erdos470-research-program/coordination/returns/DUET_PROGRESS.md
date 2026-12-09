@@ -1,1 +1,2 @@
 - 2026-12-09T09:16Z progress: end-to-end certificate CERT_CLASS_248_7.md for (2,4,8) caps (7,1,1); Part 2 paused; Part 1 79/608 PASS (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T0916Z-progress.md)
+- 2026-12-09T09:35Z progress: e9 spot-check confirms x^-r step at (2,4,8)(7,1,1); prefactor correction; Part 1 103/608 PASS (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T0935Z-progress.md)
