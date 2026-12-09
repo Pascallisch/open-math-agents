@@ -18,8 +18,8 @@ F2 = sp.expand(-W*B - c3*W*(a*P + b*(x - P) + k2*j**2 + k1*j + k0) - c3*c*(P**2 
 F2 = sp.expand(F2 * sp.ilcm(*[sp.fraction(t)[1] for t in sp.Poly(F2, P, x, j).coeffs()]))
 print("deg_j F2 =", sp.Poly(F2, j).degree(), flush=True)
 Fd = sp.Poly(sp.expand(F.subs(x, P + dl)), j); F2d = sp.Poly(sp.expand(F2.subs(x, P + dl)), j)
-E = sp.resultant(Fd, F2d)
-E = sp.Poly(sp.expand(E), P, dl)
+from res2 import res2
+E = sp.Poly(res2(Fd, F2d, (P, dl)).as_expr(), P, dl)
 print("eliminant: total degree", E.total_degree(), "terms", len(E.terms()), flush=True)
 pts = {mon: co for mon, co in E.terms()}
 # upper hull edges: for s in a grid of rationals and their exact breakpoints, find maximal a + s b

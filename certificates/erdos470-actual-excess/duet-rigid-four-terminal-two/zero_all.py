@@ -32,7 +32,8 @@ F2 = sp.expand(-W*B - c3*W*(a*P + b*(x - P) + k2*j**2 + k1*j + z) - c3*c*(P**2 -
 den = sp.ilcm(*[sp.fraction(t)[1] for t in sp.Poly(F2, P, x, j, z).coeffs()])
 F2 = sp.expand(F2*den)
 Fd = sp.Poly(sp.expand(F.subs(x, P + dl)), j); F2d = sp.Poly(sp.expand(F2.subs(x, P + dl)), j)
-E = sp.Poly(sp.expand(sp.resultant(Fd, F2d)), P, dl)
+from res2 import res2
+E = sp.Poly(res2(Fd, F2d, (P, dl, z)).as_expr(), P, dl)
 log("E_z: total degree", E.total_degree(), "terms", len(E.terms()))
 def edges(pts, lo, hi):
     mons = list(pts); cands = {lo, hi}
