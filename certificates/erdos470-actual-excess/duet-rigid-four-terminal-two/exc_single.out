@@ -1,0 +1,5 @@
+(2, 4, 8) (1, 1, 1) j=145 root -10/9 quad 81*lam**2 + 1215*lam - 45 pos roots [0.03694603639667541] kernel (-9, -3/5, 1) Lin limit 427437*lam/169645 + 72088/169645 irrational True
+(2, 4, 8) (2, 1, 1) j=44 root -5/3 quad 81*lam**2 + 261*lam - 39 pos roots [0.14307260042743825] kernel (-29/13, -9/13, 1) Lin limit 8091261*lam/1023971 - 4054762/1023971 irrational True
+(-2, 2, 4) (1, 1, 1) j=145 root -10/9 quad 81*lam**2 + 1215*lam - 45 pos roots [0.03694603639667541] kernel (-9, -3/5, 1) Lin limit 629613*lam/169645 + 3451442/169645 irrational True
+(-2, 2, 4) (1, 2, 1) j=42 root -5/3 quad 81*lam**2 + 243*lam - 27 pos roots [0.10727512683215916] kernel (-3, -1, 1) Lin limit 2241*lam/161 + 44/161 irrational True
+(-2, 2, 4) (1, 1, 2) j=74 root -11/9 quad 81*lam**2 + 567*lam - 27 pos roots [0.04729944229879377] kernel (-7, -1, 1) Lin limit 95823*lam/11381 + 251748/11381 irrational True
