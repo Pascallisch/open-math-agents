@@ -142,17 +142,38 @@ is therefore weaker than what the data show.
 2. Then run the existing pipeline once per truncated model x^K G_K (sigma cut after s_K, 1/H dropped). Its size does
    not grow with the heights, and there are 4 x 7^3 = 1372 models.
 
+## Lemma E (read window of the zero-regime Z expansion; 9 Dec 16:30Z)
+
+zeroB.py expands Z = A3 - a P - b Delta - c Y - kappa2 j^2 - kappa1 j along F = 0 at fixed Delta = D, in powers
+of P. The zero-ratio argument uses the P^1 coefficient (gamma / (3D + d)^2) and the P^0 coefficient. At (2,4,8)
+with heights (6,1,1), (7,1,1), (8,1,1) and the cap-7 model (zeroB_248_*.out, zeroB_model_248_711.out, exact):
+
+- the j series and the coefficients of P^4..P^0 agree in all four;
+- P^-1 differs between 611 and 711 (s_7 enters) and agrees for 711, 811 and the model;
+- P^-2 differs between 711, 811 and the model (s_8 enters).
+
+So s_k first enters the P^(6-k) coefficient. This has the same structure as Lemma D: at fixed D, x^-1 = s/(1 + D s)
+has s-order exactly 1, and the polynomial Z itself is the same for every member (A3 by Lemma A; a, b, c and the
+kappas are positive-ratio data, Lemma B). Hence gamma and the P^0 coefficient read s_1..s_6 only, and are the
+model's for every member of every cap-7 class. The 1/H term enters later still (N >= 9). This is proposed. The
+pattern was observed at one offset, and the structural reason is the one-line argument above, not yet written as
+a full proof.
+
 ## Still open
 
-- H2 and check 1 (Newton shape): the deep terms in which the vector and the model differ are small only along the
-  weight (3, 2). Whether they can change the upper hull at other slopes in the window 1/2 <= s <= 1 is not yet checked.
-- The zero-regime expansion of Z (gamma, e1) has no read window yet.
+- H2 and check 1 (Newton shape at slopes other than 2/3): settled per class by model_cert's hull check over
+  1/2 <= s <= 1 together with Lemma D (proposed, pending Thing 1's audit).
+- The zero-regime boundedness (Z -> kappa0 once Delta >> sqrt(P)) is inherited from the base-vector argument in
+  README.md, where it rests on the fixed-Delta expansion and numerics (zero_num2.out). Lemma E makes the
+  expansion's coefficients uniform. It does not add a proof of the joint-regime bound.
 
 ## Not claimed
 
-- Lemma A is the only part proved for all heights. Lemmas B and C are exact computations at sample vectors whose
-  general form (the w^k and depth 3k - 19 patterns) is not yet proved for every class. The survey is evidence only.
-- No read window yet for the Z expansion or the Newton shape (check 1 and H2).
+- Lemma A is proved by hand for all heights. Lemma B (all lambda > 0), Lemma C' and Lemma D are written proofs by
+  Duet (CERT_CLASS_248_7.md), proposed and pending Thing 1's independent audit. Lemma E is an observed pattern
+  with a one-line structural reason. The survey is evidence only.
+- Every Part 1 and Part 2 result is a computational pass. None is a verified uniform result until the audit.
+- The joint-regime boundedness of Z is inherited from the base-vector argument (see Still open).
 
 ## Files
 
