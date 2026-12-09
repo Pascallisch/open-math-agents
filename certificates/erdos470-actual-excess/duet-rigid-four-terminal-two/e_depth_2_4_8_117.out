@@ -1,0 +1,5 @@
+model K=7 vs K=9: first differing depths [5, 6, 7]
+model K=8 vs K=9: first differing depths [8, 9, 10]
+vector vs model K=7: first differing depths [5, 6, 7]
+vector vs model K=8: first differing depths [8, 9, 10]
+vector vs model K=9: first differing depths [11, 12, 13]

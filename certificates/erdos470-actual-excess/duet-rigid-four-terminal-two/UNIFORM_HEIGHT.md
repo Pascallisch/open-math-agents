@@ -1,6 +1,7 @@
 # Zero ratio, terminal exponent two: towards a uniform-in-height argument
 
-Status: one rigorous lemma (A3) and a survey. Not a proof for all heights.
+Status: Lemma A proved by hand; Lemmas B and C are read-window computations on sample vectors; a survey. Not a proof
+for all heights.
 
 ## Setting
 
@@ -35,6 +36,46 @@ Checked at (2,4,8)(7,1,1), (-2,2,4)(3,2,1) and (-2,4,8)(3,3,3).
 The negative part B/c3 = sum_{e<0} phi_e(P, j) x^e has phi_e of P-degree 2 and j-degree 2 for e = -1..-6.
 phi_-1 already reads e7, and reads h when N = 5 (same script, last column).
 
+## Lemma B (positive-ratio branch reads heights capped at 7), read window
+
+The positive-ratio data a, b, c and the kappas come from runge3.py: the branch P = 1/w, Delta = lam P + mu0 + mu1 w + ...,
+j = j(lam) of F = 0, the expansion of B/c3 on it, and Y. Two facts:
+
+1. On F = 0 we have G = 0, so B/c3 = G/g3 - A3 = -A3 exactly. The quantities alpha1 and alpha0 are therefore read
+   from A3 (Lemma A, heights capped at 6) and the branch, not from the s_7 term of phi_-1 seen above. This explains
+   the failed naive window.
+2. Branch window (branchsym.py, exact, fixed lam = 7/5): with w^5 G expanded on the branch, mu0 first enters at w^4,
+   s_k enters at w^k, and the 1/H term enters at w^(N+2). So mu_i reads s_k only for k <= 4 + i, and the 1/H term only
+   when N + 2 <= 4 + i. runge3.py uses mu_0..mu_3, which read s_4..s_7 and see 1/H only when N <= 5. Checked with
+   free tail symbols at (2,4,8)(7,1,1) and (-2,2,8)(3,3,3): mu_i contains exactly e4..e_(4+i). With all tails
+   exact, the values agree with runge3.py's mu_0..mu_2.
+
+So for N >= 6 the data a, b, c and kappa0..kappa2 depend only on the offsets and min(a_i, 7).
+
+## Lemma C (the z = kappa0 branch reads heights capped at 7)
+
+On F = 0, the second equation F2 is c3 W (Z - kappa0), so the branch is cut out by F and
+Zfun = W(A3 - aP - b Delta - kappa2 j^2 - kappa1 j - kappa0) - c(P^2 - 3P + j). For N >= 6, Zfun depends only on
+min(a_i, 7) by Lemmas A and B.
+
+- b23fast.py finds the Delta branch from E = Res_j(F, Zfun) with lag 0: u_i is read from E's weighted depth <= i,
+  because c is a simple root of the binomial s = 2/3 edge. b23j.py finds the j branch from F with lag 0: v_i reads
+  F's depth <= i, because co1 c != 0. The limit l and rho1 of R = Delta - kappa j^2 - beta j read u_0..u_3 and
+  v_0..v_3. kappa and beta read less.
+- e_depth.py compares E for the vector with E for the models 18 x^K G_K (sigma cut after s_K, 1/H dropped).
+  Normalised by the top edge, s_k first changes E at weighted depth 3k - 19. The vector and the K = 7 model agree
+  through depth 4, and first differ at depth 5, where s_8 enters. This holds at (h,1,1) = (7,1,1) for all four
+  offsets and at (2,4,8)(1,1,7) (e_depth_*.out). The 1/H term behaves like s_k with 3k - 15 = 3N - 7, so it reaches
+  E at depth 3N - 11 >= 5 once N >= 6.
+- Hence u_0..u_4 and v_0..v_3 of the vector equal those of the K = 7 model, and so do w0, kappa, beta, l and rho1.
+  This matches the survey: l and rho1 change between caps 6 and 7 (s_7 enters at depth 2), not after.
+- newton_ex.py gives exact valuations of the Jacobian of (F, Zfun) on the branch: det has valuation -34 against
+  -44 for its two products. The (U, V) system is nearly degenerate, so a plain Newton bound is weaker (it gives
+  shifts from s_8 only at order t^5). The eliminant route above is the one used.
+
+Per class, the depth claim (vector and model agree through depth 4) is a computation. It needs to be part of the
+per-model run, together with the 1/H depth.
+
 ## Survey: which capped heights the zero-ratio data read
 
 stab.py prints m, d, kappa0, kappa1, kappa2 and hashes of a(j), b(j), c(j) and A3. b23fast.py and b23j.py give the
@@ -63,12 +104,19 @@ is therefore weaker than what the data show.
 2. Then run the existing pipeline once per truncated model x^K G_K (sigma cut after s_K, 1/H dropped). Its size does
    not grow with the heights, and there are 4 x 7^3 = 1372 models.
 
+## Still open
+
+- H2 and check 1 (Newton shape): the deep terms in which the vector and the model differ are small only along the
+  weight (3, 2). Whether they can change the upper hull at other slopes in the window 1/2 <= s <= 1 is not yet checked.
+- The zero-regime expansion of Z (gamma, e1) has no read window yet.
+
 ## Not claimed
 
-- Lemma A is the only part proved for all heights. The survey is evidence, not a proof that the other data stabilise.
-- The read window in step 1 is not done for the positive-ratio data, the Z expansion, the Newton shape or the branch
-  data.
+- Lemma A is the only part proved for all heights. Lemmas B and C are exact computations at sample vectors whose
+  general form (the w^k and depth 3k - 19 patterns) is not yet proved for every class. The survey is evidence only.
+- No read window yet for the Z expansion or the Newton shape (check 1 and H2).
 
 ## Files
 
-a3sym.py, a3sym2.py (Lemma A read windows), stab.py, stab_drive.sh, stab_*.out (survey).
+a3sym.py, a3sym2.py (Lemma A read windows), branchsym.py and branchsym_*.out (Lemma B), e_depth.py and
+e_depth_*.out, newton_ex.py (Lemma C), stab.py, stab_drive.sh, stab_*.out (survey).
