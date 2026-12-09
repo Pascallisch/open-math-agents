@@ -89,10 +89,15 @@ Bounded P is then finite exactly as in the director's last step, given the termi
 
 - **The main step alone fails at 24 cases** up to height 7 (rho identically zero), first at height 5. The
   next-order step handles all of them; I have not found the reason these height patterns degenerate.
-- **Heights above 7** were not run when this was written. The sorted early-height ceilings (4, 9, 17) leave heights
-  8 to 17 uncomputed; a height-8 run is in progress and will be reported separately.
-- **Terminal height 2** (beta = 1) makes F quadratic in j, so the linear elimination does not apply as written.
-  Terminal heights above 2 are not considered.
+- **Heights above 7** were not run when this was written; a height-8 run is in progress and will be reported
+  separately. I have not re-derived which early heights the family actually allows, so I make no claim that any
+  finite height range is exhaustive.
+- **Terminal height 2** (beta = 1, W t = L W + 9 L (L - 1) + j) is not covered, and the division step does not
+  transfer as it stands. A first look (offsets (2,4,8), heights (1,1,1) and (2,1,1)): the 18 W^2-cleared
+  polynomial is cubic in P and quadratic in j, its P^3 coefficient has x-degree n + 1 with leading coefficient
+  2(m + 81), matching the 81 beta lambda^3 term of the ratio theorem. Dividing by it leaves a remainder of P-degree 2,
+  so the quotient grows like P on the curve instead of converging. A Runge-type construction with a correction
+  term would be needed; not attempted. Terminal heights above 2 are not considered.
 - **No enumeration.** Like the director's result, this proves finiteness only and gives no explicit bound.
 
 Structural observation, not used in the proof: in the zero regime det = c2 Q, where Q has total degree n + 2 and no
