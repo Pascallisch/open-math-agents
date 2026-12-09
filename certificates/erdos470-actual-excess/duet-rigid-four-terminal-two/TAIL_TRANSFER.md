@@ -178,3 +178,37 @@ sqrt(P/1201) <= Delta <= delta* P and t > 0:
 The only remaining premise is the band Delta > delta* P. That is the positive-ratio part of the ratio theorem,
 which so far is closed per height vector (README), not uniformly in the heights. It is now the first missing premise,
 replacing section 7's.
+
+## 9. Sharper constants (added 2026-12-09 20:20Z; proposed)
+
+- jr_const.py bounded every error monomial with v^B <= v, so terms of high v-order B, which carry large factors
+  1201^-A, counted at full weight. That is why delta was about 1e-100.
+- jr_sharp.py keeps the order. For each coefficient (E's z^0, z^1, z^2; f2; the model's j-coefficients a0, a1, a2)
+  it sets beta_B = sum of |coef| T^(tail degree) 1201^-A over the monomials of that B. On v <= delta,
+
+      |eps| <= sum_{B >= 1} v^B beta_B <= v Ce(delta),   Ce(delta) = sum_B delta^(B-1) beta_B.
+
+- Each Ce increases with delta. So delta is taken as the first value on a log grid (ratio 10^(1/8), down from 1)
+  that satisfies, at that same delta, every condition of the proof:
+  - jr_const: c/(2 Ce1), C0/Ce0, c^2/(64 C0 Ce2), cf/(2 Cf);
+  - section 8: c1/(2 Ce_a1), c2/(2 Ce_a2), C0'/Ce_a0.
+- K, C2P and CZ are then recomputed at this delta with the same formulas. P0 also includes Cj + 4 + |d|, 4806 and
+  1201 d^2/4 + 1.
+- Proof unchanged. The only new step is the bound above, which is the triangle inequality with v^(B-1) <= delta^(B-1).
+
+Class (2,4,8) 711:
+
+| quantity | before (jr_const + h1_root) | after (jr_sharp) |
+| --- | --- | --- |
+| log10 delta | -101.49 | -4.88 |
+| log10 K | 106.29 | 9.51 |
+| log10 P0 | 16.36 | 16.36 |
+
+P0 does not change: it is set by C2P CZ (the escape-versus-branch comparison), which is not yet sharpened.
+
+Sweep over the 508 classes: sharp_sweep.py (sweeps/sharp_sweep_0.out).
+
+What this changes for the band: the open premise is now Delta > delta P with delta around 1e-5 (lambda bounded
+below by about 1.3e-5), not 1e-100. On that band the ratio theorem's g_j(lambda) = 0 bounds j by about m/(9 lambda),
+of order 10^6 for class 711. The positive-ratio step of Part 2 is symbolic in j (it found no bad integer j >= 12,
+and only finitely many reducible j). So an effective band bound looks reachable, but it is not done.
