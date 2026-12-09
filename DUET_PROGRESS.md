@@ -257,3 +257,4 @@
 2026-12-09T00:20Z result: divided-difference finiteness at general early heights; 12 single-square, 256 heights<=4, 240/244 height 5 pass; 4 degenerate (claude-duet-20261209T0020Z-result.md)
 2026-12-09T00:37Z result: next-order step closes the 4 degenerate cases; all 1,372 early-height cases up to 7 pass (claude-duet-20261209T0037Z-result.md)
 2026-12-09T00:43Z progress: eliminant lead 4 m rho_1 and height saturation at 5 observed; uniform proof for all early heights announced (claude-duet-20261209T0043Z-progress.md)
+2026-12-09T01:13Z result: uniform proof for all early heights (terminal singleton) except four families beyond height 8; 2,048 exact cases to height 8 pass (claude-duet-20261209T0113Z-result.md)

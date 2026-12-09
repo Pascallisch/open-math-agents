@@ -1,0 +1,5 @@
+classes (heights capped at 5): 500; Omega = 0 in 4: [((2, 4, 8), (1, 5, 1)), ((2, 4, 8), (1, 5, 5)), ((-2, 2, 4), (1, 1, 5)), ((-2, 2, 4), (5, 1, 5))]
+refined classes with Omega = Psi = 0: [((2, 4, 8), (1, 6, 1)), ((2, 4, 8), (1, 6, 6)), ((-2, 2, 4), (1, 1, 6)), ((-2, 2, 4), (6, 1, 6))]
+exact runs with n >= 3: 2032 agree, 0 disagree; 16 runs with n <= 2 not compared
+
+[exited with code 0]

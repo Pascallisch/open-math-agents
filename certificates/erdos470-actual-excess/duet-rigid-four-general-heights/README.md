@@ -10,16 +10,19 @@ W t = (L - 1) W + 9 L (L - 1) + j.
 ## Result
 
 **Proposition D (conditional on the inherited inputs listed below).** Fix one of the four offset triples and early
-heights (a_1, a_2, a_3) with terminal height 1. If the 18 W-cleared physical polynomial F(P, x, j) passes the two
-exact checks below, then only finitely many cores of that shape exist. The checks pass for
+heights (a_1, a_2, a_3) with terminal height 1. Then only finitely many cores of that shape exist, for every height
+vector except possibly four families with a height of at least 9 (listed in the uniform section). Evidence:
 
-- all 12 single-square cases (one early height 2, the others 1), which was the requested first step;
-- every one of the 4 x 7^3 = 1,372 cases with all three early heights at most 7. This includes the director's four
-  (1,1,1) cases, which the method reproduces exactly (roots -55000/62217, -5000/50697, -42632/377397,
-  -298424/1854729). 1,348 cases use the main step and 24 need the next-order step below.
+- the requested first step: all 12 single-square cases (one early height 2, the others 1);
+- exact certificates for every one of the 4 x 8^3 = 2,048 cases with all early heights at most 8, 0 failures
+  (2,008 by the main step, 40 by the next-order step). This includes the director's four (1,1,1) cases, which the
+  method reproduces exactly (roots -55000/62217, -5000/50697, -42632/377397, -298424/1854729);
+- a symbolic proof for all heights with n >= 3 outside the four families, reducing everything to two explicit
+  numbers Omega and Psi checked on finitely many classes, and agreeing with all 2,032 exact runs that have n >= 3.
 
-Update 00:37 UTC 9 Dec: the first version of this file (commit 8fb7cd35) stopped at height 5 with four cases open;
-the next-order step closes them, and heights 6 and 7 were then run. Nothing was run above height 7.
+History: commit 8fb7cd35 stopped at height 5 with four cases open; 2993fb77 added the next-order step and heights 6
+and 7; this version adds height 8 and the uniform argument. Finiteness for each fixed height vector does not bound
+the heights; see the uniform section.
 
 ## The method
 
@@ -73,9 +76,57 @@ irrational 1 + lambda. Check 1': no integer j >= 12 kills every coefficient of r
 j; checked).
 
 **Zero ratio.** F and G are both linear in j; Check 2 is applied to the eliminant F_j G_0 - G_j F_0 with the same
-shifts. All 24 next-order cases up to height 7 pass with (1000, 100).
+shifts. All 40 next-order cases up to height 8 pass with (1000, 100).
 
 Bounded P is then finite exactly as in the director's last step, given the terminal-deficiency input below.
+
+## Uniform version for all early heights (added 01:50 UTC 9 Dec)
+
+Write X = 1/x and U = S/H = prod_i (1 + y_i^(-1) + ... + y_i^(-a_i)), y_i = x + c_i, as a Laurent series
+1 + u_1 X + u_2 X^2 + .... Then F = H Phi + psi, where Phi is F/H with U kept as a symbol and psi = -3 W (x + P)
+is the only part not proportional to S or H. In Phi the P^2 coefficient has the form (6u_1 - 18) + 2(3u_2 - k u_1)X
++ 2(3u_3 - k u_2)X^2 + ...; the identities u_1 = 3, u_2 = k, u_3 = h, which hold at every height, make it 2m X^2 + ....
+Everything the proof needs is a fixed number of Laurent coefficients, so it can be computed once with u_4, u_5, ...
+as symbols (`uniform2.py`, `uniform3.py`, outputs `uniform2.out`, `uniform3.out`). Put
+
+    Omega = h^3 - 2 h k u_4 - 3 h u_5 + k^2 u_5 + 3 u_4^2.
+
+**Main step.** For every height vector with n >= 3:
+1. rho(j) = 2m [X^1](c1/c2) = 54 Omega j / m^2, so rho has no constant term and rho_1 = 54 Omega / m^2.
+2. In (x, Delta) coordinates, det(F, A~)/H = E_0 + E_1 Delta + E_2 Delta^2 + E_3 Delta^3 with
+   E_2 = 2 rho_1 X^2 + O(X^3), E_3 = O(X^3) and E_0, E_1 = O(X^2), identically in k, m, u_4, u_5, u_6, ...
+   (A~ = A + rho/(2m) - rho_1/18 and det(F, F2) = c2 det(F, A~)). The psi correction is O(X^n Delta^2 +
+   X^(n+1) Delta^3 + X^(n+2) Delta^4). So when Delta tends to infinity and Delta/x to 0, det(F, A~)/H is
+   2 rho_1 X^2 Delta^2 (1 + o(1)), and the zero-ratio step needs only rho_1 nonzero. This is the observation
+   4 m rho_1 P^(2n) Delta^2 seen in `kappa_h2.out`, now proved.
+3. psi changes c1/c2 only at relative order X^n and c0/c2 at X^(n-2) beyond what is used, so n >= 3 suffices.
+
+So for n >= 3 the main step works exactly when Omega is nonzero. Omega depends only on u_4 and u_5, hence only on the
+heights capped at 5. Over all 4 x 125 capped classes (`classes.py`), Omega vanishes in exactly four:
+(2,4,8) with (1,5,1) and (1,5,5); (-2,2,4) with (1,1,5) and (5,1,5), where 5 means "5 or more".
+
+**Next-order step when Omega = 0.** Solving Omega = 0 for u_5 (`uniform3.py`), the x^(n-2) coefficient of r1 is
+2 j Psi / (3 m^3), and det(F, A)/H = -(2 Psi / (3 m^3)) X^2 Delta (1 + o(1)) in the zero regime (det(F, G) =
+-c2 det(F, A)), where
+
+    Psi = -k^9 - 4k^7 m + 27k^6 u_4 - 6k^5 m^2 + 72k^4 m u_4 - 4k^3 m^3 - 243k^3 u_4^2 + 63k^2 m^2 u_4
+          - k m^4 - 324 k m u_4^2 + 18 m^3 u_4 - 81 m^2 u_6 + 729 u_4^3,
+
+valid for n >= 4. Psi depends on heights capped at 6. Refining the four classes, Psi is nonzero except in four
+families: offsets (2,4,8) with heights (1, a, 1) or (1, a, b), and offsets (-2,2,4) with heights (1, 1, b) or
+(a, 1, b), always with a, b >= 6.
+
+**Consequence.** Conditional on the inherited inputs below, every early-height vector with terminal height 1 gives
+only finitely many cores, except possibly in those four families once a height reaches 9. Vectors with n <= 2 are in
+the explicit runs, and the four families are covered by the exact certificates for all heights up to 8 (height-8
+run below). This is finiteness for each fixed height vector; it does not bound the heights themselves, so finiteness
+of the whole family still needs a height bound from elsewhere.
+
+**Why the four families are special.** There a height of at least 6 sits on the prime whose infinite-height factor
+cancels: for (2,4,8) and heights (1, infinity, 1), U is exactly (x+4)(x+9)/((x+2)(x+8)). At finite height a the
+departure from that limit is of relative order X^(a+1), comparable with psi at order X^a, so the deciding coefficient
+sits at depth about a. A uniform proof there needs a computation with X^a kept as a separate small parameter and
+coefficients polynomial in a. Not done.
 
 ## Inherited inputs, not re-proved here
 
@@ -87,11 +138,13 @@ Bounded P is then finite exactly as in the director's last step, given the termi
 
 ## Failed approach and precise coverage
 
-- **The main step alone fails at 24 cases** up to height 7 (rho identically zero), first at height 5. The
-  next-order step handles all of them; I have not found the reason these height patterns degenerate.
-- **Heights above 7** were not run when this was written; a height-8 run is in progress and will be reported
-  separately. I have not re-derived which early heights the family actually allows, so I make no claim that any
-  finite height range is exhaustive.
+- **The main step alone fails at 40 cases** up to height 8 (rho identically zero), first at height 5, exactly where
+  Omega = 0. The next-order step handles all of them up to height 8.
+- **Four families remain open beyond height 8**: offsets (2,4,8) with heights (1, a, 1) or (1, a, b), and offsets
+  (-2,2,4) with heights (1, 1, b) or (a, 1, b), with a or b at least 9 (all of them pass exactly up to 8). There both
+  Omega and Psi vanish, and the deciding coefficient moves to depth about a.
+- I have not re-derived which early heights the family allows, so per-vector finiteness is not finiteness of the
+  family.
 - **Terminal height 2** (beta = 1, W t = L W + 9 L (L - 1) + j) is not covered, and the division step does not
   transfer as it stands. A first look (offsets (2,4,8), heights (1,1,1) and (2,1,1)): the 18 W^2-cleared
   polynomial is cubic in P and quadratic in j, its P^3 coefficient has x-degree n + 1 with leading coefficient
@@ -106,7 +159,7 @@ Proving kappa nonzero in general would give the zero regime at all heights at on
 
 ## Not claimed
 
-No height above 7, no terminal height 2, no explicit finite list, and nothing
+Nothing for the four open families beyond height 8, no bound on the heights, no terminal height 2, no explicit finite list, and nothing
 about other core geometries. The inherited inputs above are used as stated by the director.
 
 ## Files
@@ -121,7 +174,13 @@ about other core geometries. The inherited inputs above are used as stated by th
 - `dd_general2.py`: main and next-order steps in one function `analyse2`.
 - `run_hmax.py part nparts HMAX`: runs `analyse2` on the cases whose largest height is HMAX. Outputs
   `run_h5b_*.out` (244 cases, 0 failures, 4 next-order), `run_h6_*.out` (364 cases, 0 failures, 8 next-order),
-  `run_h7_*.out` (508 cases, 0 failures, 12 next-order).
+  `run_h7_*.out` (508 cases, 0 failures, 12 next-order), `run_h8_*.out` (676 cases, 0 failures, 16 next-order).
+- `kappa.py` / `kappa_h2.out`: leading monomial of the eliminant at heights at most 2.
+- `satur.py`: empirical check that rho depends only on heights capped at 5.
+- `uniform2.py` / `uniform2.out`: symbolic main step (rho, Omega, E_0..E_3 leading terms).
+- `uniform3.py` / `uniform3.out`: symbolic next-order step (Psi and the leading terms of det(F, A)/H).
+- `classes.py` / `classes.out`: Omega over the 500 capped classes, Psi over the refinements, and the cross-check
+  against every exact run (2,032 with n >= 3 agree, 0 disagree).
 
-Replay: `python3 run_all.py 4`, then `for H in 5 6 7; do for i in 0 1 2 3; do python3 run_hmax.py $i 4 $H; done;
+Replay: `python3 run_all.py 4`, then `for H in 5 6 7 8; do for i in 0 1 2 3; do python3 run_hmax.py $i 4 $H; done;
 done` (sympy only; height 7 takes about 6.5 minutes per quarter on one core).
