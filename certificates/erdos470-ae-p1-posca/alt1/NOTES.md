@@ -15,3 +15,23 @@ Given E_a > 6 and be/al > 16/9 (both true physically), the factor Z = be − al(
 So for each (p,a) there is ONE candidate r, and c is then forced by r^c = (be − 6D(r−1))/Z.
 Heuristic: the exact equality has probability ~ r/al per (p,a), so the expected count over all p and a is astronomically small. This is a heuristic, not a proof.
 Gap: no fixed modulus. The dependence on r and p is bilinear, the same obstacle as P29.
+
+## 7:55 AM ET Dec 9 — resume (POS ALT1 executor)
+- pilot.jsonl on disk: 4 lines, b=1,4,6,9 each once. No duplicate b=9 present now (checked sort|uniq -c). Per-b logs pilot_b1/4/6/9.log each have one line.
+- Fork tip origin/research/erdos470-grok = 52a4fd6 (ACK/START ALT1). Director comments on the mailbox commit ee40bf6: 214262019 (07:07 UTC = 2:07 AM ET) "continue the pilot and your proposed c=2 norm-form follow-up ... return a checkpoint or blocker"; 214291650 (10:41 UTC = 5:41 AM ET) status request. No comments directly on 52a4fd6.
+
+## 8:2x AM ET Dec 9 — closed forms (exact, symbolic + numeric)
+- **Closed form 1:** be = s·D·σ(p^a). Hence be/al = s·σ(p^a)/E_a(p).
+- **Closed form 2 (key):** with L := D·p − 2A:  L·be − p·s·al = −2·A·s·D  (sympy: 0; numeric 78000/78000 for b≤40, a≤40).
+  So ρ := be/al = p·s/L − 2As/(L·E_a(p)). The correction is < 10^-17 for a ≥ 4 (decays like p^-a).
+  L/D = p − 2A/D = δ − 1 with δ = p − s/D (since 2A/D = s/D + 1). For p > s/D + 1, L > 0 and ρ ≈ p·(s/D)/(δ−1).
+- Candidate r = ⌊ρ⌋ + 1 ≈ p·(s/D)/(δ−1): for δ small, r ~ p^2/(δ−1) is huge (10^33 at δ≈2.5); r shrinks as δ grows.
+- **Z is NOT small uniformly:** Z/al = {ρ} (or 1+… when ρ crosses an integer) is spread over (0,1), median ≈ 0.5 (z8.py; ~230k pairs, b=1,4,9). No uniform bound Z ≤ Z0.
+- **c = 2 exact reduction (NEW):** if c = 2 solves and k = r−1, then k(al − 6D) = Z·k·(k+2) ⇒ **Z·(r+1) = al − 6D**.
+  General c: Z(r^c − 1) = (r−1)(al − 6D), i.e. Z·σ(r^{c−1}) = al − 6D.   (to verify)
+
+## 8:1x AM ET Dec 9
+- Pilot verified (verify_tiny.jsonl). No duplicate b=9 on disk. Caveat: ⌊s/D⌋ is identical for b ≥ 2.
+- Closed forms: be = sDσ(p^a); L·be − p·s·al = −2AsD; strip integer composite for b ≤ 400.
+- Z not uniformly small (z8). Lemma R proved symbolically (red3); the small-prime planted run gave d ≤ 0 → redo with large p and r.
+- Pushing PROGRESS 2 (answers 214262019 and 214291650 by return file).

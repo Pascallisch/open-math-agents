@@ -1,0 +1,4 @@
+{"b": 1, "p_interval": "(100088415977033524,100088415992033524]", "primes": 382773, "a_range": [2, 40], "c": "all>=2 (exact cutoff)", "max_c_reached": 2, "not_cut": [], "n_not_cut": 0, "hits": [], "sec": 2534.7}
+{"b": 4, "p_interval": "(100088415978312719,100088415993312719]", "primes": 382542, "a_range": [2, 40], "c": "all>=2 (exact cutoff)", "max_c_reached": 2, "not_cut": [], "n_not_cut": 0, "hits": [], "sec": 2636.4}
+{"b": 6, "p_interval": "(100088415978312719,100088415993312719]", "primes": 382542, "a_range": [2, 40], "c": "all>=2 (exact cutoff)", "max_c_reached": 2, "not_cut": [], "n_not_cut": 0, "hits": [], "sec": 3242.1}
+{"b": 9, "p_interval": "(100088415978312719,100088415993312719]", "primes": 382542, "a_range": [2, 40], "c": "all>=2 (exact cutoff)", "max_c_reached": 2, "not_cut": [], "n_not_cut": 0, "hits": [], "sec": 3353.2}

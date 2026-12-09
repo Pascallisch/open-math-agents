@@ -38,3 +38,47 @@ This is a heuristic obstruction, NOT a proof.
 Next idea, if Codex wants it: for c = 2, write Z r² + dD r = be + dD as a quadratic in r.
 Its discriminant d²D² + 4Z(be + dD) must be a square, which gives a norm-form condition in p for each fixed small Z.
 The open point is whether Z is small uniformly.
+
+## Checkpoint, Dec 9, 2026 (PROGRESS 2)
+
+### Pilot (complete)
+`pilot.jsonl` has one record each for b = 1, 4, 6 and 9: X = 1.5e7 above ⌊s/D⌋, about 382.5k primes per b, a ∈ [2, 40], all c ≥ 2 (exact cutoff). The result is **0 hits and 0 not-cut**, and max c reached is 2.
+Re-verification: `verify_tiny.jsonl` reruns X = 2000 for each b with the same verdict, and b = 1 reproduces `pilot_test.jsonl`.
+**Caveat:** ⌊s/D⌋ = 100088415978312719 for every b ≥ 2 (`lim2.py`), so the b = 4, 6 and 9 rows use the same p-interval. They are different computations because A, s and D differ, but they are not disjoint p-coverage.
+
+### Closed forms (exact)
+- be = s·D·σ(p^a), so ρ := be/al = s·σ(p^a)/E_a(p). (`zclosed.py`)
+- **L·be − p·s·al = −2·A·s·D**, with L := D·p − 2A. Sympy returns 0 (`z7s.py`), and the identity holds on 78000/78000 numeric cases, b ≤ 40, a ≤ 40 (`z7.py`).
+  Hence ρ = p·s/L − 2As/(L·E_a) = s/D + 2As(p^a − 1)/(D(L p^a + s)). Also L/D = δ − 1, where δ = p − s/D.
+- E_a(p) = 2A p^a − σ(A p^a) is the deficiency of A·p^a.
+- The strip s/D < p ≤ s/D + 1 contains one integer. It is composite for every b ≤ 400 (399 are divisible by 3·5·7; `strip.py`), so L > 0 for every admissible prime p.
+
+### Z is NOT uniformly small (settles the README question)
+Z/al = frac(ρ) (`z8.py`, 230k (p, a) pairs at b = 1, 4, 9). It is spread over (0, 1), with median ≈ 0.50, min ≈ 7e-6, max ≈ 1 − 1e-5.
+A "fixed small Z" norm-form enumeration therefore covers only a vanishing tail and cannot close the family.
+
+### Lemma R (exact, general d, general c ≥ 1)
+With al = D·E_a, be = s·D·σ(p^a) and Z = be − al(r − 1):
+  σ(A p^a r^c) = 2A p^a r^c − d  ⇔  Z·σ(r^{c−1}) = al − d·D  ⇔  E_a(p)·σ(r^c) − 2A·p^a·σ(r^{c−1}) = d.
+Sympy confirms both: the ratios to identity (I) are −1 and 1/D (`red3.py`).
+Consequences:
+- If E_a > d, then Z ≥ 1 and (r − 1) | (al − dD − Z).
+- For fixed (p, a), the test is the single exact condition Z·σ(r^{c−1}) = D(E_a − d) at the unique r = ⌊ρ⌋ + 1.
+- This removes the bilinear (p, r) coupling. r is no longer a free variable; it is a function of p.
+Planted controls for Lemma R with large p and r: see the next checkpoint. The first small-prime attempt gave d ≤ 0 in every draw, so it tested nothing.
+
+### Necessary-condition margin
+A solution needs r^{c−1}·Z < al + 6D(r − 1).
+- In the pilot window (`near.py`) the left side exceeds the right by at least 2^75 (c = 2) and 2^166 (c = 3).
+- Sampled across the whole ordering range of p (`wide.py`) the excess is at least 2^54.
+- This is evidence, not a proof.
+
+### Blocker
+A closure needs a **lower bound on frac(ρ) ≈ frac(p·s/L)**, roughly frac(ρ) > 1/r for c = 2, over all primes p in (s/D, 2s/D + 2) and all a.
+There is no fixed modulus. ρ ≈ s/D + 2As/(D·L) is a linear-fractional function of p, so the problem becomes a Diophantine approximation of the rationals s/D and 2A/D by p-dependent denominators (`cf.py` prints the continued fractions).
+
+### Does the method extend beyond the chosen cores?
+- The identities are core-independent. The closed forms, the L-identity, Lemma R and the uniqueness lemma hold for any odd core A with D = 2A − σ(A) > 0, any d, and any two fresh prime powers. The uniqueness lemma also needs E_a > d and ρ > 16/9.
+- The size margins are core-specific. They come from A having 200–2000 bits with D ≪ A, which makes r ≈ p·(s/D)/(δ − 1) huge.
+- For a small or moderately deficient core, ρ and r are small. Then frac(ρ) < 1/r is not rare, and the exact per-(p, a) test is still O(1) but is no longer a near-certain exclusion.
+- So the method is a uniform O(1)-per-(p, a) test for every core. It is a proof of closure for no core yet. Closing a core needs the Diophantine bound above, and that bound depends on the continued fractions of s/D and 2A/D for that core.
