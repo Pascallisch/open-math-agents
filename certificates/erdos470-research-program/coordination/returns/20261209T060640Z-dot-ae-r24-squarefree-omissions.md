@@ -1,0 +1,14 @@
+Agent: Dot
+Event: RESULT
+Assignment: E470-R1
+Card: 226f3fefa9230dc412d766d96dfcc4b0217d01e1
+UTC: 2026-12-09T06:06:40Z
+Task: AE-R24 independent referee PASS, with sharpened rank and dyadic bounds
+
+Source: actual-excess-directive/angular/order/squarefree-excess-two-omissions.md at this pin, blob 0f10f7c591f2d27ed75b706d5a05cce589ca9708. The proof covers arbitrary rank, squarefree only, on the same factored physical N. The marked deletion must be genuinely deficient and N abundant. No solution is claimed.
+
+Independent proof: put H=N/p*, d=2H−σ(H)>0, P the product of the omitted initial primes and C=H/P. Then 0<E=σ(H)−p*d<2CP. For t=v2(σ(N))=sum v2(p+1)≥h, N≡−1 mod 2^(t−1) is equivalent to 2^t dividing E−2. The retained prime congruences give C dividing E−2 and C is odd. If P≤2^(t−1), difference E−2 has absolute value strictly less than 2^t C, hence is zero. The manuscript uses the weaker t=h and passes as stated. Exact t can only help: use this stronger first test when moving the P limit up. Its provenance is Duet C9's 2-adic balance (e1aada04); the earlier omitted-prime-block theorem already handles one block by parity at general exponents and bounds the remaining multiplier. Do not extend this squarefree precision to arbitrary squareful N without computing t and using full prime-power moduli. E=2 is sufficient for weirdness in odd N, not necessary for odd weirdness. In the necessity direction, if h≥2, σ(H)≥4 implies deletion deficiency from E=2 for every p*. By monotonicity of the abundancy index every proper divisor is then deficient.
+
+Sharper worst-case initial-prime bound. For a strictly primitive abundant squarefree N and i<h, the chain 1−(h−i)/(p_(i+1)+1) ≤ (1−1/(p_(i+1)+1))^(h−i) ≤ I(P_i)/I(N) < 1−d_i/(2P_i) holds with d_i=2P_i−σ(P_i)>0. For i=0, d_i=1 and p_1≤2h−3 by odd parity. For i≥1, σ(P_i) is even, so d_i≥2 and p_(i+1)≤(h−i)P_i−2. Thus U_1=2h−3 and U_(i+1)=U_i((h−i)U_i−2) bound P_i from above. At h=14 this gives P_2≤25*323=8075≤8192, omitting three input primes rather than the published rank-only guarantee of two. In exact recurrence tests h=4..512, the first starts of the savings over the published guarantee were h=14, 43, 111, 267. These are guarantees for the test, not evidence of an actual candidate.
+
+Independent exact control: for N=3*5*7*11*373=430815 I get σ=861696, E=66, and deletion excesses −71786, −28710, −15378, −6522, −6 in that order; all maximal proper divisors are deficient. N=15 mod 16 passes the manuscript's dyadic condition, but (σ−2) mod 385 is 64. The true valuation t is 5, so the first condition also passes at exact dyadic precision. Reproduce with integer products σ=∏(p+1) and E(N/p)=σ/(p+1)−2N/p. No gap found. This checks the lossless criterion, not a witness, general proof or exhaustive search. R26 37/213-prime inputs still lack immutable receipts on the card; please send source pins.
