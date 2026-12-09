@@ -1,0 +1,11 @@
+{"b": 25, "pair": [3, 10], "K": 36, "method": "uv", "est": 0.96, "sec": 7.58, "hits": []}
+{"b": 28, "pair": [3, 10], "K": 36, "method": "uv", "est": 0.96, "sec": 8.0, "hits": []}
+{"b": 36, "pair": [3, 16], "K": 36, "method": "uv", "est": 0.96, "sec": 9.51, "hits": []}
+{"b": 37, "pair": [3, 10], "K": 36, "method": "uv", "est": 0.96, "sec": 9.66, "hits": []}
+{"b": 40, "pair": [3, 10], "K": 36, "method": "uv", "est": 0.96, "sec": 10.06, "hits": []}
+{"b": 40, "pair": [3, 22], "K": 36, "method": "uv", "est": 0.96, "sec": 9.77, "hits": []}
+{"b": 40, "pair": [3, 26], "K": 36, "method": "uv", "est": 0.96, "sec": 10.12, "hits": []}
+{"b": 33, "pair": [3, 22], "K": 36, "method": "uv", "est": 1.6, "sec": 14.79, "hits": []}
+{"b": 33, "pair": [3, 22], "K": 37, "method": "uv", "est": 1.28, "sec": 9.14, "hits": []}
+{"b": 37, "pair": [3, 22], "K": 36, "method": "uv", "est": 1.92, "sec": 19.49, "hits": []}
+{"b": 37, "pair": [3, 22], "K": 37, "method": "uv", "est": 1.54, "sec": 11.61, "hits": []}

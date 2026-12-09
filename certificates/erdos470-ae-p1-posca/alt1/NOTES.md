@@ -145,3 +145,15 @@ Gap: no fixed modulus. The dependence on r and p is bilinear, the same obstacle 
 ## 1:38 PM ET — round start: top-box method (R=q+t), low-K boxes at other b; 2 cores, about 1 core-h
 - 2:07 PM ET: Top-box verdict: R=q+t is small only at the K=56 corner (t up to 2^55.9); for K<=54, R >> q. New Lemma UV: CRT on (u,v)=(q+R-1,qR) mod M with S_m about m classes (density about 1/m per prime) plus the k window from Lemma U, enumerated by Euclid. Controls 40/40, 0 leaks (k-window, wrong d). Bench K=56 2^40 slice: 10 us/class. Launched full K=56 (2,3),(3,2), est. 8 min each.
 - 2:21 PM ET: K=56 b=1 closed by Lemma UV for both pairs, 0 hits (569 s and 530 s). verify_uv: brute == enumerated on a 2^21 real sub-range (33/33, 23/23). Low-K: b=12 (4,7),(4,9) fully closed; b=12/13 others closed for K<=36. Open b<=40 now 169. Round compute about 0.85 core-h, of which about 0.25 wasted on a duplicate or hung control run.
+- 2:22 PM ET: pushed RESULT fe0a99f071
+
+## 2:23 PM ET — round start: (3,2) b=1 K=45..55 UV (cap 0.5 core-h), UV/q-sieve on admissible b>=16, cost table
+- 2:23 PM ET: launched (3,2) b=1 K=45..55 UV, model 1541 s, cap 1650 s plus hard timeout 1800 s.
+- 2:29 PM ET: (3,2) UV overruns model by 1.8-2.5x (hit term underestimated). Watcher kills it after K=52 so it stays under about 0.33 core-h. K=53..55 go to the card table.
+- 2:40 PM ET: watcher killed (3,2) run after K=52 (14:40:26 ET). K=45..52 closed, 0 hits, 1000 s (0.28 core-h). Real/model 1.8-2.8x.
+- 2:52 PM ET: plan_mid.py (budget 1700 s, 1 core) done: 3620/5168 boxes, 53 mid-b pairs CLOSED, 0 HIT lines; summary cross-checked against mid.jsonl (full box coverage).
+- 2:53-2:55 PM ET: finish_mid.py closed 9 more (b25/28/37/40 (3,10), b36 (3,16), b40 (3,22),(3,26), b33/37 (3,22)) in 120 s, 0 hits.
+- 2:55 PM ET: ctl_uv_mid (planted on the 18 closed exponent pairs) 40/40 found, 0 leaks (k-window, wrong-d).
+- Refit UV cost: t_c=10.5 us/class, t_h=11.3 us/hit (was 3.6); fits all 10 real boxes within ~35% (worst at small K). card_table.out uses refit +10%.
+- Open b<=40: 107 = 22 (b<16) + 85 (b 16..40). Mid remaining ~1622 core-h (model x3); 37 pairs <=2 core-h each (sum ~33).
+- Round compute ~0.78 core-h (1000+1700+120+6 s), <=2 cores. No Codex comments since 19:00Z; remote tip fe0a99f071.

@@ -1,0 +1,2 @@
+pairs [(3, 7), (3, 8), (3, 10), (3, 13), (3, 14), (3, 16), (3, 22), (3, 25), (3, 26), (3, 28), (3, 31), (3, 32), (3, 34), (4, 7), (4, 9), (4, 13), (4, 15), (4, 21)]
+UV planted (mid exponent pairs) found 40 missed 0 | must-fail leaks: k-window 0 wrong-d 0 | 6.2s

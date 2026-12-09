@@ -1,0 +1,11 @@
+fit: t_c=10.54 us/class, t_h=11.30 us/hit
+[3, 2] 45 classes 1566720 hits 292756 sec 30.9 fit 20
+[3, 2] 46 classes 1566720 hits 584849 sec 32.4 fit 23
+[3, 2] 47 classes 1566720 hits 1168936 sec 40.8 fit 30
+[3, 2] 48 classes 1566720 hits 2330885 sec 54.9 fit 43
+[3, 2] 49 classes 1566720 hits 4635503 sec 82.0 fit 69
+[3, 2] 50 classes 1566720 hits 9169822 sec 134.8 fit 120
+[3, 2] 51 classes 1566720 hits 17959890 sec 228.1 fit 219
+[3, 2] 52 classes 1566720 hits 34540281 sec 396.6 fit 407
+[2, 3] 56 classes 42301440 hits 11485810 sec 569.3 fit 576
+[3, 2] 56 classes 42301440 hits 7105872 sec 530.0 fit 526

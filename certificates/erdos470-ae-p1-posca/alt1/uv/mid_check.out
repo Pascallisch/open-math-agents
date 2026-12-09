@@ -1,0 +1,29 @@
+pairs planned 147 | closed with full coverage 53 | hits []
+summary agrees: True remaining agrees: True
+mid box seconds real 1698 vs est 1223706
+remaining pairs 94 est core-h (old model) 1945948.3
+ <=0.5 core-h(old): 0 pairs
+ <=2 core-h(old): 7 pairs
+ <=10 core-h(old): 9 pairs
+ <=50 core-h(old): 9 pairs
+ <=1e+09 core-h(old): 94 pairs
+cheapest 12:
+ b25 (3, 10) Ks 36..36 (1 boxes) 0.96 core-h
+ b28 (3, 10) Ks 36..36 (1 boxes) 0.96 core-h
+ b36 (3, 16) Ks 36..36 (1 boxes) 0.96 core-h
+ b37 (3, 10) Ks 36..36 (1 boxes) 0.96 core-h
+ b40 (3, 10) Ks 36..36 (1 boxes) 0.96 core-h
+ b40 (3, 22) Ks 36..36 (1 boxes) 0.96 core-h
+ b40 (3, 26) Ks 36..36 (1 boxes) 0.96 core-h
+ b33 (3, 22) Ks 36..37 (2 boxes) 2.43 core-h
+ b37 (3, 22) Ks 36..37 (2 boxes) 2.69 core-h
+ b22 (9, 2) Ks 41..56 (16 boxes) 189.49 core-h
+ b40 (27, 2) Ks 42..56 (15 boxes) 206.01 core-h
+ b33 (2, 31) Ks 55..56 (2 boxes) 255.75 core-h
+largest 5:
+ b28 (2, 9) Ks 36..56 76871.7 core-h
+ b25 (2, 21) Ks 44..56 85518.0 core-h
+ b37 (2, 21) Ks 36..56 86566.6 core-h
+ b34 (2, 21) Ks 36..56 88755.1 core-h
+ b37 (2, 9) Ks 36..56 101264.8 core-h
+remaining per b: {16: 6, 18: 2, 21: 2, 22: 6, 24: 5, 25: 7, 28: 11, 30: 5, 33: 7, 34: 9, 36: 7, 37: 12, 40: 15}
