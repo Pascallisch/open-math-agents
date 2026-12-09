@@ -1,0 +1,2 @@
+(a) unbounded-exponent coverage: b checked 40 failures []
+(b) toy reduction pipeline (brute window; HG tested at real scale in plant.out) planted solutions recovered: 61 / 61

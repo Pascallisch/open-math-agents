@@ -11,9 +11,9 @@ Certificate logic (all exact, failures never produce a false certificate):
 import cypari2
 from math import gcd
 pari=cypari2.Pari()
-try: pari.allocatemem(700_000_000)
+try: pari.allocatemem(2_000_000_000)
 except Exception: pass
-def coron(Gd, dx, dy, X, Y, kx, ky):
+def coron(Gd, dx, dy, X, Y, kx, ky, backend='pari'):
     # Gd: dict {(i,j): int}
     g00=Gd.get((0,0),0)
     if g00==0: return ('fail','g00=0')
@@ -36,9 +36,18 @@ def coron(Gd, dx, dy, X, Y, kx, ky):
     for (i,j) in mons:
         if i<=kx and j<=ky: continue
         v=[0]*w; v[idx[(i,j)]]=n*X**i*Y**j; rows.append(v)
-    M=pari.matrix(w,w,[x for r in rows for x in r])
-    T=pari.qflll(M.mattranspose())
-    B=M.mattranspose()*T
+    if backend=='fpylll':
+        from fpylll import IntegerMatrix, LLL
+        Mf=IntegerMatrix.from_matrix(rows); LLL.reduction(Mf)
+        red=[[int(Mf[i,t]) for t in range(w)] for i in range(w)]
+        red.sort(key=lambda v: sum(abs(t) for t in v))
+        class _B:
+            def __getitem__(self,ij): return red[ij[1]][ij[0]]
+        B=_B()
+    else:
+        M=pari.matrix(w,w,[x for r in rows for x in r])
+        T=pari.qflll(M.mattranspose())
+        B=M.mattranspose()*T
     x,y=pari('x'),pari('y')
     Gp=sum(c*x**i*y**j for (i,j),c in Gd.items())
     nz=0

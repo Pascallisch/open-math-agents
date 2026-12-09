@@ -1,0 +1,2 @@
+{"exps": [2, 2], "q": [100229153465388854, 100369890953744181], "big": [35690076307119018442, 71280064198260635797], "X": 47, "Y": 64, "kx": 10, "ky": 10, "status": "fail", "roots": null, "reason": "no short vector with nonzero resultant {'dim': 169, 'log2n': 1481, 'log2b1': 1480, 'short': 27}", "info": null, "sec": 611.73}
+exit 0

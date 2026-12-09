@@ -1,0 +1,7 @@
+planted q0-p1=6.400e+01 found True all found [64] {'intervals': 20, 'max_dim': 5}
+planted q0-p1=5.012e+04 found True all found [50116] {'intervals': 20, 'max_dim': 5}
+planted q0-p1=3.000e+09 found True all found [3000000042] {'intervals': 20, 'max_dim': 5}
+planted q0-p1=1.000e+15 found True all found [1000000000000026] {'intervals': 20, 'max_dim': 5}
+(offset beyond qmax: using largest prime <= qmax)
+planted q0-p1=1.001e+17 found True all found [100088415977033412] {'intervals': 20, 'max_dim': 5}
+planted recovered 5 / 5

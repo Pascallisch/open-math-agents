@@ -53,3 +53,8 @@ Gap: no fixed modulus. The dependence on r and p is bilinear, the same obstacle 
 - Toy control OK (toy.py). Box K=24 (2,2) certified, 0 roots, k=6, dim 81, 36 s.
 - Launched run22.py: (2,2) boxes K=23..56, 4 workers, CPU cap 7200 s.
 - Run stopped at ≈2 core-h (K=47–50 fail at k=9, k≥10 overflows the 700 MB stack). Certified (2,2) boxes K=24 and K=56: 0 roots. Cost (2,2) full ≈10–15 core-h (card); (3,2)/(2,3) infeasible (dim to 3660).
+
+## ~9:56 AM ET Dec 9: Lemma K (major)
+- fpylll 0.6.3 (wheel) installed in the scratch venv. It is ~15× slower than PARI on these lattices (K=24 k=6: 562 s vs 36 s). No compiler, so flatter cannot be built.
+- Benchmark: (2,2) K=47 at k=10 (dim 169) with PARI FAILS after 612 s. The upper boxes need dim ≥ 196. Revised (2,2) b=1 full cost is ≥ 20–30 core-h with uncertain convergence; (3,2) is infeasible.
+- Lemma K: k < κ(e_s, e_b), and L(q) | N_k = 2As − Dk is a fixed divisor. HG cover for k ≤ K0: b=1 (K0=1000) and b ≤ 40 (K0=100) give 0 candidates. Together with Lemma T this leaves a finite exponent list per b (48 at b=1).

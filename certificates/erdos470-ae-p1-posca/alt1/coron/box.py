@@ -10,7 +10,7 @@ from math import gcd
 import sympy as sp
 A,s,D=[int(v) for v in A_of(1)]
 p1=int(next_prime(s//D)); qmax=2*s//D+2; th=2*A
-def box(eq,eb,lo,hi,kx,ky):
+def box(eq,eb,lo,hi,kx,ky,backend='pari'):
     L=lambda q: D*q-2*A
     rho_hi_floor = (s*int(S(hi,eq)))//int(E(D,s,hi,eq))
     blo=rho_hi_floor; bhi=(lo*s)//L(lo)+1
@@ -24,11 +24,11 @@ def box(eq,eb,lo,hi,kx,ky):
     X=int(next_prime(X)); Y=int(next_prime(Y))
     while G.get((0,0),1)%X==0: X=int(next_prime(X))
     while G.get((0,0),1)%Y==0: Y=int(next_prime(Y))
-    t=time.time(); res=coron(G,eq,eb,X,Y,kx,ky)
+    t=time.time(); res=coron(G,eq,eb,X,Y,kx,ky,backend)
     return dict(exps=[eq,eb],q=[lo,hi],big=[blo,bhi],X=X.bit_length(),Y=Y.bit_length(),kx=kx,ky=ky,status=res[0],
                 roots=res[1] if res[0]=='ok' else None, reason=None if res[0]=='ok' else res[1],
                 info=res[2] if res[0]=='ok' else None, sec=round(time.time()-t,2))
 if __name__=='__main__':
-    eq,eb,kexp,kx,ky=map(int,sys.argv[1:6])
+    eq,eb,kexp,kx,ky=map(int,sys.argv[1:6]); be=sys.argv[6] if len(sys.argv)>6 else 'pari'
     lo=max(p1,(th+(1<<kexp)*D+D-1)//D); hi=min(qmax,(th+(1<<(kexp+1))*D)//D)
-    print(json.dumps(box(eq,eb,lo,hi,kx,ky)))
+    print(json.dumps(box(eq,eb,lo,hi,kx,ky,be)))

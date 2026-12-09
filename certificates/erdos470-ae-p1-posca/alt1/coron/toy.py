@@ -22,6 +22,6 @@ for (a,c,kx,ky) in [(2,2,1,1),(3,2,1,1),(2,2,2,2)]:
         G=poly_shift(A,s,dd,a,c,x0,y0)
         XX,YY=X,Y
         while gcd(G.get((0,0),0),XX*YY)!=1: XX+=2
-        t=time.time(); res=coron(G,a,c,XX,YY,kx,ky)
+        t=time.time(); res=coron(G,a,c,XX,YY,kx,ky,sys.argv[3] if len(sys.argv)>3 else 'pari')
         found = res[0]=='ok' and (p-x0,r-y0) in res[1]
         print((a,c,kx,ky),label,res[0],res[1] if res[0]=='ok' else res[1],'planted found' if found else '', res[2] if res[0]=='ok' else '', '%.2fs'%(time.time()-t))

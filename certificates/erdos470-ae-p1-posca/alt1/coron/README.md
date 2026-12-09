@@ -48,3 +48,11 @@ Toy planted controls (toy.py / toy.out): every "ok" on a planted instance found 
   - It would need fplll/flatter (not installed) plus heavy box subdivision. **Not feasible as specified.**
 
 CPU actually used this round: about 2 core-hours. That includes about 20 core-minutes lost to a gcd bump loop in box.py (fixed) and the killed run.
+
+## Revised cost table (Dec 9, 2026, ~10 AM ET)
+- **fpylll 0.6.3** (manylinux wheel) is installed in the scratch venv. On box K = 24 at k = 6 it took **562 s, against 36 s for PARI qflll**; its multiprecision fallback is slow at these entry sizes. It is not an improvement.
+- **flatter** cannot be built: the box has no C/C++ compiler or cmake, and no GMP/MPFR/fplll headers.
+- **Benchmark:** box K = 47 at k = 10 (dimension 169, 2 GB PARI stack, about 1.1 GB RSS) **fails** after 612 s (bench47.out). The upper boxes need dimension ≥ 196–225.
+- **(2, 2), b = 1, full:** **≥ 20–30 core-hours**, and convergence at feasible dimensions is uncertain.
+- **(3, 2) and (2, 3), b = 1:** infeasible (predicted dimension up to 3660).
+- None of these runs has been launched.
