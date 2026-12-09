@@ -66,6 +66,12 @@ for k in range(4, 200):
     E_ = errs(cand)
     if E_ is not None and E_ <= Fr(1, 2): Pb = cand; break
 jl, jh = math.ceil(Jlo - Fr(1, 2)), math.floor(Jhi + Fr(1, 2))
+# root selection (director 22:27Z): the smaller-modulus root must have T = j + L W + 9 L (L - 1) > 0. With W > 0 and
+# L = P/3, L W + 9 L (L - 1) > P (P - 3), so |j| < P (P - 3) suffices; |j| <= max(|Jlo|, |Jhi|) + 1/2 on the band.
+# P (P - 3) increases for P >= 2, so checking at P_band covers every P >= P_band.
+Tsel = Pb is not None and max(abs(Jlo), abs(Jhi)) + Fr(1, 2) < Pb*(Pb - 3)
+print("root selection: max(|Jlo|, |Jhi|) + 1/2 < P_band (P_band - 3): %s" % Tsel)
+if not Tsel: Pb = None
 print("c1 = %.6g ; c2 = %.6g ; C0 = %.6g ; C2 = %.6g ; J(v) on band from %.4f to %.4f ; P_band (log10) = %s ; integer j from %d to %d (%d values)" % (
     float(c1), float(c2), float(C0), float(C2), float(Jlo), float(Jhi), "%.2f" % math.log10(Pb) if Pb else None, jl, jh, jh - jl + 1))
 print("PASS-R2A" if Pb else "FAIL-R2A")

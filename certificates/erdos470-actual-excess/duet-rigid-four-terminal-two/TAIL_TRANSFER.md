@@ -324,3 +324,179 @@ What remains of R2:
 - (R2b), per (class, j) in these ranges. That is about 200 to 400 j per class, roughly 1e5 to 2e5 pairs.
 - The large-lambda end is closed only by the inherited R365 bound.
 - (R1) is the finite box P < max(P0*, P_band).
+
+Root-selection check (director 22:27Z, added 2026-12-09 23:30Z). Step 3 needs the smaller-modulus root to have
+T = j + L W + 9L(L - 1) > 0, which holds when |j| < P(P - 3), since L W + 9L(L - 1) >= P(P - 3) on the section 8
+domain. r2a.py now asserts, exactly and for every class it reports, that
+
+    max(|Jlo|, |Jhi|) + 1/2 < P_band (P_band - 3).
+
+- The left side bounds |j| for every integer j it lists (j lies within 1/2 of [Jlo, Jhi]).
+- The right side increases with P for P >= 2, so checking at P_band covers every P >= P_band.
+- If the assertion fails, the script withholds PASS-R2A for that class.
+- The line "root selection: ... : True" in the sweep output records the check per class.
+
+The sweep was restarted from the start with this assertion (sweeps/r2a_sweep_0.out). The earlier 72-class output,
+which predates the assertion, is kept as sweeps/r2a_sweep_v1_0.out and is superseded.
+
+## 12. R2b: written specification of the per-(class, j) obligation (added 2026-12-09 23:30Z; specification only, not run)
+
+Director 22:24Z: write R2b as a specification, and do not start R1. Nothing below has been run beyond the probe
+noted at the end.
+
+### 12.1 Input, per class
+
+From Part 2 (runge3.py, runge3j.py, drive_pos.py, exc_pos.py) and model_sweep.py, symbolic in j:
+- F(P, x; j), the class model, and m.
+- c3(x), the P^3 coefficient of F. Its leading coefficient is 2(m + 81).
+- F = A3 c3 + B, from division in x over Q[P, j].
+- The branch slope lambda. It is a root of g_j(lambda) = 81 lambda^3 + 9 j lambda^2 + 9 j lambda - m, and
+  j = (m - 81 lambda^3)/(9 lambda (1 + lambda)).
+- a, b, c in Q(j), solving a + b lambda + c y1 = alpha1 in Q(j)(lambda) (runge3j.analyse).
+- Q0's coordinates q0(j), q1(j), q2(j) on the basis 1, lambda, lambda^2.
+- The class lists from drive_pos.analyse:
+  - bad: integer j >= 12 where a denominator vanishes or the data do not reduce;
+  - common: integer j >= 12 where q1 = q2 = 0;
+  - red: integer j >= 12 with g_j reducible.
+
+model_sweep.py already records these three lists per class. In the classes finished so far, bad and common are
+empty, and red has 0 to 3 entries.
+
+From R2a (section 11), per class: the integer range [jl, jh] and P_band.
+
+The quantities used, for each solution, are:
+- Q = A3 - a P - b Delta - c Y, with Y = (P^2 - 3P + j)/W and W = 3 Delta + d;
+- s = 1/P and w = Delta/P.
+
+### 12.2 Hypotheses to cite (auditor to check)
+
+H-Y. Y is an integer on every solution. Part 2's lattice argument already uses this. The certificate must cite
+where it is proved, not re-derive it here.
+
+H-lat. On integer P, x, j, A3 lies in (1/D_A) Z, where D_A is the lcm of the denominators of A3's coefficients
+(computed exactly). For fixed integer j, a(j), b(j) and c(j) are rationals. So Q lies in (1/D_j) Z with
+D_j = lcm(D_A, den a(j), den b(j), den c(j)).
+
+H-mem. The member equation is the model equation plus a tail term E, the e8 part of section 2's identity. On solutions,
+A3 = -(B + E)/c3, and |s^Deg E| <= eps(s) = sum_A beta_A s^(-A) on the band, with every A <= -8 (section 11, step 1).
+
+H-c3. c3(x) != 0 for real x >= 100. Certify this by an exact root bound or Sturm count, once per class.
+
+### 12.3 Per (class, j): steps and what each certifies
+
+For every integer j in [jl, jh]:
+
+S0. Route.
+- If j is in bad or common, record it as a separate obligation and stop. None has been seen so far.
+- If j is in red, go to S6.
+- Otherwise, confirm exactly that g_j has no rational root, using the rational root test over divisors of m with
+  denominators 1, 3, 9, 27 and 81. Then 1, lambda_j, lambda_j^2 is a Q-basis of Q(lambda_j).
+
+S1. lambda_j. g_j has exactly one positive root, since its coefficients change sign once.
+- Isolate it in a rational interval of width at most 2^-B by exact bisection on the sign of g_j.
+- B is chosen so that S2 and S5 have enough precision: about 2 log2(P_j) + 64 bits.
+
+S2. eta_j, a certified lower bound for dist(Q0(lambda_j), (1/D_j) Z).
+- Evaluate Q0 = q0 + q1 lambda + q2 lambda^2 at the rational q's by exact interval arithmetic on the S1 interval.
+- If the enclosure of D_j Q0 contains an integer, double B and repeat. This terminates, because Q0 is irrational:
+  q1 and q2 are not both zero, from S0.
+
+S3. Branch, as an analytic function, by Rouche.
+- Let G(s, w) = s^Deg F(1/s, (1 + w)/s), a polynomial with G(0, w) = -2(1 + w)^(n+1) g_j(w).
+- Choose radii rho1 and s1. On |w - lambda_j| = rho1 and |s| <= s1, certify by disc arithmetic that
+  |G(s, w) - G(0, w)| < |G(0, w)|.
+- Then G(s, .) has exactly one root w(s) in the rho1-disc for |s| <= s1, and w(s) is analytic there.
+
+S4. Exclusion on the real band.
+- For real 0 < s <= s1 and real w in [delta_K, LMAX] outside (lambda_j - rho1, lambda_j + rho1), certify
+  G(s, w) != 0. Use exact interval arithmetic: min |G(0, w)| > sup |G(s, w) - G(0, w)| + eps(s).
+- So every band solution with this j and P >= 1/s1 lies on this branch, up to the member perturbation (S5c).
+
+S5. C(j), by a Cauchy estimate.
+(a) Write Phi(s, w) = -s B/c3 - a - b w - c (1 - 3s + j s^2)/(3w + d s), as a ratio N_Phi/D_Phi of polynomials.
+    Certify that D_Phi != 0 on the closed polydisc |s| <= s1, |w - lambda_j| <= rho1. Then on the branch,
+    Q = Phi(s, w(s))/s for the model.
+(b) h(s) = Phi(s, w(s)) is analytic on |s| <= s1, with h(0) = 0 and h'(0) = Q0. This is Part 2's derivation;
+    check it numerically as a guard.
+    - Let M be the sup of |Phi| over the polydisc, from disc arithmetic on a boundary grid with a certified
+      modulus of continuity.
+    - Cauchy gives |h(s) - Q0 s| <= M (|s|/s1)^2/(1 - |s|/s1).
+    - So for real 0 < s <= s1/2: |Q_model - Q0| <= (2M/s1^2) s.
+(c) Members.
+    - The member root w_m satisfies |G(s, w_m)| <= eps(s). With g1 = inf |dG/dw| on the rho1-disc, this gives
+      |w_m - w(s)| <= eps(s)/g1.
+    - Q_member = Phi(s, w_m)/s - E/c3.
+    - So |Q_member - Q0| <= (2M/s1^2) s + Lw eps(s)/(g1 s) + |E/c3|, with Lw <= M/(rho1 - r) from Cauchy in w.
+    - Both added terms are O(s^7) or smaller. They fold into C(j) = 2M/s1^2 + 1 for s <= s_E, with s_E explicit.
+(d) Conclusion. Q_member lies in (1/D_j) Z (H-lat), and |Q_member - Q0| >= eta_j. So
+    P <= P_j := max(P_band, ceil(2/s1), ceil(1/s_E), ceil(C(j)/eta_j)).
+    No band solution with this j has P > P_j.
+
+S6. Reducible j.
+- g_j = (q lambda + p) h_j(lambda), with a negative rational root -p/q and h_j an irreducible quadratic whose
+  positive root lambda_j is the branch slope (exc_pos.check).
+- Replace Q by Lin = a P + b Delta + c Y, with (a, b, c) in the kernel of a + b lambda + c y1 = 0 over Q(lambda_j).
+- Lin's lattice is (1/D'_j) Z, with D'_j the lcm of the kernel's denominators. Its limit Lin0 is irrational
+  (exc_pos already checks this: the "irrational" flag).
+- S1 to S5 apply with the basis 1, lambda_j, and with Phi replaced by s Lin = a + b w + c (1 - 3s + j s^2)/(3w + d s).
+
+S7. Residual band [P_band, P_j), per (class, j), not member by member.
+- Every band solution with this j and P >= 1/s1 has an integer Delta with
+  |Delta - (lambda_j P + mu0 + mu1/P)| <= R/P + eps term, where R comes from S5's Cauchy bound applied to w(s)
+  itself. In particular, ||lambda_j P + mu0|| <= (|mu1| + R + 1)/P.
+- mu0 and mu1 are in Q(lambda_j). They are reduced exactly (runge3j.make) and evaluated by intervals.
+- Enumerate all multiples P of 3 in [P_band, P_j) that meet this inhomogeneous approximation condition. Use the
+  continued fraction of lambda_j (Ostrowski expansion of -mu0), in about log(P_j) steps, at the precision fixed in S1.
+- For each candidate, check exactly that Delta is an integer, that W | P^2 - 3P + j (H-Y), that t > 0, and that
+  D_j Q is the integer nearest D_j Q_model with |Q - Q0| <= C(j)/P.
+- Survivors are reported as explicit (class, j, P, Delta) records. They are not resolved here, since the member
+  equation is member-dependent.
+- Expected number of survivors: about 2(|mu1| + R + 1) ln(P_j/P_band) candidates before the divisibility check,
+  so very few after it.
+
+Optional sharpening of S5(d). For P >= 2 C(j) D_j, D_j Q is fixed at N0 = round(D_j Q0). With the next coefficient
+Q1 (from h''(0)/2), a solution needs Q1 s about N0/D_j - Q0.
+- If the signs disagree, there are no solutions beyond 2 C(j) D_j at all.
+- If they agree, P lies within an explicit window around Q1/(N0/D_j - Q0).
+This can cut P_j sharply, but it is not needed for correctness.
+
+### 12.4 Output record, per (class, j)
+
+The record holds:
+- class and j; the route (irreducible, red or separate);
+- the S1 interval for lambda_j (exact rationals); D_j; eta_j (exact rational lower bound);
+- s1, rho1, M, g1, s_E and C(j) (exact rationals);
+- P_j, the S7 candidate count, and the survivors;
+- PASS-R2B when S2 to S5 are certified and S7 has no survivors. Otherwise SURVIVORS (listed) or FAIL (reason).
+
+The per-class line also records D_A, the H-c3 check, and the R2a range used, by commit.
+
+### 12.5 Size and cost estimate (no run launched)
+
+Pairs. The R2a sweep so far gives 265 j per class on average, with a maximum of 406. Over 508 classes that is about
+1.35e5 (class, j) pairs, plus the red j.
+
+Probe (r2b_probe.py; floats; for sizing only, not certified):
+- Class (2,4,8) 711 (m = 68): D_A = 149^4, about 4.9e8. a, b and c have denominators free of j, so D_j = D_A for
+  every j.
+- (2,4,8) 117 (m = 32): D_A = 113^4.
+- (2,4,8) 237 (m = 47): D_A = 2^25.
+- At j = 35, 36, 100, 200 and 418 for class 711, eta_j is about 1e-11 to 7e-10, i.e. D_j eta_j about 0.005 to 0.36.
+So P_j is about C(j) D_j/(D_j eta_j), which is 1e10 C(j) to 1e12 C(j). That is far above P_band = 1e8, so S7 is needed
+for essentially every pair. S7's cost is logarithmic in P_j, which is why it uses continued fractions and not a scan.
+
+Cost:
+- Per class, once: symbolic reduction of mu0, mu1, Phi and G at symbolic j. That is seconds to minutes, like runge3j.
+- Per pair: S1 and S2 take milliseconds. S3 to S5 need disc arithmetic on G and Phi at fixed j: about 0.1 to 1 s if
+  done per pair, or one per-class bound uniform over the j-range. S7 takes milliseconds.
+- Total: about 4 to 40 CPU-hours if done per pair, less with per-class uniform bounds.
+
+Recommended first step, on approval only: a pilot on class 711's 384 values of j, checking S0 to S7 end to end before
+any sweep.
+
+### 12.6 What this does not cover
+
+- R1, the finite box P < max(P0*, P_band). Its sieve design comes first (director 21:39Z and 22:24Z).
+- Whether S7 survivors are genuine member solutions. Survivors would go to their own lane; none are known.
+- H-Y and H-mem, which are cited, not re-proved.
+- Z-data equality beyond the 12-member sample, H2, and R365, as inherited.
