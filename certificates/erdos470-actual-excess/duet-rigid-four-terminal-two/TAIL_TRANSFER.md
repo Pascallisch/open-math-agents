@@ -218,3 +218,57 @@ What this changes for the band: the open premise is now Delta > delta P with del
 below by about 1.3e-5), not 1e-100. On that band the ratio theorem's g_j(lambda) = 0 bounds j by about m/(9 lambda),
 of order 10^6 for class 711. The positive-ratio step of Part 2 is symbolic in j (it found no bad integer j >= 12,
 and only finitely many reducible j). So an effective band bound looks reachable, but it is not done.
+
+## 10. Narrowing the band, and the exact remaining effective obligation (added 2026-12-09 21:16Z; proposed)
+
+Rounding (director 20:35Z and 20:37Z). jr_sharp.py now has no floating-point step in any certified quantity.
+- sqrt(1201) is bounded above by 34655447/10^6, and the script asserts 34655447^2 > 1201 * 10^12.
+- CZ is an exact rational sum.
+- For a half-integer extra decay e = k/2, P0^e is bounded below by isqrt(10^12 P0^k)/10^6.
+- Cj's ceiling is taken on the exact rational.
+- The delta grid values are just chosen rationals; every condition is checked exactly at them.
+- The only floats left are in reported log10 values and the comparison-only crude P0.
+- The Rouche step keeps |r1| < R strictly, so the numerical P0 inequalities may be non-strict, as the director
+  notes.
+
+Splitting the w-range (band_narrow.py; jr_sharpw.py is jr_sharp.py restricted to w <= WB).
+- Pieces: I_i = (w_{i+1}, w_i] with w_i = 1201/2^i, plus the last piece [0, w_K].
+- jr_sharpw.py on w <= w_i gives delta_i, P0_i and K_i, with the full section 8/9 conclusion there. In particular
+  Delta >= sqrt(P/w_i) is used in place of sqrt(P/1201).
+- On I_i, v = 1/sqrt(w P) < 1/sqrt(w_{i+1} P) <= delta_i once P >= 1/(w_{i+1} delta_i^2).
+- So for P >= P0* = max_i max(P0_i, ceil(1/(w_{i+1} delta_i^2))), every point with w > w_K is covered.
+- What is left of the region is w <= w_K with v > delta_K, i.e. the band Delta > delta_K P.
+
+Class (2,4,8) 711 (sweeps/band_711.out): delta_K = 0.0178 from K = 13 pieces on, and P0* = 9.3e6. The constant K
+is about 3e9 on the widest piece and 760 near w = 0. The binding condition near w = 0 is c/(2 Ce1), the z-coefficient
+of E (condprobe.py). Sample classes: band_sample.out.
+
+Exact remaining obligation for an absolute effective onset, per class:
+
+(R1) Finite box: 3 <= P < P0* (P = 3L), sqrt(P/1201) <= Delta <= delta_K P, t > 0, j with
+     |j| <= Cj P/Delta. This is a finite search, but large: up to about P0*^2 delta_K / 6, about 2.6e11 (P, Delta) pairs (P a multiple of 3)
+     for class 711, each with at most one j. It needs a sieve (for example, integrality of Y = (P^2 - 3P + j)/W and of t),
+     not brute force.
+
+(R2) The band Delta > delta_K P for P >= P0*. The ratio theorem's top form 2 x^(n+1)[m P^3 - 81 Delta^3 - 9 j x P Delta]
+     gives 9 j lambda (1 + lambda) about m - 81 lambda^3. With lambda >= delta_K, j is at most about m/(9 delta_K), about
+     425 for class 711.
+     - (R2a) Effective bounds on lambda and j, uniformly in the members.
+       - From above, the inherited R365 bound gives 0 < Delta/P < (sqrt(37) - 5)/6, about 0.1805 (README, "Delta/P to
+         infinity is excluded"). It is explicit and does not depend on the heights.
+       - So the band is delta_K < lambda < 0.1805, and the top-form relation puts j at about 35 to 425 for class 711
+         (m = 68).
+       - An effective version needs an explicit bound for the lower-order terms of F relative to the top form on
+         this lambda-range. That is of the same cone type as jr_sharp, at fixed positive lambda, and is not done.
+     - (R2b) For each such j: g_j irreducible, |Q - Q0(lambda_j)| <= C(j)/P with C(j) explicit, and
+       dist(Q0(lambda_j), (1/D_j) Z) >= eta_j > 0. This gives P <= C(j)/eta_j. Reducible j use Lin instead (finitely many
+       per class, listed by Part 2).
+     - Part 2 already has the branch data symbolically in j, per class. C(j) needs one symbolic error bound per class,
+       of the same kind as jr_sharp. eta_j needs a certified high-precision evaluation per j (interval arithmetic).
+
+Cost estimate (no run launched):
+- (R2b): about 508 classes x up to a few hundred j, so 1e5 to 2e5 (class, j) pairs. Each needs milliseconds after
+  one symbolic C(j) per class (minutes). Total a few CPU-hours.
+- (R2a): analytic first, then per-class constants like jr_sharp. A few CPU-hours.
+- (R1): the dominant cost. It depends entirely on the sieve; without one it is infeasible. A design is needed before
+  any estimate is meaningful.

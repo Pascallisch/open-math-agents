@@ -6,6 +6,10 @@ delta is then the largest value on a log grid (ratio 10^(1/8)) with delta <= min
 c^2/(64 C0 Ce2(delta)), cf/(2 Cf(delta))): every condition of the jr_const proof holds at that delta, since each Ce
 increases with delta.  The h1_root conditions (delta_h) are sharpened the same way.  K, C2P, CZ, P0 recomputed at delta."""
 import sys
+from math import isqrt
+from fractions import Fraction as Fr
+SQ1201_UP = Fr(34655447, 10**6)   # 34655447^2 > 1201*10^12, so SQ1201_UP > sqrt(1201)
+assert 34655447**2 > 1201*10**12
 src = open('jr_const.py').read().split("Et = tdict(E)")[0]
 exec(src)
 def betas(terms, zdeg):
@@ -60,23 +64,24 @@ for (a, b, t8, t9, th, zk), co in Et.items():
     p_, q_ = a - M[0], b - M[1]
     e_ = Fr(p_ + q_) if q_ >= 0 else Fr(p_) + Fr(q_, 2)
     g = -e_ if g is None else min(g, -e_)
-    fac = delta**q_ if q_ >= 0 else Fr(WMAX)**Fr(-q_, 2) if q_ % 2 == 0 else Fr(math.ceil(math.sqrt(WMAX)*10**6), 10**6)**(-q_)
+    fac = delta**q_ if q_ >= 0 else Fr(WMAX)**((-q_)//2) if q_ % 2 == 0 else Fr(WMAX)**((-q_ - 1)//2)*SQ1201_UP
     C2P += abs(co)*T**(t8 + t9 + th)*fac
 Cjs = sp.Symbol('Cj')
 Zp = sp.Poly(sp.expand((A3 - aa*P - bb*(x - P) - k2*j**2 - k1*j).subs(x, P + dl)), P, dl, j)
 cYn = sp.Poly(sp.expand((cc*(P**2 - 3*P + j)).subs(x, P + dl)), P, dl, j)
-eZ = Fr(-10**9); CZ = 0
+eZ = Fr(-10**9); CZterms = []
 for poly_, shift in ((Zp, 0), (cYn, -1)):
     for (al, be, ga), co in poly_.terms():
         p_, q_ = al + ga, be - ga + shift
         e_ = Fr(p_ + q_) if q_ >= 0 else Fr(p_) + Fr(q_, 2)
         eZ = max(eZ, e_)
-        fac = sp.Rational(delta.numerator, delta.denominator)**q_ if q_ >= 0 else sp.Integer(WMAX)**sp.Rational(-q_, 2)
-        CZ += abs(co)*Cjs**ga*fac
+        fac = delta**q_ if q_ >= 0 else Fr(WMAX)**((-q_)//2) if q_ % 2 == 0 else Fr(WMAX)**((-q_ - 1)//2)*SQ1201_UP
+        CZterms.append((Fr(int(sp.Rational(abs(co)).p), int(sp.Rational(abs(co)).q))*fac, ga))
 Cjh = 8*C0p/c1
-CZv = sp.expand(CZ).subs(Cjs, sp.Rational(Cjh.numerator, Cjh.denominator))
+CZv = sum(cf_*Cjh**ga for cf_, ga in CZterms)   # exact rational upper bound for |Z| / P^3
 okAll = bool(delta) and g is not None and g > 3 and eZ <= 3
-P0f = max(float(Fr(WMAX*d*d, 4)) + 1, 100.0, 4806.0, float(Cjh) + 4 + abs(d),
+P0f = max(   # crude jr_const-style P0, reported for comparison only (float)
+    float(Fr(WMAX*d*d, 4)) + 1, 100.0, 4806.0, float(Cjh) + 4 + abs(d),
           math.sqrt(4*float(C2P)*float(CZv)/float(c)) if okAll else 0, (32*float(C2P)*float(C0)/float(c)**2)**0.2 if okAll else 0)
 log("sharp: delta (log10) = %s ; Ce0, Ce1, Ce2 (log10) = %s, %s, %s ; K (log10) = %s ; Cj = %.2f ; C2P (log10) = %s ; CZ (log10) = %.2f ; P0 (log10) = %.2f ; g = %s ; eZ = %s" % (
     lg(delta), lg(Ce[0]), lg(Ce[1]), lg(Ce[2]), lg(K), float(Cjh), lg(C2P), math.log10(float(CZv)) if okAll else -1, math.log10(P0f), g, eZ))
@@ -88,16 +93,17 @@ for (a, b, t8, t9, th, zk), co in Et.items():
     if zk != 2: continue
     p_, q_ = a - M[0], b - M[1]
     e_ = Fr(p_ + q_) if q_ >= 0 else Fr(p_) + Fr(q_, 2)
-    fac = delta**q_ if q_ >= 0 else Fr(WMAX)**Fr(-q_, 2) if q_ % 2 == 0 else Fr(math.ceil(math.sqrt(WMAX)*10**6), 10**6)**(-q_)
+    fac = delta**q_ if q_ >= 0 else Fr(WMAX)**((-q_)//2) if q_ % 2 == 0 else Fr(WMAX)**((-q_ - 1)//2)*SQ1201_UP
     grp[-e_ - g] += abs(co)*T**(t8 + t9 + th)*fac          # extra decay beyond P^-g (>= 0)
-CZup = Fr(math.ceil(float(CZv)*1.000001*10**6), 10**6) if okAll else None   # CZ rounded up (float with 1e-6 margin)
-base = max(Fr(WMAX*d*d, 4) + 1, Fr(4806), Fr(math.ceil(float(Cjh))) + 4 + abs(d))
+CZup = CZv   # exact rational (no float)
+base = max(Fr(WMAX*d*d, 4) + 1, Fr(4806), Fr(math.ceil(Cjh)) + 4 + abs(d))   # exact ceiling of the rational Cj
 P0s = None
 if okAll:
     for i in range(0, 8*40):
         cand = Fr(math.ceil(10**(i/8.0)))
         if cand < base: continue
-        C2Pc = sum(v_*cand**(-ex.numerator)*(1 if ex.denominator == 1 else Fr(1)) if ex.denominator == 1 else v_/Fr(math.floor(float(cand)**float(ex)*10**6), 10**6) for ex, v_ in grp.items())
+        # cand^-ex exactly for integer ex; for half-integer ex = k/2, divide by the exact lower bound isqrt(10^12 cand^k)/10^6
+        C2Pc = sum(v_/cand**ex.numerator if ex.denominator == 1 else v_/Fr(isqrt(10**12*int(cand)**ex.numerator), 10**6) for ex, v_ in grp.items())
         if cand*cand*c >= 4*C2Pc*CZup and cand**5*c*c >= 32*C2Pc*C0: P0s = cand; break
 log("sharp P0 (fixed point, log10) = %s" % (lg(P0s) if P0s else None))
 log("PASS-SHARP" if okAll and P0s else "FAIL-SHARP")
