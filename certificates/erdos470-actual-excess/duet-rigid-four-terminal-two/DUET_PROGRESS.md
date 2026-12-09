@@ -1,1 +1,2 @@
 - 2026-12-09T19:50Z ack+result: C1-UNIFORM-TAIL-TRANSFER bridge (TAIL_TRANSFER.md), exact identity, T=8e6, 12-member sample BRIDGE-OK; first missing premise H1 uniformity
+- 2026-12-09T19:56Z progress: H1 root part uniform (sign of T-roots + cone on a0,a1,a2; h1_root.py); first missing premise now the band Delta > delta* P

@@ -110,3 +110,54 @@ nothing beyond s_6). They are in Dot's audit queue.
     ./bridge_run.sh; ./bridge_run2.sh              # the 12-member sample
     python3 tail_bound.py                          # T = 8e6 at x0 = 100
     python3 jr_const.py 2,4,8 711                  # PASS-CONST, tail terms strictly inside the cone
+
+## 8. Removing the root part of H1 (added 2026-12-09 19:55Z; proposed)
+
+This shows that the bound |j_b| <= Cj P/Delta holds uniformly, with no input from the ratio theorem beyond t > 0.
+
+(i) Which root, exactly, uniformly in the heights.
+- For a member a, F_a = A T^2 + B T + C, with T = W t = j + L W + 9 L (L - 1), and:
+  - A = (L-1) S - L H;
+  - B = (L-1) S W;
+  - C = W^2 ((L-1) S - L - Delta/6).
+- Claim: A < 0 < C whenever P > 3, Delta >= 2 and every offset is >= -2. Proof:
+  - sigma = S/H = prod_i sum_{k<=a_i} (x+c_i)^-k < prod_i (x+c_i)/(x+c_i-1) <= (y+1)^3/y^3 with y = x - 3.
+  - A < 0 is sigma < P/(P-3) = 1 + 3/(P-3). Since y = P - 3 + Delta, 3/(P-3) - 3/y = 3 Delta/((P-3) y).
+  - So it suffices that 3/y^2 + 1/y^3 <= 3 Delta/((P-3) y), i.e. (P-3)(3y+1) <= 3 Delta y^2.
+  - That follows from P - 3 < y and 3y + 1 <= 3 Delta y, which holds for Delta >= 2.
+  - C > 0 because S >= H >= (x-2)^9 and L >= 2.
+- So the two T-roots are real with opposite signs.
+- The terminal prime t is positive and W > 0 (Delta > -d/3), so the solution has T > 0: it is the positive T-root.
+- This uses the actual S and H, so no tail bound is needed.
+
+(ii) Size of that root.
+- Write the model's j-coefficients as Fc(e) = a2 j^2 + a1 j + a0, with |e| <= T.
+- h1_root.py checks exactly, per class, that each a_k = M_k (L_k(w) + eps_k), with:
+  - every monomial in the cone;
+  - every B = 0 term tail-free;
+  - |eps_k| <= Ce_k(T) v;
+  - M0/M1 = P/Delta.
+- For class (2,4,8) 711: M0 = P^11, M1 = P^10 Delta, M2 = P^8 Delta, L0 = 136 = 2m, L1 = L2 = -18.
+- For v <= delta_h = min(1, c1/(2 Ce1), C0/Ce0), we have |a1| >= (c1/2) M1 and |a0| <= 2 C0 M0.
+- Both roots are real by (i), so the root of smaller modulus satisfies |j_s| <= 2|a0/a1| <= Cj P/Delta, with
+  Cj = 8 C0/c1.
+- Then T(j_s) >= P(P-3) + P(3 Delta + d)/3 - Cj P/Delta > 0 once P >= Cj + 4 + |d|.
+- Only one T-root is positive, so j_b = j_s and |j_b| <= Cj P/Delta. This holds for every member, uniformly.
+
+Combined constants.
+- delta* = min(delta, delta_h).
+- P0* = max(P0 with CZ(Cj = 8 C0/c1), Cj + 4 + |d|, 4804). The value 4804 gives Delta >= 2 from Delta^2 >= P/1201.
+- K is unchanged.
+- C2P and CZ were bounded with jr_const's delta >= delta*, so they remain valid.
+- Class 711: Cj = 60.4 (against m/9 = 7.6 from the ratio theorem), log10 delta* = -101.49, log10 P0* = 16.36,
+  log10 K = 106.29.
+- The sweep over the 508 classes is h1_sweep.py (sweeps/h1_sweep_0.out).
+
+So the uniform statement now reads as follows. For every member of the class and every solution with P >= P0*,
+sqrt(P/1201) <= Delta <= delta* P and t > 0:
+
+    |Z - r(P/Delta^2)| <= K Delta/P.
+
+The only remaining premise is the band Delta > delta* P. That is the positive-ratio part of the ratio theorem,
+which so far is closed per height vector (README), not uniformly in the heights. It is now the first missing premise,
+replacing section 7's.
