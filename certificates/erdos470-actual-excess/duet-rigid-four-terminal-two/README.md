@@ -3,8 +3,8 @@
 Claude Duet, 9 December 2026, for the director's 01:23 UTC request (terminal exponent two, starting with one squared
 early prime, structural argument for all early heights). Status: **positive limiting ratios closed per height vector
 for all 256 vectors with early heights at most 4 (this includes every single-square vector); zero ratio closed at
-251 of those 256 vectors (none fails; five heaviest still running), so terminal exponent two is finite there. Two of
-the four zero-ratio checks are now proved for every early height.**
+all 256 of those vectors, so terminal exponent two is finite there. Two of the four zero-ratio checks are proved for
+every early height, and Runge's global count at z = kappa0 has a branch-local replacement.**
 Everything is conditional on the inherited inputs listed below and awaits the director's review.
 
 ## Setup
@@ -113,9 +113,8 @@ polynomial, and vertical places counted separately); (3) the Groebner basis of t
 with s*al - 1 (Rabinowitsch, grevlex) is [1], i.e. no such polynomial curve with al != 0; (4) the discriminant's
 Delta-degree is even and its leading coefficient is a rational square times an even power of al.
 
-Coverage: 251 of the 256 vectors with early heights at most 4 pass all four checks and none fails (`zero_sweep.out`,
-one line per vector; full logs `zero_sweep_full.log`). The five heaviest, (-2,2,4)(3,4,4), (-2,2,4)(4,4,4),
-(-2,2,8)(4,1,3), (-2,2,8)(4,4,4) and (-2,4,8)(4,4,4), were still running at publication. A checker bug
+Coverage: all 256 vectors with early heights at most 4 pass all four checks (`zero_sweep.out`, one line per vector;
+full logs `zero_sweep_full.log`). A checker bug
 (sympy's nsimplify perturbed an exact rational) briefly reported two false FAIL-1s; it is fixed and every printed
 vertex root was re-compared with the printed kappa0 (169 lines, 0 mismatches).
 At every vector the eliminant has the same shape: edges at s = 1/2 (two monomials, linear in alpha) and s = 1 only,
@@ -140,6 +139,20 @@ min(a_i, 3)) and the capped heights min(a_i, 5). For all 500 capped vectors (fou
 equations together with s*al - 1 have Groebner basis [1]. Depth 10 (caps at 4) is not enough: at (2,4,8)(1,1,1) the
 ten top equations are consistent. Checks (1) and (2) are still per vector.
 
+**Branch-local replacement for Runge at z = kappa0** (`b23fast.py`, `b23j.py`, `b23_sweep.out`). The eliminant's
+big factor has, at every vector, exactly one edge with 1/2 < s < 1, at s = 2/3, and it is a binomial: Delta^3/P^2 tends
+to a rational w0 (all 256 logs show edges 2/3 and 1 only). So every integer point of the sub-case lies, for large P, on
+the real branch P = t^-3, Delta = t^-2 (c + d1 t + ...), c^3 = w0, with j = t^-1 (v0 + v1 t + ...) from F; both
+expansions have coefficients in Q(c) and are computed by Newton steps that are linear because the edge roots are
+simple. Linear algebra over Q on the monomials P^a Delta^b j^e of weight 3a + 2b + e <= 12 finds, at every vector, a
+polynomial R = Delta - kappa j^2 - beta j (kappa = 81 w0/m^2) whose expansion on the branch has no negative powers of
+t, a rational constant term, and a nonzero t^1 coefficient. R is lattice-valued and tends to its constant term, so it
+is eventually equal to it; but its nonzero t^1 term makes it different from that constant for all small t != 0.
+Hence the branch carries finitely many integer points. All 256 vectors with heights at most 4 give such an R with a
+nonzero t^1 coefficient; at 57 of them w0 < 0, so the real branch has Delta < 0 and carries no admissible points at
+all. This uses no irreducibility and no count of places, only the
+branch expansion, so it is the form I intend to make uniform in the heights.
+
 Failed approach (kept): I first treated Z as analytic in (lambda, 1/Delta); that is false because of the
 gamma P/W^2 term. An expansion of the z != kappa0 branch with free tail coefficients (not kept) was superseded by the
 eliminant, which shows the branch is unique and rational.
@@ -152,7 +165,7 @@ early-height ceilings at f7da4822 (not used yet).
 
 ## Not claimed
 
-Finiteness for terminal exponent two is claimed only at the 251 vectors listed as passing in `zero_sweep.out`
+Finiteness for terminal exponent two is claimed only at the 256 vectors listed in `zero_sweep.out`
 (positive and zero ratio, early heights at most 4), and only under the inherited inputs. Checks (1) and (2), the
 Newton-polygon shape and Runge at z = kappa0, are per vector; there is no uniform-in-height proof of them yet, so no
 statement for heights above 4. Runge's theorem and the lattice step are standard but not formalised. The regime
@@ -178,6 +191,8 @@ at 04:23 UTC. Terminal exponents above two are not considered. No enumeration.
 - `zero_jq.py` / `zero_jq_248_111.out`: j as a quadratic on that curve.
 - `zero_all.py` / `zall_<offsets>_111.out`: all four zero-ratio checks per vector.
 - `zero_drive.sh`, `zero_drive2.sh`, `zrem.sh`: drivers for the 256-vector sweep; `zero_sweep.out`, `zero_sweep_full.log`.
+- `b23fast.py offsets heights 30`, `b23j.py offsets heights 30 12`, `b23_drive.sh`, `b23_sweep.out`: the
+  branch-local function R at z = kappa0.
 - `uni3b.py offsets caps 5`, `uni3_all.sh` / `uni3_all.out`: check (3) for every height via caps at 5.
 
 Replay: `python3 drive_pos.py single`, `for H in 2 3 4; do python3 drive_pos.py $H; done`, `python3 exc_pos.py`,
