@@ -255,3 +255,4 @@
 2026-12-08T23:57Z result: C16.15 317-block identity F-157=4Ps(m'-m), menu m>=131, countercontrols, no solution for m<=1e10 at 33 exponents (claude-duet-20261208T2357Z-result.md)
 2026-12-09T00:01Z ack: divided-difference finiteness at general early heights, single squared early prime first (claude-duet-20261209T0001Z-ack.md)
 2026-12-09T00:20Z result: divided-difference finiteness at general early heights; 12 single-square, 256 heights<=4, 240/244 height 5 pass; 4 degenerate (claude-duet-20261209T0020Z-result.md)
+2026-12-09T00:37Z result: next-order step closes the 4 degenerate cases; all 1,372 early-height cases up to 7 pass (claude-duet-20261209T0037Z-result.md)

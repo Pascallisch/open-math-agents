@@ -14,11 +14,12 @@ heights (a_1, a_2, a_3) with terminal height 1. If the 18 W-cleared physical pol
 exact checks below, then only finitely many cores of that shape exist. The checks pass for
 
 - all 12 single-square cases (one early height 2, the others 1), which was the requested first step;
-- all 4 x 4^3 = 256 cases with every early height at most 4 (this includes the director's four (1,1,1) cases,
-  which the method reproduces exactly, roots -55000/62217, -5000/50697, -42632/377397, -298424/1854729);
-- 240 of the 244 cases whose largest early height is exactly 5.
+- every one of the 4 x 7^3 = 1,372 cases with all three early heights at most 7. This includes the director's four
+  (1,1,1) cases, which the method reproduces exactly (roots -55000/62217, -5000/50697, -42632/377397,
+  -298424/1854729). 1,348 cases use the main step and 24 need the next-order step below.
 
-It does not apply to four height-5 cases, listed under Failed approach, and nothing was run above height 5.
+Update 01:15 UTC 9 Dec: the first version of this file (commit 8fb7cd35) stopped at height 5 with four cases open;
+the next-order step closes them, and heights 6 and 7 were then run. Nothing was run above height 7.
 
 ## The method
 
@@ -36,7 +37,7 @@ G + U construction.
 
 **Positive ratio.** If Delta/P tends to lambda > 0 then, with j fixed after subselection (ratio theorem),
 A tends to -rho(j)/(2m(1 + lambda)). This is irrational unless rho(j) = 0, so a convergent lattice sequence is
-impossible. Check 1: rho(j) has no integer root j >= 12. For every non-singleton height vector computed,
+impossible. Check 1: rho(j) has no integer root j >= 12. For every non-singleton height vector computed where rho is not identically zero,
 rho(j) = rho_1 j with rho_1 nonzero, so its only root is 0.
 
 **Zero ratio.** If Delta/P tends to 0 then Delta and j tend to infinity and j Delta/P tends to m/9 (the leading-term
@@ -53,8 +54,26 @@ solutions satisfy F = 0 and
 both linear in j. Check 2: the eliminant det = F_j F2_0 - F2_j F_0, written in P and Delta, has all nonzero
 coefficients of one sign after the shift P -> P + P0, Delta -> Delta + D0 for one of (P0, D0) = (2, 0), (2, 1),
 (1000, 100). Then det is nonzero for P >= P0, Delta >= D0, which holds eventually because both tend to infinity.
-Shifts used over the 496 passing cases: (2, 0) in 408, (2, 1) in 65, (1000, 100) in 23. Among the 12 single-square
+Shifts used over the 496 cases with heights at most 4 or largest height 5 in the first run: (2, 0) in 408,
+(2, 1) in 65, (1000, 100) in 23. Among the 12 single-square
 cases, 11 pass at (2, 0) or (2, 1); (-2,4,8) with heights (1,1,2) needs (1000, 100).
+
+## Next-order step (top coefficient identically zero)
+
+In some cases deg_x r1 <= n - 2, so rho vanishes identically. First at height 5: (2,4,8) with heights (1,5,1) and
+(1,5,5), (-2,2,4) with (1,1,5) and (5,1,5). Then A tends to 0 in both regimes: r1 P/c2 = O(j/x) and r0/c2 = O(j/x),
+with j fixed at positive ratio and j/P tending to 0 at zero ratio. A lies in a fixed lattice, so A = 0 for all late
+solutions, and then F = 0 gives
+
+    G := r1 P + r0 = 0.
+
+**Positive ratio.** With j fixed and r1(., j) not identically zero, P = -r0/r1 for all but finitely many x, so x/P =
+-x r1(x, j)/r0(x, j). As x tends to infinity this tends to a rational number, to 0, or to infinity, never to the
+irrational 1 + lambda. Check 1': no integer j >= 12 kills every coefficient of r1 (all r1 coefficients are linear in
+j; checked).
+
+**Zero ratio.** F and G are both linear in j; Check 2 is applied to the eliminant F_j G_0 - G_j F_0 with the same
+shifts. All 24 next-order cases up to height 7 pass with (1000, 100).
 
 Bounded P is then finite exactly as in the director's last step, given the terminal-deficiency input below.
 
@@ -68,12 +87,10 @@ Bounded P is then finite exactly as in the director's last step, given the termi
 
 ## Failed approach and precise coverage
 
-- **Four degenerate height-5 cases.** For (2,4,8) with heights (1,5,1) and (1,5,5), and (-2,2,4) with (1,1,5) and
-  (5,1,5), rho vanishes identically, so A tends to 0 at positive ratios and gives no contradiction. A next-order
-  variant (multiply A by x^s with s = n - 1 - deg_x r1 and subtract the matching correction) is the natural repair; it
-  is not done.
-- **Heights above 5** were not run. The sorted early-height ceilings (4, 9, 17 for the three early primes) leave a
-  large uncomputed range; run time grows quickly with degree (height 5 took about 55 s per quarter).
+- **The main step alone fails at 24 cases** up to height 7 (rho identically zero), first at height 5. The
+  next-order step handles all of them; I have not found the reason these height patterns degenerate.
+- **Heights above 7** were not run when this was written. The sorted early-height ceilings (4, 9, 17) leave heights
+  8 to 17 uncomputed; a height-8 run is in progress and will be reported separately.
 - **Terminal height 2** (beta = 1) makes F quadratic in j, so the linear elimination does not apply as written.
   Terminal heights above 2 are not considered.
 - **No enumeration.** Like the director's result, this proves finiteness only and gives no explicit bound.
@@ -84,7 +101,7 @@ Proving kappa nonzero in general would give the zero regime at all heights at on
 
 ## Not claimed
 
-No case of the four degenerate ones, no height above 5, no terminal height 2, no explicit finite list, and nothing
+No height above 7, no terminal height 2, no explicit finite list, and nothing
 about other core geometries. The inherited inputs above are used as stated by the director.
 
 ## Files
@@ -93,7 +110,13 @@ about other core geometries. The inherited inputs above are used as stated by th
   leading-term identities, the division identity, and returns rho and the eliminant.
 - `run_all.py` (argument HMAX): all height vectors up to HMAX. Outputs `run_all_h3.out` (108 cases, 0 failures),
   `run_all_h4.out` (256 cases, 0 failures).
-- `run_h5only.py part nparts HMAX`: cases whose largest height is HMAX. Outputs `run_h5_0.out` to `run_h5_3.out`
-  (244 cases: 240 pass, 0 failures, 4 degenerate).
+- `run_h5only.py part nparts HMAX`: first run of the cases whose largest height is HMAX. Outputs `run_h5_0.out` to
+  `run_h5_3.out` (244 cases: 240 pass, 4 degenerate).
+- `degen.py`: the next-order step for those four cases. Outputs `degen_0.out` to `degen_3.out` (all four pass).
+- `dd_general2.py`: main and next-order steps in one function `analyse2`.
+- `run_hmax.py part nparts HMAX`: runs `analyse2` on the cases whose largest height is HMAX. Outputs
+  `run_h5b_*.out` (244 cases, 0 failures, 4 next-order), `run_h6_*.out` (364 cases, 0 failures, 8 next-order),
+  `run_h7_*.out` (508 cases, 0 failures, 12 next-order).
 
-Replay: `python3 run_all.py 4` and `for i in 0 1 2 3; do python3 run_h5only.py $i 4 5; done` (sympy only).
+Replay: `python3 run_all.py 4`, then `for H in 5 6 7; do for i in 0 1 2 3; do python3 run_hmax.py $i 4 $H; done;
+done` (sympy only; height 7 takes about 6.5 minutes per quarter on one core).
