@@ -94,6 +94,26 @@ x^-1 = w/X has w-order exactly 1. w^5 A and w^5 B are regular at w = 0 (L, W ~ 1
 By the identity, w^5 (G_member - G_7) = O(w^8). runge3 reads mu_0..mu_3 from w^4..w^7, so they are the model's for
 every lambda > 0. Samples at lambda = 7/5, 3/2 and 4/3 (branchsym_248_711_tail.out, branchsym_248_711_lam3_2.out, branchsym_248_711_lam4_3.out) agree: mu_0..mu_3 free of e8 and h, mu_4 involves e8.
 
+### Lemma C' (the branch data transfer; written 13:20Z)
+
+Lemma D gives, along (3,2), that the member's E and the model's E have the same graded pieces at depths 0..4 below
+the top, after removing the j-free prefactor. The branch data are then the model's by Hensel's lemma on E itself:
+
+- b23fast.py computes the Delta branch P = t^-3, Delta = t^-2 (c + u_1 t + ...) on the largest factor of E. Its top
+  (slope 2/3) edge is binomial, A c^(b0+3) + B c^b0, so c^3 = w0 = -B/A != 0 and c is a simple root. The coefficient
+  u_i is then fixed by the graded pieces at depth <= i, with the nonzero derivative 3 A c^(b0+2) (lag 0).
+- The branch is a germ of the curve E = 0, so it does not depend on which factor is used. The other factors of E
+  are a power of a factor bounded in Delta and a factor in x alone. Their initial forms along (3,2) are a power of
+  Delta and a power of P, so they add no nonzero root c and do not vanish on the branch. Solving E = 0 or the large
+  factor = 0 gives the same u_i. So the member's u_0..u_4 equal the model's even though its x-only cofactor differs.
+- b23j.py computes the j branch from F with lag 0 (co1 c != 0, asserted in the code), and v_i reads F's (3,2,1)-depth
+  <= i. The certificate puts F's tail at depth 15, so v_0..v_3 agree.
+- w0, kappa, beta, l and rho1 read u_0..u_3 and v_0..v_3 (UNIFORM_HEIGHT.md, Lemma C), so they are the model's.
+
+This removes the earlier per-class caveat in Lemma C ("vector and model agree through depth 4 is a computation"). For
+a model, that agreement now follows from model_cert's depth >= 5 check and Lemma D. The lag-0 conditions (binomial
+edge, co1 c != 0) are asserted in b23fast.py and b23j.py, so each class's run checks them.
+
 ### Applying it to this class
 
 1. Lemma A: A3 reads only s_1..s_6, so it is identical for all a >= 7 (a3sym2_248_711_tail.out).
@@ -136,7 +156,7 @@ This checks one instance of the step; it does not replace the argument.
 - Lemma D was written by Duet and has not yet been checked by anyone else. Dot holds the independent check of whether
   the weighted order guarantees that omitted terms cannot change a Newton edge. Lemma D is offered as the proof for
   Dot to check, and was earlier only a hand argument.
-- Lemma C's claim that w0, l and rho1 are read from (3,2)-depths <= 4 rests on the lag-0 solves in b23fast/b23j for
-  this class's model, which were run, not proved in general.
+- Lemma C' leans on UNIFORM_HEIGHT.md's statement that l and rho1 read only u_0..u_3 and v_0..v_3; that statement
+  comes from the structure of R = Delta - kappa j^2 - beta j in b23j.py and has not been audited independently.
 - rho1 is a floating value read from an exact R at two values of t; rho1 != 0 rests on that numeric margin.
 - Nothing here covers the other 507 cap-7 classes beyond the 8 already run, or the 608 bounded vectors of Part 1.
