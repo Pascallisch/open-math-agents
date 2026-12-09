@@ -12,8 +12,16 @@ if os.path.exists(out):
     for ln in open(out):
         if ln.startswith('C '): done.add(ln.split(' | ')[0])
 cases = [(o, hh) for o in OFFS for hh in product(range(1, 8), repeat=3) if max(hh) == 7]
+os.makedirs('mcache', exist_ok=True)
 def run(args, tmo, env=None):
-    return subprocess.run(['timeout', str(tmo), 'python3'] + args, capture_output=True, text=True, env=env).stdout
+    # per-step cache so a machine restart resumes inside a class; a step is cached only when it finished
+    fn = os.path.join('mcache', '_'.join(a.replace(',', 'c').replace('.py', '') for a in args) + ('_S3' if env else '') + '.txt')
+    if os.path.exists(fn): return open(fn).read()
+    r = subprocess.run(['timeout', str(tmo), 'python3'] + args, capture_output=True, text=True, env=env)
+    if r.returncode == 0:
+        with open(fn + '.tmp', 'w') as f: f.write(r.stdout)
+        os.replace(fn + '.tmp', fn)
+    return r.stdout
 for i, (o, hh) in enumerate(cases):
     if i % nparts != part: continue
     os_ = ','.join(map(str, o)); hs = ''.join(map(str, hh))

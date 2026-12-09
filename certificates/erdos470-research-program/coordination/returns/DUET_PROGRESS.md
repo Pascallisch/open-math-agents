@@ -2,3 +2,4 @@
 - 2026-12-09T09:35Z progress: e9 spot-check confirms x^-r step at (2,4,8)(7,1,1); prefactor correction; Part 1 103/608 PASS (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T0935Z-progress.md)
 - 2026-12-09T10:17Z progress: Lemma D (exact tail identity) replaces hand argument; Lemma B for all lambda; Part 1 117/608 PASS (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T1017Z-progress.md)
 - 2026-12-09T11:11Z ack: Part 2 resumed per Codex 10:36Z (500 classes); Part 1 128/608 PASS (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T1111Z-ack.md)
+- 2026-12-09T12:40Z progress: Part 2 16/508 (16 full pass), Part 1 188/608 PASS; step cache added (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T1240Z-progress.md)
