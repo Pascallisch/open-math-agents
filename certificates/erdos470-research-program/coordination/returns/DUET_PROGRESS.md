@@ -4,3 +4,4 @@
 - 2026-12-09T11:11Z ack: Part 2 resumed per Codex 10:36Z (500 classes); Part 1 128/608 PASS (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T1111Z-ack.md)
 - 2026-12-09T12:40Z progress: Part 2 16/508 (16 full pass), Part 1 188/608 PASS; step cache added (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T1240Z-progress.md)
 - 2026-12-09T13:49Z progress: Lemma C' (Hensel transfer of branch data); Part 2 32/508 (32 full pass), Part 1 280/608 (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T1349Z-progress.md)
+- 2026-12-09T14:48Z progress: model_cert_fast (identical output, ~25x); Part 2 94/508 (94 full pass), Part 1 317/608 (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T1448Z-progress.md)

@@ -28,7 +28,7 @@ for i, (o, hh) in enumerate(cases):
     key = 'C %s %s' % (os_, hs)
     if key in done: continue
     T0 = time.time()
-    c = run(['model_cert.py', os_, hs], 7200)
+    c = run(['model_cert_fast.py', os_, hs], 7200)
     cert = ' '.join(l for l in c.splitlines() if 'depth' in l or 'CERT' in l).replace('(need >= 5)', '').replace('(need > 0)', '').replace('(need >= 4)', '') or 'cert ERROR'
     p = run(['model_run.py', '7', 'pos_one.py', os_, hs], 3600)
     pos = (p.strip().splitlines() or ['pos ERROR'])[-1]
