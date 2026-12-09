@@ -1,0 +1,7 @@
+class (2, 4, 8) (7, 1, 1) m = 68 d = 19 kappa0 = -2371041312/492884401 ; E terms 2942 ; T = 8000000 [1s]
+vertex M = P^21 Delta^4 ; cone and tail-free L: True ; l1 = {0: Fraction(-2359860480, 492884401)} ; l0 = {1: Fraction(-30719393104242032640, 242935032749128801), 0: Fraction(-5595326688636149760, 242935032749128801)} [2s]
+c = 2359860480/492884401 ; C0 (log10) = 5.18 ; Ce0, Ce1, Ce2 (log10) = 99.26, 97.26, 95.86 [2s]
+f2 vertex P^8 Delta^1, limit {0: {0: Fraction(-18, 1)}}, cf = 18, Cf (log10) = 35.88, ok True [2s]
+delta (log10) = -101.49 ; K (log10) = 106.29 ; escape exponent g = 5 ; C2P (log10) = 25.91 ; branch exponent eZ = 3 [2s]
+CZ(Cj) has degree 2 in Cj; with Cj = |m|/9 + 1 = 77/9: CZ (log10) = 5.29 ; P0 (log10, before x0) = 15.56 [2s]
+PASS-CONST [2s]

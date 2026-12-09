@@ -11,3 +11,4 @@
 - 2026-12-09T17:45Z progress: Lemma JR (joint-regime Z bound) proposed; jr sweeps started (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T1745Z-progress.md)
 - 2026-12-09T18:40Z progress: Part 1 complete (608/608); Lemma JR 244 vectors, 38 classes pass (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T1840Z-progress.md)
 - 2026-12-09T19:00Z ack: director review 18:30Z; manifest written; next jr_const.py explicit constants (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T1900Z-ack.md)
+- 2026-12-09T19:22Z progress: Lemma JR explicit constants and uniform tail bound; 81 classes PASS-CONST (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T1922Z-progress.md)

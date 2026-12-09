@@ -103,3 +103,64 @@ Z itself (A3, a, b, c, kappa's) reads only s_1..s_6 (Lemmas A, E), so C4 is the 
 3. Coverage: heights <= 6 per vector as the sweep reaches them; infinite classes via jr_model.py plus the
    transfer above. Which classes have been run is listed in the return, not claimed beyond it.
 4. Not independently checked; Dot's audit of Lemmas C', D and E does not yet cover Lemma JR.
+
+## Self-contained implication with explicit constants (added 2026-12-09 19:25Z; proposed)
+
+Codex's 18:30Z review asked for a self-contained C1-C5 implication with explicitly bounded tail parameters and
+uniform error constants. Scripts: tail_bound.py, jr_const.py, jr_csweep.py (sweeps/jr_csweep_0.out).
+
+Setting. Fix a class (offsets c_i, caps). A member has a_i = cap_i where cap_i < 7 and a_i >= 7 where cap_i = 7, so
+N = sum a_i >= 9 and s_1..s_7 are the class's. Model Fc(P, x, j; e8, e9, h) = 18((L-1) xs (T^2+TW+W^2) - x^9 L T^2
+- h W^2 (L + Delta/6)), xs = x^9 sigma_7 + e8 x + e9.
+
+Step 0 (tail parameters, uniform in the heights; tail_bound.py). Fc(P, x, j; rho(x), 0, x^9/H) = (x^9/H) F_member,
+with rho(x) = x^8 (sigma - sigma_7). With t = 1/x, y_i = t/(1 + c_i t) is majorized coefficientwise by
+t/(1 - |c_i| t), so sigma by G(t) = prod (1-|c_i|t)/(1-(|c_i|+1)t), and |rho(x)| <= x^8 (G - G_7)(1/x), which is
+decreasing in x. Also |x^9/H| <= (x/(x-2))^9 for x >= 3. At x >= 100 both are <= T = 8 * 10^6 for all four
+offset triples (largest: 7.76e6 for offsets (2,4,8) and (-2,4,8)). So a root j_b of F_member is a root of Fc at
+tail values bounded by T.
+
+Step 1. Zk_z = W(A3 - aP - b Delta - kappa2 j^2 - kappa1 j - z) - c(P^2 - 3P + j) equals W (Z(j) - z) identically,
+so E = Res_j(Fc, Zk_z) = f2^2 W^2 (Z(j1) - z)(Z(j2) - z) whenever f2 = lc_j Fc != 0. The identity e2 = f2^2 W^2
+is asserted exactly in jr_const.py.
+
+Step 2 (exact constants; |.|_T = sum |coefficient| T^(degree in e8, e9, h)). With M the tail-free vertex and every
+term written as M u^A v^B:
+- every term has A <= 0, B >= 0; every term with B = 0 is tail-free and gives L = l1(w) z + l0(w) (no z^2);
+- c = min |l1| on [0,1201] > 0 and C0 = max |l0| (exact rationals; l1 is a constant in every class so far);
+- Ce_k = sum over B >= 1 terms of the z^k coefficient |.|_T 1201^(-A), so |eps_k| <= Ce_k v for v <= 1;
+- the same for f2: limit -18 in every class so far, error constant Cf;
+- C2P with |eps_2| <= C2P P^-5 on the region (each z^2 term: |P^p Delta^q| <= P^max(p+q/2, p+q) times delta^q
+  or 1201^(|q|/2)); C2P is computed with the delta below;
+- CZ(Cj) with |Z(j_b)| <= CZ P^3 when |j_b| <= Cj P/Delta and Delta >= |d|/2 (so W >= Delta).
+
+Step 3 (choice of delta, K, P0).
+- delta = min(1, c/(2 Ce1), C0/Ce0, c^2/(64 C0 Ce2), 9/Cf)  [cf = 18]
+- K = 2 Ce0/c + 2 C0 Ce1/c^2 + 128 Ce2 C0^2/c^3
+- P0 = max(100, 1201 d^2/4, (4 C2P CZ/c)^(1/2), (32 C2P C0/c^2)^(1/5)), with strict inequality in the last two
+
+Implication (proved from the above, no asymptotics). If P >= P0, sqrt(P/1201) <= Delta <= delta P, j_b is a real
+root of F_member and |j_b| <= Cj P/Delta, then
+
+    |Z(j_b) - r(w)| <= K Delta/P,   r(w) = -l0(w)/l1(w),   w = P/Delta^2.
+
+Proof.
+1. f2 = M_f(-18 + eta) with |eta| <= Cf v <= 9, so f2 != 0, and W != 0. The roots of E are therefore Z(j1), Z(j2),
+   and j_b is one of the j_i.
+2. E/M = (l1 + eps1) z + (l0 + eps0) + eps2 z^2 with |l1 + eps1| >= c/2, |l0 + eps0| <= 2 C0, |eps2| <= c^2/(64 C0).
+   On |z| = R = 8 C0/c, the linear part has modulus >= 2 C0, while |eps2 z^2| <= C0. By Rouché exactly one root r1
+   has |r1| < R, and r1 = -(l0 + eps0 + eps2 r1^2)/(l1 + eps1). This gives
+   |r1 - r(w)| <= 2|eps0|/c + 2 C0 |eps1|/c^2 + 128 |eps2| C0^2/c^3 <= K v.
+3. The other root has |r2| >= (c/2)/|eps2| - R >= c P^5/(2 C2P) - 8 C0/c, which is > CZ P^3 >= |Z(j_b)| for P >= P0.
+   So Z(j_b) = r1.
+
+Inputs still inherited (not effective here): H1 gives, eventually, |j_b| <= Cj P/Delta for any Cj > m/9 (we report
+CZ at Cj = |m|/9 + 1) and Delta/P <= delta; H2 gives Delta >= sqrt(P/1201).
+
+Size of the constants. Class (2,4,8) caps (7,1,1): c = 2359860480/492884401, log10 C0 = 5.18,
+log10 Ce0, Ce1, Ce2 = 99.3, 97.3, 95.9, log10 delta = -101.5, log10 K = 106.3, log10 P0 = 15.6. These are explicit
+but very crude: the factor 1201^(-A) is applied to every term. The binding condition is delta (v <= 10^-101), not
+P0. A sharper bound would split the w-range or use the actual size of u; this has not been done.
+
+Coverage of the constants: the classes listed in sweeps/jr_csweep_0.out with PASS-CONST at push time (running;
+about 6 s per class). The per-vector (heights <= 6) constants are not yet computed; there the tail is absent (T = 0).
