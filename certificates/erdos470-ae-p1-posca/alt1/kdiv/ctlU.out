@@ -1,0 +1,2 @@
+enum_u vs brute force: mismatches 0 / 20000
+planted toy solutions found: 110 / 110 ; must-fail (kmax=k-1) correctly missed: 110 / 110

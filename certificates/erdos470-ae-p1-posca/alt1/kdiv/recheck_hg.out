@@ -1,0 +1,5 @@
+b=1 k<=1000: invalid [] found [] intervals 20000
+role2 b=13 pair=[15, 17]: 100/100 VALID([]), others []
+role2 b=17 pair=[18, 25]: 100/100 VALID([]), others []
+role2 b=35 pair=[33, 40]: 100/100 VALID([]), others []
+role2 b=37 pair=[34, 64]: 100/100 VALID([]), others []

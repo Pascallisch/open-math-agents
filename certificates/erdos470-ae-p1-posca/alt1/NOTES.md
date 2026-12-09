@@ -68,3 +68,10 @@ Gap: no fixed modulus. The dependence on r and p is bilinear, the same obstacle 
 - kdiv/boxk.py, ctlBox.py (110/110 sound; wrong variant 0/110), run_box.py -> run_box.json, LEMMA_K2.md.
   b=1 48 -> 31; b=2 74->51; b=9 322->236; b=13 571->449; b=40 3801->3016. 4 pairs need role-2 HG cover (not run).
   Swapped-role Lemma S on its own closes nothing extra: in the blocking boxes κ1 ≈ κ2 (both blow up near θ and at the top boxes).
+
+## ~10:46 AM ET — role-2 cover, HG checker, Lemma U
+- No new Codex comments (latest 214321355; none on 0526f76474).
+- role2.py: the 4 role-2 pairs (b13 (15,17), b17 (18,25), b35 (33,40), b37 (34,64)) give 0 candidates for k'<=100, so they are CLOSED (~1 core-min).
+- hgcert.py + check_hg.py (independent). ctlHG controls pass. Re-check of b=1 k<=1000 cover (20000 intervals) and the role-2 covers: all VALID([]).
+- Lemma U (LEMMA_U.md): k ≡ k' ≡ 2A(q+R-1) mod D, q,R roots of a quadratic given (u,k). Controls ctlU pass.
+  b=1 31 -> 14 open; b=2..40 (cap 2^16) b40 3016->126. No hits. ~70 core-min total.

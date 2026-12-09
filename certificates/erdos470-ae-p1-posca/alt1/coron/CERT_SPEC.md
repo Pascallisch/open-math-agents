@@ -32,5 +32,10 @@ Claim: for core H_b and k in [1,K0], no q in [p1,qmax] has L(q)=Dq-2A dividing N
 (each then exactly rejected: L|N_k, R, primality, σ test). Stored per k: g1=gcd(D,2A), N'' (stripped), the HG lattice
 parameters and the output short vectors / candidate lists (run_all.jsonl, run_b1.jsonl). Re-check: recompute N_k, verify
 each candidate exactly; HG soundness is the same argument as C4/C5 in one variable (root of h over Z within |x|<X).
-Status: HG certificates are produced by hg2.hg_interval (P28-R, already reviewed); an independent one-variable checker on
-the same template as check_cert.py is the next item (not yet written).
+Producer: kdiv/hgcert.py (same algorithm as kdiv.hg_cover, records per interval r_lo,r_hi,B,m,t, the qflll combo, roots).
+Independent checker: kdiv/check_hg.py (no kdiv/hg2/PARI; exact ints, FLINT factor). Checks H0 (core, N_k, range), H1 (g1, N2
+stripping), H2 (brute window), H3 (contiguous intervals, tail: Dp*tail_lo-Ap > N2), H4 (B = min x', rows rebuilt, n||v||^2 < B^{2m},
+X^k | v_k, roots), and found-set equality.
+Controls (ctlHG.out): 4 planted divisors (window/early/middle/late) found; tampered combo, dropped interval, shrunk interval,
+false root, hidden root all INVALID. Re-check (recheck_hg.out): b=1 k=1..1000 (20000 intervals) all VALID([]); role-2 covers
+of the 4 pairs (400 covers) all VALID([]).
