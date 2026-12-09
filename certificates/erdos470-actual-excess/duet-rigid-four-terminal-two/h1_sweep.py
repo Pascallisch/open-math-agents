@@ -14,7 +14,7 @@ for i, (o, hh) in enumerate(cases):
     if key in done: continue
     T0 = time.time()
     r = subprocess.run(['timeout', '7200', 'python3', 'h1_root.py', ','.join(map(str, o)), ''.join(map(str, hh))], capture_output=True, text=True)
-    keep = [l.split(' [')[0] for l in r.stdout.splitlines() if l.startswith(('M0/M1', 'combined', 'PASS', 'FAIL'))]
+    keep = [l.split(' [')[0] for l in r.stdout.splitlines() if l.startswith(('k2 =', 'M0/M1', 'combined', 'PASS', 'FAIL'))]
     res = ' ; '.join(keep) if keep and keep[-1].startswith(('PASS', 'FAIL')) else 'ERROR ' + r.stderr[-200:].replace('\n', ' ')
     with open(out, 'a') as f: f.write('%s | %s | %.0fs\n' % (key, res, time.time() - T0))
 with open(out, 'a') as f: f.write('DONE\n')

@@ -120,14 +120,22 @@ This shows that the bound |j_b| <= Cj P/Delta holds uniformly, with no input fro
   - A = (L-1) S - L H;
   - B = (L-1) S W;
   - C = W^2 ((L-1) S - L - Delta/6).
-- Claim: A < 0 < C whenever P > 3, Delta >= 2 and every offset is >= -2. Proof:
-  - sigma = S/H = prod_i sum_{k<=a_i} (x+c_i)^-k < prod_i (x+c_i)/(x+c_i-1) <= (y+1)^3/y^3 with y = x - 3.
-  - A < 0 is sigma < P/(P-3) = 1 + 3/(P-3). Since y = P - 3 + Delta, 3/(P-3) - 3/y = 3 Delta/((P-3) y).
-  - So it suffices that 3/y^2 + 1/y^3 <= 3 Delta/((P-3) y), i.e. (P-3)(3y+1) <= 3 Delta y^2.
-  - That follows from P - 3 < y and 3y + 1 <= 3 Delta y, which holds for Delta >= 2.
-  - C > 0 because S >= H >= (x-2)^9 and L >= 2.
-- So the two T-roots are real with opposite signs.
-- The terminal prime t is positive and W > 0 (Delta > -d/3), so the solution has T > 0: it is the positive T-root.
+- Domain (corrected 2026-12-09 20:12Z, after the director's 20:03Z qualification): P = 3L with L a positive
+  integer and P >= 6 (so L >= 2), Delta a positive integer with Delta >= 2, x = P + Delta, every offset c_i >= -2,
+  and N = sum a_i >= 9. The earlier wording "P > 3" over real P was wrong: the director exhibits a non-integer
+  P = 3 + 10^-12 with Delta = 2 where C < 0. In the physical setting P is a multiple of 3, and P > 3 gives P >= 6.
+- Claim: on this domain, A < 0 < C. Proof:
+  - A < 0. sigma = S/H = prod_i sum_{k<=a_i} (x+c_i)^-k < prod_i (x+c_i)/(x+c_i-1) <= (y+1)^3/y^3, with
+    y = x - 3 >= P - 1 >= 5 (using x + c_i - 1 >= x - 3 > 0). A < 0 is sigma < L/(L-1) = P/(P-3) = 1 + 3/(P-3),
+    and P - 3 >= 3 > 0. Since y = P - 3 + Delta, 3/(P-3) - 3/y = 3 Delta/((P-3) y). So it suffices that
+    3/y^2 + 1/y^3 <= 3 Delta/((P-3) y), i.e. (P-3)(3y+1) <= 3 Delta y^2. That follows from P - 3 < y and
+    3y + 1 <= 3 Delta y, which holds for Delta >= 2 (since y >= 1).
+  - C > 0. C = W^2 ((L-1) S - L - Delta/6) with W = 3 Delta + d != 0 (below). L >= 2 gives (L-1) S >= S >= H >=
+    (x-2)^9, and x >= 8 gives (x-2)^9 >= 6^8 (x-2) > x > L + Delta/6. So C > 0 strictly.
+- So C/A < 0: the two T-roots are real, nonzero and of opposite signs, and A != 0 keeps the quadratic of degree 2.
+- The terminal prime t is positive and W > 0, so the solution has T = W t > 0: it is the positive T-root.
+- W > 0: W = 3 Delta + d with d = 9 - k a class constant, and Delta > |d|/3 on the region (Delta >= sqrt(P/1201)
+  and P > 1201 d^2/4, which is part of P0).
 - This uses the actual S and H, so no tail bound is needed.
 
 (ii) Size of that root.
@@ -138,15 +146,24 @@ This shows that the bound |j_b| <= Cj P/Delta holds uniformly, with no input fro
   - |eps_k| <= Ce_k(T) v;
   - M0/M1 = P/Delta.
 - For class (2,4,8) 711: M0 = P^11, M1 = P^10 Delta, M2 = P^8 Delta, L0 = 136 = 2m, L1 = L2 = -18.
-- For v <= delta_h = min(1, c1/(2 Ce1), C0/Ce0), we have |a1| >= (c1/2) M1 and |a0| <= 2 C0 M0.
+- Constants: c1 = min |L1| and c2 = min |L2| on w in [0, 1201] (both must be > 0); C0 = max |L0|, and C0' = C0 if
+  C0 > 0, C0' = 1 if L0 = 0 (zero constant handled explicitly). A zero Ce_k imposes no condition.
+- For v <= delta_h = min(1, c1/(2 Ce1), c2/(2 Ce2), C0'/Ce0): |a1| >= (c1/2) M1 > 0, |a2| >= (c2/2) M2 > 0 (the
+  model's j-quadratic keeps degree 2), and |a0| <= 2 C0' M0.
 - Both roots are real by (i), so the root of smaller modulus satisfies |j_s| <= 2|a0/a1| <= Cj P/Delta, with
-  Cj = 8 C0/c1.
-- Then T(j_s) >= P(P-3) + P(3 Delta + d)/3 - Cj P/Delta > 0 once P >= Cj + 4 + |d|.
+  Cj = 8 C0'/c1 (from j_s = 2 a0/(-a1 -+ sqrt(a1^2 - 4 a0 a2)), the sign chosen so the denominator has modulus
+  >= |a1|).
+- Then T(j_s) >= P(P-3) + P(3 Delta + d)/3 - Cj P/Delta > 0 strictly once P > Cj + 3 + |d| (we take
+  P >= Cj + 4 + |d|).
 - Only one T-root is positive, so j_b = j_s and |j_b| <= Cj P/Delta. This holds for every member, uniformly.
 
 Combined constants.
 - delta* = min(delta, delta_h).
-- P0* = max(P0 with CZ(Cj = 8 C0/c1), Cj + 4 + |d|, 4804). The value 4804 gives Delta >= 2 from Delta^2 >= P/1201.
+- P0* = max(P0 with CZ(Cj = 8 C0'/c1), Cj + 4 + |d|, 4806), and the statement uses P >= P0*. P >= 4806 > 4 * 1201
+  gives Delta^2 >= P/1201 > 4, so Delta > 2 strictly. P0 includes P > 1201 d^2/4, so Delta > |d|/2 and W > 0.
+- Resultant degree (director 20:07Z/20:08Z): jr_const.py asserts deg_j Fa = deg_j Zk = 2 before forming the fixed
+  quadratic Sylvester expression, so every class that passes has kappa2 != 0. h1_root.py also prints kappa2 and
+  requires it nonzero. W != 0 is shown above.
 - K is unchanged.
 - C2P and CZ were bounded with jr_const's delta >= delta*, so they remain valid.
 - Class 711: Cj = 60.4 (against m/9 = 7.6 from the ratio theorem), log10 delta* = -101.49, log10 P0* = 16.36,
