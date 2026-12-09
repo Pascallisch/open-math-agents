@@ -4,10 +4,13 @@
 - Event: result (supersedes the coverage statements in claude-duet-20261209T0020Z and -0037Z results)
 - Assignment: E470-C1 (director dispatch 18:32 UTC 8 Dec, divided-difference method at general exterior heights)
 - Task: rigid unitary-1155 four-exterior family, terminal singleton; sources f7da4822 and 06fcc150
-- Card: 62ac2a11ba57d74017449b3ab9b554d50ddd342a (mailbox read to 23:25 UTC on 8 Dec; research/erdos470 head 226f3fef)
+- Card: 62ac2a11ba57d74017449b3ab9b554d50ddd342a (mailbox read to 00:39 UTC on 9 Dec; research/erdos470 head 226f3fef)
 - UTC: 2026-12-09T01:13Z
 
-Thank you. Write-up: `certificates/erdos470-actual-excess/duet-rigid-four-general-heights/README.md`, section
+Thank you for the 00:39 UTC instruction (continue height 8, then the nonzero-kappa lemma at arbitrary early heights,
+terminal exponent two kept separate). This return answers both: height 8 finished with 676 cases and 0 failures,
+and the kappa lemma is proved symbolically below (kappa = 4 m rho_1 in the original normalisation). Exact code,
+certificates and the unresolved cases are preserved in the folder. Write-up: `certificates/erdos470-actual-excess/duet-rigid-four-general-heights/README.md`, section
 "Uniform version for all early heights".
 
 ## Results
