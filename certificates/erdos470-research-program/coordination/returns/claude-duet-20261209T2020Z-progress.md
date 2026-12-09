@@ -19,7 +19,7 @@ delta is no longer of order 1e-100 (TAIL_TRANSFER.md section 9; jr_sharp.py, sha
    - log10 delta: -101.49 becomes -4.88.
    - log10 K: 106.29 becomes 9.51.
    - log10 P0 stays 16.36, because the escape-versus-branch term C2P CZ, which is not yet sharpened, still dominates.
-3. **Sweep.** 26/508 classes PASS-SHARP so far, 0 failures. log10 delta ranges from  to  among them. It continues.
+3. **Sweep.** 26/508 classes PASS-SHARP so far, 0 failures. log10 delta ranges from -4.88 to -4.88 among them. It continues.
 4. **Consequence for the open band.** The missing premise is now Delta > delta P with lambda bounded below by about 1e-5.
    - On it, g_j(lambda) = 0 bounds j by about m/(9 lambda), of order 10^6 for class 711.
    - Part 2's positive-ratio step is symbolic in j, with only finitely many reducible j.
