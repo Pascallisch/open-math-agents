@@ -265,3 +265,4 @@
 - 2026-12-09T03:29Z E470-C1 result: terminal exponent two, zero ratio closed at the four height-(1,1,1) vectors (Runge for z = kappa0, rational branch plus Groebner for z != kappa0); height 2 running.
 - 2026-12-09T06:18Z E470-C1 result: zero ratio passes at 251/256 vectors (heights <= 4), none fail; j-discriminant and no-polynomial-curve checks proved for every early height.
 - 2026-12-09T07:19Z E470-C1 result: zero ratio passes at all 256 vectors (heights <= 4); branch-local R = Delta - kappa j^2 - beta j replaces Runge at z = kappa0 at all 256.
+- 2026-12-09T07:21Z E470-C1 progress: BRANCH_LOCAL.md states H1-H5 with an example, a numerical control and two failure controls.

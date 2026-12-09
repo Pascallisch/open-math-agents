@@ -68,3 +68,18 @@ if best:
     print("R =", sp.factor(R) if len(str(R)) < 600 else str(R)[:600])
 else:
     print("no nullspace vector with nonzero tail up to order", TAIL)
+# numerical control on the real branch: residuals of F and of the eliminant factor, and R - limit vs rho1 t
+import mpmath as mpm
+mpm.mp.dps = 60
+creal = mpm.cbrt(mpm.mpf(w0.numerator)/w0.denominator)
+def kev(e): return e[0] + e[1]*creal + e[2]*creal**2
+for tt in (mpm.mpf('1e-3'), mpm.mpf('1e-4')):
+    Pn = tt**-3; Dn = tt**-2*sum(kev(u[i])*tt**i for i in range(NT)); jn = tt**-1*sum(kev(v[i])*tt**i for i in range(NT))
+    Fv = sum(mpm.mpf(co.numerator)/co.denominator*Pn**a*Dn**b*jn**e for (a, b, e), co in fpts.items())
+    Fs = sum(abs(mpm.mpf(co.numerator)/co.denominator*Pn**a*Dn**b*jn**e) for (a, b, e), co in fpts.items())
+    Ev = sum(mpm.mpf(co.numerator)/co.denominator*Pn**a*Dn**b for (a, b), co in gpts.items())
+    Es = sum(abs(mpm.mpf(co.numerator)/co.denominator*Pn**a*Dn**b) for (a, b), co in gpts.items())
+    if best:
+        Rn = sum(mpm.mpf(int(sp.fraction(vec[ci])[0]))/int(sp.fraction(vec[ci])[1])*Pn**m[0]*Dn**m[1]*jn**m[2] for ci, m in enumerate(mons))
+        print("t = %s: |F|/scale = %s, |E|/scale = %s, (R - limit)/t = %s, rho1 = %s" % (mpm.nstr(tt, 3), mpm.nstr(abs(Fv)/Fs, 3),
+              mpm.nstr(abs(Ev)/Es, 3), mpm.nstr((Rn - kev(tl[0]))/tt, 12), mpm.nstr(kev(tl[1]), 12)))

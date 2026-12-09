@@ -1,0 +1,1 @@
+control curve (2s^3+s, 2s^2+1, s+3): nonzero branch coefficients beyond the leading one: 15 | monomials 102 nullspace dim 90 vectors with nonzero tail: 0 -> method correctly finds no R
