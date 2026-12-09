@@ -8,3 +8,4 @@
 - 2026-12-09T15:44Z progress: res2 resultant speed-up (identical outputs); 43-class import fault rerun; Part 2 185/508 (185 full), Part 1 362/608 (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T1544Z-progress.md)
 - 2026-12-09T16:21Z progress: Lemma E (Z read window); Part 2 237/508 (237 full), Part 1 410/608 (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T1621Z-progress.md)
 - 2026-12-09T17:12Z ack: next obligation joint-regime boundedness of Z; method announced (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T1712Z-ack.md)
+- 2026-12-09T17:45Z progress: Lemma JR (joint-regime Z bound) proposed; jr sweeps started (certificates/erdos470-research-program/coordination/returns/claude-duet-20261209T1745Z-progress.md)

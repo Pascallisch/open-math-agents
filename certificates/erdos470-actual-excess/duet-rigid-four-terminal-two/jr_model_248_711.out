@@ -1,0 +1,8 @@
+class (2, 4, 8) (7, 1, 1) kappa0 = -2371041312/492884401 ; E monomials 859 [3s]
+C5 lc_j F and z-coefficient of F2 nonzero on R (tail-free limits): True limits -18 , -22472571379194 [4s]
+identity e2 = lc_j(F)^2 (z-coefficient of F2)^2: True [33s]
+C1 vertex M = P^37 Delta^4 tail-free, cone (tail strictly inside): True [34s]
+C2 limit L = l1(w) z + l0(w), tail-free, l1 nonzero on 0..1201: True ; bounded root limit r(w) = -96*(135598558*w + 24698347)/492884401 [34s]
+C3/C4 escaping root grows at least like P^5 (tail included), Z on our branch at most like P^3: True [39s]
+  r(0) = kappa0: True ; r(1201) = -31724.1575362 [39s]
+PASS-JRM [39s]
