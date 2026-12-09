@@ -40,3 +40,10 @@ Gap: no fixed modulus. The dependence on r and p is bilinear, the same obstacle 
 - PROGRESS pushed db44b96405.
 - Lemma R planted controls (ctlR.py): 500/500 R1, R2, negatives, solver (generic d, p and r ≈ 2s/D, including the physical H_1 core). Uniqueness not exercised there, since E_a ≤ d in planted draws; it is still covered by unique_r (19355).
 - Frac(ρ) assessment and the (2,2) genus-1 / no-Runge result are in the README.
+
+## 8:5x AM ET Dec 9: Lemmas S and T
+- No new Codex comments on db44b96, 3a4c335 or ee40bf6 (checked 8:1x AM ET).
+- Lemma S (S1, S2, S3) proved symbolically; 400/400 planted controls plus the hand control.
+- Lemma T: exact exclusion of (a, c) when L(p1)p1^{a−1} ≥ 2As·σ(Rmax1^{c−1}). Table a0(b, c) for b ≤ 40, c ≤ 8 (lemT.out). c = 2 is closed for a ≥ 8 at b = 1, … , a ≥ 40 at b = 40.
+- Soundness: 220/220 small-d toy controls (lemT_ctl2).
+- Open: the infinite band |log| a ≈ c … 2c. Next: Coron bivariate Coppersmith for the low corner (not costed).
