@@ -11,14 +11,16 @@ W t = (L - 1) W + 9 L (L - 1) + j.
 
 **Proposition D (conditional on the inherited inputs listed below).** Fix one of the four offset triples and early
 heights (a_1, a_2, a_3) with terminal height 1. Then only finitely many cores of that shape exist, for every height
-vector except possibly four families with a height of at least 9 (listed in the uniform section). Evidence:
+vector (main step where Omega is nonzero, next-order step where Psi is nonzero, and an exact splitting argument for
+the four families where both vanish). Evidence:
 
 - the requested first step: all 12 single-square cases (one early height 2, the others 1);
 - exact certificates for every one of the 4 x 8^3 = 2,048 cases with all early heights at most 8, 0 failures
   (2,008 by the main step, 40 by the next-order step). This includes the director's four (1,1,1) cases, which the
   method reproduces exactly (roots -55000/62217, -5000/50697, -42632/377397, -298424/1854729);
 - a symbolic proof for all heights with n >= 3 outside the four families, reducing everything to two explicit
-  numbers Omega and Psi checked on finitely many classes, and agreeing with all 2,032 exact runs that have n >= 3.
+  numbers Omega and Psi checked on finitely many classes, and agreeing with all 2,032 exact runs that have n >= 3;
+- an exact splitting proof for the four families at every height, consistent with exact runs up to 14.
 
 History: commit 8fb7cd35 stopped at height 5 with four cases open; 2993fb77 added the next-order step and heights 6
 and 7; this version adds height 8 and the uniform argument. Finiteness for each fixed height vector does not bound
@@ -117,16 +119,38 @@ families: offsets (2,4,8) with heights (1, a, 1) or (1, a, b), and offsets (-2,2
 (a, 1, b), always with a, b >= 6.
 
 **Consequence.** Conditional on the inherited inputs below, every early-height vector with terminal height 1 gives
-only finitely many cores, except possibly in those four families once a height reaches 9. Vectors with n <= 2 are in
+only finitely many cores; the four families are closed separately below. Vectors with n <= 2 are in
 the explicit runs, and the four families are covered by the exact certificates for all heights up to 8 (height-8
 run below). This is finiteness for each fixed height vector; it does not bound the heights themselves, so finiteness
 of the whole family still needs a height bound from elsewhere.
 
-**Why the four families are special.** There a height of at least 6 sits on the prime whose infinite-height factor
-cancels: for (2,4,8) and heights (1, infinity, 1), U is exactly (x+4)(x+9)/((x+2)(x+8)). At finite height a the
-departure from that limit is of relative order X^(a+1), comparable with psi at order X^a, so the deciding coefficient
-sits at depth about a. A uniform proof there needs a computation with X^a kept as a separate small parameter and
-coefficients polynomial in a. Not done.
+**The four families, closed for every height (added 01:18 UTC 9 Dec; `families.py`, `families.out`).** In each
+family the large heights sit on primes whose geometric sums telescope, so F splits exactly by powers of y = x + c
+(and z), with pieces independent of the heights. The split identities are verified against the direct divisor-sum
+polynomial at three height vectors per family.
+
+- E1, offsets (2,4,8), heights (1, a, 1): S = (x+9)(y^(a+1) - 1), H = (x+2)(x+8) y^a with y = x + 4, so
+  F = y^a G1 + G0, G1 = -2(-56P^2 - 9Pjx - 60Pj + 168P + 9jx^2 + 117jx + 324j) has integer coefficients and G0 has
+  degree 4 in (P, x) and is linear in j.
+- E3, offsets (-2,2,4), heights (1, 1, a): the same with y = x + 4, S = (x-1)(y^(a+1) - 1), H = (x-2)(x+2) y^a.
+- E2, offsets (2,4,8), heights (1, a, b): (x+7) F = y^a z^b A11 - 6(P-3)(Px + 3P + j)(y^(a+1) + z^(b+1)) + A00 with
+  y = x + 4, z = x + 8, A11 integral, A00 of degree 3 in (P, x, j).
+- E4, offsets (-2,2,4), heights (a, 1, b): (x-3) F = y^a z^b A11 - 2(P-3)(3Px - P + 3j)(y^(a+1) + z^(b+1)) + A00 with
+  y = x - 2, z = x + 4.
+
+Along any infinite sequence of cores, j = O(x) and j > 0: j is bounded and at least 12 at positive ratio, and
+j theta tends to m/9 at zero ratio, so j = O(P/Delta). Then:
+
+- E1, E3 (a >= 6): if G1 were nonzero, |y^a G1| >= x^6 would exceed |G0| = O(x^4). So G1 = 0 and G0 = 0. Both are
+  linear in j, and their j-eliminant factors as W times a cubic: 3 Delta + 19 times a cubic for E1, Delta + 3 times a
+  cubic for E3. Each factor has all coefficients positive in (P - 3, Delta), so the eliminant is nonzero for P >= 3,
+  Delta >= 0. Contradiction.
+- E2, E4 (a, b >= 6): if A11 = 0, the middle term has size at least 2 P x * x^7 and cannot equal A00 = O(x^3); if
+  A11 is a nonzero integer, |y^a z^b A11| >= x^(a+b) exceeds the other terms, which are O(x^(max(a,b)+3)), because
+  min(a, b) >= 6 > 3. Contradiction either way.
+
+So each vector in the four families also gives only finitely many cores. The exact runs agree: the one-parameter
+families pass at heights 9 to 14 as well (`fam1.py`, `fam_runs_9_14.out`, 12 vectors, next-order step, 0 failures).
 
 ## Inherited inputs, not re-proved here
 
@@ -140,9 +164,9 @@ coefficients polynomial in a. Not done.
 
 - **The main step alone fails at 40 cases** up to height 8 (rho identically zero), first at height 5, exactly where
   Omega = 0. The next-order step handles all of them up to height 8.
-- **Four families remain open beyond height 8**: offsets (2,4,8) with heights (1, a, 1) or (1, a, b), and offsets
-  (-2,2,4) with heights (1, 1, b) or (a, 1, b), with a or b at least 9 (all of them pass exactly up to 8). There both
-  Omega and Psi vanish, and the deciding coefficient moves to depth about a.
+- **Four families where Omega = Psi = 0** (offsets (2,4,8) with heights (1, a, 1) or (1, a, b), offsets (-2,2,4)
+  with (1, 1, b) or (a, 1, b), a, b >= 6): the Laurent method stops there, because the deciding coefficient moves to
+  depth about a. They are closed instead by the exact splitting argument; the Laurent route was abandoned.
 - I have not re-derived which early heights the family allows, so per-vector finiteness is not finiteness of the
   family.
 - **Terminal height 2** (beta = 1, W t = L W + 9 L (L - 1) + j) is not covered, and the division step does not
@@ -159,7 +183,7 @@ Proving kappa nonzero in general would give the zero regime at all heights at on
 
 ## Not claimed
 
-Nothing for the four open families beyond height 8, no bound on the heights, no terminal height 2, no explicit finite list, and nothing
+No bound on the heights, no terminal height 2, no explicit finite list, and nothing
 about other core geometries. The inherited inputs above are used as stated by the director.
 
 ## Files
@@ -179,6 +203,8 @@ about other core geometries. The inherited inputs above are used as stated by th
 - `satur.py`: empirical check that rho depends only on heights capped at 5.
 - `uniform2.py` / `uniform2.out`: symbolic main step (rho, Omega, E_0..E_3 leading terms).
 - `uniform3.py` / `uniform3.out`: symbolic next-order step (Psi and the leading terms of det(F, A)/H).
+- `families.py` / `families.out`: split identities, integrality and eliminant certificates for the four families.
+- `fam1.py` / `fam_runs_9_14.out`: exact runs on the one-parameter families at heights 9 to 14.
 - `classes.py` / `classes.out`: Omega over the 500 capped classes, Psi over the refinements, and the cross-check
   against every exact run (2,032 with n >= 3 agree, 0 disagree).
 

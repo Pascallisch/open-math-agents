@@ -1,0 +1,4 @@
+E1 split verified; G1 integer; deg_(P,x) G0 = 4 ; j-eliminant factors with sign certificate from P >= [(-3*P + 3*x + 19, 2), (2*P**2*x**3 + 38*P**2*x**2 + 209*P**2*x + 268*P**2 - 6*P*x**3 - 114*P*x**2 - 617*P*x - 756*P + 3*x**3 + 39*x**2 + 108*x, 3)]
+E3 split verified; G1 integer; deg_(P,x) G0 = 4 ; j-eliminant factors with sign certificate from P >= [(-P + x + 3, 2), (2*P**2*x**3 - 2*P**2*x**2 - 11*P**2*x + 8*P**2 - 6*P*x**3 + 6*P*x**2 + 33*P*x - 36*P + 3*x**3 + 9*x**2 - 12*x, 3)]
+E2 split verified; A11 integer; A10 = -6*(P - 3)*(x + 4)*(P*x + 3*P + j) ; A01 = -6*(P - 3)*(x + 8)*(P*x + 3*P + j) ; A10/A01 = (x + 4)/(x + 8) ; deg_(P,x,j) A00 = 3
+E4 split verified; A11 integer; A10 = -2*(P - 3)*(x - 2)*(3*P*x - P + 3*j) ; A01 = -2*(P - 3)*(x + 4)*(3*P*x - P + 3*j) ; A10/A01 = (x - 2)/(x + 4) ; deg_(P,x,j) A00 = 3
