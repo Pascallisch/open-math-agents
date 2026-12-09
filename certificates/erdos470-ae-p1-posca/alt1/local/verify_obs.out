@@ -1,0 +1,17 @@
+(2, 2) m= 8 OBSTRUCTED | attained d: [2] | bigint sample ok: True
+(2, 2) m= 17 OBSTRUCTED | attained d: [1, 2, 4, 8, 9, 13, 15, 16] | bigint sample ok: True
+(2, 4) m= 8 OBSTRUCTED | attained d: [2] | bigint sample ok: True
+(2, 4) m= 17 OBSTRUCTED | attained d: [1, 2, 4, 8, 9, 13, 15, 16] | bigint sample ok: True
+(4, 2) m= 8 OBSTRUCTED | attained d: [2] | bigint sample ok: True
+(4, 2) m= 17 OBSTRUCTED | attained d: [1, 2, 4, 8, 9, 13, 15, 16] | bigint sample ok: True
+(6, 2) m= 8 OBSTRUCTED | attained d: [2] | bigint sample ok: True
+(6, 2) m= 17 OBSTRUCTED | attained d: [1, 2, 4, 8, 9, 13, 15, 16] | bigint sample ok: True
+(2, 5) m= 9 OBSTRUCTED | attained d: [0] | bigint sample ok: True
+(5, 2) m= 9 OBSTRUCTED | attained d: [0] | bigint sample ok: True
+(3, 3) m= 5 OBSTRUCTED | attained d: [0, 3] | bigint sample ok: True
+(3, 3) m= 13 OBSTRUCTED | attained d: [2, 3, 10, 11] | bigint sample ok: True
+(3, 4) m= 5 OBSTRUCTED | attained d: [0, 2] | bigint sample ok: True
+(3, 5) m= 7 OBSTRUCTED | attained d: [0, 1, 2, 4, 5] | bigint sample ok: True
+(3, 5) m= 9 OBSTRUCTED | attained d: [0] | bigint sample ok: True
+(2, 3) sample mod 4 constraint (q^a R^c = 3 mod 4 needed): A%4= 1
+(3, 2) sample mod 4 constraint (q^a R^c = 3 mod 4 needed): A%4= 1

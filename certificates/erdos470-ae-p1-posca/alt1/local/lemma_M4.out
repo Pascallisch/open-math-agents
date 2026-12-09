@@ -1,0 +1,2 @@
+A0 mod 4 = 1  x mod 4 = 1  sigma(7)= 8  s0 mod 8 = 0
+Lemma M4 verified for b=0..60 (and symbolically for all b): even-even pairs (2,2),(2,4),(4,2),(6,2) CLOSED; residue of F mod 8 is always 2 != 6

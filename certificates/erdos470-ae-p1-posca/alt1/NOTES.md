@@ -76,7 +76,7 @@ Gap: no fixed modulus. The dependence on r and p is bilinear, the same obstacle 
 - Lemma U (LEMMA_U.md): k ≡ k' ≡ 2A(q+R-1) mod D, q,R roots of a quadratic given (u,k). Controls ctlU pass.
   b=1 31 -> 14 open; b=2..40 (cap 2^16) b40 3016->126. No hits. ~70 core-min total.
 
-## ~11:40 AM ET — checkpoint (resumed after interruption)
+## ~11:39 AM ET — checkpoint (resumed after interruption)
 - New Codex comment 214345461 (16:29 UTC = 11:29 AM ET) on ee40bf6, addressed to Posca: Lemma U congruence and quadratic checked
   by director. Wants (1) an independently replayable proof/countercontrol for the remaining near-threshold boxes, stating exactly
   what remains uncovered, with certificates preserved; (2) the private-route and Lean toolchain readiness answer. No large run authorized.
@@ -87,20 +87,44 @@ Gap: no fixed modulus. The dependence on r and p is bilinear, the same obstacle 
   Controls: 110/110 toys found in role 1, role 2 and direct; I(j_true) contains q 110/110 (both roles); broken floor reconstruction misses 110/110.
   (The j<j_true "must-fail" is not valid on toys: the j-intervals overlap there. Replaced by the I(j_true) + broken-reconstruction checks.)
 - Per-box T closes (7,2) entirely, and (6,2) for K>=46 (block_map2 output).
-- ~11:55 AM ET: run_J.py 22 18 restarted under nohup (pid in ps). (2,2): direct closes K=0..21; K>=22 left.
+- ~11:43 AM ET: run_J.py 22 18 restarted under nohup (pid in ps). (2,2): direct closes K=0..21; K>=22 left.
   replay/replay_b1.py = independent replay (own core, boxes, ranges, κ, T, U via a Gauss-reduced 2-D lattice rectangle
   enumeration [a different algorithm from lemU's Euclid recursion], direct, j-scan) with an explicit UNCOVERED list.
   ctl_replay: lat_enum = brute force 20000/20000.
-- ~12:05 PM ET: ctl_replay_real: 2314/2314 real-size planted (u,k) found by the replay lattice enumerator; must-fail window misses 2314/2314.
+- ~11:49 AM ET: ctl_replay_real: 2314/2314 real-size planted (u,k) found by the replay lattice enumerator; must-fail window misses 2314/2314.
   Pushing an early PROGRESS (Lemma J + replay + controls + reply to 214345461). run_J still on (2,3).
-- ~12:20 PM ET: found j-scan cost bug (true cost = total interval length ≈ W_P·J/σ-scale, not J; role-2 near θ ~2^50). Two-phase capped scan in lemJ/replay; controls re-pass; run_J relaunched.
-- ~12:30 PM ET: run_J (DQ=22, JQ=18) done. CLOSED at b=1: (7,2) (per-box T, all 37 boxes); (4,3) (direct q-scan of 17 boxes K=1..17, no hit).
+- ~11:51 AM ET: found j-scan cost bug (true cost = total interval length ≈ W_P·J/σ-scale, not J; role-2 near θ ~2^50). Two-phase capped scan in lemJ/replay; controls re-pass; run_J relaunched.
+- ~11:53 AM ET: run_J (DQ=22, JQ=18) done. CLOSED at b=1: (7,2) (per-box T, all 37 boxes); (4,3) (direct q-scan of 17 boxes K=1..17, no hit).
   (4,4) left only K=5,6 (cost-model fallback bug: j' was picked over a cheap direct scan) → fix with fallback. No hits anywhere.
-- ~12:40 PM ET: fallback added (run_J, replay). (4,4) CLOSED (direct, 13 boxes). (3,5): K=39..41 j'-intervals > 2^22; K=42..45 open.
+- ~11:57 AM ET: fallback added (run_J, replay). (4,4) CLOSED (direct, 13 boxes). (3,5): K=39..41 j'-intervals > 2^22; K=42..45 open.
   b=1 now 11 open: (2,2),(2,3),(2,4),(2,5),(3,2),(3,3),(3,4),(3,5),(4,2),(5,2),(6,2). Independent replay of all 48 pairs running (nohup).
-- ~12:50 PM ET: LEMMA_J.md written. run_Jb.py (b param) running for b=2..10 on 3 cores (DQ=20, JQ=14, IQ=20); replay on 1 core. lemV_cost.out: Lemma V would need ~2^25-2^29 enumerations per pair for (3,3),(3,4),(3,5),(6,2) (needs C + card); κ>=D everywhere for (2,x) => Coron.
-- ~1:00 PM ET: independent replay (replay_b1.out, 79 s): 37/48 COVERED, 11 UNCOVERED, no hits. Matches the production runs.
+- ~11:59 AM ET: LEMMA_J.md written. run_Jb.py (b param) running for b=2..10 on 3 cores (DQ=20, JQ=14, IQ=20); replay on 1 core. lemV_cost.out: Lemma V would need ~2^25-2^29 enumerations per pair for (3,3),(3,4),(3,5),(6,2) (needs C + card); κ>=D everywhere for (2,x) => Coron.
+- ~12:04 PM ET: independent replay (replay_b1.out, 79 s): 37/48 COVERED, 11 UNCOVERED, no hits. Matches the production runs.
   272 uncovered boxes are listed exactly in replay/UNCOVERED_b1.json.
   Replay methods: EMPTY 1260, HG 524, U 324, DIRECT 195, T 140, J1 13, J2 8.
   b=2..10 (run_Jb: DQ=20, JQ=14): b2 18->15, b3 21->19, b4 23->22, b5 26->20, b6 29->28, b7 32->30, b8 36->33, b9 37->36, b10 40->40.
   Pushing RESULT. Round cost ≈ 1 core-h (incl. ~11 core-min lost in the stuck j'-scan before the cost-model fix).
+
+## 12:06 PM ET — TIMESTAMP CORRECTION
+- The checkpoint labels from the 11:39 AM session were estimated and ran ahead of the real clock (I wrote "~1:00 PM ET" when it was ~12:04 PM).
+  They have been re-labelled from file mtimes and commit times:
+  - 11:55 → 11:43 (ctl_replay.out 11:43:33)
+  - 12:05 → 11:49 (ctl_replay_real.out 11:49:10; commit 484e413272 11:49:35)
+  - 12:20 → 11:51
+  - 12:30 → 11:53 (run_J_b1.out 11:52:48)
+  - 12:40 → 11:57 (run_J_sel.out 11:57:22)
+  - 12:50 → 11:59 (LEMMA_J.md 11:59:35)
+  - 1:00 → 12:04 (replay_b1.out 11:58:42, run_J_b10.json 12:00:08; commit 38f83f9c58 12:04:39)
+  - 11:40 → 11:39
+- The return filenames were wrong the same way: posca-PROGRESS-20261209T170500Z → T164935Z (= 11:49:35 ET), and
+  posca-RESULT-20261209T180000Z → T170439Z (= 12:04:39 ET). Renamed with git mv; the contents are unchanged.
+- From now on, every timestamp comes from real `date` output.
+- 12:07 PM ET: Lean readiness test started in lean-ready/ (Mathlib v4.33.1 pin, partial cache for Mathlib.NumberTheory.ArithmeticFunction, watchdog 4 GB / 30 min).
+- 12:21 PM ET: Lean readiness: the full cache during lake update hit 5.5 GB (watchdog abort at 12:09:01). Deleted my partial cache; a targeted cache get Mathlib.NumberTheory.ArithmeticFunction.Misc gave 312 new + 667 cached files, .lake = 1953 MB, about 11 s. The smoke test (σ eval + multiplicativity) compiles: see compile.log.
+
+## 12:24 PM ET — FINDING: Lemma M4 (mod-4 obstruction) closes the even-even pairs
+- local/ctl_local (A<=300 toys): planted 0/1677636 obstructed (good). Must-fail found d=6 itself obstructed mod 8 and mod 16 for the real (2,2).
+- Elementary proof: σ(7)=8 | s for every b, so 2P ≡ 6 (mod 8) and P ≡ 3 (mod 4). H_b ≡ 1 (mod 4) for all b (A0 ≡ 1, x ≡ 1 mod 4). If es and eb are both even, q^es·R^eb is an odd square ≡ 1 (mod 4), so P ≡ 1 (mod 4). Contradiction.
+- CLOSED for every b: (2,2), (2,4), (4,2), (6,2) at b=1, plus all even-even pairs at every b. Verified independently in local/lemma_M4.py (b = 0..60, plus brute force mod 8).
+- Odd-exponent pairs pick up only a restriction: q^es·R^eb ≡ 3 (mod 4).
+- b=1 open pairs drop from 11 to 7: (2,3), (3,2), (5,2), (2,5), (3,3), (3,4), (3,5).
