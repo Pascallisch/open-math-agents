@@ -1,0 +1,2 @@
+toys 110 | 1<=j_true<=J (role1) 110 | role1 j-scan found 110 | role2 j-scan found 110 | direct found 110
+must-fail j<j_true: role1 missed 1 / 110  role2 missed 0 / 110

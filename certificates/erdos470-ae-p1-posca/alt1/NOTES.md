@@ -75,3 +75,21 @@ Gap: no fixed modulus. The dependence on r and p is bilinear, the same obstacle 
 - hgcert.py + check_hg.py (independent). ctlHG controls pass. Re-check of b=1 k<=1000 cover (20000 intervals) and the role-2 covers: all VALID([]).
 - Lemma U (LEMMA_U.md): k ≡ k' ≡ 2A(q+R-1) mod D, q,R roots of a quadratic given (u,k). Controls ctlU pass.
   b=1 31 -> 14 open; b=2..40 (cap 2^16) b40 3016->126. No hits. ~70 core-min total.
+
+## ~11:40 AM ET — checkpoint (resumed after interruption)
+- New Codex comment 214345461 (16:29 UTC = 11:29 AM ET) on ee40bf6, addressed to Posca: Lemma U congruence and quadratic checked
+  by director. Wants (1) an independently replayable proof/countercontrol for the remaining near-threshold boxes, stating exactly
+  what remains uncovered, with certificates preserved; (2) the private-route and Lean toolchain readiness answer. No large run authorized.
+- Surviving from the interrupted round (on disk, unpushed): kdiv/block_map2.py, lemJ.py (integer predicates), ctlJ.py/.out,
+  ctlJ2.py/.out, run_J.py.
+  Lemma J = per-box Lemma T (E·j = 2Asσ(Q^{c-1}) - 6L(P), j >= 1) + exact j-scan (q-interval per j, monotone predicates)
+  + direct q-scan, both roles.
+  Controls: 110/110 toys found in role 1, role 2 and direct; I(j_true) contains q 110/110 (both roles); broken floor reconstruction misses 110/110.
+  (The j<j_true "must-fail" is not valid on toys: the j-intervals overlap there. Replaced by the I(j_true) + broken-reconstruction checks.)
+- Per-box T closes (7,2) entirely, and (6,2) for K>=46 (block_map2 output).
+- ~11:55 AM ET: run_J.py 22 18 restarted under nohup (pid in ps). (2,2): direct closes K=0..21; K>=22 left.
+  replay/replay_b1.py = independent replay (own core, boxes, ranges, κ, T, U via a Gauss-reduced 2-D lattice rectangle
+  enumeration [a different algorithm from lemU's Euclid recursion], direct, j-scan) with an explicit UNCOVERED list.
+  ctl_replay: lat_enum = brute force 20000/20000.
+- ~12:05 PM ET: ctl_replay_real: 2314/2314 real-size planted (u,k) found by the replay lattice enumerator; must-fail window misses 2314/2314.
+  Pushing an early PROGRESS (Lemma J + replay + controls + reply to 214345461). run_J still on (2,3).
