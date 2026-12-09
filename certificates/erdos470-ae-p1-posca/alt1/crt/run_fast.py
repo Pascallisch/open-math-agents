@@ -15,7 +15,11 @@ if spec.startswith('left:'):
     if b==1:
         U=json.load(open('../replay/UNCOVERED_b1.json'))['uncovered'][str([a,c])]; Ks=[x['K'] for x in U]
     else:
-        L=[x for x in json.load(open('../kdiv/run_J_b%d.json'%b)) if x['pair']==[a,c]][0]; Ks=[x[0] for x in L['left']]
+        import os
+        if os.path.exists('../kdiv/run_J_b%d.json'%b):
+            L=[x for x in json.load(open('../kdiv/run_J_b%d.json'%b)) if x['pair']==[a,c]][0]; Ks=[x[0] for x in L['left']]
+        else:   # b>10: boxes still open after Lemma U (no J run)
+            L=[x for x in json.load(open('../kdiv/run_U_b%d.json'%b)) if x['pair']==[a,c]][0]; Ks=L['skipped_boxes']
     Ks=[K for K in Ks if K<=km]
 else: Ks=[int(x) for x in spec.split(',')]
 mods=[]

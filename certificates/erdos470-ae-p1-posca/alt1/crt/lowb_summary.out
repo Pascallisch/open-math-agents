@@ -1,0 +1,13 @@
+b 12 [2, 7] skipped(after U): 53 (K 4..56) closed now 33 REMAINING K 37..56 (20 boxes)
+b 12 [2, 13] skipped(after U): 8 (K 49..56) closed now 0 REMAINING K 49..56 (8 boxes)
+b 12 [3, 10] skipped(after U): 26 (K 24..49) closed now 13 REMAINING K 37..49 (13 boxes)
+b 12 [4, 7] skipped(after U): 18 (K 4..21) closed now 18 REMAINING NONE -> PAIR CLOSED
+b 12 [4, 9] skipped(after U): 14 (K 8..21) closed now 14 REMAINING NONE -> PAIR CLOSED
+b 12 [7, 2] skipped(after U): 44 (K 13..56) closed now 24 REMAINING K 37..56 (20 boxes)
+b 12 [13, 2] skipped(after U): 44 (K 13..56) closed now 24 REMAINING K 37..56 (20 boxes)
+b 13 [2, 3] skipped(after U): 53 (K 4..56) closed now 33 REMAINING K 37..56 (20 boxes)
+b 13 [2, 9] skipped(after U): 41 (K 16..56) closed now 21 REMAINING K 37..56 (20 boxes)
+b 13 [3, 2] skipped(after U): 53 (K 4..56) closed now 33 REMAINING K 37..56 (20 boxes)
+b 13 [3, 10] skipped(after U): 30 (K 20..49) closed now 17 REMAINING K 37..49 (13 boxes)
+b 13 [3, 14] skipped(after U): 4 (K 46..49) closed now 0 REMAINING K 46..49 (4 boxes)
+b 13 [9, 2] skipped(after U): 44 (K 13..56) closed now 24 REMAINING K 37..56 (20 boxes)

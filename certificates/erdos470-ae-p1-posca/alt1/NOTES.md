@@ -140,3 +140,8 @@ Gap: no fixed modulus. The dependence on r and p is bilinear, the same obstacle 
 - 1:17 PM ET: xref: G == N1 (P27 README:61; RESULT-20261208T011538Z). Split: 1384 pairs in inadmissible b; admissible 1425 = 239 N1v3 + 530 M4 + 483 other + 173 open. numba v2 fast path 6-7x over numpy (controls 60/60, 0 leaks, agree 60/60). Launched b=1 K=42..44 both pairs + small b (4,6,9,10) left K<=40, about 0.55 core-h.
 - 1:26 PM ET: (3,2) K=43/44 jobs died silently, likely OOM from CRT class array with frac4. Capped classes at 2^23 (64 MB) and re-ran under ulimit -v 3 GB. Controls re-run.
 - 1:37 PM ET: b=1 K=42..44 closed for both pairs. Small b: (4,(9,2)) and (9,(13,2)) fully closed, other small-b pairs have K<=40 closed. Open b<=40 now 171. Recost: K=45..56 about 150 core-h (2,3) and 1008 core-h (3,2) on the fast path. Stopping at about 1 core-h.
+- 1:38 PM ET: pushed RESULT 11279797eb
+
+## 1:38 PM ET — round start: top-box method (R=q+t), low-K boxes at other b; 2 cores, about 1 core-h
+- 2:07 PM ET: Top-box verdict: R=q+t is small only at the K=56 corner (t up to 2^55.9); for K<=54, R >> q. New Lemma UV: CRT on (u,v)=(q+R-1,qR) mod M with S_m about m classes (density about 1/m per prime) plus the k window from Lemma U, enumerated by Euclid. Controls 40/40, 0 leaks (k-window, wrong d). Bench K=56 2^40 slice: 10 us/class. Launched full K=56 (2,3),(3,2), est. 8 min each.
+- 2:21 PM ET: K=56 b=1 closed by Lemma UV for both pairs, 0 hits (569 s and 530 s). verify_uv: brute == enumerated on a 2^21 real sub-range (33/33, 23/23). Low-K: b=12 (4,7),(4,9) fully closed; b=12/13 others closed for K<=36. Open b<=40 now 169. Round compute about 0.85 core-h, of which about 0.25 wasted on a duplicate or hung control run.

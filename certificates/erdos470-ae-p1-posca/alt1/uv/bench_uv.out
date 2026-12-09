@@ -1,0 +1,3 @@
+{"pair": [2, 3], "K": 56, "log2Wu_full": 55.89, "log2_kmax_over_D": -0.31, "slice_log2": 40, "mods": [3, 4, 5, 7, 11, 13, 17], "sec": 1.2, "hits": [], "classes": 92160, "M": 1021020, "window_hits": 78476}
+{"pair": [2, 3], "K": 56, "log2Wu_full": 55.89, "log2_kmax_over_D": -0.31, "slice_log2": 40, "mods": [3, 4, 5, 7, 11, 13, 17, 19, 23], "sec": 430.4, "hits": [], "classes": 42301440, "M": 446185740, "window_hits": 189}
+{"pair": [3, 2], "K": 56, "log2Wu_full": 55.89, "log2_kmax_over_D": -1.0, "slice_log2": 40, "mods": [3, 4, 5, 7, 11, 13, 17], "sec": 1.1, "hits": [], "classes": 92160, "M": 1021020, "window_hits": 48544}
