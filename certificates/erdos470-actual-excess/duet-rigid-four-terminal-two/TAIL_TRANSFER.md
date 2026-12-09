@@ -202,9 +202,15 @@ Class (2,4,8) 711:
 | --- | --- | --- |
 | log10 delta | -101.49 | -4.88 |
 | log10 K | 106.29 | 9.51 |
-| log10 P0 | 16.36 | 16.36 |
+| log10 P0 | 16.36 | 5.50 |
 
-P0 does not change: it is set by C2P CZ (the escape-versus-branch comparison), which is not yet sharpened.
+P0 (sharpened 20:24Z). jr_const bounded the escaping-root coefficient by C2P P^-g, putting every monomial at the
+slowest decay g = 5. The dominant monomials in fact decay like P^-19 to P^-23 (c2p_probe.py), so jr_sharp.py
+writes C2P(P0) = sum beta_e P0^-(e - g) over the extra decay e - g >= 0. It takes the first P0 on a log grid
+(integers ceil(10^(i/8)), at least the base max(1201 d^2/4 + 1, 4806, Cj + 4 + |d|)) satisfying, exactly,
+P0^2 c >= 4 C2P(P0) CZ and P0^5 c^2 >= 32 C2P(P0) C0, with CZ rounded up from a float with a 1e-6 relative margin.
+Each C2P term decreases in P, so the conditions hold for every P >= P0. Half-integer extra decays are bounded with a
+rounded-down P0^e.
 
 Sweep over the 508 classes: sharp_sweep.py (sweeps/sharp_sweep_0.out).
 

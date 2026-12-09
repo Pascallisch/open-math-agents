@@ -2,3 +2,4 @@
 - 2026-12-09T19:56Z progress: H1 root part uniform (sign of T-roots + cone on a0,a1,a2; h1_root.py); first missing premise now the band Delta > delta* P
 - 2026-12-09T20:13Z ack+correction: section 8 domain P=3L>=6 (director's real-P counterexample accepted), zero constants, a2 nonvanishing, kappa2/W; h1 sweep restarted
 - 2026-12-09T20:20Z progress: jr_sharp (B-graded error bound): class 711 delta 1e-101 -> 1.3e-5, K 1e106 -> 3e9; sharp sweep running
+- 2026-12-09T20:26Z result: effective JR constants per class (711: delta 1.3e-5, K 3e9, P0 3.2e5); asked director about the effective band scope

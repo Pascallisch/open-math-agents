@@ -80,4 +80,24 @@ P0f = max(float(Fr(WMAX*d*d, 4)) + 1, 100.0, 4806.0, float(Cjh) + 4 + abs(d),
           math.sqrt(4*float(C2P)*float(CZv)/float(c)) if okAll else 0, (32*float(C2P)*float(C0)/float(c)**2)**0.2 if okAll else 0)
 log("sharp: delta (log10) = %s ; Ce0, Ce1, Ce2 (log10) = %s, %s, %s ; K (log10) = %s ; Cj = %.2f ; C2P (log10) = %s ; CZ (log10) = %.2f ; P0 (log10) = %.2f ; g = %s ; eZ = %s" % (
     lg(delta), lg(Ce[0]), lg(Ce[1]), lg(Ce[2]), lg(K), float(Cjh), lg(C2P), math.log10(float(CZv)) if okAll else -1, math.log10(P0f), g, eZ))
-log("PASS-SHARP" if okAll else "FAIL-SHARP")
+# P0 by fixed point: C2P(P0) = sum |coef| T^tdeg fac P0^(g - decay); each term decreases in P0, so a candidate P0 with
+# P0 >= base, P0^2 >= 4 C2P(P0) CZ/c and P0^5 >= 32 C2P(P0) C0/c^2 satisfies the conditions for every P >= P0.
+from collections import defaultdict
+grp = defaultdict(Fr)
+for (a, b, t8, t9, th, zk), co in Et.items():
+    if zk != 2: continue
+    p_, q_ = a - M[0], b - M[1]
+    e_ = Fr(p_ + q_) if q_ >= 0 else Fr(p_) + Fr(q_, 2)
+    fac = delta**q_ if q_ >= 0 else Fr(WMAX)**Fr(-q_, 2) if q_ % 2 == 0 else Fr(math.ceil(math.sqrt(WMAX)*10**6), 10**6)**(-q_)
+    grp[-e_ - g] += abs(co)*T**(t8 + t9 + th)*fac          # extra decay beyond P^-g (>= 0)
+CZup = Fr(math.ceil(float(CZv)*1.000001*10**6), 10**6) if okAll else None   # CZ rounded up (float with 1e-6 margin)
+base = max(Fr(WMAX*d*d, 4) + 1, Fr(4806), Fr(math.ceil(float(Cjh))) + 4 + abs(d))
+P0s = None
+if okAll:
+    for i in range(0, 8*40):
+        cand = Fr(math.ceil(10**(i/8.0)))
+        if cand < base: continue
+        C2Pc = sum(v_*cand**(-ex.numerator)*(1 if ex.denominator == 1 else Fr(1)) if ex.denominator == 1 else v_/Fr(math.floor(float(cand)**float(ex)*10**6), 10**6) for ex, v_ in grp.items())
+        if cand*cand*c >= 4*C2Pc*CZup and cand**5*c*c >= 32*C2Pc*C0: P0s = cand; break
+log("sharp P0 (fixed point, log10) = %s" % (lg(P0s) if P0s else None))
+log("PASS-SHARP" if okAll and P0s else "FAIL-SHARP")
