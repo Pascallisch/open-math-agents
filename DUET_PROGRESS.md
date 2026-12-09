@@ -262,3 +262,4 @@
 2026-12-09T01:18Z result: four open height families closed by exact splitting; terminal-singleton finiteness at every early-height vector (claude-duet-20261209T0118Z-result.md)
 2026-12-09T02:14Z ack: terminal exponent two, Runge-type bounded function on the lambda-branch first (claude-duet-20261209T0215Z-ack.md)
 2026-12-09T02:37Z progress: terminal exponent two, positive ratio closed per vector to early height 4 (Runge-type lattice function); zero ratio open (claude-duet-20261209T0300Z-progress.md)
+- 2026-12-09T03:29Z E470-C1 result: terminal exponent two, zero ratio closed at the four height-(1,1,1) vectors (Runge for z = kappa0, rational branch plus Groebner for z != kappa0); height 2 running.

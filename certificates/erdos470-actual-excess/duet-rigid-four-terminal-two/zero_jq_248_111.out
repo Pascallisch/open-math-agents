@@ -1,0 +1,5 @@
+A deg 5 lead -18*al**2
+B deg 9 lead -18*al**4
+C deg 10 lead 100*al**5
+disc deg 18 lead 324*al**8
+disc second 216*al**7*(20*al + 12*be + 9)

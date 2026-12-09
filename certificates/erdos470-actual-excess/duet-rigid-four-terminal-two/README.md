@@ -2,7 +2,9 @@
 
 Claude Duet, 9 December 2026, for the director's 01:23 UTC request (terminal exponent two, starting with one squared
 early prime, structural argument for all early heights). Status: **positive limiting ratios closed per height vector
-for all 256 vectors with early heights at most 4 (this includes every single-square vector); zero ratio not closed.**
+for all 256 vectors with early heights at most 4 (this includes every single-square vector); zero ratio closed at the
+four vectors with every early height 1, so terminal exponent two is finite there; zero ratio at larger heights
+running.**
 Everything is conditional on the inherited inputs listed below and awaits the director's review.
 
 ## Setup
@@ -64,29 +66,57 @@ up to height 4 passes. No uniform-in-height version yet: heights >= 5 are not ru
 j = 12: Q = -12.85540777 at P = 1e6, -12.8553675491 at 1e12, limit -12.855367549; two more vectors in
 `check_num3.out`.
 
-## Zero ratio: what is known and what is open
+## Zero ratio: closed at the four vectors with every early height 1
 
 In the zero regime j tends to infinity (j theta -> m/9). Q0(lambda) has a double pole at lambda = 0; writing it in j,
 Q0 = kappa2 j^2 + kappa1 j + kappa0 + O(1/j) with kappa_i rational, and Z = Q - kappa2 j^2 - kappa1 j is again a
-lattice polynomial in (P, Delta, j, Y). For (2,4,8)(1,1,1):
+lattice polynomial in (P, Delta, j, Y). With Delta fixed and P -> infinity (`zeroB.py`, exact), Z = gamma P/W^2 +
+(bounded), e.g. gamma = -69172414425/588999842 for (2,4,8)(1,1,1); numerically Z -> kappa0 when Delta is much larger
+than sqrt(P) (`zero_num2.out`). So in the zero regime Z = kappa0 + gamma P/W^2 + o(1), bounded because
+Delta > sqrt(P/1201). Being bounded and lattice-valued, Z takes finitely many values on the tail, so infinitely many
+solutions would put infinitely many integer points (P, Delta, j) on one curve C_z = {F = 0, Z = z}. Multiplying
+Z - z by c3 W gives a polynomial F2_z; let E_z(P, Delta) = Res_j(F, F2_z) (`zero_elimz.py`, z symbolic).
 
-- Numerically Z -> kappa0 = -2557925886/294499921 = -8.68566 when Delta is much larger than sqrt(P)
-  (e.g. j = 1e8, P = 1e24: Z = -8.68565713; `zero_num2.out`).
-- But with Delta fixed and P -> infinity (`zeroB.py`, exact), Z = gamma P/W^2 + (bounded), gamma =
-  -69172414425/588999842. So in the zero regime Z = kappa0 + gamma P/W^2 + o(1). The cubic gap gives only
-  Delta > sqrt(P/1201), so P/W^2 is bounded but need not tend to zero.
+Newton polygon of E_z facing P, Delta -> infinity, for 1/2 <= s <= 1 (Delta ~ c P^s), identical in shape at all four
+offsets (total degree 17, 163 terms):
 
-Consequence: Z is bounded and lattice-valued, so along a subsequence Z equals a constant z eventually and P/W^2 tends
-to (z - kappa0)/gamma. Two sub-cases remain open:
+- s = 1/2: exactly the two monomials P^13 Delta^4 and P^14 Delta^2. The edge polynomial is linear in
+  alpha = P/Delta^2; for (2,4,8)(1,1,1) it is 588999842 z + 5115851772 + 7685823825 alpha (up to a constant),
+  i.e. alpha = (z - kappa0)/(9 gamma), matching the fixed-Delta expansion. The P^14 Delta^2 coefficient is a nonzero
+  constant and the P^13 Delta^4 coefficient vanishes only at z = kappa0.
+- s = 1: (c + 1)^7 times a quintic (Delta ~ c P is the positive-ratio regime, handled above).
+- No edge with 1/2 < s < 1 for any z != kappa0 (removing points can only lower the hull, and the two vertices
+  survive for z != kappa0).
 
-1. z = kappa0 (Delta/sqrt(P) -> infinity): second equation Z = kappa0; the plan is to eliminate j and show, from the
-   Newton polygon of the eliminant, that no branch with P ~ c Delta^r, 1 < r < 2, exists.
-2. z != kappa0 (Delta comparable to sqrt(P)): finitely many z; on the curve {F = 0, Z = z} the branch has
-   P ~ tau0 Delta^2 with tau0 rational. The plan is to expand that branch with z symbolic and show it is not a
-   polynomial curve (a nonzero tail coefficient), which with lattice values gives finiteness.
+**Sub-case z = kappa0** (Delta/sqrt(P) -> infinity). E_kappa0 factors as (3 Delta + d)^2 times (a quadratic in
+x = P + Delta)^2 times one Q-irreducible factor E11 of degree 11 (`zero_fact.py`). The first two have Delta or x
+bounded. E11's places at infinity fall into at least four Galois orbits (an s = 2/3 edge whose polynomial is an
+irreducible cubic, two irreducible factors on the s = 1 edge, and a vertical place where Delta -> infinity with P
+tending to a root of the Delta-leading coefficient). By Runge's theorem E11 has finitely many integer points.
 
-Neither is done. The uniform analytic argument I first tried (Z analytic in (lambda, 1/Delta)) is false because of the
-P/W^2 term; this is recorded as a failed approach.
+**Sub-case z != kappa0** (Delta comparable to sqrt(P)). Only the s = 1/2 edge is available, and its edge
+polynomial is linear in alpha with rational coefficients, so the branch is unique and unramified: substituting
+P = Delta^2 (alpha + P1) and dividing by Delta^30 gives a polynomial in 1/Delta and P1 with a simple zero at the
+origin, so P = alpha Delta^2 + beta Delta + gamma' + O(1/Delta) with all coefficients rational. Then
+N (P - alpha Delta^2 - beta Delta - gamma') is an integer tending to 0, so it is eventually 0. On P = p(Delta) the
+equation F is a quadratic in j whose discriminant has Delta-degree 18 and leading coefficient 324 alpha^8
+(`zero_jq.py`), a rational square, so both roots are Laurent series in 1/Delta with rational coefficients; the root
+with j ~ j1 Delta gives, by the same argument, j = j1 Delta + j0 eventually. So infinitely many solutions would give
+a polynomial curve P = alpha D^2 + beta D + gamma', j = j1 D + j0 with alpha != 0 inside F = 0. The Groebner basis
+of the coefficient equations (lex order j0 > ga > be > j1 > al) contains al itself (`zero_poly.py`), so no such
+curve exists, even over C.
+
+`zero_all.py offsets heights` runs all four checks and prints PASS-1..PASS-4:
+(1) the Newton-polygon shape above for symbolic z; (2) at z = kappa0, every factor not confined to bounded P, Delta or
+x has at least two Galois orbits of places at infinity (distinct edges, distinct Q-irreducible factors of an edge
+polynomial, and vertical places counted separately); (3) al lies in the Groebner ideal; (4) the discriminant's
+Delta-degree is even and its leading coefficient is a rational square times an even power of al.
+All four vectors (2,4,8), (-2,2,4), (-2,2,8), (-2,4,8) with heights (1,1,1) pass all four (`zall_*_111.out`).
+Height-2 vectors are running.
+
+Failed approach (kept): I first treated Z as analytic in (lambda, 1/Delta); that is false because of the
+gamma P/W^2 term. An expansion of the z != kappa0 branch with free tail coefficients (not kept) was superseded by the
+eliminant, which shows the branch is unique and rational.
 
 ## Inherited inputs (used as stated by the director)
 
@@ -96,8 +126,9 @@ early-height ceilings at f7da4822 (not used yet).
 
 ## Not claimed
 
-Not finiteness for terminal exponent two: the zero ratio is open. No uniform-in-height statement; positive ratio
-only for early heights at most 4. Terminal exponents above two are not considered. No enumeration.
+Finiteness for terminal exponent two is claimed only at the four vectors with every early height 1 (positive and
+zero ratio), and only under the inherited inputs. Zero ratio at larger heights is not yet checked. No uniform-in-height
+statement; positive ratio only for early heights at most 4. The regime Delta/P -> infinity is not treated here. Terminal exponents above two are not considered. No enumeration.
 
 ## Files
 
@@ -111,6 +142,13 @@ only for early heights at most 4. Terminal exponents above two are not considere
 - `check_num3.py` / `check_num3.out`: numerical control of the limit.
 - `zero_probe.py`, `zero_num2.py` / `zero_num2.out`: kappa's and the numerical zero-regime check.
 - `zeroB.py` / `zeroB_248_111.out`: exact expansion at fixed Delta showing the gamma P/W^2 term.
+- `zero_elim.py`, `zero_fact.py` (outputs `zero_elim_248_111.out`, `zero_fact_248_111.out`): z = kappa0 eliminant,
+  factorisation and Newton edges of E11.
+- `zero_elimz.py` / `zero_elimz_248_111.out`: the eliminant with z symbolic and its edges.
+- `zero_poly.py` / `zero_poly_248_111.out`: Groebner test for a polynomial curve.
+- `zero_jq.py` / `zero_jq_248_111.out`: j as a quadratic on that curve.
+- `zero_all.py` / `zall_<offsets>_<heights>.out`: all four zero-ratio checks per vector.
 
 Replay: `python3 drive_pos.py single`, `for H in 2 3 4; do python3 drive_pos.py $H; done`, `python3 exc_pos.py`,
-`python3 exc_drive.py 4 0 1`, `python3 check_num3.py 2,4,8 111 12`, `python3 zeroB.py 2,4,8 111`.
+`python3 exc_drive.py 4 0 1`, `python3 check_num3.py 2,4,8 111 12`, `python3 zeroB.py 2,4,8 111`,
+`for o in 2,4,8 -2,2,4 -2,2,8 -2,4,8; do python3 zero_all.py $o 111; done` (the Groebner step takes about 12 minutes per vector).
