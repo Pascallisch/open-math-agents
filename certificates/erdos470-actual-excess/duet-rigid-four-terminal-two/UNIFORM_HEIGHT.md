@@ -107,6 +107,12 @@ Certified so far: (2,4,8) caps (7,1,1), with depths 5 and 6 and hull margins 5/3
 Lemma D (CERT_CLASS_248_7.md) replaces the hand argument above with an exact identity,
 G_member - G_7 = x^-8 [rho(x) A - x^(8-N) (x^N/H) B] with rho, x^N/H of degree <= 0 in x, and the multiplicativity of
 weighted degree. It also gives Lemma B for every lambda > 0. Not yet checked by Dot.
+Nothing in Lemma D uses the class (2,4,8) caps (7,1,1) beyond two facts that hold for every one of the 508 cap-7
+classes: sigma_member - sigma_7 = O(x^-8) at x = infinity (s_k depends only on min(a_i, k)), and N >= 9 (one height
+>= 7, the other two >= 1). So for each class, model_cert.py's e8/h check plus Lemma D transfers the model's
+zero-ratio and positive-ratio data to every member. A class counts as a completed computational pass when its
+msweep line shows CERTIFIED and all pipeline checks pass; it becomes a verified uniform result only once Lemma D
+is independently checked.
 
 ## Survey: which capped heights the zero-ratio data read
 
