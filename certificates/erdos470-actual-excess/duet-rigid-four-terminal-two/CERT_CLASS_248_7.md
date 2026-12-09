@@ -39,24 +39,68 @@ everywhere (w^(N+2) >= w^11 in Lemma B, depth 3N - 11 >= 16 in E).
 
 ## Why every higher exponent shares the model's conclusion
 
-1. Lemma A: A3 is the polynomial part of G/g3 at x = infinity and reads only s_1..s_6. Identical for all a >= 7.
-2. Lemma B: on the positive-ratio branch, s_k enters w^5 G first at w^k and 1/H at w^(N+2). runge3 uses mu_0..mu_3,
-   read at w^4..w^7. So they read s_<=7 only, and the positive-ratio conclusion (gcd, bad j, reducible j and the
-   irrationality of Lin) is the model's.
-3. Lemma C and the certificate: work with the degree valuation deg_s on Q(P, Delta, j) for the weights used ((3,2)
-   on (P, Delta), (3,2,1) on (P, Delta, j), and slope s in [1/2, 1]). In each of them deg_s(x) = deg_s(P + Delta) > 0
-   (3 along (3,2); 1 for s <= 1). Since deg_j Zfun = 2, Res_j(., Zfun) is homogeneous of degree 2 in F's
-   coefficients, so E_member - E_model is a sum of (model coeff) x (tail term) and (tail term) x (tail term)
-   contributions. Every tail term is the e8 term or the h term (at N = 9) times x^-r, r >= 0, with the same shape.
-   Multiplying by x^-r lowers deg_s by r deg_s(x) > 0. So if the e8 and h contributions sit at depth >= 5 along (3,2)
-   and strictly under the model's upper hull for 1/2 <= s <= 1, so do all deeper ones. The prefactor (18 H for a
-   member, 18 x^7 for the model) is j-free and comes out of the resultant squared. It is a polynomial in x = P + Delta
-   alone. For s < 1 its initial form is a power of P, so every edge just shifts. At s = 1 its initial form is
-   (P + Delta)^(2N) or (P + Delta)^14, a factor in x alone, which zero_all already splits off ("factor depending on
-   x only"); the remaining edge polynomial is the same.
-   model_cert.py checks exactly this for e8 and h, symbolically: CERTIFIED (cert_248_711.out).
-4. Hence the zero-ratio data of every member equal the model's: the same Newton edges and edge polynomials of E at
-   z = kappa0 and with z free, the same lag-0 solve, the same w0, l and rho1.
+### Lemma D (the tail identity; written 10:20Z, replaces the earlier hand argument)
+
+Fix a member with exponents (a,1,1), a >= 7, N = a + 2 >= 9. Let sigma_7 = 1 + s_1 x^-1 + ... + s_7 x^-7 (the
+truncated series used by the model) and G_7 the model's G. Write
+
+  A = (L - 1)(T^2 + TW + W^2),   B = W^2 (L + Delta/6),
+
+polynomials in (P, Delta, j) with x = P + Delta. Then, exactly, as rational functions,
+
+  G_member - G_7 = x^-8 [ rho(x) A - x^(8-N) q(x) B ],   rho(x) = x^8 (sigma - sigma_7),   q(x) = x^N / H.
+
+Both rho and q are rational functions of x alone with numerator degree <= denominator degree. This holds because
+sigma - sigma_7 = O(x^-8) at x = infinity and H is monic of degree N. No infinite sums appear.
+
+Let deg_w be the weighted degree on Q(P, Delta, j) for positive weights w, extended to the fraction field by
+deg(f/g) = deg f - deg g. It satisfies deg(fg) = deg f + deg g and deg(f + g) <= max(deg f, deg g). The initial
+form of x = P + Delta is P, Delta or P + Delta, never 0, so deg_w(x) > 0, and for a polynomial p in x alone,
+deg_w p(x) = (deg_x p) deg_w(x). Hence deg_w rho(x) <= 0 and deg_w x^(8-N) q(x) <= -(N-8) deg_w(x) <= -deg_w(x).
+
+**Resultant.** E(G) = Res_j(G, Zfun). Since deg_j Zfun = 2, this is a quadratic form Q in G's j-coefficients, with
+Zfun fixed. So
+
+  Q(G_member) = Q(G_7) + 2 Q(G_7, D) + Q(D, D),   D = G_member - G_7.
+
+The certificate polynomial (model_cert.py, Mx = 9) is x^9 times G_cert = G_7 + e8 x^-8 A - h x^-9 B, with e8 and h
+free. Its part that involves e8 or h is the sum of five pieces with distinct monomials in (e8, h):
+
+  x^-8 Q(G_7, A),   x^-9 Q(G_7, B),   x^-16 Q(A, A),   x^-17 Q(A, B),   x^-18 Q(B, B).
+
+So a monomial is "touched by the tail" exactly when it lies in the support of one of these five, and no cancellation
+between them is possible. By the two inequalities, deg_w of 2 Q(G_7, D) + Q(D, D) is at most the largest deg_w of
+the five pieces. This holds for every weight used: (3,2) on (P, Delta) for the depth, (1, s) for every slope s in
+[1/2, 1] for the upper hull, and (3,2,1) on (P, Delta, j) for F.
+
+So the certificate's three checks transfer to every member:
+
+- the tail part of Q(G_member) has (3,2)-depth >= 5 below Q(G_7)'s top;
+- for every s in [1/2, 1], deg_(1,s) of the tail part is strictly less than deg_(1,s) Q(G_7). This is what "strictly
+  under the upper hull" means, slope by slope; both sides are piecewise linear in s, which is why checking the
+  breakpoints suffices;
+- the same for F along (3,2,1), with depth >= 4.
+
+**Initial forms.** For each s in [1/2, 1], init_s Q(G_member) = init_s Q(G_7), so every edge and edge polynomial of
+the upper hull over that range agree. The prefactor (18 H for the physical F, 18 x^7 or 18 x^Mx for the model) is
+j-free, so it leaves the resultant squared. It is a polynomial in x alone, and its initial form is a power of
+init(x): a power of P for s < 1, so the hull only shifts, and (P + Delta)^k at s = 1, a factor in x alone, which
+zero_all splits off ("factor depending on x only"). Away from H = 0 (bounded x), the curves E = 0 and F = 0 are
+unchanged by the prefactor, so the branch data (w0, l, rho1), which Lemma C reads from depths <= 4 with lag-0
+solves, are the model's.
+
+**Positive-ratio branch (Lemma B, now for every lambda).** On that branch x = X(w)/w with X(0) = 1 + lambda != 0, so
+x^-1 = w/X has w-order exactly 1. w^5 A and w^5 B are regular at w = 0 (L, W ~ 1/w, T ~ 1/w^2, Delta ~ lambda/w).
+By the identity, w^5 (G_member - G_7) = O(w^8). runge3 reads mu_0..mu_3 from w^4..w^7, so they are the model's for
+every lambda > 0. Samples at lambda = 7/5, 3/2 and 4/3 (branchsym_248_711_tail.out, branchsym_248_711_lam3_2.out, branchsym_248_711_lam4_3.out) agree: mu_0..mu_3 free of e8 and h, mu_4 involves e8.
+
+### Applying it to this class
+
+1. Lemma A: A3 reads only s_1..s_6, so it is identical for all a >= 7 (a3sym2_248_711_tail.out).
+2. Lemma B as above: the positive-ratio conclusion (gcd, bad j, reducible j, irrationality of Lin) is the model's.
+3. Lemma D with the certificate (cert_248_711.out: F depth 15, E depths 5 and 6, margins 5/3 and 2): the zero-ratio
+   data of every member equal the model's. That means the same Newton edges and edge polynomials of E at
+   z = kappa0 and with z free, the same lag-0 solve, and the same w0, l and rho1.
 
 ## The class's conclusions (computed on the model)
 
@@ -89,9 +133,10 @@ This checks one instance of the step; it does not replace the argument.
 
 ## Not claimed
 
-- The valuation step in item 3 is a hand argument. Dot holds the independent check of whether the weighted order
-  guarantees that omitted terms cannot change a Newton edge; this file is the input for that check.
-- Lemma B's read window was computed at the fixed rational lambda = 7/5; the structural reason (s_k x^-k enters at
-  w^k) does not depend on lambda, but the run itself is a sample.
+- Lemma D was written by Duet and has not yet been checked by anyone else. Dot holds the independent check of whether
+  the weighted order guarantees that omitted terms cannot change a Newton edge. Lemma D is offered as the proof for
+  Dot to check, and was earlier only a hand argument.
+- Lemma C's claim that w0, l and rho1 are read from (3,2)-depths <= 4 rests on the lag-0 solves in b23fast/b23j for
+  this class's model, which were run, not proved in general.
 - rho1 is a floating value read from an exact R at two values of t; rho1 != 0 rests on that numeric margin.
 - Nothing here covers the other 507 cap-7 classes beyond the 8 already run, or the 608 bounded vectors of Part 1.

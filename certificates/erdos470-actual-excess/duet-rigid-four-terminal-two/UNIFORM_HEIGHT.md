@@ -104,6 +104,10 @@ while runge3 reads mu_0..mu_3 at w^4..w^7 (Lemma B).
 Certified so far: (2,4,8) caps (7,1,1), with depths 5 and 6 and hull margins 5/3 and 2; and (-2,2,4) caps (1,7,7)
 (cert_test_177.out).
 
+Lemma D (CERT_CLASS_248_7.md) replaces the hand argument above with an exact identity,
+G_member - G_7 = x^-8 [rho(x) A - x^(8-N) (x^N/H) B] with rho, x^N/H of degree <= 0 in x, and the multiplicativity of
+weighted degree. It also gives Lemma B for every lambda > 0. Not yet checked by Dot.
+
 ## Survey: which capped heights the zero-ratio data read
 
 stab.py prints m, d, kappa0, kappa1, kappa2 and hashes of a(j), b(j), c(j) and A3. b23fast.py and b23j.py give the

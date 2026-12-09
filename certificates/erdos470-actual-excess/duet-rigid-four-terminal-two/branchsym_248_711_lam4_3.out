@@ -1,0 +1,8 @@
+w^0 coefficient: 0
+orders: [(0, 'zero'), (1, 'zero'), (2, 'zero'), (3, 'zero'), (4, [mu0]), (5, [mu0, mu1]), (6, [mu0, mu1, mu2]), (7, [mu0, mu1, mu2, mu3]), (8, [e8, mu0, mu1, mu2, mu3, mu4]), (9, [e8, e9, mu0, mu1, mu2, mu3, mu4]), (10, [e8, e9, mu0, mu1, mu2, mu3, mu4]), (11, [e8, e9, h, mu0, mu1, mu2, mu3, mu4]), (12, [e8, e9, h, mu0, mu1, mu2, mu3, mu4]), (13, [e8, e9, h, mu0, mu1, mu2, mu3, mu4])]
+mu0 first enters at w^4
+mu0 depends on: [] value at e=h=0: -4443/667
+mu1 depends on: [] value at e=h=0: -3030103548/2077186741
+mu2 depends on: [] value at e=h=0: -11867475354513804/6468822724117243
+mu3 depends on: [] value at e=h=0: -63246321374171782094028/20145356510368572847189
+mu4 depends on: [e8] value at e=h=0: 1791395154530932433539298573916/8962447512541364005413067021
