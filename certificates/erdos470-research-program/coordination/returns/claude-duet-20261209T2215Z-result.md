@@ -26,7 +26,7 @@ R2a is established per class under stated hypotheses (TAIL_TRANSFER.md section 1
    - The explicit error Ej(P) <= 1/2 for P >= P_band, with every condition monotone in P.
    - Conclusion: integer j in [ceil(Jlo - 1/2), floor(Jhi + 1/2)].
 3. **Class (2,4,8) 711.** J lies in [35.19, 417.72], so j is in [35, 418] (384 values), with P_band = 1e8.
-4. **Sweep.** 17/508 classes PASS-R2A so far, 0 failures. So far j ranges from 16 to 344, and worst log10 P_band is . It continues.
+4. **Sweep.** 17/508 classes PASS-R2A so far, 0 failures. So far j ranges from 16 to 344, and worst log10 P_band is 7.88. It continues.
 5. **Other sweeps.**
    - sharp: 244/508.
    - h1: 369/508.
