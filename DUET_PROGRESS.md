@@ -269,3 +269,4 @@
 - 2026-12-09T07:41Z E470-C1 progress: Lemma A (A3 depends only on heights capped at 6, all heights); survey: zero-ratio data settle at caps 6, branch tail at 7.
 - 2026-12-09T08:08Z E470-C1 progress: Lemma B (positive-ratio branch reads caps 7) and Lemma C (z = kappa0 branch data read caps 7, N >= 6) at sample vectors.
 - 2026-12-09T08:19Z E470-C1 ack: announced the finite remainder (608 vectors with heights 5-6 directly, then 508 cap-7 models with certificates); Part 1 started.
+- 2026-12-09T08:49Z E470-C1 progress: model pipeline and per-class certificate (e8, h at x^-9) built; Parts 1 and 2 running.

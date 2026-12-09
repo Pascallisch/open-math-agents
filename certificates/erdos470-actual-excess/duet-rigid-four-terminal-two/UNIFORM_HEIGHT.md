@@ -76,6 +76,34 @@ min(a_i, 7) by Lemmas A and B.
 Per class, the depth claim (vector and model agree through depth 4) is a computation. It needs to be part of the
 per-model run, together with the 1/H depth.
 
+## The finite remainder and the per-class certificate
+
+A class with all caps below 7 is one vector. Every vector outside the 256 already done has a height 5 or more, so
+N >= 7. The remainder:
+
+- Part 1, sweep6.py: the 608 vectors with heights <= 6 and largest height 5 or 6, run with the per-vector code.
+- Part 2, model_sweep.py: the 508 classes with some cap 7 (so N >= 9). Each is run on its model 18 x^7 G_7 through
+  model_run.py. That script swaps the model in for the physical polynomial and relaxes runge3's degree assertion.
+  At (2,4,8) with caps (7,1,1), the model reproduces the vectors' data exactly: the stab.py digest, w0, l and rho1
+  are equal to those of (7,1,1) and (8,1,1).
+
+Certificate (model_cert.py), per class. The sigma tail after s_7 is written as a free symbol e8 times x^-8, and the
+1/H term as h x^-9. A deeper tail term e_k x^-k is the e8 term times x^-(k-8), with the same shape, and so is the
+1/H term at N > 9 (times x^-(N-9)). Res_j is at most quadratic in F's coefficients, because deg_j Zfun = 2. So each
+contribution of a deeper term to E is an e8, e8^2, h, h^2 or e8 h contribution divided by a power of x. That lowers
+its weighted degree in every direction used, so it suffices to check e8 and h:
+
+1. in F, the tail terms lie at depth >= 4 along (3, 2, 1) (the j branch reads depth <= 3);
+2. in E at z = kappa0, the tail lies at depth >= 5 along (3, 2) (Lemma C) and strictly below the model's upper hull at
+   every slope 1/2 <= s <= 1 (H2);
+3. the same for E with z free (check 1).
+
+The positive-ratio branch needs no per-class check. s_k enters w^5 G at w^k (k >= 8) and 1/H at w^(N+2) >= w^11,
+while runge3 reads mu_0..mu_3 at w^4..w^7 (Lemma B).
+
+Certified so far: (2,4,8) caps (7,1,1), with depths 5 and 6 and hull margins 5/3 and 2; and (-2,2,4) caps (1,7,7)
+(cert_test_177.out).
+
 ## Survey: which capped heights the zero-ratio data read
 
 stab.py prints m, d, kappa0, kappa1, kappa2 and hashes of a(j), b(j), c(j) and A3. b23fast.py and b23j.py give the

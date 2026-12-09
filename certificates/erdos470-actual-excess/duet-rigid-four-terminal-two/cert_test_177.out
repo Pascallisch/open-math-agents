@@ -1,0 +1,8 @@
+F: tail depth along (3,2,1) = 15 (need >= 4)
+E at z = kappa0: tail depth along (3,2) = 5 (need >= 5); hull margin over 1/2 <= s <= 1 = 5/3 (need > 0)
+E with z free: tail depth along (3,2) = 6 (need >= 5); hull margin over 1/2 <= s <= 1 = 2 (need > 0)
+CERTIFIED
+
+real	1m24.789s
+user	1m24.128s
+sys	0m0.152s
