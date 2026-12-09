@@ -82,3 +82,23 @@ There is no fixed modulus. ρ ≈ s/D + 2As/(D·L) is a linear-fractional functi
 - The size margins are core-specific. They come from A having 200–2000 bits with D ≪ A, which makes r ≈ p·(s/D)/(δ − 1) huge.
 - For a small or moderately deficient core, ρ and r are small. Then frac(ρ) < 1/r is not rare, and the exact per-(p, a) test is still O(1) but is no longer a near-certain exclusion.
 - So the method is a uniform O(1)-per-(p, a) test for every core. It is a proof of closure for no core yet. Closing a core needs the Diophantine bound above, and that bound depends on the continued fractions of s/D and 2A/D for that core.
+## Diophantine assessment of frac(ρ) (Dec 9, 2026; analytic, from the exact identities)
+For a ≥ 4, ρ = p·s/L − ε with 0 < ε < 1e-17, where L = D(p − θ), θ = 2A/D = s/D + 1.
+Write δ' = p − θ ∈ (~0.5, θ + 2). Then ρ ≈ T·p/δ', with T = s/D, and dρ/dp ≈ −T·θ/δ'².
+Since T·θ ≈ 1e34 and δ' ≤ θ ≈ 1e17, |dρ/dp| > 1 on the **entire** ordering range. Consecutive primes therefore move ρ by more than one unit, and frac(ρ) carries no continuity: no continued-fraction or "small-denominator" structure in p controls it.
+The c = 2 inequality r·Z < al + 6D(r−1) is roughly frac(ρ) < 1/ρ. Its heuristic expected count over primes p is
+  Σ_p δ'/(Tθ) ≈ θ/(2T·ln p) ≈ 0.013.
+**Conclusion:** the inequality alone cannot give a closure. Even a perfect Diophantine lower bound on frac(ρ) would only show that a few exceptional p might exist. A closure must use the **exact** condition of Lemma R, (r+1) | (E_a(p) − 6) with cofactor Z/D, whose heuristic probability is ~1/al per (p, a).
+
+## (a, c) = (2, 2) is a genus-1 curve (c22.py, exact)
+- In Lemma R form, F(p, r) = E_2(p)σ(r²) − 2A p²σ(r) − 6 = 0. This equals deficiency(P) − 6, is symmetric in p ↔ r, and has bidegree (2, 2).
+- With y = 2E_2(p)r − sσ(p²), we get y² − Q(p) = 4E_2(p)·F, where Q(p) = s²σ(p²)² + 4E_2(p)(sσ(p²) + 6) is a quartic.
+- So solutions are integer points on the genus-1 quartic y² = Q(p). Siegel gives finiteness for each b.
+- Runge's method needs lc(Q) = s(s + 4D) = (2A − D)(2A + 3D) to be a square. **It is not a square for any b ≤ 400**, so Runge does not apply.
+- Elliptic-logarithm or Baker methods need the Mordell–Weil group of a curve whose coefficients have 400+ digits. Rank and generators are not computable with box tools, because the conductor would have to be factored.
+
+## Next idea
+Use the exact divisibility (r+1) | E_a(p) − 6, with r+1 = ⌊ρ⌋ + 2 forced, for a ≥ 3. For a ≥ 4 we have ρ ≈ ps/L with error below 1e-17, so r+1 = ⌈ps/L⌉ + 1 exactly, a rational function of p.
+- Clearing L gives (ps + L·k)·m = L·(E_a(p) − 6), where k ∈ {0, 1, 2} absorbs the ceiling and m = Z/D.
+- For fixed k and a this is a curve in (p, m). A uniform obstruction would come from L | ps·m. Since gcd(L, p) | 2A and L | ps − (s/D)L·D ..., this reduces to L | 2As·m/D-type conditions.
+- This has not been worked out yet.

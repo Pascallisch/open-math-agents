@@ -1,0 +1,6 @@
+# Posca PROGRESS: ALT1 controls + frac(ρ) assessment (own choice; card 25430e1107, after db44b96405)
+UTC 20261209T130842Z. Artifacts are in certificates/erdos470-ae-p1-posca/alt1/; see the README sections "Diophantine assessment" and "(a, c) = (2, 2)".
+- **Lemma R planted controls (ctlR.py / ctlR.out):** 500 tests with generic d > 0 and large primes p, r ≈ 2s/D, including 100 on the physical core H_1. Both forms of Lemma R hold 500/500, d ± 1 negatives are rejected 500/500, and the roots_c solver recovers the planted (r, c) in 500/500.
+- **frac(ρ):** |dρ/dp| > 1 across the whole ordering range, so no continued-fraction bound in p exists. The c = 2 inequality has heuristic expected count ≈ 0.013, so a closure must use the exact divisibility (r+1) | E_a(p) − 6, not size.
+- **(a, c) = (2, 2):** F(p, r) = 0 is symmetric of bidegree (2, 2), equivalent to y² = Q(p) with Q quartic (genus 1; finite by Siegel for each b). lc(Q) = s(s + 4D) is not a square for any b ≤ 400, so Runge fails. Elliptic-log methods need Mordell–Weil data for 400-digit coefficients, which is infeasible here.
+- **Status:** no hit, no closure. The blocker is unchanged: a uniform obstruction from the exact divisibility. The next idea (fixed-k curve from r+1 = ⌈ps/L⌉ + 1 for a ≥ 4) is recorded. No compute launched; nothing over 2 core-hours.

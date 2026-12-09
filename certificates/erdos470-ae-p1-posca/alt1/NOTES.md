@@ -35,3 +35,8 @@ Gap: no fixed modulus. The dependence on r and p is bilinear, the same obstacle 
 - Closed forms: be = sDσ(p^a); L·be − p·s·al = −2AsD; strip integer composite for b ≤ 400.
 - Z not uniformly small (z8). Lemma R proved symbolically (red3); the small-prime planted run gave d ≤ 0 → redo with large p and r.
 - Pushing PROGRESS 2 (answers 214262019 and 214291650 by return file).
+
+## 8:3x AM ET Dec 9
+- PROGRESS pushed db44b96405.
+- Lemma R planted controls (ctlR.py): 500/500 R1, R2, negatives, solver (generic d, p and r ≈ 2s/D, including the physical H_1 core). Uniqueness not exercised there, since E_a ≤ d in planted draws; it is still covered by unique_r (19355).
+- Frac(ρ) assessment and the (2,2) genus-1 / no-Runge result are in the README.
