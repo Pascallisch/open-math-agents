@@ -1,0 +1,5 @@
+toy_planted: VALID-ROOTS([(-1083, 514714)])
+toy_negative: VALID-EMPTY
+toy_tamper_combo: INVALID(C4 norm >= n)
+toy_tamper_G: INVALID(C4 norm >= n)
+toy_tamper_n: INVALID(C3 n)

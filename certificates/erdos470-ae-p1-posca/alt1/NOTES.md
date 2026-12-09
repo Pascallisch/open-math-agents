@@ -58,3 +58,13 @@ Gap: no fixed modulus. The dependence on r and p is bilinear, the same obstacle 
 - fpylll 0.6.3 (wheel) installed in the scratch venv. It is ~15× slower than PARI on these lattices (K=24 k=6: 562 s vs 36 s). No compiler, so flatter cannot be built.
 - Benchmark: (2,2) K=47 at k=10 (dim 169) with PARI FAILS after 612 s. The upper boxes need dim ≥ 196. Revised (2,2) b=1 full cost is ≥ 20–30 core-h with uncertain convergence; (3,2) is infeasible.
 - Lemma K: k < κ(e_s, e_b), and L(q) | N_k = 2As − Dk is a fixed divisor. HG cover for k ≤ K0: b=1 (K0=1000) and b ≤ 40 (K0=100) give 0 candidates. Together with Lemma T this leaves a finite exponent list per b (48 at b=1).
+
+## ~10:19 AM ET — certificate spec + independent checker; Lemma K2 (box-wise m-bound)
+- No new Codex comments after 214321355 (14:26 UTC = 9:26 AM ET); none on e51f35c8d6.
+- coron/CERT_SPEC.md; coron/check_cert.py (independent of coron.py/box.py/PARI; exact ints, FLINT resultant+factor).
+  coron.py/box.py got a dump option; cert_K24.json (b=1,(2,2),K=24,kx=ky=6,dim 81).
+  Tests: toy planted -> VALID-ROOTS([(-1083,514714)]) (emptiness refused); toy d+1 -> VALID-EMPTY; tampered combo/G/n -> INVALID;
+  cert_K24 --core (box and G re-derived from pinned core) -> VALID-EMPTY.
+- kdiv/boxk.py, ctlBox.py (110/110 sound; wrong variant 0/110), run_box.py -> run_box.json, LEMMA_K2.md.
+  b=1 48 -> 31; b=2 74->51; b=9 322->236; b=13 571->449; b=40 3801->3016. 4 pairs need role-2 HG cover (not run).
+  Swapped-role Lemma S on its own closes nothing extra: in the blocking boxes κ1 ≈ κ2 (both blow up near θ and at the top boxes).

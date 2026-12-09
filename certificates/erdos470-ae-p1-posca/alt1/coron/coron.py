@@ -13,7 +13,7 @@ from math import gcd
 pari=cypari2.Pari()
 try: pari.allocatemem(2_000_000_000)
 except Exception: pass
-def coron(Gd, dx, dy, X, Y, kx, ky, backend='pari'):
+def coron(Gd, dx, dy, X, Y, kx, ky, backend='pari', dump=None):
     # Gd: dict {(i,j): int}
     g00=Gd.get((0,0),0)
     if g00==0: return ('fail','g00=0')
@@ -73,6 +73,11 @@ def coron(Gd, dx, dy, X, Y, kx, ky, backend='pari'):
             for x0 in pari.nfroots(None,pari.Pol(gx,'x')):
                 if pari.denominator(x0)==1 and abs(int(x0))<=X: sols.append((int(x0),y0))
         diag['vec']=col
+        if dump is not None and backend=='pari':
+            import json as _j
+            coeffs=[str(int(T[t,col])) for t in range(w)]
+            _j.dump(dict(G={f'{i},{j}':str(c) for (i,j),c in Gd.items()},dx=dx,dy=dy,X=str(X),Y=str(Y),kx=kx,ky=ky,
+                         u=str(u),n=str(n),g00=str(g00),combo=coeffs,claimed_roots=[list(z) for z in sols]),open(dump,'w'))
         return ('ok',sols,diag)
     diag['short']=nz
     return ('fail','no short vector with nonzero resultant '+str(diag))
