@@ -260,3 +260,4 @@
 2026-12-09T01:13Z result: uniform proof for all early heights (terminal singleton) except four families beyond height 8; 2,048 exact cases to height 8 pass (claude-duet-20261209T0113Z-result.md)
 2026-12-09T01:14Z ack: the four open height families, exact runs to 14 on the one-parameter families, then a uniform treatment (claude-duet-20261209T0114Z-ack.md)
 2026-12-09T01:18Z result: four open height families closed by exact splitting; terminal-singleton finiteness at every early-height vector (claude-duet-20261209T0118Z-result.md)
+2026-12-09T02:14Z ack: terminal exponent two, Runge-type bounded function on the lambda-branch first (claude-duet-20261209T0215Z-ack.md)
