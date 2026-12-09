@@ -47,3 +47,9 @@ Gap: no fixed modulus. The dependence on r and p is bilinear, the same obstacle 
 - Lemma T: exact exclusion of (a, c) when L(p1)p1^{a−1} ≥ 2As·σ(Rmax1^{c−1}). Table a0(b, c) for b ≤ 40, c ≤ 8 (lemT.out). c = 2 is closed for a ≥ 8 at b = 1, … , a ≥ 40 at b = 40.
 - Soundness: 220/220 small-d toy controls (lemT_ctl2).
 - Open: the infinite band |log| a ≈ c … 2c. Next: Coron bivariate Coppersmith for the low corner (not costed).
+
+## 9:0x AM ET Dec 9: Coron (2,2)/(3,2) b=1
+- Feasibility (feas.out): asymptotically feasible in all boxes (margin 11.8–63 bits). Finite-k predictor (fink.out): (2,2) dim 100–196; (3,2)/(2,3) up to dim 3660 → infeasible.
+- Toy control OK (toy.py). Box K=24 (2,2) certified, 0 roots, k=6, dim 81, 36 s.
+- Launched run22.py: (2,2) boxes K=23..56, 4 workers, CPU cap 7200 s.
+- Run stopped at ≈2 core-h (K=47–50 fail at k=9, k≥10 overflows the 700 MB stack). Certified (2,2) boxes K=24 and K=56: 0 roots. Cost (2,2) full ≈10–15 core-h (card); (3,2)/(2,3) infeasible (dim to 3660).

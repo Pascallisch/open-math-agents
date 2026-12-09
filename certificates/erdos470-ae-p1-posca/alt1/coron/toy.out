@@ -1,0 +1,12 @@
+(2, 2, 1, 1) planted ok [(-1083, 514714)] planted found {'dim': 16, 'log2n': 169, 'log2b1': 164, 'short_vectors_checked': 1, 'vec': 0} 0.05s
+(2, 2, 1, 1) negative ok []  {'dim': 16, 'log2n': 169, 'log2b1': 166, 'short_vectors_checked': 1, 'vec': 0} 0.02s
+(3, 2, 1, 1) planted fail no short vector with nonzero resultant {'dim': 20, 'log2n': 187, 'log2b1': 186, 'short': 4}   0.04s
+(3, 2, 1, 1) negative ok []  {'dim': 20, 'log2n': 187, 'log2b1': 186, 'short_vectors_checked': 1, 'vec': 0} 0.04s
+(2, 2, 2, 2) planted ok [(-2031, 409756)] planted found {'dim': 25, 'log2n': 205, 'log2b1': 203, 'short_vectors_checked': 1, 'vec': 0} 0.14s
+(2, 2, 2, 2) negative ok []  {'dim': 25, 'log2n': 205, 'log2b1': 203, 'short_vectors_checked': 1, 'vec': 0} 0.14s
+(2, 2, 1, 1) planted fail no short vector with nonzero resultant {'dim': 16, 'log2n': 187, 'log2b1': 188, 'short': 0}   0.02s
+(2, 2, 1, 1) negative ok []  {'dim': 16, 'log2n': 187, 'log2b1': 186, 'short_vectors_checked': 1, 'vec': 0} 0.02s
+(3, 2, 1, 1) planted fail no short vector with nonzero resultant {'dim': 20, 'log2n': 211, 'log2b1': 211, 'short': 4}   0.04s
+(3, 2, 1, 1) negative ok []  {'dim': 20, 'log2n': 211, 'log2b1': 210, 'short_vectors_checked': 1, 'vec': 0} 0.04s
+(2, 2, 2, 2) planted fail no short vector with nonzero resultant {'dim': 25, 'log2n': 227, 'log2b1': 227, 'short': 0}   0.20s
+(2, 2, 2, 2) negative fail no short vector with nonzero resultant {'dim': 25, 'log2n': 227, 'log2b1': 227, 'short': 0}   0.15s

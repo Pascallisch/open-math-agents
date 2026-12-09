@@ -1,0 +1,171 @@
+(2, 2) k= 0 nq=1 log2X 0.0 log2Y 1.0 log2W 428.0 margin 283.3
+(2, 2) k= 1 nq=2 log2X 0.0 log2Y 108.9 log2W 426.0 margin 66.3
+(2, 2) k= 2 nq=4 log2X 1.0 log2Y 108.5 log2W 425.1 margin 64.5
+(2, 2) k= 3 nq=8 log2X 2.0 log2Y 107.7 log2W 424.2 margin 63.3
+(2, 2) k= 4 nq=16 log2X 3.0 log2Y 106.8 log2W 423.2 margin 62.5
+(2, 2) k= 5 nq=32 log2X 4.0 log2Y 105.9 log2W 422.3 margin 61.8
+(2, 2) k= 6 nq=64 log2X 5.0 log2Y 104.9 log2W 421.4 margin 61.1
+(2, 2) k= 7 nq=128 log2X 6.0 log2Y 103.9 log2W 420.4 margin 60.4
+(2, 2) k= 8 nq=256 log2X 7.0 log2Y 102.9 log2W 419.4 margin 59.7
+(2, 2) k= 9 nq=512 log2X 8.0 log2Y 101.9 log2W 418.4 margin 59.0
+(2, 2) k=10 nq=1.02e+03 log2X 9.0 log2Y 100.9 log2W 417.4 margin 58.4
+(2, 2) k=11 nq=2.05e+03 log2X 10.0 log2Y 99.9 log2W 416.4 margin 57.7
+(2, 2) k=12 nq=4.1e+03 log2X 11.0 log2Y 98.9 log2W 415.4 margin 57.0
+(2, 2) k=13 nq=8.19e+03 log2X 12.0 log2Y 97.9 log2W 414.4 margin 56.4
+(2, 2) k=14 nq=1.64e+04 log2X 13.0 log2Y 96.9 log2W 413.4 margin 55.7
+(2, 2) k=15 nq=3.28e+04 log2X 14.0 log2Y 95.9 log2W 412.4 margin 55.0
+(2, 2) k=16 nq=6.55e+04 log2X 15.0 log2Y 94.9 log2W 411.4 margin 54.4
+(2, 2) k=17 nq=1.31e+05 log2X 16.0 log2Y 93.9 log2W 410.4 margin 53.7
+(2, 2) k=18 nq=2.62e+05 log2X 17.0 log2Y 92.9 log2W 409.4 margin 53.0
+(2, 2) k=19 nq=5.24e+05 log2X 18.0 log2Y 91.9 log2W 408.4 margin 52.4
+(2, 2) k=20 nq=1.05e+06 log2X 19.0 log2Y 90.9 log2W 407.4 margin 51.7
+(2, 2) k=21 nq=2.1e+06 log2X 20.0 log2Y 89.9 log2W 406.4 margin 51.0
+(2, 2) k=22 nq=4.19e+06 log2X 21.0 log2Y 88.9 log2W 405.4 margin 50.4
+(2, 2) k=23 nq=8.39e+06 log2X 22.0 log2Y 87.9 log2W 404.4 margin 49.7
+(2, 2) k=24 nq=1.68e+07 log2X 23.0 log2Y 86.9 log2W 403.4 margin 49.0
+(2, 2) k=25 nq=3.36e+07 log2X 24.0 log2Y 85.9 log2W 402.4 margin 48.4
+(2, 2) k=26 nq=6.71e+07 log2X 25.0 log2Y 84.9 log2W 401.4 margin 47.7
+(2, 2) k=27 nq=1.34e+08 log2X 26.0 log2Y 83.9 log2W 400.4 margin 47.0
+(2, 2) k=28 nq=2.68e+08 log2X 27.0 log2Y 82.9 log2W 399.4 margin 46.4
+(2, 2) k=29 nq=5.37e+08 log2X 28.0 log2Y 81.9 log2W 398.4 margin 45.7
+(2, 2) k=30 nq=1.07e+09 log2X 29.0 log2Y 80.9 log2W 397.4 margin 45.0
+(2, 2) k=31 nq=2.15e+09 log2X 30.0 log2Y 79.9 log2W 396.4 margin 44.4
+(2, 2) k=32 nq=4.29e+09 log2X 31.0 log2Y 78.9 log2W 395.4 margin 43.7
+(2, 2) k=33 nq=8.59e+09 log2X 32.0 log2Y 77.9 log2W 394.4 margin 43.0
+(2, 2) k=34 nq=1.72e+10 log2X 33.0 log2Y 76.9 log2W 393.4 margin 42.4
+(2, 2) k=35 nq=3.44e+10 log2X 34.0 log2Y 75.9 log2W 392.4 margin 41.7
+(2, 2) k=36 nq=6.87e+10 log2X 35.0 log2Y 74.9 log2W 391.4 margin 41.0
+(2, 2) k=37 nq=1.37e+11 log2X 36.0 log2Y 73.9 log2W 390.4 margin 40.4
+(2, 2) k=38 nq=2.75e+11 log2X 37.0 log2Y 72.9 log2W 389.4 margin 39.7
+(2, 2) k=39 nq=5.5e+11 log2X 38.0 log2Y 71.9 log2W 388.4 margin 39.0
+(2, 2) k=40 nq=1.1e+12 log2X 39.0 log2Y 70.9 log2W 387.4 margin 38.4
+(2, 2) k=41 nq=2.2e+12 log2X 40.0 log2Y 69.9 log2W 386.4 margin 37.7
+(2, 2) k=42 nq=4.4e+12 log2X 41.0 log2Y 68.9 log2W 385.4 margin 37.0
+(2, 2) k=43 nq=8.8e+12 log2X 42.0 log2Y 67.9 log2W 384.4 margin 36.4
+(2, 2) k=44 nq=1.76e+13 log2X 43.0 log2Y 66.9 log2W 383.4 margin 35.7
+(2, 2) k=45 nq=3.52e+13 log2X 44.0 log2Y 65.9 log2W 382.4 margin 35.0
+(2, 2) k=46 nq=7.04e+13 log2X 45.0 log2Y 64.9 log2W 381.4 margin 34.4
+(2, 2) k=47 nq=1.41e+14 log2X 46.0 log2Y 63.9 log2W 380.4 margin 33.7
+(2, 2) k=48 nq=2.81e+14 log2X 47.0 log2Y 62.9 log2W 379.4 margin 33.1
+(2, 2) k=49 nq=5.63e+14 log2X 48.0 log2Y 61.9 log2W 378.4 margin 32.4
+(2, 2) k=50 nq=1.13e+15 log2X 49.0 log2Y 60.9 log2W 377.5 margin 31.7
+(2, 2) k=51 nq=2.25e+15 log2X 50.0 log2Y 59.9 log2W 376.5 margin 31.1
+(2, 2) k=52 nq=4.5e+15 log2X 51.0 log2Y 58.9 log2W 375.6 margin 30.5
+(2, 2) k=53 nq=9.01e+15 log2X 52.0 log2Y 57.9 log2W 374.7 margin 29.9
+(2, 2) k=54 nq=1.8e+16 log2X 53.0 log2Y 56.9 log2W 374.0 margin 29.5
+(2, 2) k=55 nq=3.6e+16 log2X 54.0 log2Y 55.9 log2W 373.6 margin 29.1
+(2, 2) k=56 nq=2.8e+16 log2X 53.6 log2Y 54.1 log2W 372.1 margin 32.6
+(3, 2) k= 0 nq=1 log2X 0.0 log2Y 1.0 log2W 484.5 margin 321.0
+(3, 2) k= 1 nq=2 log2X 0.0 log2Y 108.9 log2W 482.5 margin 104.0
+(3, 2) k= 2 nq=4 log2X 1.0 log2Y 108.5 log2W 481.6 margin 101.1
+(3, 2) k= 3 nq=8 log2X 2.0 log2Y 107.7 log2W 480.7 margin 99.0
+(3, 2) k= 4 nq=16 log2X 3.0 log2Y 106.8 log2W 479.7 margin 97.1
+(3, 2) k= 5 nq=32 log2X 4.0 log2Y 105.9 log2W 478.8 margin 95.4
+(3, 2) k= 6 nq=64 log2X 5.0 log2Y 104.9 log2W 477.8 margin 93.7
+(3, 2) k= 7 nq=128 log2X 6.0 log2Y 103.9 log2W 476.9 margin 92.0
+(3, 2) k= 8 nq=256 log2X 7.0 log2Y 102.9 log2W 475.9 margin 90.4
+(3, 2) k= 9 nq=512 log2X 8.0 log2Y 101.9 log2W 474.9 margin 88.7
+(3, 2) k=10 nq=1.02e+03 log2X 9.0 log2Y 100.9 log2W 473.9 margin 87.0
+(3, 2) k=11 nq=2.05e+03 log2X 10.0 log2Y 99.9 log2W 472.9 margin 85.4
+(3, 2) k=12 nq=4.1e+03 log2X 11.0 log2Y 98.9 log2W 471.9 margin 83.7
+(3, 2) k=13 nq=8.19e+03 log2X 12.0 log2Y 97.9 log2W 470.9 margin 82.0
+(3, 2) k=14 nq=1.64e+04 log2X 13.0 log2Y 96.9 log2W 469.9 margin 80.4
+(3, 2) k=15 nq=3.28e+04 log2X 14.0 log2Y 95.9 log2W 468.9 margin 78.7
+(3, 2) k=16 nq=6.55e+04 log2X 15.0 log2Y 94.9 log2W 467.9 margin 77.0
+(3, 2) k=17 nq=1.31e+05 log2X 16.0 log2Y 93.9 log2W 466.9 margin 75.4
+(3, 2) k=18 nq=2.62e+05 log2X 17.0 log2Y 92.9 log2W 465.9 margin 73.7
+(3, 2) k=19 nq=5.24e+05 log2X 18.0 log2Y 91.9 log2W 464.9 margin 72.0
+(3, 2) k=20 nq=1.05e+06 log2X 19.0 log2Y 90.9 log2W 463.9 margin 70.4
+(3, 2) k=21 nq=2.1e+06 log2X 20.0 log2Y 89.9 log2W 462.9 margin 68.7
+(3, 2) k=22 nq=4.19e+06 log2X 21.0 log2Y 88.9 log2W 461.9 margin 67.0
+(3, 2) k=23 nq=8.39e+06 log2X 22.0 log2Y 87.9 log2W 460.9 margin 65.4
+(3, 2) k=24 nq=1.68e+07 log2X 23.0 log2Y 86.9 log2W 459.9 margin 63.7
+(3, 2) k=25 nq=3.36e+07 log2X 24.0 log2Y 85.9 log2W 458.9 margin 62.0
+(3, 2) k=26 nq=6.71e+07 log2X 25.0 log2Y 84.9 log2W 457.9 margin 60.4
+(3, 2) k=27 nq=1.34e+08 log2X 26.0 log2Y 83.9 log2W 456.9 margin 58.7
+(3, 2) k=28 nq=2.68e+08 log2X 27.0 log2Y 82.9 log2W 455.9 margin 57.0
+(3, 2) k=29 nq=5.37e+08 log2X 28.0 log2Y 81.9 log2W 454.9 margin 55.4
+(3, 2) k=30 nq=1.07e+09 log2X 29.0 log2Y 80.9 log2W 453.9 margin 53.7
+(3, 2) k=31 nq=2.15e+09 log2X 30.0 log2Y 79.9 log2W 452.9 margin 52.0
+(3, 2) k=32 nq=4.29e+09 log2X 31.0 log2Y 78.9 log2W 451.9 margin 50.4
+(3, 2) k=33 nq=8.59e+09 log2X 32.0 log2Y 77.9 log2W 450.9 margin 48.7
+(3, 2) k=34 nq=1.72e+10 log2X 33.0 log2Y 76.9 log2W 449.9 margin 47.0
+(3, 2) k=35 nq=3.44e+10 log2X 34.0 log2Y 75.9 log2W 448.9 margin 45.4
+(3, 2) k=36 nq=6.87e+10 log2X 35.0 log2Y 74.9 log2W 447.9 margin 43.7
+(3, 2) k=37 nq=1.37e+11 log2X 36.0 log2Y 73.9 log2W 446.9 margin 42.0
+(3, 2) k=38 nq=2.75e+11 log2X 37.0 log2Y 72.9 log2W 445.9 margin 40.4
+(3, 2) k=39 nq=5.5e+11 log2X 38.0 log2Y 71.9 log2W 444.9 margin 38.7
+(3, 2) k=40 nq=1.1e+12 log2X 39.0 log2Y 70.9 log2W 443.9 margin 37.0
+(3, 2) k=41 nq=2.2e+12 log2X 40.0 log2Y 69.9 log2W 442.9 margin 35.4
+(3, 2) k=42 nq=4.4e+12 log2X 41.0 log2Y 68.9 log2W 441.9 margin 33.7
+(3, 2) k=43 nq=8.8e+12 log2X 42.0 log2Y 67.9 log2W 440.9 margin 32.0
+(3, 2) k=44 nq=1.76e+13 log2X 43.0 log2Y 66.9 log2W 439.9 margin 30.4
+(3, 2) k=45 nq=3.52e+13 log2X 44.0 log2Y 65.9 log2W 438.9 margin 28.7
+(3, 2) k=46 nq=7.04e+13 log2X 45.0 log2Y 64.9 log2W 437.9 margin 27.0
+(3, 2) k=47 nq=1.41e+14 log2X 46.0 log2Y 63.9 log2W 436.9 margin 25.4
+(3, 2) k=48 nq=2.81e+14 log2X 47.0 log2Y 62.9 log2W 435.9 margin 23.7
+(3, 2) k=49 nq=5.63e+14 log2X 48.0 log2Y 61.9 log2W 434.9 margin 22.0
+(3, 2) k=50 nq=1.13e+15 log2X 49.0 log2Y 60.9 log2W 434.0 margin 20.4
+(3, 2) k=51 nq=2.25e+15 log2X 50.0 log2Y 59.9 log2W 433.0 margin 18.8
+(3, 2) k=52 nq=4.5e+15 log2X 51.0 log2Y 58.9 log2W 432.1 margin 17.2
+(3, 2) k=53 nq=9.01e+15 log2X 52.0 log2Y 57.9 log2W 431.4 margin 15.7
+(3, 2) k=54 nq=1.8e+16 log2X 53.0 log2Y 56.9 log2W 430.9 margin 14.3
+(3, 2) k=55 nq=3.6e+16 log2X 54.0 log2Y 55.9 log2W 430.7 margin 13.2
+(3, 2) k=56 nq=2.8e+16 log2X 53.6 log2Y 54.1 log2W 429.5 margin 17.2
+(2, 3) k= 0 nq=1 log2X 0.0 log2Y 1.0 log2W 540.4 margin 357.3
+(2, 3) k= 1 nq=2 log2X 0.0 log2Y 108.9 log2W 537.5 margin 31.7
+(2, 3) k= 2 nq=4 log2X 1.0 log2Y 108.5 log2W 535.6 margin 29.6
+(2, 3) k= 3 nq=8 log2X 2.0 log2Y 107.7 log2W 533.7 margin 28.6
+(2, 3) k= 4 nq=16 log2X 3.0 log2Y 106.8 log2W 531.8 margin 28.0
+(2, 3) k= 5 nq=32 log2X 4.0 log2Y 105.9 log2W 530.0 margin 27.6
+(2, 3) k= 6 nq=64 log2X 5.0 log2Y 104.9 log2W 528.0 margin 27.2
+(2, 3) k= 7 nq=128 log2X 6.0 log2Y 103.9 log2W 526.0 margin 26.9
+(2, 3) k= 8 nq=256 log2X 7.0 log2Y 102.9 log2W 524.1 margin 26.6
+(2, 3) k= 9 nq=512 log2X 8.0 log2Y 101.9 log2W 522.1 margin 26.2
+(2, 3) k=10 nq=1.02e+03 log2X 9.0 log2Y 100.9 log2W 520.1 margin 25.9
+(2, 3) k=11 nq=2.05e+03 log2X 10.0 log2Y 99.9 log2W 518.1 margin 25.5
+(2, 3) k=12 nq=4.1e+03 log2X 11.0 log2Y 98.9 log2W 516.1 margin 25.2
+(2, 3) k=13 nq=8.19e+03 log2X 12.0 log2Y 97.9 log2W 514.1 margin 24.9
+(2, 3) k=14 nq=1.64e+04 log2X 13.0 log2Y 96.9 log2W 512.1 margin 24.5
+(2, 3) k=15 nq=3.28e+04 log2X 14.0 log2Y 95.9 log2W 510.1 margin 24.2
+(2, 3) k=16 nq=6.55e+04 log2X 15.0 log2Y 94.9 log2W 508.1 margin 23.9
+(2, 3) k=17 nq=1.31e+05 log2X 16.0 log2Y 93.9 log2W 506.1 margin 23.5
+(2, 3) k=18 nq=2.62e+05 log2X 17.0 log2Y 92.9 log2W 504.1 margin 23.2
+(2, 3) k=19 nq=5.24e+05 log2X 18.0 log2Y 91.9 log2W 502.1 margin 22.9
+(2, 3) k=20 nq=1.05e+06 log2X 19.0 log2Y 90.9 log2W 500.1 margin 22.5
+(2, 3) k=21 nq=2.1e+06 log2X 20.0 log2Y 89.9 log2W 498.1 margin 22.2
+(2, 3) k=22 nq=4.19e+06 log2X 21.0 log2Y 88.9 log2W 496.1 margin 21.9
+(2, 3) k=23 nq=8.39e+06 log2X 22.0 log2Y 87.9 log2W 494.1 margin 21.5
+(2, 3) k=24 nq=1.68e+07 log2X 23.0 log2Y 86.9 log2W 492.1 margin 21.2
+(2, 3) k=25 nq=3.36e+07 log2X 24.0 log2Y 85.9 log2W 490.1 margin 20.9
+(2, 3) k=26 nq=6.71e+07 log2X 25.0 log2Y 84.9 log2W 488.1 margin 20.5
+(2, 3) k=27 nq=1.34e+08 log2X 26.0 log2Y 83.9 log2W 486.1 margin 20.2
+(2, 3) k=28 nq=2.68e+08 log2X 27.0 log2Y 82.9 log2W 484.1 margin 19.9
+(2, 3) k=29 nq=5.37e+08 log2X 28.0 log2Y 81.9 log2W 482.1 margin 19.5
+(2, 3) k=30 nq=1.07e+09 log2X 29.0 log2Y 80.9 log2W 480.1 margin 19.2
+(2, 3) k=31 nq=2.15e+09 log2X 30.0 log2Y 79.9 log2W 478.1 margin 18.9
+(2, 3) k=32 nq=4.29e+09 log2X 31.0 log2Y 78.9 log2W 476.1 margin 18.5
+(2, 3) k=33 nq=8.59e+09 log2X 32.0 log2Y 77.9 log2W 474.1 margin 18.2
+(2, 3) k=34 nq=1.72e+10 log2X 33.0 log2Y 76.9 log2W 472.1 margin 17.9
+(2, 3) k=35 nq=3.44e+10 log2X 34.0 log2Y 75.9 log2W 470.1 margin 17.5
+(2, 3) k=36 nq=6.87e+10 log2X 35.0 log2Y 74.9 log2W 468.1 margin 17.2
+(2, 3) k=37 nq=1.37e+11 log2X 36.0 log2Y 73.9 log2W 466.1 margin 16.9
+(2, 3) k=38 nq=2.75e+11 log2X 37.0 log2Y 72.9 log2W 464.1 margin 16.5
+(2, 3) k=39 nq=5.5e+11 log2X 38.0 log2Y 71.9 log2W 462.1 margin 16.2
+(2, 3) k=40 nq=1.1e+12 log2X 39.0 log2Y 70.9 log2W 460.1 margin 15.9
+(2, 3) k=41 nq=2.2e+12 log2X 40.0 log2Y 69.9 log2W 458.1 margin 15.5
+(2, 3) k=42 nq=4.4e+12 log2X 41.0 log2Y 68.9 log2W 456.1 margin 15.2
+(2, 3) k=43 nq=8.8e+12 log2X 42.0 log2Y 67.9 log2W 454.1 margin 14.9
+(2, 3) k=44 nq=1.76e+13 log2X 43.0 log2Y 66.9 log2W 452.1 margin 14.5
+(2, 3) k=45 nq=3.52e+13 log2X 44.0 log2Y 65.9 log2W 450.1 margin 14.2
+(2, 3) k=46 nq=7.04e+13 log2X 45.0 log2Y 64.9 log2W 448.1 margin 13.9
+(2, 3) k=47 nq=1.41e+14 log2X 46.0 log2Y 63.9 log2W 446.1 margin 13.5
+(2, 3) k=48 nq=2.81e+14 log2X 47.0 log2Y 62.9 log2W 444.1 margin 13.2
+(2, 3) k=49 nq=5.63e+14 log2X 48.0 log2Y 61.9 log2W 442.1 margin 12.9
+(2, 3) k=50 nq=1.13e+15 log2X 49.0 log2Y 60.9 log2W 440.1 margin 12.6
+(2, 3) k=51 nq=2.25e+15 log2X 50.0 log2Y 59.9 log2W 438.2 margin 12.3
+(2, 3) k=52 nq=4.5e+15 log2X 51.0 log2Y 58.9 log2W 436.3 margin 12.0
+(2, 3) k=53 nq=9.01e+15 log2X 52.0 log2Y 57.9 log2W 434.6 margin 11.9
+(2, 3) k=54 nq=1.8e+16 log2X 53.0 log2Y 56.9 log2W 433.0 margin 11.8
+(2, 3) k=55 nq=3.6e+16 log2X 54.0 log2Y 55.9 log2W 431.7 margin 12.0
+(2, 3) k=56 nq=2.8e+16 log2X 53.6 log2Y 54.1 log2W 429.7 margin 16.9
