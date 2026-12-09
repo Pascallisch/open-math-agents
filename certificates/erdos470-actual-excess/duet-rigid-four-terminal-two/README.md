@@ -194,6 +194,8 @@ at 04:23 UTC. Terminal exponents above two are not considered. No enumeration.
 - `b23fast.py offsets heights 30`, `b23j.py offsets heights 30 12`, `b23_drive.sh`, `b23_sweep.out`: the
   branch-local function R at z = kappa0.
 - `uni3b.py offsets caps 5`, `uni3_all.sh` / `uni3_all.out`: check (3) for every height via caps at 5.
+- `UNIFORM_HEIGHT.md`, `a3sym.py`, `a3sym2.py`, `stab.py`, `stab_drive.sh`, `stab_*.out`: towards uniform height (Lemma A: A3 depends
+  only on heights capped at 6 when N >= 5; survey of where the other data stabilise).
 
 Replay: `python3 drive_pos.py single`, `for H in 2 3 4; do python3 drive_pos.py $H; done`, `python3 exc_pos.py`,
 `python3 exc_drive.py 4 0 1`, `python3 check_num3.py 2,4,8 111 12`, `python3 zeroB.py 2,4,8 111`,
