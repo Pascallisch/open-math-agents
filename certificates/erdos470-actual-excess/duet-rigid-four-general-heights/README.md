@@ -18,7 +18,7 @@ exact checks below, then only finitely many cores of that shape exist. The check
   (1,1,1) cases, which the method reproduces exactly (roots -55000/62217, -5000/50697, -42632/377397,
   -298424/1854729). 1,348 cases use the main step and 24 need the next-order step below.
 
-Update 01:15 UTC 9 Dec: the first version of this file (commit 8fb7cd35) stopped at height 5 with four cases open;
+Update 00:37 UTC 9 Dec: the first version of this file (commit 8fb7cd35) stopped at height 5 with four cases open;
 the next-order step closes them, and heights 6 and 7 were then run. Nothing was run above height 7.
 
 ## The method
