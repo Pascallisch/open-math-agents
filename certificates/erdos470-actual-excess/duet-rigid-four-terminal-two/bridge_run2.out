@@ -1,0 +1,20 @@
+== 2,4,8 class 711 member 12,1,1
+  identity residue: 0
+Z data (A3, a, b, c, kappa2, kappa1, kappa0, d, m) equal to the class's: True
+BRIDGE-OK
+== 2,4,8 class 372 member 3,10,2
+  identity residue: 0
+Z data (A3, a, b, c, kappa2, kappa1, kappa0, d, m) equal to the class's: True
+BRIDGE-OK
+== -2,2,4 class 717 member 11,1,9
+  identity residue: 0
+Z data (A3, a, b, c, kappa2, kappa1, kappa0, d, m) equal to the class's: True
+BRIDGE-OK
+== -2,2,8 class 177 member 1,9,10
+  identity residue: 0
+Z data (A3, a, b, c, kappa2, kappa1, kappa0, d, m) equal to the class's: True
+BRIDGE-OK
+== -2,4,8 class 527 member 5,2,12
+  identity residue: 0
+Z data (A3, a, b, c, kappa2, kappa1, kappa0, d, m) equal to the class's: True
+BRIDGE-OK

@@ -1,0 +1,1 @@
+- 2026-12-09T19:50Z ack+result: C1-UNIFORM-TAIL-TRANSFER bridge (TAIL_TRANSFER.md), exact identity, T=8e6, 12-member sample BRIDGE-OK; first missing premise H1 uniformity

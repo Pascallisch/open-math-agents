@@ -1,0 +1,38 @@
+== 2,4,8 class 711 member 911
+  identity residue: 0
+Z data (A3, a, b, c, kappa2, kappa1, kappa0, d, m) equal to the class's: True
+BRIDGE-OK
+== 2,4,8 class 711 member 1211
+AssertionError: not a member
+== 2,4,8 class 372 member 3102
+AssertionError: not a member
+== -2,2,4 class 717 member 717
+  identity residue: 0
+Z data (A3, a, b, c, kappa2, kappa1, kappa0, d, m) equal to the class's: True
+BRIDGE-OK
+== -2,2,4 class 717 member 719
+  identity residue: 0
+Z data (A3, a, b, c, kappa2, kappa1, kappa0, d, m) equal to the class's: True
+BRIDGE-OK
+== -2,2,4 class 717 member 1119
+AssertionError: not a member
+== -2,2,8 class 177 member 178
+  identity residue: 0
+Z data (A3, a, b, c, kappa2, kappa1, kappa0, d, m) equal to the class's: True
+BRIDGE-OK
+== -2,2,8 class 177 member 1910
+AssertionError: not a member
+== -2,4,8 class 777 member 777
+  identity residue: 0
+Z data (A3, a, b, c, kappa2, kappa1, kappa0, d, m) equal to the class's: True
+BRIDGE-OK
+== -2,4,8 class 777 member 889
+  identity residue: 0
+Z data (A3, a, b, c, kappa2, kappa1, kappa0, d, m) equal to the class's: True
+BRIDGE-OK
+== -2,4,8 class 527 member 5212
+AssertionError: not a member
+== 2,4,8 class 777 member 798
+  identity residue: 0
+Z data (A3, a, b, c, kappa2, kappa1, kappa0, d, m) equal to the class's: True
+BRIDGE-OK
