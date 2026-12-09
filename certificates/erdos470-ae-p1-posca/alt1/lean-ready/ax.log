@@ -1,0 +1,2 @@
+'lemmaM4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lemmaG' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,26 @@
+(2, 3) log2 Πratio over 303 moduli: q -184.0 R -305.9 u -206.5
+  first ratios (m,q,R,u): [(2048, 1.0, 0.25, 0.5), (2187, 0.064, 0.5, 0.333), (625, 0.5, 0.25, 0.218), (343, 0.5, 0.5, 0.429), (1331, 1.0, 0.5, 0.909), (2197, 0.333, 0.5, 0.619), (289, 1.0, 0.5, 0.588), (361, 0.444, 0.5, 0.637), (529, 0.818, 0.682, 0.739), (841, 0.571, 0.36, 0.517)]
+  K 22 log2W 22.0 survivors 2^16.4 costs {'U': 999, 'DIRECT': 18, 'J1': 364, 'J2': 47}
+  K 26 log2W 26.0 survivors 2^18.9 costs {'U': 999, 'DIRECT': 22, 'J1': 352, 'J2': 59}
+  K 30 log2W 30.0 survivors 2^22.9 costs {'U': 999, 'DIRECT': 26, 'J1': 340, 'J2': 71}
+  K 34 log2W 34.0 survivors 2^26.0 costs {'U': 999, 'DIRECT': 30, 'J1': 328, 'J2': 83}
+  K 38 log2W 38.0 survivors 2^29.3 costs {'U': 999, 'DIRECT': 34, 'J1': 316, 'J2': 95}
+  K 42 log2W 42.0 survivors 2^32.7 costs {'U': 999, 'DIRECT': 38, 'J1': 304, 'J2': 107}
+  K 46 log2W 46.0 survivors 2^36.1 costs {'U': 999, 'DIRECT': 42, 'J1': 292, 'J2': 119}
+  K 50 log2W 50.0 survivors 2^39.7 costs {'U': 999, 'DIRECT': 46, 'J1': 280, 'J2': 131}
+  K 54 log2W 54.0 survivors 2^42.9 costs {'U': 999, 'DIRECT': 50, 'J1': 268, 'J2': 142}
+  K 56 log2W 54.6 survivors 2^43.5 costs {'U': 57, 'DIRECT': 50, 'J1': 262, 'J2': 146}
+  TOTAL survivors over boxes 2^45.5
+(3, 2) log2 Πratio over 303 moduli: q -305.9 R -184.0 u -206.5
+  first ratios (m,q,R,u): [(2048, 0.25, 1.0, 0.5), (2187, 0.5, 0.064, 0.333), (625, 0.25, 0.5, 0.218), (343, 0.5, 0.5, 0.429), (1331, 0.5, 1.0, 0.909), (2197, 0.5, 0.333, 0.619), (289, 0.5, 1.0, 0.588), (361, 0.5, 0.444, 0.637), (529, 0.682, 0.818, 0.739), (841, 0.36, 0.571, 0.517)]
+  K 22 log2W 22.0 survivors 2^17.6 costs {'U': 70, 'DIRECT': 18, 'J1': 216, 'J2': 193}
+  K 26 log2W 26.0 survivors 2^21.4 costs {'U': 62, 'DIRECT': 22, 'J1': 208, 'J2': 201}
+  K 30 log2W 30.0 survivors 2^24.1 costs {'U': 53, 'DIRECT': 26, 'J1': 200, 'J2': 209}
+  K 34 log2W 34.0 survivors 2^28.1 costs {'U': 45, 'DIRECT': 30, 'J1': 192, 'J2': 217}
+  K 38 log2W 38.0 survivors 2^30.7 costs {'U': 41, 'DIRECT': 34, 'J1': 184, 'J2': 225}
+  K 42 log2W 42.0 survivors 2^33.7 costs {'U': 45, 'DIRECT': 38, 'J1': 176, 'J2': 233}
+  K 46 log2W 46.0 survivors 2^37.7 costs {'U': 48, 'DIRECT': 42, 'J1': 168, 'J2': 241}
+  K 50 log2W 50.0 survivors 2^40.7 costs {'U': 52, 'DIRECT': 46, 'J1': 160, 'J2': 249}
+  K 54 log2W 54.0 survivors 2^43.7 costs {'U': 57, 'DIRECT': 50, 'J1': 152, 'J2': 258}
+  K 56 log2W 54.6 survivors 2^44.4 costs {'U': 56, 'DIRECT': 50, 'J1': 147, 'J2': 261}
+  TOTAL survivors over boxes 2^46.3

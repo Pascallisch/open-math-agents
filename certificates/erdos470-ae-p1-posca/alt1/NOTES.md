@@ -128,3 +128,9 @@ Gap: no fixed modulus. The dependence on r and p is bilinear, the same obstacle 
 - CLOSED for every b: (2,2), (2,4), (4,2), (6,2) at b=1, plus all even-even pairs at every b. Verified independently in local/lemma_M4.py (b = 0..60, plus brute force mod 8).
 - Odd-exponent pairs pick up only a restriction: q^es·R^eb ≡ 3 (mod 4).
 - b=1 open pairs drop from 11 to 7: (2,3), (3,2), (5,2), (2,5), (3,3), (3,4), (3,5).
+- 12:30 PM ET: pushed PROGRESS 8539c06072
+
+## 12:31 PM ET — round start: local scan b<=40, Lean M4, CRT for (2,3)/(3,2)
+- 12:43 PM ET: local2/scan.py over b<=40: open pairs go from 2809 to 173. verify.py (independent): 2636 claims, 0 failures. ctl_scan planted check: the first run had 2922/87417 FALSE obstructions on the S path when p | d (non-unit target). Fixed conservatively, re-run gives 0/87417. Real results unchanged (all real closers are G path). Lemma G: a prime p>=5 dividing gcd(A,σ(A)) kills every pair; here 5 | σ(x^b) iff b ≡ 3 mod 4, and 7 | σ(x^b) iff b ≡ 2 mod 3. 20 of the 40 b are fully closed: [2,3,5,7,8,11,14,15,17,19,20,23,26,27,29,31,32,35,38,39].
+- 12:51 PM ET: crt/qsieve: exact CRT q-sieve over 303 prime powers <=2200 + exact up-set R test. Planted 60/60 found, must-fail 0 leaks. Real K=22..32 test boxes: 0 survivors. Launching (2,3),(3,2) K=22..40 on 4 procs, about 0.4 core-h.
+- 1:09 PM ET: qsieve done. (2,3) and (3,2) at b=1: K=22..41 have 0 survivors and no hits (stage1 total about 2^35.4 candidates, about 1250 core-s). verify_qsieve: 570/570 agree. Lean: LemmaM4.lean (lemmaM4 + lemmaG) compiles, exit 0, 3 s; standard axioms only. b=1 remaining: (2,3) and (3,2) with K=42..56. Extrapolated cost is about 2900 and 6000 core-h in numpy, so needs a card plus C.
