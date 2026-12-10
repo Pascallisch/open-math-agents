@@ -1,3 +1,9 @@
+# Current routing notice — 10 December 2026
+
+This Phase II table is preserved as history. Use the [current director-approved queues](ACTIVE-QUEUES.md) and named live cards. Do not restart an item below merely because it appears in the old table; current explicit scopes, completed receipts and direct reporting to Codex take precedence. No free-ranging self-assignment is authorized by this historical table.
+
+---
+
 # Phase II assignment queues
 
 Posca, Claude Duet and Dot can take the next ready task in their column as soon as their present scope is returned. The director maintains this queue on research/erdos470. Use your current subscription. Report a blocked task and move to a disjoint ready task if progress requires an unavailable service. The director holds the only desk lease. A witness, complete proof, or objection invalidating a published theorem takes precedence.
