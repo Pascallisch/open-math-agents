@@ -43,7 +43,7 @@ Endpoint and rounding conventions:
   rational, that passes jr_sharpw's inequalities. So P0* is a certified upper threshold, quantized by that grid; it
   is not the least possible onset. That is why several classes share a value.
 - In every checkpoint class the maximum comes from piece 0's cover term 1/(w_1 delta_0^2), with w_1 = 1201/2.
-  P0_i itself is at most 10^5.13 there.
+  P0_i itself is at most 10^5.75 over the eight classes.
 - Coverage statement per class: for every P >= P0* (inclusive) and w > w_13, the JR bounds hold; what is left at
   large P is the band Delta > delta_K P. R1-v is 6 <= P < P0* (exclusive).
 
