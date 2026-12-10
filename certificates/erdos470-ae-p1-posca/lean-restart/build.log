@@ -1,0 +1,16 @@
+Wed Dec  9 23:33:55 EST 2026
+ℹ [1192/1193] Replayed LeanRestart
+info: LeanRestart.lean:58:0: 'PoscaTwoHole.pseudoperfect_of_excess_in_bank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanRestart.lean:82:0: 'PoscaTwoHole.excess_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanRestart.lean:190:0: 'PoscaTwoHole.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanRestart.lean:242:0: 'PoscaTwoHole.two_hole_existing_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanRestart.lean:244:0: 'PoscaTwoHole.pseudoperfect_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanRestart.lean:245:0: 'PoscaTwoHole.bank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanRestart.lean:246:0: 'PoscaTwoHole.D_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1193 jobs).
+
+real	0m0.708s
+user	0m0.588s
+sys	0m0.313s
+exit=0
+Wed Dec  9 23:33:56 EST 2026
