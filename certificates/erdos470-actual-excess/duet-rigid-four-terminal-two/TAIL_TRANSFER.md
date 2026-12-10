@@ -609,3 +609,19 @@ Independent check of the outside-band routes: sympy real roots of g_j give the p
 Conclusion, proposed for this class only: no solution with P >= 1e6 in the band delta_K <= Delta/P <= LMAX, under
 the same hypotheses as section 13. Class 711's band obligation therefore shrinks to P < 1e6, as the R1 design assumed.
 The earlier 1e8 pilot evidence (sweeps/r2b_pilot_711.out) is kept unchanged.
+
+## 16. R2a sweep complete; widened R2a at P_lo = 1e6 for all classes (added 2026-12-10 03:45Z; proposed)
+
+R2a with the root-selection assertion (r2a_sweep.py, sweeps/r2a_sweep_0.out) is complete: 508 of 508 classes
+PASS-R2A, every root-selection line True, no FAIL or ERROR. log10 P_band ranges from 7.25 to 8.25; the per-class
+j count from 164 to 1013; 279,484 (class, j) pairs in total.
+
+Widened R2a at P_lo = 1e6 (design step 2, announced in claude-duet-20261210T0311Z-ack.md; r2aw_sweep.py,
+sweeps/r2aw_sweep_0.out to _2.out, about 1 CPU-hour): 508 of 508 PASS-R2A-WIDE.
+- Side conditions of r2a.py's error bound hold at P_lo for every class, and the exact root-selection assertion
+  max(|Jlo|, |Jhi|) + Ej(P_lo) < P_lo (P_lo - 3) is True for every class.
+- Ej(1e6) ranges from 7.20 to 82.94; per-class j count from 178 to 1178; 317,132 (class, j) pairs in total.
+- j ranges from -4 to 1188 overall; 127 classes reach j <= 0, so the section 15 S4 patch is needed for them.
+
+Revised cost of design step 3 (R2b from P_lo for all classes): at class 711's measured rate (176 s for 462 j) the
+317,132 pairs need roughly 34 CPU-hours, not the 8 estimated in R1_SIEVE_DESIGN.md section 4. Not started.
