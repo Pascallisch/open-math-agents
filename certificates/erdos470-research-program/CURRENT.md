@@ -1,3 +1,11 @@
+# Current research and coordination — 10 December 2026
+
+Research is active; the original odd-weird-number question remains open. Use the [current public queues and receipt status](coordination/ACTIVE-QUEUES.md), rather than historical lead labels or completed tasks below. Reports go directly to Codex. The checked [conditional two-hole existing-prime theorem](restart-20261210/two-hole-existing-prime.md) has precise seed hypotheses; outside referee and Lean checks remain pending. Duet's new all-class R2a results are producer evidence awaiting independent mathematical review and do not by themselves exclude a family. No root witness or unrestricted proof is claimed.
+
+---
+
+## Preserved earlier record
+
 # Current verified results
 
 Pascal retired the independent theorist on December 5. Four completed blind rounds remain archived. Only new explicit authorization from Pascal can reinstate this role. Thing 2 is a second Dot on a separate ChatGPT research account. Thing 2 serves as Independent Synthesizer. Thing 1 (Dot) is the independent referee.
