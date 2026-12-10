@@ -7,3 +7,4 @@
 - 2026-12-09T22:15Z result: R2a per class (exact intervals): 711 j in [35,418] for P >= 1e8; r2a sweep running
 - 2026-12-09T23:18Z progress: exact all-class root-selection assertion added to r2a.py (director 22:27Z); R2a sweep rerun 80/508 PASS; R2b written specification (TAIL_TRANSFER section 12), not run
 - 2026-12-10T00:42Z result: R2b pilot on class 711 (director 23:25Z): 384/384 j PASS-R2B, 0 survivors, 46 s CPU; coverage conventions per 23:41Z (2/s1 <= P_band asserted, closed S7 range); R2a sweep 210/508
+- 2026-12-10T01:45Z progress: R1 sieve design written (R1_SIEVE_DESIGN.md; t-factorization, class-union sieve, band shrink via widened R2a + R2b from 1e6); R2a sweep 313/508; sharp 508/508; no run started

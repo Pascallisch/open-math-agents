@@ -562,3 +562,13 @@ Pilot, not proof. The hypotheses are:
 - the 12-member Z-data sample;
 - an independent review of r2b_pilot.py.
 The pilot does not touch R1 or any other class.
+
+## 14. R1 sieve design (added 2026-12-10 01:40Z; written design only)
+
+See R1_SIEVE_DESIGN.md. In short:
+- With T = W t, the member polynomial factors exactly as F = 18 W^2 [(L - 1) S (t^2 + t + 1) - L H t^2 - (L + Delta/6)].
+  So R1 is an integer equation in (x, L, t) and the heights, needing no bound on j and no tail bound.
+- The equation is monotone in every height and in t. This gives a one-pass sieve over (x, P) for all 508 classes,
+  with a class-union t-interval and exact integer checks at the hits.
+- The band part is first shrunk to P < 1e6 by widened R2a plus R2b from P_lo = 1e6.
+- Estimated cost: about 8 CPU-hours for R2b from P_lo, and 2 to 7 CPU-hours for R1 in C. Nothing has been run.
