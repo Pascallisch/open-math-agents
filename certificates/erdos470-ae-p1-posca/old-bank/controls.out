@@ -1,0 +1,5 @@
+sigma(C) sample brute check: True
+bitset bank == set-DP on 7 seeds: True
+315: T 309 holes [2, 307] E=74 in bank True planted E=2 flagged absent True
+min over instances of E - (largest low hole): (8, 1485, 5, 1, 9, 30, 22)
+instances with E <= largest low hole: 0

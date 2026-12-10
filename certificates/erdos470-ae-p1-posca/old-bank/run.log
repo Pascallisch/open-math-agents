@@ -1,0 +1,10 @@
+# commands (venv python: numpy 2.5.5, numba 0.68.1; nice -n 19; 1 core)
+python sieve.py 2000000 cands_2e6.txt   -> N=2000000 sieve 0.6s cands 9889 in 0.3s
+python bank.py cands_2e6.txt inst_2e6.jsonl -> {"seedsA": 6120, "lattice_full": 20544, "instances": 2736, "h_div_u_ctrl": 17808, "h_div_u_ctrl_fail": 0, "misses": 0, "in_bank": 2736, "sec": 3.7}
+python sieve.py 10000000 cands_1e7.txt  -> N=10000000 sieve 0.8s cands 47830 in 0.5s
+python bank.py cands_1e7.txt inst_1e7.jsonl -> {"seedsA": 30429, "lattice_full": 80811, "instances": 9895, "h_div_u_ctrl": 70916, "h_div_u_ctrl_fail": 0, "misses": 0, "in_bank": 9895, "sec": 82.8}
+python analyze.py inst_1e7.jsonl > analyze_1e7.out
+python controls.py > controls.out
+# field meaning: seedsA = distinct odd deficient A<=N with some (r,E>2) and gcd(A,sigma A)>1;
+# lattice_full = (A,r,h) triples with full h-lattice; instances = those with h∤u (the question);
+# h_div_u_ctrl = those with h|u (first-crossing control; E must be in bank).
