@@ -8,7 +8,7 @@ import sys, subprocess, math
 from fractions import Fraction as Fr
 off, caps = sys.argv[1], sys.argv[2]; Kp = int(sys.argv[3]) if len(sys.argv) > 3 else 17
 ws = [Fr(1201, 2**i) for i in range(Kp + 1)]
-P0star = Fr(0); rows = []
+P0star = Fr(0); rows = []; arg = None
 for i, w in enumerate(ws):
     r = subprocess.run(['python3', 'jr_sharpw.py', off, caps, '8000000', str(w)], capture_output=True, text=True)
     lines = r.stdout.splitlines()
@@ -20,8 +20,9 @@ for i, w in enumerate(ws):
     need = P0i
     if i < Kp:
         cover = ws[i + 1]*dlt*dlt; need = max(need, Fr(math.ceil(1/cover)))
-    P0star = max(P0star, need)
+    if need > P0star: P0star, arg = need, (i, 'P0_i' if need == P0i else 'cover')
     Kl = sh.split('K (log10) = ')[1].split(' ;')[0]
     print("piece w <= %-12s log10 delta = %6.2f  log10 K = %s  log10 P0_i = %.2f  log10 cover = %s" % (w, math.log10(dlt), Kl, math.log10(P0i), "%.2f" % math.log10(float(need)) if i < Kp else '-'), flush=True)
     rows.append(dlt)
+print("EXACT %s %s : P0* = %s (= ceil %d) ; attained at piece i = %d (w <= %s) by %s" % (off, caps, P0star, math.ceil(P0star), arg[0], ws[arg[0]], arg[1]))
 print("RESULT %s %s : P0* (log10) = %.2f ; band left: Delta > delta_K P with delta_K = %s (log10 %.2f) ; PASS-BAND" % (off, caps, math.log10(P0star), rows[-1], math.log10(rows[-1])))
