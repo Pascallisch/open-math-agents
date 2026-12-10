@@ -28,7 +28,7 @@ I record its head in this header.
 ## Next approved item and first action
 
 - Taking: DR-C1-P0-508.
-- First actual action, started at 04:18Z: the eight-class checkpoint, p0_sweep.py with the eight classes of
+- First actual action, started at 04:11:29Z: the eight-class checkpoint, p0_sweep.py with the eight classes of
   band_sample.sh, running band_narrow.py at K = 13 (13 pieces, w down to 1201/8192, delta_K = 1778279/10^8).
 - band_narrow.py change: output only. It now also prints the exact P0* (a rational, with its ceiling) and the piece
   and term (P0_i or the cover bound 1/(w_{i+1} delta_i^2)) that attains it. The computed value is unchanged.
