@@ -1,0 +1,20 @@
+q=1409 T=1968435 complete lower-half blocks y=0..697: 698; blocks containing a hole: 11
+   blocks y = [0]  hole offsets c (runs): [[2, 2], [7, 7], [22, 22], [1373, 1373], [1388, 1388], [1393, 1393], [1396, 1408]]
+   blocks y = [1, 4, 9, 24]  hole offsets c (runs): [[2, 2], [7, 7], [22, 22]]
+   blocks y = [2, 7, 22]  hole offsets c (runs): [[40, 40], [55, 55], [60, 60], [63, 75], [78, 78], [83, 83], [98, 98]]
+   blocks y = [3, 8, 23]  hole offsets c (runs): [[1373, 1373], [1388, 1388], [1393, 1393], [1396, 1408]]
+q=1429 T=1996335 complete lower-half blocks y=0..697: 698; blocks containing a hole: 11
+   blocks y = [0]  hole offsets c (runs): [[2, 2], [7, 7], [22, 22], [1373, 1373], [1388, 1388], [1393, 1393], [1396, 1428]]
+   blocks y = [1, 4, 9, 24]  hole offsets c (runs): [[2, 2], [7, 7], [22, 22]]
+   blocks y = [2, 7, 22]  hole offsets c (runs): [[0, 0], [15, 15], [20, 20], [23, 55], [58, 58], [63, 63], [78, 78]]
+   blocks y = [3, 8, 23]  hole offsets c (runs): [[1373, 1373], [1388, 1388], [1393, 1393], [1396, 1428]]
+q=1433 T=2001915 complete lower-half blocks y=0..697: 698; blocks containing a hole: 698
+   blocks y = [0]  hole offsets c (runs): [[2, 2], [7, 7], [22, 22], [1373, 1373], [1388, 1388], [1393, 1393], [1396, 1432]]
+   blocks y = [1, 4, 9, 24]  hole offsets c (runs): [[2, 2], [7, 7], [22, 22], [1425, 1425]]
+   blocks y = [2, 7, 22]  hole offsets c (runs): [[7, 7], [12, 12], [15, 51], [54, 54], [59, 59], [74, 74], [1425, 1425]]
+   blocks y = [3, 8, 23]  hole offsets c (runs): [[7, 7], [22, 22], [1373, 1373], [1388, 1388], [1393, 1393], [1396, 1432]]
+   blocks y = [5, 6, 10, 11, 12, 13, 14, 15, 16, 17, '...', 687]  hole offsets c (runs): [[7, 7], [22, 22], [1425, 1425]]
+q=1451 T=2027025 complete lower-half blocks y=0..697: 698; blocks containing a hole: 698
+   blocks y = [0, 3, 8, 23]  hole offsets c (runs): [[2, 2], [7, 7], [22, 22], [1373, 1373], [1388, 1388], [1393, 1393], [1396, 1450]]
+   blocks y = [1, 4, 5, 6, 9, 10, 11, 12, 13, 14, '...', 691]  hole offsets c (runs): [[2, 2], [7, 7], [22, 22], [1407, 1407], [1422, 1422], [1427, 1427], [1430, 1450]]
+   blocks y = [2, 7, 22]  hole offsets c (runs): [[0, 33], [36, 36], [41, 41], [56, 56], [1407, 1407], [1422, 1422], [1427, 1427], [1430, 1450]]

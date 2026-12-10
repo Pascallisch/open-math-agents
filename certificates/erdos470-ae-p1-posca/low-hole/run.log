@@ -1,0 +1,15 @@
+# POSCA-04 low-hole: commands and provenance (python3 with numpy 2.5.5; nice -n 19; 1 core)
+# Input data: ../old-bank/inst_1e7.jsonl.gz (POSCA-03, 9895 instances). bank.py is byte-identical to ../old-bank/bank.py.
+# diag.py was repaired before archiving: a stray two-space indent on the line `inst=[json.loads(...)]`
+#   (left by an earlier edit) was removed. The archived diag.out is the output of the earlier successful run.
+
+python diag.py                      > diag.out            # exact H for all 9895 stored instances -> diag_rows.json (gz archived)
+python decomp.py 1485 1429 1433 1451 37 > decomp.out       # verify bank(M q) = F + q P against direct bitset
+python family.py 3000               > family_q_lt_3000.out # structured family A=1485*q, q prime in [13,3000), r=5
+python prog.py 0 40                 > prog_t0_39.out      # progression q = 1429 + 1485 t
+python cert.py 1485:5:1 2122065:5:1 2128005:5:1 > cert.out # certificates: factors, sigma, E, holes, H, lattice misses per h -> cert_out.json (gz archived)
+python blocks.py 1409 1429 1433 1451 > blocks.out          # block/layer structure of holes (written at archiving; reproduces the earlier inline check)
+gunzip -k diag_rows.json.gz; python chains.py > chains.out # H along 3-power extensions within stored data
+
+# Dropped: layers.py (scratch). Its "good layer" test was buggy (it required P to contain [j, T_M], which fails
+#   for every j because of P's upper holes 1373, 1388, 1393), so it flagged every offset c. Not archived.

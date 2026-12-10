@@ -1,0 +1,8 @@
+t 0 q 1429 deficient True gcd 495 full-lattice h [165, 495] E 57750 H 34318 E>H True
+t 4 q 7369 deficient True gcd 495 full-lattice h [] E 235950 H 5141317 E>H False
+t 8 q 13309 deficient True gcd 495 full-lattice h [] E 414150 H 9284467 E>H False
+t 12 q 19249 deficient True gcd 495 full-lattice h [] E 592350 H 13427617 E>H False
+t 16 q 25189 deficient True gcd 495 full-lattice h [] E 770550 H 17570767 E>H False
+t 26 q 40039 deficient True gcd 495 full-lattice h [] E 1216050 H 27928642 E>H False
+t 30 q 45979 deficient True gcd 495 full-lattice h [] E 1394250 H 32071792 E>H False
+t 38 q 57859 deficient True gcd 495 full-lattice h [] E 1750650 H 40358092 E>H False
