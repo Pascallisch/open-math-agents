@@ -155,3 +155,14 @@ Recommended order, each step on approval:
 3. Run the R2b sweep from P_lo.
 4. Pilot the R1 sieve on P < 1e4, all classes, against the brute-force control.
 5. Run the full R1.
+
+## 8. Corrections (added 2026-12-10 04:17Z, after the director's 0130Z, 0135Z and completeness reviews)
+
+See R1_COVERAGE.md. In short:
+- Section 1 and section 2 step 3: "E increases in every height" and "stop once E > 0" are replaced by sign
+  persistence of the normalized g = E/(6H) (Lemma 1) and the terminating face recursion of R1_COVERAGE.md section 2
+  (Lemma 2, r1_heights.py). The lexicographic loop is withdrawn.
+- Section 2 step 2: the class lookup reports every overlap {lo_c <= q_hi, hi_c >= q_lo}, inclusive, by scanning
+  the whole sorted prefix; predecessor-only lookup is not used.
+- Section 0: "Delta/P > LMAX via R365" is narrowed. The lower R365 strip is inside Delta < LMAX P; the upper strip
+  3P - 12 < Delta < 13P is an open coverage obligation (U).

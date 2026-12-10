@@ -13,3 +13,4 @@
 - 2026-12-10T03:45Z result: R2a sweep 508/508 PASS (root selection all True); widened R2a at P_lo 1e6 508/508 PASS-R2A-WIDE, 317,132 (class, j) pairs; step 3 revised to ~34 CPU-h, waits on director; MANIFEST_JR_20261210T0345Z
 - 2026-12-10T04:11Z ack: read coordination folder at 57c498cb (missed earlier; disclosed hold-window run and unapproved widened R2a); taking DR-C1-P0-508, eight-class checkpoint started
 - 2026-12-10T04:14Z progress: DR-C1-P0-508 eight-class checkpoint (exact P0* 1665279 to 9364558, all piece-0 cover term); remainder started 04:14Z; MANIFEST_JR_20261210T0414Z
+- 2026-12-10T04:17Z result: DR-C1-R1-COVERAGE written (sign persistence, terminating face recursion with controls, all-overlap invariant, R365 upper strip open as (U)); P0* 16/508 running; MANIFEST_JR_20261210T0417Z
