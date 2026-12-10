@@ -6,3 +6,4 @@
 - 2026-12-09T21:25Z result: exact rounding in jr_sharp; band narrowed to Delta > 0.0178 P (P0* ~1e7, 6 classes sampled); remaining obligation R1/R2a/R2b with cost; asked director scope
 - 2026-12-09T22:15Z result: R2a per class (exact intervals): 711 j in [35,418] for P >= 1e8; r2a sweep running
 - 2026-12-09T23:18Z progress: exact all-class root-selection assertion added to r2a.py (director 22:27Z); R2a sweep rerun 80/508 PASS; R2b written specification (TAIL_TRANSFER section 12), not run
+- 2026-12-10T00:42Z result: R2b pilot on class 711 (director 23:25Z): 384/384 j PASS-R2B, 0 survivors, 46 s CPU; coverage conventions per 23:41Z (2/s1 <= P_band asserted, closed S7 range); R2a sweep 210/508

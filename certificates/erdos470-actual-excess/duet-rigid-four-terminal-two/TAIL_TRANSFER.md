@@ -500,3 +500,65 @@ any sweep.
 - Whether S7 survivors are genuine member solutions. Survivors would go to their own lane; none are known.
 - H-Y and H-mem, which are cited, not re-proved.
 - Z-data equality beyond the 12-member sample, H2, and R365, as inherited.
+
+### 12.7 Coverage conventions (director 23:41Z; added 2026-12-10 00:40Z)
+
+- S5's Cauchy bound is used only for real s <= s1/2, i.e. P >= 2/s1. The pilot chooses s1 only from values with
+  2/s1 <= P_band (asserted in the choice loop). So Bnd(P) is valid for every P >= P_band, and the interval
+  P_band <= P < 2/s1 is empty by construction, not left uncovered. S3 and S4 hold for every s <= s1, so they cover the
+  same range.
+- Bnd(P) strictly decreases in P. 2M/(s1^2 P) decreases; the member terms are powers s^k with k >= 1, and the script
+  asserts the tail's lowest s-power exceeds Deg - (n+1).
+- P_j is the least P >= P_band with Bnd(P) < eta_j (strict). So every P >= P_j is excluded by the lattice step.
+- S7 nevertheless enumerates the closed range P_band <= P <= P_j, so the endpoint P_j is covered twice.
+- S7's ranges in L = P/3 are [ceil(P_band/3), floor(P_j/3)], split into dyadic blocks [X, min(2X - 1, Lhi)], each
+  enumerated exactly.
+
+## 13. R2b pilot on class (2,4,8) 711 (added 2026-12-10 00:40Z; pilot, proposed; not independently reviewed)
+
+Director 23:25Z: a bounded pilot of S0-S7 on class 711 only, at most one CPU-hour. Script r2b_pilot.py; output
+sweeps/r2b_pilot_711.out. Total CPU time was 46 s.
+
+Setting:
+- The cap-7 model 18 x^7 G_7 of model_run.py, i.e. the class's model.
+- A member satisfies x^2 F_model + E = 0 with E = 18(L - 1) e8 x (T^2 + TW + W^2) - 18 h W^2 (L + Delta/6). The
+  script checks this identity symbolically against section 2's Fc.
+- |e8| and |h| are at most TT = 8e6 for x >= 100 (section 2). Here x >= P >= 1e8.
+- j ranges over [35, 418] with P_band = 1e8, from R2a (sweeps/r2a_711_replay.out, PASS-R2A with the root-selection
+  assertion True).
+
+What the script computes, per j, with exact rationals throughout:
+- S0: the factor of g_j holding the positive root, via sympy factor_list over Q (exact). It found 383 cubic j and
+  one quadratic j (j = 65, the Lin route). No j has a rational lambda, and Q0 is never rational.
+- a, b, c are solved directly in Q(lambda_j) from a + b lambda + c/(3 lambda) = phi0(lambda), with
+  phi0 = -(s B/c3)(0, lambda).
+- mu0, mu1 and Q0 = h'(0) are computed from G and Phi by implicit differentiation in Q(lambda_j). The script asserts
+  G(0, lambda) = 0, N_Phi(0, lambda) = 0, G_w(0, lambda) != 0 and D_Phi(0, lambda) != 0 exactly.
+- Cross-check against Part 2 (runge3j on the model, j = 35): a, b and c agree, and Q0 = -136.796 agrees.
+- S3, S4 and S5 use Taylor coefficients at a rational lt within 2^-141 of lambda_j. Each bound is a finite sum of
+  |coefficient| s1^i r^k.
+- G0 = kappa (1 + w)^(n+1) g_j(w) is asserted exactly; it is used for S4.
+- D = D_A = 149^4 for the cubic j. For the Lin route D = 1, with a primitive integer kernel (-53, -9, 17).
+
+Results (384 of 384 j, PASS-R2B, no survivors):
+
+| Quantity | Value |
+|---|---|
+| s1 | 2^-10 to 2^-13, so 2/s1 <= 16384 < P_band |
+| eta_j | min 3.7e-13 (cubic) |
+| log10 P_j | 9.17 (j = 65, Lin) to 22.76 |
+| S7 candidates passing the coarse test | 2,302 in total |
+| S7 candidates surviving the exact filters | 0 |
+| Lattice work | at most 4.1e5 points for one j |
+
+Conclusion, proposed for this class only: there is no solution with P >= 1e8 in the band delta_K <= Delta/P <= LMAX,
+under the inherited hypotheses. Together with sections 8 to 11, class 711's remaining obligation is R1's box P < 1e8.
+
+Pilot, not proof. The hypotheses are:
+- H-Y: t = T/W is an integer (setup);
+- H-mem: the tail bounds of section 2;
+- R2a and the section 8 domain;
+- R365 for the upper end of the band;
+- the 12-member Z-data sample;
+- an independent review of r2b_pilot.py.
+The pilot does not touch R1 or any other class.

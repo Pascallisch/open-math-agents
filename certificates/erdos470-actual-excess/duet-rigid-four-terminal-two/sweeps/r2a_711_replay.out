@@ -1,0 +1,3 @@
+root selection: max(|Jlo|, |Jhi|) + 1/2 < P_band (P_band - 3): True
+c1 = 21.0945 ; c2 = 20.7259 ; C0 = 509.348 ; C2 = 67.8892 ; J(v) on band from 35.1912 to 417.7209 ; P_band (log10) = 8.00 ; integer j from 35 to 418 (384 values)
+PASS-R2A
