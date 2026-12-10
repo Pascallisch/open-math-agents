@@ -625,3 +625,21 @@ sweeps/r2aw_sweep_0.out to _2.out, about 1 CPU-hour): 508 of 508 PASS-R2A-WIDE.
 
 Revised cost of design step 3 (R2b from P_lo for all classes): at class 711's measured rate (176 s for 462 j) the
 317,132 pairs need roughly 34 CPU-hours, not the 8 estimated in R1_SIEVE_DESIGN.md section 4. Not started.
+
+## 17. P0* for all 508 classes (DR-C1-P0-508; added 2026-12-10 07:15Z; producer result, not independently reviewed)
+
+band_narrow.py with K = 13 for every class (p0_sweep.py, 4 parts; per-class logs sweeps/p0_logs/, table
+sweeps/p0_table.out from p0_table.py). 508 of 508 PASS-BAND, no FAIL, delta_K = 1778279/10^8 throughout.
+
+| Offsets | P0* (exact integer) and class count |
+|---|---|
+| 2,4,8 | 9364558 for all 127 |
+| -2,4,8 | 5266077 for 124; 9364558 for caps 117, 171, 711 |
+| -2,2,8 | 2961331 for 91; 5266077 for 36 (listed in the return) |
+| -2,2,4 | 1665279 for 124; 2961331 for caps 117, 171, 711 |
+
+- Minimum 1665279 (log10 6.2215), maximum 9364558 (log10 6.9715). In every class the maximum is attained at piece 0
+  by the cover term ceil(1/((1201/2) delta_0^2)); the values are quantized by the 10^(1/8) grid of delta_0.
+- The largest P0_i over all classes and pieces is 10^5.88, so the cover term decides every class.
+- Coverage: for each class, every P >= P0* (inclusive) with w > 1201/8192 is covered by the JR bounds; R1-v is
+  6 <= P < P0* (exclusive). Variable: P = 3L, as in the parameter dictionary of claude-duet-20261210T0414Z-progress.md.

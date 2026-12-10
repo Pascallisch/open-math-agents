@@ -1,0 +1,16 @@
+piece w <= 1201         log10 delta =  -4.75  log10 K = 10.02  log10 P0_i = 5.75  log10 cover = 6.72
+piece w <= 1201/2       log10 delta =  -4.50  log10 K = 9.41  log10 P0_i = 5.50  log10 cover = 6.52
+piece w <= 1201/4       log10 delta =  -4.13  log10 K = 8.82  log10 P0_i = 5.38  log10 cover = 6.07
+piece w <= 1201/8       log10 delta =  -3.88  log10 K = 8.21  log10 P0_i = 5.13  log10 cover = 5.87
+piece w <= 1201/16      log10 delta =  -3.50  log10 K = 7.62  log10 P0_i = 4.88  log10 cover = 5.43
+piece w <= 1201/32      log10 delta =  -3.25  log10 K = 7.02  log10 P0_i = 4.63  log10 cover = 5.23
+piece w <= 1201/64      log10 delta =  -3.00  log10 K = 6.43  log10 P0_i = 4.38  log10 cover = 5.03
+piece w <= 1201/128     log10 delta =  -2.75  log10 K = 5.86  log10 P0_i = 4.13  log10 cover = 4.83
+piece w <= 1201/256     log10 delta =  -2.38  log10 K = 5.32  log10 P0_i = 4.00  log10 cover = 4.38
+piece w <= 1201/512     log10 delta =  -2.25  log10 K = 4.80  log10 P0_i = 3.75  log10 cover = 4.43
+piece w <= 1201/1024    log10 delta =  -2.00  log10 K = 4.36  log10 P0_i = 3.75  log10 cover = 4.23
+piece w <= 1201/2048    log10 delta =  -1.88  log10 K = 3.99  log10 P0_i = 3.75  log10 cover = 4.28
+piece w <= 1201/4096    log10 delta =  -1.88  log10 K = 3.69  log10 P0_i = 3.75  log10 cover = 4.58
+piece w <= 1201/8192    log10 delta =  -1.75  log10 K = 3.50  log10 P0_i = 3.75  log10 cover = -
+EXACT -2,4,8 267 : P0* = 5266077 (= ceil 5266077) ; attained at piece i = 0 (w <= 1201) by cover
+RESULT -2,4,8 267 : P0* (log10) = 6.72 ; band left: Delta > delta_K P with delta_K = 1778279/100000000 (log10 -1.75) ; PASS-BAND
