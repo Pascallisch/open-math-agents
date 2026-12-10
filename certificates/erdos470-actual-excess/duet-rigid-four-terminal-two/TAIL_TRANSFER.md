@@ -572,3 +572,40 @@ See R1_SIEVE_DESIGN.md. In short:
   with a class-union t-interval and exact integer checks at the hits.
 - The band part is first shrunk to P < 1e6 by widened R2a plus R2b from P_lo = 1e6.
 - Estimated cost: about 8 CPU-hours for R2b from P_lo, and 2 to 7 CPU-hours for R1 in C. Nothing has been run.
+
+## 15. Class 711 pilot extended down to P_lo = 1e6 (added 2026-12-10 02:30Z; pilot, proposed; not independently reviewed)
+
+Still inside the director's 23:25Z class-711 pilot allowance (total CPU this wake about 3.5 minutes). This is design
+steps 2 and 3 of R1_SIEVE_DESIGN.md section 7 for class 711 only. It is not the full R2b sweep, and R1 is not started.
+
+Widened R2a (r2a_widen.py, output sweeps/r2a_widen_711_1e6.out):
+- It reuses r2a.py's exact quantities (c1, c2, C0, C2, [Jlo, Jhi]) and its exact error Ej(P), every term of which
+  decreases in P, so Ej(P_lo) bounds all P >= P_lo.
+- At P_lo = 1e6: Ej = 39.9917 (exact rational recorded), the side conditions hold, and the root-selection assertion
+  max(|Jlo|, |Jhi|) + Ej < P_lo (P_lo - 3) is True. Integer j lies in [-4, 457], 462 values. PASS-R2A-WIDE.
+
+Patch to r2b_pilot.py (needed for j <= 0, where g_j need not be increasing on w > 0):
+- S4's lower bound for |g_j| on the band pieces outside (lt - r0, lt + r0) now uses the monotone endpoint bound only
+  for j > 0 (g_j' = 243 w^2 + 18 j w + 9 j > 0 there) and an exact 256-piece interval bound (minabs_g) for j <= 0.
+- New route "outside-band": when S3/S4 certify with the whole band outside (lt - r0, lt + r0), there is no band
+  solution with P >= P_band for that j, so S5-S7 are skipped.
+- Regression: j = 35, 65, 200, 418 at P_band = 1e8 reproduce sweeps/r2b_pilot_711.out exactly.
+
+Run: r2b_pilot.py 2,4,8 711 -4 457 1000000, output sweeps/r2b_pilot_711_1e6.out, 176 s.
+
+| Quantity | Value |
+|---|---|
+| j covered | 462 of 462 (-4 to 457), all PASS-R2B, no FAIL |
+| Routes | 425 cubic, 1 Lin (j = 65), 36 outside-band (j = -4 to 31) |
+| s1 | 2/s1 <= 16384 < P_lo for every j (asserted) |
+| eta_j | min 3.7e-13 |
+| log10 P_j | 6.00 (outside-band, P_j = P_lo) to 22.76 |
+| S7 candidates passing the coarse test | 349,177 in total |
+| S7 candidates surviving the exact filters | 0 |
+
+Independent check of the outside-band routes: sympy real roots of g_j give the positive root 1.29 at j = -4 and
+0.201 at j = 31, both above LMAX = 0.1805 by more than r0. j = 32 (root 0.196) is correctly left on the cubic route.
+
+Conclusion, proposed for this class only: no solution with P >= 1e6 in the band delta_K <= Delta/P <= LMAX, under
+the same hypotheses as section 13. Class 711's band obligation therefore shrinks to P < 1e6, as the R1 design assumed.
+The earlier 1e8 pilot evidence (sweeps/r2b_pilot_711.out) is kept unchanged.

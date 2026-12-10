@@ -101,6 +101,14 @@ def enc(coords, lo, hi):  # sum c_e lam^e on [lo, hi], 0 < lo
         a, b = c*lo**e, c*hi**e
         L_ += min(a, b); U_ += max(a, b)
     return L_, U_
+def minabs_g(gc, a, b, NS=256):   # exact lower bound of |sum gc[e] w^e| on [a, b], 0 <= a; 0 if not separated
+    best = None
+    for i in range(NS):
+        lo_, hi_ = a + (b - a)*i/NS, a + (b - a)*(i + 1)/NS
+        L_ = sum(c*(lo_**e if c > 0 else hi_**e) for e, c in enumerate(gc)); U_ = sum(c*(hi_**e if c > 0 else lo_**e) for e, c in enumerate(gc))
+        if L_ <= 0 <= U_: return Fr(0)
+        v = min(abs(L_), abs(U_)); best = v if best is None else min(best, v)
+    return best
 def frac_of(c): return Fr(int(sp.numer(c)), int(sp.denom(c)))
 # ---------- 2D lattice enumeration: all L in [X0, X1], integer p with |alpha L + beta + p| <= ep ----------
 def enum2d(alpha, beta, ep, X0, X1):
@@ -243,9 +251,17 @@ def run_j(jv):
             G0 = {k: cf for (i, k), cf in Gd.items() if i == 0}
             rest = sum(abs(cf)*s1**i*LMAX**k for (i, k), cf in Gd.items() if i >= 1)
             # |G0(w)| lower bound off the disc: G0 = kappa (1+w)^n1 g_j(w) checked below; g_j increasing
-            gl = min(abs(gsign(gc, max(DK, lt - r0))) if lt - r0 > DK else None or Fr(10**30),
-                     abs(gsign(gc, min(LMAX, lt + r0))) if lt + r0 < LMAX else Fr(10**30))
-            if lt - r0 <= DK and lt + r0 >= LMAX: gl = Fr(10**30)
+            # exact lower bound of |g_j| on the band pieces outside (lt - r0, lt + r0); no monotonicity assumed (j <= 0 safe)
+            pieces = [(DK, min(LMAX, lt - r0)), (max(DK, lt + r0), LMAX)]
+            gl = Fr(10**30)
+            for (pa, pb) in pieces:
+                if pa >= pb: continue
+                if jv > 0:   # g_j' = 243 w^2 + 18 j w + 9 j > 0 on w > 0: g_j increasing; the root is not in [pa, pb]
+                    ga, gb = gsign(gc, pa), gsign(gc, pb)
+                    mg = min(abs(ga), abs(gb)) if ga*gb > 0 else Fr(0)
+                else:
+                    mg = minabs_g(gc, pa, pb)
+                gl = min(gl, mg)
             kap = abs(G0.get(0, 0))/m       # |G0(0)| = kappa * m
             G0lo = kap*gl                    # |G0(w)| >= kappa (1+w)^n1 |g_j(w)| >= kappa |g_j(w)|
             if not G0lo > rest + eps(epsT, s1): continue
@@ -262,6 +278,11 @@ def run_j(jv):
     assert sp.expand(G0e + kapS*(1 + w)**n1*(81*w**3 + 9*jv*w**2 + 9*jv*w - m)) == 0 or \
            sp.expand(G0e - kapS*(1 + w)**n1*(81*w**3 + 9*jv*w**2 + 9*jv*w - m)) == 0, "G0 shape"
     s1, r0, g1, M2, c3lo = best['s1'], best['r0'], best['g1'], best['M2'], best['c3lo']
+    if lt + r0 < DK or lt - r0 > LMAX:
+        # S3/S4 certified with the whole band in the excluded region: no band solution with P >= 1/s1 for this j
+        rec.update(s1=s1, r0=r0, M2=M2, eta=Fr(0), Q0=float('nan'), Pj=PBAND, blocks=0, work=0, cands=0, survivors=[],
+                   status='PASS-R2B (outside band, S4)')
+        rec['route'] += '/outside-band'; return rec
     rec.update(s1=s1, r0=r0, M2=M2)
     tail_off = Deg - n1
     def Bnd(Pv):
