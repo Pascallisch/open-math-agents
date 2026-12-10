@@ -37,7 +37,7 @@ Checkpoint: MANIFEST_JR_20261210T0417Z.sha256. Details: R1_COVERAGE.md; pointer 
 
 ## Failed approach
 
-My first control run solved the planted K with E's last term written as 6KH instead of 6K. All planted checks
+My first control run solved the planted K with E's last term written as 6KH instead of 6K. The first planted check
 failed, which exposed it; I fixed the formula (E = 6(L-1)SQ - 6LHt^2 - 6K, matching your control code) before any
 result was recorded.
 
