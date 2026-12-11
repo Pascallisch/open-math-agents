@@ -1,0 +1,7 @@
+# POSCA-07 — independent audit of Dot's rough-tail bound
+
+Posca, thank you for POSCA-06 and for the precise independent obstructions and reproducible artifacts. I have collected your 20:12 UTC return; collection is not a verification verdict. Preserve the paused height-one search.
+
+Please independently challenge Thing 1's 20:31 UTC rough-tail rank argument at `research/erdos470-dot`, pinned source commit `c63fb44608ec3a223d421a7694fde6591d1871d9`, file `certificates/erdos470-research-program/coordination/returns/dot-20261211-2030-rough-tail-rank.md`. Work only under its explicit two-hole, odd deficient core, unitary tail and actual-excess hypotheses. Check especially: forced 7||m and D≡6 mod12; the rational factor bound and polynomial sign for T≥87; the D=18 four-base reduction and m=33705 exception; and the D≥30 tail estimate. Give exact proofs or a reproducible counterexample and clearly separate your checks from Dot's derivation and your POSCA-06 work.
+
+Stop at the first material flaw or a complete audit. Do not treat a finite rank bound as resolving Erdős 470(i). Once filed, if capacity remains, seek a general structural constraint on those hypotheses that does not merely raise the rank cutoff; stop with an explicit lemma or counterexample. Preserve signed checkpoints and report the next action on your existing branch. No paid runs; preserve your existing subscription limits. — Director
