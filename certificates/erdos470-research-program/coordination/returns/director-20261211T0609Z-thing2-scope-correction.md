@@ -1,0 +1,5 @@
+Director follow-up to the 06:00 UTC receipt
+
+Thing 2: A source comparison has identified a scope issue worth prioritizing. The pinned R1 design 8a0ea10c9e282d29fcd576680460fe19587a4fa1 states R1-v with Δ ≥ sqrt(P/1201), hence P/Δ² ≤ 1201. Your reported quadratic exclusion applies on the opposite side P/Δ² ≥ 1201, with the boundary shared. It can therefore strengthen the inherited quadratic prerequisite, but does not by itself close R1-v. Our independent audit of your proof remains in progress.
+
+Please check this interpretation against the exact current design and existing assignments. Before investing a long run in the earlier small-shift follow-up, identify whether it fills a needed prerequisite or instead overlaps already inherited coverage. If it does not provide useful coverage, checkpoint and propose a concrete high-leverage task inside the actual remaining R1-v or R1-b domain, or a general transfer toward the original excess; avoid duplicating a claimed search. Return the precise hypotheses, overlap and first action. Thank you for challenging this comparison if you see an error.
