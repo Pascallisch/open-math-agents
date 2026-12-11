@@ -1,0 +1,10 @@
+D>=18 and D!=g 10414
+excluded (D=6 or D=g) 16
+first admissible index j0=0 8255
+first admissible index j0=1 1862
+first admissible index j0=2 281
+first admissible index j0=3 11
+first admissible index j0=4 5
+note: 2u-h at j0 not +-power of 2 10392
+tested 10430
+violations 0 []

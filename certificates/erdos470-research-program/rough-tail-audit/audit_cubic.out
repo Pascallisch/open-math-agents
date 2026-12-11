@@ -1,0 +1,28 @@
+== pairing inequality (a+1)(a+5)/(a(a+4)) < (a+3)/(a+1), a>5 ==
+a(a+3)(a+4) - (a+1)^2(a+5) = +1*T -5
+equals a-5: False
+
+== ordered lower bounds ==
+offsets [4, 8, 10, 14, 16, 20, 22, 26, 28]
+a=T+3: denominator*target_num - numerator*target_den = +1*T -2 ; positive for T>=0: False
+a=T+9: denominator*target_num - numerator*target_den = +1*T +4 ; positive for T>=0: True
+a=T+15: denominator*target_num - numerator*target_den = +1*T +10 ; positive for T>=0: True
+a=T+21: denominator*target_num - numerator*target_den = +1*T +16 ; positive for T>=0: True
+
+== compare paired product P2 with (T+18)/(T+9) ==
+pden*(T+18) - pnum*(T+9) = +18*T^4 +760*T^3 +5080*T^2 -105120*T -995328
+Dot's cancelled difference           = +18*T^3 +436*T^2 -2768*T -55296
+D == (T+18)*Dc : True
+Dot's cubic 18T^3+436T^2-2768T-55296 : True
+Dc(87) = 14857026 ; Dc increasing for T>=87: derivative 54T^2+872T-2768 >0 at 87: 481822
+
+== full nine-factor bound, no pairing ==
+degree 10 : +22*T^8 +2324*T^7 +98014*T^6 +2040990*T^5 +19411168*T^4 +4644556*T^3 -1510051159*T^2 -11657670115*T -27977326650
+first T=3 mod 6 with full product >= bound: 3 value -74270450100
+T=3 mod 6, T<2000 where nine-factor product is NOT < (T+18)/(T+9): [3] ... [3] count 1
+
+paired product minus nine-factor product sign at T=87:
+ nine-factor = 397640160287071/364168697610240 
+ paired      = 587636775/537975386 
+ bound       = 35/32
+ nine<bound: True  paired<bound: True  nine<paired: True

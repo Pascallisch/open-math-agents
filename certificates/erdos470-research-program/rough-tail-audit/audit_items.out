@@ -1,0 +1,41 @@
+== item 2: ordered prime offsets ==
+PASS E=6 mod 12 and E>T, T odd => E>=T+3 (T=3 mod 6)
+PASS first nine admissible offsets [4, 8, 10, 14, 16, 20, 22, 26, 28] == Dot's [4,8,10,14,16,20,22,26,28]
+PASS T = 3 or 9 mod 12 for T>=87 consistent with 3|T
+
+== item 2: Dot's scan replay ==
+PASS count of T=3 mod 6 in [87,69999] = 11653 (claimed 11653)
+PASS cubic > 0 at all of them
+PASS nine-factor product <= paired product < (T+18)/(T+9) at all 11653 scan values
+
+== item 2: abundance threshold ==
+PASS D=18: 2(T+18)/(2T+18) = (T+18)/(T+9)
+
+== item 3: D=18 ==
+PASS sigma(945)=1920 > 1890 (27*5*7 abundant => a<=2)
+PASS D(315)=6
+PASS a=1 identity D = 18p^b - 192W and D=18 <=> 3p^b - 32W = 3 (checked p in {11,13,17,19}, b<=4)
+PASS (-32 - 3) = -35
+PASS a=2 identity D = 6p^b - 624W; D=18 <=> p^b - 104W = 3
+PASS p^b - 104W = 3 => mod p: -104 = 3 => p | 107
+  b=1: 107^b-104W = 3; corrected (2*107^b+104)/106 = 3; Dot's (3*107^b+104)/106 = 425/106
+  b=2: 107^b-104W = 217; corrected (2*107^b+104)/106 = 217; Dot's (3*107^b+104)/106 = 34451/106
+  b=3: 107^b-104W = 23115; corrected (2*107^b+104)/106 = 23115; Dot's (3*107^b+104)/106 = 3675233/106
+  b=4: 107^b-104W = 2473201; corrected (2*107^b+104)/106 = 2473201; Dot's (3*107^b+104)/106 = 393238907/106
+  b=5: 107^b-104W = 264632403; corrected (2*107^b+104)/106 = 264632403; Dot's (3*107^b+104)/106 = 42076552025/106
+PASS corrected formula (2*107^b+104)/106 equals 3 only at b=1 for b<=5 and is increasing
+PASS Dot's printed (3*107^b+104)/106 is wrong at b=1: =425/106 != 3
+  m=33705 {3: 2, 5: 1, 7: 1, 107: 1} S=67392 T=33687 D=18
+  central multiples of 6: [33690, 33696, 33702]  gcds with S: [6, 33696, 6]  mod 4: [2, 0, 2]  required gcd(D,S)= 18
+PASS no central multiple of 6 has gcd(E,S)=18
+
+== item 4: D>=30 ==
+PASS smallest four-base seed candidate 1155: deficient?
+PASS 29*1155/35 = 957
+PASS C(14,k) <= 14^k for k<=14
+PASS 14(T+15) - 15(T-14) = 420 - T < 0 for T>420
+  T=957: (1+1/T)^14 <= 1+14/(T-14): True; < 1+15/(T+15): True
+  T=1000: (1+1/T)^14 <= 1+14/(T-14): True; < 1+15/(T+15): True
+  T=5000: (1+1/T)^14 <= 1+14/(T-14): True; < 1+15/(T+15): True
+
+ALL PASS

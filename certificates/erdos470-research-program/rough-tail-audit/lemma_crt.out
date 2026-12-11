@@ -1,0 +1,28 @@
+all 10430
+D<18 2
+D>=18 10428
+D=g 14
+D!=g 10414
+m-3 works 1190
+m-15 works (m-3 fails) 745
+bad: 26602
+(315, 'candidate list mismatch')
+(1155, 'candidate list mismatch')
+(17745, 'gcd(m-15,S) does not divide 30', 18)
+(34335, 'candidate list mismatch')
+(34335, 'gcd(m-3,S) != 6', 12)
+(34335, 'gcd(m-15,S) does not divide 30', 34320)
+(35595, 'candidate list mismatch')
+(35595, 'gcd(m-3,S) != 6', 24)
+(35595, 'gcd(m-15,S) does not divide 30', 12)
+(35595, 'neither m-3 nor m-15 admissible', 71136, 54, 18, 24, 12)
+(41265, 'gcd(m-3,S) != 6', 78)
+(41265, 'gcd(m-15,S) does not divide 30', 66)
+(41265, 'neither m-3 nor m-15 admissible', 82368, 162, 18, 78, 66)
+(43155, 'candidate list mismatch')
+(43155, 'gcd(m-3,S) != 6', 48)
+(43155, 'gcd(m-15,S) does not divide 30', 12)
+(43155, 'neither m-3 nor m-15 admissible', 86112, 198, 18, 48, 12)
+(46935, 'candidate list mismatch')
+(46935, 'gcd(m-3,S) != 6', 12)
+(46935, 'gcd(m-15,S) does not divide 30', 120)

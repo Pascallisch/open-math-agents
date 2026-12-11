@@ -1,0 +1,449 @@
+315 3^2 5 7 bases 3 S 624 T 309 D 6 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1155 3 5 7 11 bases 4 S 2304 T 1149 D 6 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1365 3 5 7 13 bases 4 S 2688 T 1323 D 42 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+17745 3 5 7 13^2 bases 4 S 35136 T 17391 D 354 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+33705 3^2 5 7 107 bases 4 S 67392 T 33687 D 18 Dmod12 6 gcd(m,S) 9 gcd(D,S) 18 8|S True 48|S True
+34335 3^2 5 7 109 bases 4 S 68640 T 34305 D 30 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+35595 3^2 5 7 113 bases 4 S 71136 T 35541 D 54 Dmod12 6 gcd(m,S) 9 gcd(D,S) 18 8|S True 48|S True
+40005 3^2 5 7 127 bases 4 S 79872 T 39867 D 138 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+41265 3^2 5 7 131 bases 4 S 82368 T 41103 D 162 Dmod12 6 gcd(m,S) 9 gcd(D,S) 18 8|S True 48|S True
+43155 3^2 5 7 137 bases 4 S 86112 T 42957 D 198 Dmod12 6 gcd(m,S) 9 gcd(D,S) 18 8|S True 48|S True
+43785 3^2 5 7 139 bases 4 S 87360 T 43575 D 210 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+46935 3^2 5 7 149 bases 4 S 93600 T 46665 D 270 Dmod12 6 gcd(m,S) 45 gcd(D,S) 90 8|S True 48|S True
+47565 3^2 5 7 151 bases 4 S 94848 T 47283 D 282 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+49455 3^2 5 7 157 bases 4 S 98592 T 49137 D 318 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+51345 3^2 5 7 163 bases 4 S 102336 T 50991 D 354 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+52605 3^2 5 7 167 bases 4 S 104832 T 52227 D 378 Dmod12 6 gcd(m,S) 63 gcd(D,S) 126 8|S True 48|S True
+54495 3^2 5 7 173 bases 4 S 108576 T 54081 D 414 Dmod12 6 gcd(m,S) 9 gcd(D,S) 18 8|S True 48|S True
+56385 3^2 5 7 179 bases 4 S 112320 T 55935 D 450 Dmod12 6 gcd(m,S) 45 gcd(D,S) 90 8|S True 48|S True
+57015 3^2 5 7 181 bases 4 S 113568 T 56553 D 462 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+60165 3^2 5 7 191 bases 4 S 119808 T 59643 D 522 Dmod12 6 gcd(m,S) 9 gcd(D,S) 18 8|S True 48|S True
+60795 3^2 5 7 193 bases 4 S 121056 T 60261 D 534 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+62055 3^2 5 7 197 bases 4 S 123552 T 61497 D 558 Dmod12 6 gcd(m,S) 9 gcd(D,S) 18 8|S True 48|S True
+62685 3^2 5 7 199 bases 4 S 124800 T 62115 D 570 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+66465 3^2 5 7 211 bases 4 S 132288 T 65823 D 642 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+70245 3^2 5 7 223 bases 4 S 139776 T 69531 D 714 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+71505 3^2 5 7 227 bases 4 S 142272 T 70767 D 738 Dmod12 6 gcd(m,S) 9 gcd(D,S) 18 8|S True 48|S True
+72135 3^2 5 7 229 bases 4 S 143520 T 71385 D 750 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+73395 3^2 5 7 233 bases 4 S 146016 T 72621 D 774 Dmod12 6 gcd(m,S) 9 gcd(D,S) 18 8|S True 48|S True
+75285 3^2 5 7 239 bases 4 S 149760 T 74475 D 810 Dmod12 6 gcd(m,S) 45 gcd(D,S) 90 8|S True 48|S True
+75915 3^2 5 7 241 bases 4 S 151008 T 75093 D 822 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+79065 3^2 5 7 251 bases 4 S 157248 T 78183 D 882 Dmod12 6 gcd(m,S) 63 gcd(D,S) 126 8|S True 48|S True
+80955 3^2 5 7 257 bases 4 S 160992 T 80037 D 918 Dmod12 6 gcd(m,S) 9 gcd(D,S) 18 8|S True 48|S True
+82845 3^2 5 7 263 bases 4 S 164736 T 81891 D 954 Dmod12 6 gcd(m,S) 9 gcd(D,S) 18 8|S True 48|S True
+84735 3^2 5 7 269 bases 4 S 168480 T 83745 D 990 Dmod12 6 gcd(m,S) 45 gcd(D,S) 90 8|S True 48|S True
+85365 3^2 5 7 271 bases 4 S 169728 T 84363 D 1002 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+87255 3^2 5 7 277 bases 4 S 173472 T 86217 D 1038 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+88515 3^2 5 7 281 bases 4 S 175968 T 87453 D 1062 Dmod12 6 gcd(m,S) 9 gcd(D,S) 18 8|S True 48|S True
+89145 3^2 5 7 283 bases 4 S 177216 T 88071 D 1074 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+91455 3 5 7 13 67 bases 5 S 182784 T 91329 D 126 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+92295 3^2 5 7 293 bases 4 S 183456 T 91161 D 1134 Dmod12 6 gcd(m,S) 63 gcd(D,S) 126 8|S True 48|S True
+96705 3^2 5 7 307 bases 4 S 192192 T 95487 D 1218 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+96915 3 5 7 13 71 bases 5 S 193536 T 96621 D 294 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+99645 3 5 7 13 73 bases 5 S 198912 T 99267 D 378 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+107835 3 5 7 13 79 bases 5 S 215040 T 107205 D 630 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+113295 3 5 7 13 83 bases 5 S 225792 T 112497 D 798 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+121485 3 5 7 13 89 bases 5 S 241920 T 120435 D 1050 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+132405 3 5 7 13 97 bases 5 S 263424 T 131019 D 1386 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+137865 3 5 7 13 101 bases 5 S 274176 T 136311 D 1554 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+140595 3 5 7 13 103 bases 5 S 279552 T 138957 D 1638 Dmod12 6 gcd(m,S) 273 gcd(D,S) 546 8|S True 48|S True
+146055 3 5 7 13 107 bases 5 S 290304 T 144249 D 1806 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+148785 3 5 7 13 109 bases 5 S 295680 T 146895 D 1890 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+154245 3 5 7 13 113 bases 5 S 306432 T 152187 D 2058 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+173355 3 5 7 13 127 bases 5 S 344064 T 170709 D 2646 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+178815 3 5 7 13 131 bases 5 S 354816 T 176001 D 2814 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+187005 3 5 7 13 137 bases 5 S 370944 T 183939 D 3066 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+189735 3 5 7 13 139 bases 5 S 376320 T 186585 D 3150 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+203385 3 5 7 13 149 bases 5 S 403200 T 199815 D 3570 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+206115 3 5 7 13 151 bases 5 S 408576 T 202461 D 3654 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+214305 3 5 7 13 157 bases 5 S 424704 T 210399 D 3906 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+222495 3 5 7 13 163 bases 5 S 440832 T 218337 D 4158 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+227955 3 5 7 13 167 bases 5 S 451584 T 223629 D 4326 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+230685 3 5 7 13^3 bases 4 S 456960 T 226275 D 4410 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+236145 3 5 7 13 173 bases 5 S 467712 T 231567 D 4578 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+244335 3 5 7 13 179 bases 5 S 483840 T 239505 D 4830 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+247065 3 5 7 13 181 bases 5 S 489216 T 242151 D 4914 Dmod12 6 gcd(m,S) 273 gcd(D,S) 546 8|S True 48|S True
+260715 3 5 7 13 191 bases 5 S 516096 T 255381 D 5334 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+263445 3 5 7 13 193 bases 5 S 521472 T 258027 D 5418 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+268905 3 5 7 13 197 bases 5 S 532224 T 263319 D 5586 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+271635 3 5 7 13 199 bases 5 S 537600 T 265965 D 5670 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+288015 3 5 7 13 211 bases 5 S 569856 T 281841 D 6174 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+304395 3 5 7 13 223 bases 5 S 602112 T 297717 D 6678 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+309855 3 5 7 13 227 bases 5 S 612864 T 303009 D 6846 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+312585 3 5 7 13 229 bases 5 S 618240 T 305655 D 6930 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+318045 3 5 7 13 233 bases 5 S 628992 T 310947 D 7098 Dmod12 6 gcd(m,S) 273 gcd(D,S) 546 8|S True 48|S True
+326235 3 5 7 13 239 bases 5 S 645120 T 318885 D 7350 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+328965 3 5 7 13 241 bases 5 S 650496 T 321531 D 7434 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+342615 3 5 7 13 251 bases 5 S 677376 T 334761 D 7854 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+350805 3 5 7 13 257 bases 5 S 693504 T 342699 D 8106 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+358995 3 5 7 13 263 bases 5 S 709632 T 350637 D 8358 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+367185 3 5 7 13 269 bases 5 S 725760 T 358575 D 8610 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+369915 3 5 7 13 271 bases 5 S 731136 T 361221 D 8694 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+378105 3 5 7 13 277 bases 5 S 747264 T 369159 D 8946 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+383565 3 5 7 13 281 bases 5 S 758016 T 374451 D 9114 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+386295 3 5 7 13 283 bases 5 S 763392 T 377097 D 9198 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+399945 3 5 7 13 293 bases 5 S 790272 T 390327 D 9618 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+419055 3 5 7 13 307 bases 5 S 827904 T 408849 D 10206 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+424515 3 5 7 13 311 bases 5 S 838656 T 414141 D 10374 Dmod12 6 gcd(m,S) 273 gcd(D,S) 546 8|S True 48|S True
+427245 3 5 7 13 313 bases 5 S 844032 T 416787 D 10458 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+432705 3 5 7 13 317 bases 5 S 854784 T 422079 D 10626 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+449295 3 5 7 11 389 bases 5 S 898560 T 449265 D 30 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+451815 3 5 7 13 331 bases 5 S 892416 T 440601 D 11214 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+458535 3 5 7 11 397 bases 5 S 916992 T 458457 D 78 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+460005 3 5 7 13 337 bases 5 S 908544 T 448539 D 11466 Dmod12 6 gcd(m,S) 273 gcd(D,S) 546 8|S True 48|S True
+463155 3 5 7 11 401 bases 5 S 926208 T 463053 D 102 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+472395 3 5 7 11 409 bases 5 S 944640 T 472245 D 150 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+473655 3 5 7 13 347 bases 5 S 935424 T 461769 D 11886 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+476385 3 5 7 13 349 bases 5 S 940800 T 464415 D 11970 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+481845 3 5 7 13 353 bases 5 S 951552 T 469707 D 12138 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+483945 3 5 7 11 419 bases 5 S 967680 T 483735 D 210 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+486255 3 5 7 11 421 bases 5 S 972288 T 486033 D 222 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+490035 3 5 7 13 359 bases 5 S 967680 T 477645 D 12390 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+497805 3 5 7 11 431 bases 5 S 995328 T 497523 D 282 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+500115 3 5 7 11 433 bases 5 S 999936 T 499821 D 294 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+500955 3 5 7 13 367 bases 5 S 989184 T 488229 D 12726 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+507045 3 5 7 11 439 bases 5 S 1013760 T 506715 D 330 Dmod12 6 gcd(m,S) 165 gcd(D,S) 330 8|S True 48|S True
+509145 3 5 7 13 373 bases 5 S 1005312 T 496167 D 12978 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+511665 3 5 7 11 443 bases 5 S 1022976 T 511311 D 354 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+517335 3 5 7 13 379 bases 5 S 1021440 T 504105 D 13230 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+518595 3 5 7 11 449 bases 5 S 1036800 T 518205 D 390 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+522795 3 5 7 13 383 bases 5 S 1032192 T 509397 D 13398 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+527835 3 5 7 11 457 bases 5 S 1055232 T 527397 D 438 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+530985 3 5 7 13 389 bases 5 S 1048320 T 517335 D 13650 Dmod12 6 gcd(m,S) 1365 gcd(D,S) 2730 8|S True 48|S True
+532455 3 5 7 11 461 bases 5 S 1064448 T 531993 D 462 Dmod12 6 gcd(m,S) 231 gcd(D,S) 462 8|S True 48|S True
+534765 3 5 7 11 463 bases 5 S 1069056 T 534291 D 474 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+539385 3 5 7 11 467 bases 5 S 1078272 T 538887 D 498 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+541905 3 5 7 13 397 bases 5 S 1069824 T 527919 D 13986 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+547365 3 5 7 13 401 bases 5 S 1080576 T 533211 D 14154 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+553245 3 5 7 11 479 bases 5 S 1105920 T 552675 D 570 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+558285 3 5 7 13 409 bases 5 S 1102080 T 543795 D 14490 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+562485 3 5 7 11 487 bases 5 S 1124352 T 561867 D 618 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+567105 3 5 7 11 491 bases 5 S 1133568 T 566463 D 642 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+571935 3 5 7 13 419 bases 5 S 1128960 T 557025 D 14910 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+574665 3 5 7 13 421 bases 5 S 1134336 T 559671 D 14994 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+576345 3 5 7 11 499 bases 5 S 1152000 T 575655 D 690 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+580965 3 5 7 11 503 bases 5 S 1161216 T 580251 D 714 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+587895 3 5 7 11 509 bases 5 S 1175040 T 587145 D 750 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+588315 3 5 7 13 431 bases 5 S 1161216 T 572901 D 15414 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+591045 3 5 7 13 433 bases 5 S 1166592 T 575547 D 15498 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+599235 3 5 7 13 439 bases 5 S 1182720 T 583485 D 15750 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+601755 3 5 7 11 521 bases 5 S 1202688 T 600933 D 822 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+604065 3 5 7 11 523 bases 5 S 1207296 T 603231 D 834 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+604695 3 5 7 13 443 bases 5 S 1193472 T 588777 D 15918 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+612885 3 5 7 13 449 bases 5 S 1209600 T 596715 D 16170 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+623805 3 5 7 13 457 bases 5 S 1231104 T 607299 D 16506 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+624855 3 5 7 11 541 bases 5 S 1248768 T 623913 D 942 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+629265 3 5 7 13 461 bases 5 S 1241856 T 612591 D 16674 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+631785 3 5 7 11 547 bases 5 S 1262592 T 630807 D 978 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+631995 3 5 7 13 463 bases 5 S 1247232 T 615237 D 16758 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+637455 3 5 7 13 467 bases 5 S 1257984 T 620529 D 16926 Dmod12 6 gcd(m,S) 273 gcd(D,S) 546 8|S True 48|S True
+643335 3 5 7 11 557 bases 5 S 1285632 T 642297 D 1038 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+650265 3 5 7 11 563 bases 5 S 1299456 T 649191 D 1074 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+653835 3 5 7 13 479 bases 5 S 1290240 T 636405 D 17430 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+657195 3 5 7 11 569 bases 5 S 1313280 T 656085 D 1110 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+659505 3 5 7 11 571 bases 5 S 1317888 T 658383 D 1122 Dmod12 6 gcd(m,S) 33 gcd(D,S) 66 8|S True 48|S True
+664755 3 5 7 13 487 bases 5 S 1311744 T 646989 D 17766 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+666435 3 5 7 11 577 bases 5 S 1331712 T 665277 D 1158 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+670215 3 5 7 13 491 bases 5 S 1322496 T 652281 D 17934 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+677985 3 5 7 11 587 bases 5 S 1354752 T 676767 D 1218 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+681135 3 5 7 13 499 bases 5 S 1344000 T 662865 D 18270 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+684915 3 5 7 11 593 bases 5 S 1368576 T 683661 D 1254 Dmod12 6 gcd(m,S) 33 gcd(D,S) 66 8|S True 48|S True
+686595 3 5 7 13 503 bases 5 S 1354752 T 668157 D 18438 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+691845 3 5 7 11 599 bases 5 S 1382400 T 690555 D 1290 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+694155 3 5 7 11 601 bases 5 S 1387008 T 692853 D 1302 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+694785 3 5 7 13 509 bases 5 S 1370880 T 676095 D 18690 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+701085 3 5 7 11 607 bases 5 S 1400832 T 699747 D 1338 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+708015 3 5 7 11 613 bases 5 S 1414656 T 706641 D 1374 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+711165 3 5 7 13 521 bases 5 S 1403136 T 691971 D 19194 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+712635 3 5 7 11 617 bases 5 S 1423872 T 711237 D 1398 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+713895 3 5 7 13 523 bases 5 S 1408512 T 694617 D 19278 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+714945 3 5 7 11 619 bases 5 S 1428480 T 713535 D 1410 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+728805 3 5 7 11 631 bases 5 S 1456128 T 727323 D 1482 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+738465 3 5 7 13 541 bases 5 S 1456896 T 718431 D 20034 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+740355 3 5 7 11 641 bases 5 S 1479168 T 738813 D 1542 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+742665 3 5 7 11 643 bases 5 S 1483776 T 741111 D 1554 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+746655 3 5 7 13 547 bases 5 S 1473024 T 726369 D 20286 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+747285 3 5 7 11 647 bases 5 S 1492992 T 745707 D 1578 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+754215 3 5 7 11 653 bases 5 S 1506816 T 752601 D 1614 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+760305 3 5 7 13 557 bases 5 S 1499904 T 739599 D 20706 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+761145 3 5 7 11 659 bases 5 S 1520640 T 759495 D 1650 Dmod12 6 gcd(m,S) 165 gcd(D,S) 330 8|S True 48|S True
+763455 3 5 7 11 661 bases 5 S 1525248 T 761793 D 1662 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+768495 3 5 7 13 563 bases 5 S 1516032 T 747537 D 20958 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+776685 3 5 7 13 569 bases 5 S 1532160 T 755475 D 21210 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+777315 3 5 7 11 673 bases 5 S 1552896 T 775581 D 1734 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+779415 3 5 7 13 571 bases 5 S 1537536 T 758121 D 21294 Dmod12 6 gcd(m,S) 273 gcd(D,S) 546 8|S True 48|S True
+781935 3 5 7 11 677 bases 5 S 1562112 T 780177 D 1758 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+787605 3 5 7 13 577 bases 5 S 1553664 T 766059 D 21546 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+788865 3 5 7 11 683 bases 5 S 1575936 T 787071 D 1794 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+798105 3 5 7 11 691 bases 5 S 1594368 T 796263 D 1842 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+801255 3 5 7 13 587 bases 5 S 1580544 T 779289 D 21966 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+809445 3 5 7 13 593 bases 5 S 1596672 T 787227 D 22218 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+809655 3 5 7 11 701 bases 5 S 1617408 T 807753 D 1902 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+817635 3 5 7 13 599 bases 5 S 1612800 T 795165 D 22470 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+818895 3 5 7 11 709 bases 5 S 1635840 T 816945 D 1950 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+820365 3 5 7 13 601 bases 5 S 1618176 T 797811 D 22554 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+828555 3 5 7 13 607 bases 5 S 1634304 T 805749 D 22806 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+830445 3 5 7 11 719 bases 5 S 1658880 T 828435 D 2010 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+836745 3 5 7 13 613 bases 5 S 1650432 T 813687 D 23058 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+839685 3 5 7 11 727 bases 5 S 1677312 T 837627 D 2058 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+842205 3 5 7 13 617 bases 5 S 1661184 T 818979 D 23226 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+844935 3 5 7 13 619 bases 5 S 1666560 T 821625 D 23310 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+846615 3 5 7 11 733 bases 5 S 1691136 T 844521 D 2094 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+853545 3 5 7 11 739 bases 5 S 1704960 T 851415 D 2130 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+858165 3 5 7 11 743 bases 5 S 1714176 T 856011 D 2154 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+861315 3 5 7 13 631 bases 5 S 1698816 T 837501 D 23814 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+867405 3 5 7 11 751 bases 5 S 1732608 T 865203 D 2202 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+874335 3 5 7 11 757 bases 5 S 1746432 T 872097 D 2238 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+874965 3 5 7 13 641 bases 5 S 1725696 T 850731 D 24234 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+877695 3 5 7 13 643 bases 5 S 1731072 T 853377 D 24318 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+878955 3 5 7 11 761 bases 5 S 1755648 T 876693 D 2262 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+883155 3 5 7 13 647 bases 5 S 1741824 T 858669 D 24486 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+888195 3 5 7 11 769 bases 5 S 1774080 T 885885 D 2310 Dmod12 6 gcd(m,S) 1155 gcd(D,S) 2310 8|S True 48|S True
+891345 3 5 7 13 653 bases 5 S 1757952 T 866607 D 24738 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+892815 3 5 7 11 773 bases 5 S 1783296 T 890481 D 2334 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+899535 3 5 7 13 659 bases 5 S 1774080 T 874545 D 24990 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+902265 3 5 7 13 661 bases 5 S 1779456 T 877191 D 25074 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+908985 3 5 7 11 787 bases 5 S 1815552 T 906567 D 2418 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+918645 3 5 7 13 673 bases 5 S 1811712 T 893067 D 25578 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+920535 3 5 7 11 797 bases 5 S 1838592 T 918057 D 2478 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+924105 3 5 7 13 677 bases 5 S 1822464 T 898359 D 25746 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+932295 3 5 7 13 683 bases 5 S 1838592 T 906297 D 25998 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+934395 3 5 7 11 809 bases 5 S 1866240 T 931845 D 2550 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+936705 3 5 7 11 811 bases 5 S 1870848 T 934143 D 2562 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+943215 3 5 7 13 691 bases 5 S 1860096 T 916881 D 26334 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+948255 3 5 7 11 821 bases 5 S 1893888 T 945633 D 2622 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+950565 3 5 7 11 823 bases 5 S 1898496 T 947931 D 2634 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+955185 3 5 7 11 827 bases 5 S 1907712 T 952527 D 2658 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+956865 3 5 7 13 701 bases 5 S 1886976 T 930111 D 26754 Dmod12 6 gcd(m,S) 273 gcd(D,S) 546 8|S True 48|S True
+957495 3 5 7 11 829 bases 5 S 1912320 T 954825 D 2670 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+967785 3 5 7 13 709 bases 5 S 1908480 T 940695 D 27090 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+969045 3 5 7 11 839 bases 5 S 1935360 T 966315 D 2730 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+981435 3 5 7 13 719 bases 5 S 1935360 T 953925 D 27510 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+985215 3 5 7 11 853 bases 5 S 1967616 T 982401 D 2814 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+989835 3 5 7 11 857 bases 5 S 1976832 T 986997 D 2838 Dmod12 6 gcd(m,S) 33 gcd(D,S) 66 8|S True 48|S True
+992145 3 5 7 11 859 bases 5 S 1981440 T 989295 D 2850 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+992355 3 5 7 13 727 bases 5 S 1956864 T 964509 D 27846 Dmod12 6 gcd(m,S) 273 gcd(D,S) 546 8|S True 48|S True
+996765 3 5 7 11 863 bases 5 S 1990656 T 993891 D 2874 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1000545 3 5 7 13 733 bases 5 S 1972992 T 972447 D 28098 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1008735 3 5 7 13 739 bases 5 S 1989120 T 980385 D 28350 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1012935 3 5 7 11 877 bases 5 S 2022912 T 1009977 D 2958 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1014195 3 5 7 13 743 bases 5 S 1999872 T 985677 D 28518 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1017555 3 5 7 11 881 bases 5 S 2032128 T 1014573 D 2982 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1019865 3 5 7 11 883 bases 5 S 2036736 T 1016871 D 2994 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1024485 3 5 7 11 887 bases 5 S 2045952 T 1021467 D 3018 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1025115 3 5 7 13 751 bases 5 S 2021376 T 996261 D 28854 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1033305 3 5 7 13 757 bases 5 S 2037504 T 1004199 D 29106 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1038765 3 5 7 13 761 bases 5 S 2048256 T 1009491 D 29274 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1047585 3 5 7 11 907 bases 5 S 2092032 T 1044447 D 3138 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1049685 3 5 7 13 769 bases 5 S 2069760 T 1020075 D 29610 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1052205 3 5 7 11 911 bases 5 S 2101248 T 1049043 D 3162 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1055145 3 5 7 13 773 bases 5 S 2080512 T 1025367 D 29778 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1061445 3 5 7 11 919 bases 5 S 2119680 T 1058235 D 3210 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+1072995 3 5 7 11 929 bases 5 S 2142720 T 1069725 D 3270 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+1074255 3 5 7 13 787 bases 5 S 2118144 T 1043889 D 30366 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1082235 3 5 7 11 937 bases 5 S 2161152 T 1078917 D 3318 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1086855 3 5 7 11 941 bases 5 S 2170368 T 1083513 D 3342 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1087905 3 5 7 13 797 bases 5 S 2145024 T 1057119 D 30786 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1093785 3 5 7 11 947 bases 5 S 2184192 T 1090407 D 3378 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1100715 3 5 7 11 953 bases 5 S 2198016 T 1097301 D 3414 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1104285 3 5 7 13 809 bases 5 S 2177280 T 1072995 D 31290 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1107015 3 5 7 13 811 bases 5 S 2182656 T 1075641 D 31374 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1116885 3 5 7 11 967 bases 5 S 2230272 T 1113387 D 3498 Dmod12 6 gcd(m,S) 33 gcd(D,S) 66 8|S True 48|S True
+1120665 3 5 7 13 821 bases 5 S 2209536 T 1088871 D 31794 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1121505 3 5 7 11 971 bases 5 S 2239488 T 1117983 D 3522 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1123395 3 5 7 13 823 bases 5 S 2214912 T 1091517 D 31878 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1128435 3 5 7 11 977 bases 5 S 2253312 T 1124877 D 3558 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1128855 3 5 7 13 827 bases 5 S 2225664 T 1096809 D 32046 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1131585 3 5 7 13 829 bases 5 S 2231040 T 1099455 D 32130 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1135365 3 5 7 11 983 bases 5 S 2267136 T 1131771 D 3594 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1144605 3 5 7 11 991 bases 5 S 2285568 T 1140963 D 3642 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1145235 3 5 7 13 839 bases 5 S 2257920 T 1112685 D 32550 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1151535 3 5 7 11 997 bases 5 S 2299392 T 1147857 D 3678 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1164345 3 5 7 13 853 bases 5 S 2295552 T 1131207 D 33138 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1165395 3 5 7 11 1009 bases 5 S 2327040 T 1161645 D 3750 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+1169805 3 5 7 13 857 bases 5 S 2306304 T 1136499 D 33306 Dmod12 6 gcd(m,S) 273 gcd(D,S) 546 8|S True 48|S True
+1170015 3 5 7 11 1013 bases 5 S 2336256 T 1166241 D 3774 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1172535 3 5 7 13 859 bases 5 S 2311680 T 1139145 D 33390 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1176945 3 5 7 11 1019 bases 5 S 2350080 T 1173135 D 3810 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+1177995 3 5 7 13 863 bases 5 S 2322432 T 1144437 D 33558 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1179255 3 5 7 11 1021 bases 5 S 2354688 T 1175433 D 3822 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1190805 3 5 7 11 1031 bases 5 S 2377728 T 1186923 D 3882 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1193115 3 5 7 11 1033 bases 5 S 2382336 T 1189221 D 3894 Dmod12 6 gcd(m,S) 33 gcd(D,S) 66 8|S True 48|S True
+1197105 3 5 7 13 877 bases 5 S 2360064 T 1162959 D 34146 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1200045 3 5 7 11 1039 bases 5 S 2396160 T 1196115 D 3930 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+1202565 3 5 7 13 881 bases 5 S 2370816 T 1168251 D 34314 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1205295 3 5 7 13 883 bases 5 S 2376192 T 1170897 D 34398 Dmod12 6 gcd(m,S) 273 gcd(D,S) 546 8|S True 48|S True
+1210755 3 5 7 13 887 bases 5 S 2386944 T 1176189 D 34566 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1211595 3 5 7 11 1049 bases 5 S 2419200 T 1207605 D 3990 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1213905 3 5 7 11 1051 bases 5 S 2423808 T 1209903 D 4002 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1225455 3 5 7 11 1061 bases 5 S 2446848 T 1221393 D 4062 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1227765 3 5 7 11 1063 bases 5 S 2451456 T 1223691 D 4074 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1234695 3 5 7 11 1069 bases 5 S 2465280 T 1230585 D 4110 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+1238055 3 5 7 13 907 bases 5 S 2440704 T 1202649 D 35406 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1243515 3 5 7 13 911 bases 5 S 2451456 T 1207941 D 35574 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1254435 3 5 7 13 919 bases 5 S 2472960 T 1218525 D 35910 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1255485 3 5 7 11 1087 bases 5 S 2506752 T 1251267 D 4218 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1260105 3 5 7 11 1091 bases 5 S 2515968 T 1255863 D 4242 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1262415 3 5 7 11 1093 bases 5 S 2520576 T 1258161 D 4254 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1267035 3 5 7 11 1097 bases 5 S 2529792 T 1262757 D 4278 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1268085 3 5 7 13 929 bases 5 S 2499840 T 1231755 D 36330 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1273965 3 5 7 11 1103 bases 5 S 2543616 T 1269651 D 4314 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1279005 3 5 7 13 937 bases 5 S 2521344 T 1242339 D 36666 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1280895 3 5 7 11 1109 bases 5 S 2557440 T 1276545 D 4350 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+1284465 3 5 7 13 941 bases 5 S 2532096 T 1247631 D 36834 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1290135 3 5 7 11 1117 bases 5 S 2575872 T 1285737 D 4398 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1292655 3 5 7 13 947 bases 5 S 2548224 T 1255569 D 37086 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1297065 3 5 7 11 1123 bases 5 S 2589696 T 1292631 D 4434 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1300845 3 5 7 13 953 bases 5 S 2564352 T 1263507 D 37338 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1303995 3 5 7 11 1129 bases 5 S 2603520 T 1299525 D 4470 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+1319955 3 5 7 13 967 bases 5 S 2601984 T 1282029 D 37926 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1325415 3 5 7 13 971 bases 5 S 2612736 T 1287321 D 38094 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1333605 3 5 7 13 977 bases 5 S 2628864 T 1295259 D 38346 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1341795 3 5 7 13 983 bases 5 S 2644992 T 1303197 D 38598 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1352715 3 5 7 13 991 bases 5 S 2666496 T 1313781 D 38934 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1360905 3 5 7 13 997 bases 5 S 2682624 T 1321719 D 39186 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1377285 3 5 7 13 1009 bases 5 S 2714880 T 1337595 D 39690 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1382745 3 5 7 13 1013 bases 5 S 2725632 T 1342887 D 39858 Dmod12 6 gcd(m,S) 273 gcd(D,S) 546 8|S True 48|S True
+1390935 3 5 7 13 1019 bases 5 S 2741760 T 1350825 D 40110 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1393665 3 5 7 13 1021 bases 5 S 2747136 T 1353471 D 40194 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1407315 3 5 7 13 1031 bases 5 S 2774016 T 1366701 D 40614 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1410045 3 5 7 13 1033 bases 5 S 2779392 T 1369347 D 40698 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1418235 3 5 7 13 1039 bases 5 S 2795520 T 1377285 D 40950 Dmod12 6 gcd(m,S) 1365 gcd(D,S) 2730 8|S True 48|S True
+1431885 3 5 7 13 1049 bases 5 S 2822400 T 1390515 D 41370 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1434615 3 5 7 13 1051 bases 5 S 2827776 T 1393161 D 41454 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1448265 3 5 7 13 1061 bases 5 S 2854656 T 1406391 D 41874 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1450995 3 5 7 13 1063 bases 5 S 2860032 T 1409037 D 41958 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1459185 3 5 7 13 1069 bases 5 S 2876160 T 1416975 D 42210 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1483755 3 5 7 13 1087 bases 5 S 2924544 T 1440789 D 42966 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1489215 3 5 7 13 1091 bases 5 S 2935296 T 1446081 D 43134 Dmod12 6 gcd(m,S) 273 gcd(D,S) 546 8|S True 48|S True
+1491945 3 5 7 13 1093 bases 5 S 2940672 T 1448727 D 43218 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1497405 3 5 7 13 1097 bases 5 S 2951424 T 1454019 D 43386 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1505595 3 5 7 13 1103 bases 5 S 2967552 T 1461957 D 43638 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1513785 3 5 7 13 1109 bases 5 S 2983680 T 1469895 D 43890 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1524705 3 5 7 13 1117 bases 5 S 3005184 T 1480479 D 44226 Dmod12 6 gcd(m,S) 273 gcd(D,S) 546 8|S True 48|S True
+1532895 3 5 7 13 1123 bases 5 S 3021312 T 1488417 D 44478 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1541085 3 5 7 13 1129 bases 5 S 3037440 T 1496355 D 44730 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1571115 3 5 7 13 1151 bases 5 S 3096576 T 1525461 D 45654 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1573845 3 5 7 13 1153 bases 5 S 3101952 T 1528107 D 45738 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1587495 3 5 7 13 1163 bases 5 S 3128832 T 1541337 D 46158 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1598415 3 5 7 13 1171 bases 5 S 3150336 T 1551921 D 46494 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1612065 3 5 7 13 1181 bases 5 S 3177216 T 1565151 D 46914 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1620255 3 5 7 13 1187 bases 5 S 3193344 T 1573089 D 47166 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1628445 3 5 7 13 1193 bases 5 S 3209472 T 1581027 D 47418 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1639365 3 5 7 13 1201 bases 5 S 3230976 T 1591611 D 47754 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1655745 3 5 7 13 1213 bases 5 S 3263232 T 1607487 D 48258 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1661205 3 5 7 13 1217 bases 5 S 3273984 T 1612779 D 48426 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1669395 3 5 7 13 1223 bases 5 S 3290112 T 1620717 D 48678 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1677585 3 5 7 13 1229 bases 5 S 3306240 T 1628655 D 48930 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1680315 3 5 7 13 1231 bases 5 S 3311616 T 1631301 D 49014 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1688505 3 5 7 13 1237 bases 5 S 3327744 T 1639239 D 49266 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1704885 3 5 7 13 1249 bases 5 S 3360000 T 1655115 D 49770 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1718535 3 5 7 13 1259 bases 5 S 3386880 T 1668345 D 50190 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1743105 3 5 7 13 1277 bases 5 S 3435264 T 1692159 D 50946 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1745835 3 5 7 13 1279 bases 5 S 3440640 T 1694805 D 51030 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1751295 3 5 7 13 1283 bases 5 S 3451392 T 1700097 D 51198 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1759485 3 5 7 13 1289 bases 5 S 3467520 T 1708035 D 51450 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+1762215 3 5 7 13 1291 bases 5 S 3472896 T 1710681 D 51534 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1770405 3 5 7 13 1297 bases 5 S 3489024 T 1718619 D 51786 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1775865 3 5 7 13 1301 bases 5 S 3499776 T 1723911 D 51954 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1778595 3 5 7 13 1303 bases 5 S 3505152 T 1726557 D 52038 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1784055 3 5 7 13 1307 bases 5 S 3515904 T 1731849 D 52206 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1792245 3 5 7 13^2 101 bases 5 S 3583872 T 1791627 D 618 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1803165 3 5 7 13 1321 bases 5 S 3553536 T 1750371 D 52794 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+1827735 3 5 7 13^2 103 bases 5 S 3654144 T 1826409 D 1326 Dmod12 6 gcd(m,S) 39 gcd(D,S) 78 8|S True 48|S True
+1898715 3 5 7 13^2 107 bases 5 S 3794688 T 1895973 D 2742 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+1934205 3 5 7 13^2 109 bases 5 S 3864960 T 1930755 D 3450 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+2005185 3 5 7 13^2 113 bases 5 S 4005504 T 2000319 D 4866 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+2253615 3 5 7 13^2 127 bases 5 S 4497408 T 2243793 D 9822 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+2324595 3 5 7 13^2 131 bases 5 S 4637952 T 2313357 D 11238 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+2431065 3 5 7 13^2 137 bases 5 S 4848768 T 2417703 D 13362 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+2466555 3 5 7 13^2 139 bases 5 S 4919040 T 2452485 D 14070 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+2644005 3 5 7 13^2 149 bases 5 S 5270400 T 2626395 D 17610 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+2679495 3 5 7 13^2 151 bases 5 S 5340672 T 2661177 D 18318 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+2785965 3 5 7 13^2 157 bases 5 S 5551488 T 2765523 D 20442 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+2892435 3 5 7 13^2 163 bases 5 S 5762304 T 2869869 D 22566 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+2963415 3 5 7 13^2 167 bases 5 S 5902848 T 2939433 D 23982 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+2998905 3 5 7 13^4 bases 4 S 5940672 T 2941767 D 57138 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+3069885 3 5 7 13^2 173 bases 5 S 6113664 T 3043779 D 26106 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+3176355 3 5 7 13^2 179 bases 5 S 6324480 T 3148125 D 28230 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+3211845 3 5 7 13^2 181 bases 5 S 6394752 T 3182907 D 28938 Dmod12 6 gcd(m,S) 273 gcd(D,S) 546 8|S True 48|S True
+3389295 3 5 7 13^2 191 bases 5 S 6746112 T 3356817 D 32478 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+3424785 3 5 7 13^2 193 bases 5 S 6816384 T 3391599 D 33186 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+3495765 3 5 7 13^2 197 bases 5 S 6956928 T 3461163 D 34602 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+3531255 3 5 7 13^2 199 bases 5 S 7027200 T 3495945 D 35310 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+3606435 3^2 5 7 107^2 bases 4 S 7211568 T 3605133 D 1302 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+3742515 3^2 5 7 109^2 bases 4 S 7482384 T 3739869 D 2646 Dmod12 6 gcd(m,S) 63 gcd(D,S) 126 8|S True 48|S True
+3744195 3 5 7 13^2 211 bases 5 S 7448832 T 3704637 D 39558 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+3957135 3 5 7 13^2 223 bases 5 S 7870464 T 3913329 D 43806 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+4022235 3^2 5 7 113^2 bases 4 S 8038992 T 4016757 D 5478 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+4028115 3 5 7 13^2 227 bases 5 S 8011008 T 3982893 D 45222 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+4063605 3 5 7 13^2 229 bases 5 S 8081280 T 4017675 D 45930 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+4134585 3 5 7 13^2 233 bases 5 S 8221824 T 4087239 D 47346 Dmod12 6 gcd(m,S) 39 gcd(D,S) 78 8|S True 48|S True
+4241055 3 5 7 13^2 239 bases 5 S 8432640 T 4191585 D 49470 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+4276545 3 5 7 13^2 241 bases 5 S 8502912 T 4226367 D 50178 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+4453995 3 5 7 13^2 251 bases 5 S 8854272 T 4400277 D 53718 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+4560465 3 5 7 13^2 257 bases 5 S 9065088 T 4504623 D 55842 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+4666935 3 5 7 13^2 263 bases 5 S 9275904 T 4608969 D 57966 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+4773405 3 5 7 13^2 269 bases 5 S 9486720 T 4713315 D 60090 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+4808895 3 5 7 13^2 271 bases 5 S 9556992 T 4748097 D 60798 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+4915365 3 5 7 13^2 277 bases 5 S 9767808 T 4852443 D 62922 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+4986345 3 5 7 13^2 281 bases 5 S 9908352 T 4922007 D 64338 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+5021835 3 5 7 13^2 283 bases 5 S 9978624 T 4956789 D 65046 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+5080635 3^2 5 7 127^2 bases 4 S 10144368 T 5063733 D 16902 Dmod12 6 gcd(m,S) 9 gcd(D,S) 18 8|S True 48|S True
+5199285 3 5 7 13^2 293 bases 5 S 10329984 T 5130699 D 68586 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+5405715 3^2 5 7 131^2 bases 4 S 10790832 T 5385117 D 20598 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+5447715 3 5 7 13^2 307 bases 5 S 10821888 T 5374173 D 73542 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+5518695 3 5 7 13^2 311 bases 5 S 10962432 T 5443737 D 74958 Dmod12 6 gcd(m,S) 39 gcd(D,S) 78 8|S True 48|S True
+5554185 3 5 7 13^2 313 bases 5 S 11032704 T 5478519 D 75666 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+5625165 3 5 7 13^2 317 bases 5 S 11173248 T 5548083 D 77082 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+5873595 3 5 7 13^2 331 bases 5 S 11665152 T 5791557 D 82038 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+5912235 3^2 5 7 137^2 bases 4 S 11797968 T 5885733 D 26502 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+5980065 3 5 7 13^2 337 bases 5 S 11875968 T 5895903 D 84162 Dmod12 6 gcd(m,S) 507 gcd(D,S) 1014 8|S True 48|S True
+6086115 3^2 5 7 139^2 bases 4 S 12143664 T 6057549 D 28566 Dmod12 6 gcd(m,S) 9 gcd(D,S) 18 8|S True 48|S True
+6127485 3 5 7 13 67^2 bases 5 S 12249216 T 6121731 D 5754 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+6157515 3 5 7 13^2 347 bases 5 S 12227328 T 6069813 D 87702 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+6193005 3 5 7 13^2 349 bases 5 S 12297600 T 6104595 D 88410 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+6263985 3 5 7 13^2 353 bases 5 S 12438144 T 6174159 D 89826 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+6370455 3 5 7 13^2 359 bases 5 S 12648960 T 6278505 D 91950 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+6512415 3 5 7 13^2 367 bases 5 S 12930048 T 6417633 D 94782 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+6618885 3 5 7 13^2 373 bases 5 S 13140864 T 6521979 D 96906 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+6725355 3 5 7 13^2 379 bases 5 S 13351680 T 6626325 D 99030 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+6796335 3 5 7 13^2 383 bases 5 S 13492224 T 6695889 D 100446 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+6880965 3 5 7 13 71^2 bases 5 S 13743744 T 6862779 D 18186 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+6902805 3 5 7 13^2 389 bases 5 S 13703040 T 6800235 D 102570 Dmod12 6 gcd(m,S) 195 gcd(D,S) 390 8|S True 48|S True
+6993315 3^2 5 7 149^2 bases 4 S 13947024 T 6953709 D 39606 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+7044765 3 5 7 13^2 397 bases 5 S 13984128 T 6939363 D 105402 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+7115745 3 5 7 13^2 401 bases 5 S 14124672 T 7008927 D 106818 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+7182315 3^2 5 7 151^2 bases 4 S 14322672 T 7140357 D 41958 Dmod12 6 gcd(m,S) 63 gcd(D,S) 126 8|S True 48|S True
+7257705 3 5 7 13^2 409 bases 5 S 14405760 T 7148055 D 109650 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+7274085 3 5 7 13 73^2 bases 5 S 14523264 T 7249179 D 24906 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+7435155 3 5 7 13^2 419 bases 5 S 14757120 T 7321965 D 113190 Dmod12 6 gcd(m,S) 105 gcd(D,S) 210 8|S True 48|S True
+7470645 3 5 7 13^2 421 bases 5 S 14827392 T 7356747 D 113898 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+7648095 3 5 7 13^2 431 bases 5 S 15178752 T 7530657 D 117438 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+7683585 3 5 7 13^2 433 bases 5 S 15249024 T 7565439 D 118146 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+7764435 3^2 5 7 157^2 bases 4 S 15479568 T 7715133 D 49302 Dmod12 6 gcd(m,S) 9 gcd(D,S) 18 8|S True 48|S True
+7790055 3 5 7 13^2 439 bases 5 S 15459840 T 7669785 D 120270 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+7861035 3 5 7 13^2 443 bases 5 S 15600384 T 7739349 D 121686 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+7967505 3 5 7 13^2 449 bases 5 S 15811200 T 7843695 D 123810 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+8109465 3 5 7 13^2 457 bases 5 S 16092288 T 7982823 D 126642 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+8180445 3 5 7 13^2 461 bases 5 S 16232832 T 8052387 D 128058 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+8215935 3 5 7 13^2 463 bases 5 S 16303104 T 8087169 D 128766 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+8286915 3 5 7 13^2 467 bases 5 S 16443648 T 8156733 D 130182 Dmod12 6 gcd(m,S) 39 gcd(D,S) 78 8|S True 48|S True
+8369235 3^2 5 7 163^2 bases 4 S 16681392 T 8312157 D 57078 Dmod12 6 gcd(m,S) 63 gcd(D,S) 126 8|S True 48|S True
+8499855 3 5 7 13^2 479 bases 5 S 16865280 T 8365425 D 134430 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+8518965 3 5 7 13 79^2 bases 5 S 16990848 T 8471883 D 47082 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+8641815 3 5 7 13^2 487 bases 5 S 17146368 T 8504553 D 137262 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+8712795 3 5 7 13^2 491 bases 5 S 17286912 T 8574117 D 138678 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+8785035 3^2 5 7 167^2 bases 4 S 17507568 T 8722533 D 62502 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+8854755 3 5 7 13^2 499 bases 5 S 17568000 T 8713245 D 141510 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+8925735 3 5 7 13^2 503 bases 5 S 17708544 T 8782809 D 142926 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+9032205 3 5 7 13^2 509 bases 5 S 17919360 T 8887155 D 145050 Dmod12 6 gcd(m,S) 15 gcd(D,S) 30 8|S True 48|S True
+9245145 3 5 7 13^2 521 bases 5 S 18340992 T 9095847 D 149298 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+9280635 3 5 7 13^2 523 bases 5 S 18411264 T 9130629 D 150006 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+9403485 3 5 7 13 83^2 bases 5 S 18743424 T 9339939 D 63546 Dmod12 6 gcd(m,S) 21 gcd(D,S) 42 8|S True 48|S True
+9427635 3^2 5 7 173^2 bases 4 S 18784272 T 9356637 D 70998 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+9600045 3 5 7 13^2 541 bases 5 S 19043712 T 9443667 D 156378 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+9706515 3 5 7 13^2 547 bases 5 S 19254528 T 9548013 D 158502 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+9883965 3 5 7 13^2 557 bases 5 S 19605888 T 9721923 D 162042 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+9990435 3 5 7 13^2 563 bases 5 S 19816704 T 9826269 D 164166 Dmod12 6 gcd(m,S) 3 gcd(D,S) 6 8|S True 48|S True
+candidates tested 5405 two-hole seeds found 448 elapsed 31.8s maxrss 113 MB
