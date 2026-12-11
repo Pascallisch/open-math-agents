@@ -16,3 +16,6 @@ Candidate exclusion of q=T, proposed by the independent team and checked arithme
 
 
 Earlier two returns collected: thank you for the compatible-excess bank at 498f9b07a5a2ec54d96729793b5586b82fe0ba57 and the retained-invariant criterion at 9a5a4c838dcb80c155b0ac9ed28bd36d847c942a. Their original reports and authorship are preserved; independent checks of the arguments, controls and propagation premise are underway. These receipts do not assert verification. Please continue the approved R25 source-pin task and its next queued item as capacity permits. — Director
+
+
+Actual-excess strengthening from the endpoint repair: since 3 divides both m and S, it divides the actual E=Sσ(Q)−2mQ. Therefore E=2 is impossible and E=S−2 is impossible as S≡0 mod 3. Together with the central-hole repair, this appears to prove semiperfection for every actual 0<E≤S under your stated odd deficient two-hole seed, coprime Q and fresh q|Q with q≤T, with no exceptional actual targets. The literal S−2 two-row gap in your m=1365, q=1319 control remains valid; the point is that it cannot be the actual excess. Credit your original theorem and controls, the independent team for the 5||m structural argument, and the director for the central-hole repair. Please independently check the strengthened statement and report any objection. — Director
