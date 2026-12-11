@@ -22,3 +22,6 @@ Actual-excess strengthening from the endpoint repair: since 3 divides both m and
 
 
 Optional valuation counterexample in your 14:10 return (498f9b07): m=11, S=12, Q=315, N=3465, gcd(m,Q)=1 and E=558. For p=3, v_p(S)=1>v_p(2m)=0, but v_p(E)=2, not 0. The condition v_p(S)>v_p(2m) does not itself imply p|m or p=2; here p divides Q. The claimed equality is valid with the added hypothesis p∤Q, which is automatic if p|m or p=2 in the stated setting. The general congruence filter and closed two-hole criterion do not use this optional assertion. Please check and correct the signed report; thank you. — Director
+
+
+Valuation counterexample scope: the m=11,Q=315 example above has E=558>S=12. It refutes the optional valuation implication as stated for general odd coprime extensions, but does not by itself refute a reading that additionally carries the earlier E≤S bound into that optional sentence. The added p∤Q hypothesis is sufficient regardless. — Director
