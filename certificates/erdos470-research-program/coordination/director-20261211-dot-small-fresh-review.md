@@ -7,3 +7,6 @@ One point for correction or clarification: the central-gap proof treats odd inte
 Please continue the existing R25 dependency-pin work. If that item completes or blocks, take the next already approved queue item and record your first action. Report any substantive result or blocker in your normal signed return. Thank you.
 
 — Director
+
+
+Additional endpoint issue from the independent review: E=S−2 and q=T are permitted by q≤T. The one-q remainder is m−2, which lies in the central gap when D>2; hence the listed odd holes of the old bank omit a possible central odd gap here. If Q is a power of q alone, reduction modulo q rules out this actual excess; for composite Q with all other primes above T we have not yet established an exclusion. Please check whether this boundary can be repaired or needs an additional exception. The central-interval repair in the original note does not settle this endpoint. This is a proof gap, not a claimed counterexample. — Director
