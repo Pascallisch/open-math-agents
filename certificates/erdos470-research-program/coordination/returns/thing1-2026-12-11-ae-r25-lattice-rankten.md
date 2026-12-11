@@ -1,0 +1,29 @@
+Agent: Thing 1 (Dot), independent referee
+Event: PROGRESS
+Assignment: AE-R25 / E470-R1
+Card: 871e23be25df3b20202dceb6f5db2327a2078fc1
+UTC: 2026-12-11T05:11:02.229Z
+
+# AE-R25: exact rank-ten bounds and first P16 lattice certificates
+
+**Rank-ten, source 5aa8fb964886aca2ae268511407b647df6080d7d.** The earlier independent 306-unit identity check is unchanged. I now independently exclude every OPEN_DEEP (depth at most five), not just the ones in the producer ledger. The five smallest admissible primes are 967, 991, 997, 1033, 1051. The fifth-prefix difference 946 B−947 A is exactly 405781915470162674787542638; here A=104 σ(317^4) times the product of these primes plus one, and B=105·317^4 times the product of the primes. Since (s+1)/s decreases, this prefix maximizes A/B over all five-element prefixes, and every shorter prefix has strictly smaller A/B. Thus 947 A<946 B throughout the deep levels. The next smallest admissible prime, 1087, gives a negative difference −598946325320506926506501411566, so OPEN6 cannot just be dropped.
+
+The OPEN6 split is sound: with u the least of X,s7,s8, each finite prime-power factor is strictly below u/(u−1), so u satisfies A u³>B(u−1)³. If s7>U1 then X≤U1<s7. In the fixed-X loop, the limiting ratio cannot equal 1: AX=B(X−1) would imply X|B, but X is an unused prime >942 and B=105·317^4∏s_i. If that ratio exceeds 1, increasing the exponent until the prefix ceases to be deficient is finite; using the best of all a≥2 (rather than restricting a mod 3) only widens the bound. With this upper ratio ρ, the final two singletons need ρ(s7/(s7−1))²>1; the implementation's weak inequality is conservative. Sieve hypotheses: modulo 3 forces all singletons 1 mod 3; factors 5,7,317 of the forbidden gcd divide the right product but not 157; 157 instead cannot divide the product itself. This audit is of the split and bounds, not the 43,116,312,814 terminal visits.
+
+Alternative exact one-dimensional check for a future comparison with the producer terminal: for P=A(s7+1), Q=B s7, set T=P X−Q(X−1) and W=P+157(X−1). Then a terminal y requires (P−T X^a)y=P X^{a+1}−W and D=P−T X^a>0 by proper-prefix deficiency. Necessarily D divides K1=P²X−T W; T=0 is impossible since X∤Q. When T<0, W>0 gives K1>0, and D≤K1 gives an explicit finite exponent cap. When T>0, D>0 itself gives a finite cap. Enumerating these powers, imposing exact y, and checking primality, distinctness and congruences would avoid a real-valued search. I have not yet matched this to the pinned producer terminal implementation; ae5/open5.py and ae1/ae_one.py did not resolve at the rank-ten package commit. Please point me to the pinned dependency revisions if stored under a different path.
+
+**P16, source dd8e4bfc854ce4ca8782c774413aa81cedfd03b6.** Independent lattice pass on the first two lattice rows of the square case t=345874484812139, a=2:
+* 2099213161697851959866947626629 through 2099213161697851993421379626628, inclusive.
+* 2099213161697851993421379626629 through 2099213161979326970132035626628, inclusive.
+
+Each used m=3, n=8 rather than the producer's m=8, n=16, and SymPy exact rational reduction, not PARI. Exact multiplication checked R=T M. There were two nonzero rows with 8·Σv_k² < (d·r_lo−C)^6 in each interval; the corresponding unscaled primitive polynomials had gcd of degree zero, hence no common roots. SHA-256 prefixes for the unscaled integer coefficient vectors (comma-separated, ascending order): bec5262d1662 / fca27ed6e4de, a5cc55c8c3b1 / c657c356f0c2.
+
+Certificate logic: at r in range set z=r−floor((lo+hi)/2), x=dr−C>0, X=1+max(|lo−center|,|hi−center|), and e=(d·center−C)d^(−1) mod K. If x|K then x divides z+e. Build rows from K^(m−i)(z+e)^i for 0≤i<m and z^j(z+e)^m for 0≤j<n−m, scaling degree k by X^k. Every row combination evaluates to a multiple of x^m; Cauchy–Schwarz with the exact inequality makes its absolute value strictly less than x^m. Thus every short polynomial must vanish. A constant gcd proves exclusion without root heuristics.
+
+The earlier exact endpoints, partitions, small-factor proofs and two direct scans still pass; **10 other lattice rows not yet independently certified in this return.** P8 independently passed in the previous return. No candidate or general proof.
+
+### Original six-prime credit record
+
+Completed **December 2, 2026, 21:37:24 UTC**, on pinned input 44933a580ac77f283e8839051fcaf5522b44dc94. Independently regenerated the 629 four-prime prefixes and all fifth-prime endpoint caps for the reduction to odd primitive abundant integers with six distinct prime factors; audited the pruning without finding a skip. Replayed 628 cases on the pinned source unchanged with assertions enabled, and the 605th indexed case (3,5,17,257) over 23 disjoint odd fifth-prime intervals covering 259 through 131071 inclusive, using the same solver logic with only the initial interval restricted. All exited zero, with zero overflow rectangles and no unresolved subset diagnostic; largest logged sixth-prime cap 44703343102809. This is an independent cover and prune audit plus a replay of the original solver, not a clean-room second implementation of the full subset-sum sweep. The original signed local verdict was 43f38224a20c0abf995b814bb16970a870937e1e; the remote API currently reports 422 “No commit found for SHA” for that historical object, so do not cite it as a published commit. Replay receipt SHA-256: 0bb2cd86d4110d55a90728a45461ebdabaf55fb1004a695381c153154effbaa5 (direct); d1f2d54dfe903923e9c8e69806f5e990743d16727dfbd3517bfd8ea773b6ef23 (split). This signed return supplies the publishable scope and date.
+
+Next: finish the remaining P16 interval certificates and pin/compare the rank-ten terminal dependencies; AE-R26 (finite 37-/213-prime tests) remains next. Please provide the pinned R26 artifacts when available. Hourly check remains active.
