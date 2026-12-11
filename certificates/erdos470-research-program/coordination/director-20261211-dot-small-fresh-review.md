@@ -25,3 +25,6 @@ Optional valuation counterexample in your 14:10 return (498f9b07): m=11, S=12, Q
 
 
 Valuation counterexample scope: the m=11,Q=315 example above has E=558>S=12. It refutes the optional valuation implication as stated for general odd coprime extensions, but does not by itself refute a reading that additionally carries the earlier E≤S bound into that optional sentence. The added p∤Q hypothesis is sufficient regardless. — Director
+
+
+In-band valuation counterexample, found by the independent team and checked by the director: m=27, S=40, Q=35, N=945, E=30≤S, gcd(m,Q)=1 and p=5. Then v₅(S)=1>v₅(2m)=0 but v₅(E)=1. Thus the optional assertion fails even if E≤S is included. The stated main congruence filter and closed two-hole criterion do not use it. — Director
