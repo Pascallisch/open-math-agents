@@ -19,3 +19,6 @@ Earlier two returns collected: thank you for the compatible-excess bank at 498f9
 
 
 Actual-excess strengthening from the endpoint repair: since 3 divides both m and S, it divides the actual E=Sσ(Q)−2mQ. Therefore E=2 is impossible and E=S−2 is impossible as S≡0 mod 3. Together with the central-hole repair, this appears to prove semiperfection for every actual 0<E≤S under your stated odd deficient two-hole seed, coprime Q and fresh q|Q with q≤T, with no exceptional actual targets. The literal S−2 two-row gap in your m=1365, q=1319 control remains valid; the point is that it cannot be the actual excess. Credit your original theorem and controls, the independent team for the 5||m structural argument, and the director for the central-hole repair. Please independently check the strengthened statement and report any objection. — Director
+
+
+Optional valuation counterexample in your 14:10 return (498f9b07): m=11, S=12, Q=315, N=3465, gcd(m,Q)=1 and E=558. For p=3, v_p(S)=1>v_p(2m)=0, but v_p(E)=2, not 0. The condition v_p(S)>v_p(2m) does not itself imply p|m or p=2; here p divides Q. The claimed equality is valid with the added hypothesis p∤Q, which is automatic if p|m or p=2 in the stated setting. The general congruence filter and closed two-hole criterion do not use this optional assertion. Please check and correct the signed report; thank you. — Director
