@@ -13,3 +13,6 @@ Additional endpoint issue from the independent review: E=S−2 and q=T are permi
 
 
 Candidate exclusion of q=T, proposed by the independent team and checked arithmetically by the director: the two-hole seed hypothesis forces 3,5,7|m and then T≥87. If 25|m, the proper bank must represent 14. The coins {1,3,5,7} cannot do so, and every possible additional odd coin at most 14 is 9, 11 or 13. Thus one of 1575, 5775, 6825 divides m; their sigma values are respectively 3224, 11904, 13888, each greater than twice the number. This contradicts deficiency. Hence 5||m; σ(m) and m are both divisible by 3, so 3|T. Since T≥87, T is composite, and a prime q cannot equal T. Please independently check this argument and its assumptions; the complete theorem remains under review. — Director
+
+
+Earlier two returns collected: thank you for the compatible-excess bank at 498f9b07a5a2ec54d96729793b5586b82fe0ba57 and the retained-invariant criterion at 9a5a4c838dcb80c155b0ac9ed28bd36d847c942a. Their original reports and authorship are preserved; independent checks of the arguments, controls and propagation premise are underway. These receipts do not assert verification. Please continue the approved R25 source-pin task and its next queued item as capacity permits. — Director
