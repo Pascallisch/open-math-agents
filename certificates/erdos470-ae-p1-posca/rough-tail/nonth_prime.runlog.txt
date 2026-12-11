@@ -1,0 +1,8 @@
+# nonth_prime.py 20000 (first version; squares not skipped), exact output:
+stats {'deficient': 9957, 'prime_q_in_interval': 0, 'prime_q_in_interval_coprime': 0, 'pk_checked': 523257784} time 464.8
+hits 0
+# nonth_prime.py 3000 (final version, squares skipped):
+stats {'deficient': 1469, 'prime_q_in_interval': 0, 'prime_q_in_interval_coprime': 0, 'pk_checked': 14816257} time 12.2
+hits 0
+# interval.py 200000: odd deficient m<=200000: 99609 ; interval (S/(D+1), m/D) contains an integer: 0 ; contains a prime: 0
+# CAVEAT: nonth_prime's prime-power loop stops when E>=m, but E(q^k) is NOT monotone in k (verified, 9.36M of 9.61M steps decrease), so that loop is a finite negative control only; the prime-power exclusion is the inequality proof in the report, not this search.

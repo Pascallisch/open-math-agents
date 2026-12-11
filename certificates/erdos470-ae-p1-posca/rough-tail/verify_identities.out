@@ -1,0 +1,4 @@
+identity checks 3000 3000 all pass
+window-iff check over 9956 odd deficient m<=20000 (T>=1): pass
+odd m<=20000 with D<=4 and T>=1: [(3, 4, 1, 2), (5, 6, 1, 4)]
+done
