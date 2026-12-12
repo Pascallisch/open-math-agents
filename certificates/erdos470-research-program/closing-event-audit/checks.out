@@ -1,0 +1,33 @@
+== A. Fermat-prime chain: all-partial states with U-2D = -1 ==
+  S=[3] U=3 D=2^1 U-2D=-1 gcd(U,D)=1
+  S=[3, 5] U=15 D=2^3 U-2D=-1 gcd(U,D)=1
+  S=[3, 5, 17] U=255 D=2^7 U-2D=-1 gcd(U,D)=1
+  S=[3, 5, 17, 257] U=65535 D=2^15 U-2D=-1 gcd(U,D)=1
+  S=[3, 5, 17, 257, 65537] U=4294967295 D=2^31 U-2D=-1 gcd(U,D)=1
+  next candidates 2*2^31+1=4294967297 = 641*6700417 (composite), 2*2^31-1=4294967295 = 3*1431655765 (composite)
+== B. Explicit abundant witnesses: closing cut with U-2D = -1 and D = 2^(2^j-1) ==
+  j=1 N=277272567 (9 digits) k=7 E=11547666
+      closing x=9; U=3 D=2 U-2D=-1; K=E+k2^(k-1)=11548114; x<=KD: True; D_after=9 = D*x/(p-1): True; partial=[3] unseen=[11, 13, 17, 19, 23, 29]
+  j=2 N=32175 (5 digits) k=4 E=3354
+      closing x=9; U=15 D=8 U-2D=-1; K=E+k2^(k-1)=3386; x<=KD: True; D_after=36 = D*x/(p-1): True; partial=[3, 5] unseen=[11, 13]
+  j=3 N=28285875 (8 digits) k=4 E=898650
+      closing x=27; U=255 D=128 U-2D=-1; K=E+k2^(k-1)=898682; x<=KD: True; D_after=1728 = D*x/(p-1): True; partial=[3, 5, 17] unseen=[29]
+  j=4 N=541869286272215625 (18 digits) k=5 E=883261846053630
+      closing x=729; U=65535 D=32768 U-2D=-1; K=E+k2^(k-1)=883261846053710; x<=KD: True; D_after=11943936 = D*x/(p-1): True; partial=[3, 5, 17, 257] unseen=[733]
+  j=5 N=1269093908350277367102757177457726953125 (40 digits) k=6 E=8144566642853930191949482227117750
+      closing x=177147; U=4294967295 D=2147483648 U-2D=-1; K=E+k2^(k-1)=8144566642853930191949482227117942; x<=KD: True; D_after=190210142896128 = D*x/(p-1): True; partial=[3, 5, 17, 257, 65537] unseen=[177167]
+== C. Last-closing witnesses with small g ==
+  N=78975=[(3, 5), (5, 2), (13, 1)] E=26 last event x=243 closing=True U=1302 D=650 |U-2D|=2 gcd=2 reduced |P-2Q|=1
+  N=1468935=[(3, 6), (5, 1), (13, 1), (31, 1)] E=114 last event x=729 closing=True U=8064 D=4030 |U-2D|=4 gcd=2 reduced |P-2Q|=2
+== D. Conditional recurrence, abstract ==
+  exhaustive max over realizable orders = 2^s (1+rho) ((2rho)^r - 1)/(2rho - 1) + 2^s - 1 (k<=4, k+r<=7); rho=2 gives 2^(k+r)-1: True
+  strict improvement for r>=1 and rho=3/2, k<=12: True
+   k=r=3: old exponent 4^k-1=63; conditional exponent at rho=3/2: 65/2 ~ 32.5; ratio to 4^k-1 = 0.516
+   k=r=5: old exponent 4^k-1=1023; conditional exponent at rho=3/2: 605/2 ~ 302.5; ratio to 4^k-1 = 0.296
+   k=r=8: old exponent 4^k-1=65535; conditional exponent at rho=3/2: 8200 ~ 8200; ratio to 4^k-1 = 0.125
+   k=r=10: old exponent 4^k-1=1048575; conditional exponent at rho=3/2: 73810 ~ 7.381e+04; ratio to 4^k-1 = 0.0704
+== E. Threshold: a bound g >= c (log D)^B does not change the doubling base (illustration) ==
+  B=1: log(D_t) for t=1..12: ['4.41', '9.63', '19.3', '37.9', '74.6', '147', '291', '580', '1.16e+03', '2.31e+03', '4.61e+03', '9.21e+03']
+     ratios log(D_{t+1})/log(D_t): ['2.186', '2.004', '1.966', '1.965', '1.973', '1.982', '1.988', '1.993', '1.996', '1.998', '1.999']
+  B=2: log(D_t) for t=1..12: ['4.31', '8', '14.1', '25.3', '46.4', '87.5', '168', '329', '648', '1.29e+03', '2.56e+03', '5.11e+03']
+     ratios log(D_{t+1})/log(D_t): ['1.856', '1.768', '1.788', '1.836', '1.884', '1.924', '1.953', '1.972', '1.984', '1.991', '1.995']
