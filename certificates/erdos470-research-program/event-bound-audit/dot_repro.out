@@ -1,0 +1,2 @@
+progression 1,4,7..: 1365 {'configs': 5460, 'cuts': 63003, 'merged_same_block': 2517, 'fails': {'err': 0, 'Dgrowth': 0, 'finalD': 0, 'gap': 0, 'local': 0}}
+all nonempty masks: 4095 {'configs': 16380, 'cuts': 189043, 'merged_same_block': 7565, 'fails': {'err': 0, 'Dgrowth': 0, 'finalD': 0, 'gap': 0, 'local': 0}}

@@ -1,0 +1,2 @@
+{'near': 473739, 'cuts': 2488367, 'gap_fail': 0, 'event_bound_fail': 0, 'local_ceiling_fail': 0, 'local_ceiling_tight': 0, 'mono_applicable': 362, 'mono_fail': 0, 'R2_cuts': 0, 'global_fail': 0, 'min_slack': None} secs 7.3
+[]

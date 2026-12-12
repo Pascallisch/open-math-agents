@@ -1,0 +1,2 @@
+{'pairs': 240160, 'cuts_g_pos': 1434760, 'tight': 0, 'violate_ceil': 0, 'would_violate_ceil_minus_1': 0, 'would_violate_floor': 0, 'cuts_R2': 0}
+tight examples (N,E,C,x,KD/g): []

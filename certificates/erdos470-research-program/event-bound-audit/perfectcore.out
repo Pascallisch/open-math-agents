@@ -1,0 +1,2 @@
+even-perfect-core algebra: checks 11748 fails 0 cuts before p with R=2 checked 1672
+odd N<=300000: partial cuts 45396 largest partial prime missing from reduced numerator 0 R=2 cuts 0 R=2 cuts with partial 0
