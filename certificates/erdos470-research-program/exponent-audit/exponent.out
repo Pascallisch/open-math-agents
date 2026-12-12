@@ -1,0 +1,5 @@
+abstract extremal sequence attains K^(2^T-1) exactly (K<40,T<=16): True
+2^(k+r)-1 <= 4^k-1, equality iff r=k (k<30): True
+odd N<=200000 with E>0: 391; event count != k+r: 0
+cuts with D_new == x*D exactly (unseen exponent-one prime opened): 1136
+max log(x)/log(K D) over cuts with D>1 (C=E, M=k2^(k-1)): 0.6089
