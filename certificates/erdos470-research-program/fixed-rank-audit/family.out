@@ -1,0 +1,8 @@
+family checks 90 failures []
+(6, 5, 1, 30, 12, True)
+(6, 5, 2, 150, 72, True)
+(6, 5, 3, 750, 372, True)
+(6, 7, 1, 42, 12, True)
+(6, 7, 2, 294, 96, True)
+(6, 7, 3, 2058, 684, True)
+sigma(X)-X >= X/p violations 0

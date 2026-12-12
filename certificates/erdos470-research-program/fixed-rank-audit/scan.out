@@ -1,0 +1,10 @@
+LIM 200000 C 2000 odd perfect found []
+(3, 'semi', 'nonprim') 14
+(3, 'semi', 'prim') 6
+(4, 'semi', 'nonprim') 10
+(4, 'semi', 'prim') 52
+(5, 'semi', 'prim') 41
+family violations []
+odd abundant non-semiperfect (weird) count 0
+semiperfect non-family count 123 first [(945, 30, 3, 1, True, False), (1575, 74, 3, 1, True, False), (2205, 36, 3, 1, True, False), (2835, 138, 3, 1, False, False), (3465, 558, 4, 1, True, False), (4095, 546, 4, 1, True, False), (4725, 470, 3, 1, False, False), (5355, 522, 4, 1, True, False), (5775, 354, 4, 1, True, False), (5985, 510, 4, 1, True, False), (6435, 234, 4, 1, True, False), (6615, 450, 3, 1, False, False), (6825, 238, 4, 1, True, False), (7245, 486, 4, 1, True, False), (7425, 30, 3, 1, True, False)]
+complement criterion mismatches 0 checked 123

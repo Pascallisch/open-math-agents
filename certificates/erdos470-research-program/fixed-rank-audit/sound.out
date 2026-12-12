@@ -1,0 +1,2 @@
+odd abundant N<= 3000000 : 6004
+(N,C,B) solutions checked: 29205  in overflow cells: 48  kept by pruning: 48  recognised as family: 0  unsound drops: []

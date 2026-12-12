@@ -1,0 +1,3 @@
+triples (P,q,a) checked: 15989
+cases where P divides the unreduced fixed-power denominator (literal clause fails): 15989 examples (P,q,a,I)= [(3, 7, 1, Fraction(8, 7)), (3, 7, 2, Fraction(57, 49)), (3, 7, 3, Fraction(400, 343))]
+cases where P divides the reduced denominator of I(q^a), or LTE fails: 0
